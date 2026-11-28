@@ -23,7 +23,7 @@
   import ResultDock from "./result-dock.svelte";
   import KillOddsPanel from "./kill-odds.svelte";
   import { killOdds } from "./line-results.js";
-  import { bodyguardOnlyDefences, leaderOwnDefences } from "./defender.js";
+  import { bearerGroups, bodyguardOnlyDefences, leaderOwnDefences, type BearerGroup, type DefenderBuild } from "./defender.js";
   import {
     defaultWeaponCount,
     editedCounts,
@@ -93,7 +93,7 @@
     ),
   );
 
-  const defensive = $derived(targetDefences(ds, salvo.targetUnitId, {
+  const defenderBuild = $derived<DefenderBuild>({
     detachmentId: salvo.defenderDetachmentId,
     stratagemIds: salvo.defenderStratagemIds,
     enhancementId: salvo.defenderEnhancementId,
@@ -102,7 +102,17 @@
     leverOverrides: salvo.targetLeverOverrides,
     attachedUnitIds: salvo.targetMode !== "manual" && salvo.targetLeaderId ? [salvo.targetLeaderId] : [],
     leaderEnhancementId: salvo.defenderLeaderEnhancementId,
-  }, context));
+  });
+  const defensive = $derived(targetDefences(ds, salvo.targetUnitId, defenderBuild, context));
+  // The target's models whose wargear's bearer-only rules the rest lack: allocation groups of their own.
+  const bearers = $derived.by<BearerGroup[]>(() => {
+    const unit = salvo.targetUnitId ? ds.units.getAny(salvo.targetUnitId) : undefined;
+    try {
+      return unit ? bearerGroups(ds, unit, defenderBuild, context) : [];
+    } catch {
+      return [];
+    }
+  });
   // The target's defences: its build's, and the Feel No Pain entered on its profile.
   const defences = $derived<Buff[]>([...defensive.buffs, ...targetFeelNoPain(salvo.manualTarget)]);
 
@@ -269,6 +279,7 @@
         carried,
         target: { unit: target, modelCount: salvo.manualTarget.modelCount },
         leader: attachedLeader,
+        bearers,
         buffsOf: (memberId) => wargearOf(memberId)?.wargear.buffs ?? buffsOf(memberId),
         contextOf: lineContextOf,
       })
@@ -280,7 +291,7 @@
   }
 
   // The Combined row's lines as one exact distribution of kills.
-  const odds = $derived(killOdds(ds, lineResults.filter((r) => included(r.id) && !r.error), attachedLeader));
+  const odds = $derived(killOdds(ds, lineResults.filter((r) => included(r.id) && !r.error), attachedLeader, bearers));
 
   // The "Combined" row, decomposed the same way per-line cells are (see
   // aggregateStages for the additive vs models-killed math). Its damage dealt and kills are the

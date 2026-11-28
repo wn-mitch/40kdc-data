@@ -189,6 +189,26 @@ describe("kill odds of the combined volley", () => {
     tail.forEach((p, i) => { if (i > 0) expect(p).toBeLessThanOrEqual(tail[i - 1]! + 1e-12); });
   });
 
+  it("allocates to a wargear's bearers after the rest of the squad, with their own rules", () => {
+    const { selection, results } = salvoNobz("fight", MIXED);
+    const used = results.filter((result) => selection.firing.has(result.id) && !result.error);
+    const tail = (bearers: { models: number; buffs: Buff[] }[]) => {
+      const odds = killOdds(ds, used, null, bearers);
+      if (odds === null || "error" in odds) throw new Error(`no odds: ${JSON.stringify(odds)}`);
+      expect(odds.modelsDestroyed).toHaveLength(target.modelCount + 1);
+      return atLeast(odds.modelsDestroyed);
+    };
+    const whole = tail([]);
+    // A bearer with nothing of its own is one more Intercessor: the groups change nothing.
+    tail([{ models: 1, buffs: [] }]).forEach((p, k) => expect(p).toBeCloseTo(whole[k]!, 9));
+    // One Intercessor with a 2+ invulnerable save, allocated last: the first four kills land on the
+    // other four exactly as before, and only the fifth is harder.
+    const invuln: Buff = { source: { kind: "manual", label: "Bearer" }, contribution: { type: "invulnerable-save", threshold: 2 } };
+    const split = tail([{ models: 1, buffs: [invuln] }]);
+    for (let k = 0; k < target.modelCount - 1; k += 1) expect(split[k]).toBeCloseTo(whole[k]!, 9);
+    expect(split[target.modelCount - 1]!).toBeLessThan(whole[target.modelCount - 1]! - 0.01);
+  });
+
   it("reports nothing to allocate when no line fires", () => {
     expect(killOdds(ds, [])).toBeNull();
   });

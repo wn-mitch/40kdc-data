@@ -8,6 +8,7 @@ import {
   baseWargear,
   bearerOnlyRules,
   canTakeEnhancement,
+  equippedBuffs,
   isLegalLeverSelection,
   reachesOtherUnits,
   targetEquippedBuffs,
@@ -155,6 +156,33 @@ export function bodyguardOnlyDefences(ds: Dataset, unit: UnitView, buffs: readon
   const rules = bearerOnlyRules(ds, unit.raw);
   return buffs.filter(({ source }) => source.kind === "ability" && rules.has(source.abilityId)
     && (source.abilityKind === "unit" || (source.abilityKind === "attached" && source.sourceUnitId === unit.id)));
+}
+
+/** Target models carrying one wargear item, and the bearer-only rules of it that reach them. */
+export type BearerGroup = { wargearId: string; models: number; buffs: Buff[] };
+
+/**
+ * The target's models that carry an item with bearer-only rules (see `bearerOnlyRules`) while
+ * others do not, one group for each item: {@link defenderBuffs} leaves those rules off the unit,
+ * and the exact allocation gives them to these models as allocation groups of their own (05.04).
+ * None when some model would carry two of the items, which the groups cannot tell apart.
+ */
+export function bearerGroups(ds: Dataset, unit: UnitView, build: DefenderBuild, baseContext: EngineContext): BearerGroup[] {
+  const targetWargear = build.wargear ?? defaultTargetWargear(ds, unit);
+  const counts = new Map(Object.entries(targetWargear));
+  const models = targetModels(unit, build);
+  const rules = bearerOnlyRules(ds, unit.raw);
+  const byItem = new Map<string, Buff[]>();
+  for (const buff of equippedBuffs(unit.raw, counts, buildBuffs(ds, unit, build, { ...baseContext, targetWargear }))) {
+    const { source } = buff;
+    if (source.kind !== "ability" || !(source.abilityKind === "unit" || (source.abilityKind === "attached" && source.sourceUnitId === unit.id))) continue;
+    const wargearId = rules.get(source.abilityId);
+    const carried = wargearId === undefined ? 0 : counts.get(wargearId) ?? 0;
+    if (wargearId !== undefined && carried > 0 && carried < models) byItem.set(wargearId, [...(byItem.get(wargearId) ?? []), buff]);
+  }
+  const groups = [...byItem].sort(([left], [right]) => left.localeCompare(right))
+    .map(([wargearId, buffs]) => ({ wargearId, models: counts.get(wargearId)!, buffs }));
+  return groups.reduce((sum, group) => sum + group.models, 0) > models ? [] : groups;
 }
 
 export function defenderBuffs(ds: Dataset, unit: UnitView, build: DefenderBuild, baseContext: EngineContext): Buff[] {

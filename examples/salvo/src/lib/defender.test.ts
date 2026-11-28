@@ -4,6 +4,7 @@ import { readFileSync } from "node:fs";
 
 import {
   activeSupport,
+  bearerGroups,
   bodyguardOnlyDefences,
   defenderBuffs,
   defenderDetachments,
@@ -15,6 +16,7 @@ import {
   rosterDefenderBuild,
   supportProviders,
   targetWargearChoices,
+  type DefenderBuild,
 } from "./defender.js";
 
 const ds = Dataset.embedded();
@@ -135,6 +137,18 @@ describe("the target's wargear", () => {
     const shields = (count: number) => defenderBuffs(ds, terminators, { ...none, wargear: { "storm-shield": count }, modelCount: 5 }, context);
     expect(fromAbility(shields(5), shield)).toEqual([{ type: "wounds-mod", value: 1 }]);
     expect(fromAbility(shields(2), shield)).toEqual([]);
+  });
+
+  it("puts a partly carried item's bearers in a group of their own, with its bearer-only rules", () => {
+    const groups = (id: string, build: Partial<DefenderBuild>) => bearerGroups(ds, ds.units.getAny(id)!, { ...none, ...build }, context)
+      .map((group) => ({ wargearId: group.wargearId, models: group.models, contributions: group.buffs.map((buff) => buff.contribution) }));
+    // One endurant shield among ten Navy Breachers.
+    expect(groups("imperial-navy-breachers", { modelCount: 10 })).toEqual([
+      { wargearId: "endurant-shield", models: 1, contributions: [{ type: "invulnerable-save", threshold: 4 }] },
+    ]);
+    // Every Terminator shielded: the unit has the rule, and no group is split off.
+    expect(groups("wolf-guard-terminators", { wargear: { "storm-shield": 5 }, modelCount: 5 })).toEqual([]);
+    expect(groups("wolf-guard-terminators", { wargear: { "storm-shield": 2 }, modelCount: 5 }).map((group) => group.models)).toEqual([2]);
   });
 });
 

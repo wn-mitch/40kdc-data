@@ -93,25 +93,36 @@ export function lineGroupLabel(ds: Dataset, group: Pick<LineGroup, "bearer" | "r
  */
 export type AttachedLeader = { unit: Unit; buffs: readonly Buff[]; bodyguardOnly?: readonly Buff[] };
 
+/** Bodyguard models whose wargear's bearer-only rules (`buffs`) the rest of the unit lacks. */
+export type TargetBearers = readonly { models: number; buffs: readonly Buff[] }[];
+
 /**
- * Exact allocation of `inputs` in turn into the target, or with a `leader` into the attached unit:
- * the inputs' targets are its Bodyguard models and the leader its CHARACTER model, which takes
- * attacks once the Bodyguard is destroyed, or first from a line with [PRECISION]. Both groups take
- * each attack with the attached unit's keywords, so an Anti or Hunter rule against the CHARACTER's
- * keywords applies to the whole unit.
+ * Exact allocation of `inputs` in turn into the target, split into its allocation groups (05.04):
+ * the Bodyguard models without bearer-only wargear rules, then one group for each item's
+ * `bearers` with its rules, then with a `leader` its CHARACTER model, which takes attacks once
+ * the Bodyguard is destroyed, or first from a line with [PRECISION]. The bearers come after the
+ * rest of the Bodyguard, the order a defender declares to keep its wargear. Every group takes
+ * each attack with the whole unit's keywords and model count, so an Anti or Hunter rule against
+ * the CHARACTER's keywords applies to the whole unit and Blast counts every model.
  */
-function allocateVolley(ds: Dataset, inputs: readonly EngineInput[], leader: AttachedLeader | null): AllocationSequenceOutput | AttachedAllocationOutput {
-  if (!leader) return allocateSequence(inputs, ds);
-  const { unit, buffs } = leader;
-  const bodyguardOnly = new Set(leader.bodyguardOnly ?? []);
-  return allocateAttached(
-    inputs.map((input) => [
-      { ...input, target: { ...input.target, unit: { ...input.target.unit, keywords: unit.keywords } } },
-      { ...input, target: { unit, profileIndex: 0, modelCount: 1 }, buffs: [...input.buffs.filter((buff) => !bodyguardOnly.has(buff)), ...buffs] },
-    ]),
-    [{ character: false }, { character: true }],
-    ds,
-  );
+function allocateVolley(ds: Dataset, inputs: readonly EngineInput[], leader: AttachedLeader | null, bearers: TargetBearers = []): AllocationSequenceOutput | AttachedAllocationOutput {
+  if (!leader && bearers.length === 0) return allocateSequence(inputs, ds);
+  const bodyguardOnly = new Set(leader?.bodyguardOnly ?? []);
+  const carrying = bearers.reduce((sum, group) => sum + group.models, 0);
+  const groups = (input: EngineInput): EngineInput[] => {
+    const models = input.target.modelCount ?? input.target.unit.model_count?.min ?? 1;
+    const unit = leader ? { ...input.target.unit, keywords: leader.unit.keywords } : input.target.unit;
+    const context = { ...input.context, targetModelCount: input.context.targetModelCount ?? models };
+    const bodyguard = (modelCount: number, buffs: readonly Buff[]): EngineInput => ({ ...input, context, target: { ...input.target, unit, modelCount }, buffs: [...input.buffs, ...buffs] });
+    return [
+      ...(models > carrying ? [bodyguard(models - carrying, [])] : []),
+      ...bearers.map((group) => bodyguard(group.models, group.buffs)),
+      ...(leader ? [{ ...input, context, target: { unit: leader.unit, profileIndex: 0, modelCount: 1 }, buffs: [...input.buffs.filter((buff) => !bodyguardOnly.has(buff)), ...leader.buffs] }] : []),
+    ];
+  };
+  const lines = inputs.map(groups);
+  const bodyguardGroups = (lines[0]?.length ?? 1) - (leader ? 1 : 0);
+  return allocateAttached(lines, [...Array.from({ length: bodyguardGroups }, () => ({ character: false })), ...(leader ? [{ character: true }] : [])], ds);
 }
 
 /**
@@ -120,9 +131,9 @@ function allocateVolley(ds: Dataset, inputs: readonly EngineInput[], leader: Att
  * stays the expected value the loadout scoring ranks lines by. Kept as they are when the allocation
  * refuses the line (too many attacks, or a rule it does not model).
  */
-function exactKills(ds: Dataset, stages: AttributedStage[], inputs: readonly EngineInput[], leader: AttachedLeader | null): AttributedStage[] {
+function exactKills(ds: Dataset, stages: AttributedStage[], inputs: readonly EngineInput[], leader: AttachedLeader | null, bearers: TargetBearers = []): AttributedStage[] {
   try {
-    return withExactKills(stages, { modelsKilled: allocateVolley(ds, inputs, leader).modelsDestroyed });
+    return withExactKills(stages, { modelsKilled: allocateVolley(ds, inputs, leader, bearers).modelsDestroyed });
   } catch {
     return stages;
   }
@@ -157,6 +168,8 @@ export function crunchLine(input: {
   target: { unit: Unit; modelCount: number };
   /** A CHARACTER leading the target, which the line's exact kills count. */
   leader?: AttachedLeader | null;
+  /** The target's bearers of bearer-only wargear rules, which the line's exact kills allocate apart. */
+  bearers?: TargetBearers;
   buffs: readonly Buff[];
   context: EngineContext;
   rows?: readonly LineRow[];
@@ -182,7 +195,7 @@ export function crunchLine(input: {
     const groups = input.rows ? buffGroups(input.buffs, input.rows) : [{ models, buffs: [...input.buffs] }];
     if (groups.length === 1) {
       const attributed = crunchModels(models, groups[0]!.buffs);
-      return { ...line, models, attributed: exactKills(ds, attributed, inputs, input.leader ?? null), inputs };
+      return { ...line, models, attributed: exactKills(ds, attributed, inputs, input.leader ?? null, input.bearers), inputs };
     }
     const crunched: LineGroup[] = groups.map((group) => ({
       models: group.models,
@@ -190,7 +203,7 @@ export function crunchLine(input: {
       ...(group.rerollOne ? { rerollOne: group.rerollOne } : {}),
       attributed: crunchModels(group.models, group.buffs),
     }));
-    return { ...line, models, attributed: exactKills(ds, sumGroups(ds, crunched, input.target, inputs[0]), inputs, input.leader ?? null), groups: crunched, inputs };
+    return { ...line, models, attributed: exactKills(ds, sumGroups(ds, crunched, input.target, inputs[0]), inputs, input.leader ?? null, input.bearers), groups: crunched, inputs };
   } catch (err) {
     return { ...line, models, attributed: [], error: (err as Error).message };
   }
@@ -210,6 +223,8 @@ export function crunchLines(input: {
   target: { unit: Unit; modelCount: number };
   /** A CHARACTER leading the target, which each line's exact kills count. */
   leader?: AttachedLeader | null;
+  /** The target's bearers of bearer-only wargear rules (see {@link crunchLine}). */
+  bearers?: TargetBearers;
   buffsOf: (memberId: string) => readonly Buff[];
   contextOf: (memberId: string) => EngineContext;
 }): LineResult[] {
@@ -222,6 +237,7 @@ export function crunchLines(input: {
       models,
       target: input.target,
       leader: input.leader ?? null,
+      ...(input.bearers ? { bearers: input.bearers } : {}),
       buffs: input.buffsOf(line.ownerMemberId),
       context: input.contextOf(line.ownerMemberId),
       rows: lineRows(input.selection, line, models),
@@ -249,20 +265,20 @@ export type KillOdds = {
  * damage lost to overkill both count. `error` explains a volley the exact allocation refuses
  * (too many attacks, or a rule it does not model).
  *
- * With a `leader`, the target is an attached unit (see {@link allocateVolley}), and the
- * distributions count the CHARACTER as one model more.
+ * With a `leader` or `bearers`, the target is split into its allocation groups (see
+ * {@link allocateVolley}), and the distributions count the CHARACTER as one model more.
  */
-export function killOdds(ds: Dataset, lines: readonly LineResult[], leader: AttachedLeader | null = null): KillOdds | { error: string } | null {
+export function killOdds(ds: Dataset, lines: readonly LineResult[], leader: AttachedLeader | null = null, bearers: TargetBearers = []): KillOdds | { error: string } | null {
   const inputs = lines.flatMap((line) => line.inputs ?? []);
   if (inputs.length === 0) return null;
   try {
-    const out = allocateVolley(ds, inputs, leader);
+    const out = allocateVolley(ds, inputs, leader, bearers);
     return {
       modelsDestroyed: out.modelsDestroyedDistribution,
       woundsDealt: out.woundsDealtDistribution,
       expectedKilled: out.modelsDestroyed,
       expectedDealt: out.damageDealt,
-      ...("groups" in out ? { leaderKilled: out.groups[1]!.modelsDestroyedDistribution[1] ?? 0 } : {}),
+      ...(leader && "groups" in out ? { leaderKilled: out.groups[out.groups.length - 1]!.modelsDestroyedDistribution[1] ?? 0 } : {}),
     };
   } catch (err) {
     return { error: (err as Error).message };
