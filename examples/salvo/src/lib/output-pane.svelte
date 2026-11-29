@@ -117,6 +117,15 @@
   // The target's defences: its build's, and the Feel No Pain entered on its profile.
   const defences = $derived<Buff[]>([...defensive.buffs, ...targetFeelNoPain(salvo.manualTarget)]);
 
+  const target = $derived(synthTarget(salvo.manualTarget));
+  // A CHARACTER leading the target is one more model: for the exact volley to destroy, and
+  // for Blast and Cleave, which count the whole attached unit.
+  const leader = $derived(salvo.targetMode !== "manual" ? leaderTarget(ds, salvo.targetLeaderId, salvo.manualTarget) : null);
+  const targetModels = $derived(salvo.manualTarget.modelCount + (leader ? 1 : 0));
+  // An attached unit has every keyword of its models (05.02.01), so a line's rolls, and the loadout
+  // scoring that picks the lines, read the leader's keywords too, as the exact kills do.
+  const lineTarget = $derived<Unit>(leader ? { ...target, keywords: leader.keywords } : target);
+
   // The ticked mortal-wound sources, after the target's Feel No Pain: a line of the combined total.
   const mortalSources = $derived(memberMortalSources(ds, {
     unitId: salvo.selectedUnitId,
@@ -125,7 +134,7 @@
     attachedUnitIds: salvo.attachedUnitIds,
     supportUnitIds: salvo.supportUnitIds,
     modelCounts: salvo.memberModelCounts,
-  }, { ...context, targetModelCount: salvo.manualTarget.modelCount }));
+  }, { ...context, targetModelCount: targetModels }));
   const mortalLine = $derived(mortalSourceLine(mortalSources.sources, new Set(salvo.mortalSourcesActive), defences, context));
 
   /** The buffs one member attacks with: its enabled levers, the manual toggles and the target's defences. */
@@ -200,17 +209,7 @@
     countOverrides.set(line.ownerMemberId, editedCounts(memberUnits[index].loadout, counts[index], line.weaponId, n));
   }
 
-  // Which lines the models actually use, and with how many models: the
-  // package's loadout scoring (Pistols or other ranged weapons per model, one
-  // ordinary melee weapon per model), the same the damage matrix applies.
-  const target = $derived(synthTarget(salvo.manualTarget));
-  // A CHARACTER leading the target is one more model: for the exact volley to destroy, and
-  // for Blast and Cleave, which count the whole attached unit.
-  const leader = $derived(salvo.targetMode !== "manual" ? leaderTarget(ds, salvo.targetLeaderId, salvo.manualTarget) : null);
-  const targetModels = $derived(salvo.manualTarget.modelCount + (leader ? 1 : 0));
-  // An attached unit has every keyword of its models (05.02.01), so a line's rolls, and the loadout
-  // scoring that picks the lines, read the leader's keywords too, as the exact kills do.
-  const lineTarget = $derived<Unit>(leader ? { ...target, keywords: leader.keywords } : target);
+  // A line's context counts the leader among the target's models.
   const lineContextOf = (memberId: string): EngineContext => (leader ? { ...contextOf(memberId), targetModelCount: targetModels } : contextOf(memberId));
   // The leader's personal defences (a -1 Damage, an invulnerable save of its own) only its group takes.
   const leaderBuffs = $derived.by<Buff[]>(() => {
@@ -229,6 +228,9 @@
     return unit ? bodyguardOnlyDefences(ds, unit, defensive.buffs) : [];
   });
   const attachedLeader = $derived(leader ? { unit: leader, buffs: leaderBuffs, bodyguardOnly } : null);
+  // Which lines the models actually use, and with how many models: the
+  // package's loadout scoring (Pistols or other ranged weapons per model, one
+  // ordinary melee weapon per model), the same the damage matrix applies.
   const selection = $derived.by<{ value: LineSelection | null; error?: string }>(() => {
     if (!selectionValid) return { value: null };
     try {
@@ -308,7 +310,7 @@
         ...(mortalLine.damage > 0 ? [{ attributed: mortalSourceStages(mortalLine) }] : []),
       ],
       targetWounds(salvo.manualTarget.W, defences, context),
-      salvo.manualTarget.modelCount,
+      targetModels,
     );
     return odds && !("error" in odds) && mortalLine.damage === 0
       ? withExactKills(stages, { damageDealt: odds.expectedDealt, modelsKilled: odds.expectedKilled })
