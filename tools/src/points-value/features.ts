@@ -16,9 +16,10 @@
  * @packageDocumentation
  */
 import { resolveTarget, type ComparePhase, type ResolvedTarget } from "../compare.js";
-import { crunch, modifiedWounds, resolveBuffs, type Buff, type EngineContext } from "../cruncher/index.js";
+import { crunch, crunchModel, type Buff, type EngineContext } from "../cruncher/index.js";
 import { baseWargear, targetEquippedBuffs } from "../stack-damage/weapon-grants.js";
 import type { Dataset } from "../data/dataset.js";
+import { wargearPoints } from "../data/pricing.js";
 import type { UnitView } from "../data/entities.js";
 import type { Unit, Weapon } from "../generated.js";
 import type { MatrixConfig } from "../stack-damage/config.js";
@@ -125,7 +126,10 @@ export interface UnitFeatures {
   role: "unit" | "leader" | "support";
   /** The bodyguard a Leader or Support unit is priced attached to; absent when it has none. */
   attachedTo?: string;
-  /** First-copy points at {@link modelCount}; null for an unpriced (custom) datasheet. */
+  /**
+   * First-copy points at {@link modelCount} with the wargear costs of the out-of-the-box loadout;
+   * null for an unpriced (custom) datasheet.
+   */
   points: number | null;
   modelCount: number;
   wounds: number;
@@ -167,6 +171,12 @@ export function firstCopyPoints(unit: Unit, models: number): number | null {
   if (exact) return exact.cost;
   const largest = [...first].sort((left, right) => right.models - left.models)[0];
   return largest?.cost ?? null;
+}
+
+/** {@link firstCopyPoints} plus the wargear costs of the unit's out-of-the-box loadout at `models` models. */
+export function pointsWithWargear(ds: Dataset, unit: Unit, models: number): number | null {
+  const base = firstCopyPoints(unit, models);
+  return base === null ? null : base + wargearPoints(unit, new Map(Object.entries(baseWargear(ds, unit, models))));
 }
 
 function num(value: unknown): number {
@@ -263,7 +273,38 @@ function defensiveBuffs(ds: Dataset, unit: Unit, context: EngineContext, bare: b
     .filter((buff) => buff.source.kind !== "ability" || buff.source.abilityKind === "unit");
 }
 
-/** Reference attacks it takes to destroy `unit` at `modelCount` models, by reference attack id. */
+/**
+ * Unsaved attacks it takes, on average, to destroy one model of `wounds` wounds, each attack
+ * rolling `damage` and losing each point of it with probability `lost` (Feel No Pain): damage past
+ * the model's last wound is lost, so W3 against D2 takes two, as W4 does.
+ */
+export function attacksToDestroy(wounds: number, damage: ReadonlyArray<{ value: number; probability: number }>, lost: number): number {
+  // removed[k]: the chance one unsaved attack removes k wounds.
+  const removed: number[] = [];
+  for (const { value, probability } of damage) {
+    for (let k = 0; k <= value; k += 1) {
+      let ways = 1;
+      for (let i = 0; i < k; i += 1) ways = (ways * (value - i)) / (i + 1);
+      removed[k] = (removed[k] ?? 0) + probability * ways * lost ** k * (1 - lost) ** (value - k);
+    }
+  }
+  const none = removed[0] ?? 0;
+  if (none >= 1) return Infinity;
+  // expected[w]: attacks to destroy a model with w wounds left.
+  const expected = [0];
+  for (let left = 1; left <= wounds; left += 1) {
+    let sum = 1;
+    for (let k = 1; k < removed.length; k += 1) sum += (removed[k] ?? 0) * expected[Math.max(0, left - k)]!;
+    expected.push(sum / (1 - none));
+  }
+  return expected[wounds]!;
+}
+
+/**
+ * Reference attacks it takes to destroy `unit` at `modelCount` models, by reference attack id: the
+ * unsaved attacks that destroy each model ({@link attacksToDestroy}) over the unsaved attacks one
+ * reference attack makes.
+ */
 export function durabilityOf(ds: Dataset, unit: Unit, modelCount: number, bare: boolean, extra: readonly Buff[] = []): Record<string, number> {
   // The unit's printed rules for wargear its out-of-the-box loadout leaves out do not apply.
   const carried = new Map(Object.entries(baseWargear(ds, unit, modelCount)));
@@ -272,15 +313,16 @@ export function durabilityOf(ds: Dataset, unit: Unit, modelCount: number, bare: 
     const context: EngineContext = { phase: attack.phase, withinHalfRange: false, attackerTurn: true, targetVisible: true, targetWargear: Object.fromEntries(carried) };
     try {
       const buffs = [...targetEquippedBuffs(ds, unit, carried, modelCount, defensiveBuffs(ds, unit, context, bare)), ...extra];
-      const wounds = modifiedWounds(num(unit.profiles?.[0]?.W), resolveBuffs(buffs, context)) * modelCount;
-      const dealt = crunch({
+      const { output, model } = crunchModel({
         attacker: { weapon: attack.weapon, profileIndex: 0 },
         target: { unit, profileIndex: 0, modelCount },
         modelsFiring: 1,
         buffs,
         context,
-      }, ds).damageDealt;
-      out[attack.id] = dealt > 0 ? wounds / dealt : 0;
+      }, ds);
+      const unsaved = output.stages.find((stage) => stage.name === "unsaved")?.expected ?? 0;
+      const perModel = attacksToDestroy(model.wounds, model.damage, model.woundLost);
+      out[attack.id] = unsaved > 0 && Number.isFinite(perModel) ? (modelCount * perModel) / unsaved : 0;
     } catch {
       out[attack.id] = 0;
     }
@@ -421,7 +463,8 @@ export function factionFeatures(ds: Dataset, factionId: string, options: Feature
       factionId,
       role,
       ...(hostId ? { attachedTo: hostId } : {}),
-      points: firstCopyPoints(raw, modelCount),
+      // What the unit costs as fielded out of the box: its paid default wargear counts too.
+      points: pointsWithWargear(ds, raw, modelCount),
       modelCount,
       wounds: num(profile?.W) * modelCount,
       M: num(profile?.M),
