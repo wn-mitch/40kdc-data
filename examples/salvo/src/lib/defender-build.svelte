@@ -29,12 +29,12 @@
   const leaderEnhancements = $derived(leader && detachmentId ? defenderEnhancements(ds, leader, detachmentId) : []);
 
   const wargearChoices = $derived(unit ? targetWargearChoices(ds, unit) : []);
-  const wargear = $derived(unit ? salvo.targetWargear ?? defaultTargetWargear(ds, unit) : {});
+  const wargear = $derived(unit ? salvo.targetWargear ?? defaultTargetWargear(ds, unit, salvo.manualTarget.modelCount) : {});
   // A chosen item is carried by one model, or by as many as the default loadout gives it.
   function toggleWargear(id: string, on: boolean): void {
     if (!unit) return;
     const next = { ...wargear };
-    if (on) next[id] = defaultTargetWargear(ds, unit)[id] ?? 1;
+    if (on) next[id] = defaultTargetWargear(ds, unit, salvo.manualTarget.modelCount)[id] ?? 1;
     else delete next[id];
     salvo.defenderWargear = { unitId: unit.id, wargear: next };
   }

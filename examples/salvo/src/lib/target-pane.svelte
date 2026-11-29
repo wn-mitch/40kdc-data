@@ -116,11 +116,16 @@
     if (!u) return;
     const p = u.raw.profiles[0];
     if (!p) return;
-    salvo.targetLeaderId = rosterLeaders[0]?.id ?? null;
-    const leaderEntry = salvo.targetRoster?.units.find((ru) => ru.ref.id === salvo.targetLeaderId && ru.leader_attachment?.bodyguard_ref.id === entry.ref.id);
-    salvo.defenderLeaderEnhancementId = leaderEntry?.enhancement?.id ?? null;
+    // Read from locals, never from the state this effect writes: a read of `targetLeaderId` after
+    // writing it would make the effect rerun, and reset the target, whenever the user picks a leader.
+    const roster = salvo.targetRoster!;
+    const leaderId = rosterLeaders[0]?.id ?? null;
+    const leaderEntry = roster.units.find((ru) => ru.ref.id === leaderId && ru.leader_attachment?.bodyguard_ref.id === entry.ref.id);
+    const leaderEnhancementId = leaderEntry?.enhancement?.id ?? null;
+    salvo.targetLeaderId = leaderId;
+    salvo.defenderLeaderEnhancementId = leaderEnhancementId;
     // The list's detachment, Enhancement and wargear for this unit.
-    const build = rosterDefenderBuild(ds, salvo.targetRoster!, entry, u);
+    const build = rosterDefenderBuild(ds, roster, entry, u, leaderEnhancementId);
     salvo.defenderDetachmentId = build.detachmentId;
     salvo.defenderEnhancementId = build.enhancementId;
     salvo.defenderWargear = build.wargear && entry.ref.id ? { unitId: entry.ref.id, wargear: build.wargear } : null;

@@ -54,20 +54,23 @@ export type DefenderLevers = { buffs: StackableBuff[]; groups: StackableBuffGrou
 
 const targetModels = (unit: UnitView, build: DefenderBuild): number => build.modelCount ?? unit.raw.model_count?.min ?? 1;
 
-/** The wargear the target's out-of-the-box loadout carries, at its minimum model count. */
-export function defaultTargetWargear(ds: Dataset, unit: UnitView): Record<string, number> {
-  return baseWargear(ds, unit.raw, unit.raw.model_count?.min ?? 1);
+/** The wargear the target's out-of-the-box loadout carries at `models` models, its minimum when omitted. */
+export function defaultTargetWargear(ds: Dataset, unit: UnitView, models: number = unit.raw.model_count?.min ?? 1): Record<string, number> {
+  return baseWargear(ds, unit.raw, models);
 }
 
 /**
  * The defender build an imported list declares for one of its units: the list's detachment that
- * offers the unit's Enhancement, else its first of the unit's faction, else its first; the unit's Enhancement, and the wargear records it lists, with
+ * offers the unit's Enhancement (or `leaderEnhancementId`, its leader's), else its first of the unit's faction, else its first; the unit's
+ * Enhancement, and the wargear records it lists, with
  * its out-of-the-box loadout (null) when it lists none.
  */
-export function rosterDefenderBuild(ds: Dataset, roster: Roster, entry: RosterUnit, unit: UnitView): { detachmentId: string | null; enhancementId: string | null; wargear: Record<string, number> | null } {
+export function rosterDefenderBuild(ds: Dataset, roster: Roster, entry: RosterUnit, unit: UnitView, leaderEnhancementId: string | null = null): { detachmentId: string | null; enhancementId: string | null; wargear: Record<string, number> | null } {
   const detachments = roster.detachments.flatMap((detachment) => (detachment.ref.id ? [detachment.ref.id] : []));
-  // An 11e list fields several detachments: the unit's Enhancement says which one it is from.
-  const enhancement = entry.enhancement?.id ? ds.enhancements.get(entry.enhancement.id) : undefined;
+  // An 11e list fields several detachments: the unit's Enhancement says which one it is from, else
+  // the Enhancement of the CHARACTER leading it.
+  const ownId = entry.enhancement?.id ?? leaderEnhancementId;
+  const enhancement = ownId ? ds.enhancements.get(ownId) : undefined;
   const wargear = Object.fromEntries(entry.wargear.flatMap((item) => (item.ref.id && ds.wargear.has(item.ref.id) ? [[item.ref.id, item.count]] : [])));
   return {
     detachmentId: (enhancement && detachments.find((id) => id === enhancement.detachment_id))
@@ -129,7 +132,9 @@ export function defenderEnhancements(ds: Dataset, unit: UnitView, detachmentId: 
  * The defensive rules a CHARACTER leading `unit` keeps on its own model (rule 19.04): those it and
  * its Enhancement (`build.leaderEnhancementId`) have alone that do not reach the attached unit, such
  * as a personal invulnerable save or -1 Damage, and those of its Enhancement's optional abilities
- * the build turns on (`build.leverOverrides`). They apply only to the leader's allocation group.
+ * the build turns on (`build.leverOverrides`). They apply only to the leader's allocation group. Its
+ * printed rules for wargear its out-of-the-box loadout leaves out, such as a storm shield it can
+ * only take as an option, do not apply.
  */
 export function leaderOwnDefences(ds: Dataset, unit: UnitView, leader: UnitView, build: DefenderBuild, context: EngineContext): Buff[] {
   const detachmentId = defenderDetachmentId(ds, unit, build);
@@ -137,12 +142,14 @@ export function leaderOwnDefences(ds: Dataset, unit: UnitView, leader: UnitView,
   const bodyguardOnly = new Set(bodyguardOnlyDefences(ds, unit, unitWide));
   const shared = new Set(unitWide.filter((buff) => !bodyguardOnly.has(buff)).map((buff) => JSON.stringify(buff.contribution)));
   const led = { ...build, attachedUnitIds: [leader.id] };
+  const leaderWargear = baseWargear(ds, leader.raw, 1);
   const levers = leaderEnhancementLevers(ds, unit, led, context).filter(({ lever }) => leverIsOn(lever, build.leverOverrides));
   for (const buff of [...leaderEnhancementBuffs(ds, unit, led, context, "attached"), ...levers.flatMap(({ lever }) => lever.buffs)]) {
     shared.add(JSON.stringify(buff.contribution));
   }
   return [
-    ...ds.defensiveBuffsFor({ unitId: leader.id, factionId: leader.factionId, detachmentId }, context),
+    // The leader's printed wargear rules apply only for the items its out-of-the-box loadout carries.
+    ...equippedBuffs(leader.raw, new Map(Object.entries(leaderWargear)), ds.defensiveBuffsFor({ unitId: leader.id, factionId: leader.factionId, detachmentId }, { ...context, targetWargear: leaderWargear })),
     ...leaderEnhancementBuffs(ds, unit, led, context, "own"),
     ...levers.flatMap(({ own }) => own),
   ].filter((buff) => !shared.has(JSON.stringify(buff.contribution)));
@@ -168,7 +175,7 @@ export type BearerGroup = { wargearId: string; models: number; buffs: Buff[] };
  * None when some model would carry two of the items, which the groups cannot tell apart.
  */
 export function bearerGroups(ds: Dataset, unit: UnitView, build: DefenderBuild, baseContext: EngineContext): BearerGroup[] {
-  const targetWargear = build.wargear ?? defaultTargetWargear(ds, unit);
+  const targetWargear = build.wargear ?? defaultTargetWargear(ds, unit, targetModels(unit, build));
   const counts = new Map(Object.entries(targetWargear));
   const models = targetModels(unit, build);
   const rules = bearerOnlyRules(ds, unit.raw);
@@ -186,7 +193,7 @@ export function bearerGroups(ds: Dataset, unit: UnitView, build: DefenderBuild, 
 }
 
 export function defenderBuffs(ds: Dataset, unit: UnitView, build: DefenderBuild, baseContext: EngineContext): Buff[] {
-  const targetWargear = build.wargear ?? defaultTargetWargear(ds, unit);
+  const targetWargear = build.wargear ?? defaultTargetWargear(ds, unit, targetModels(unit, build));
   const context: EngineContext = { ...baseContext, targetWargear };
   const always = targetEquippedBuffs(ds, unit.raw, new Map(Object.entries(targetWargear)), targetModels(unit, build), buildBuffs(ds, unit, build, context));
   const levers = defenderLevers(ds, unit, build, baseContext);
@@ -207,7 +214,7 @@ export function defenderBuffs(ds: Dataset, unit: UnitView, build: DefenderBuild,
  * is on by default, since opting in already declares its use; every other lever is off.
  */
 export function defenderLevers(ds: Dataset, unit: UnitView, build: DefenderBuild, baseContext: EngineContext): DefenderLevers {
-  const targetWargear = build.wargear ?? defaultTargetWargear(ds, unit);
+  const targetWargear = build.wargear ?? defaultTargetWargear(ds, unit, targetModels(unit, build));
   const context: EngineContext = { ...baseContext, targetWargear };
   const detachmentId = defenderDetachmentId(ds, unit, build);
   const { buffs, groups } = ds.defensiveLeversFor(
@@ -262,7 +269,7 @@ export function leverIsOn(lever: StackableBuff, overrides: DefenderBuild["leverO
  * The build's Enhancement is read the same way, as a target-perspective ability.
  */
 export function defenderNeeds(ds: Dataset, unit: UnitView, build: DefenderBuild, baseContext: EngineContext): AbilityNeed[] {
-  const context: EngineContext = { ...baseContext, targetWargear: build.wargear ?? defaultTargetWargear(ds, unit) };
+  const context: EngineContext = { ...baseContext, targetWargear: build.wargear ?? defaultTargetWargear(ds, unit, targetModels(unit, build)) };
   const detachmentId = defenderDetachmentId(ds, unit, build);
   const needs = ds.defensiveNeedsFor(
     { unitId: unit.id, factionId: unit.factionId, detachmentId, optedInStratagemIds: [...build.stratagemIds], attachedUnitIds: [...(build.attachedUnitIds ?? [])] },

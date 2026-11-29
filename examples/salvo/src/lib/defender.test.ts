@@ -67,11 +67,33 @@ describe("defender build", () => {
   });
 
   it("keeps a leader's personal defences on its own model", () => {
+    // Refuse to Yield gives the Gravis Captain alone -1 Damage.
+    const squad = ds.units.getInFaction("aggressor-squad", "adeptus-astartes")!;
+    const captain = ds.units.getInFaction("captain-in-gravis-armour", "adeptus-astartes")!;
+    expect(leaderOwnDefences(ds, squad, captain, none, context).map((buff) => buff.contribution))
+      .toEqual([{ type: "damage-reduction", value: 1 }]);
+    expect(types(defenderBuffs(ds, squad, { ...none, attachedUnitIds: [captain.id] }, context))).not.toContain("damage-reduction");
+  });
+
+  it("gives a leader only the wargear rules of the items it carries", () => {
+    // A Lieutenant takes a storm shield only as an option; out of the box it has no 4+ invulnerable save.
     const squad = ds.units.getInFaction("intercessor-squad", "adeptus-astartes")!;
     const lieutenant = ds.units.getInFaction("lieutenant", "adeptus-astartes")!;
-    expect(leaderOwnDefences(ds, squad, lieutenant, none, context).map((buff) => buff.contribution))
-      .toEqual([{ type: "invulnerable-save", threshold: 4 }]);
-    expect(types(defenderBuffs(ds, squad, { ...none, attachedUnitIds: [lieutenant.id] }, context))).not.toContain("invulnerable-save");
+    expect(leaderOwnDefences(ds, squad, lieutenant, none, context)).toEqual([]);
+    // A Drukhari Archon carries its shadowfield, so its 4+ invulnerable save stays.
+    const archon = ds.units.getInFaction("archon", "drukhari")!;
+    const court = ds.units.getInFaction("hand-of-the-archon", "drukhari")!;
+    expect(leaderOwnDefences(ds, court, archon, none, context).map((buff) => buff.contribution)).toEqual([{ type: "invulnerable-save", threshold: 4 }]);
+  });
+
+  it("gives every model of a larger target the rules of the wargear they all carry by default", () => {
+    // Every Bullgryn carries a slabshield out of the box, at three models or at six.
+    const bullgryn = ds.units.getInFaction("bullgryn-squad", "astra-militarum")!;
+    for (const modelCount of [3, 6]) {
+      const build = { ...none, modelCount };
+      expect(types(defenderBuffs(ds, bullgryn, build, context))).toContain("wounds-characteristic");
+      expect(bearerGroups(ds, bullgryn, build, context)).toEqual([]);
+    }
   });
 
   it("keeps the Bodyguard's bearer-only wargear rules off its leader", () => {
@@ -256,6 +278,18 @@ describe("an imported target's build", () => {
     const build = rosterDefenderBuild(ds, roster, entry, ds.units.getInFaction("telemon-heavy-dreadnought", "adeptus-custodes")!);
     expect(build.detachmentId).toBe("might-of-the-moritoi");
     expect(build.enhancementId).toBe("augury-uplink-one-per-army-upgrade-might-of-the-moritoi-adeptus-custodes");
+  });
+
+  it("takes the detachment of the leader's Enhancement when the unit has none", () => {
+    const roster = load("custodes-nr-app-reference-entry");
+    const telemon = ds.units.getInFaction("telemon-heavy-dreadnought", "adeptus-custodes")!;
+    const bare = { ...roster.units.find((unit) => unit.ref.id === "telemon-heavy-dreadnought")!, enhancement: null };
+    const leaderEnhancement = "augury-uplink-one-per-army-upgrade-might-of-the-moritoi-adeptus-custodes";
+    // Without the leader's, the unit falls to the list's first detachment.
+    expect(rosterDefenderBuild(ds, roster, bare, telemon).detachmentId).toBe("emissaries-imperatus");
+    const build = rosterDefenderBuild(ds, roster, bare, telemon, leaderEnhancement);
+    expect(build.detachmentId).toBe("might-of-the-moritoi");
+    expect(build.enhancementId).toBeNull();
   });
 
   it("takes the wargear records a unit lists, and its default loadout when it lists none", () => {
