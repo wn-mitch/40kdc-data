@@ -17,6 +17,7 @@
     type StackableBuff,
     type EngineContext,
     type EngineInput,
+    type Unit,
   } from "@alpaca-software/40kdc-data";
   import EmptyState from "./EmptyState.svelte";
   import WeaponCards from "./weapon-cards.svelte";
@@ -207,6 +208,9 @@
   // for Blast and Cleave, which count the whole attached unit.
   const leader = $derived(salvo.targetMode !== "manual" ? leaderTarget(ds, salvo.targetLeaderId, salvo.manualTarget) : null);
   const targetModels = $derived(salvo.manualTarget.modelCount + (leader ? 1 : 0));
+  // An attached unit has every keyword of its models (05.02.01), so a line's rolls, and the loadout
+  // scoring that picks the lines, read the leader's keywords too, as the exact kills do.
+  const lineTarget = $derived<Unit>(leader ? { ...target, keywords: leader.keywords } : target);
   const lineContextOf = (memberId: string): EngineContext => (leader ? { ...contextOf(memberId), targetModelCount: targetModels } : contextOf(memberId));
   // The leader's personal defences (a -1 Damage, an invulnerable save of its own) only its group takes.
   const leaderBuffs = $derived.by<Buff[]>(() => {
@@ -239,7 +243,7 @@
             buffs: wargear[index].buffs,
             context: lineContextOf(memberId),
           })),
-          target: { unit: target, modelCount: salvo.manualTarget.modelCount },
+          target: { unit: lineTarget, modelCount: salvo.manualTarget.modelCount },
           buffs: allBuffs,
           context,
         }),
@@ -277,7 +281,7 @@
         members: memberUnits,
         selection: selection.value,
         carried,
-        target: { unit: target, modelCount: salvo.manualTarget.modelCount },
+        target: { unit: lineTarget, modelCount: salvo.manualTarget.modelCount },
         leader: attachedLeader,
         bearers,
         buffsOf: (memberId) => wargearOf(memberId)?.wargear.buffs ?? buffsOf(memberId),
@@ -326,7 +330,7 @@
           profileIndex: salvo.selectedProfileIndex,
         },
         target: {
-          unit: target,
+          unit: lineTarget,
           profileIndex: 0,
           modelCount: salvo.manualTarget.modelCount,
         },
