@@ -18848,7 +18848,8 @@
         "unsupportedReasons": [],
         "unsupportedScopes": [],
         "needKeys": [],
-        "activatable": []
+        "activatable": [],
+        "applicableWhen": []
       }
     },
     {

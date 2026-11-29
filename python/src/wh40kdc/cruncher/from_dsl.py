@@ -1854,6 +1854,23 @@ def _translate_damage_reduction(
             {"reason": "damage-reduction: missing modifier object", "effectFragment": node}
         )
         return
+    narrowed = _unhonorable_narrowing(modifier)
+    if narrowed:
+        out["unsupported"].append(
+            {
+                "reason": f"damage-reduction: unresolved {narrowed} selector",
+                "effectFragment": node,
+            }
+        )
+        return
+    # A reduction against melee or ranged attacks, or named or keyworded weapons, applies to
+    # those only.
+    gate = combine_optional(
+        combine_optional(
+            _attack_type_applicability(modifier), _weapon_type_applicability(modifier)
+        ),
+        weapon_applicability(modifier),
+    )
     reduction = modifier.get("reduction")
     if (
         isinstance(reduction, (int, float))
@@ -1862,19 +1879,33 @@ def _translate_damage_reduction(
         and reduction > 0
     ):
         out["applied"].append(
-            {"source": source, "contribution": {"type": "damage-reduction", "value": reduction}}
+            with_applicability(
+                {
+                    "source": source,
+                    "contribution": {"type": "damage-reduction", "value": reduction},
+                },
+                gate,
+            )
         )
         return
     if reduction == "to-zero":
         out["applied"].append(
-            {
-                "source": source,
-                "contribution": {"type": "damage-zeroing", **_zeroing_uses(opts.get("usage"))},
-            }
+            with_applicability(
+                {
+                    "source": source,
+                    "contribution": {
+                        "type": "damage-zeroing",
+                        **_zeroing_uses(opts.get("usage")),
+                    },
+                },
+                gate,
+            )
         )
         return
     if reduction == "half":
-        out["applied"].append({"source": source, "contribution": {"type": "damage-halving"}})
+        out["applied"].append(
+            with_applicability({"source": source, "contribution": {"type": "damage-halving"}}, gate)
+        )
         return
     if reduction == "to-one":
         out["unsupported"].append(

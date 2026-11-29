@@ -1607,17 +1607,24 @@ function translateDamageReduction(
     });
     return;
   }
+  const narrowed = unhonorableNarrowing(modifier);
+  if (narrowed) {
+    out.unsupported.push({ reason: `damage-reduction: unresolved ${narrowed} selector`, effectFragment: node });
+    return;
+  }
+  // A reduction against melee or ranged attacks, or named or keyworded weapons, applies to those only.
+  const gate = combineOptional(attackTypeApplicability(modifier), weaponApplicability(modifier));
   const reduction = modifier.reduction;
   if (typeof reduction === "number" && Number.isFinite(reduction) && reduction > 0) {
-    out.applied.push({ source, contribution: { type: "damage-reduction", value: reduction } });
+    out.applied.push(withApplicability({ source, contribution: { type: "damage-reduction", value: reduction } }, gate));
     return;
   }
   if (reduction === "to-zero") {
-    out.applied.push({ source, contribution: { type: "damage-zeroing", ...zeroingUses(opts.usage) } });
+    out.applied.push(withApplicability({ source, contribution: { type: "damage-zeroing", ...zeroingUses(opts.usage) } }, gate));
     return;
   }
   if (reduction === "half") {
-    out.applied.push({ source, contribution: { type: "damage-halving" } });
+    out.applied.push(withApplicability({ source, contribution: { type: "damage-halving" } }, gate));
     return;
   }
   if (reduction === "to-one") {

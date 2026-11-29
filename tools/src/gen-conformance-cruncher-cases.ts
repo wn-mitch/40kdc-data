@@ -701,7 +701,7 @@ export function canonicalScenarioCases() {
 }
 
 /** Pin each applied buff's gate as well: these rows exist to fix how a condition becomes a gate. */
-function withGates<T extends DslInput & { expected: Record<string, unknown> }>(row: T): T {
+export function withGates<T extends DslInput & { expected: Record<string, unknown> }>(row: T): T {
   const result = effectToBuffs(row.effect, row.source, row.context, row.perspective);
   return { ...row, expected: { ...row.expected, applicableWhen: result.applied.map((buff) => buff.applicableWhen ?? null) } };
 }

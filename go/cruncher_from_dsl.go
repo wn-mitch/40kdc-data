@@ -2189,21 +2189,27 @@ func translateDamageReduction(node, source map[string]any, opts dslOpts, out *ef
 		out.unsupported = append(out.unsupported, unsup("damage-reduction: missing modifier object", node))
 		return
 	}
+	if narrowed := unhonorableNarrowing(modifier); narrowed != "" {
+		out.unsupported = append(out.unsupported, unsup("damage-reduction: unresolved "+narrowed+" selector", node))
+		return
+	}
+	// A reduction against melee or ranged attacks, or named or keyworded weapons, applies to those only.
+	gate := combineOptional(attackTypeApplicability(modifier), weaponApplicability(modifier))
 	reduction := modifier["reduction"]
 	if isNumber(reduction) {
 		r, _ := num(reduction)
 		if !math.IsInf(r, 0) && !math.IsNaN(r) && r > 0 {
-			out.applied = append(out.applied, map[string]any{"source": source, "contribution": map[string]any{"type": "damage-reduction", "value": r}})
+			out.applied = append(out.applied, withApplicability(map[string]any{"source": source, "contribution": map[string]any{"type": "damage-reduction", "value": r}}, gate))
 			return
 		}
 	}
 	if reduction == "to-zero" {
 		uses, per := zeroingUses(opts.usage)
-		out.applied = append(out.applied, map[string]any{"source": source, "contribution": map[string]any{"type": "damage-zeroing", "uses": uses, "per": per}})
+		out.applied = append(out.applied, withApplicability(map[string]any{"source": source, "contribution": map[string]any{"type": "damage-zeroing", "uses": uses, "per": per}}, gate))
 		return
 	}
 	if reduction == "half" {
-		out.applied = append(out.applied, map[string]any{"source": source, "contribution": map[string]any{"type": "damage-halving"}})
+		out.applied = append(out.applied, withApplicability(map[string]any{"source": source, "contribution": map[string]any{"type": "damage-halving"}}, gate))
 		return
 	}
 	if reduction == "to-one" {

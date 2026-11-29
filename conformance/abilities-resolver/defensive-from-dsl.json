@@ -2034,7 +2034,10 @@
         "unsupportedReasons": [],
         "unsupportedScopes": [],
         "needKeys": [],
-        "activatable": []
+        "activatable": [],
+        "applicableWhen": [
+          null
+        ]
       }
     },
     {
@@ -2093,7 +2096,8 @@
               }
             ]
           }
-        ]
+        ],
+        "applicableWhen": []
       }
     },
     {
@@ -2150,7 +2154,8 @@
               }
             ]
           }
-        ]
+        ],
+        "applicableWhen": []
       }
     },
     {
@@ -2221,7 +2226,8 @@
               }
             ]
           }
-        ]
+        ],
+        "applicableWhen": []
       }
     },
     {
@@ -2252,7 +2258,10 @@
         "unsupportedReasons": [],
         "unsupportedScopes": [],
         "needKeys": [],
-        "activatable": []
+        "activatable": [],
+        "applicableWhen": [
+          null
+        ]
       }
     },
     {
@@ -2283,7 +2292,126 @@
           "unresolved"
         ],
         "needKeys": [],
-        "activatable": []
+        "activatable": [],
+        "applicableWhen": []
+      }
+    },
+    {
+      "caseId": "canonical/damage-zeroing/half-melee",
+      "abilityId": "fabricated-plating",
+      "source": {
+        "kind": "ability",
+        "abilityId": "fabricated-plating",
+        "abilityKind": "unit"
+      },
+      "effect": {
+        "type": "damage-reduction",
+        "target": "this-unit",
+        "modifier": {
+          "reduction": "half",
+          "weapons": {
+            "type": "melee"
+          }
+        }
+      },
+      "context": {
+        "phase": "shooting"
+      },
+      "perspective": "target",
+      "expected": {
+        "applied": [
+          {
+            "type": "damage-halving"
+          }
+        ],
+        "unsupportedReasons": [],
+        "unsupportedScopes": [],
+        "needKeys": [],
+        "activatable": [],
+        "applicableWhen": [
+          {
+            "phases": [
+              "fight"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "caseId": "canonical/damage-zeroing/minus-one-ranged",
+      "abilityId": "fabricated-plating",
+      "source": {
+        "kind": "ability",
+        "abilityId": "fabricated-plating",
+        "abilityKind": "unit"
+      },
+      "effect": {
+        "type": "damage-reduction",
+        "target": "this-unit",
+        "modifier": {
+          "reduction": 1,
+          "weapons": {
+            "type": "ranged"
+          }
+        }
+      },
+      "context": {
+        "phase": "shooting"
+      },
+      "perspective": "target",
+      "expected": {
+        "applied": [
+          {
+            "type": "damage-reduction",
+            "value": 1
+          }
+        ],
+        "unsupportedReasons": [],
+        "unsupportedScopes": [],
+        "needKeys": [],
+        "activatable": [],
+        "applicableWhen": [
+          {
+            "phases": [
+              "shooting"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "caseId": "canonical/damage-zeroing/unresolved-weapons",
+      "abilityId": "fabricated-plating",
+      "source": {
+        "kind": "ability",
+        "abilityId": "fabricated-plating",
+        "abilityKind": "unit"
+      },
+      "effect": {
+        "type": "damage-reduction",
+        "target": "this-unit",
+        "modifier": {
+          "reduction": 1,
+          "weapons": {
+            "ref": "fabricated-gun"
+          }
+        }
+      },
+      "context": {
+        "phase": "shooting"
+      },
+      "perspective": "target",
+      "expected": {
+        "applied": [],
+        "unsupportedReasons": [
+          "damage-reduction: unresolved weapons.ref selector"
+        ],
+        "unsupportedScopes": [
+          "unresolved"
+        ],
+        "needKeys": [],
+        "activatable": [],
+        "applicableWhen": []
       }
     },
     {
