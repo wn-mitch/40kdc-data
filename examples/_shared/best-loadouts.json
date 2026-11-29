@@ -55,8 +55,8 @@
           "bolt-pistol": 10,
           "boltgun-dominion-squad": 5,
           "close-combat-weapon-dominion-squad": 10,
-          "inferno-pistol": 1,
-          "meltagun-dominion-squad": 4,
+          "ministorum-flamer-dominion-squad": 4,
+          "ministorum-hand-flamer": 1,
           "simulacrum-imperialis": 1
         }
       },
@@ -73,7 +73,7 @@
           "armoured-tracks": 1,
           "heavy-bolter": 1,
           "hunter-killer-missile": 1,
-          "twin-multi-melta": 1
+          "immolation-flamers": 1
         }
       },
       "palatine": {
@@ -85,8 +85,8 @@
       "paragon-warsuits": {
         "3": {
           "bolt-pistol": 3,
-          "multi-melta-paragon-warsuits": 3,
-          "paragon-grenade-launchers": 3,
+          "ministorum-heavy-flamer": 3,
+          "paragon-storm-bolters": 3,
           "paragon-war-blade": 3
         }
       },
@@ -94,8 +94,8 @@
         "5": {
           "bolt-pistol": 5,
           "close-combat-weapon-retributor-squad": 5,
-          "inferno-pistol": 1,
-          "multi-melta": 4
+          "ministorum-hand-flamer": 1,
+          "ministorum-heavy-flamer": 4
         }
       },
       "sanctifiers": {
@@ -230,16 +230,14 @@
           "bolt-pistol-desolation-squad": 5,
           "castellan-launcher-desolation-squad": 5,
           "ceramite-fists": 5,
-          "superkrak-rocket-launcher-desolation-squad": 4,
-          "vengor-launcher-desolation-squad": 1
+          "superkrak-rocket-launcher-desolation-squad": 5
         }
       },
       "eliminator-squad": {
         "3": {
           "bolt-pistol-eliminator-squad": 3,
           "ceramite-fists-eliminator-squad": 3,
-          "instigator-bolt-carbine-eliminator-squad": 1,
-          "las-fusil-eliminator-squad": 2
+          "las-fusil-eliminator-squad": 3
         }
       },
       "eradicator-squad-with-melta-rifles": {
@@ -301,33 +299,17 @@
       "intercessor-squad": {
         "5": {
           "bolt-pistol-intercessor-squad": 5,
-          "bolt-rifle-intercessor-squad": 4,
+          "bolt-rifle-intercessor-squad": 5,
+          "chainsword-intercessor-squad": 1,
           "grenade-launcher": 1,
-          "knives-and-fists": 4,
-          "power-weapon-intercessor-squad": 1,
-          "thunder-hammer-intercessor-squad": 1
+          "knives-and-fists": 4
         },
         "10": {
           "bolt-pistol-intercessor-squad": 10,
-          "bolt-rifle-intercessor-squad": 9,
+          "bolt-rifle-intercessor-squad": 10,
+          "chainsword-intercessor-squad": 1,
           "grenade-launcher": 2,
-          "knives-and-fists": 9,
-          "power-weapon-intercessor-squad": 1,
-          "thunder-hammer-intercessor-squad": 1
-        }
-      },
-      "invader-atvs": {
-        "1": {
-          "armoured-impact-invader-atvs": 1,
-          "bolt-pistol": 1,
-          "multi-melta-invader-atvs": 1,
-          "twin-bolt-rifle-invader-atvs": 1
-        },
-        "2": {
-          "armoured-impact-invader-atvs": 2,
-          "bolt-pistol": 2,
-          "multi-melta-invader-atvs": 2,
-          "twin-bolt-rifle-invader-atvs": 2
+          "knives-and-fists": 9
         }
       },
       "invictor-tactical-warsuit": {
@@ -400,11 +382,20 @@
       },
       "redemptor-dreadnought": {
         "1": {
+          "heavy-onslaught-gatling-cannon": 1,
           "icarus-rocket-pod": 1,
-          "macro-plasma-incinerator": 1,
           "onslaught-gatling-cannon": 1,
           "redemptor-fist": 1,
           "storm-bolter-redemptor-dreadnought": 1
+        }
+      },
+      "repulsor": {
+        "1": {
+          "armoured-hull-repulsor": 1,
+          "defensive-array": 1,
+          "heavy-onslaught-gatling-cannon-repulsor": 1,
+          "hunter-slayer-missile": 1,
+          "twin-lascannon-repulsor": 1
         }
       },
       "rhino": {
@@ -438,33 +429,24 @@
           "power-fist-sternguard-veteran-squad": 1
         },
         "10": {
-          "artificer-firearm-sternguard-veteran-squad": 8,
+          "artificer-firearm-sternguard-veteran-squad": 10,
           "bolt-pistol": 10,
           "ceramite-fists-sternguard-veteran-squad": 9,
-          "chainsword-sternguard-veteran-squad": 1,
-          "heavy-bolter-sternguard-veteran-squad": 2
-        }
-      },
-      "terminator-assault-squad": {
-        "5": {
-          "storm-shield": 5,
-          "thunder-hammer-terminator-assault-squad": 5
-        },
-        "10": {
-          "storm-shield": 10,
-          "thunder-hammer-terminator-assault-squad": 10
+          "power-fist-sternguard-veteran-squad": 1
         }
       },
       "terminator-squad": {
         "5": {
-          "chainfist-terminator-squad": 5,
-          "cyclone-missile-launcher-terminator-squad": 1,
-          "storm-bolter-terminator-squad": 5
+          "assault-cannon-terminator-squad": 1,
+          "power-fist-terminator-squad": 4,
+          "power-weapon-terminator-squad": 1,
+          "storm-bolter-terminator-squad": 4
         },
         "10": {
-          "chainfist-terminator-squad": 10,
-          "cyclone-missile-launcher-terminator-squad": 2,
-          "storm-bolter-terminator-squad": 10
+          "assault-cannon-terminator-squad": 2,
+          "power-fist-terminator-squad": 9,
+          "power-weapon-terminator-squad": 1,
+          "storm-bolter-terminator-squad": 8
         }
       },
       "thunderhawk-gunship": {
@@ -528,20 +510,6 @@
       }
     },
     "adeptus-mechanicus": {
-      "ironstrider-ballistarii": {
-        "1": {
-          "ironstrider-feet": 1,
-          "twin-cognis-lascannon-ironstrider-ballistarii": 1
-        },
-        "2": {
-          "ironstrider-feet": 2,
-          "twin-cognis-lascannon-ironstrider-ballistarii": 2
-        },
-        "3": {
-          "ironstrider-feet": 3,
-          "twin-cognis-lascannon-ironstrider-ballistarii": 3
-        }
-      },
       "kataphron-breachers": {
         "3": {
           "heavy-arc-rifle-kataphron-breachers": 3,
@@ -623,14 +591,6 @@
           "plasma-caliver": 1,
           "radium-carbine": 6,
           "transuranic-arquebus": 1
-        }
-      },
-      "skorpius-disintegrator": {
-        "1": {
-          "armoured-hull": 1,
-          "cognis-heavy-stubber": 3,
-          "disruptor-missile-launcher": 1,
-          "ferrumite-cannon": 1
         }
       },
       "sydonian-skatros": {
@@ -1060,8 +1020,8 @@
       "grey-knights-terminator-squad": {
         "5": {
           "ancients-banner": 1,
+          "incinerator": 1,
           "nemesis-force-weapon": 5,
-          "psycannon": 1,
           "storm-bolter-grey-knights-terminator-squad": 4
         }
       },
@@ -1137,7 +1097,7 @@
           "armoured-tracks": 1,
           "heavy-bolter-sisters-of-battle-immolator": 1,
           "hunter-killer-missile-sisters-of-battle-immolator": 1,
-          "twin-multi-melta": 1
+          "immolation-flamers": 1
         }
       },
       "sisters-of-battle-squad": {
@@ -1473,83 +1433,66 @@
           "twin-krieg-heavy-stubber": 3
         }
       },
-      "leman-russ-battle-tank": {
-        "1": {
-          "armoured-tracks": 1,
-          "heavy-stubber": 1,
-          "hunter-killer-missile": 1,
-          "lascannon": 1,
-          "leman-russ-battle-cannon": 1,
-          "multi-melta": 2
-        }
-      },
       "leman-russ-commander": {
         "1": {
           "armoured-tracks": 1,
-          "demolisher-battle-cannon": 1,
+          "heavy-flamer": 3,
           "heavy-stubber": 1,
           "hunter-killer-missile": 1,
-          "lascannon": 1,
-          "multi-melta": 2
+          "punisher-gatling-cannon": 1
         }
       },
       "leman-russ-demolisher": {
         "1": {
           "armoured-tracks": 1,
           "demolisher-battle-cannon": 1,
+          "heavy-flamer": 3,
           "heavy-stubber": 1,
-          "hunter-killer-missile": 1,
-          "lascannon": 1,
-          "multi-melta": 2
+          "hunter-killer-missile": 1
         }
       },
       "leman-russ-eradicator": {
         "1": {
           "armoured-tracks": 1,
           "eradicator-nova-cannon": 1,
+          "heavy-flamer": 3,
           "heavy-stubber": 1,
-          "hunter-killer-missile": 1,
-          "lascannon": 1,
-          "multi-melta": 2
+          "hunter-killer-missile": 1
         }
       },
       "leman-russ-executioner": {
         "1": {
           "armoured-tracks": 1,
           "executioner-plasma-cannon": 1,
+          "heavy-flamer": 3,
           "heavy-stubber": 1,
-          "hunter-killer-missile": 1,
-          "lascannon": 1,
-          "multi-melta": 2
+          "hunter-killer-missile": 1
         }
       },
       "leman-russ-exterminator": {
         "1": {
           "armoured-tracks": 1,
           "exterminator-autocannon": 1,
+          "heavy-flamer": 3,
           "heavy-stubber": 1,
-          "hunter-killer-missile": 1,
-          "lascannon": 1,
-          "multi-melta": 2
+          "hunter-killer-missile": 1
         }
       },
       "leman-russ-punisher": {
         "1": {
           "armoured-tracks": 1,
+          "heavy-flamer": 3,
           "heavy-stubber": 1,
           "hunter-killer-missile": 1,
-          "lascannon": 1,
-          "multi-melta": 2,
           "punisher-gatling-cannon": 1
         }
       },
       "leman-russ-vanquisher": {
         "1": {
           "armoured-tracks": 1,
+          "heavy-flamer": 3,
           "heavy-stubber": 1,
           "hunter-killer-missile": 1,
-          "lascannon": 1,
-          "multi-melta": 2,
           "vanquisher-battle-cannon": 1
         }
       },
@@ -1908,15 +1851,6 @@
           "power-fist-chosen": 1
         }
       },
-      "defiler": {
-        "1": {
-          "defiler-claws": 1,
-          "ectoplasma-destructor": 1,
-          "excruciator-cannon": 2,
-          "heavy-baleflamer": 1,
-          "heavy-reaper-autocannon": 1
-        }
-      },
       "fellgor-beastmen": {
         "10": {
           "autopistol": 9,
@@ -1924,13 +1858,6 @@
           "close-combat-weapon-fellgor-beastmen": 8,
           "corrupted-stave": 1,
           "plasma-pistol-fellgor-beastmen": 1
-        }
-      },
-      "forgefiend": {
-        "1": {
-          "armoured-limbs": 1,
-          "ectoplasma-cannon": 1,
-          "hades-autocannon": 2
         }
       },
       "havocs": {
@@ -2119,14 +2046,6 @@
         "4": {
           "manreaper-deathshroud-terminators": 4,
           "plaguespurt-gauntlet": 5
-        }
-      },
-      "defiler": {
-        "1": {
-          "hades-battle-cannon": 1,
-          "heavy-reaper-autocannon": 2,
-          "magma-cutters": 2,
-          "shearing-claws": 1
         }
       },
       "helbrute": {
@@ -2360,14 +2279,6 @@
           "power-fist": 3
         }
       },
-      "defiler": {
-        "1": {
-          "ectoplasma-destructor": 1,
-          "heavy-reaper-autocannon": 2,
-          "magma-cutters-defiler": 2,
-          "shearing-claws": 1
-        }
-      },
       "heldrake": {
         "1": {
           "baleflamer": 1,
@@ -2538,26 +2449,26 @@
       "brotherhood-terminator-squad": {
         "4": {
           "ancients-banner": 1,
+          "incinerator": 1,
           "nemesis-force-weapon-brotherhood-terminator-squad": 4,
-          "psycannon-brotherhood-terminator-squad": 1,
           "storm-bolter-brotherhood-terminator-squad": 3
         },
         "5": {
           "ancients-banner": 1,
+          "incinerator": 2,
           "nemesis-force-weapon-brotherhood-terminator-squad": 5,
-          "psycannon-brotherhood-terminator-squad": 2,
           "storm-bolter-brotherhood-terminator-squad": 3
         },
         "6": {
           "ancients-banner": 1,
+          "incinerator": 2,
           "nemesis-force-weapon-brotherhood-terminator-squad": 6,
-          "psycannon-brotherhood-terminator-squad": 2,
           "storm-bolter-brotherhood-terminator-squad": 4
         },
         "9": {
           "ancients-banner": 1,
+          "incinerator": 2,
           "nemesis-force-weapon-brotherhood-terminator-squad": 9,
-          "psycannon-brotherhood-terminator-squad": 2,
           "storm-bolter-brotherhood-terminator-squad": 7
         }
       },
@@ -2571,8 +2482,8 @@
         "1": {
           "dreadfists": 1,
           "fragstorm-grenade-launcher": 1,
-          "heavy-psycannon": 1,
-          "sublimator": 1
+          "gatling-psilencer": 1,
+          "heavy-incinerator": 1
         }
       },
       "land-raider": {
@@ -2608,33 +2519,33 @@
       "nemesis-dreadknight": {
         "1": {
           "dreadfists": 1,
-          "heavy-incinerator": 1,
-          "heavy-psycannon": 1
+          "gatling-psilencer": 1,
+          "heavy-incinerator": 1
         }
       },
       "paladin-squad": {
         "4": {
           "ancients-banner": 1,
+          "incinerator": 1,
           "nemesis-force-weapon-paladin-squad": 4,
-          "psycannon": 1,
           "storm-bolter-paladin-squad": 3
         },
         "5": {
           "ancients-banner": 1,
+          "incinerator": 3,
           "nemesis-force-weapon-paladin-squad": 5,
-          "psycannon": 3,
           "storm-bolter-paladin-squad": 2
         },
         "6": {
           "ancients-banner": 1,
+          "incinerator": 3,
           "nemesis-force-weapon-paladin-squad": 6,
-          "psycannon": 3,
           "storm-bolter-paladin-squad": 3
         },
         "9": {
           "ancients-banner": 1,
+          "incinerator": 3,
           "nemesis-force-weapon-paladin-squad": 9,
-          "psycannon": 3,
           "storm-bolter-paladin-squad": 6
         }
       },
@@ -2659,15 +2570,6 @@
           "icarus-stormcannon": 1,
           "twin-assault-cannon": 1,
           "typhoon-missile-launcher": 1
-        }
-      },
-      "stormraven-gunship": {
-        "1": {
-          "armoured-hull": 1,
-          "hurricane-bolter": 2,
-          "stormstrike-missile-launcher": 2,
-          "twin-heavy-plasma-cannon": 1,
-          "twin-multi-melta": 1
         }
       },
       "stormtalon-gunship": {
@@ -3072,8 +2974,8 @@
         "1": {
           "big-shoota": 4,
           "crushin-bulk-gunwagon": 1,
-          "lobba": 1,
-          "zzap-gun": 1
+          "killkannon": 1,
+          "lobba": 1
         }
       },
       "kommandos": {
@@ -3103,22 +3005,16 @@
       },
       "nobz": {
         "5": {
-          "big-choppa-nobz": 1,
           "big-skorcha-nobz": 1,
-          "kombi-rokkit-nobz": 1,
-          "kustom-big-shoota": 1,
-          "kustom-choppa-nobz": 2,
-          "kustom-krumpa": 2,
-          "paired-krumpas": 1
+          "kombi-rokkit-nobz": 4,
+          "kustom-choppa-nobz": 1,
+          "kustom-krumpa": 4
         },
         "6": {
-          "big-choppa-nobz": 1,
           "big-skorcha-nobz": 1,
-          "kombi-rokkit-nobz": 2,
-          "kustom-big-shoota": 1,
-          "kustom-choppa-nobz": 2,
-          "kustom-krumpa": 3,
-          "paired-krumpas": 1
+          "kombi-rokkit-nobz": 5,
+          "kustom-choppa-nobz": 1,
+          "kustom-krumpa": 5
         }
       },
       "stormboyz": {
@@ -3224,20 +3120,6 @@
           "gun-drone": 2
         }
       },
-      "crisis-fireknife-battlesuits": {
-        "3": {
-          "battlesuit-fists": 3,
-          "gun-drone": 3,
-          "missile-pod": 6
-        }
-      },
-      "crisis-starscythe-battlesuits": {
-        "3": {
-          "battlesuit-fists": 3,
-          "gun-drone": 3,
-          "tau-flamer": 6
-        }
-      },
       "devilfish": {
         "1": {
           "accelerator-burst-cannon": 1,
@@ -3292,9 +3174,9 @@
         "10": {
           "close-combat-weapon-pathfinder-team": 10,
           "gun-drone": 2,
-          "ion-rifle": 3,
           "pulse-carbine": 7,
           "pulse-pistol": 10,
+          "rail-rifle": 3,
           "semi-automatic-grenade-launcher": 1
         }
       },
@@ -3316,14 +3198,6 @@
           "piranha-fusion-blaster": 3,
           "seeker-missile": 6,
           "twin-pulse-carbine": 6
-        }
-      },
-      "riptide-battlesuit": {
-        "1": {
-          "ion-accelerator": 1,
-          "missile-drone": 2,
-          "riptide-fists": 1,
-          "twin-fusion-blaster": 1
         }
       },
       "sky-ray-gunship": {
@@ -3412,22 +3286,6 @@
           "demolisher-cannon": 1,
           "havoc-launcher": 1,
           "inferno-combi-bolter": 1
-        }
-      },
-      "defiler": {
-        "1": {
-          "ectoplasma-destructor": 1,
-          "excruciator-cannon": 2,
-          "heavy-baleflamer": 1,
-          "heavy-reaper-autocannon": 1,
-          "shearing-claws": 1
-        }
-      },
-      "forgefiend": {
-        "1": {
-          "ectoplasma-cannon": 1,
-          "forgefiend-claws": 1,
-          "hades-autocannon": 2
         }
       },
       "helbrute": {
@@ -3599,13 +3457,6 @@
           "venom-cannon": 1
         }
       },
-      "tyrannofex": {
-        "1": {
-          "powerful-limbs-tyrannofex": 1,
-          "rupture-cannon": 1,
-          "stinger-salvoes": 1
-        }
-      },
       "tyrant-guard": {
         "3": {
           "crushing-claws-and-rending-claws": 3
@@ -3669,21 +3520,6 @@
           "combi-bolter": 5,
           "paired-accursed-weapons": 1,
           "power-fist": 3
-        }
-      },
-      "defiler": {
-        "1": {
-          "ectoplasma-destructor": 1,
-          "heavy-reaper-autocannon": 2,
-          "magma-cutters": 2,
-          "shearing-claws": 1
-        }
-      },
-      "forgefiend": {
-        "1": {
-          "ectoplasma-cannon": 1,
-          "forgefiend-claws": 1,
-          "hades-autocannon": 2
         }
       },
       "helbrute": {
