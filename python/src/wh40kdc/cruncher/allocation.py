@@ -11,16 +11,21 @@ Wounds mortal wounds come last and damage at most one model each, the rest
 being lost.
 
 The state is (models alive, wounds left on the damaged model, zeroing uses
-left). Event counts come from the exact joint distribution of normal damage
+left on it, and for a per-model defence the other models that still have every
+use). Event counts come from the exact joint distribution of normal damage
 events, mortal-wound events and ability mortal wounds per attack, so Sustained
 Hits, Lethal Hits, Devastating Wounds and mortal wounds on a roll keep their
 correlation within an attack.
 
 A damage-zeroing defence changes an unsaved attack's Damage to 0 before it is
-rolled. Every normal damage event has the same Damage distribution, so the
-defender spends a use on the first event it can: for this activation no later
-choice does better. Mortal-wound events are not attacks with a Damage
-characteristic and are never zeroed.
+rolled. Every zeroable event has the same Damage distribution, so the defender
+spends a use on the first event it can: for this activation no later choice
+does better. With a per-model defence, an attack that reaches an undamaged
+model whose uses are spent goes to an untouched model instead, which spends its
+own. Critical wounds with a Damage of their own make spending first no longer
+optimal, so zeroing beside them is refused. Mortal-wound events are not attacks
+with a Damage characteristic and are never zeroed, and land on the current
+model.
 
 Python mirror of ``tools/src/cruncher/allocation.ts``. Accumulation order
 mirrors the TS loops so the float results match.
@@ -363,13 +368,30 @@ def _allocate_from(
     models = _integral(model["modelCount"], "target models")
     wounds = _integral(model["wounds"], "target Wounds")
     uses = int(zeroing["uses"]) + 1
+    # A per-model defence also counts the models other than the current one with every use left.
+    per_model = zeroing["per"] == "model" and zeroing["uses"] > 0
+    fresh_states = models if per_model else 1
+    slots = uses * fresh_states
     if models == 0 or wounds == 0:
-        return [1.0], 0, 1, uses
-    per_model = zeroing["per"] == "model"
+        return [1.0], 0, 1, slots
+    critical_wound = model.get("criticalWound")
+    if (
+        zeroing["uses"] > 0
+        and critical_wound is not None
+        and not model["devastating"]
+        and not _same_damage(critical_wound["damage"], model["damage"])
+    ):
+        raise ValueError(
+            "allocate: damage zeroing beside critical wounds of their own Damage is not modelled"
+        )
     cells = models * wounds
-    dead = cells * uses
+    dead = cells * slots
 
-    # Alive state (m, w, u) is ((m - 1) * wounds + (w - 1)) * uses + u; `dead` absorbs.
+    # Alive state (m, w, u, f) is (((m - 1) * wounds + (w - 1)) * uses + u) * fresh_states + f;
+    # `dead` absorbs.
+    def at(alive: int, left: int, unused: int, fresh: int) -> int:
+        return (((alive - 1) * wounds + (left - 1)) * uses + unused) * fresh_states + fresh
+
     def step(state: list[float], removed: list[float], zeroable: bool) -> list[float]:
         out = [0.0] * (dead + 1)
         out[dead] = state[dead]
@@ -377,25 +399,33 @@ def _allocate_from(
             p = state[id_]
             if p == 0:
                 continue
-            cell = id_ // uses
+            fresh = id_ % fresh_states
+            unused = (id_ // fresh_states) % uses
+            cell = id_ // slots
             left = cell % wounds + 1
-            unused = id_ % uses
-            if zeroable and unused > 0:
-                out[id_ - 1] += p
-                continue
             alive = cell // wounds + 1
-            refilled = uses - 1 if per_model else unused
+            if zeroable and unused > 0:
+                out[at(alive, left, unused - 1, fresh)] += p
+                continue
+            # An undamaged model with no use left: the attack goes to an untouched model, which
+            # spends one.
+            if zeroable and per_model and left == wounds and fresh > 0:
+                out[at(alive, left, uses - 2, fresh - 1)] += p
+                continue
+            # The next model to take attacks: an untouched one while any is left.
+            next_unused = (uses - 1 if fresh > 0 else 0) if per_model else unused
+            next_fresh = fresh - 1 if per_model and fresh > 0 else 0
             for amount, q in enumerate(removed):
                 if q == 0:
                     continue
                 if amount == 0:
                     nxt = id_
                 elif amount < left:
-                    nxt = id_ - amount * uses
+                    nxt = at(alive, left - amount, unused, fresh)
                 elif alive == 1:
                     nxt = dead
                 else:
-                    nxt = ((alive - 2) * wounds + (wounds - 1)) * uses + refilled
+                    nxt = at(alive - 1, wounds, next_unused, next_fresh)
                 out[nxt] += p * q
         return out
 
@@ -410,7 +440,7 @@ def _allocate_from(
 
     state: Layers = [list(start) if start is not None else zeros()]
     if start is None:
-        state[0][dead - 1] = 1.0
+        state[0][at(models, wounds, uses - 1, models - 1 if per_model else 0)] = 1.0
     pending: Layers = []
 
     def gather(into: Layers, layers: Layers, weight: float) -> None:
@@ -540,22 +570,33 @@ def _allocate_from(
         final = step(final, one, False)
         for id_, q in enumerate(layer):
             final[id_] += q
-    return final, models, wounds, uses
+    return final, models, wounds, slots
+
+
+def _same_damage(left: list[Any], right: list[Any]) -> bool:
+    """Whether two Damage distributions are the same."""
+
+    def key(damage: list[Any]) -> list[tuple[Any, Any]]:
+        ordered = sorted(damage, key=lambda d: float(d["value"]))
+        return [(d["value"], d["probability"]) for d in ordered]
+
+    return key(left) == key(right)
 
 
 def _summarise(
-    final: list[float], models: int, wounds: int, uses: int
+    final: list[float], models: int, wounds: int, slots: int
 ) -> tuple[AllocationOutput, list[float]]:
     """Expected wounds removed, expected models destroyed and their
     distribution, plus the distribution of wounds removed. States are by
-    (models alive, wounds left, zeroing uses left); see :func:`_allocate_from`."""
+    (models alive, wounds left, zeroing state), ``slots`` states for each
+    (models alive, wounds left) cell; see :func:`_allocate_from`."""
     cells = models * wounds
-    dead = cells * uses
+    dead = cells * slots
     destroyed = [0.0] * (models + 1)
     dealt = [0.0] * (cells + 1)
     damage_dealt = 0.0
     for id_, p in enumerate(final):
-        cell = id_ // uses
+        cell = id_ // slots
         alive = 0 if id_ == dead else cell // wounds + 1
         remaining = 0 if id_ == dead else (alive - 1) * wounds + cell % wounds + 1
         destroyed[models - alive] += p
@@ -733,6 +774,22 @@ def allocate_attached(
                     "allocate_attached: the groups disagree on the attack's Hit or Wound rolls; "
                     "give each group the attached unit's keywords, Toughness and model count"
                 )
+            if resolved["uses"] > 0:
+                # Spending a use on the first zeroable event is optimal only while every one
+                # deals the same Damage.
+                critical = model.get("criticalWound")
+                damages = [model["damage"]]
+                if critical is not None and not model["devastating"]:
+                    damages.append(critical["damage"])
+                if any(not _same_damage(damage, models[0]["damage"]) for damage in damages):
+                    raise ValueError(
+                        "allocate: damage zeroing beside wounds of different Damage is not modelled"
+                    )
+                if resolved["per"] == "model" and geometry[g][0] > 1:
+                    raise ValueError(
+                        "allocate_attached: per-model damage zeroing in a group of several "
+                        "models is not modelled"
+                    )
         state = _allocate_groups_from(models, groups, geometry, resolved, state)
     assert state is not None
     return _summarise_groups(state, geometry, int(resolved["uses"]) + 1)

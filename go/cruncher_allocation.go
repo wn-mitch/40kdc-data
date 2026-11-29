@@ -21,16 +21,21 @@ import (
 // being lost.
 //
 // The state is (models alive, wounds left on the damaged model, zeroing uses
-// left). Event counts come from the exact joint distribution of normal damage
-// events, mortal-wound events and ability mortal wounds per attack, so
+// left on it, and for a per-model defence the other models that still have
+// every use). Event counts come from the exact joint distribution of normal
+// damage events, mortal-wound events and ability mortal wounds per attack, so
 // Sustained Hits, Lethal Hits, Devastating Wounds and mortal wounds on a roll
 // keep their correlation within an attack.
 //
 // A damage-zeroing defence changes an unsaved attack's Damage to 0 before it is
-// rolled. Every normal damage event has the same Damage distribution, so the
+// rolled. Every zeroable event has the same Damage distribution, so the
 // defender spends a use on the first event it can: for this activation no later
-// choice does better. Mortal-wound events are not attacks with a Damage
-// characteristic and are never zeroed.
+// choice does better. With a per-model defence, an attack that reaches an
+// undamaged model whose uses are spent goes to an untouched model instead,
+// which spends its own. Critical wounds with a Damage of their own make
+// spending first no longer optimal, so zeroing beside them is refused.
+// Mortal-wound events are not attacks with a Damage characteristic and are
+// never zeroed, and land on the current model.
 
 // AttackModel is the per-roll parameters behind one crunch, for the discrete
 // allocation stage: every probability is the one the
@@ -297,11 +302,11 @@ func zeroingOf(defences AllocationDefences) (DamageZeroing, error) {
 }
 
 // allocated is the target's state distribution after an allocation, with the
-// geometry to read it: states by (models alive, wounds left, zeroing uses
-// left), see allocateFrom.
+// geometry to read it: slots is the number of states for each (models alive,
+// wounds left) cell, see allocateFrom.
 type allocated struct {
-	final                []float64
-	models, wounds, uses int
+	final                 []float64
+	models, wounds, slots int
 }
 
 // allocateFrom is one line's attacks allocated into the target, starting from
@@ -320,12 +325,26 @@ func allocateFrom(model *AttackModel, zeroing DamageZeroing, start []float64) (a
 		return allocated{}, err
 	}
 	uses := zeroing.Uses + 1
+	// A per-model defence also counts the models other than the current one with every use left.
+	perModel := zeroing.Per == "model" && zeroing.Uses > 0
+	freshStates := 1
+	if perModel {
+		freshStates = models
+	}
+	slots := uses * freshStates
 	if models == 0 || wounds == 0 {
-		return allocated{[]float64{1}, 0, 1, uses}, nil
+		return allocated{[]float64{1}, 0, 1, slots}, nil
+	}
+	if zeroing.Uses > 0 && model.CriticalWound != nil && !model.Devastating && !sameDamage(model.CriticalWound.Damage, model.Damage) {
+		return allocated{}, &crunchError{"allocate: damage zeroing beside critical wounds of their own Damage is not modelled"}
 	}
 	cells := models * wounds
-	dead := cells * uses
-	// Alive state (m, w, u) is ((m - 1) * wounds + (w - 1)) * uses + u; `dead` absorbs.
+	dead := cells * slots
+	// Alive state (m, w, u, f) is (((m - 1) * wounds + (w - 1)) * uses + u) * freshStates + f;
+	// `dead` absorbs.
+	at := func(alive, left, unused, fresh int) int {
+		return (((alive-1)*wounds+(left-1))*uses+unused)*freshStates + fresh
+	}
 	step := func(state, removed []float64, zeroable bool) []float64 {
 		out := make([]float64, dead+1)
 		out[dead] = state[dead]
@@ -334,17 +353,27 @@ func allocateFrom(model *AttackModel, zeroing DamageZeroing, start []float64) (a
 			if p == 0 {
 				continue
 			}
-			cell := id / uses
+			fresh := id % freshStates
+			unused := id / freshStates % uses
+			cell := id / slots
 			left := cell%wounds + 1
-			unused := id % uses
+			alive := cell/wounds + 1
 			if zeroable && unused > 0 {
-				out[id-1] += p
+				out[at(alive, left, unused-1, fresh)] += p
 				continue
 			}
-			alive := cell/wounds + 1
-			refilled := unused
-			if zeroing.Per == "model" {
-				refilled = uses - 1
+			// An undamaged model with no use left: the attack goes to an untouched model, which spends one.
+			if zeroable && perModel && left == wounds && fresh > 0 {
+				out[at(alive, left, uses-2, fresh-1)] += p
+				continue
+			}
+			// The next model to take attacks: an untouched one while any is left.
+			nextUnused, nextFresh := unused, 0
+			if perModel {
+				nextUnused = 0
+				if fresh > 0 {
+					nextUnused, nextFresh = uses-1, fresh-1
+				}
 			}
 			for amount, q := range removed {
 				if q == 0 {
@@ -354,11 +383,11 @@ func allocateFrom(model *AttackModel, zeroing DamageZeroing, start []float64) (a
 				switch {
 				case amount == 0:
 				case amount < left:
-					next = id - amount*uses
+					next = at(alive, left-amount, unused, fresh)
 				case alive == 1:
 					next = dead
 				default:
-					next = ((alive-2)*wounds+(wounds-1))*uses + refilled
+					next = at(alive-1, wounds, nextUnused, nextFresh)
 				}
 				out[next] += p * q
 			}
@@ -400,7 +429,11 @@ func allocateFrom(model *AttackModel, zeroing DamageZeroing, start []float64) (a
 	if start != nil {
 		copy(state[0], start)
 	} else {
-		state[0][dead-1] = 1
+		initialFresh := 0
+		if perModel {
+			initialFresh = models - 1
+		}
+		state[0][at(models, wounds, uses-1, initialFresh)] = 1
 	}
 	var pending layers
 	if model.CriticalWound != nil && !model.Devastating {
@@ -587,7 +620,26 @@ func allocateFrom(model *AttackModel, zeroing DamageZeroing, start []float64) (a
 			final[id] += q
 		}
 	}
-	return allocated{final, models, wounds, uses}, nil
+	return allocated{final, models, wounds, slots}, nil
+}
+
+// sameDamage is whether two Damage distributions are the same, compared sorted by value.
+func sameDamage(left, right []DamageOutcome) bool {
+	sorted := func(damage []DamageOutcome) []DamageOutcome {
+		out := append([]DamageOutcome(nil), damage...)
+		sort.SliceStable(out, func(i, j int) bool { return out[i].Value < out[j].Value })
+		return out
+	}
+	a, b := sorted(left), sorted(right)
+	if len(a) != len(b) {
+		return false
+	}
+	for i := range a {
+		if a[i] != b[i] {
+			return false
+		}
+	}
+	return true
 }
 
 // layers holds allocation states by how many ability mortal wounds they still
@@ -613,16 +665,16 @@ func gatherLayers(into, from layers, weight float64, dead int) layers {
 // summariseAllocation is the expected wounds removed, the expected models
 // destroyed and their distribution, and the distribution of wounds removed.
 func summariseAllocation(result allocated) (AllocationOutput, []float64) {
-	final, models, wounds, uses := result.final, result.models, result.wounds, result.uses
+	final, models, wounds, slots := result.final, result.models, result.wounds, result.slots
 	cells := models * wounds
-	dead := cells * uses
+	dead := cells * slots
 	destroyed := make([]float64, models+1)
 	dealt := make([]float64, cells+1)
 	damageDealt := 0.0
 	for id, p := range final {
 		alive, remaining := 0, 0
 		if id != dead {
-			cell := id / uses
+			cell := id / slots
 			alive = cell/wounds + 1
 			remaining = (alive-1)*wounds + cell%wounds + 1
 		}

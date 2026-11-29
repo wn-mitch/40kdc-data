@@ -356,6 +356,16 @@ func TestAllocateRefillsAPerModelDefenceButNeverZeroesMortalWounds(t *testing.T)
 	}
 }
 
+// Three D1 attacks into two 2-wound models with a use each: the defender zeroes the first on one
+// model and puts the second, while no model has lost a wound, on the other, which zeroes it too.
+func TestAllocateMovesASpentPerModelDefencesAttacksToAnUntouchedModel(t *testing.T) {
+	attack := allocModel(func(m *AttackModel) {
+		m.AttacksStat, m.Damage, m.Wounds, m.ModelCount = 3.0, []DamageOutcome{{1, 1}}, 2, 2
+	})
+	sameDistribution(t, "per model", mustAllocateWith(t, attack, 1, "model").ModelsDestroyedDistribution, []float64{1, 0, 0})
+	sameDistribution(t, "per unit", mustAllocateWith(t, attack, 1, "unit").ModelsDestroyedDistribution, []float64{0, 1, 0})
+}
+
 func TestAllocateRejectsMalformedZeroingAndTablesPastTheBound(t *testing.T) {
 	if _, err := ParseDamageZeroing(map[string]any{"uses": 1.5, "per": "unit"}); err == nil {
 		t.Error("fractional uses accepted")

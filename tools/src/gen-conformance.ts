@@ -1272,12 +1272,14 @@ const ALLOCATION_CASE_FILES = [
 
 /**
  * Allocation cases with a damage-zeroing defence: a single big model spending a unit-wide use,
- * multi-wound models each with their own use, and Devastating Wounds whose mortal wounds the
- * defence never zeroes.
+ * multi-wound models each with their own use (a spent undamaged model passing the next attack to
+ * one that can still zero it), and Devastating Wounds whose mortal wounds the defence never zeroes.
  */
 const ALLOCATION_ZEROING_CASES: Array<{ cruncher_case: string; label: string; zeroing?: DamageZeroing; buffs?: Buff[] }> = [
   { cruncher_case: "04-multi-melta-half-range-stationary-vs-knight.json", label: "1 use per unit", zeroing: { uses: 1, per: "unit" } },
   { cruncher_case: "15-wailing-doom-ranged-vs-intercessor.json", label: "1 use per model", zeroing: { uses: 1, per: "model" } },
+  // D1 into 2-wound models: once a model zeroes an attack, the next goes to a model that still can.
+  { cruncher_case: "01-bolter-vs-intercessor.json", label: "1 use per model", zeroing: { uses: 1, per: "model" } },
   { cruncher_case: "16-wailing-doom-sweep-melee-vs-intercessor.json", label: "2 uses per unit", zeroing: { uses: 2, per: "unit" } },
   { cruncher_case: "10-fnp-vs-mortal-devastating-lascannon-vs-cultists.json", label: "2 uses per unit", zeroing: { uses: 2, per: "unit" } },
   // The defence comes from the defender's buffs, uses from two sources adding up.

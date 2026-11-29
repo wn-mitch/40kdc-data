@@ -115,6 +115,17 @@ def test_zeroes_the_first_attacks_a_unit_wide_defence_can_take() -> None:
     assert allocate_model(attack, {"zeroing": {"uses": 3, "per": "unit"}})["damageDealt"] == 0
 
 
+def test_moves_a_spent_per_model_defences_attacks_to_an_untouched_model() -> None:
+    # Three D1 attacks into two 2-wound models with a use each: the defender zeroes the first on
+    # one model and puts the second, while no model has lost a wound, on the other, which zeroes
+    # it too.
+    d1 = _model(attacksStat=3, damage=[{"value": 1, "probability": 1}], wounds=2, modelCount=2)
+    per_model = allocate_model(d1, {"zeroing": {"uses": 1, "per": "model"}})
+    assert per_model["modelsDestroyedDistribution"] == [1, 0, 0]
+    per_unit = allocate_model(d1, {"zeroing": {"uses": 1, "per": "unit"}})
+    assert per_unit["modelsDestroyedDistribution"] == [0, 1, 0]
+
+
 def test_refills_a_per_model_defence_but_never_zeroes_mortal_wounds() -> None:
     attack = _model(attacksStat=3, damage=[{"value": 2, "probability": 1}], wounds=2, modelCount=2)
     per_model = allocate_model(attack, {"zeroing": {"uses": 1, "per": "model"}})

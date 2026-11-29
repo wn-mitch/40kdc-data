@@ -160,6 +160,21 @@ func AllocateAttached(lines [][]map[string]any, groups []TargetGroup, ds *Datase
 			if sharedRolls(model) != shared {
 				return AttachedAllocationOutput{}, &crunchError{"allocateAttached: the groups disagree on the attack's Hit or Wound rolls; give each group the attached unit's keywords, Toughness and model count"}
 			}
+			if zeroing.Uses > 0 {
+				// Spending a use on the first zeroable event is optimal only while every one deals the same Damage.
+				damages := [][]DamageOutcome{model.Damage}
+				if model.CriticalWound != nil && !model.Devastating {
+					damages = append(damages, model.CriticalWound.Damage)
+				}
+				for _, damage := range damages {
+					if !sameDamage(damage, models[0].Damage) {
+						return AttachedAllocationOutput{}, &crunchError{"allocate: damage zeroing beside wounds of different Damage is not modelled"}
+					}
+				}
+				if zeroing.Per == "model" && geometry[g].models > 1 {
+					return AttachedAllocationOutput{}, &crunchError{"allocateAttached: per-model damage zeroing in a group of several models is not modelled"}
+				}
+			}
 		}
 		state, err = allocateGroupsFrom(models, groups, geometry, zeroing, state)
 		if err != nil {
@@ -519,25 +534,24 @@ func allocateGroupsFrom(models []*AttackModel, groups []TargetGroup, geometry []
 	if !model.Precision || len(characters) == 0 {
 		return run(initial, -1), nil
 	}
-	// [PRECISION] picks a CHARACTER group at the start of the line: split the start by which one,
-	// indexed by the chosen group plus one (0 when no CHARACTER group is left).
-	shares := make([][]float64, len(groups)+1)
+	// [PRECISION] picks a CHARACTER group at the start of the line: split the start by which one
+	// (-1 when no CHARACTER group is left), summed in the order each is first seen.
+	shares := map[int][]float64{}
+	var order []int
 	for id, p := range initial {
 		if p == 0 {
 			continue
 		}
 		chosen := firstAlive(id/uses, characters)
-		if shares[chosen+1] == nil {
-			shares[chosen+1] = zeros()
+		if shares[chosen] == nil {
+			shares[chosen] = zeros()
+			order = append(order, chosen)
 		}
-		shares[chosen+1][id] += p
+		shares[chosen][id] += p
 	}
 	out := zeros()
-	for index, share := range shares {
-		if share == nil {
-			continue
-		}
-		for id, q := range run(share, index-1) {
+	for _, chosen := range order {
+		for id, q := range run(shares[chosen], chosen) {
 			out[id] += q
 		}
 	}

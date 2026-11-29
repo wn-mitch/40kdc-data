@@ -9,7 +9,7 @@ use super::super::damage_roll::quantity_distribution;
 use super::super::engine::{crunch_model, AttackModel, CriticalWound, EngineInput};
 use super::joint::{add, convolve, per_attack, roll_mortals_of, trim, Joint};
 use super::{
-    attack_counts, derived_zeroing, gather, integral, wounds_lost, AllocationDefences,
+    attack_counts, derived_zeroing, gather, integral, same_damage, wounds_lost, AllocationDefences,
     AllocationError, DamageZeroing, Layers, ZeroingPer, MAX_EVENT_WORK,
 };
 use crate::data::Dataset;
@@ -172,6 +172,33 @@ pub fn allocate_attached(
                 return Err(AllocationError::Attached(
                     "the groups disagree on the attack's Hit or Wound rolls; give each group the attached unit's keywords, Toughness and model count".into(),
                 ));
+            }
+            if zeroing.uses > 0 {
+                // Spending a use on the first zeroable event is optimal only while every one
+                // deals the same Damage.
+                let critical = model
+                    .critical_wound
+                    .as_ref()
+                    .filter(|_| !model.devastating)
+                    .map(|critical| &critical.damage);
+                if std::iter::once(&model.damage)
+                    .chain(critical)
+                    .any(|damage| !same_damage(damage, &models[0].damage))
+                {
+                    // One group is one unit, refused as TS `allocateSequence` refuses it.
+                    return Err(AllocationError::InvalidZeroing(if groups.len() == 1 {
+                        "damage zeroing beside critical wounds of their own Damage is not modelled"
+                            .into()
+                    } else {
+                        "damage zeroing beside wounds of different Damage is not modelled".into()
+                    }));
+                }
+                if zeroing.per == ZeroingPer::Model && geometry[g].models > 1 {
+                    return Err(AllocationError::Attached(
+                        "per-model damage zeroing in a group of several models is not modelled"
+                            .into(),
+                    ));
+                }
             }
         }
         state = Some(allocate_groups_from(

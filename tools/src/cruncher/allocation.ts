@@ -9,15 +9,19 @@
  * Devastating Wounds mortal wounds come last and damage at most one model each, the rest being
  * lost.
  *
- * The state is (models alive, wounds left on the damaged model, zeroing uses left). Event counts
+ * The state is (models alive, wounds left on the damaged model, zeroing uses left on it, and for a
+ * per-model defence the other models that still have every use). Event counts
  * come from the exact joint distribution of normal damage events, mortal-wound events and ability
  * mortal wounds per attack, so Sustained Hits, Lethal Hits, Devastating Wounds and mortal wounds on
  * a roll keep their correlation within an attack.
  *
  * A damage-zeroing defence changes an unsaved attack's Damage to 0 before it is rolled. Every
- * normal damage event has the same Damage distribution, so the defender spends a use on the first
- * event it can: for this activation no later choice does better. Mortal-wound events are not
- * attacks with a Damage characteristic and are never zeroed.
+ * zeroable event has the same Damage distribution, so the defender spends a use on the first
+ * event it can: for this activation no later choice does better. With a per-model defence, an
+ * attack that reaches an undamaged model whose uses are spent goes to an untouched model instead,
+ * which spends its own. Critical wounds with a Damage of their own make spending first no longer
+ * optimal, so zeroing beside them is refused. Mortal-wound events are not attacks with a Damage
+ * characteristic and are never zeroed, and land on the current model.
  */
 import type { Dataset } from "../data/dataset.js";
 import { damageRoll, quantityDistribution } from "./damage-roll.js";
@@ -254,11 +258,14 @@ export function allocateSequence(inputs: readonly EngineInput[], dataset?: Datas
   return summarize(result!);
 }
 
-/** The target's state distribution after an allocation, with the geometry to read it. */
-type Allocated = { final: number[]; models: number; wounds: number; uses: number };
+/**
+ * The target's state distribution after an allocation, with the geometry to read it: `slots` is
+ * the number of states for each (models alive, wounds left) cell.
+ */
+type Allocated = { final: number[]; models: number; wounds: number; slots: number };
 
-/** States by (models alive, wounds left, zeroing uses left); see {@link allocateFrom}. */
-function summarize({ final, models, wounds, uses }: Allocated): AllocationSequenceOutput {
+/** States by (models alive, wounds left, zeroing state); see {@link allocateFrom}. */
+function summarize({ final, models, wounds, slots: uses }: Allocated): AllocationSequenceOutput {
   const cells = models * wounds;
   const dead = cells * uses;
   const destroyed = new Array<number>(models + 1).fill(0);
@@ -285,28 +292,45 @@ function allocateFrom(model: AttackModel, zeroing: DamageZeroing, start?: readon
   const models = integral(model.modelCount, "target models");
   const wounds = integral(model.wounds, "target Wounds");
   const uses = zeroing.uses + 1;
-  if (models === 0 || wounds === 0) return { final: [1], models: 0, wounds: 1, uses };
+  // A per-model defence also counts the models other than the current one with every use left.
+  const perModel = zeroing.per === "model" && zeroing.uses > 0;
+  const freshStates = perModel ? models : 1;
+  const slots = uses * freshStates;
+  if (models === 0 || wounds === 0) return { final: [1], models: 0, wounds: 1, slots };
+  if (zeroing.uses > 0 && model.criticalWound !== undefined && !model.devastating && !sameDamage(model.criticalWound.damage, model.damage)) {
+    throw new Error("allocate: damage zeroing beside critical wounds of their own Damage is not modelled");
+  }
   const cells = models * wounds;
-  const dead = cells * uses;
-  // Alive state (m, w, u) is ((m - 1) * wounds + (w - 1)) * uses + u; `dead` absorbs.
+  const dead = cells * slots;
+  // Alive state (m, w, u, f) is (((m - 1) * wounds + (w - 1)) * uses + u) * freshStates + f;
+  // `dead` absorbs.
+  const at = (alive: number, left: number, unused: number, fresh: number) => (((alive - 1) * wounds + (left - 1)) * uses + unused) * freshStates + fresh;
   const step = (state: number[], removed: readonly number[], zeroable: boolean): number[] => {
     const out = new Array<number>(dead + 1).fill(0);
     out[dead] = state[dead]!;
     for (let id = 0; id < dead; id += 1) {
       const p = state[id]!;
       if (p === 0) continue;
-      const cell = Math.floor(id / uses);
+      const fresh = id % freshStates;
+      const unused = Math.floor(id / freshStates) % uses;
+      const cell = Math.floor(id / slots);
       const left = (cell % wounds) + 1;
-      const unused = id % uses;
+      const alive = Math.floor(cell / wounds) + 1;
       if (zeroable && unused > 0) {
-        out[id - 1]! += p;
+        out[at(alive, left, unused - 1, fresh)]! += p;
         continue;
       }
-      const alive = Math.floor(cell / wounds) + 1;
-      const refilled = zeroing.per === "model" ? uses - 1 : unused;
+      // An undamaged model with no use left: the attack goes to an untouched model, which spends one.
+      if (zeroable && perModel && left === wounds && fresh > 0) {
+        out[at(alive, left, uses - 2, fresh - 1)]! += p;
+        continue;
+      }
+      // The next model to take attacks: an untouched one while any is left.
+      const nextUnused = perModel ? (fresh > 0 ? uses - 1 : 0) : unused;
+      const nextFresh = perModel && fresh > 0 ? fresh - 1 : 0;
       removed.forEach((q, amount) => {
         if (q === 0) return;
-        const next = amount === 0 ? id : amount < left ? id - amount * uses : alive === 1 ? dead : ((alive - 2) * wounds + (wounds - 1)) * uses + refilled;
+        const next = amount === 0 ? id : amount < left ? at(alive, left - amount, unused, fresh) : alive === 1 ? dead : at(alive - 1, wounds, nextUnused, nextFresh);
         out[next]! += p * q;
       });
     }
@@ -326,7 +350,7 @@ function allocateFrom(model: AttackModel, zeroing: DamageZeroing, start?: readon
   // States by the ability mortal wounds still to inflict: layer k waits on k of them.
   type Layers = number[][];
   let state: Layers = [start ? [...start] : zeros()];
-  if (!start) state[0]![dead - 1] = 1;
+  if (!start) state[0]![at(models, wounds, uses - 1, perModel ? models - 1 : 0)] = 1;
   const pending: Layers = [];
   const gather = (into: Layers, layers: Layers, weight: number): void => layers.forEach((layer, k) => {
     const target = into[k] ??= zeros();
@@ -434,7 +458,13 @@ function allocateFrom(model: AttackModel, zeroing: DamageZeroing, start?: readon
     (pending[k] ?? []).forEach((q, id) => { final[id]! += q; });
   }
 
-  return { final, models, wounds, uses };
+  return { final, models, wounds, slots };
+}
+
+/** Whether two Damage distributions are the same. */
+function sameDamage(left: AttackModel["damage"], right: AttackModel["damage"]): boolean {
+  const key = (damage: AttackModel["damage"]) => JSON.stringify([...damage].sort((a, b) => Number(a.value) - Number(b.value)).map(({ value, probability }) => [value, probability]));
+  return key(left) === key(right);
 }
 
 /**
@@ -474,7 +504,9 @@ function sharedRolls(model: AttackModel): string {
  * sorted lowest first, which is exact while every group has the same save.
  *
  * With one group this is {@link allocateSequence}. Without an explicit `defences.zeroing`, the
- * first line's first group supplies the damage-zeroing defence, shared across the groups.
+ * first line's first group supplies the damage-zeroing defence, shared across the groups. Zeroing
+ * is refused when the groups or a critical wound deal different Damage, and a per-model defence
+ * when a group holds several models.
  */
 export function allocateAttached(
   lines: ReadonlyArray<readonly EngineInput[]>,
@@ -515,6 +547,16 @@ export function allocateAttached(
       if (model.modelCount !== geometry[g]!.models || model.wounds !== geometry[g]!.wounds) throw new Error("allocateAttached: every line must target the same groups");
       if (sharedRolls(model) !== sharedRolls(models[0]!)) {
         throw new Error("allocateAttached: the groups disagree on the attack's Hit or Wound rolls; give each group the attached unit's keywords, Toughness and model count");
+      }
+      if (resolvedZeroing.uses > 0) {
+        // Spending a use on the first zeroable event is optimal only while every one deals the same Damage.
+        const critical = model.criticalWound !== undefined && !model.devastating ? [model.criticalWound.damage] : [];
+        if ([model.damage, ...critical].some((damage) => !sameDamage(damage, models[0]!.damage))) {
+          throw new Error("allocate: damage zeroing beside wounds of different Damage is not modelled");
+        }
+        if (resolvedZeroing.per === "model" && geometry[g]!.models > 1) {
+          throw new Error("allocateAttached: per-model damage zeroing in a group of several models is not modelled");
+        }
       }
     });
     state = allocateGroupsFrom(models, groups, geometry, resolvedZeroing, state);

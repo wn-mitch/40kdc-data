@@ -298,12 +298,32 @@
       "per": "model"
     },
     "expected": {
-      "damageDealt": 0.34293552812071315,
-      "modelsDestroyed": 0.17146776406035658,
+      "damageDealt": 0,
+      "modelsDestroyed": 0,
       "modelsDestroyedDistribution": [
-        0.8553240740740741,
-        0.11788408779149517,
-        0.026791838134430708,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "name": "bolt-rifle (saturation) x5 vs intercessor (vanilla, not stationary) + damage zeroing (1 use per model)",
+    "cruncher_case": "01-bolter-vs-intercessor.json",
+    "zeroing": {
+      "uses": 1,
+      "per": "model"
+    },
+    "expected": {
+      "damageDealt": 0.0027259868393198867,
+      "modelsDestroyed": 0.00026836491197988115,
+      "modelsDestroyedDistribution": [
+        0.9997324785347765,
+        0.00026667801846771326,
+        8.434467560839298e-7,
         0,
         0,
         0

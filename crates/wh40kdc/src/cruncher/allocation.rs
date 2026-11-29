@@ -11,7 +11,8 @@
 //! wounds come last and damage at most one model each, the rest being lost.
 //!
 //! The state is (models alive, wounds left on the damaged model, zeroing uses
-//! left). Event counts come from the exact joint distribution of normal damage
+//! left on it, and for a per-model defence the other models that still have
+//! every use). Event counts come from the exact joint distribution of normal damage
 //! events, mortal-wound events and ability mortal wounds per attack, so
 //! Sustained Hits, Lethal Hits, Devastating Wounds and mortal wounds on a roll
 //! keep their correlation within an attack. Arithmetic runs
@@ -19,10 +20,14 @@
 //! ulps.
 //!
 //! A damage-zeroing defence changes an unsaved attack's Damage to 0 before it
-//! is rolled. Every normal damage event has the same Damage distribution, so
-//! the defender spends a use on the first event it can: for this activation no
-//! later choice does better. Mortal-wound events are not attacks with a Damage
-//! characteristic and are never zeroed.
+//! is rolled. Every zeroable event has the same Damage distribution, so the
+//! defender spends a use on the first event it can: for this activation no
+//! later choice does better. With a per-model defence, an attack that reaches
+//! an undamaged model whose uses are spent goes to an untouched model instead,
+//! which spends its own. Critical wounds with a Damage of their own make
+//! spending first no longer optimal, so zeroing beside them is refused.
+//! Mortal-wound events are not attacks with a Damage characteristic and are
+//! never zeroed, and land on the current model.
 
 use std::fmt;
 
@@ -332,9 +337,27 @@ pub fn allocate_model_with(
         per: ZeroingPer::Unit,
     });
     let uses = zeroing.uses + 1;
+    // A per-model defence also counts the models other than the current one with every use left.
+    let per_model = zeroing.per == ZeroingPer::Model && zeroing.uses > 0;
+    let fresh_states = if per_model { models } else { 1 };
+    let slots = uses * fresh_states;
+    if zeroing.uses > 0 && !model.devastating {
+        if let Some(critical) = &model.critical_wound {
+            if !same_damage(&critical.damage, &model.damage) {
+                return Err(AllocationError::InvalidZeroing(
+                    "damage zeroing beside critical wounds of their own Damage is not modelled"
+                        .into(),
+                ));
+            }
+        }
+    }
     let cells = models * wounds;
-    let dead = cells * uses;
-    // Alive state (m, w, u) is ((m - 1) * wounds + (w - 1)) * uses + u; `dead` absorbs.
+    let dead = cells * slots;
+    // Alive state (m, w, u, f) is (((m - 1) * wounds + (w - 1)) * uses + u) * fresh_states + f;
+    // `dead` absorbs.
+    let at = |alive: usize, left: usize, unused: usize, fresh: usize| {
+        (((alive - 1) * wounds + (left - 1)) * uses + unused) * fresh_states + fresh
+    };
     let step = |state: &[f64], removed: &[f64], zeroable: bool| -> Vec<f64> {
         let mut out = vec![0.0; dead + 1];
         out[dead] = state[dead];
@@ -342,17 +365,26 @@ pub fn allocate_model_with(
             if p == 0.0 {
                 continue;
             }
-            let cell = id / uses;
+            let fresh = id % fresh_states;
+            let unused = (id / fresh_states) % uses;
+            let cell = id / slots;
             let left = cell % wounds + 1;
-            let unused = id % uses;
+            let alive = cell / wounds + 1;
             if zeroable && unused > 0 {
-                out[id - 1] += p;
+                out[at(alive, left, unused - 1, fresh)] += p;
                 continue;
             }
-            let alive = cell / wounds + 1;
-            let refilled = match zeroing.per {
-                ZeroingPer::Model => uses - 1,
-                ZeroingPer::Unit => unused,
+            // An undamaged model with no use left: the attack goes to an untouched model, which
+            // spends one.
+            if zeroable && per_model && left == wounds && fresh > 0 {
+                out[at(alive, left, uses - 2, fresh - 1)] += p;
+                continue;
+            }
+            // The next model to take attacks: an untouched one while any is left.
+            let (next_unused, next_fresh) = match (per_model, fresh > 0) {
+                (true, true) => (uses - 1, fresh - 1),
+                (true, false) => (0, 0),
+                (false, _) => (unused, 0),
             };
             for (amount, &q) in removed.iter().enumerate() {
                 if q == 0.0 {
@@ -361,11 +393,11 @@ pub fn allocate_model_with(
                 let next = if amount == 0 {
                     id
                 } else if amount < left {
-                    id - amount * uses
+                    at(alive, left - amount, unused, fresh)
                 } else if alive == 1 {
                     dead
                 } else {
-                    ((alive - 2) * wounds + (wounds - 1)) * uses + refilled
+                    at(alive - 1, wounds, next_unused, next_fresh)
                 };
                 out[next] += p * q;
             }
@@ -391,7 +423,12 @@ pub fn allocate_model_with(
     let zeros = || vec![0.0; dead + 1];
     // States by the ability mortal wounds still to inflict: layer k waits on k of them.
     let mut state: Layers = vec![zeros()];
-    state[0][dead - 1] = 1.0;
+    state[0][at(
+        models,
+        wounds,
+        uses - 1,
+        if per_model { models - 1 } else { 0 },
+    )] = 1.0;
     let mut pending: Layers = Vec::new();
     if let Some(critical) = model.critical_wound.as_ref().filter(|_| !model.devastating) {
         // Critical wounds with their own save and Damage land in the order their hits wound, and
@@ -577,7 +614,17 @@ pub fn allocate_model_with(
             finals[id] += q;
         }
     }
-    Ok(summarise(&finals, models, wounds, uses, cells, dead))
+    Ok(summarise(&finals, models, wounds, slots, cells, dead))
+}
+
+/// Whether two Damage distributions are the same, compared sorted by value.
+pub(super) fn same_damage(left: &[(f64, f64)], right: &[(f64, f64)]) -> bool {
+    let key = |damage: &[(f64, f64)]| {
+        let mut sorted = damage.to_vec();
+        sorted.sort_by(|a, b| a.0.total_cmp(&b.0));
+        sorted
+    };
+    key(left) == key(right)
 }
 
 /// States by how many ability mortal wounds they still wait on; an empty layer holds none.
@@ -603,14 +650,14 @@ fn summarise(
     finals: &[f64],
     models: usize,
     wounds: usize,
-    uses: usize,
+    slots: usize,
     cells: usize,
     dead: usize,
 ) -> AllocationOutput {
     let mut destroyed = vec![0.0; models + 1];
     let mut damage_dealt = 0.0;
     for (id, &p) in finals.iter().enumerate() {
-        let cell = id / uses;
+        let cell = id / slots;
         let alive = if id == dead { 0 } else { cell / wounds + 1 };
         let remaining = if id == dead {
             0
