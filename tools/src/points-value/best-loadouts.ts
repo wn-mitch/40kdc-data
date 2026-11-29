@@ -4,7 +4,8 @@
  * and the out-of-the-box loadout, is then scored against every cell with the unit's own datasheet
  * rules, and the fit's price list picks the one worth the most points across all of them. A
  * candidate that gives up a non-weapon item the default carries (a vox-caster, a banner) is not
- * considered: only the weapons change.
+ * considered, nor one whose wargear costs more points than the default's: a default the player did
+ * not pick must not change the unit's price.
  *
  * Measuring (here, in each faction's child process) records the candidates and their scores; the
  * choice waits for the fit ({@link chooseBestLoadouts}).
@@ -14,6 +15,7 @@
 import { resolveTarget, type ComparePhase } from "../compare.js";
 import type { Buff, EngineContext } from "../cruncher/index.js";
 import type { Dataset } from "../data/dataset.js";
+import { wargearPoints } from "../data/pricing.js";
 import type { UnitView } from "../data/entities.js";
 import { resolveFactionContext, type FactionContext } from "../stack-damage/factions.js";
 import { damageScoringSession, emptySpec } from "../stack-damage/search.js";
@@ -83,6 +85,7 @@ export function loadoutCandidates(ds: Dataset, factionId: string, targetIds: rea
         if (!counts || rules.check(models, counts).length !== 0 || found.has(key(counts))) continue;
         // Only weapons change: a candidate keeps every non-weapon item (a vox-caster, a banner) the default carries.
         if ([...base].some(([id, n]) => !isWeapon(id) && (counts.get(id) ?? 0) < n)) continue;
+        if (wargearPoints(unit.raw, counts) > wargearPoints(unit.raw, base)) continue;
         found.set(key(counts), new Map(counts));
       }
       if (found.size < 2) continue;
