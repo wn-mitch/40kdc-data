@@ -500,8 +500,10 @@ function sharedRolls(model: AttackModel): string {
  * current group is the first with a model left; an attack's save, Damage and Feel No Pain are that
  * group's, and the damaged model takes the next attack. A line with [PRECISION] starts on the first
  * CHARACTER group with a model left and keeps it current until the line is resolved or the group is
- * destroyed. Saves are made as each wound reaches the current group rather than all at once and
- * sorted lowest first, which is exact while every group has the same save.
+ * destroyed. A line's save rolls are made together and resolved lowest first (05.03), so a low roll
+ * lands on the first group with a model left. Critical wounds with their own save or Damage are
+ * the exception: their saves are still made as each wound reaches the current group, which is exact
+ * only while every group has the same save.
  *
  * With one group this is {@link allocateSequence}. Without an explicit `defences.zeroing`, the
  * first line's first group supplies the damage-zeroing defence, shared across the groups. Zeroing
@@ -620,7 +622,8 @@ function allocateGroupsFrom(
   // The line's attacks from one share of the start, `chosen` the group [PRECISION] keeps current.
   const run = (from: number[], chosen: number): number[] => {
     const current = Array.from({ length: cells }, (_, cell) => (chosen >= 0 && left(cell, chosen) > 0 ? chosen : firstAlive(cell, defaultOrder)));
-    const step = (state: readonly number[], kind: Kind): number[] => {
+    // `unsavedOf` overrides each group's save failure: a sorted save die fails for some groups only.
+    const step = (state: readonly number[], kind: Kind, unsavedOf?: (g: number) => number): number[] => {
       const out = zeros();
       for (let id = 0; id < size; id += 1) {
         const p = state[id]!;
@@ -628,7 +631,8 @@ function allocateGroupsFrom(
         const cell = Math.floor(id / uses);
         const g = current[cell]!;
         if (g < 0) { out[id]! += p; continue; }
-        const { unsaved, removed, zeroable } = params[g]![kind];
+        const { removed, zeroable } = params[g]![kind];
+        const unsaved = unsavedOf ? unsavedOf(g) : params[g]![kind].unsaved;
         if (unsaved < 1) out[id]! += p * (1 - unsaved);
         const hit = p * unsaved;
         if (hit === 0) continue;
@@ -710,21 +714,41 @@ function allocateGroupsFrom(
         if (attacks < most) acc = convolve(acc, per);
       }
       const target = pending[0] ??= zeros();
-      let afterNormal = from;
-      events.forEach((row, normalEvents) => {
-        if (normalEvents > 0) afterNormal = step(afterNormal, "wound");
-        let afterOnes = afterNormal;
-        for (let ones = 0; ones < row[0]!.length; ones += 1) {
-          if (!row.some((cell) => cell.slice(ones).some((p) => p > 0))) break;
-          if (ones > 0) afterOnes = step(afterOnes, "one");
-          let after = afterOnes;
-          row.forEach((cell, devEvents) => {
-            if (devEvents > 0) after = step(after, "dev");
-            const p = cell[ones]!;
-            if (p > 0) after.forEach((q, id) => { target[id]! += p * q; });
-          });
-        }
-      });
+      // Rule 05.03: a line's save rolls are made together and resolved lowest first, so with groups
+      // of different saves the order of the wounds matters. With one save they are interchangeable.
+      const thresholds = [...new Set(params.map((p) => p.wound.unsaved))].sort((a, b) => a - b);
+      const sortedSaves = thresholds.length > 1;
+      const mortalFree = events.every((row) => row.every((cell, dev) => cell.every((p, ones) => p === 0 || (ones === 0 && dev === 0))));
+      if (sortedSaves && mortalFree) {
+        // Every count of wounds at once: layer n holds the states with n save dice to resolve.
+        const layers = events.map((row) => {
+          const p = row[0]![0]!;
+          return p > 0 ? from.map((q) => q * p) : undefined;
+        });
+        resolveSortedSaves(layers, thresholds, (state, threshold) => step(state, "wound", (g) => (params[g]!.wound.unsaved >= threshold ? 1 : 0)))
+          .forEach((q, id) => { target[id]! += q; });
+      } else {
+        let afterNormal = from;
+        events.forEach((row, normalEvents) => {
+          if (sortedSaves) {
+            if (!row.some((cell) => cell.some((p) => p > 0))) return;
+            const layers: Array<number[] | undefined> = [];
+            layers[normalEvents] = from;
+            afterNormal = resolveSortedSaves(layers, thresholds, (state, threshold) => step(state, "wound", (g) => (params[g]!.wound.unsaved >= threshold ? 1 : 0)));
+          } else if (normalEvents > 0) afterNormal = step(afterNormal, "wound");
+          let afterOnes = afterNormal;
+          for (let ones = 0; ones < row[0]!.length; ones += 1) {
+            if (!row.some((cell) => cell.slice(ones).some((p) => p > 0))) break;
+            if (ones > 0) afterOnes = step(afterOnes, "one");
+            let after = afterOnes;
+            row.forEach((cell, devEvents) => {
+              if (devEvents > 0) after = step(after, "dev");
+              const p = cell[ones]!;
+              if (p > 0) after.forEach((q, id) => { target[id]! += p * q; });
+            });
+          }
+        });
+      }
     }
     let final = pending[pending.length - 1] ?? zeros();
     for (let k = pending.length - 2; k >= 0; k -= 1) {
@@ -746,6 +770,48 @@ function allocateGroupsFrom(
     shares.set(chosen, share);
   });
   for (const [chosen, share] of shares) run(share, chosen).forEach((q, id) => { out[id]! += q; });
+  return out;
+}
+
+/**
+ * Resolves save dice lowest first (rule 05.03). `layers[n]` holds the states with `n` dice still to
+ * resolve. `thresholds` are the groups' save failure chances, ascending: a die below the first fails
+ * for every group, one between two thresholds only for the groups whose failure chance reaches the
+ * upper one, and one above the last for none. Each band's dice come before the next band's, and
+ * `fail(state, threshold)` resolves one die of the band ending at `threshold` against the current
+ * group. A die above every threshold does nothing, so the dice left after the last band are dropped.
+ */
+function resolveSortedSaves(
+  layers: ReadonlyArray<number[] | undefined>,
+  thresholds: readonly number[],
+  fail: (state: readonly number[], threshold: number) => number[],
+): number[] {
+  let current = layers;
+  let below = 0;
+  for (const threshold of thresholds) {
+    // The chance a die left above the last band falls in this one.
+    const q = (threshold - below) / (1 - below);
+    const next: Array<number[] | undefined> = [];
+    current.forEach((layer, left) => {
+      if (layer === undefined) return;
+      let state: number[] = [...layer];
+      let choose = 1;
+      for (let k = 0; k <= left; k += 1) {
+        if (k > 0) {
+          state = fail(state, threshold);
+          choose = (choose * (left - k + 1)) / k;
+        }
+        const weight = choose * q ** k * (1 - q) ** (left - k);
+        if (weight === 0) continue;
+        const into = next[left - k] ??= new Array<number>(state.length).fill(0);
+        state.forEach((p, id) => { into[id]! += weight * p; });
+      }
+    });
+    current = next;
+    below = threshold;
+  }
+  const out = new Array<number>(layers.find((layer) => layer !== undefined)?.length ?? 0).fill(0);
+  for (const layer of current) layer?.forEach((p, id) => { out[id]! += p; });
   return out;
 }
 

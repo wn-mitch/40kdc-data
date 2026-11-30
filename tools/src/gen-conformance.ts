@@ -1354,7 +1354,8 @@ const line = (weaponId: string, profileIndex: number, modelsFiring: number, cont
  * Attached-unit allocation corpus: lines into a Bodyguard group then CHARACTER groups, each with its
  * own save, Wounds and Feel No Pain, with and without [PRECISION], across lines, with Devastating
  * Wounds, with critical wounds of their own AP allocated hit by hit, with a CHARACTER given the
- * Bodyguard's Toughness, and with Blast counting the whole unit's models.
+ * Bodyguard's Toughness, with Blast counting the whole unit's models, and with groups of different
+ * saves resolving the save rolls lowest first.
  */
 const ALLOCATION_ATTACHED_CASES: Array<{ name: string; groups: AttachedGroupCase[]; lines: AttachedLineCase[] }> = [
   { name: "bolt-rifle x10 into intercessors x5 led by a captain", groups: [squad("intercessor-squad", 5), leader("captain")], lines: [line("bolt-rifle", 1, 10)] },
@@ -1380,6 +1381,13 @@ const ALLOCATION_ATTACHED_CASES: Array<{ name: string; groups: AttachedGroupCase
     name: "eliminator bolt sniper rifle x3 [PRECISION] into intercessors x5 led by a captain with +2 Wounds",
     groups: [squad("intercessor-squad", 5), leader("captain", [{ source: { kind: "ability", abilityId: "fabricated-wounds", abilityKind: "unit" }, contribution: { type: "wounds-mod", value: 2 } }])],
     lines: [line("bolt-sniper-rifle-eliminator-squad", 0, 3, stationary)],
+  },
+  {
+    // The Bodyguard fails more saves than the CHARACTER's 4++: the saves are resolved lowest first,
+    // so the low rolls go to the Bodyguard before the CHARACTER group is current.
+    name: "supercharged plasma gun x20 into intercessors x3 led by a captain, saves resolved lowest first",
+    groups: [squad("intercessor-squad", 3), leader("captain")],
+    lines: [line("plasma-gun", 1, 20)],
   },
 ];
 

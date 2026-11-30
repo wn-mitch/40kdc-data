@@ -35,6 +35,7 @@ from __future__ import annotations
 
 import json
 import math
+from collections.abc import Callable
 from typing import Any, Literal, NotRequired, TypedDict
 
 from wh40kdc.cruncher.damage_roll import damage_roll, quantity_distribution
@@ -696,9 +697,11 @@ def allocate_attached(
     save, Damage and Feel No Pain are that group's, and the damaged model takes
     the next attack. A line with [PRECISION] starts on the first CHARACTER
     group with a model left and keeps it current until the line is resolved or
-    the group is destroyed. Saves are made as each wound reaches the current
-    group rather than all at once and sorted lowest first, which is exact while
-    every group has the same save.
+    the group is destroyed. A line's save rolls are made together and resolved
+    lowest first (05.03), so a low roll lands on the first group with a model
+    left. Critical wounds with their own save or Damage are the exception: their
+    saves are still made as each wound reaches the current group, which is exact
+    only while every group has the same save.
 
     With one group this is the lines allocated in sequence into one unit: each
     line's attacks land on what the earlier lines left. Without an explicit
@@ -878,7 +881,11 @@ def _allocate_groups_from(
             for cell in range(cells)
         ]
 
-        def step(state: list[float], kind: str) -> list[float]:
+        # `unsaved_of` overrides each group's save failure: a sorted save die fails for some
+        # groups only.
+        def step(
+            state: list[float], kind: str, unsaved_of: Callable[[int], float] | None = None
+        ) -> list[float]:
             out = zeros()
             for id_ in range(size):
                 p = state[id_]
@@ -890,6 +897,8 @@ def _allocate_groups_from(
                     out[id_] += p
                     continue
                 unsaved, removed, zeroable = params[g][kind]
+                if unsaved_of is not None:
+                    unsaved = unsaved_of(g)
                 if unsaved < 1:
                     out[id_] += p * (1 - unsaved)
                 hit = p * unsaved
@@ -1006,24 +1015,55 @@ def _allocate_groups_from(
             events = _events(per, counts, most)
             target = zeros()
             pending.append(target)
-            after_normal = from_
-            for normal_events, row in enumerate(events):
-                if normal_events > 0:
-                    after_normal = step(after_normal, "wound")
-                after_ones = after_normal
-                for ones in range(len(row[0])):
-                    if not any(p > 0 for cell in row for p in cell[ones:]):
-                        break
-                    if ones > 0:
-                        after_ones = step(after_ones, "one")
-                    after = after_ones
-                    for dev_events, cell in enumerate(row):
-                        if dev_events > 0:
-                            after = step(after, "dev")
-                        p = cell[ones]
-                        if p > 0:
-                            for id_, q in enumerate(after):
-                                target[id_] += p * q
+            # Rule 05.03: a line's save rolls are made together and resolved lowest first, so
+            # with groups of different saves the order of the wounds matters. With one save they
+            # are interchangeable.
+            thresholds = sorted({params[g]["wound"][0] for g in range(len(params))})
+            sorted_saves = len(thresholds) > 1
+            mortal_free = all(
+                p == 0 or (ones == 0 and dev == 0)
+                for row in events
+                for dev, cell in enumerate(row)
+                for ones, p in enumerate(cell)
+            )
+
+            def fail(state: list[float], threshold: float) -> list[float]:
+                return step(
+                    state, "wound", lambda g: 1.0 if params[g]["wound"][0] >= threshold else 0.0
+                )
+
+            if sorted_saves and mortal_free:
+                # Every count of wounds at once: layer n holds the states with n save dice to
+                # resolve.
+                layers_by_count: list[list[float] | None] = [
+                    [q * row[0][0] for q in from_] if row[0][0] > 0 else None for row in events
+                ]
+                for id_, q in enumerate(_resolve_sorted_saves(layers_by_count, thresholds, fail)):
+                    target[id_] += q
+            else:
+                after_normal = from_
+                for normal_events, row in enumerate(events):
+                    if sorted_saves:
+                        if not any(p > 0 for cell in row for p in cell):
+                            continue
+                        single: list[list[float] | None] = [None] * normal_events + [from_]
+                        after_normal = _resolve_sorted_saves(single, thresholds, fail)
+                    elif normal_events > 0:
+                        after_normal = step(after_normal, "wound")
+                    after_ones = after_normal
+                    for ones in range(len(row[0])):
+                        if not any(p > 0 for cell in row for p in cell[ones:]):
+                            break
+                        if ones > 0:
+                            after_ones = step(after_ones, "one")
+                        after = after_ones
+                        for dev_events, cell in enumerate(row):
+                            if dev_events > 0:
+                                after = step(after, "dev")
+                            p = cell[ones]
+                            if p > 0:
+                                for id_, q in enumerate(after):
+                                    target[id_] += p * q
         final = pending[-1] if pending else zeros()
         for layer in reversed(pending[:-1]):
             final = step(final, "one")
@@ -1045,6 +1085,55 @@ def _allocate_groups_from(
     for chosen, share in shares.items():
         for id_, q in enumerate(run(share, chosen)):
             out[id_] += q
+    return out
+
+
+def _resolve_sorted_saves(
+    layers: list[list[float] | None],
+    thresholds: list[float],
+    fail: Callable[[list[float], float], list[float]],
+) -> list[float]:
+    """Resolves save dice lowest first (rule 05.03). ``layers[n]`` holds the
+    states with ``n`` dice still to resolve. ``thresholds`` are the groups' save
+    failure chances, ascending: a die below the first fails for every group, one
+    between two thresholds only for the groups whose failure chance reaches the
+    upper one, and one above the last for none. Each band's dice come before the
+    next band's, and ``fail(state, threshold)`` resolves one die of the band
+    ending at ``threshold`` against the current group. A die above every
+    threshold does nothing, so the dice left after the last band are dropped."""
+    current = layers
+    below = 0.0
+    for threshold in thresholds:
+        # The chance a die left above the last band falls in this one.
+        q = (threshold - below) / (1 - below)
+        nxt: list[list[float] | None] = []
+        for left, layer in enumerate(current):
+            if layer is None:
+                continue
+            state = list(layer)
+            choose = 1.0
+            for k in range(left + 1):
+                if k > 0:
+                    state = fail(state, threshold)
+                    choose = (choose * (left - k + 1)) / k
+                weight = choose * q**k * (1 - q) ** (left - k)
+                if weight == 0:
+                    continue
+                while len(nxt) <= left - k:
+                    nxt.append(None)
+                into = nxt[left - k]
+                if into is None:
+                    into = [0.0] * len(state)
+                    nxt[left - k] = into
+                for id_, p in enumerate(state):
+                    into[id_] += weight * p
+        current = nxt
+        below = threshold
+    out = [0.0] * next((len(layer) for layer in layers if layer is not None), 0)
+    for layer in current:
+        if layer is not None:
+            for id_, p in enumerate(layer):
+                out[id_] += p
     return out
 
 

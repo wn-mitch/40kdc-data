@@ -3,6 +3,7 @@ package wh40kdc
 import (
 	"encoding/json"
 	"fmt"
+	"math"
 	"sort"
 	"strconv"
 	"strings"
@@ -61,9 +62,11 @@ func sharedRolls(m *AttackModel) string {
 // save, Damage and Feel No Pain are that group's, and the damaged model takes
 // the next attack. A line with [PRECISION] starts on the first CHARACTER group
 // with a model left and keeps it current until the line is resolved or the
-// group is destroyed. Saves are made as each wound reaches the current group
-// rather than all at once and sorted lowest first, which is exact while every
-// group has the same save.
+// group is destroyed. A line's save rolls are made together and resolved lowest
+// first (05.03), so a low roll lands on the first group with a model left.
+// Critical wounds with their own save or Damage are the exception: their saves
+// are still made as each wound reaches the current group, which is exact only
+// while every group has the same save.
 //
 // With one group this is the lines allocated in turn into one unit, each from
 // what the earlier lines left. Without an explicit defences.Zeroing, the first
@@ -360,7 +363,9 @@ func allocateGroupsFrom(models []*AttackModel, groups []TargetGroup, geometry []
 				current[cell] = firstAlive(cell, defaultOrder)
 			}
 		}
-		step := func(state []float64, kind int) []float64 {
+		// unsavedOf, when not nil, overrides each group's save failure: a sorted save die fails for
+		// some groups only.
+		step := func(state []float64, kind int, unsavedOf func(g int) float64) []float64 {
 			out := zeros()
 			for id, p := range state {
 				if p == 0 {
@@ -373,10 +378,14 @@ func allocateGroupsFrom(models []*AttackModel, groups []TargetGroup, geometry []
 					continue
 				}
 				k := params[g][kind]
-				if k.unsaved < 1 {
-					out[id] += p * (1 - k.unsaved)
+				unsaved := k.unsaved
+				if unsavedOf != nil {
+					unsaved = unsavedOf(g)
 				}
-				hit := p * k.unsaved
+				if unsaved < 1 {
+					out[id] += p * (1 - unsaved)
+				}
+				hit := p * unsaved
 				if hit == 0 {
 					continue
 				}
@@ -414,7 +423,7 @@ func allocateGroupsFrom(models []*AttackModel, groups []TargetGroup, geometry []
 		stepAll := func(from layers, kind int) layers {
 			out := make(layers, len(from))
 			for k, layer := range from {
-				out[k] = step(layer, kind)
+				out[k] = step(layer, kind, nil)
 			}
 			return out
 		}
@@ -484,33 +493,94 @@ func allocateGroupsFrom(models []*AttackModel, groups []TargetGroup, geometry []
 		} else {
 			// Wounds, then the ability's mortal wounds, then Devastating Wounds' mortal wounds.
 			target := zeros()
-			afterNormal := from
-			for normalEvents, row := range events {
-				if normalEvents > 0 {
-					afterNormal = step(afterNormal, kindWound)
+			// Rule 05.03: a line's save rolls are made together and resolved lowest first, so with
+			// groups of different saves the order of the wounds matters. With one save they are
+			// interchangeable.
+			var thresholds []float64
+			seen := map[float64]bool{}
+			for _, p := range params {
+				if u := p[kindWound].unsaved; !seen[u] {
+					seen[u] = true
+					thresholds = append(thresholds, u)
 				}
-				afterOnes := afterNormal
-				for ones := 0; ones < len(row[0]); ones++ {
-					anyPositive := false
-					for _, cell := range row {
-						for _, p := range cell[ones:] {
-							anyPositive = anyPositive || p > 0
+			}
+			sort.Float64s(thresholds)
+			sortedSaves := len(thresholds) > 1
+			mortalFree := true
+			for _, row := range events {
+				for dev, cell := range row {
+					for ones, p := range cell {
+						if p != 0 && (ones != 0 || dev != 0) {
+							mortalFree = false
 						}
 					}
-					if !anyPositive {
-						break
+				}
+			}
+			failSorted := func(state []float64, threshold float64) []float64 {
+				return step(state, kindWound, func(g int) float64 {
+					if params[g][kindWound].unsaved >= threshold {
+						return 1
 					}
-					if ones > 0 {
-						afterOnes = step(afterOnes, kindOne)
-					}
-					after := afterOnes
-					for devEvents, cell := range row {
-						if devEvents > 0 {
-							after = step(after, kindDev)
+					return 0
+				})
+			}
+			if sortedSaves && mortalFree {
+				// Every count of wounds at once: layer n holds the states with n save dice to resolve.
+				saveLayers := make(layers, len(events))
+				for n, row := range events {
+					if p := row[0][0]; p > 0 {
+						layer := make([]float64, len(from))
+						for id, q := range from {
+							layer[id] = q * p
 						}
-						if p := cell[ones]; p > 0 {
-							for id, q := range after {
-								target[id] += p * q
+						saveLayers[n] = layer
+					}
+				}
+				for id, q := range resolveSortedSaves(saveLayers, thresholds, failSorted) {
+					target[id] += q
+				}
+			} else {
+				afterNormal := from
+				for normalEvents, row := range events {
+					if sortedSaves {
+						hasMass := false
+						for _, cell := range row {
+							for _, p := range cell {
+								hasMass = hasMass || p > 0
+							}
+						}
+						if !hasMass {
+							continue
+						}
+						saveLayers := make(layers, normalEvents+1)
+						saveLayers[normalEvents] = from
+						afterNormal = resolveSortedSaves(saveLayers, thresholds, failSorted)
+					} else if normalEvents > 0 {
+						afterNormal = step(afterNormal, kindWound, nil)
+					}
+					afterOnes := afterNormal
+					for ones := 0; ones < len(row[0]); ones++ {
+						anyPositive := false
+						for _, cell := range row {
+							for _, p := range cell[ones:] {
+								anyPositive = anyPositive || p > 0
+							}
+						}
+						if !anyPositive {
+							break
+						}
+						if ones > 0 {
+							afterOnes = step(afterOnes, kindOne, nil)
+						}
+						after := afterOnes
+						for devEvents, cell := range row {
+							if devEvents > 0 {
+								after = step(after, kindDev, nil)
+							}
+							if p := cell[ones]; p > 0 {
+								for id, q := range after {
+									target[id] += p * q
+								}
 							}
 						}
 					}
@@ -523,7 +593,7 @@ func allocateGroupsFrom(models []*AttackModel, groups []TargetGroup, geometry []
 			final = pending[len(pending)-1]
 		}
 		for k := len(pending) - 2; k >= 0; k-- {
-			final = step(final, kindOne)
+			final = step(final, kindOne, nil)
 			for id, q := range pending[k] {
 				final[id] += q
 			}
@@ -556,6 +626,67 @@ func allocateGroupsFrom(models []*AttackModel, groups []TargetGroup, geometry []
 		}
 	}
 	return out, nil
+}
+
+// resolveSortedSaves resolves save dice lowest first (rule 05.03). layers[n]
+// holds the states with n dice still to resolve. thresholds are the groups'
+// save failure chances, ascending: a die below the first fails for every group,
+// one between two thresholds only for the groups whose failure chance reaches
+// the upper one, and one above the last for none. Each band's dice come before
+// the next band's, and fail(state, threshold) resolves one die of the band
+// ending at threshold against the current group. A die above every threshold
+// does nothing, so the dice left after the last band are dropped.
+func resolveSortedSaves(from layers, thresholds []float64, fail func(state []float64, threshold float64) []float64) []float64 {
+	current := from
+	below := 0.0
+	for _, threshold := range thresholds {
+		// The chance a die left above the last band falls in this one.
+		q := (threshold - below) / (1 - below)
+		var next layers
+		for left, layer := range current {
+			if layer == nil {
+				continue
+			}
+			state := append([]float64(nil), layer...)
+			choose := 1.0
+			for k := 0; k <= left; k++ {
+				if k > 0 {
+					state = fail(state, threshold)
+					choose = (choose * float64(left-k+1)) / float64(k)
+				}
+				weight := choose * math.Pow(q, float64(k)) * math.Pow(1-q, float64(left-k))
+				if weight == 0 {
+					continue
+				}
+				for len(next) <= left-k {
+					next = append(next, nil)
+				}
+				if next[left-k] == nil {
+					next[left-k] = make([]float64, len(state))
+				}
+				into := next[left-k]
+				for id, p := range state {
+					into[id] += weight * p
+				}
+			}
+		}
+		current = next
+		below = threshold
+	}
+	size := 0
+	for _, layer := range from {
+		if layer != nil {
+			size = len(layer)
+			break
+		}
+	}
+	out := make([]float64, size)
+	for _, layer := range current {
+		for id, p := range layer {
+			out[id] += p
+		}
+	}
+	return out
 }
 
 func summarizeGroups(final []float64, geometry []groupGeometry, uses int) AttachedAllocationOutput {

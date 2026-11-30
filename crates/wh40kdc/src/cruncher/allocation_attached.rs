@@ -79,9 +79,11 @@ fn shared_rolls(a: &AttackModel, b: &AttackModel) -> bool {
 /// save, Damage and Feel No Pain are that group's, and the damaged model takes
 /// the next attack. A line with [PRECISION] starts on the first CHARACTER group
 /// with a model left and keeps it current until the line is resolved or the
-/// group is destroyed. Saves are made as each wound reaches the current group
-/// rather than all at once and sorted lowest first, which is exact while every
-/// group has the same save.
+/// group is destroyed. A line's save rolls are made together and resolved
+/// lowest first (05.03), so a low roll lands on the first group with a model
+/// left. Critical wounds with their own save or Damage are the exception: their
+/// saves are still made as each wound reaches the current group, which is exact
+/// only while every group has the same save.
 ///
 /// With one group this is the lines allocated in turn into one unit. Without
 /// an explicit `defences.zeroing`, the first line's first group supplies the
@@ -387,7 +389,9 @@ fn allocate_groups_from(
                 _ => first_alive(cell, &default_order),
             })
             .collect();
-        let step = |state: &[f64], kind: Kind| -> Vec<f64> {
+        // `sorted` overrides each group's save failure: a sorted save die below this threshold
+        // fails for the groups whose failure chance reaches it, and for no other.
+        let step_with = |state: &[f64], kind: Kind, sorted: Option<f64>| -> Vec<f64> {
             let mut out = zeros();
             for (id, &p) in state.iter().enumerate() {
                 if p == 0.0 {
@@ -399,7 +403,17 @@ fn allocate_groups_from(
                     continue;
                 };
                 let event = params[g].of(kind);
-                let (unsaved, zeroable) = (event.unsaved, event.zeroable);
+                let zeroable = event.zeroable;
+                let unsaved = match sorted {
+                    Some(threshold) => {
+                        if params[g].wound.unsaved >= threshold {
+                            1.0
+                        } else {
+                            0.0
+                        }
+                    }
+                    None => event.unsaved,
+                };
                 if unsaved < 1.0 {
                     out[id] += p * (1.0 - unsaved);
                 }
@@ -438,6 +452,7 @@ fn allocate_groups_from(
             }
             out
         };
+        let step = |state: &[f64], kind: Kind| step_with(state, kind, None);
         let step_all = |layers: &Layers, kind: Kind| -> Layers {
             layers.iter().map(|layer| step(layer, kind)).collect()
         };
@@ -531,28 +546,69 @@ fn allocate_groups_from(
                 }
             }
             let mut target = zeros();
-            let mut after_normal = from;
-            for (normal_events, row) in events.iter().enumerate() {
-                if normal_events > 0 {
-                    after_normal = step(&after_normal, Kind::Wound);
+            // Rule 05.03: a line's save rolls are made together and resolved lowest first, so
+            // with groups of different saves the order of the wounds matters. With one save they
+            // are interchangeable.
+            let mut thresholds: Vec<f64> = params.iter().map(|p| p.wound.unsaved).collect();
+            thresholds.sort_by(f64::total_cmp);
+            thresholds.dedup();
+            let sorted_saves = thresholds.len() > 1;
+            let mortal_free = events.iter().all(|row| {
+                row.iter().enumerate().all(|(dev, cell)| {
+                    cell.iter()
+                        .enumerate()
+                        .all(|(ones, &p)| p == 0.0 || (ones == 0 && dev == 0))
+                })
+            });
+            let fail =
+                |state: &[f64], threshold: f64| step_with(state, Kind::Wound, Some(threshold));
+            if sorted_saves && mortal_free {
+                // Every count of wounds at once: layer n holds the states with n save dice to
+                // resolve.
+                let layers: Vec<Option<Vec<f64>>> = events
+                    .iter()
+                    .map(|row| {
+                        let p = row[0][0];
+                        (p > 0.0).then(|| from.iter().map(|&q| q * p).collect())
+                    })
+                    .collect();
+                for (id, q) in resolve_sorted_saves(&layers, &thresholds, &fail)
+                    .into_iter()
+                    .enumerate()
+                {
+                    target[id] += q;
                 }
-                let mut after_ones = after_normal.clone();
-                for ones in 0..row[0].len() {
-                    if !row.iter().any(|cell| cell[ones..].iter().any(|&p| p > 0.0)) {
-                        break;
-                    }
-                    if ones > 0 {
-                        after_ones = step(&after_ones, Kind::One);
-                    }
-                    let mut after = after_ones.clone();
-                    for (dev_events, cell) in row.iter().enumerate() {
-                        if dev_events > 0 {
-                            after = step(&after, Kind::Dev);
+            } else {
+                let mut after_normal = from.clone();
+                for (normal_events, row) in events.iter().enumerate() {
+                    if sorted_saves {
+                        if !row.iter().any(|cell| cell.iter().any(|&p| p > 0.0)) {
+                            continue;
                         }
-                        let p = cell[ones];
-                        if p > 0.0 {
-                            for (id, &q) in after.iter().enumerate() {
-                                target[id] += p * q;
+                        let mut layers: Vec<Option<Vec<f64>>> = vec![None; normal_events + 1];
+                        layers[normal_events] = Some(from.clone());
+                        after_normal = resolve_sorted_saves(&layers, &thresholds, &fail);
+                    } else if normal_events > 0 {
+                        after_normal = step(&after_normal, Kind::Wound);
+                    }
+                    let mut after_ones = after_normal.clone();
+                    for ones in 0..row[0].len() {
+                        if !row.iter().any(|cell| cell[ones..].iter().any(|&p| p > 0.0)) {
+                            break;
+                        }
+                        if ones > 0 {
+                            after_ones = step(&after_ones, Kind::One);
+                        }
+                        let mut after = after_ones.clone();
+                        for (dev_events, cell) in row.iter().enumerate() {
+                            if dev_events > 0 {
+                                after = step(&after, Kind::Dev);
+                            }
+                            let p = cell[ones];
+                            if p > 0.0 {
+                                for (id, &q) in after.iter().enumerate() {
+                                    target[id] += p * q;
+                                }
                             }
                         }
                     }
@@ -599,6 +655,61 @@ fn allocate_groups_from(
         }
     }
     Ok(out)
+}
+
+/// Resolves save dice lowest first (rule 05.03). `layers[n]` holds the states
+/// with `n` dice still to resolve. `thresholds` are the groups' save failure
+/// chances, ascending: a die below the first fails for every group, one
+/// between two thresholds only for the groups whose failure chance reaches the
+/// upper one, and one above the last for none. Each band's dice come before
+/// the next band's, and `fail(state, threshold)` resolves one die of the band
+/// ending at `threshold` against the current group. A die above every
+/// threshold does nothing, so the dice left after the last band are dropped.
+fn resolve_sorted_saves(
+    layers: &[Option<Vec<f64>>],
+    thresholds: &[f64],
+    fail: impl Fn(&[f64], f64) -> Vec<f64>,
+) -> Vec<f64> {
+    let mut current: Vec<Option<Vec<f64>>> = layers.to_vec();
+    let mut below = 0.0;
+    for &threshold in thresholds {
+        // The chance a die left above the last band falls in this one.
+        let q = (threshold - below) / (1.0 - below);
+        let mut next: Vec<Option<Vec<f64>>> = Vec::new();
+        for (left, layer) in current.iter().enumerate() {
+            let Some(layer) = layer else {
+                continue;
+            };
+            let mut state = layer.clone();
+            let mut choose = 1.0;
+            for k in 0..=left {
+                if k > 0 {
+                    state = fail(&state, threshold);
+                    choose = (choose * (left - k + 1) as f64) / k as f64;
+                }
+                let weight = choose * q.powf(k as f64) * (1.0 - q).powf((left - k) as f64);
+                if weight == 0.0 {
+                    continue;
+                }
+                if next.len() <= left - k {
+                    next.resize(left - k + 1, None);
+                }
+                let into = next[left - k].get_or_insert_with(|| vec![0.0; state.len()]);
+                for (id, &p) in state.iter().enumerate() {
+                    into[id] += weight * p;
+                }
+            }
+        }
+        current = next;
+        below = threshold;
+    }
+    let mut out = vec![0.0; layers.iter().flatten().next().map_or(0, Vec::len)];
+    for layer in current.iter().flatten() {
+        for (id, &p) in layer.iter().enumerate() {
+            out[id] += p;
+        }
+    }
+    out
 }
 
 fn summarize_groups(
