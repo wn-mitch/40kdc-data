@@ -9,10 +9,13 @@ import {
   type AllocationSequenceOutput,
   type AttachedAllocationOutput,
   attributeStages,
+  crunchModel,
   loadoutHitModifier,
   profileApplicableBuffs,
   profileEngineInput,
+  stageDistributions,
   type AttributedStage,
+  type StageDistributions,
   type Buff,
   type Dataset,
   type EngineContext,
@@ -280,6 +283,53 @@ export function killOdds(ds: Dataset, lines: readonly LineResult[], leader: Atta
       expectedDealt: out.damageDealt,
       ...(leader && "groups" in out ? { leaderKilled: out.groups[out.groups.length - 1]!.modelsDestroyedDistribution[1] ?? 0 } : {}),
     };
+  } catch (err) {
+    return { error: (err as Error).message };
+  }
+}
+
+/** One stage's exact spread: the probability of each count, index = count, and its mean. */
+export type StageSpread = { distribution: number[]; mean: number } | { error: string };
+
+const STAGES: ReadonlyArray<keyof StageDistributions> = ["attacks", "hits", "wounds", "unsaved", "damage", "after-fnp"];
+
+/**
+ * The exact spread of one stage over `lines`, whose attacks are independent. Attacks through damage
+ * after Feel No Pain come from each group's attack model; damage dealt and models killed from the
+ * exact allocation of the lines in turn, as {@link killOdds} counts them. `expected` is the value
+ * the table shows: a spread whose mean differs from it would describe another number, so it is
+ * refused rather than shown (the projection prices something the exact model does not).
+ */
+export function stageSpread(
+  ds: Dataset,
+  lines: readonly LineResult[],
+  stage: AttributedStage["name"],
+  expected: number | undefined,
+  leader: AttachedLeader | null = null,
+  bearers: TargetBearers = [],
+): StageSpread {
+  const inputs = lines.flatMap((line) => line.inputs ?? []);
+  if (inputs.length === 0) return { error: "no attacks to spread" };
+  const meanOf = (distribution: readonly number[]) => distribution.reduce((sum, p, k) => sum + p * k, 0);
+  try {
+    if (stage === "damage-dealt" || stage === "models-killed") {
+      const out = allocateVolley(ds, inputs, leader, bearers);
+      const distribution = stage === "models-killed" ? out.modelsDestroyedDistribution : out.woundsDealtDistribution;
+      return { distribution, mean: meanOf(distribution) };
+    }
+    if (!STAGES.includes(stage as keyof StageDistributions)) return { error: `no spread for ${stage}` };
+    let distribution = [1];
+    for (const input of inputs) {
+      const one = stageDistributions(crunchModel(input, ds).model)[stage as keyof StageDistributions];
+      const next = new Array<number>(distribution.length + one.length - 1).fill(0);
+      distribution.forEach((p, i) => { if (p !== 0) one.forEach((q, j) => { next[i + j]! += p * q; }); });
+      distribution = next;
+    }
+    const mean = meanOf(distribution);
+    if (expected !== undefined && Math.abs(mean - expected) > 1e-6 * Math.max(1, Math.abs(expected))) {
+      return { error: "the projection prices something the exact spread does not model" };
+    }
+    return { distribution, mean };
   } catch (err) {
     return { error: (err as Error).message };
   }

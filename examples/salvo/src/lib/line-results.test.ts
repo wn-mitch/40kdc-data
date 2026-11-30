@@ -11,7 +11,7 @@ import {
   type EngineContext,
 } from "@alpaca-software/40kdc-data";
 
-import { atLeast, crunchLines, killOdds, type AttachedLeader } from "./line-results.js";
+import { atLeast, crunchLines, killOdds, stageSpread, type AttachedLeader } from "./line-results.js";
 import { enabledLeverBuffs, leaderTarget, memberLevers, memberUnits, memberWargear } from "./output-model.js";
 import { stageOf } from "./projection-model.js";
 import { defaultWeaponCount, lineId, lineRows, memberCounts, selectLines, weaponLines } from "./weapon-lines.js";
@@ -241,5 +241,31 @@ describe("kill odds of the combined volley", () => {
     expect(stageOf(line.attributed, "models-killed")!.expected).toBeCloseTo(alone.expectedKilled, 9);
     const unled = salvoUnit("eliminator-squad", "adeptus-astartes", "shooting", loadout).results.find((result) => result.weaponId === line.weaponId)!;
     expect(stageOf(unled.attributed, "models-killed")!.expected).not.toBeCloseTo(alone.expectedKilled, 3);
+  });
+});
+
+describe("stage spreads", () => {
+  it("spreads each stage exactly around the value the table shows", () => {
+    const { results } = salvoUnit("intercessor-squad", "adeptus-astartes", "shooting");
+    const line = results.find((result) => result.weaponId === "bolt-rifle-intercessor-squad" && !result.error && result.models > 0)!;
+    const attacks = stageOf(line.attributed, "attacks")!.expected;
+    const hits = stageOf(line.attributed, "hits")!.expected;
+    // A fixed Attacks weapon without Sustained Hits: hits are binomial in the attacks.
+    const spread = stageSpread(ds, [line], "hits", hits);
+    if ("error" in spread) throw new Error(spread.error);
+    const p = hits / attacks;
+    const choose = (n: number, k: number): number => (k === 0 ? 1 : (choose(n, k - 1) * (n - k + 1)) / k);
+    spread.distribution.forEach((q, k) => expect(q).toBeCloseTo(choose(attacks, k) * p ** k * (1 - p) ** (attacks - k), 12));
+    for (const stage of ["attacks", "wounds", "unsaved", "damage", "after-fnp"] as const) {
+      const out = stageSpread(ds, [line], stage, stageOf(line.attributed, stage)!.expected);
+      if ("error" in out) throw new Error(`${stage}: ${out.error}`);
+      expect(out.distribution.reduce((sum, q) => sum + q, 0)).toBeCloseTo(1, 12);
+    }
+    // A spread whose mean is not the table's value is refused, not shown.
+    expect(stageSpread(ds, [line], "hits", hits + 1)).toHaveProperty("error");
+    // Damage dealt and kills are the exact allocation's.
+    const killed = stageSpread(ds, [line], "models-killed", undefined);
+    if ("error" in killed) throw new Error(killed.error);
+    expect(killed.mean).toBeCloseTo(allocateSequence(line.inputs!, ds).modelsDestroyed, 12);
   });
 });

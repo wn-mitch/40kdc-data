@@ -23,7 +23,8 @@
   import WeaponCards from "./weapon-cards.svelte";
   import ResultDock from "./result-dock.svelte";
   import KillOddsPanel from "./kill-odds.svelte";
-  import { killOdds } from "./line-results.js";
+  import StageSpreadPanel from "./stage-spread.svelte";
+  import { killOdds, stageSpread, type LineResult, type StageSpread } from "./line-results.js";
   import { bearerGroups, bodyguardOnlyDefences, leaderOwnDefences, type BearerGroup, type DefenderBuild } from "./defender.js";
   import {
     defaultWeaponCount,
@@ -355,6 +356,28 @@
     }
   });
 
+  // The cell whose exact spread is open, `rowId:stage`; one at a time.
+  let openSpread = $state<string | null>(null);
+  function toggleSpread(key: string, e: Event): void {
+    // A click inside the open popover leaves it open.
+    if ((e.target as Element | null)?.closest?.(".spread-pop")) return;
+    e.stopPropagation();
+    openSpread = openSpread === key ? null : key;
+  }
+  const COMBINED_ROW = "__combined__";
+  /** The spread of one stage over `lines`; the Combined row's leaves out mortal wounds from abilities. */
+  function spreadOf(rowId: string, s: AttributedStage): StageSpread {
+    const combined = rowId === COMBINED_ROW;
+    if (combined && mortalLine.damage > 0 && ["damage", "after-fnp", "damage-dealt", "models-killed"].includes(s.name)) {
+      return { error: "mortal wounds from abilities are not in the exact spread" };
+    }
+    const lines: LineResult[] = combined
+      ? lineResults.filter((r) => included(r.id) && !r.error)
+      : lineResults.filter((r) => r.id === rowId && !r.error);
+    const exactStage = s.name === "damage-dealt" || s.name === "models-killed";
+    return stageSpread(ds, lines, s.name, exactStage ? undefined : s.expected, attachedLeader, bearers);
+  }
+
   let showDebug = $state(false);
   let copied = $state(false);
 
@@ -380,10 +403,29 @@
   }
 </script>
 
-{#snippet numCell(s: AttributedStage | undefined, dimmed: boolean, openLeft: boolean, headline = false)}
-  <td class="value numcell" class:dim-cell={dimmed} class:headline tabindex={s && !dimmed ? 0 : -1}>
+{#snippet numCell(s: AttributedStage | undefined, dimmed: boolean, openLeft: boolean, headline = false, rowId: string | null = null)}
+  {@const key = rowId !== null && s ? `${rowId}:${s.name}` : null}
+  {@const open = key !== null && openSpread === key}
+  <td
+    class="value numcell"
+    class:dim-cell={dimmed}
+    class:headline
+    class:spreadable={key !== null && !dimmed}
+    class:open
+    tabindex={s && !dimmed ? 0 : -1}
+    aria-expanded={key !== null && !dimmed ? open : undefined}
+    onclick={key !== null && !dimmed ? (e) => toggleSpread(key, e) : undefined}
+    onkeydown={key !== null && !dimmed ? (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); toggleSpread(key, e); } } : undefined}
+  >
     {s ? fmt(s.expected) : "—"}
-    {#if s && !dimmed}
+    {#if s && open}
+      <span class="lift-pop spread-pop" class:left={openLeft} class:up={rowId === COMBINED_ROW} {@attach (node) => node.scrollIntoView({ block: "nearest" })}>
+        <StageSpreadPanel spread={spreadOf(rowId!, s)} label={STAGE_COLUMNS.find((col) => col.name === s.name)?.full ?? s.name} />
+        {#if s.name === "damage-dealt" && rowId !== COMBINED_ROW}
+          <span class="pop-intrinsics">Exact, with damage past a model's last wound lost; the cell is the expected-value estimate the loadout ranks by.</span>
+        {/if}
+      </span>
+    {:else if s && !dimmed}
       <span class="lift-pop" class:left={openLeft}>
         <span class="pop-head">{s.name}</span>
         {#if s.detail}<span class="pop-detail">{s.detail}</span>{/if}
@@ -397,10 +439,13 @@
         {#if s.intrinsics.length}
           <span class="pop-intrinsics">weapon: {s.intrinsics.join(", ")}</span>
         {/if}
+        {#if key !== null}<span class="pop-intrinsics">Click for the exact spread.</span>{/if}
       </span>
     {/if}
   </td>
 {/snippet}
+
+<svelte:window onclick={() => (openSpread = null)} onkeydown={(e) => { if (e.key === "Escape") openSpread = null; }} />
 
 {#snippet usage(r: { id: string; models: number; ownerMemberId: string; weaponId: string; groups?: LineGroup[] })}
   {#if !selection.value?.firing.has(r.id)}
@@ -452,6 +497,7 @@
     {setCarried}
     {labelForSource}
     {usage}
+    {spreadOf}
   />
 
   <div class="proj-table-wrap">
@@ -499,6 +545,8 @@
               r.error ? undefined : stageOf(r.attributed, col.name),
               !included(r.id) || !!r.error,
               idx >= 4,
+              false,
+              r.id,
             )}
           {/each}
         </tr>
@@ -522,7 +570,7 @@
         <td>Combined</td>
         <td></td>
         {#each STAGE_COLUMNS as col, idx (col.name)}
-          {@render numCell(stageOf(aggregate, col.name), false, idx >= 4, col.name === "damage-dealt" || col.name === "models-killed")}
+          {@render numCell(stageOf(aggregate, col.name), false, idx >= 4, col.name === "damage-dealt" || col.name === "models-killed", COMBINED_ROW)}
         {/each}
       </tr>
     </tbody>
@@ -611,7 +659,23 @@
   }
   .lift-pop.left { left: auto; right: 0; }
   .numcell:hover .lift-pop,
-  .numcell:focus-within .lift-pop { display: block; }
+  .numcell:focus-within .lift-pop,
+  .numcell.open .spread-pop { display: block; }
+  .numcell.spreadable { cursor: pointer; }
+  .numcell.spreadable:hover,
+  .numcell.open { text-decoration: underline dotted; text-underline-offset: 3px; }
+  .spread-pop {
+    min-width: 240px;
+    max-width: 320px;
+    max-height: 320px;
+    overflow-y: auto;
+    cursor: default;
+    color: var(--text);
+    font-weight: 400;
+    text-decoration: none;
+  }
+  /* The Combined row is the table's last: its spread opens above it. */
+  .spread-pop.up { top: auto; bottom: 100%; margin: 0 0 2px; }
   .pop-head {
     display: block;
     font-weight: 600;
