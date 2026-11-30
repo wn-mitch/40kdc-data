@@ -45,6 +45,7 @@ export {
   allocateModel,
   allocateAttached,
   allocateSequence,
+  stageDistributions,
   MAX_ATTACHED_STATES,
   MAX_EVENT_WORK,
   type AttachedAllocationOutput,
@@ -53,4 +54,5 @@ export {
   type AllocationOutput,
   type AllocationSequenceOutput,
   type DamageZeroing,
+  type StageDistributions,
 } from "./allocation.js";

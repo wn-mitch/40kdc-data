@@ -848,3 +848,85 @@ function summarizeGroups(final: readonly number[], geometry: readonly GroupGeome
     groups: byGroup.map((distribution) => ({ modelsDestroyedDistribution: distribution })),
   };
 }
+
+/** {@link stageDistributions}' result: for each stage, the probability of each count, index = count. */
+export type StageDistributions = Record<"attacks" | "hits" | "wounds" | "unsaved" | "damage" | "after-fnp", number[]>;
+
+/**
+ * The exact spread of one line's attacks, hits, wounds, unsaved wounds, damage and damage after
+ * Feel No Pain, each as the engine's stage counts it: hits include Sustained Hits' extra hits,
+ * wounds Lethal Hits' and critical wounds, unsaved leaves out Devastating Wounds' mortal wounds,
+ * and damage adds the mortal wounds of Devastating Wounds and of abilities, before any is lost to
+ * a model's last wound. Attacks are independent, so each stage is the attack-count mixture of one
+ * attack's spread. Throws on what the exact allocation does not model.
+ */
+export function stageDistributions(model: AttackModel): StageDistributions {
+  if (model.unmodelled.length > 0) throw new Error(`stage distributions: ${model.unmodelled.join(", ")} not modelled`);
+  const times = (a: readonly number[], b: readonly number[]): number[] => {
+    const out = new Array<number>(a.length + b.length - 1).fill(0);
+    a.forEach((p, i) => { if (p !== 0) b.forEach((q, j) => { out[i + j]! += p * q; }); });
+    return out;
+  };
+  const plus = (into: number[], from: readonly number[], weight: number): number[] => {
+    const out = [...into];
+    from.forEach((p, i) => { out[i] = (out[i] ?? 0) + weight * p; });
+    return Array.from(out, (p) => p ?? 0);
+  };
+  const raise = (base: readonly number[], n: number): number[] => {
+    let out = [1];
+    for (let index = 0; index < n; index += 1) out = times(out, base);
+    return out;
+  };
+  const counts = attackCounts(model);
+  const mixture = (one: readonly number[]): number[] => {
+    let out: number[] = [0];
+    let acc = [1];
+    const most = Math.max(...counts.keys());
+    for (let attacks = 0; attacks <= most; attacks += 1) {
+      const weight = counts.get(attacks) ?? 0;
+      if (weight > 0) out = plus(out, acc, weight);
+      if (attacks < most) acc = times(acc, one);
+    }
+    return out;
+  };
+  const sustained = model.sustainedStat == null ? [[0, 1] as [number, number]] : quantityDistribution(model.sustainedStat);
+  const normalHit = model.torrent ? 1 : model.hit.pass - model.hit.crit;
+  const critHit = model.torrent ? 0 : model.hit.crit;
+  // One attack's count, from what its normal hit, its critical hit and each extra hit add.
+  const oneAttack = (normal: readonly number[], critical: readonly number[], extra: readonly number[]): number[] => {
+    let out = plus([1 - normalHit - critHit], normal, normalHit);
+    for (const [count, probability] of sustained) out = plus(out, times(critical, raise(extra, integral(count, "Sustained Hits"))), critHit * probability);
+    return out;
+  };
+  const wounded = [1 - model.wound.pass, model.wound.pass];
+  // Damage and damage after Feel No Pain from one attack's events: normal, second (critical or
+  // Devastating) and one-Damage mortal wounds.
+  const events = trim(perAttack(model));
+  const second = model.criticalWound?.damage ?? model.damage;
+  const spread = (damage: AttackModel["damage"]) => {
+    const out: number[] = [];
+    for (const { value, probability } of damage) out[integral(value, "Damage")] = (out[integral(value, "Damage")] ?? 0) + probability;
+    return Array.from(out, (p) => p ?? 0);
+  };
+  const fromEvents = (normal: readonly number[], critical: readonly number[], mortal: readonly number[]): number[] => {
+    let out: number[] = [0];
+    events.forEach((row, n) => row.forEach((cell, c) => cell.forEach((p, m) => {
+      if (p !== 0) out = plus(out, times(times(raise(normal, n), raise(critical, c)), raise(mortal, m)), p);
+    })));
+    return out;
+  };
+  const unsavedPerAttack: number[] = [0];
+  events.forEach((row, n) => row.forEach((cell, c) => cell.forEach((p) => {
+    const k = n + (model.devastating ? 0 : c);
+    unsavedPerAttack[k] = (unsavedPerAttack[k] ?? 0) + p;
+  })));
+  const secondLost = model.devastating ? model.mortalWoundLost : model.woundLost;
+  return {
+    attacks: Array.from({ length: Math.max(...counts.keys()) + 1 }, (_, k) => counts.get(k) ?? 0),
+    hits: mixture(oneAttack([0, 1], [0, 1], [0, 1])),
+    wounds: mixture(oneAttack(wounded, model.lethal ? [0, 1] : wounded, wounded)),
+    unsaved: mixture(Array.from(unsavedPerAttack, (p) => p ?? 0)),
+    damage: mixture(fromEvents(spread(model.damage), spread(second), [0, 1])),
+    "after-fnp": mixture(fromEvents(woundsLost(model.damage, model.woundLost), woundsLost(second, secondLost), [1 - model.mortalWoundLost, model.mortalWoundLost])),
+  };
+}
