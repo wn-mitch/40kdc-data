@@ -24368,6 +24368,138 @@
         "needKeys": [],
         "activatable": []
       }
+    },
+    {
+      "caseId": "canonical/weapon-type-gate/reroll-melee",
+      "abilityId": "weapon-type-gate-example",
+      "source": {
+        "kind": "ability",
+        "abilityId": "weapon-type-gate-example",
+        "abilityKind": "unit"
+      },
+      "effect": {
+        "type": "re-roll",
+        "target": "this-unit",
+        "modifier": {
+          "roll": "hit",
+          "subset": "ones",
+          "weapons": {
+            "type": "melee"
+          }
+        }
+      },
+      "context": {
+        "phase": "shooting"
+      },
+      "perspective": "attacker",
+      "expected": {
+        "applied": [
+          {
+            "type": "reroll",
+            "roll": "hit",
+            "subset": "ones"
+          }
+        ],
+        "unsupportedReasons": [],
+        "unsupportedScopes": [],
+        "needKeys": [],
+        "activatable": [],
+        "applicableWhen": [
+          {
+            "phases": [
+              "fight"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "caseId": "canonical/weapon-type-gate/hit-mod-ranged",
+      "abilityId": "weapon-type-gate-example",
+      "source": {
+        "kind": "ability",
+        "abilityId": "weapon-type-gate-example",
+        "abilityKind": "unit"
+      },
+      "effect": {
+        "type": "roll-modifier",
+        "target": "this-unit",
+        "modifier": {
+          "roll": "hit",
+          "operation": "add",
+          "value": 1,
+          "weapons": {
+            "type": "ranged"
+          }
+        }
+      },
+      "context": {
+        "phase": "fight"
+      },
+      "perspective": "attacker",
+      "expected": {
+        "applied": [
+          {
+            "type": "hit-mod",
+            "value": 1
+          }
+        ],
+        "unsupportedReasons": [],
+        "unsupportedScopes": [],
+        "needKeys": [],
+        "activatable": [],
+        "applicableWhen": [
+          {
+            "phases": [
+              "shooting"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "caseId": "canonical/weapon-type-gate/wound-mod-melee",
+      "abilityId": "weapon-type-gate-example",
+      "source": {
+        "kind": "ability",
+        "abilityId": "weapon-type-gate-example",
+        "abilityKind": "unit"
+      },
+      "effect": {
+        "type": "roll-modifier",
+        "target": "this-unit",
+        "modifier": {
+          "roll": "wound",
+          "operation": "add",
+          "value": 1,
+          "weapons": {
+            "type": "melee"
+          }
+        }
+      },
+      "context": {
+        "phase": "shooting"
+      },
+      "perspective": "attacker",
+      "expected": {
+        "applied": [
+          {
+            "type": "wound-mod",
+            "value": 1
+          }
+        ],
+        "unsupportedReasons": [],
+        "unsupportedScopes": [],
+        "needKeys": [],
+        "activatable": [],
+        "applicableWhen": [
+          {
+            "phases": [
+              "fight"
+            ]
+          }
+        ]
+      }
     }
   ]
 }

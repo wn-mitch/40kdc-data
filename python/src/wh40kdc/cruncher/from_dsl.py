@@ -994,7 +994,10 @@ def _translate_reroll(
         return
     damage_path = roll in ("hit", "wound", "save", "damage")
     applicability = combine_optional(
-        _attack_type_applicability(modifier), weapon_applicability(modifier)
+        combine_optional(
+            _attack_type_applicability(modifier), _weapon_type_applicability(modifier)
+        ),
+        weapon_applicability(modifier),
     )
     # Re-rolling a random Attacks characteristic: the engine re-rolls each model's dice below the
     # mean.
@@ -1134,7 +1137,7 @@ def _translate_roll_modifier(
     out["applied"].append(
         with_applicability(
             {"source": source, "contribution": {"type": contribution_type, "value": value}},
-            weapon_applicability(modifier),
+            combine_optional(_weapon_type_applicability(modifier), weapon_applicability(modifier)),
         )
     )
 
