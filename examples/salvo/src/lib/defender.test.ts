@@ -1,16 +1,22 @@
 import { describe, expect, it } from "vitest";
-import { Dataset, type Buff } from "@alpaca-software/40kdc-data";
+import { Dataset, type Buff, type Roster } from "@alpaca-software/40kdc-data";
+import { readFileSync } from "node:fs";
 
 import {
   activeSupport,
+  bearerGroups,
+  bodyguardOnlyDefences,
   defenderBuffs,
   defenderDetachments,
   defenderEnhancements,
   defenderLevers,
   defenderNeeds,
   defenderStratagems,
+  leaderOwnDefences,
+  rosterDefenderBuild,
   supportProviders,
   targetWargearChoices,
+  type DefenderBuild,
 } from "./defender.js";
 
 const ds = Dataset.embedded();
@@ -47,6 +53,57 @@ describe("defender build", () => {
     expect(defenderEnhancements(ds, squad, "gladius-task-force")).toEqual([]);
     expect(types(defenderBuffs(ds, squad, build, context)))
       .toEqual(types(defenderBuffs(ds, squad, { ...build, enhancementId: null }, context)));
+  });
+
+  it("gives the target the rules of a leader that reach its unit", () => {
+    const squad = ds.units.getInFaction("intercessor-squad", "adeptus-astartes")!;
+    expect(types(defenderBuffs(ds, squad, none, context))).not.toContain("feel-no-pain");
+    const fnp = defenderBuffs(ds, squad, { ...none, attachedUnitIds: ["captain-titus"] }, context)
+      .filter((buff) => buff.contribution.type === "feel-no-pain");
+    expect(fnp.map((buff) => buff.contribution)).toEqual([{ type: "feel-no-pain", threshold: 5 }]);
+    const invuln = defenderBuffs(ds, squad, { ...none, attachedUnitIds: ["azrael"] }, context)
+      .filter((buff) => buff.contribution.type === "invulnerable-save");
+    expect(invuln.map((buff) => buff.contribution)).toEqual([{ type: "invulnerable-save", threshold: 4 }]);
+  });
+
+  it("keeps a leader's personal defences on its own model", () => {
+    // Refuse to Yield gives the Gravis Captain alone -1 Damage.
+    const squad = ds.units.getInFaction("aggressor-squad", "adeptus-astartes")!;
+    const captain = ds.units.getInFaction("captain-in-gravis-armour", "adeptus-astartes")!;
+    expect(leaderOwnDefences(ds, squad, captain, none, context).map((buff) => buff.contribution))
+      .toEqual([{ type: "damage-reduction", value: 1 }]);
+    expect(types(defenderBuffs(ds, squad, { ...none, attachedUnitIds: [captain.id] }, context))).not.toContain("damage-reduction");
+  });
+
+  it("gives a leader only the wargear rules of the items it carries", () => {
+    // A Lieutenant takes a storm shield only as an option; out of the box it has no 4+ invulnerable save.
+    const squad = ds.units.getInFaction("intercessor-squad", "adeptus-astartes")!;
+    const lieutenant = ds.units.getInFaction("lieutenant", "adeptus-astartes")!;
+    expect(leaderOwnDefences(ds, squad, lieutenant, none, context)).toEqual([]);
+    // A Drukhari Archon carries its shadowfield, so its 4+ invulnerable save stays.
+    const archon = ds.units.getInFaction("archon", "drukhari")!;
+    const court = ds.units.getInFaction("hand-of-the-archon", "drukhari")!;
+    expect(leaderOwnDefences(ds, court, archon, none, context).map((buff) => buff.contribution)).toEqual([{ type: "invulnerable-save", threshold: 4 }]);
+  });
+
+  it("gives every model of a larger target the rules of the wargear they all carry by default", () => {
+    // Every Bullgryn carries a slabshield out of the box, at three models or at six.
+    const bullgryn = ds.units.getInFaction("bullgryn-squad", "astra-militarum")!;
+    for (const modelCount of [3, 6]) {
+      const build = { ...none, modelCount };
+      expect(types(defenderBuffs(ds, bullgryn, build, context))).toContain("wounds-characteristic");
+      expect(bearerGroups(ds, bullgryn, build, context)).toEqual([]);
+    }
+  });
+
+  it("keeps the Bodyguard's bearer-only wargear rules off its leader", () => {
+    // Five storm shields give every Terminator +1 Wounds; the Captain leading them carries none.
+    const terminators = ds.units.getAny("wolf-guard-terminators")!;
+    const captain = ds.units.getInFaction("captain-in-terminator-armour", "adeptus-astartes")!;
+    const build = { ...none, attachedUnitIds: [captain.id], wargear: { "storm-shield": 5 }, modelCount: 5 };
+    const buffs = defenderBuffs(ds, terminators, build, context);
+    expect(bodyguardOnlyDefences(ds, terminators, buffs).map((buff) => buff.contribution)).toEqual([{ type: "wounds-mod", value: 1 }]);
+    expect(types(leaderOwnDefences(ds, terminators, captain, build, context))).not.toContain("wounds-mod");
   });
 });
 
@@ -94,6 +151,26 @@ describe("the target's wargear", () => {
       expect(fromAbility(bare, "drones-tau-empire")).toEqual([]);
       expect(fromAbility(bare, "guardian-drone-tau-empire")).toEqual([]);
     }
+  });
+
+  it("gives a bearer's own wargear rule to the target only while every model carries the item", () => {
+    const terminators = ds.units.getAny("wolf-guard-terminators")!;
+    const shield = "storm-shield-wolf-guard-battle-leader-space-wolves";
+    const shields = (count: number) => defenderBuffs(ds, terminators, { ...none, wargear: { "storm-shield": count }, modelCount: 5 }, context);
+    expect(fromAbility(shields(5), shield)).toEqual([{ type: "wounds-mod", value: 1 }]);
+    expect(fromAbility(shields(2), shield)).toEqual([]);
+  });
+
+  it("puts a partly carried item's bearers in a group of their own, with its bearer-only rules", () => {
+    const groups = (id: string, build: Partial<DefenderBuild>) => bearerGroups(ds, ds.units.getAny(id)!, { ...none, ...build }, context)
+      .map((group) => ({ wargearId: group.wargearId, models: group.models, contributions: group.buffs.map((buff) => buff.contribution) }));
+    // One endurant shield among ten Navy Breachers.
+    expect(groups("imperial-navy-breachers", { modelCount: 10 })).toEqual([
+      { wargearId: "endurant-shield", models: 1, contributions: [{ type: "invulnerable-save", threshold: 4 }] },
+    ]);
+    // Every Terminator shielded: the unit has the rule, and no group is split off.
+    expect(groups("wolf-guard-terminators", { wargear: { "storm-shield": 5 }, modelCount: 5 })).toEqual([]);
+    expect(groups("wolf-guard-terminators", { wargear: { "storm-shield": 2 }, modelCount: 5 }).map((group) => group.models)).toEqual([2]);
   });
 });
 
@@ -144,5 +221,84 @@ describe("the target's optional abilities", () => {
 
   it("keeps a unit's own optional ability off until ticked", () => {
     expect(defenderLevers(ds, psyker, none, rolled(true)).buffs.find((lever) => lever.id === barrier)?.enabled).toBe(false);
+  });
+});
+
+describe("the leader's Enhancement", () => {
+  const unit = (id: string) => ds.units.getInFaction(id, "adeptus-astartes")!;
+  const contributions = (buffs: Buff[]) => buffs.map((buff) => buff.contribution);
+
+  it("gives the attached unit the effects it has on the unit", () => {
+    const build = { ...none, detachmentId: "gravis-linebreaker-force", attachedUnitIds: ["captain-in-gravis-armour"] };
+    const enhancement = "indefatigable-fortitude-gravis-linebreaker-force-adeptus-astartes";
+    expect(contributions(defenderBuffs(ds, unit("indomitor-kill-team"), build, context))).not.toContainEqual({ type: "wound-mod", value: -1 });
+    expect(contributions(defenderBuffs(ds, unit("indomitor-kill-team"), { ...build, leaderEnhancementId: enhancement }, context)))
+      .toContainEqual({ type: "wound-mod", value: -1 });
+  });
+
+  it("keeps the effects on the bearer on the leader's model", () => {
+    const build = { ...none, detachmentId: "gladius-task-force", attachedUnitIds: ["captain"], leaderEnhancementId: "artificer-armour-gladius-task-force-adeptus-astartes" };
+    const squad = unit("sword-brethren-squad");
+    expect(contributions(leaderOwnDefences(ds, squad, unit("captain"), build, context)))
+      .toEqual(expect.arrayContaining([{ type: "save-characteristic", value: 2 }, { type: "feel-no-pain", threshold: 5 }]));
+    expect(types(defenderBuffs(ds, squad, build, context))).not.toContain("feel-no-pain");
+  });
+});
+
+describe("the leader's Enhancement's optional abilities", () => {
+  it("offers them as levers whose unit-wide effects reach the unit when on", () => {
+    const squad = ds.units.getInFaction("celestian-sacresants", "adepta-sororitas")!;
+    const build = { ...none, detachmentId: "sanctified-orators", attachedUnitIds: ["canoness"], leaderEnhancementId: "hagiomnifex-upgrade-sanctified-orators-adepta-sororitas" };
+    const lever = defenderLevers(ds, squad, build, context).buffs.find((l) => l.id.startsWith("leader:") && l.buffs.some((b) => b.contribution.type === "wound-mod"))!;
+    expect(lever.enabled).toBe(false);
+    expect(types(defenderBuffs(ds, squad, build, context))).not.toContain("wound-mod");
+    expect(types(defenderBuffs(ds, squad, { ...build, leverOverrides: { [lever.id]: true } }, context))).toContain("wound-mod");
+  });
+
+  it("gives the bearer the effects on its own model when on", () => {
+    const squad = ds.units.getInFaction("custodian-guard-sodality", "adeptus-custodes")!;
+    const captain = ds.units.getInFaction("shield-captain", "adeptus-custodes")!;
+    const build = { ...none, detachmentId: "guardians-of-the-throne", attachedUnitIds: [captain.id], leaderEnhancementId: "eagles-eye-guardians-of-the-throne-adeptus-custodes" };
+    const lever = defenderLevers(ds, squad, build, context).buffs.find((l) => l.id.startsWith("leader:"))!;
+    const on = { ...build, leverOverrides: { [lever.id]: true } };
+    const invuln = (buffs: Buff[]) => buffs.filter((b) => b.contribution.type === "invulnerable-save").map((b) => b.contribution);
+    expect(invuln(leaderOwnDefences(ds, squad, captain, build, context))).toEqual([]);
+    expect(invuln(leaderOwnDefences(ds, squad, captain, on, context))).toEqual([{ type: "invulnerable-save", threshold: 3 }]);
+    expect(invuln(defenderBuffs(ds, squad, on, context))).toEqual([]);
+  });
+});
+
+describe("an imported target's build", () => {
+  const load = (name: string) => JSON.parse(readFileSync(new URL(`../../../../conformance/roster/${name}/expected.roster.json`, import.meta.url), "utf8")) as Roster;
+
+  it("takes the detachment that offers the unit's Enhancement from a list of several", () => {
+    const roster = load("custodes-nr-app-reference-entry");
+    expect(roster.detachments.map((d) => d.ref.id)).toEqual(["emissaries-imperatus", "honoured-companions", "might-of-the-moritoi"]);
+    const entry = roster.units.find((unit) => unit.ref.id === "telemon-heavy-dreadnought")!;
+    const build = rosterDefenderBuild(ds, roster, entry, ds.units.getInFaction("telemon-heavy-dreadnought", "adeptus-custodes")!);
+    expect(build.detachmentId).toBe("might-of-the-moritoi");
+    expect(build.enhancementId).toBe("augury-uplink-one-per-army-upgrade-might-of-the-moritoi-adeptus-custodes");
+  });
+
+  it("takes the detachment of the leader's Enhancement when the unit has none", () => {
+    const roster = load("custodes-nr-app-reference-entry");
+    const telemon = ds.units.getInFaction("telemon-heavy-dreadnought", "adeptus-custodes")!;
+    const bare = { ...roster.units.find((unit) => unit.ref.id === "telemon-heavy-dreadnought")!, enhancement: null };
+    const leaderEnhancement = "augury-uplink-one-per-army-upgrade-might-of-the-moritoi-adeptus-custodes";
+    // Without the leader's, the unit falls to the list's first detachment.
+    expect(rosterDefenderBuild(ds, roster, bare, telemon).detachmentId).toBe("emissaries-imperatus");
+    const build = rosterDefenderBuild(ds, roster, bare, telemon, leaderEnhancement);
+    expect(build.detachmentId).toBe("might-of-the-moritoi");
+    expect(build.enhancementId).toBeNull();
+  });
+
+  it("takes the wargear records a unit lists, and its default loadout when it lists none", () => {
+    const roster = load("sororitas-combat-patrol");
+    const squad = roster.units.find((unit) => unit.ref.id === "sanctuary-guardians-battle-sisters-squad")!;
+    const build = rosterDefenderBuild(ds, roster, squad, ds.units.getAny(squad.ref.id!)!);
+    expect(build.detachmentId).toBe("sanctuary-guardians");
+    expect(build.wargear?.["simulacrum-imperialis"]).toBe(1);
+    const canoness = roster.units.find((unit) => unit.ref.id === "sanctuary-canoness-adalya")!;
+    expect(rosterDefenderBuild(ds, roster, canoness, ds.units.getAny(canoness.ref.id!)!).wargear).toBeNull();
   });
 });

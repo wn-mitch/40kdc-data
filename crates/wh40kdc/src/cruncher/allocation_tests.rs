@@ -24,6 +24,7 @@ fn model() -> AttackModel {
             crit: 0.0,
         },
         devastating: false,
+        precision: false,
         unsaved: 1.0,
         damage: vec![(1.0, 1.0)],
         wound_lost: 1.0,
@@ -134,6 +135,24 @@ fn zeroes_the_first_attacks_a_unit_wide_defence_can_take() {
     assert_close(zeroed.models_destroyed, 8.0 / 9.0, 1e-12);
     let all = allocate_model_with(&attack, &zeroing(3, ZeroingPer::Unit)).unwrap();
     assert_eq!(all.damage_dealt, 0.0);
+}
+
+#[test]
+fn moves_a_spent_per_model_defences_attacks_to_an_untouched_model() {
+    // Three D1 attacks into two 2-wound models with a use each: the defender zeroes the first on
+    // one model and puts the second, while no model has lost a wound, on the other, which zeroes
+    // it too.
+    let d1 = AttackModel {
+        attacks_stat: json!(3),
+        damage: vec![(1.0, 1.0)],
+        wounds: 2,
+        model_count: 2,
+        ..model()
+    };
+    let per_model = allocate_model_with(&d1, &zeroing(1, ZeroingPer::Model)).unwrap();
+    assert_eq!(per_model.models_destroyed_distribution, vec![1.0, 0.0, 0.0]);
+    let per_unit = allocate_model_with(&d1, &zeroing(1, ZeroingPer::Unit)).unwrap();
+    assert_eq!(per_unit.models_destroyed_distribution, vec![0.0, 1.0, 0.0]);
 }
 
 #[test]

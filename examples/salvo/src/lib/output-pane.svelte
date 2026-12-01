@@ -17,10 +17,15 @@
     type StackableBuff,
     type EngineContext,
     type EngineInput,
+    type Unit,
   } from "@alpaca-software/40kdc-data";
   import EmptyState from "./EmptyState.svelte";
   import WeaponCards from "./weapon-cards.svelte";
   import ResultDock from "./result-dock.svelte";
+  import KillOddsPanel from "./kill-odds.svelte";
+  import StageSpreadPanel from "./stage-spread.svelte";
+  import { killOdds, stageSpread, type LineResult, type StageSpread } from "./line-results.js";
+  import { bearerGroups, bodyguardOnlyDefences, leaderOwnDefences, type BearerGroup, type DefenderBuild } from "./defender.js";
   import {
     defaultWeaponCount,
     editedCounts,
@@ -46,11 +51,15 @@
     unionLevers,
     coveringLever,
     synthTarget,
+    leaderTarget,
+    targetFeelNoPain,
     targetDefences,
   } from "./output-model.js";
   import {
+    targetWounds,
     STAGE_COLUMNS,
     aggregateStages,
+    withExactKills,
     fmt,
     fmtSigned,
     labelForSource as labelForSourceIn,
@@ -86,13 +95,37 @@
     ),
   );
 
-  const defensive = $derived(targetDefences(ds, salvo.targetUnitId, {
+  const defenderBuild = $derived<DefenderBuild>({
     detachmentId: salvo.defenderDetachmentId,
     stratagemIds: salvo.defenderStratagemIds,
     enhancementId: salvo.defenderEnhancementId,
     wargear: salvo.targetWargear,
+    modelCount: salvo.manualTarget.modelCount,
     leverOverrides: salvo.targetLeverOverrides,
-  }, context));
+    attachedUnitIds: salvo.targetMode !== "manual" && salvo.targetLeaderId ? [salvo.targetLeaderId] : [],
+    leaderEnhancementId: salvo.defenderLeaderEnhancementId,
+  });
+  const defensive = $derived(targetDefences(ds, salvo.targetUnitId, defenderBuild, context));
+  // The target's models whose wargear's bearer-only rules the rest lack: allocation groups of their own.
+  const bearers = $derived.by<BearerGroup[]>(() => {
+    const unit = salvo.targetUnitId ? ds.units.getAny(salvo.targetUnitId) : undefined;
+    try {
+      return unit ? bearerGroups(ds, unit, defenderBuild, context) : [];
+    } catch {
+      return [];
+    }
+  });
+  // The target's defences: its build's, and the Feel No Pain entered on its profile.
+  const defences = $derived<Buff[]>([...defensive.buffs, ...targetFeelNoPain(salvo.manualTarget)]);
+
+  const target = $derived(synthTarget(salvo.manualTarget));
+  // A CHARACTER leading the target is one more model: for the exact volley to destroy, and
+  // for Blast and Cleave, which count the whole attached unit.
+  const leader = $derived(salvo.targetMode !== "manual" ? leaderTarget(ds, salvo.targetLeaderId, salvo.manualTarget) : null);
+  const targetModels = $derived(salvo.manualTarget.modelCount + (leader ? 1 : 0));
+  // An attached unit has every keyword of its models (05.02.01), so a line's rolls, and the loadout
+  // scoring that picks the lines, read the leader's keywords too, as the exact kills do.
+  const lineTarget = $derived<Unit>(leader ? { ...target, keywords: leader.keywords } : target);
 
   // The ticked mortal-wound sources, after the target's Feel No Pain: a line of the combined total.
   const mortalSources = $derived(memberMortalSources(ds, {
@@ -102,8 +135,8 @@
     attachedUnitIds: salvo.attachedUnitIds,
     supportUnitIds: salvo.supportUnitIds,
     modelCounts: salvo.memberModelCounts,
-  }, { ...context, targetModelCount: salvo.manualTarget.modelCount }));
-  const mortalLine = $derived(mortalSourceLine(mortalSources.sources, new Set(salvo.mortalSourcesActive), defensive.buffs, context));
+  }, { ...context, targetModelCount: targetModels }));
+  const mortalLine = $derived(mortalSourceLine(mortalSources.sources, new Set(salvo.mortalSourcesActive), defences, context));
 
   /** The buffs one member attacks with: its enabled levers, the manual toggles and the target's defences. */
   function buffsOf(memberId: string): Buff[] {
@@ -111,11 +144,11 @@
     const isEnabled = (b: StackableBuff) => salvo.isBuffEnabled(b.id, b.enabled);
     // A manual toggle an enabled lever already grants would count the same effect twice.
     const manual = manualBuffs.filter((buff) => !coveringLever(buff, levers, isEnabled));
-    return [...enabledLeverBuffs(levers, isEnabled), ...manual, ...defensive.buffs];
+    return [...enabledLeverBuffs(levers, isEnabled), ...manual, ...defences];
   }
   const contextOf = (memberId: string) => perMember.find((member) => member.memberId === memberId)?.context ?? context;
   // The selected unit's buffs, for the single-weapon projection and the debug snapshot.
-  const allBuffs = $derived<Buff[]>(salvo.selectedUnitId ? buffsOf(salvo.selectedUnitId) : [...manualBuffs, ...defensive.buffs]);
+  const allBuffs = $derived<Buff[]>(salvo.selectedUnitId ? buffsOf(salvo.selectedUnitId) : [...manualBuffs, ...defences]);
 
   // The selected unit and its attached members.
   const memberUnits = $derived(resolveMembers(ds, salvo.selectedFactionId, [salvo.selectedUnitId, ...salvo.attachedUnitIds], salvo.memberModelCounts));
@@ -177,10 +210,28 @@
     countOverrides.set(line.ownerMemberId, editedCounts(memberUnits[index].loadout, counts[index], line.weaponId, n));
   }
 
+  // A line's context counts the leader among the target's models.
+  const lineContextOf = (memberId: string): EngineContext => (leader ? { ...contextOf(memberId), targetModelCount: targetModels } : contextOf(memberId));
+  // The leader's personal defences (a -1 Damage, an invulnerable save of its own) only its group takes.
+  const leaderBuffs = $derived.by<Buff[]>(() => {
+    const unit = salvo.targetUnitId ? ds.units.getAny(salvo.targetUnitId) : undefined;
+    const own = leader && salvo.targetLeaderId ? ds.units.getAny(salvo.targetLeaderId) : undefined;
+    if (!unit || !own) return [];
+    try {
+      return leaderOwnDefences(ds, unit, own, { detachmentId: salvo.defenderDetachmentId, stratagemIds: [], enhancementId: null, leaderEnhancementId: salvo.defenderLeaderEnhancementId, leverOverrides: salvo.targetLeverOverrides }, context);
+    } catch {
+      return [];
+    }
+  });
+  // The Bodyguard's rules for its own wargear's bearers, which the leader's group leaves out.
+  const bodyguardOnly = $derived.by<Buff[]>(() => {
+    const unit = leader && salvo.targetUnitId ? ds.units.getAny(salvo.targetUnitId) : undefined;
+    return unit ? bodyguardOnlyDefences(ds, unit, defensive.buffs) : [];
+  });
+  const attachedLeader = $derived(leader ? { unit: leader, buffs: leaderBuffs, bodyguardOnly } : null);
   // Which lines the models actually use, and with how many models: the
   // package's loadout scoring (Pistols or other ranged weapons per model, one
   // ordinary melee weapon per model), the same the damage matrix applies.
-  const target = $derived(synthTarget(salvo.manualTarget));
   const selection = $derived.by<{ value: LineSelection | null; error?: string }>(() => {
     if (!selectionValid) return { value: null };
     try {
@@ -193,9 +244,9 @@
             counts: counts[index],
             grants: wargear[index].grants,
             buffs: wargear[index].buffs,
-            context: contextOf(memberId),
+            context: lineContextOf(memberId),
           })),
-          target: { unit: target, modelCount: salvo.manualTarget.modelCount },
+          target: { unit: lineTarget, modelCount: salvo.manualTarget.modelCount },
           buffs: allBuffs,
           context,
         }),
@@ -233,9 +284,11 @@
         members: memberUnits,
         selection: selection.value,
         carried,
-        target: { unit: target, modelCount: salvo.manualTarget.modelCount },
+        target: { unit: lineTarget, modelCount: salvo.manualTarget.modelCount },
+        leader: attachedLeader,
+        bearers,
         buffsOf: (memberId) => wargearOf(memberId)?.wargear.buffs ?? buffsOf(memberId),
-        contextOf,
+        contextOf: lineContextOf,
       })
     : []);
 
@@ -244,18 +297,26 @@
     return labelForSourceIn(ds, s);
   }
 
+  // The Combined row's lines as one exact distribution of kills.
+  const odds = $derived(killOdds(ds, lineResults.filter((r) => included(r.id) && !r.error), attachedLeader, bearers));
+
   // The "Combined" row, decomposed the same way per-line cells are (see
-  // aggregateStages for the additive vs models-killed math).
-  const aggregate = $derived.by<AttributedStage[]>(() =>
-    aggregateStages(
+  // aggregateStages for the additive vs models-killed math). Its damage dealt and kills are the
+  // exact volley's when the allocation takes every source: it leaves out mortal wounds from
+  // outside the attacks.
+  const aggregate = $derived.by<AttributedStage[]>(() => {
+    const stages = aggregateStages(
       [
         ...lineResults.filter((r) => included(r.id) && !r.error),
         ...(mortalLine.damage > 0 ? [{ attributed: mortalSourceStages(mortalLine) }] : []),
       ],
-      salvo.manualTarget.W,
-      salvo.manualTarget.modelCount,
-    ),
-  );
+      targetWounds(salvo.manualTarget.W, defences, context),
+      targetModels,
+    );
+    return odds && !("error" in odds) && mortalLine.damage === 0
+      ? withExactKills(stages, { damageDealt: odds.expectedDealt, modelsKilled: odds.expectedKilled })
+      : stages;
+  });
 
   const projection = $derived.by(() => {
     if (!selectionValid) return { error: "Selected abilities exceed an allowance or lack a required provider." };
@@ -272,7 +333,7 @@
           profileIndex: salvo.selectedProfileIndex,
         },
         target: {
-          unit: target,
+          unit: lineTarget,
           profileIndex: 0,
           modelCount: salvo.manualTarget.modelCount,
         },
@@ -294,6 +355,28 @@
       return { value: null, error: (err as Error).message };
     }
   });
+
+  // The cell whose exact spread is open, `rowId:stage`; one at a time.
+  let openSpread = $state<string | null>(null);
+  function toggleSpread(key: string, e: Event): void {
+    // A click inside the open popover leaves it open.
+    if ((e.target as Element | null)?.closest?.(".spread-pop")) return;
+    e.stopPropagation();
+    openSpread = openSpread === key ? null : key;
+  }
+  const COMBINED_ROW = "__combined__";
+  /** The spread of one stage over `lines`; the Combined row's leaves out mortal wounds from abilities. */
+  function spreadOf(rowId: string, s: AttributedStage): StageSpread {
+    const combined = rowId === COMBINED_ROW;
+    if (combined && mortalLine.damage > 0 && ["damage", "after-fnp", "damage-dealt", "models-killed"].includes(s.name)) {
+      return { error: "mortal wounds from abilities are not in the exact spread" };
+    }
+    const lines: LineResult[] = combined
+      ? lineResults.filter((r) => included(r.id) && !r.error)
+      : lineResults.filter((r) => r.id === rowId && !r.error);
+    const exactStage = s.name === "damage-dealt" || s.name === "models-killed";
+    return stageSpread(ds, lines, s.name, exactStage ? undefined : s.expected, attachedLeader, bearers);
+  }
 
   let showDebug = $state(false);
   let copied = $state(false);
@@ -320,10 +403,29 @@
   }
 </script>
 
-{#snippet numCell(s: AttributedStage | undefined, dimmed: boolean, openLeft: boolean, headline = false)}
-  <td class="value numcell" class:dim-cell={dimmed} class:headline tabindex={s && !dimmed ? 0 : -1}>
+{#snippet numCell(s: AttributedStage | undefined, dimmed: boolean, openLeft: boolean, headline = false, rowId: string | null = null)}
+  {@const key = rowId !== null && s ? `${rowId}:${s.name}` : null}
+  {@const open = key !== null && openSpread === key}
+  <td
+    class="value numcell"
+    class:dim-cell={dimmed}
+    class:headline
+    class:spreadable={key !== null && !dimmed}
+    class:open
+    tabindex={s && !dimmed ? 0 : -1}
+    aria-expanded={key !== null && !dimmed ? open : undefined}
+    onclick={key !== null && !dimmed ? (e) => toggleSpread(key, e) : undefined}
+    onkeydown={key !== null && !dimmed ? (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); toggleSpread(key, e); } } : undefined}
+  >
     {s ? fmt(s.expected) : "—"}
-    {#if s && !dimmed}
+    {#if s && open}
+      <span class="lift-pop spread-pop" class:left={openLeft} class:up={rowId === COMBINED_ROW} {@attach (node) => node.scrollIntoView({ block: "nearest" })}>
+        <StageSpreadPanel spread={spreadOf(rowId!, s)} label={STAGE_COLUMNS.find((col) => col.name === s.name)?.full ?? s.name} />
+        {#if s.name === "damage-dealt" && rowId !== COMBINED_ROW}
+          <span class="pop-intrinsics">Exact, with damage past a model's last wound lost; the cell is the expected-value estimate the loadout ranks by.</span>
+        {/if}
+      </span>
+    {:else if s && !dimmed}
       <span class="lift-pop" class:left={openLeft}>
         <span class="pop-head">{s.name}</span>
         {#if s.detail}<span class="pop-detail">{s.detail}</span>{/if}
@@ -337,10 +439,13 @@
         {#if s.intrinsics.length}
           <span class="pop-intrinsics">weapon: {s.intrinsics.join(", ")}</span>
         {/if}
+        {#if key !== null}<span class="pop-intrinsics">Click for the exact spread.</span>{/if}
       </span>
     {/if}
   </td>
 {/snippet}
+
+<svelte:window onclick={() => (openSpread = null)} onkeydown={(e) => { if (e.key === "Escape") openSpread = null; }} />
 
 {#snippet usage(r: { id: string; models: number; ownerMemberId: string; weaponId: string; groups?: LineGroup[] })}
   {#if !selection.value?.firing.has(r.id)}
@@ -392,6 +497,7 @@
     {setCarried}
     {labelForSource}
     {usage}
+    {spreadOf}
   />
 
   <div class="proj-table-wrap">
@@ -439,6 +545,8 @@
               r.error ? undefined : stageOf(r.attributed, col.name),
               !included(r.id) || !!r.error,
               idx >= 4,
+              false,
+              r.id,
             )}
           {/each}
         </tr>
@@ -462,12 +570,14 @@
         <td>Combined</td>
         <td></td>
         {#each STAGE_COLUMNS as col, idx (col.name)}
-          {@render numCell(stageOf(aggregate, col.name), false, idx >= 4, col.name === "damage-dealt" || col.name === "models-killed")}
+          {@render numCell(stageOf(aggregate, col.name), false, idx >= 4, col.name === "damage-dealt" || col.name === "models-killed", COMBINED_ROW)}
         {/each}
       </tr>
     </tbody>
   </table>
   </div>
+
+  <KillOddsPanel {odds} modelCount={targetModels} leaderName={leader?.name ?? null} mortalsLeftOut={mortalLine.damage > 0} />
 
   <div class="row debug-row">
     <button aria-expanded={showDebug} onclick={() => (showDebug = !showDebug)}>
@@ -480,7 +590,7 @@
     <span class="dim">{allBuffs.length} {allBuffs.length === 1 ? "modifier" : "modifiers"} in play</span>
   </div>
 
-  <ResultDock {aggregate} modelCount={salvo.manualTarget.modelCount} />
+  <ResultDock {aggregate} modelCount={targetModels} {odds} />
 
   {#if showDebug && resolved.error}
     <p class="error" role="alert">Resolving modifiers failed: {resolved.error}</p>
@@ -549,7 +659,23 @@
   }
   .lift-pop.left { left: auto; right: 0; }
   .numcell:hover .lift-pop,
-  .numcell:focus-within .lift-pop { display: block; }
+  .numcell:focus-within .lift-pop,
+  .numcell.open .spread-pop { display: block; }
+  .numcell.spreadable { cursor: pointer; }
+  .numcell.spreadable:hover,
+  .numcell.open { text-decoration: underline dotted; text-underline-offset: 3px; }
+  .spread-pop {
+    min-width: 240px;
+    max-width: 320px;
+    max-height: 320px;
+    overflow-y: auto;
+    cursor: default;
+    color: var(--text);
+    font-weight: 400;
+    text-decoration: none;
+  }
+  /* The Combined row is the table's last: its spread opens above it. */
+  .spread-pop.up { top: auto; bottom: 100%; margin: 0 0 2px; }
   .pop-head {
     display: block;
     font-weight: 600;

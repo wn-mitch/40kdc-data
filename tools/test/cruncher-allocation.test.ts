@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 
-import { allocate, allocateModel, type DamageZeroing } from "../src/cruncher/allocation.js";
+import { allocate, allocateAttached, allocateModel, allocateSequence, type DamageZeroing } from "../src/cruncher/allocation.js";
 import { crunch, type Buff, type EngineInput } from "../src/cruncher/index.js";
 import { Dataset } from "../src/data/dataset.js";
 import { quantityDistribution } from "../src/cruncher/damage-roll.js";
@@ -11,7 +11,7 @@ function model(overrides: Partial<AttackModel>): AttackModel {
   return {
     modelsFiring: 1, attacksStat: 1, attacksBonus: 0, rapidFireStat: null, torrent: false,
     hit: { pass: 1, crit: 0 }, sustainedStat: null, lethal: false, wound: { pass: 1, crit: 0 },
-    devastating: false, unsaved: 1, damage: [{ value: 1, probability: 1 }], woundLost: 1, mortalWoundLost: 1,
+    devastating: false, precision: false, unsaved: 1, damage: [{ value: 1, probability: 1 }], woundLost: 1, mortalWoundLost: 1,
     wounds: 1, modelCount: 1, rollMortals: { hit: 0, criticalHit: 0, wound: 0, criticalWound: 0, criticalWoundOfCriticalHit: 0 },
     unmodelled: [], ...overrides,
   };
@@ -40,7 +40,9 @@ function draw(random: () => number, distribution: Array<[number, number]>): numb
 /**
  * An independent simulation of the same attack sequence: every attack rolls in turn, normal damage
  * allocates as it lands, mortal wounds the attack's rolls inflict wait until all normal damage is
- * done and then land one wound at a time, and Devastating Wounds mortal wounds come last.
+ * done and then land one wound at a time, and Devastating Wounds mortal wounds come last. With a
+ * per-model defence, an attack that reaches an undamaged model with no use left goes to a model
+ * that has every use left, if any.
  */
 function simulate(attack: AttackModel, trials: number, seed: number, zeroing?: DamageZeroing): { damageDealt: number; modelsDestroyed: number } {
   const random = rng(seed);
@@ -55,15 +57,26 @@ function simulate(attack: AttackModel, trials: number, seed: number, zeroing?: D
     let left = attack.wounds;
     let removed = 0;
     let unused = zeroing?.uses ?? 0;
+    const perModel = zeroing?.per === "model" && zeroing.uses > 0;
+    // The other alive models that have lost no wounds and spent no use.
+    let fresh = perModel ? attack.modelCount - 1 : 0;
     const land = (lost: number, zeroable: boolean, roll = damage) => {
       if (alive === 0) return;
       if (zeroable && unused > 0) { unused -= 1; return; }
+      if (zeroable && perModel && left === attack.wounds && fresh > 0) { fresh -= 1; unused = zeroing!.uses - 1; return; }
       let wounds = 0;
       for (let point = draw(random, roll); point > 0; point -= 1) if (random() < lost) wounds += 1;
       const taken = Math.min(wounds, left);
       removed += taken;
       left -= taken;
-      if (left === 0) { alive -= 1; left = attack.wounds; if (zeroing?.per === "model") unused = zeroing.uses; }
+      if (left === 0) {
+        alive -= 1;
+        left = attack.wounds;
+        if (perModel) {
+          unused = fresh > 0 ? zeroing!.uses : 0;
+          if (fresh > 0) fresh -= 1;
+        }
+      }
     };
     let mortal = 0;
     let rolled = 0;
@@ -148,8 +161,14 @@ describe("allocateModel", () => {
     expect(allocateModel(attack, { zeroing: { uses: 3, per: "unit" } }).damageDealt).toBe(0);
   });
 
-  it("refills a per-model defence for each fresh model but never zeroes mortal wounds", () => {
+  it("moves a spent per-model defence's attacks to an untouched model, but never zeroes mortal wounds", () => {
+    // Three D1 attacks into two 2-wound models with a use each: the defender zeroes the first on one
+    // model and puts the second, while no model has lost a wound, on the other, which zeroes it too.
+    const d1 = model({ attacksStat: 3, damage: [{ value: 1, probability: 1 }], wounds: 2, modelCount: 2 });
+    expect(allocateModel(d1, { zeroing: { uses: 1, per: "model" } }).modelsDestroyedDistribution).toEqual([1, 0, 0]);
+    expect(allocateModel(d1, { zeroing: { uses: 1, per: "unit" } }).modelsDestroyedDistribution).toEqual([0, 1, 0]);
     // Two D2 attacks per model's worth: 4 attacks into two 2-wound models, each model zeroing one.
+    // Four D2 attacks into two 2-wound models: two are zeroed, two kill.
     const attack = model({ attacksStat: 4, damage: [{ value: 2, probability: 1 }], wounds: 2, modelCount: 2 });
     const perModel = allocateModel(attack, { zeroing: { uses: 1, per: "model" } });
     expect(perModel.modelsDestroyedDistribution).toEqual([0, 0, 1]);
@@ -192,13 +211,17 @@ describe("allocateModel", () => {
   for (const [name, overrides] of criticalChecks) {
     it(`agrees with a seeded simulation: ${name}`, () => {
       const attack = model(overrides);
-      const exact = allocateModel(attack, { zeroing: { uses: 1, per: "unit" } });
+      // Spending a use first is optimal only while every zeroable wound deals the same Damage.
+      const ownDamage = !attack.devastating && attack.criticalWound !== undefined && attack.criticalWound.damage[0]!.value !== attack.damage[0]!.value;
+      if (ownDamage) expect(() => allocateModel(attack, { zeroing: { uses: 1, per: "unit" } })).toThrow(/not modelled/);
+      const zeroing: DamageZeroing | undefined = ownDamage ? undefined : { uses: 1, per: "unit" };
+      const exact = allocateModel(attack, zeroing ? { zeroing } : {});
       const trials = 40_000;
-      const simulated = simulate(attack, trials, 0xc417, { uses: 1, per: "unit" });
+      const simulated = simulate(attack, trials, 0xc417, zeroing);
       expect(Math.abs(simulated.damageDealt - exact.damageDealt)).toBeLessThan((attack.modelCount * attack.wounds) * 4 / Math.sqrt(trials));
       expect(Math.abs(simulated.modelsDestroyed - exact.modelsDestroyed)).toBeLessThan(attack.modelCount * 4 / Math.sqrt(trials));
       // The critical branch matters: allocating every wound at the normal values disagrees.
-      const flattened = allocateModel({ ...attack, criticalWound: undefined }, { zeroing: { uses: 1, per: "unit" } });
+      const flattened = allocateModel({ ...attack, criticalWound: undefined }, zeroing ? { zeroing } : {});
       expect(Math.abs(flattened.damageDealt - exact.damageDealt)).toBeGreaterThan(0.05);
     });
   }
@@ -229,6 +252,22 @@ describe("allocate", () => {
   });
   const source = { kind: "ability", abilityId: "fabricated-plating", abilityKind: "unit" } as const;
   const zeroing = (uses: number, per: "unit" | "model"): Buff => ({ source, contribution: { type: "damage-zeroing", uses, per } });
+
+  it("refuses zeroing in an attached unit whose groups deal different Damage, or per model in a squad", () => {
+    // Bolters into five Intercessors led by a CHARACTER; the leader's -1 Damage makes its wounds differ.
+    const bolter = (buffs: Buff[], modelCount: number): EngineInput => ({
+      attacker: { weapon: ds.weapons.getAny("bolt-rifle")!.raw, profileIndex: 0 },
+      target: { unit: ds.units.getAny("intercessor-squad")!.raw, profileIndex: 0, modelCount },
+      modelsFiring: 5,
+      buffs,
+      context: { phase: "shooting", targetModelCount: 6 },
+    });
+    const groups = [{ character: false }, { character: true }];
+    const reduced: Buff = { source, contribution: { type: "damage-reduction", value: 1 } };
+    expect(() => allocateAttached([[bolter([zeroing(1, "unit")], 5), bolter([zeroing(1, "unit"), reduced], 1)]], groups, ds)).toThrow(/different Damage/);
+    expect(() => allocateAttached([[bolter([zeroing(1, "model")], 5), bolter([zeroing(1, "model")], 1)]], groups, ds)).toThrow(/several models/);
+    expect(allocateAttached([[bolter([zeroing(1, "unit")], 5), bolter([zeroing(1, "unit")], 1)]], groups, ds).groups).toHaveLength(2);
+  });
 
   it("takes damage zeroing from the defender's buffs, leaving the expected-value stages alone", () => {
     const plain = input([]);
@@ -387,5 +426,39 @@ describe("models-killed loses damage past a model's last wound", () => {
     expect(stage("after-fnp")).toBeCloseTo(100 / 27, 10);
     expect(stage("models-killed")).toBeCloseTo(50 / 27, 10);
     expect(allocate(input, embedded).modelsDestroyed).toBeCloseTo(50 / 27, 10);
+  });
+});
+
+describe("allocateSequence", () => {
+  const ds = Dataset.embedded();
+  const meltas = (modelsFiring: number): EngineInput => ({
+    attacker: { weapon: ds.weapons.getAny("multi-melta")!.raw, profileIndex: 0 },
+    target: { unit: ds.units.getAny("questoris-knight-magaera")!.raw, profileIndex: 0 },
+    modelsFiring,
+    buffs: [],
+    context: { phase: "shooting", attackerStationary: true, withinHalfRange: true },
+  });
+
+  it("fires each line into what the earlier lines left", () => {
+    // Attacks allocate one at a time, so two volleys of a weapon are one volley from twice the models.
+    const twice = allocateSequence([meltas(3), meltas(3)], ds);
+    const once = allocate(meltas(6), ds);
+    expect(twice.damageDealt).toBeCloseTo(once.damageDealt, 10);
+    twice.modelsDestroyedDistribution.forEach((p, killed) => expect(p).toBeCloseTo(once.modelsDestroyedDistribution[killed]!, 10));
+    // Each volley alone rarely deals the Knight's wounds; scoring the volleys apart understates the kill.
+    expect(twice.modelsDestroyed).toBeGreaterThan(2 * allocate(meltas(3), ds).modelsDestroyed + 0.01);
+  });
+
+  it("reads one line as allocate does, with the wounds dealt as a distribution", () => {
+    const out = allocateSequence([meltas(4)], ds);
+    const { woundsDealtDistribution, ...rest } = out;
+    expect(rest).toEqual(allocate(meltas(4), ds));
+    expect(woundsDealtDistribution.reduce((sum, p) => sum + p, 0)).toBeCloseTo(1, 10);
+    expect(woundsDealtDistribution.reduce((sum, p, wounds) => sum + p * wounds, 0)).toBeCloseTo(out.damageDealt, 10);
+  });
+
+  it("refuses lines aimed at different units", () => {
+    const boyz: EngineInput = { ...meltas(1), target: { unit: ds.units.getAny("boyz")!.raw, profileIndex: 0, modelCount: 10 } };
+    expect(() => allocateSequence([meltas(1), boyz], ds)).toThrow(/same unit/);
   });
 });

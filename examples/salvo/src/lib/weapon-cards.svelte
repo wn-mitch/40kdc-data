@@ -9,6 +9,8 @@
   import type { AttributedStage, BuffSource } from "@alpaca-software/40kdc-data";
 
   import type { LineResult } from "./output-model.js";
+  import type { StageSpread } from "./line-results.js";
+  import StageSpreadPanel from "./stage-spread.svelte";
   import { STAGE_COLUMNS, fmt, fmtSigned, srcKey, stageOf } from "./projection-model.js";
 
   let {
@@ -20,6 +22,7 @@
     setCarried,
     labelForSource,
     usage,
+    spreadOf,
   }: {
     lines: LineResult[];
     aggregate: AttributedStage[];
@@ -29,7 +32,12 @@
     setCarried: (line: LineResult, n: number) => void;
     labelForSource: (source: BuffSource) => string;
     usage: Snippet<[LineResult]>;
+    /** The exact spread of one stage on a line, or on the Combined card for `"__combined__"`. */
+    spreadOf: (rowId: string, stage: AttributedStage) => StageSpread;
   } = $props();
+
+  // The stage whose exact spread is open, `cardId:stage`; one at a time.
+  let openSpread = $state<string | null>(null);
 
   const expandedCards = new SvelteSet<string>();
   function toggleCard(id: string): void {
@@ -63,10 +71,25 @@
   >
     {#each STAGE_COLUMNS as col (col.name)}
       {@const s = stageOf(stages, col.name)}
+      {@const key = `${id}:${col.name}`}
       <div class="wcard-stage">
         <span class="stage-label">{col.full}</span>
-        <span class="stage-value num">{s ? fmt(s.expected) : "—"}</span>
+        {#if s}
+          <button
+            class="stage-value num spread-toggle"
+            aria-expanded={openSpread === key}
+            title="Show the exact spread"
+            onclick={() => (openSpread = openSpread === key ? null : key)}
+          >{fmt(s.expected)}</button>
+        {:else}
+          <span class="stage-value num">—</span>
+        {/if}
       </div>
+      {#if s && openSpread === key}
+        <div class="bk spread-bk">
+          <StageSpreadPanel spread={spreadOf(id, s)} label={col.full} />
+        </div>
+      {/if}
       {#if s && (s.lifts.length > 0 || s.residual !== 0 || s.intrinsics.length > 0)}
         {@render stageBreakdown(s)}
       {/if}
@@ -286,4 +309,15 @@
   .bk-row.overlap { color: var(--dim); font-style: italic; }
   .bk .delta { color: var(--accent); }
   .bk-intrinsics { color: var(--dim); }
+  .spread-toggle {
+    padding: 0;
+    border: 0;
+    background: none;
+    color: inherit;
+    font: inherit;
+    cursor: pointer;
+    text-decoration: underline dotted;
+    text-underline-offset: 3px;
+  }
+  .spread-bk { padding: var(--space-1) 0 var(--space-1) var(--space-3); }
 </style>

@@ -413,7 +413,7 @@ func dslWalk(node any, source map[string]any, opts dslOpts, out *effectTranslati
 		if filter["owner"] == "enemy" {
 			owner = "enemy"
 		}
-		verdict := matchesUnitFilter(withoutOwnHolding(filter, source), opts.context, side, owner)
+		verdict := matchesUnitFilter(withoutOwnHolding(filter, source, opts.context), opts.context, side, owner)
 		// A printed grant's holders emit its auras: a unit that is not a holder can still be a
 		// recipient.
 		if grant, _ := getMap(n, "modifier"); verdict == false && n["type"] == "ability-grant" && grant != nil {
@@ -1775,8 +1775,8 @@ func translateReroll(node, source map[string]any, opts dslOpts, out *effectTrans
 		}
 		return
 	}
-	// "Re-roll one Hit roll": one die across the pool, which the engine prices
-	// (oneRerollDice). A larger finite permission is non-linear in a way the
+	// "Re-roll one Hit roll": one die across the pool, which the engine prices.
+	// A larger finite permission is non-linear in a way the
 	// engine does not model; applying it as an uncapped reroll would silently
 	// overstate the effect.
 	if _, capped := modifier["count"]; capped && damagePath {
@@ -1891,6 +1891,21 @@ func translateStatModifier(node, source map[string]any, opts dslOpts, out *effec
 			translateSaveSet(node, modifier, isOnBuffedUnit, opts, out, emit)
 			return
 		}
+		if stat == "W" {
+			if opts.perspective != "target" {
+				out.unsupported = append(out.unsupported, unsup("stat-modifier W: defender-side stat; applies when the buffed unit is the target", node))
+				return
+			}
+			if !isOnBuffedUnit {
+				return
+			}
+			if woundsValue := numericValue(modifier); isIntIn(woundsValue, 1, math.Inf(1)) {
+				emit(map[string]any{"type": "wounds-characteristic", "value": woundsValue})
+			} else {
+				out.unsupported = append(out.unsupported, unsup("stat-modifier W: set value \""+jsStr(modifier["value"])+"\" is not a characteristic", node))
+			}
+			return
+		}
 		if stat != "A" && stat != "S" && stat != "T" && stat != "D" {
 			out.unsupported = append(out.unsupported, unsup("stat-modifier on \""+jsStr(modifier["stat"])+"\" is outside the damage path", node))
 			return
@@ -1928,6 +1943,16 @@ func translateStatModifier(node, source map[string]any, opts dslOpts, out *effec
 			return
 		}
 		emit(map[string]any{"type": "toughness-mod", "value": value})
+	case "W":
+		// Defender stat: the buffed unit's own Wounds, under target perspective.
+		if opts.perspective != "target" {
+			out.unsupported = append(out.unsupported, unsup("stat-modifier W: defender-side stat; applies when the buffed unit is the target", node))
+			return
+		}
+		if !isOnBuffedUnit {
+			return
+		}
+		emit(map[string]any{"type": "wounds-mod", "value": value})
 	case "D":
 		// The Damage of attacks against the buffed unit is defender-side: a reduction (Necrodermis)
 		// under target perspective. On the buffed unit it changes the Damage of its own attacks.
@@ -2164,21 +2189,27 @@ func translateDamageReduction(node, source map[string]any, opts dslOpts, out *ef
 		out.unsupported = append(out.unsupported, unsup("damage-reduction: missing modifier object", node))
 		return
 	}
+	if narrowed := unhonorableNarrowing(modifier); narrowed != "" {
+		out.unsupported = append(out.unsupported, unsup("damage-reduction: unresolved "+narrowed+" selector", node))
+		return
+	}
+	// A reduction against melee or ranged attacks, or named or keyworded weapons, applies to those only.
+	gate := combineOptional(attackTypeApplicability(modifier), weaponApplicability(modifier))
 	reduction := modifier["reduction"]
 	if isNumber(reduction) {
 		r, _ := num(reduction)
 		if !math.IsInf(r, 0) && !math.IsNaN(r) && r > 0 {
-			out.applied = append(out.applied, map[string]any{"source": source, "contribution": map[string]any{"type": "damage-reduction", "value": r}})
+			out.applied = append(out.applied, withApplicability(map[string]any{"source": source, "contribution": map[string]any{"type": "damage-reduction", "value": r}}, gate))
 			return
 		}
 	}
 	if reduction == "to-zero" {
 		uses, per := zeroingUses(opts.usage)
-		out.applied = append(out.applied, map[string]any{"source": source, "contribution": map[string]any{"type": "damage-zeroing", "uses": uses, "per": per}})
+		out.applied = append(out.applied, withApplicability(map[string]any{"source": source, "contribution": map[string]any{"type": "damage-zeroing", "uses": uses, "per": per}}, gate))
 		return
 	}
 	if reduction == "half" {
-		out.unsupported = append(out.unsupported, unsup("damage-reduction: halving Damage is not modelled by the buff layer", node))
+		out.applied = append(out.applied, withApplicability(map[string]any{"source": source, "contribution": map[string]any{"type": "damage-halving"}}, gate))
 		return
 	}
 	if reduction == "to-one" {
@@ -2913,6 +2944,10 @@ func describeContribution(c map[string]any) string {
 		return signedStr(c["value"]) + " strength"
 	case "toughness-mod":
 		return signedStr(c["value"]) + " toughness"
+	case "wounds-mod":
+		return signedStr(c["value"]) + " wounds"
+	case "wounds-characteristic":
+		return "Wounds " + numStr(c["value"])
 	case "ap-mod":
 		return "AP " + numStr(c["value"])
 	case "reroll":
@@ -2927,6 +2962,8 @@ func describeContribution(c map[string]any) string {
 		return "feel no pain " + numStr(c["threshold"]) + "+"
 	case "damage-reduction":
 		return "-" + numStr(c["value"]) + " damage"
+	case "damage-halving":
+		return "half damage"
 	case "damage-zeroing":
 		uses, _ := num(c["uses"])
 		label := "zero the damage of " + numStr(c["uses"]) + " attack"
@@ -3432,23 +3469,30 @@ func evaluateCondition(condition, ctx map[string]any, rest ...any) any {
 // holdsOwnAbility reports whether a filter only asks that the unit have the ability being
 // resolved ("a unit with this ability"): the ability is resolved for its holder, so the holder
 // has it.
-// withoutOwnHolding is a friendly unit filter without its has_ability clause when that clause
-// names only the ability being resolved ("units with this ability"): the ability is resolved for
-// its holder, so the holder has it. An ability another unit provides is not the crunched unit's
-// own, so its clause stays.
-func withoutOwnHolding(filter, source map[string]any) map[string]any {
-	if getStr(source, "kind") != "ability" || isProvidedByAnotherUnit(source) || filter["owner"] != "friendly" {
+// withoutOwnHolding is a friendly unit filter without the clauses its holder always meets: a
+// has_ability naming only the ability being resolved ("units with this ability"), and a within
+// (not wholly) of this model or this unit, since the ability is resolved for the holder's own
+// unit, which holds it and is within range of itself. An ability another unit provides is not the
+// crunched unit's own, so its has_ability clause stays, and its range holds only when the context
+// declares providersInRange.
+func withoutOwnHolding(filter, source, ctx map[string]any) map[string]any {
+	if getStr(source, "kind") != "ability" || filter["owner"] != "friendly" {
 		return filter
 	}
+	own := !isProvidedByAnotherUnit(source)
 	ids, ok := asList(filter["has_ability"])
-	if !ok || len(ids) != 1 || ids[0] != source["abilityId"] {
+	held := own && ok && len(ids) == 1 && ids[0] == source["abilityId"]
+	within, isMap := filter["within"].(map[string]any)
+	inRange := (own || ctx["providersInRange"] == true) && isMap && within["wholly"] != true && (within["of"] == "this-model" || within["of"] == "this-unit")
+	if !held && !inRange {
 		return filter
 	}
-	out := make(map[string]any, len(filter)-1)
+	out := make(map[string]any, len(filter))
 	for key, value := range filter {
-		if key != "has_ability" {
-			out[key] = value
+		if (key == "has_ability" && held) || (key == "within" && inRange) {
+			continue
 		}
+		out[key] = value
 	}
 	return out
 }

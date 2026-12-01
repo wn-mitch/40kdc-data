@@ -554,7 +554,7 @@ def _walk(node: Any, source: BuffSource, opts: dict[str, Any], out: EffectTransl
         else:
             side = "attacker" if opts["perspective"] == "attacker" else "target"
         verdict = _matches_unit_filter(
-            _without_own_holding(target, source),
+            _without_own_holding(target, source, opts["context"]),
             opts["context"],
             side,
             "enemy" if target.get("owner") == "enemy" else "friendly",
@@ -994,7 +994,10 @@ def _translate_reroll(
         return
     damage_path = roll in ("hit", "wound", "save", "damage")
     applicability = combine_optional(
-        _attack_type_applicability(modifier), weapon_applicability(modifier)
+        combine_optional(
+            _attack_type_applicability(modifier), _weapon_type_applicability(modifier)
+        ),
+        weapon_applicability(modifier),
     )
     # Re-rolling a random Attacks characteristic: the engine re-rolls each model's dice below the
     # mean.
@@ -1011,7 +1014,7 @@ def _translate_reroll(
             )
         return
     # "Re-roll one Hit roll": one die across the pool, which the engine prices
-    # (engine.py one_reroll_dice). A larger finite permission is non-linear in a
+    # (engine.py). A larger finite permission is non-linear in a
     # way the engine does not model; applying it as an uncapped reroll would
     # silently overstate the effect.
     if modifier.get("count") is not None and damage_path:
@@ -1134,7 +1137,7 @@ def _translate_roll_modifier(
     out["applied"].append(
         with_applicability(
             {"source": source, "contribution": {"type": contribution_type, "value": value}},
-            weapon_applicability(modifier),
+            combine_optional(_weapon_type_applicability(modifier), weapon_applicability(modifier)),
         )
     )
 
@@ -1252,6 +1255,40 @@ def _translate_stat_modifier(
                     }
                 )
             return
+        if stat == "W":
+            if opts["perspective"] != "target":
+                out["unsupported"].append(
+                    {
+                        "reason": (
+                            "stat-modifier W: defender-side stat; applies when the "
+                            "buffed unit is the target"
+                        ),
+                        "effectFragment": node,
+                    }
+                )
+                return
+            if not is_on_buffed_unit:
+                return
+            raw_wounds = modifier.get("value")
+            if (
+                isinstance(raw_wounds, (int, float))
+                and not isinstance(raw_wounds, bool)
+                and math.isfinite(raw_wounds)
+                and float(raw_wounds).is_integer()
+                and raw_wounds >= 1
+            ):
+                emit({"type": "wounds-characteristic", "value": int(raw_wounds)})
+            else:
+                out["unsupported"].append(
+                    {
+                        "reason": (
+                            f'stat-modifier W: set value "{_js_str(raw_wounds)}" '
+                            "is not a characteristic"
+                        ),
+                        "effectFragment": node,
+                    }
+                )
+            return
         if stat not in ("A", "S", "T", "D"):
             out["unsupported"].append(
                 {
@@ -1338,6 +1375,22 @@ def _translate_stat_modifier(
         if not is_on_buffed_unit and not debuffs_target:
             return
         emit({"type": "toughness-mod", "value": value})
+    elif stat == "W":
+        # Defender stat: the buffed unit's own Wounds, under target perspective.
+        if opts["perspective"] != "target":
+            out["unsupported"].append(
+                {
+                    "reason": (
+                        "stat-modifier W: defender-side stat; applies when the "
+                        "buffed unit is the target"
+                    ),
+                    "effectFragment": node,
+                }
+            )
+            return
+        if not is_on_buffed_unit:
+            return
+        emit({"type": "wounds-mod", "value": value})
     elif stat == "D":
         # The Damage of attacks against the buffed unit is defender-side: a reduction (Necrodermis)
         # under target perspective. On the buffed unit it changes the Damage of its own attacks.
@@ -1791,8 +1844,9 @@ def _translate_damage_reduction(
     node: dict[str, Any], source: BuffSource, opts: dict[str, Any], out: EffectTranslation
 ) -> None:
     """Defender-side damage-reduction. A number subtracts from each Damage
-    roll; ``"to-zero"`` is a damage-zeroing defence, counted from the usage
-    limit, for the allocation stage; halving Damage is unsupported."""
+    roll; ``"half"`` halves each Damage roll, rounding up; ``"to-zero"`` is a
+    damage-zeroing defence, counted from the usage limit, for the allocation stage;
+    setting Damage to 1 is unsupported."""
     if opts["perspective"] != "target":
         return
     if not _applies_to_buffed_unit(node, "target"):
@@ -1803,6 +1857,23 @@ def _translate_damage_reduction(
             {"reason": "damage-reduction: missing modifier object", "effectFragment": node}
         )
         return
+    narrowed = _unhonorable_narrowing(modifier)
+    if narrowed:
+        out["unsupported"].append(
+            {
+                "reason": f"damage-reduction: unresolved {narrowed} selector",
+                "effectFragment": node,
+            }
+        )
+        return
+    # A reduction against melee or ranged attacks, or named or keyworded weapons, applies to
+    # those only.
+    gate = combine_optional(
+        combine_optional(
+            _attack_type_applicability(modifier), _weapon_type_applicability(modifier)
+        ),
+        weapon_applicability(modifier),
+    )
     reduction = modifier.get("reduction")
     if (
         isinstance(reduction, (int, float))
@@ -1811,23 +1882,32 @@ def _translate_damage_reduction(
         and reduction > 0
     ):
         out["applied"].append(
-            {"source": source, "contribution": {"type": "damage-reduction", "value": reduction}}
+            with_applicability(
+                {
+                    "source": source,
+                    "contribution": {"type": "damage-reduction", "value": reduction},
+                },
+                gate,
+            )
         )
         return
     if reduction == "to-zero":
         out["applied"].append(
-            {
-                "source": source,
-                "contribution": {"type": "damage-zeroing", **_zeroing_uses(opts.get("usage"))},
-            }
+            with_applicability(
+                {
+                    "source": source,
+                    "contribution": {
+                        "type": "damage-zeroing",
+                        **_zeroing_uses(opts.get("usage")),
+                    },
+                },
+                gate,
+            )
         )
         return
     if reduction == "half":
-        out["unsupported"].append(
-            {
-                "reason": "damage-reduction: halving Damage is not modelled by the buff layer",
-                "effectFragment": node,
-            }
+        out["applied"].append(
+            with_applicability({"source": source, "contribution": {"type": "damage-halving"}}, gate)
         )
         return
     if reduction == "to-one":
@@ -3876,6 +3956,10 @@ def _describe_contribution(c: dict[str, Any]) -> str:
         return f"{_signed(c['value'])} strength"
     if ctype == "toughness-mod":
         return f"{_signed(c['value'])} toughness"
+    if ctype == "wounds-mod":
+        return f"{_signed(c['value'])} wounds"
+    if ctype == "wounds-characteristic":
+        return f"Wounds {_num_str(c['value'])}"
     if ctype == "ap-mod":
         return f"AP {_num_str(c['value'])}"
     if ctype == "reroll":
@@ -3889,6 +3973,8 @@ def _describe_contribution(c: dict[str, Any]) -> str:
         return f"feel no pain {_num_str(c['threshold'])}+"
     if ctype == "damage-reduction":
         return f"-{_num_str(c['value'])} damage"
+    if ctype == "damage-halving":
+        return "half damage"
     if ctype == "damage-zeroing":
         uses = c["uses"]
         per = " per model" if c["per"] == "model" else ""
@@ -4298,21 +4384,35 @@ def _undecided_needs(
     return [need for need in needs if need["condition"].get("type") != "timing-is"]
 
 
-def _without_own_holding(filter_: dict[str, Any], source: BuffSource) -> dict[str, Any]:
-    """A friendly unit filter without its ``has_ability`` clause when that clause names only the
-    ability being resolved ("units with this ability"): the ability is resolved for its holder, so
-    the holder has it. An ability another unit provides is not the crunched unit's own, so its
-    clause stays."""
-    if (
-        source.get("kind") != "ability"
-        or source.get("abilityKind") == "support"
-        or filter_.get("owner") != "friendly"
-    ):
+def _without_own_holding(
+    filter_: dict[str, Any], source: BuffSource, ctx: dict[str, Any]
+) -> dict[str, Any]:
+    """A friendly unit filter without the clauses its holder always meets: a ``has_ability`` naming
+    only the ability being resolved ("units with this ability"), and a ``within`` (not wholly) of
+    this model or this unit, since the ability is resolved for the holder's own unit, which holds
+    it and is within range of itself. An ability another unit provides is not the crunched unit's
+    own, so its ``has_ability`` clause stays, and its range holds only when the context declares
+    ``providersInRange``."""
+    if source.get("kind") != "ability" or filter_.get("owner") != "friendly":
         return filter_
+    own = source.get("abilityKind") != "support"
     ids = filter_.get("has_ability")
-    if not isinstance(ids, list) or len(ids) != 1 or ids[0] != source.get("abilityId"):
+    held = (
+        own and isinstance(ids, list) and len(ids) == 1 and ids[0] == source.get("abilityId")
+    )
+    within = filter_.get("within")
+    in_range = (
+        (own or ctx.get("providersInRange") is True)
+        and isinstance(within, dict)
+        and within.get("wholly") is not True
+        and within.get("of") in ("this-model", "this-unit")
+    )
+    if not held and not in_range:
         return filter_
-    return {key: value for key, value in filter_.items() if key != "has_ability"}
+    dropped = {"has_ability"} if held else set()
+    if in_range:
+        dropped.add("within")
+    return {key: value for key, value in filter_.items() if key not in dropped}
 
 
 def _holds_own_ability(filter_: Any, source: BuffSource | None) -> bool:

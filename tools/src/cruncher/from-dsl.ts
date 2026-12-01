@@ -446,7 +446,7 @@ function walk(
     const side = currentNode.target.member_of === "attacker" ? "attacker" :
       currentNode.target.member_of === "defender" || currentNode.target.owner === "enemy" ? "target" :
         opts.perspective === "attacker" ? "attacker" : "target";
-    const verdict = matchesUnitFilter(withoutOwnHolding(currentNode.target, source), opts.context, side, currentNode.target.owner === "enemy" ? "enemy" : "friendly");
+    const verdict = matchesUnitFilter(withoutOwnHolding(currentNode.target, source, opts.context), opts.context, side, currentNode.target.owner === "enemy" ? "enemy" : "friendly");
     // A printed grant's holders emit its auras: a unit that is not a holder can still be a recipient.
     if (verdict === false && currentNode.type === "ability-grant" && isObject(currentNode.modifier) &&
       isObject(currentNode.modifier.definition) && containsAura(currentNode.modifier.definition)) {
@@ -888,7 +888,7 @@ function translateReroll(
     ));
     return;
   }
-  // "Re-roll one Hit roll": one die across the pool, which the engine prices (engine.ts oneRerollDice).
+  // "Re-roll one Hit roll": one die across the pool, which the engine prices (engine.ts).
   // A larger finite permission is non-linear in a way the engine does not model; applying it as an
   // uncapped reroll would silently overstate the effect.
   if (modifier.count !== undefined && damagePath) {
@@ -1071,6 +1071,17 @@ function translateStatModifier(
       else out.unsupported.push({ reason: `stat-modifier Sv: set value "${saveValue}" is not a save characteristic`, effectFragment: node });
       return;
     }
+    if (stat === "W") {
+      if (opts.perspective !== "target") {
+        out.unsupported.push({ reason: "stat-modifier W: defender-side stat; applies when the buffed unit is the target", effectFragment: node });
+        return;
+      }
+      if (!isOnBuffedUnit) return;
+      const woundsValue = typeof modifier.value === "number" ? modifier.value : NaN;
+      if (Number.isInteger(woundsValue) && woundsValue >= 1) emit({ type: "wounds-characteristic", value: woundsValue });
+      else out.unsupported.push({ reason: `stat-modifier W: set value "${String(modifier.value)}" is not a characteristic`, effectFragment: node });
+      return;
+    }
     if (stat !== "A" && stat !== "S" && stat !== "T" && stat !== "D") {
       out.unsupported.push({ reason: `stat-modifier on "${String(stat)}" is outside the damage path`, effectFragment: node });
       return;
@@ -1122,6 +1133,15 @@ function translateStatModifier(
       }
       if (!isOnBuffedUnit && !debuffsTarget) return;
       emit({ type: "toughness-mod", value });
+      return;
+    case "W":
+      // Defender stat: the buffed unit's own Wounds, under target perspective.
+      if (opts.perspective !== "target") {
+        out.unsupported.push({ reason: "stat-modifier W: defender-side stat; applies when the buffed unit is the target", effectFragment: node });
+        return;
+      }
+      if (!isOnBuffedUnit) return;
+      emit({ type: "wounds-mod", value });
       return;
     case "D":
       // The Damage of attacks against the buffed unit is defender-side: a reduction (Necrodermis)
@@ -1567,8 +1587,8 @@ function zeroingUses(usage: unknown): { uses: number; per: "unit" | "model" } {
 /**
  * Defender-side damage-reduction (`{type: "damage-reduction", modifier:
  * {reduction: N | "half" | "to-zero" | "to-one"}}`). A number subtracts from each Damage
- * roll; `"to-zero"` is a damage-zeroing defence, counted from the usage limit,
- * for the allocation stage; halving Damage, or setting it to 1, is unsupported. Attacker-perspective
+ * roll; `"half"` halves each Damage roll, rounding up; `"to-zero"` is a damage-zeroing defence,
+ * counted from the usage limit, for the allocation stage; setting Damage to 1 is unsupported. Attacker-perspective
  * walks drop silently (this is a defender stat).
  */
 function translateDamageReduction(
@@ -1587,20 +1607,24 @@ function translateDamageReduction(
     });
     return;
   }
+  const narrowed = unhonorableNarrowing(modifier);
+  if (narrowed) {
+    out.unsupported.push({ reason: `damage-reduction: unresolved ${narrowed} selector`, effectFragment: node });
+    return;
+  }
+  // A reduction against melee or ranged attacks, or named or keyworded weapons, applies to those only.
+  const gate = combineOptional(attackTypeApplicability(modifier), weaponApplicability(modifier));
   const reduction = modifier.reduction;
   if (typeof reduction === "number" && Number.isFinite(reduction) && reduction > 0) {
-    out.applied.push({ source, contribution: { type: "damage-reduction", value: reduction } });
+    out.applied.push(withApplicability({ source, contribution: { type: "damage-reduction", value: reduction } }, gate));
     return;
   }
   if (reduction === "to-zero") {
-    out.applied.push({ source, contribution: { type: "damage-zeroing", ...zeroingUses(opts.usage) } });
+    out.applied.push(withApplicability({ source, contribution: { type: "damage-zeroing", ...zeroingUses(opts.usage) } }, gate));
     return;
   }
   if (reduction === "half") {
-    out.unsupported.push({
-      reason: "damage-reduction: halving Damage is not modelled by the buff layer",
-      effectFragment: node,
-    });
+    out.applied.push(withApplicability({ source, contribution: { type: "damage-halving" } }, gate));
     return;
   }
   if (reduction === "to-one") {
@@ -2895,6 +2919,10 @@ function describeContribution(c: BuffContribution): string {
       return `${signed(c.value)} strength`;
     case "toughness-mod":
       return `${signed(c.value)} toughness`;
+    case "wounds-mod":
+      return `${signed(c.value)} wounds`;
+    case "wounds-characteristic":
+      return `Wounds ${c.value}`;
     case "ap-mod":
       return `AP ${c.value}`;
     case "reroll":
@@ -2907,6 +2935,8 @@ function describeContribution(c: BuffContribution): string {
         : `feel no pain ${c.threshold}+`;
     case "damage-reduction":
       return `-${c.value} damage`;
+    case "damage-halving":
+      return "half damage";
     case "damage-zeroing":
       return `zero the damage of ${c.uses} attack${c.uses === 1 ? "" : "s"}${c.per === "model" ? " per model" : ""}`;
     case "invulnerable-save":
@@ -2974,14 +3004,24 @@ function holdsOwnAbility(filter: unknown, source: BuffSource | undefined): boole
 }
 
 /**
- * A friendly unit filter without its `has_ability` clause when that clause names only the ability
- * being resolved ("units with this ability"): the ability is resolved for its holder, so the holder
- * has it. An ability another unit provides is not the crunched unit's own, so its clause stays.
+ * A friendly unit filter without the clauses its holder always meets: a `has_ability` naming only
+ * the ability being resolved ("units with this ability"), and a `within` (not wholly) of this
+ * model or this unit ("a friendly unit within 6" of this model"), since the ability is resolved for
+ * the holder's own unit, which holds it and is within range of itself. An ability another unit
+ * provides is not the crunched unit's own, so its `has_ability` clause stays, and its range holds
+ * only when the context declares {@link EngineContext.providersInRange}.
  */
-function withoutOwnHolding(filter: Record<string, unknown>, source: BuffSource): Record<string, unknown> {
-  if (source.kind !== "ability" || isProvidedByAnotherUnit(source) || filter.owner !== "friendly") return filter;
-  if (!Array.isArray(filter.has_ability) || filter.has_ability.length !== 1 || filter.has_ability[0] !== source.abilityId) return filter;
-  const { has_ability: _held, ...rest } = filter;
+function withoutOwnHolding(filter: Record<string, unknown>, source: BuffSource, context: EngineContext): Record<string, unknown> {
+  if (source.kind !== "ability" || filter.owner !== "friendly") return filter;
+  const own = !isProvidedByAnotherUnit(source);
+  const held = own && Array.isArray(filter.has_ability) && filter.has_ability.length === 1 && filter.has_ability[0] === source.abilityId;
+  const within = filter.within;
+  const inRange = (own || context.providersInRange === true) &&
+    isObject(within) && within.wholly !== true && (within.of === "this-model" || within.of === "this-unit");
+  if (!held && !inRange) return filter;
+  const rest = { ...filter };
+  if (held) delete rest.has_ability;
+  if (inRange) delete rest.within;
   return rest;
 }
 

@@ -17,7 +17,7 @@ import type { ProfileDamage } from "./loadout-scoring.js";
 import { attributeSelectedProfile, crunchProfileScorer, profileApplicableBuffs, unitLoadoutDamage, type DamageAttribution, type UnscoreableProfile } from "./unit-damage.js";
 import { translationWarnings } from "./translation-warnings.js";
 import { loadoutLeverBuffs, namedLoadoutWargear, surfacedByLoadout, wargearRules, wargearTranslation, type WargearRules } from "./wargear-levers.js";
-import { combinedWargear, equippedBuffs, loadoutWargear, phaseScoredItem, unequippedRules, unitWeaponGrants, wargearContext, type WeaponGrant, type WeaponGrants } from "./weapon-grants.js";
+import { combinedWargear, equippedBuffs, loadoutWargear, targetEquippedBuffs, phaseScoredItem, unequippedRules, unitWeaponGrants, wargearContext, type WeaponGrant, type WeaponGrants } from "./weapon-grants.js";
 import { enhancementGrants, scoredByBearer, selectedBearerGrants, withEnhancementGrantLevers, type EnhancementGrant } from "./enhancement-grants.js";
 import { equippedLevers, othersEquippedBuffs, othersUnequippedKey, sameLoadoutCounts, settleMemberLoadouts, type MemberLoadouts } from "./member-loadouts.js";
 import { activationPossible, filterStackEligibleAbilities, filterStackableStratagems, unitLookup } from "./stratagem-eligibility.js";
@@ -93,6 +93,8 @@ export class DamageScoringSession {
     readonly config: MatrixConfig,
     factionUnits: readonly UnitView[],
     invariants: DamageScoringInvariants = { loadoutLegality: new Map() },
+    /** Model counts to score units at, by unit id; others score at their full strength. */
+    private readonly modelCounts: ReadonlyMap<string, number> = new Map(),
   ) {
     this.loadoutLegalityCache = invariants.loadoutLegality;
     this.scoreCache = new DamageCellCache(state.factionId, state.target.profileId, state.phase);
@@ -113,7 +115,7 @@ export class DamageScoringSession {
     // The target's printed rules for wargear it does not carry do not apply.
     const defensive = dataset.defensiveBuffsFor({ unitId: state.target.unitRaw.id, factionId: state.target.unitRaw.faction_id }, targetContext);
     this.defensiveBuffs = targetContext.targetWargear
-      ? equippedBuffs(state.target.unitRaw, new Map(Object.entries(targetContext.targetWargear)), defensive)
+      ? targetEquippedBuffs(dataset, state.target.unitRaw, new Map(Object.entries(targetContext.targetWargear)), state.target.modelCount, defensive)
       : defensive;
     this.defensiveWarnings = this.translationWarnings(
       { unitId: state.target.unitRaw.id, factionId: state.target.unitRaw.faction_id },
@@ -132,7 +134,7 @@ export class DamageScoringSession {
     if (cached) return cached;
     const composition = this.dataset.unitCompositionOf(unit.raw) as ({ models?: LoadoutModel[] } & Partial<MfmComposition>) | undefined;
     const models = composition?.models ?? [];
-    const modelCount = fullModelCount(this.dataset, unit.raw);
+    const modelCount = this.modelCounts.get(unit.id) ?? fullModelCount(this.dataset, unit.raw);
     const view = this.dataset.loadoutOf(unit.raw);
     let scaffold: LoadoutScaffold;
     if (view.source === "mfm") {
