@@ -21,7 +21,7 @@
       : null,
   );
   const stratagems = $derived(unit && detachmentId ? defenderStratagems(ds, unit, detachmentId, salvo.phase) : []);
-  const enhancements = $derived(unit && detachmentId ? defenderEnhancements(ds, unit, detachmentId) : []);
+  const enhancements = $derived(unit && detachmentId ? defenderEnhancements(ds, unit, detachmentId, salvo.targetKeywordOverrides) : []);
   // The CHARACTER leading the target, and the Enhancements it can take from the detachment.
   const leader = $derived(salvo.targetMode !== "manual" && salvo.targetLeaderId
     ? (unit && ds.units.getInFaction(salvo.targetLeaderId, unit.factionId)) || ds.units.getAny(salvo.targetLeaderId)
@@ -52,6 +52,7 @@
         modelCount: salvo.manualTarget.modelCount,
         attachedUnitIds: salvo.targetMode !== "manual" && salvo.targetLeaderId ? [salvo.targetLeaderId] : [],
         leaderEnhancementId: salvo.defenderLeaderEnhancementId,
+        keywordOverrides: salvo.targetKeywordOverrides,
       }, salvo.projectionContext);
     } catch (err) {
       return { buffs: [], groups: [], error: (err as Error).message };

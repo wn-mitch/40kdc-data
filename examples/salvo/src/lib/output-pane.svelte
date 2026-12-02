@@ -39,12 +39,13 @@
   );
 
   // Each member's equipment counts once the player edits one, by member id; a member absent here
-  // carries its starting loadout. Read with a
+  // carries the list's wargear when picked from a list, else its starting loadout. Read with a
   // fallback rather than seeded by an $effect, so members appearing after a unit change fall
   // through to their loadout without a write that would trip Svelte's update-depth guard.
   const countOverrides = $state(new SvelteMap<string, Map<string, number>>());
   const memberCountsGiven = $derived.by(() => {
     const given: Record<string, Map<string, number>> = {};
+    for (const [memberId, counts] of Object.entries(salvo.memberListCounts)) given[memberId] = new Map(Object.entries(counts));
     for (const [memberId, counts] of countOverrides) given[memberId] = counts;
     return given;
   });
@@ -58,6 +59,7 @@
       attachedUnitIds: salvo.attachedUnitIds,
       supportUnitIds: salvo.supportUnitIds,
       modelCounts: salvo.memberModelCounts,
+      keywordOverrides: salvo.memberKeywordOverrides,
       counts: memberCountsGiven,
       isEnabled: (b) => salvo.isBuffEnabled(b.id, b.enabled),
       manualBuffs,
@@ -76,6 +78,7 @@
         leverOverrides: salvo.targetLeverOverrides,
         attachedUnitIds: salvo.targetMode !== "manual" && salvo.targetLeaderId ? [salvo.targetLeaderId] : [],
         leaderEnhancementId: salvo.defenderLeaderEnhancementId,
+        keywordOverrides: salvo.targetKeywordOverrides,
       },
     },
     context,

@@ -1,4 +1,5 @@
 import { scenarioContext, type Scenario } from "./scenario.js";
+import { listLeverIds, type GridFlags, type ListUnit } from "./list-grid.js";
 import {
   Dataset,
   tryImportRoster,
@@ -132,6 +133,15 @@ class SalvoState {
   /** Models in each member of the combined unit, by unit id; a member absent here has its minimum. */
   memberModelCounts = $state<Record<string, number>>({ "allarus-custodians": 3 });
   /**
+   * The weapon and wargear counts an imported list gives each member, by unit id; a member absent
+   * here carries its starting loadout. Dropped with the unit, or for a member whose size changes.
+   */
+  memberListCounts = $state<Record<string, Record<string, number>>>({});
+  /** Keywords an imported list gives each member, by unit id (a War Dog selected to gain CHARACTER); dropped with the unit. */
+  memberKeywordOverrides = $state<Record<string, string[]>>({});
+  /** The attacker list's unit being attacked with (its {@link ListUnit.key}); null once a unit is picked another way. */
+  attackerListKey = $state<string | null>(null);
+  /**
    * Bumped whenever the attacker's faction or unit changes, so panes holding
    * per-unit edits (weapon counts, line toggles) drop them.
    */
@@ -197,6 +207,9 @@ class SalvoState {
     this.selectedUnitId = unitId;
     this.attachedUnitIds = [];
     this.memberModelCounts = {};
+    this.memberListCounts = {};
+    this.memberKeywordOverrides = {};
+    this.attackerListKey = null;
     this.supportUnitIds = [];
     this.mortalSourcesActive = [];
     this.selectedWeaponId = null;
@@ -207,6 +220,8 @@ class SalvoState {
   /** Set one member's model count (the loadout clamps it to the datasheet range). */
   setMemberModels(unitId: string, models: number): void {
     this.memberModelCounts = { ...this.memberModelCounts, [unitId]: models };
+    const { [unitId]: _resized, ...rest } = this.memberListCounts;
+    this.memberListCounts = rest;
     this.attackerEpoch++;
   }
 
@@ -248,6 +263,8 @@ class SalvoState {
   defenderLeaderEnhancementId = $state<string | null>(null);
   /** The target's wargear, with the unit it was chosen for. */
   defenderWargear = $state<{ unitId: string; wargear: Record<string, number> } | null>(null);
+  /** Keywords the target's list gives it beyond its datasheet's, with the unit they were given to. */
+  defenderKeywordOverrides = $state<{ unitId: string; keywords: string[] } | null>(null);
   /** The defender's on/off choices for the target's optional abilities (lever id → on), with the unit they were chosen for. */
   defenderLevers = $state<{ unitId: string; overrides: Record<string, boolean> } | null>(null);
 
@@ -258,7 +275,21 @@ class SalvoState {
   compareDistance = $state<number>(15);
   comparePhase = $state<PhaseChoice>("shooting");
   /** Compare sub-mode: the unit×target matrix, or per-unit loadout ranking. */
-  compareMode = $state<"matrix" | "loadouts">("matrix");
+  compareMode = $state<"matrix" | "loadouts" | "lists">("matrix");
+  /** The list-vs-list grids: which one is shown, the shared table state, and whether to search Stratagems. */
+  listGrid = $state<{
+    view: "a-b" | "b-a" | "all";
+    phase: PhaseChoice;
+    metric: "killed" | "dealt";
+    flags: GridFlags;
+    searchStratagems: boolean;
+  }>({
+    view: "a-b",
+    phase: "shooting",
+    metric: "dealt",
+    flags: { distance: 12, withinHalfRange: false, attackerStationary: false, attackerCharged: true },
+    searchStratagems: false,
+  });
   /** Unit whose loadouts are ranked in "loadouts" sub-mode. */
   compareLoadoutUnitId = $state<string | null>(null);
 
@@ -272,6 +303,11 @@ class SalvoState {
   /** The wargear chosen for the current target; null (its out-of-the-box loadout) once the target changes. */
   get targetWargear(): Record<string, number> | null {
     return this.defenderWargear && this.defenderWargear.unitId === this.targetUnitId ? this.defenderWargear.wargear : null;
+  }
+
+  /** The keywords the list gives the current target; none once the target changes. */
+  get targetKeywordOverrides(): string[] {
+    return this.defenderKeywordOverrides && this.defenderKeywordOverrides.unitId === this.targetUnitId ? this.defenderKeywordOverrides.keywords : [];
   }
 
   /** The defender's choices for the current target's optional abilities; none once the target changes. */
@@ -304,6 +340,53 @@ class SalvoState {
       ...(this.targetDistance !== null ? { distanceInches: this.targetDistance } : {}),
       ...scenarioContext(this.scenario),
     };
+  }
+
+  /**
+   * Attack with a unit of the imported attacker list as the list fields it: its attached
+   * characters, every member's size and wargear, and its detachment.
+   */
+  useListAttacker(unit: ListUnit): void {
+    if (unit.factionId !== this.selectedFactionId) this.selectFaction(unit.factionId);
+    this.selectUnit(unit.unitId);
+    this.attachedUnitIds = [...unit.attachedUnitIds];
+    this.memberModelCounts = { ...unit.modelCounts };
+    this.memberListCounts = { ...unit.counts };
+    this.memberKeywordOverrides = { ...unit.keywordOverrides };
+    this.attackerListKey = unit.key;
+    if (unit.detachmentId) this.selectedDetachmentId = unit.detachmentId;
+    // The list's Enhancements are on; the combined unit's other Enhancement levers go back to their defaults.
+    const kept = Object.entries(this.buffOverrides).filter(([id]) => !id.startsWith("enhancement:"));
+    this.buffOverrides = Object.fromEntries([...kept, ...listLeverIds(unit).map((id) => [id, true] as const)]);
+  }
+
+  /**
+   * Open one list-vs-list pairing in the calculator with the grid's choices: every lever at its
+   * default, no manual modifier, scenario or mortal-wound source, and the grid's phase, distance and
+   * flags. `swap` makes the target list attack, trading the two imported lists' places.
+   */
+  openListPairing(attacker: ListUnit, defender: ListUnit, swap: boolean): void {
+    if (swap) [this.attackerRoster, this.targetRoster] = [this.targetRoster, this.attackerRoster];
+    this.buffOverrides = {};
+    this.useListAttacker(attacker);
+    this.manualBuffsActive = new Set();
+    this.scenario = {};
+    const { phase, flags } = this.listGrid;
+    this.phase = phase;
+    this.contextFlags = { attackerStationary: flags.attackerStationary, withinHalfRange: flags.withinHalfRange, attackerCharged: flags.attackerCharged };
+    this.targetDistance = flags.distance;
+    this.targetMode = "roster";
+    this.rosterTargetUnitIndex = Number(defender.key);
+    this.targetLeaderId = defender.leaderId;
+    this.defenderLeaderEnhancementId = defender.leaderEnhancementId;
+    this.defenderDetachmentId = defender.detachmentId;
+    this.defenderEnhancementId = defender.enhancementId;
+    this.defenderStratagemIds = [];
+    this.defenderWargear = defender.wargear ? { unitId: defender.unitId, wargear: defender.wargear } : null;
+    this.defenderLevers = null;
+    this.defenderKeywordOverrides = { unitId: defender.unitId, keywords: defender.keywordOverrides[defender.unitId] ?? [] };
+    this.manualTarget = { ...defender.stats, keywords: [...defender.stats.keywords] };
+    this.appView = "calculator";
   }
 
   /** Apply a target-profile preset: point the dataset target at its unit. */

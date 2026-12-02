@@ -11,6 +11,7 @@
     type LoadoutRanking,
   } from "./compare-model.js";
   import EmptyState from "./EmptyState.svelte";
+  import ListGridPane from "./list-grid-pane.svelte";
 
   const factions = $derived(
     ds.factions.all.slice().sort((a, b) => a.name.localeCompare(b.name)),
@@ -122,8 +123,15 @@
     <div class="phase-toggle mode-toggle" role="group" aria-label="Comparison">
       <button class:active={salvo.compareMode === "matrix"} aria-pressed={salvo.compareMode === "matrix"} onclick={() => (salvo.compareMode = "matrix")}>Unit × target matrix</button>
       <button class:active={salvo.compareMode === "loadouts"} aria-pressed={salvo.compareMode === "loadouts"} onclick={() => (salvo.compareMode = "loadouts")}>Best loadout</button>
+      <button class:active={salvo.compareMode === "lists"} aria-pressed={salvo.compareMode === "lists"} onclick={() => (salvo.compareMode = "lists")}>List vs list</button>
     </div>
   </div>
+</div>
+
+{#if salvo.compareMode === "lists"}
+<ListGridPane />
+{:else}
+<div class="controls">
 
   <div class="row">
     <label for="cmp-faction">Attacker faction</label>
@@ -291,6 +299,7 @@
       </tbody>
     </table>
   </div>
+{/if}
 {/if}
 
 <style>

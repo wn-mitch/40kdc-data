@@ -1,5 +1,6 @@
 <script lang="ts">
-  import { salvo, importRosterText } from "./store.svelte.js";
+  import { salvo, ds, importRosterText } from "./store.svelte.js";
+  import { listUnits } from "./list-grid.js";
   import type { AdapterTrial, RosterFormat } from "@alpaca-software/40kdc-data";
   import EmptyState from "./EmptyState.svelte";
 
@@ -18,16 +19,9 @@
     attackerError = error;
     attackerTrials = trials;
     attackerFormat = format;
-    if (roster && roster.units.length > 0) {
-      // Auto-pick the first resolved unit if nothing's selected yet.
-      const firstResolved = roster.units.find((u) => u.ref.resolved && u.ref.id);
-      if (firstResolved) {
-        salvo.selectFaction(roster.faction_id);
-        salvo.selectUnit(firstResolved.ref.id);
-        salvo.setMemberModels(firstResolved.ref.id!, firstResolved.model_count);
-        salvo.selectedDetachmentId = roster.detachments[0]?.ref.id ?? null;
-      }
-    }
+    // Attack with the list's first unit, as the list fields it.
+    const first = roster ? listUnits(ds, roster)[0] : undefined;
+    if (first) salvo.useListAttacker(first);
   }
 
   const plural = (n: number, word: string) => `${n} ${word}${n === 1 ? "" : "s"}`;
