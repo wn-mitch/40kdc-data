@@ -9,7 +9,7 @@ camelCase keys (``id``, ``label``, ``buffs``, ``enabled``, ``source``, ``group``
 
 from __future__ import annotations
 
-from collections.abc import Callable
+from collections.abc import Callable, Iterable
 from typing import TYPE_CHECKING, Any
 
 from wh40kdc.data.enhancement_eligibility import (
@@ -144,13 +144,19 @@ def shared_keywords_lower(units: list[UnitView]) -> list[str]:
     return [keyword for keyword in first if all(keyword in other for other in others)]
 
 
-def can_take_enhancement(ds: Dataset, enhancement: dict[str, Any], bearer: UnitView) -> bool:
+def can_take_enhancement(
+    ds: Dataset,
+    enhancement: dict[str, Any],
+    bearer: UnitView,
+    granted_keywords: Iterable[str] = (),
+) -> bool:
     """Whether ``bearer`` can take ``enhancement`` under the Select Enhancements rules the roster
     validator enforces: a CHARACTER (or an enhancement a non-CHARACTER may take), not an EPIC
     HERO unless the enhancement allows one, with a model that may take
     Enhancements, carrying every keyword of one restriction group, every core ability it requires
-    and none of the exclusions."""
-    keywords = set(combined_keywords_lower([bearer]))
+    and none of the exclusions. ``granted_keywords`` are keywords the army list gives the bearer
+    beyond its datasheet's (a War Dog selected to gain CHARACTER)."""
+    keywords = set(combined_keywords_lower([bearer])) | {k.lower() for k in granted_keywords}
 
     def has(keyword: str) -> bool:
         return keyword.lower() in keywords
@@ -300,11 +306,14 @@ def enhancement_levers(
     ctx: dict[str, Any],
     faction_id: str,
     held: set[str],
+    keyword_overrides: dict[str, list[str]] | None = None,
 ) -> AbilityLevers:
     """One lever per (Enhancement, bearer) pair a detachment offers the combined unit, costing
     the Enhancement's points, in a pool of one per bearer (a model takes at most one
     Enhancement). The bearer's model-scoped effects stay on that model when it is not the
-    crunched unit (core rule 19.04), as for any attached member's ability."""
+    crunched unit (core rule 19.04), as for any attached member's ability. ``keyword_overrides``
+    are the keywords the army list gives each bearer, by unit id (see
+    :func:`can_take_enhancement`)."""
     out = AbilityLevers()
     if not detachment_id:
         return out
@@ -322,7 +331,8 @@ def enhancement_levers(
         before = len(out.buffs)
         for enhancement in offered:
             ability_id = enhancement.get("ability_id")
-            if not ability_id or not can_take_enhancement(ds, enhancement, bearer):
+            granted = (keyword_overrides or {}).get(bearer.id) or ()
+            if not ability_id or not can_take_enhancement(ds, enhancement, bearer, granted):
                 continue
             ability = ds.abilities.get_in_faction(
                 ability_id, bearer.faction_id

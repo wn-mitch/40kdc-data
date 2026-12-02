@@ -777,7 +777,9 @@ class Dataset:
             enhancement = any(
                 item.get("ability_id") == ability.id
                 and item.get("detachment_id") == input.get("detachmentId")
-                and can_take_enhancement(self, item, owner)
+                and can_take_enhancement(
+                    self, item, owner, (input.get("keywordOverrides") or {}).get(owner.id) or ()
+                )
                 for item in self.for_game_mode("all").enhancements
             )
             if not intrinsic and not enhancement:
@@ -1029,6 +1031,7 @@ class Dataset:
                 ctx=ctx,
                 faction_id=faction_id,
                 held=held,
+                keyword_overrides=input.get("keywordOverrides"),
             )
         )
 

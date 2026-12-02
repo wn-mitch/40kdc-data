@@ -24,7 +24,7 @@ export function historicalSnapshotAbilities(
     if (!owner || !ability) continue;
     const intrinsic = owner.abilities.some((held) => held.id === ability.id);
     // Every game mode: a lookup of the chosen detachment's enhancement, not a listing.
-    const enhancement = [...ds.forGameMode("all").enhancements].some((item) => item.ability_id === ability.id && item.detachment_id === input.detachmentId && canTakeEnhancement(ds, item, owner));
+    const enhancement = [...ds.forGameMode("all").enhancements].some((item) => item.ability_id === ability.id && item.detachment_id === input.detachmentId && canTakeEnhancement(ds, item, owner, input.keywordOverrides?.[owner.id]));
     if (!intrinsic && !enhancement) continue;
     // The current record still owns the exact trigger/selector: describeBuffs checks
     // those fingerprints before any historical recipients are materialized.
