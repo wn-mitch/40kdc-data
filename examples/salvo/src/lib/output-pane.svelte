@@ -1,65 +1,28 @@
 <script lang="ts">
-  import {
-    salvo,
-    ds,
-    MANUAL_BUFF_TOGGLES,
-    weaponTypeForPhase,
-  } from "./store.svelte.js";
+  import { salvo, ds, MANUAL_BUFF_TOGGLES } from "./store.svelte.js";
   import { SvelteMap } from "svelte/reactivity";
   import { untrack } from "svelte";
   import {
     crunch,
     resolveBuffs,
-    isLegalLeverSelection,
     type AttributedStage,
     type Buff,
     type BuffSource,
-    type StackableBuff,
     type EngineContext,
     type EngineInput,
-    type Unit,
   } from "@alpaca-software/40kdc-data";
   import EmptyState from "./EmptyState.svelte";
   import WeaponCards from "./weapon-cards.svelte";
   import ResultDock from "./result-dock.svelte";
   import KillOddsPanel from "./kill-odds.svelte";
   import StageSpreadPanel from "./stage-spread.svelte";
-  import { killOdds, stageSpread, type LineResult, type StageSpread } from "./line-results.js";
-  import { bearerGroups, bodyguardOnlyDefences, leaderOwnDefences, type BearerGroup, type DefenderBuild } from "./defender.js";
-  import {
-    defaultWeaponCount,
-    editedCounts,
-    memberCounts,
-    selectLines,
-    weaponLines as buildWeaponLines,
-    type LineSelection,
-    type WeaponLine,
-  } from "./weapon-lines.js";
+  import { stageSpread, type LineResult, type StageSpread } from "./line-results.js";
+  import { editedCounts, type WeaponLine } from "./weapon-lines.js";
   import { buildDebugSnapshot } from "./debug-export.js";
+  import { mortalSourceStages, lineGroupLabel, type LineGroup } from "./output-model.js";
+  import { matchupLines, matchupTotal, usedLine } from "./matchup.js";
   import {
-    memberLevers,
-    memberMortalSources,
-    mortalSourceLine,
-    mortalSourceStages,
-    crunchLines,
-    lineGroupLabel,
-    type LineGroup,
-    enabledLeverBuffs,
-    grantedCopies,
-    memberUnits as resolveMembers,
-    memberWargear,
-    unionLevers,
-    coveringLever,
-    synthTarget,
-    leaderTarget,
-    targetFeelNoPain,
-    targetDefences,
-  } from "./output-model.js";
-  import {
-    targetWounds,
     STAGE_COLUMNS,
-    aggregateStages,
-    withExactKills,
     fmt,
     fmtSigned,
     labelForSource as labelForSourceIn,
@@ -69,137 +32,74 @@
 
   const context = $derived<EngineContext>(salvo.projectionContext);
 
-  // Each member's levers, read as that member under its own context (as the damage matrix reads
-  // them); the toggles and the selection check read their union.
-  const perMember = $derived(memberLevers(ds, {
-    unitId: salvo.selectedUnitId,
-    factionId: salvo.selectedFactionId,
-    detachmentId: salvo.selectedDetachmentId,
-    attachedUnitIds: salvo.attachedUnitIds,
-    supportUnitIds: salvo.supportUnitIds,
-    modelCounts: salvo.memberModelCounts,
-  }, context));
-  const leverSelection = $derived(unionLevers(perMember));
-
-  const stackable = $derived(leverSelection.buffs);
-  const selectionValid = $derived(isLegalLeverSelection(
-    stackable,
-    leverSelection.groups,
-    new Set(stackable.filter((b) => salvo.isBuffEnabled(b.id, b.enabled)).map((b) => b.id)),
-  ));
-
-
   const manualBuffs = $derived<Buff[]>(
     MANUAL_BUFF_TOGGLES.filter((t) => salvo.manualBuffsActive.has(t.id)).map((t) =>
       t.build(),
     ),
   );
 
-  const defenderBuild = $derived<DefenderBuild>({
-    detachmentId: salvo.defenderDetachmentId,
-    stratagemIds: salvo.defenderStratagemIds,
-    enhancementId: salvo.defenderEnhancementId,
-    wargear: salvo.targetWargear,
-    modelCount: salvo.manualTarget.modelCount,
-    leverOverrides: salvo.targetLeverOverrides,
-    attachedUnitIds: salvo.targetMode !== "manual" && salvo.targetLeaderId ? [salvo.targetLeaderId] : [],
-    leaderEnhancementId: salvo.defenderLeaderEnhancementId,
-  });
-  const defensive = $derived(targetDefences(ds, salvo.targetUnitId, defenderBuild, context));
-  // The target's models whose wargear's bearer-only rules the rest lack: allocation groups of their own.
-  const bearers = $derived.by<BearerGroup[]>(() => {
-    const unit = salvo.targetUnitId ? ds.units.getAny(salvo.targetUnitId) : undefined;
-    try {
-      return unit ? bearerGroups(ds, unit, defenderBuild, context) : [];
-    } catch {
-      return [];
-    }
-  });
-  // The target's defences: its build's, and the Feel No Pain entered on its profile.
-  const defences = $derived<Buff[]>([...defensive.buffs, ...targetFeelNoPain(salvo.manualTarget)]);
-
-  const target = $derived(synthTarget(salvo.manualTarget));
-  // A CHARACTER leading the target is one more model: for the exact volley to destroy, and
-  // for Blast and Cleave, which count the whole attached unit.
-  const leader = $derived(salvo.targetMode !== "manual" ? leaderTarget(ds, salvo.targetLeaderId, salvo.manualTarget) : null);
-  const targetModels = $derived(salvo.manualTarget.modelCount + (leader ? 1 : 0));
-  // An attached unit has every keyword of its models (05.02.01), so a line's rolls, and the loadout
-  // scoring that picks the lines, read the leader's keywords too, as the exact kills do.
-  const lineTarget = $derived<Unit>(leader ? { ...target, keywords: leader.keywords } : target);
-
-  // The ticked mortal-wound sources, after the target's Feel No Pain: a line of the combined total.
-  const mortalSources = $derived(memberMortalSources(ds, {
-    unitId: salvo.selectedUnitId,
-    factionId: salvo.selectedFactionId,
-    detachmentId: salvo.selectedDetachmentId,
-    attachedUnitIds: salvo.attachedUnitIds,
-    supportUnitIds: salvo.supportUnitIds,
-    modelCounts: salvo.memberModelCounts,
-  }, { ...context, targetModelCount: targetModels }));
-  const mortalLine = $derived(mortalSourceLine(mortalSources.sources, new Set(salvo.mortalSourcesActive), defences, context));
-
-  /** The buffs one member attacks with: its enabled levers, the manual toggles and the target's defences. */
-  function buffsOf(memberId: string): Buff[] {
-    const levers = perMember.find((member) => member.memberId === memberId)?.levers.buffs ?? [];
-    const isEnabled = (b: StackableBuff) => salvo.isBuffEnabled(b.id, b.enabled);
-    // A manual toggle an enabled lever already grants would count the same effect twice.
-    const manual = manualBuffs.filter((buff) => !coveringLever(buff, levers, isEnabled));
-    return [...enabledLeverBuffs(levers, isEnabled), ...manual, ...defences];
-  }
-  const contextOf = (memberId: string) => perMember.find((member) => member.memberId === memberId)?.context ?? context;
-  // The selected unit's buffs, for the single-weapon projection and the debug snapshot.
-  const allBuffs = $derived<Buff[]>(salvo.selectedUnitId ? buffsOf(salvo.selectedUnitId) : [...manualBuffs, ...defences]);
-
-  // The selected unit and its attached members.
-  const memberUnits = $derived(resolveMembers(ds, salvo.selectedFactionId, [salvo.selectedUnitId, ...salvo.attachedUnitIds], salvo.memberModelCounts));
-
   // Each member's equipment counts once the player edits one, by member id; a member absent here
-  // carries its base loadout. Read with a fallback rather than seeded by an $effect, so members
-  // appearing after a unit change fall through to their loadout without a write that would trip
-  // Svelte's update-depth guard.
+  // carries its starting loadout. Read with a
+  // fallback rather than seeded by an $effect, so members appearing after a unit change fall
+  // through to their loadout without a write that would trip Svelte's update-depth guard.
   const countOverrides = $state(new SvelteMap<string, Map<string, number>>());
-  function carriedBy(memberId: string, weaponId: string): number {
-    const override = countOverrides.get(memberId);
-    if (override) return override.get(weaponId) ?? 0;
-    const loadout = memberUnits.find((member) => member.memberId === memberId)?.loadout;
-    return loadout ? defaultWeaponCount(loadout, weaponId) : 0;
-  }
+  const memberCountsGiven = $derived.by(() => {
+    const given: Record<string, Map<string, number>> = {};
+    for (const [memberId, counts] of countOverrides) given[memberId] = counts;
+    return given;
+  });
 
-  // Each member's equipment counts and what its wargear changes: the weapons it grants (a
-  // drone's carbine) and the printed rules of wargear the loadout leaves out, as the matrix
-  // scores them.
-  const counts = $derived(memberUnits.map(({ memberId, unit, loadout }) =>
-    countOverrides.get(memberId) ??
-      memberCounts(loadout, unit.weapons.map((w) => w.id), (weaponId) => defaultWeaponCount(loadout, weaponId))));
-  const wargear = $derived(memberUnits.map((member, index) =>
-    memberWargear({ ds, factionId: salvo.selectedFactionId, member, counts: counts[index], buffs: buffsOf(member.memberId), context: contextOf(member.memberId) })));
-  const wargearOf = (memberId: string) => {
-    const index = memberUnits.findIndex((member) => member.memberId === memberId);
-    return index < 0 ? undefined : { counts: counts[index], wargear: wargear[index] };
-  };
+  const matchup = $derived(matchupLines(
+    ds,
+    {
+      unitId: salvo.selectedUnitId,
+      factionId: salvo.selectedFactionId,
+      detachmentId: salvo.selectedDetachmentId,
+      attachedUnitIds: salvo.attachedUnitIds,
+      supportUnitIds: salvo.supportUnitIds,
+      modelCounts: salvo.memberModelCounts,
+      counts: memberCountsGiven,
+      isEnabled: (b) => salvo.isBuffEnabled(b.id, b.enabled),
+      manualBuffs,
+      mortalSourcesActive: salvo.mortalSourcesActive,
+    },
+    {
+      unitId: salvo.targetUnitId,
+      stats: salvo.manualTarget,
+      leaderId: salvo.targetMode !== "manual" ? salvo.targetLeaderId : null,
+      build: {
+        detachmentId: salvo.defenderDetachmentId,
+        stratagemIds: salvo.defenderStratagemIds,
+        enhancementId: salvo.defenderEnhancementId,
+        wargear: salvo.targetWargear,
+        modelCount: salvo.manualTarget.modelCount,
+        leverOverrides: salvo.targetLeverOverrides,
+        attachedUnitIds: salvo.targetMode !== "manual" && salvo.targetLeaderId ? [salvo.targetLeaderId] : [],
+        leaderEnhancementId: salvo.defenderLeaderEnhancementId,
+      },
+    },
+    context,
+  ));
 
-  // The combined unit declares all its attacks at once: one line per profile of every
-  // phase-eligible weapon across the selected unit, its attached members and their granted
-  // weapons.
-  const weaponLines = $derived<WeaponLine[]>(
-    buildWeaponLines(
-      memberUnits.map(({ memberId, unit }, index) => ({
-        memberId,
-        name: unit.name,
-        weapons: [...unit.weapons.map((w) => w.raw), ...wargear[index].granted],
-      })),
-      weaponTypeForPhase(salvo.phase),
-    ),
-  );
+  const leverSelection = $derived(matchup.levers);
+  const stackable = $derived(leverSelection.buffs);
+  const selectionValid = $derived(matchup.selectionValid);
+  const defensive = $derived(matchup.defensive);
+  const leader = $derived(matchup.leader);
+  const targetModels = $derived(matchup.targetModels);
+  const lineTarget = $derived(matchup.lineTarget);
+  const attachedLeader = $derived(matchup.attachedLeader);
+  const bearers = $derived(matchup.bearers);
+  const mortalLine = $derived(matchup.mortalLine);
+  const allBuffs = $derived(matchup.allBuffs);
+  const memberUnits = $derived(matchup.members);
+  const counts = $derived(matchup.counts);
+  const wargear = $derived(matchup.wargear);
+  const weaponLines = $derived(matchup.lines);
+  const selection = $derived(matchup.selection);
+  const lineResults = $derived(matchup.lineResults);
 
-  /** Models carrying a weapon: its granted copies for a granted weapon, else the carried count. */
-  function shownCount(memberId: string, weaponId: string): number {
-    const member = wargearOf(memberId);
-    if (member?.wargear.granted.some((weapon) => weapon.id === weaponId)) {
-      return grantedCopies(member.wargear.grants, member.counts, weaponId);
-    }
-    return carriedBy(memberId, weaponId);
-  }
+  const shownCount = (memberId: string, weaponId: string) => matchup.shownCount(memberId, weaponId);
   const carried = (line: WeaponLine) => shownCount(line.ownerMemberId, line.weaponId);
   // Setting one weapon's count moves the member to the nearest legal loadout carrying that many
   // (see editedCounts), so swapping spears for axes is one edit. A granted weapon's count follows
@@ -210,54 +110,8 @@
     countOverrides.set(line.ownerMemberId, editedCounts(memberUnits[index].loadout, counts[index], line.weaponId, n));
   }
 
-  // A line's context counts the leader among the target's models.
-  const lineContextOf = (memberId: string): EngineContext => (leader ? { ...contextOf(memberId), targetModelCount: targetModels } : contextOf(memberId));
-  // The leader's personal defences (a -1 Damage, an invulnerable save of its own) only its group takes.
-  const leaderBuffs = $derived.by<Buff[]>(() => {
-    const unit = salvo.targetUnitId ? ds.units.getAny(salvo.targetUnitId) : undefined;
-    const own = leader && salvo.targetLeaderId ? ds.units.getAny(salvo.targetLeaderId) : undefined;
-    if (!unit || !own) return [];
-    try {
-      return leaderOwnDefences(ds, unit, own, { detachmentId: salvo.defenderDetachmentId, stratagemIds: [], enhancementId: null, leaderEnhancementId: salvo.defenderLeaderEnhancementId, leverOverrides: salvo.targetLeverOverrides }, context);
-    } catch {
-      return [];
-    }
-  });
-  // The Bodyguard's rules for its own wargear's bearers, which the leader's group leaves out.
-  const bodyguardOnly = $derived.by<Buff[]>(() => {
-    const unit = leader && salvo.targetUnitId ? ds.units.getAny(salvo.targetUnitId) : undefined;
-    return unit ? bodyguardOnlyDefences(ds, unit, defensive.buffs) : [];
-  });
-  const attachedLeader = $derived(leader ? { unit: leader, buffs: leaderBuffs, bodyguardOnly } : null);
-  // Which lines the models actually use, and with how many models: the
-  // package's loadout scoring (Pistols or other ranged weapons per model, one
-  // ordinary melee weapon per model), the same the damage matrix applies.
-  const selection = $derived.by<{ value: LineSelection | null; error?: string }>(() => {
-    if (!selectionValid) return { value: null };
-    try {
-      return {
-        value: selectLines({
-          ds,
-          members: memberUnits.map(({ memberId, loadout }, index) => ({
-            memberId,
-            loadout,
-            counts: counts[index],
-            grants: wargear[index].grants,
-            buffs: wargear[index].buffs,
-            context: lineContextOf(memberId),
-          })),
-          target: { unit: lineTarget, modelCount: salvo.manualTarget.modelCount },
-          buffs: allBuffs,
-          context,
-        }),
-      };
-    } catch (err) {
-      return { value: null, error: (err as Error).message };
-    }
-  });
-
-  // Manual include/exclude per line; without one, a line is in play exactly
-  // when the loadout scoring uses it.
+  // Manual include/exclude per line; without one, a line is in play exactly when the loadout
+  // scoring uses it and it reaches the target.
   const inclusion = $state(new SvelteMap<string, boolean>());
   // A new faction, unit or size starts from the loadout defaults again.
   $effect(() => {
@@ -268,55 +122,22 @@
     });
   });
   function included(id: string): boolean {
-    return inclusion.get(id) ?? (selection.value?.firing.has(id) ?? false);
+    const line = weaponLines.find((item) => item.id === id);
+    return inclusion.get(id) ?? (line ? usedLine(matchup, line) : false);
   }
   function toggleLine(id: string): void {
     inclusion.set(id, !included(id));
   }
-
-  // Crunch every line with the member's buff stack and the models firing it
-  // (see crunchLines). attributeStages runs the leave-one-out decomposition so
-  // each cell can show which toggleable buffs lifted it.
-  const lineResults = $derived(selectionValid
-    ? crunchLines({
-        ds,
-        lines: weaponLines,
-        members: memberUnits,
-        selection: selection.value,
-        carried,
-        target: { unit: lineTarget, modelCount: salvo.manualTarget.modelCount },
-        leader: attachedLeader,
-        bearers,
-        buffsOf: (memberId) => wargearOf(memberId)?.wargear.buffs ?? buffsOf(memberId),
-        contextOf: lineContextOf,
-      })
-    : []);
 
   /** Human label for a buff source, bound to this app's dataset. */
   function labelForSource(s: BuffSource): string {
     return labelForSourceIn(ds, s);
   }
 
-  // The Combined row's lines as one exact distribution of kills.
-  const odds = $derived(killOdds(ds, lineResults.filter((r) => included(r.id) && !r.error), attachedLeader, bearers));
-
-  // The "Combined" row, decomposed the same way per-line cells are (see
-  // aggregateStages for the additive vs models-killed math). Its damage dealt and kills are the
-  // exact volley's when the allocation takes every source: it leaves out mortal wounds from
-  // outside the attacks.
-  const aggregate = $derived.by<AttributedStage[]>(() => {
-    const stages = aggregateStages(
-      [
-        ...lineResults.filter((r) => included(r.id) && !r.error),
-        ...(mortalLine.damage > 0 ? [{ attributed: mortalSourceStages(mortalLine) }] : []),
-      ],
-      targetWounds(salvo.manualTarget.W, defences, context),
-      targetModels,
-    );
-    return odds && !("error" in odds) && mortalLine.damage === 0
-      ? withExactKills(stages, { damageDealt: odds.expectedDealt, modelsKilled: odds.expectedKilled })
-      : stages;
-  });
+  // The Combined row: the included lines and the counted mortal wounds (see matchupTotal).
+  const total = $derived(matchupTotal(ds, matchup, (line) => included(line.id)));
+  const odds = $derived(total.odds);
+  const aggregate = $derived<AttributedStage[]>(total.aggregate);
 
   const projection = $derived.by(() => {
     if (!selectionValid) return { error: "Selected abilities exceed an allowance or lack a required provider." };
