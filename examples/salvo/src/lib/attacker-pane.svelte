@@ -1,24 +1,16 @@
 <script lang="ts">
   import { salvo, ds, PHASE_CHOICES, weaponTypeForPhase } from "./store.svelte.js";
-  import { isMeleeProfile, resolveRosterUnit, resolveAttachmentPartners } from "@alpaca-software/40kdc-data";
+  import { isMeleeProfile, resolveAttachmentPartners } from "@alpaca-software/40kdc-data";
   import type { UnitView } from "@alpaca-software/40kdc-data";
   import EmptyState from "./EmptyState.svelte";
   import { supportProviders } from "./defender.js";
   import { memberLevers } from "./output-model.js";
+  import { describeListUnit, listUnits } from "./list-grid.js";
 
   type AttachmentPartner = { unit: UnitView; role: "leader" | "bodyguard" };
 
-  // Roster-driven unit list (each entry is "this unit, this faction"), or the
-  // raw embedded unit catalog when no roster is loaded.
-  const rosterUnits = $derived(
-    (salvo.attackerRoster?.units ?? [])
-      .map((ru, i) => ({
-        ru,
-        view: resolveRosterUnit(ru, ds),
-        index: i,
-      }))
-      .filter((x) => x.view !== undefined),
-  );
+  // The attacker list's units as they fight, one per unit (two copies of a datasheet are two options).
+  const listedUnits = $derived(salvo.attackerRoster ? listUnits(ds, salvo.attackerRoster) : []);
 
   // Quick-pick: every unit in the dataset, filtered by faction if one is set.
   const datasetUnits = $derived.by(() => {
@@ -34,22 +26,6 @@
   const factions = $derived(
     ds.factions.all.slice().sort((a, b) => a.name.localeCompare(b.name)),
   );
-
-  // Build sets of unit names that appear more than once in the current
-  // dropdown options. Only those need a faction-suffix to disambiguate —
-  // adding the suffix to every unit would just be noise.
-  const sharedRosterNames = $derived.by(() => {
-    const counts = new Map<string, number>();
-    for (const { view } of rosterUnits) {
-      if (!view) continue;
-      counts.set(view.name, (counts.get(view.name) ?? 0) + 1);
-    }
-    return new Set(
-      Array.from(counts.entries())
-        .filter(([, n]) => n > 1)
-        .map(([name]) => name),
-    );
-  });
 
   const sharedDatasetNames = $derived.by(() => {
     const counts = new Map<string, number>();
@@ -120,6 +96,9 @@
   // manual dropdown pick is never clobbered (mirrors the weapon-reset effect).
   $effect(() => {
     if (!selectedUnit) return;
+    // A unit picked from the list brings its own attachment; another copy of its datasheet may be
+    // led by a different character, or by none.
+    if (salvo.attackerListKey !== null) return;
     const eligible = new Set(attachmentPartners.map((p) => p.unit.id));
     const current = salvo.attachedUnitIds;
     // Desired selection: keep the current one if still eligible, else hydrate
@@ -157,6 +136,7 @@
       attachedUnitIds: salvo.attachedUnitIds,
       supportUnitIds: candidates.map((u) => u.id),
       modelCounts: salvo.memberModelCounts,
+      keywordOverrides: salvo.memberKeywordOverrides,
     };
     const contributing = new Set<string>();
     for (const phase of PHASE_CHOICES) {
@@ -217,27 +197,22 @@
   );
 </script>
 
-{#if rosterUnits.length > 0}
+{#if listedUnits.length > 0}
   <div class="row">
     <label for="atk-roster-unit">From roster</label>
     <select
       id="atk-roster-unit"
       class="grow"
-      value={salvo.selectedUnitId ?? ""}
+      value={salvo.attackerListKey ?? ""}
       onchange={(e) => {
-        const id = (e.currentTarget as HTMLSelectElement).value;
-        pickUnit(id);
-        const entry = rosterUnits.find((x) => x.view!.id === id);
-        if (entry) salvo.setMemberModels(id, entry.ru.model_count);
+        // The list's unit as it fights: its attached characters, sizes, wargear, Enhancements and detachment.
+        const unit = listedUnits.find((item) => item.key === (e.currentTarget as HTMLSelectElement).value);
+        if (unit) salvo.useListAttacker(unit);
       }}
     >
       <option value="">Pick a unit</option>
-      {#each rosterUnits as { ru, view, index } (index)}
-        <option value={view!.id}>
-          {view!.name}{sharedRosterNames.has(view!.name) && view!.faction
-            ? ` · ${view!.faction.name}`
-            : ""} ({ru.model_count} models)
-        </option>
+      {#each listedUnits as unit (unit.key)}
+        <option value={unit.key}>{describeListUnit(ds, unit)}</option>
       {/each}
     </select>
   </div>

@@ -49,10 +49,11 @@ export function combinedToughness(units: readonly UnitView[], roles?: Readonly<R
  * enforces: a CHARACTER (or an enhancement a non-CHARACTER may take), not an EPIC HERO unless the
  * enhancement allows one, with a model that may take
  * Enhancements, meeting one eligibility group (its keywords, or its datasheet and keywords), with
- * every core ability it requires and carrying none of the exclusions.
+ * every core ability it requires and carrying none of the exclusions. `grantedKeywords` are keywords
+ * the army list gives the bearer beyond its datasheet's (a War Dog selected to gain CHARACTER).
  */
-export function canTakeEnhancement(ds: Dataset, enhancement: Enhancement, bearer: UnitView): boolean {
-  const keywords = new Set(combinedKeywordsLower([bearer]));
+export function canTakeEnhancement(ds: Dataset, enhancement: Enhancement, bearer: UnitView, grantedKeywords: readonly string[] = []): boolean {
+  const keywords = new Set([...combinedKeywordsLower([bearer]), ...grantedKeywords.map((keyword) => keyword.toLowerCase())]);
   const has = (keyword: string) => keywords.has(keyword.toLowerCase());
   if (!has("character") && !equipableByNonCharacter(enhancement)) return false;
   if ((bearer.raw.role === "epic-hero" || has("epic hero")) && enhancement.equipable_by_epic_hero !== true) return false;
@@ -190,7 +191,16 @@ export function abilityLevers(
  */
 export function enhancementLevers(
   ds: Dataset,
-  args: { detachmentId: string | undefined; crunchedUnitId: string | undefined; bearers: readonly UnitView[]; ctx: EngineContext; factionId: string; held: Set<string> },
+  args: {
+    detachmentId: string | undefined;
+    crunchedUnitId: string | undefined;
+    bearers: readonly UnitView[];
+    ctx: EngineContext;
+    factionId: string;
+    held: Set<string>;
+    /** Keywords the army list gives each bearer, by unit id (see {@link canTakeEnhancement}). */
+    keywordOverrides?: Readonly<Record<string, readonly string[]>>;
+  },
 ): AbilityLevers {
   const out: AbilityLevers = { buffs: [], groups: [], capRaises: new Map(), optionRequirements: new Map(), needs: [] };
   if (!args.detachmentId) return out;
@@ -206,7 +216,7 @@ export function enhancementLevers(
     const group = `enhancement@${bearer.id}`;
     const before = out.buffs.length;
     for (const enhancement of offered) {
-      if (!enhancement.ability_id || !canTakeEnhancement(ds, enhancement, bearer)) continue;
+      if (!enhancement.ability_id || !canTakeEnhancement(ds, enhancement, bearer, args.keywordOverrides?.[bearer.id])) continue;
       const ability = ds.abilities.getInFaction(enhancement.ability_id, bearer.factionId) ?? ds.abilities.getAny(enhancement.ability_id);
       if (!ability || args.held.has(ability.id)) continue;
       const source: BuffSource = bearer.id === args.crunchedUnitId

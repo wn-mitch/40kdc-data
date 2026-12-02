@@ -47,6 +47,11 @@ export type DefenderBuild = {
   attachedUnitIds?: readonly string[];
   /** The Enhancement of the first of `attachedUnitIds`, the CHARACTER leading the target. */
   leaderEnhancementId?: string | null;
+  /**
+   * Keywords the army list gives the target beyond its datasheet's (a War Dog a Houndpack Lance
+   * list selects to gain CHARACTER): they count for which Enhancements it can take.
+   */
+  keywordOverrides?: readonly string[];
 };
 
 /** The defender's optional abilities as toggleable levers, with the pools that cap them. */
@@ -65,7 +70,7 @@ export function defaultTargetWargear(ds: Dataset, unit: UnitView, models: number
  * Enhancement, and the wargear records it lists, with
  * its out-of-the-box loadout (null) when it lists none.
  */
-export function rosterDefenderBuild(ds: Dataset, roster: Roster, entry: RosterUnit, unit: UnitView, leaderEnhancementId: string | null = null): { detachmentId: string | null; enhancementId: string | null; wargear: Record<string, number> | null } {
+export function rosterDefenderBuild(ds: Dataset, roster: Roster, entry: RosterUnit, unit: UnitView, leaderEnhancementId: string | null = null): { detachmentId: string | null; enhancementId: string | null; wargear: Record<string, number> | null; keywordOverrides: string[] } {
   const detachments = roster.detachments.flatMap((detachment) => (detachment.ref.id ? [detachment.ref.id] : []));
   // An 11e list fields several detachments: the unit's Enhancement says which one it is from, else
   // the Enhancement of the CHARACTER leading it.
@@ -77,6 +82,7 @@ export function rosterDefenderBuild(ds: Dataset, roster: Roster, entry: RosterUn
       ?? detachments.find((id) => ds.detachments.getInFaction(id, unit.factionId)) ?? detachments[0] ?? null,
     enhancementId: entry.enhancement?.id ?? null,
     wargear: Object.keys(wargear).length > 0 ? wargear : null,
+    keywordOverrides: [...(entry.keyword_overrides ?? [])],
   };
 }
 
@@ -109,14 +115,14 @@ export function defenderStratagems(ds: Dataset, unit: UnitView, detachmentId: st
   return out.sort((a, b) => a.name.localeCompare(b.name));
 }
 
-/** Enhancements of the detachment the target unit can take. */
-export function defenderEnhancements(ds: Dataset, unit: UnitView, detachmentId: string): Enhancement[] {
+/** Enhancements of the detachment the target unit can take, counting the keywords its list gives it. */
+export function defenderEnhancements(ds: Dataset, unit: UnitView, detachmentId: string, grantedKeywords: readonly string[] = []): Enhancement[] {
   const seen = new Set<string>();
   return [...ds.enhancements]
     .filter((enhancement) => {
       if (enhancement.detachment_id !== detachmentId || seen.has(enhancement.id)) return false;
       seen.add(enhancement.id);
-      return canTakeEnhancement(ds, enhancement, unit);
+      return canTakeEnhancement(ds, enhancement, unit, grantedKeywords);
     })
     .sort((a, b) => a.name.localeCompare(b.name));
 }
@@ -223,7 +229,7 @@ export function defenderLevers(ds: Dataset, unit: UnitView, build: DefenderBuild
   );
   const levers = [...buffs];
   const pools = [...groups];
-  const enhancement = enhancementAbility(ds, unit, detachmentId, build.enhancementId);
+  const enhancement = enhancementAbility(ds, unit, detachmentId, build.enhancementId, build.keywordOverrides);
   if (enhancement) {
     const source: BuffSource = { kind: "ability", abilityId: enhancement.id, abilityKind: "unit" };
     for (const act of enhancement.describeBuffs(source, enhancementContext(unit, context), "target").activatable) {
@@ -275,7 +281,7 @@ export function defenderNeeds(ds: Dataset, unit: UnitView, build: DefenderBuild,
     { unitId: unit.id, factionId: unit.factionId, detachmentId, optedInStratagemIds: [...build.stratagemIds], attachedUnitIds: [...(build.attachedUnitIds ?? [])] },
     context,
   );
-  const ability = enhancementAbility(ds, unit, detachmentId, build.enhancementId);
+  const ability = enhancementAbility(ds, unit, detachmentId, build.enhancementId, build.keywordOverrides);
   if (!ability) return needs;
   const { unsupported } = ability.describeBuffs({ kind: "ability", abilityId: ability.id, abilityKind: "unit" }, enhancementContext(unit, context), "target");
   return [...needs, ...unsupported.flatMap((item) => (item.needs ?? []).map((need) => ({ ...need, abilityId: ability.id, label: ability.name })))];
@@ -287,7 +293,7 @@ function buildBuffs(ds: Dataset, unit: UnitView, build: DefenderBuild, context: 
     { unitId: unit.id, factionId: unit.factionId, detachmentId, optedInStratagemIds: [...build.stratagemIds], attachedUnitIds: [...(build.attachedUnitIds ?? [])] },
     context,
   );
-  const ability = enhancementAbility(ds, unit, detachmentId, build.enhancementId);
+  const ability = enhancementAbility(ds, unit, detachmentId, build.enhancementId, build.keywordOverrides);
   const leader = leaderEnhancementBuffs(ds, unit, build, context, "attached");
   if (!ability) return [...buffs, ...leader];
   const source: BuffSource = { kind: "ability", abilityId: ability.id, abilityKind: "unit" };
@@ -358,9 +364,9 @@ function defenderDetachmentId(ds: Dataset, unit: UnitView, build: DefenderBuild)
 }
 
 /** The ability of the build's Enhancement, when the detachment offers it and the unit can take it. */
-function enhancementAbility(ds: Dataset, unit: UnitView, detachmentId: string | undefined, enhancementId: string | null) {
+function enhancementAbility(ds: Dataset, unit: UnitView, detachmentId: string | undefined, enhancementId: string | null, grantedKeywords: readonly string[] = []) {
   if (!detachmentId || !enhancementId) return undefined;
-  const enhancement = defenderEnhancements(ds, unit, detachmentId).find((item) => item.id === enhancementId);
+  const enhancement = defenderEnhancements(ds, unit, detachmentId, grantedKeywords).find((item) => item.id === enhancementId);
   if (!enhancement?.ability_id) return undefined;
   return ds.abilities.getInFaction(enhancement.ability_id, unit.factionId) ?? ds.abilities.getAny(enhancement.ability_id);
 }

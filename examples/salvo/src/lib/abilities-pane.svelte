@@ -56,6 +56,7 @@
     attachedUnitIds: salvo.attachedUnitIds,
     supportUnitIds: salvo.supportUnitIds,
     modelCounts: salvo.memberModelCounts,
+    keywordOverrides: salvo.memberKeywordOverrides,
   });
   const weapons = $derived(salvo.selectedWeaponId ? [{ weaponId: salvo.selectedWeaponId, profileIndex: salvo.selectedProfileIndex }] : []);
 
@@ -79,6 +80,7 @@
         enhancementId: salvo.defenderEnhancementId,
         wargear: salvo.targetWargear,
         modelCount: salvo.manualTarget.modelCount,
+        keywordOverrides: salvo.targetKeywordOverrides,
       }, context);
     } catch {
       // The projection pane reports a defender build that fails; here it only hides its needs.

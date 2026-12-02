@@ -62,6 +62,12 @@ export type EligibilityInput = {
   supportingUnitIds?: string[];
   /** The keyword-choice options each member took at muster (a Mark of Chaos), keyed by unit id; an option not listed is not the unit's. */
   keywordChoices?: Readonly<Record<string, readonly string[]>>;
+  /**
+   * Keywords the army list gives each member, keyed by unit id: a War Dog a Houndpack Lance list
+   * selects to gain CHARACTER. They count for which Enhancements the member can take, as the
+   * roster validator counts a unit's `keyword_overrides`.
+   */
+  keywordOverrides?: Readonly<Record<string, readonly string[]>>;
 };
 
 export type EligibleAbility = {

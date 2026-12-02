@@ -104,6 +104,8 @@ export type AttackerChoice = {
   supportUnitIds: readonly string[];
   /** Models in each member, by unit id; a member absent here has its minimum. */
   modelCounts?: Readonly<Record<string, number>>;
+  /** Keywords the army list gives each member, by unit id: a War Dog selected to gain CHARACTER, for its Enhancements. */
+  keywordOverrides?: Readonly<Record<string, readonly string[]>>;
 };
 
 /** One member's levers, read as that member, and the context its lines crunch under. */
@@ -189,6 +191,7 @@ export function memberLevers(
             attachedUnitIds: ids.filter((id) => id !== member.memberId),
             ...(attached ? { attachmentRoles: roles } : {}),
             supportingUnitIds: activeSupport(ds, attacker.factionId, ids, attacker.supportUnitIds),
+            ...(attacker.keywordOverrides ? { keywordOverrides: attacker.keywordOverrides } : {}),
             weaponProfiles: index === 0 ? weaponProfiles : [],
           },
           own,
