@@ -15566,7 +15566,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "You can use this ability: This unit is eligible to be targeted with the Counteroffensive Stratagem even if it has already been targeted with that Stratagem this phase.\nReduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.\nThis unit's Counteroffensive ability has no limit on its number of uses, and this use does not count toward that ability's limit for other units.",
+                "$text": "Once per phase per unit, you can use this ability:\n  - This unit is eligible to be targeted with the Counteroffensive Stratagem even if it has already been targeted with that Stratagem this phase.\n  - Reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.\n  - This unit's Counteroffensive ability has no limit on its number of uses, and this use does not count toward that ability's limit for other units.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]

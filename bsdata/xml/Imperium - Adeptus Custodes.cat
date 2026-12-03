@@ -3536,9 +3536,10 @@ You can re-roll the Advance roll.</characteristic>
         </profile>
         <profile name="Swift Ruin (Once per phase, per army)" id="f77b-3df7-3415-297a" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">You can use this ability: This unit is eligible to be targeted with the Rapid Ingress Stratagem even if it has already been targeted with that Stratagem this phase.
-Reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.
-This unit's Rapid Ingress ability has no limit on its number of uses, and this use does not count toward that ability's limit for other units.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Once per phase per army, you can use this ability:
+  - This unit is eligible to be targeted with the Rapid Ingress Stratagem even if it has already been targeted with that Stratagem this phase.
+  - Reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.
+  - This unit's Rapid Ingress ability has no limit on its number of uses, and this use does not count toward that ability's limit for other units.</characteristic>
           </characteristics>
         </profile>
         <profile name="Take Wing" id="0a9b-28bd-aa25-fa60" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">

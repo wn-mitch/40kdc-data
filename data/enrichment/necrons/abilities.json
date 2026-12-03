@@ -8237,7 +8237,12 @@
       "duration": "phase"
     },
     "faction_id": "necrons",
-    "source_digest": "4f1c9a602052ad38cd420551508469334b6232abd01f7ffc5706f3acdaeb8590"
+    "source_digest": "4f1c9a602052ad38cd420551508469334b6232abd01f7ffc5706f3acdaeb8590",
+    "usage": {
+      "frequency": "n-per-battle",
+      "count": 1,
+      "per": "unit"
+    }
   },
   {
     "ability_id": "scarab-interference-necrons",

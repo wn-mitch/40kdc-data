@@ -11325,7 +11325,12 @@
     "ability_type": "unit",
     "behavior": "reactive",
     "faction_id": "astra-militarum",
-    "source_digest": "d12f3a5abcb98ba3904eb02d8482a5972a6beb1052f6533fb92e8c86f53900ac"
+    "source_digest": "d12f3a5abcb98ba3904eb02d8482a5972a6beb1052f6533fb92e8c86f53900ac",
+    "usage": {
+      "frequency": "n-per-battle",
+      "count": 1,
+      "per": "unit"
+    }
   },
   {
     "ability_id": "vox-caster-draydens-lance-kasrkin-astra-militarum",

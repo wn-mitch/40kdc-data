@@ -2560,6 +2560,10 @@
     "scope": {
       "duration": "phase"
     },
+    "usage": {
+      "frequency": "once-per-turn",
+      "per": "unit"
+    },
     "trigger": [
       {
         "event": "selected",
@@ -2581,7 +2585,7 @@
       }
     ],
     "expected": {
-      "text": "When this unit is selected to fight, you can use this ability or when an enemy unit targets this unit, you can use this ability, during the Fight phase, until the end of the phase:\n  Choose one of the following:\n    - Improve the Strength characteristic of melee weapons equipped by models in this unit by 1.\n    - Add 1 to this unit's Toughness characteristic."
+      "text": "When this unit is selected to fight, you can use this ability or when an enemy unit targets this unit, you can use this ability, once per turn per unit, during the Fight phase, until the end of the phase:\n  Choose one of the following:\n    - Improve the Strength characteristic of melee weapons equipped by models in this unit by 1.\n    - Add 1 to this unit's Toughness characteristic."
     }
   },
   {
@@ -10929,6 +10933,11 @@
     "scope": {
       "duration": "permanent"
     },
+    "usage": {
+      "frequency": "n-per-battle",
+      "count": 1,
+      "per": "unit"
+    },
     "trigger": [
       {
         "event": "phase-started",
@@ -10974,7 +10983,7 @@
       }
     ],
     "expected": {
-      "text": "At the start of your Movement phase, you can use this ability or at the end of your Movement phase, you can use this ability:\n  Choose one of the following:\n    - Select one friendly TERMAGANTS VARDENGHAST SWARM unit that is unengaged; that unit regains up to 2D6 lost wounds.\n    - Select one friendly TERMAGANTS VARDENGHAST SWARM unit that is destroyed; that unit regains up to 10 lost wounds; that unit is returned to the battle and placed into Strategic Reserves."
+      "text": "At the start of your Movement phase, you can use this ability or at the end of your Movement phase, you can use this ability, once per battle per unit:\n  Choose one of the following:\n    - Select one friendly TERMAGANTS VARDENGHAST SWARM unit that is unengaged; that unit regains up to 2D6 lost wounds.\n    - Select one friendly TERMAGANTS VARDENGHAST SWARM unit that is destroyed; that unit regains up to 10 lost wounds; that unit is returned to the battle and placed into Strategic Reserves."
     }
   },
   {
@@ -14493,6 +14502,11 @@
     "scope": {
       "duration": "permanent"
     },
+    "usage": {
+      "frequency": "n-per-battle",
+      "count": 1,
+      "per": "unit"
+    },
     "trigger": {
       "event": "used",
       "filter": {
@@ -14503,7 +14517,7 @@
       "optional": true
     },
     "expected": {
-      "text": "Each time this model uses Crude Surgery, you can use this ability:\n  - This unit regains up to D3 lost wounds.\n  - Place a Grot Orderly token marker.\n  - Remove that Grot Orderly token marker from the battlefield."
+      "text": "Each time this model uses Crude Surgery, you can use this ability, once per battle per unit:\n  - This unit regains up to D3 lost wounds.\n  - Place a Grot Orderly token marker.\n  - Remove that Grot Orderly token marker from the battlefield."
     }
   },
   {
@@ -17938,6 +17952,10 @@
     "scope": {
       "duration": "phase"
     },
+    "usage": {
+      "frequency": "once-per-phase",
+      "per": "unit"
+    },
     "trigger": {
       "event": "selected",
       "filter": {
@@ -17952,7 +17970,7 @@
       "optional": true
     },
     "expected": {
-      "text": "When a friendly ADEPTUS ASTARTES unit is selected to shoot, you can use this ability, during your Shooting phase, until the end of the phase:\n  - Select one enemy unit within 18\" of this unit visible to this model:\n    - That unit is designated as Auspex Scanned.\n    - While the target is designated as Auspex Scanned, while making ranged attacks, if the target unit is the same unit as the selected unit, you can re-roll Hit rolls of 1."
+      "text": "When a friendly ADEPTUS ASTARTES unit is selected to shoot, you can use this ability, once per phase per unit, during your Shooting phase, until the end of the phase:\n  - Select one enemy unit within 18\" of this unit visible to this model:\n    - That unit is designated as Auspex Scanned.\n    - While the target is designated as Auspex Scanned, while making ranged attacks, if the target unit is the same unit as the selected unit, you can re-roll Hit rolls of 1."
     }
   },
   {

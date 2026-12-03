@@ -10728,7 +10728,12 @@
         },
         "optional": true
       }
-    ]
+    ],
+    "usage": {
+      "frequency": "n-per-battle",
+      "count": 1,
+      "per": "unit"
+    }
   },
   {
     "ability_id": "engulfing-flames-aeldari",
@@ -10773,6 +10778,11 @@
         "to": "shoot"
       },
       "optional": true
+    },
+    "usage": {
+      "frequency": "n-per-battle",
+      "count": 1,
+      "per": "unit"
     }
   },
   {
@@ -17215,7 +17225,11 @@
         "optional": true
       }
     ],
-    "source_digest": "df87230ddd46d13a81279343333736a8cbf94bfdaba8469cf8a6ed944310eb54"
+    "source_digest": "df87230ddd46d13a81279343333736a8cbf94bfdaba8469cf8a6ed944310eb54",
+    "usage": {
+      "frequency": "once-per-turn",
+      "per": "unit"
+    }
   },
   {
     "ability_id": "spirit-stone-of-raelyth-armoured-warhost-aeldari",

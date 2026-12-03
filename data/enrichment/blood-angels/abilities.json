@@ -1904,6 +1904,11 @@
         "to": "fight"
       },
       "optional": true
+    },
+    "usage": {
+      "frequency": "n-per-battle",
+      "count": 1,
+      "per": "unit"
     }
   },
   {
@@ -3561,7 +3566,11 @@
       "duration": "permanent"
     },
     "behavior": "passive",
-    "source_digest": "79bfaa6529dcbcb7e0813896ea5744df68cafa0283ece96f808ff78fc3ffe194"
+    "source_digest": "79bfaa6529dcbcb7e0813896ea5744df68cafa0283ece96f808ff78fc3ffe194",
+    "usage": {
+      "frequency": "once-per-turn",
+      "per": "unit"
+    }
   },
   {
     "ability_id": "relic-shield-blood-angels",

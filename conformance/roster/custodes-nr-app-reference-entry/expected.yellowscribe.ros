@@ -804,9 +804,10 @@ You can: while this unit is readied, select one: Conversai (until the end of the
             </profile>
             <profile name="Swift Ruin (Once per phase, per army)" typeName="Abilities">
               <characteristics>
-                <characteristic name="Description">You can use this ability: This unit is eligible to be targeted with the Rapid Ingress Stratagem even if it has already been targeted with that Stratagem this phase.
-Reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.
-This unit's Rapid Ingress ability has no limit on its number of uses, and this use does not count toward that ability's limit for other units.</characteristic>
+                <characteristic name="Description">Once per phase per army, you can use this ability:
+  - This unit is eligible to be targeted with the Rapid Ingress Stratagem even if it has already been targeted with that Stratagem this phase.
+  - Reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.
+  - This unit's Rapid Ingress ability has no limit on its number of uses, and this use does not count toward that ability's limit for other units.</characteristic>
               </characteristics>
             </profile>
             <profile name="Take Wing" typeName="Abilities">
