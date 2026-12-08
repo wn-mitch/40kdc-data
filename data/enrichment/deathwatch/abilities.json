@@ -747,7 +747,12 @@
         }
       }
     },
-    "faction_id": "deathwatch"
+    "faction_id": "deathwatch",
+    "usage": {
+      "frequency": "n-per-battle",
+      "count": 1,
+      "per": "army"
+    }
   },
   {
     "ability_id": "adaptive-tactics-black-spear-task-force-deathwatch",

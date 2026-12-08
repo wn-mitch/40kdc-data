@@ -122,6 +122,24 @@ describe("A use limit printed in the record's name", () => {
     expect(!different.ok && different.errors.join(" ")).toMatch(/different use limits/u);
   });
 
+  it("applies every limit a name prints, in printed order, and refuses a rule limit the name lacks", () => {
+    const twoLimits = "Fabricated Rite (Once per turn, twice per battle, per unit)";
+    const span = (text: string, frequency: string): CompileLeaf => {
+      const start = Buffer.byteLength(twoLimits.slice(0, twoLimits.indexOf(text)), "utf8");
+      return { ...nextLeaf("usage-limit", { frequency, per: "unit" }), fragment: "NAME", start_byte: start, end_byte: start + Buffer.byteLength(text, "utf8"), exact_text: text };
+    };
+    const perTurn = () => span("Once per turn", "once-per-turn");
+    const twice = () => span("twice per battle, per unit", "twice-per-battle");
+    const expected = [{ frequency: "once-per-turn", per: "unit" }, { frequency: "n-per-battle", count: 2, per: "unit" }];
+    // Listed out of byte order: the result still follows the name.
+    const both = compileLeaves([twice(), perTurn(), heal()], undefined, { name: twoLimits });
+    expect(both.ok && both.mechanics.usage).toEqual(expected);
+    const repeated = compileLeaves([perTurn(), twice(), nextLeaf("usage-limit", { frequency: "twice-per-battle", per: "unit" }), heal()], undefined, { name: twoLimits });
+    expect(repeated.ok && repeated.mechanics.usage).toEqual(expected);
+    const other = compileLeaves([perTurn(), twice(), nextLeaf("usage-limit", { frequency: "once-per-phase", per: "unit" }), heal()], undefined, { name: twoLimits });
+    expect(!other.ok && other.errors.join(" ")).toMatch(/different use limits/u);
+  });
+
   it("refuses a name limit with no rule to limit", () => {
     const alone = compileLeaves([nameLimit("once-per-battle-round", "unit")], undefined, { name: NAME });
     expect(alone.ok).toBe(false);

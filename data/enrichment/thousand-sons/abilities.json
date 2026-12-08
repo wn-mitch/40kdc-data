@@ -1926,7 +1926,11 @@
     "ability_type": "unit",
     "behavior": "activated",
     "faction_id": "thousand-sons",
-    "optional": true
+    "optional": true,
+    "usage": {
+      "frequency": "once-per-phase",
+      "per": "unit"
+    }
   },
   {
     "ability_id": "hunter-of-souls-thousand-sons",

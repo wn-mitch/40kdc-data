@@ -942,11 +942,17 @@
     "behavior": "reactive",
     "community_notes": "community-authored from 11e source",
     "faction_id": "orks",
-    "usage": {
-      "frequency": "n-per-battle",
-      "count": 2,
-      "per": "unit"
-    },
+    "usage": [
+      {
+        "frequency": "once-per-turn",
+        "per": "unit"
+      },
+      {
+        "frequency": "n-per-battle",
+        "count": 2,
+        "per": "unit"
+      }
+    ],
     "trigger": {
       "event": "move-ended",
       "filter": {
@@ -2885,6 +2891,11 @@
         "to": "shoot"
       },
       "optional": true
+    },
+    "usage": {
+      "frequency": "n-per-battle",
+      "count": 1,
+      "per": "unit"
     }
   },
   {
@@ -4098,7 +4109,11 @@
         "event": "move-ended",
         "optional": true
       }
-    ]
+    ],
+    "usage": {
+      "frequency": "once-per-battle-round",
+      "per": "army"
+    }
   },
   {
     "ability_id": "get-out-da-way-orks",
@@ -4473,7 +4488,11 @@
         "event": "move-ended",
         "optional": true
       }
-    ]
+    ],
+    "usage": {
+      "frequency": "once-per-battle-round",
+      "per": "army"
+    }
   },
   {
     "ability_id": "keep-huntin-orks",
@@ -4565,7 +4584,11 @@
         "event": "move-ended",
         "optional": true
       }
-    ]
+    ],
+    "usage": {
+      "frequency": "once-per-battle-round",
+      "per": "army"
+    }
   },
   {
     "ability_id": "krushin-impetus-orks",
@@ -5500,7 +5523,12 @@
     "ability_type": "unit",
     "behavior": "passive",
     "community_notes": "community-authored from 11e source",
-    "faction_id": "orks"
+    "faction_id": "orks",
+    "usage": {
+      "frequency": "n-per-battle",
+      "count": 1,
+      "per": "unit"
+    }
   },
   {
     "ability_id": "raucous-occupants-orks",
@@ -12549,7 +12577,12 @@
     "ability_type": "unit",
     "behavior": "activated",
     "faction_id": "orks",
-    "optional": true
+    "optional": true,
+    "usage": {
+      "frequency": "n-per-battle",
+      "count": 1,
+      "per": "army"
+    }
   },
   {
     "ability_id": "nazdregs-know-wotz-orks",
@@ -12940,7 +12973,11 @@
       },
       "optional": true
     },
-    "faction_id": "orks"
+    "faction_id": "orks",
+    "usage": {
+      "frequency": "once-per-phase",
+      "per": "army"
+    }
   },
   {
     "ability_id": "aerial-manoover-orks",
@@ -13071,7 +13108,12 @@
       },
       "optional": true
     },
-    "source_digest": "9547b14df86b00f59b056c73f1d4563f5e409867669adae36e945dd3bebb5a0f"
+    "source_digest": "9547b14df86b00f59b056c73f1d4563f5e409867669adae36e945dd3bebb5a0f",
+    "usage": {
+      "frequency": "n-per-battle",
+      "count": 1,
+      "per": "unit"
+    }
   },
   {
     "ability_id": "catch-dat-red-bit-orks",
@@ -13128,7 +13170,12 @@
       "subject": "this-model",
       "optional": true
     },
-    "source_digest": "8a775655137ba0e61009550d7b2706d0e1c67d78371cfa70c44c87047eb82e7d"
+    "source_digest": "8a775655137ba0e61009550d7b2706d0e1c67d78371cfa70c44c87047eb82e7d",
+    "usage": {
+      "frequency": "n-per-battle",
+      "count": 1,
+      "per": "unit"
+    }
   },
   {
     "ability_id": "clever-know-wotz-orks",
@@ -13607,7 +13654,11 @@
         "optional": true
       }
     ],
-    "source_digest": "157f5e0bb4b0fc673ed45ea6d92e1b0e6321dc6d4ad1b72b85f2b75dd8bc2c00"
+    "source_digest": "157f5e0bb4b0fc673ed45ea6d92e1b0e6321dc6d4ad1b72b85f2b75dd8bc2c00",
+    "usage": {
+      "frequency": "once-per-battle-round",
+      "per": "army"
+    }
   },
   {
     "ability_id": "pilin-out-orks",

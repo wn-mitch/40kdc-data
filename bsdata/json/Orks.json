@@ -3626,7 +3626,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Each time this model uses Crude Surgery, you can use this ability:\n  - This unit regains up to D3 lost wounds.\n  - Place a Grot Orderly token marker.\n  - Remove that Grot Orderly token marker from the battlefield.",
+                "$text": "Each time this model uses Crude Surgery, you can use this ability, once per battle per unit:\n  - This unit regains up to D3 lost wounds.\n  - Place a Grot Orderly token marker.\n  - Remove that Grot Orderly token marker from the battlefield.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -6058,7 +6058,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "When this unit starts a move, you can use this ability or when this unit ends a move, you can use this ability, during your Movement phase, until the start of your next turn:\n  - Select one friendly ORKS unit that is within 6\" of this unit:\n    - That unit is no longer Battle-shocked.\n    - That unit is riled up.",
+                "$text": "When this unit starts a move, you can use this ability or when this unit ends a move, you can use this ability, once per battle round per army, during your Movement phase, until the start of your next turn:\n  - Select one friendly ORKS unit that is within 6\" of this unit:\n    - That unit is no longer Battle-shocked.\n    - That unit is riled up.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -8680,7 +8680,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "During your Movement phase, until the start of your next turn, you can use this ability:\n  - Select any number of friendly ORKS units (at most the battle round number):\n    - For each selected unit:\n      - That unit is riled up.\n      - Place a Makari token marker.\n      - Remove that Makari token marker from the battlefield.",
+                "$text": "Once per battle per army, during your Movement phase, until the start of your next turn, you can use this ability:\n  - Select any number of friendly ORKS units (at most the battle round number):\n    - For each selected unit:\n      - That unit is riled up.\n      - Place a Makari token marker.\n      - Remove that Makari token marker from the battlefield.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -9018,7 +9018,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "When this unit ends a Normal move, you can use this ability, twice per battle per unit, during your Movement phase:\n  - Select one enemy unit visible to this model that is within 12\" of this unit:\n    - Roll one D6: on a 3+, that unit suffers D3 mortal wounds.",
+                "$text": "When this unit ends a Normal move, you can use this ability, once per turn per unit and twice per battle per unit, during your Movement phase:\n  - Select one enemy unit visible to this model that is within 12\" of this unit:\n    - Roll one D6: on a 3+, that unit suffers D3 mortal wounds.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -10882,7 +10882,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "When this unit ends a Normal move, you can use this ability, twice per battle per unit, during your Movement phase:\n  - Select one enemy unit visible to this model that is within 12\" of this unit:\n    - Roll one D6: on a 3+, that unit suffers D3 mortal wounds.",
+                "$text": "When this unit ends a Normal move, you can use this ability, once per turn per unit and twice per battle per unit, during your Movement phase:\n  - Select one enemy unit visible to this model that is within 12\" of this unit:\n    - Roll one D6: on a 3+, that unit suffers D3 mortal wounds.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -13033,7 +13033,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "When this unit is selected to shoot, you can use this ability, during your Shooting phase, while making ranged attacks, until the end of the phase, add 1 to this unit's Hit rolls.",
+                "$text": "When this unit is selected to shoot, you can use this ability, once per battle per unit, during your Shooting phase, while making ranged attacks, until the end of the phase, add 1 to this unit's Hit rolls.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -15332,7 +15332,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "During your Command phase:\n  - Select one friendly BEAST SNAGGA unit that is within 6\" of this unit. That unit regains up to 3 lost wounds.",
+                "$text": "Once per battle per unit, during your Command phase:\n  - Select one friendly BEAST SNAGGA unit that is within 6\" of this unit. That unit regains up to 3 lost wounds.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -19855,7 +19855,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "When this unit starts a move, you can use this ability or when this unit ends a move, you can use this ability, during your Movement phase, until the start of your next turn:\n  - Select one friendly BEAST SNAGGA unit within 6\" of this unit:\n    - That unit is no longer Battle-shocked.\n    - That unit is riled up.",
+                "$text": "When this unit starts a move, you can use this ability or when this unit ends a move, you can use this ability, once per battle round per army, during your Movement phase, until the start of your next turn:\n  - Select one friendly BEAST SNAGGA unit within 6\" of this unit:\n    - That unit is no longer Battle-shocked.\n    - That unit is riled up.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -22356,7 +22356,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "When this unit starts a move, you can use this ability or when this unit ends a move, you can use this ability, during your Movement phase, until the start of your next turn:\n  - Select one friendly SPEED FREEKS unit within 6\" of this unit:\n    - That unit is no longer Battle-shocked.\n    - Friendly units embarked within that unit are no longer Battle-shocked.\n    - That unit is riled up.\n    - Friendly units embarked within that unit are riled up.",
+                "$text": "When this unit starts a move, you can use this ability or when this unit ends a move, you can use this ability, once per battle round per army, during your Movement phase, until the start of your next turn:\n  - Select one friendly SPEED FREEKS unit within 6\" of this unit:\n    - That unit is no longer Battle-shocked.\n    - Friendly units embarked within that unit are no longer Battle-shocked.\n    - That unit is riled up.\n    - Friendly units embarked within that unit are riled up.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -25488,7 +25488,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "When this unit is selected to shoot, you can use this ability, during your Shooting phase, while making ranged attacks, until the end of the phase, add 1 to this unit's Hit rolls.",
+                "$text": "When this unit is selected to shoot, you can use this ability, once per battle per unit, during your Shooting phase, while making ranged attacks, until the end of the phase, add 1 to this unit's Hit rolls.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -26624,7 +26624,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "When this unit starts a move, you can use this ability or when this unit ends a move, you can use this ability, during your Movement phase, until the start of your next turn:\n  - Select one friendly BEAST SNAGGA unit within 6\" of this unit:\n    - That unit is no longer Battle-shocked.\n    - That unit is riled up.",
+                "$text": "When this unit starts a move, you can use this ability or when this unit ends a move, you can use this ability, once per battle round per army, during your Movement phase, until the start of your next turn:\n  - Select one friendly BEAST SNAGGA unit within 6\" of this unit:\n    - That unit is no longer Battle-shocked.\n    - That unit is riled up.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -29098,7 +29098,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "When this unit starts a move, you can use this ability or when this unit ends a move, you can use this ability, during your Movement phase, until the start of your next turn:\n  - Select one friendly ORKS unit that is within 6\" of this unit:\n    - That unit is no longer Battle-shocked.\n    - That unit is riled up.",
+                "$text": "When this unit starts a move, you can use this ability or when this unit ends a move, you can use this ability, once per battle round per army, during your Movement phase, until the start of your next turn:\n  - Select one friendly ORKS unit that is within 6\" of this unit:\n    - That unit is no longer Battle-shocked.\n    - That unit is riled up.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -29126,7 +29126,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "When this unit is selected to shoot, you can use this ability, during your Shooting phase, while making ranged attacks, until the end of the phase, add 1 to this model's Hit rolls.",
+                "$text": "When this unit is selected to shoot, you can use this ability, once per battle per unit, during your Shooting phase, while making ranged attacks, until the end of the phase, add 1 to this model's Hit rolls.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -32257,7 +32257,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "When this unit starts a move, you can use this ability or when this unit ends a move, you can use this ability, during your Movement phase, until the start of your next turn:\n  - Select one friendly ORKS unit that is within 6\" of this unit:\n    - That unit is no longer Battle-shocked.\n    - That unit is riled up.",
+                "$text": "When this unit starts a move, you can use this ability or when this unit ends a move, you can use this ability, once per battle round per army, during your Movement phase, until the start of your next turn:\n  - Select one friendly ORKS unit that is within 6\" of this unit:\n    - That unit is no longer Battle-shocked.\n    - That unit is riled up.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -32285,7 +32285,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Each time an enemy unit ends a move, you can use this ability, during your opponent's Movement phase, while the triggering unit is within 8\" of this unit and this unit is unengaged:\n  Choose one of the following:\n    - This unit can make a Normal move of up to D6\".\n    - While this unit is riled up, this unit can make a Normal move of up to 5\".",
+                "$text": "Each time an enemy unit ends a move, you can use this ability, once per phase per army, during your opponent's Movement phase, while the triggering unit is within 8\" of this unit and this unit is unengaged:\n  Choose one of the following:\n    - This unit can make a Normal move of up to D6\".\n    - While this unit is riled up, this unit can make a Normal move of up to 5\".",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]

@@ -20568,7 +20568,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "At the start of the battle, you can use this ability: place a teleport homer token marker.\nWhen you target this unit with the Rapid Ingress Stratagem, you can use this ability, for this activation:\n  - Reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.\n  - This unit must be set up on the battlefield within 3\" of a teleport homer token marker more than 8\" away from all enemy models.\n  - Remove that teleport homer token marker from the battlefield.\nEach time an enemy unit ends a move, while the triggering unit is within 1\" of a teleport homer token marker, remove that teleport homer token marker from the battlefield.",
+                "$text": "Once per battle per unit:\n  - At the start of the battle, you can use this ability: place a teleport homer token marker.\n  - When you target this unit with the Rapid Ingress Stratagem, you can use this ability, for this activation:\n    - Reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.\n    - This unit must be set up on the battlefield within 3\" of a teleport homer token marker more than 8\" away from all enemy models.\n    - Remove that teleport homer token marker from the battlefield.\n  - Each time an enemy unit ends a move, while the triggering unit is within 1\" of a teleport homer token marker, remove that teleport homer token marker from the battlefield.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -37650,7 +37650,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "If this unit has destroyed one or more enemy units with melee attacks this phase, for the rest of the battle, you can improve this model's Objective Control characteristic by 5.",
+                "$text": "Once per battle per unit, if this unit has destroyed one or more enemy units with melee attacks this phase, for the rest of the battle, you can improve this model's Objective Control characteristic by 5.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -42211,7 +42211,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "During your Command phase, this unit regains up to D3+1 lost wounds.",
+                "$text": "Once per turn per unit, during your Command phase, this unit regains up to D3+1 lost wounds.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -47038,7 +47038,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "When this unit is selected to fight, you can use this ability, during the Fight phase, until the end of the phase:\n  - Improve the Attacks characteristic of melee weapons equipped by this model by 3.\n  - Melee weapons equipped by this model gain [DEVASTATING WOUNDS].",
+                "$text": "When this unit is selected to fight, you can use this ability, once per battle per unit, during the Fight phase, until the end of the phase:\n  - Improve the Attacks characteristic of melee weapons equipped by this model by 3.\n  - Melee weapons equipped by this model gain [DEVASTATING WOUNDS].",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -61756,7 +61756,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "After an enemy unit shoots, you can use this ability, during your opponent's Shooting phase, if the triggering unit has destroyed one or more friendly DARK ANGELS units with those attacks within 6\" of this unit, until the end of the phase:\n  - While making normal shooting attacks, this unit is eligible to shoot.\n  - While making normal shooting attacks, this unit must target the triggering unit with ranged attacks.",
+                "$text": "After an enemy unit shoots, you can use this ability, once per turn per unit, during your opponent's Shooting phase, if the triggering unit has destroyed one or more friendly DARK ANGELS units with those attacks within 6\" of this unit, until the end of the phase:\n  - While making normal shooting attacks, this unit is eligible to shoot.\n  - While making normal shooting attacks, this unit must target the triggering unit with ranged attacks.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -63957,7 +63957,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "At the start of the battle, you can use this ability: place a teleport homer token marker.\nWhen you target this unit with the Rapid Ingress Stratagem, you can use this ability, for this activation:\n  - Reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.\n  - This unit must be set up on the battlefield within 3\" of a teleport homer token marker more than 8\" away from all enemy models.\n  - Remove that teleport homer token marker from the battlefield.\nEach time an enemy unit ends a move, while the triggering unit is within 1\" of a teleport homer token marker, remove that teleport homer token marker from the battlefield.",
+                "$text": "Once per battle per unit:\n  - At the start of the battle, you can use this ability: place a teleport homer token marker.\n  - When you target this unit with the Rapid Ingress Stratagem, you can use this ability, for this activation:\n    - Reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.\n    - This unit must be set up on the battlefield within 3\" of a teleport homer token marker more than 8\" away from all enemy models.\n    - Remove that teleport homer token marker from the battlefield.\n  - Each time an enemy unit ends a move, while the triggering unit is within 1\" of a teleport homer token marker, remove that teleport homer token marker from the battlefield.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -70356,7 +70356,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "At the end of each phase, if this model was destroyed this phase (one or more times), roll one D6: on a 2+, this model can be set up on the battlefield as close as possible to where it was destroyed and not within Engagement Range of any enemy units, with 3 wounds remaining.",
+                "$text": "At the end of each phase, if this model was destroyed this phase (one or more times), once per battle per army, roll one D6: on a 2+, this model can be set up on the battlefield as close as possible to where it was destroyed and not within Engagement Range of any enemy units, with 3 wounds remaining.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -100217,7 +100217,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "You can use this ability: This unit is eligible to be targeted with the Heroic Intervention Stratagem even if it has already been targeted with that Stratagem this phase.\nReduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.\nThis unit's Heroic Intervention ability has no limit on its number of uses, and this use does not count toward that ability's limit for other units.",
+                "$text": "Once per phase per army, you can use this ability:\n  - This unit is eligible to be targeted with the Heroic Intervention Stratagem even if it has already been targeted with that Stratagem this phase.\n  - Reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.\n  - This unit's Heroic Intervention ability has no limit on its number of uses, and this use does not count toward that ability's limit for other units.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -101393,7 +101393,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "At the start of each phase, you can use this ability, until the end of the phase, this model has a 2+ invulnerable save.",
+                "$text": "At the start of each phase, you can use this ability, once per battle per army, until the end of the phase, this model has a 2+ invulnerable save.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -101799,7 +101799,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "At the start of the battle, you can use this ability: place a teleport homer token marker.\nWhen you target this unit with the Rapid Ingress Stratagem, you can use this ability, for this activation:\n  - Reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.\n  - This unit must be set up on the battlefield within 3\" of a teleport homer token marker more than 8\" away from all enemy models.\n  - Remove that teleport homer token marker from the battlefield.\nEach time an enemy unit ends a move, while the triggering unit is within 1\" of a teleport homer token marker, remove that teleport homer token marker from the battlefield.",
+                "$text": "Once per battle per unit:\n  - At the start of the battle, you can use this ability: place a teleport homer token marker.\n  - When you target this unit with the Rapid Ingress Stratagem, you can use this ability, for this activation:\n    - Reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.\n    - This unit must be set up on the battlefield within 3\" of a teleport homer token marker more than 8\" away from all enemy models.\n    - Remove that teleport homer token marker from the battlefield.\n  - Each time an enemy unit ends a move, while the triggering unit is within 1\" of a teleport homer token marker, remove that teleport homer token marker from the battlefield.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -103066,7 +103066,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "When this unit is selected to fight, you can use this ability or when an enemy unit targets this unit, you can use this ability, during the Fight phase, until the end of the phase:\n  Choose one of the following:\n    - Add 1 to this unit's Hit rolls with melee weapons.\n    - Subtract 1 from the attacking unit's Hit rolls.",
+                "$text": "When this unit is selected to fight, you can use this ability or when an enemy unit targets this unit, you can use this ability, once per turn per unit, during the Fight phase, until the end of the phase:\n  Choose one of the following:\n    - Add 1 to this unit's Hit rolls with melee weapons.\n    - Subtract 1 from the attacking unit's Hit rolls.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -103913,7 +103913,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "You can use this ability: This unit is eligible to be targeted with the Fire Overwatch Stratagem even if it has already been targeted with that Stratagem this phase.\nWhile making snap shooting attacks:\n  - For this activation, this unit's Hit rolls succeed only on an unmodified 4+.\nThis unit's Fire Overwatch ability has no limit on its number of uses, and this use does not count toward that ability's limit for other units.",
+                "$text": "Once per phase per unit, you can use this ability:\n  - This unit is eligible to be targeted with the Fire Overwatch Stratagem even if it has already been targeted with that Stratagem this phase.\n  - While making snap shooting attacks:\n    - For this activation, this unit's Hit rolls succeed only on an unmodified 4+.\n  - This unit's Fire Overwatch ability has no limit on its number of uses, and this use does not count toward that ability's limit for other units.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -116518,7 +116518,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "You can use this ability: This unit is eligible to be targeted with the Crushing Impact Stratagem even if it has already been targeted with that Stratagem this phase.\nReduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.\nThis unit's Crushing Impact ability has no limit on its number of uses, and this use does not count toward that ability's limit for other units.",
+                "$text": "Once per phase per unit, you can use this ability:\n  - This unit is eligible to be targeted with the Crushing Impact Stratagem even if it has already been targeted with that Stratagem this phase.\n  - Reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.\n  - This unit's Crushing Impact ability has no limit on its number of uses, and this use does not count toward that ability's limit for other units.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -119153,7 +119153,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Each time a friendly CAPTAIN unit uses Strategic Acumen, you can use this ability, until the start of your next Command phase, the Combat Doctrines option the triggering use selected is active for that unit (and no other option is).",
+                "$text": "Each time a friendly CAPTAIN unit uses Strategic Acumen, you can use this ability, once per turn per unit, until the start of your next Command phase, the Combat Doctrines option the triggering use selected is active for that unit (and no other option is).",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -123517,7 +123517,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "During the Fight phase, until the end of the phase:\n  - Improve the Strength characteristic of melee weapons equipped by models in this unit by 1.\n  - After this unit resolves its attacks, you can use this ability:\n    Choose one of the following:\n      - This model regains up to D3 lost wounds.\n      - If this model has destroyed one or more enemy models this phase, this model regains up to 2D3 lost wounds.",
+                "$text": "Once per battle per army, during the Fight phase, until the end of the phase:\n  - Improve the Strength characteristic of melee weapons equipped by models in this unit by 1.\n  - After this unit resolves its attacks, you can use this ability:\n    Choose one of the following:\n      - This model regains up to D3 lost wounds.\n      - If this model has destroyed one or more enemy models this phase, this model regains up to 2D3 lost wounds.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -127816,7 +127816,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Each time an enemy unit ends a move, during your opponent's Movement phase, while the triggering unit is within 8\" of this unit and this unit is unengaged, until the end of the phase:\n  - This unit can make a Normal move.\n  - This unit can move up to 6\", during its Normal moves.",
+                "$text": "Each time an enemy unit ends a move, once per phase per army, during your opponent's Movement phase, while the triggering unit is within 8\" of this unit and this unit is unengaged, until the end of the phase:\n  - This unit can make a Normal move.\n  - This unit can move up to 6\", during its Normal moves.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -131871,7 +131871,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Each time an enemy unit ends a move, during your opponent's Movement phase, while the triggering unit is within 8\" of this unit and this unit is unengaged, this unit can make a Normal move of up to D3+3\".",
+                "$text": "Each time an enemy unit ends a move, once per phase per unit, during your opponent's Movement phase, while the triggering unit is within 8\" of this unit and this unit is unengaged, this unit can make a Normal move of up to D3+3\".",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -131941,7 +131941,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "During your Command phase, until the end of the turn, you can use this ability:\n  - One visible terrain area is Identified.\n  - While an enemy unit is within a terrain area tagged identified, add 3\" to that unit's detection range.",
+                "$text": "Once per battle per unit, during your Command phase, until the end of the turn, you can use this ability:\n  - One visible terrain area is Identified.\n  - While an enemy unit is within a terrain area tagged identified, add 3\" to that unit's detection range.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -132321,7 +132321,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "During your Shooting phase, you can use this ability:\n  - Select one enemy unit visible to this model that is within 6\" of this unit:\n    - Roll one D6: on a 2+, unless the selected unit has the VEHICLE keyword, that unit suffers D3 mortal wounds; if the selected unit has the VEHICLE keyword, that unit suffers 2D3 mortal wounds.",
+                "$text": "Once per battle per unit, during your Shooting phase, you can use this ability:\n  - Select one enemy unit visible to this model that is within 6\" of this unit:\n    - Roll one D6: on a 2+, unless the selected unit has the VEHICLE keyword, that unit suffers D3 mortal wounds; if the selected unit has the VEHICLE keyword, that unit suffers 2D3 mortal wounds.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -132349,7 +132349,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "When a friendly ADEPTUS ASTARTES unit is selected to shoot, you can use this ability, during your Shooting phase, until the end of the phase:\n  - Select one enemy unit within 18\" of this unit visible to this model:\n    - That unit is designated as Auspex Scanned.\n    - While the target is designated as Auspex Scanned, while making ranged attacks, if the target unit is the same unit as the selected unit, you can re-roll Hit rolls of 1.",
+                "$text": "When a friendly ADEPTUS ASTARTES unit is selected to shoot, you can use this ability, once per phase per unit, during your Shooting phase, until the end of the phase:\n  - Select one enemy unit within 18\" of this unit visible to this model:\n    - That unit is designated as Auspex Scanned.\n    - While the target is designated as Auspex Scanned, while making ranged attacks, if the target unit is the same unit as the selected unit, you can re-roll Hit rolls of 1.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -139327,7 +139327,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "When this unit is selected to fight, you can use this ability, during the Fight phase, until the end of the phase:\n  - Improve the Attacks characteristic of melee weapons equipped by this model by 3.\n  - Melee weapons equipped by this model gain [DEVASTATING WOUNDS].",
+                "$text": "When this unit is selected to fight, you can use this ability, once per battle per unit, during the Fight phase, until the end of the phase:\n  - Improve the Attacks characteristic of melee weapons equipped by this model by 3.\n  - Melee weapons equipped by this model gain [DEVASTATING WOUNDS].",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -140875,7 +140875,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "After this unit resolves its attacks, during your Shooting phase, while this unit is unengaged, this unit can make a Normal move of up to D6\".\nAt the end of your opponent's Fight phase, while this unit is engaged, this unit can Fall Back up to 6\".",
+                "$text": "Once per battle round per unit:\n  - After this unit resolves its attacks, during your Shooting phase, while this unit is unengaged, this unit can make a Normal move of up to D6\".\n  - At the end of your opponent's Fight phase, while this unit is engaged, this unit can Fall Back up to 6\".",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -146727,7 +146727,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "You can use this ability: This unit is eligible to be targeted with the Smokescreen Stratagem even if it has already been targeted with that Stratagem this phase.\nReduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.\nThis unit's Smokescreen ability has no limit on its number of uses, and this use does not count toward that ability's limit for other units.",
+                "$text": "Once per phase per unit, you can use this ability:\n  - This unit is eligible to be targeted with the Smokescreen Stratagem even if it has already been targeted with that Stratagem this phase.\n  - Reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.\n  - This unit's Smokescreen ability has no limit on its number of uses, and this use does not count toward that ability's limit for other units.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -150387,7 +150387,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Each time a friendly CAPTAIN unit uses Strategic Acumen, you can use this ability, until the start of your next Command phase, the Combat Doctrines option the triggering use selected is active for that unit (and no other option is).",
+                "$text": "Each time a friendly CAPTAIN unit uses Strategic Acumen, you can use this ability, once per turn per unit, until the start of your next Command phase, the Combat Doctrines option the triggering use selected is active for that unit (and no other option is).",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -151976,7 +151976,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "At the start of each phase, you can use this ability, select one friendly ADEPTUS ASTARTES unit that is Battle-shocked and within 6\" of this model. That unit is no longer Battle-shocked.",
+                "$text": "At the start of each phase, you can use this ability, once per battle round per unit, select one friendly ADEPTUS ASTARTES unit that is Battle-shocked and within 6\" of this model. That unit is no longer Battle-shocked.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -158227,7 +158227,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Each time an enemy unit ends a move, during your opponent's Movement phase, while the triggering unit is within 8\" of this unit and this unit is unengaged, this unit can make a Normal move of up to D6\".",
+                "$text": "Each time an enemy unit ends a move, once per battle round per unit, during your opponent's Movement phase, while the triggering unit is within 8\" of this unit and this unit is unengaged, this unit can make a Normal move of up to D6\".",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -168282,7 +168282,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Each time you target this unit with a Stratagem, reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.",
+                "$text": "Each time you target this unit with a Stratagem, once per turn per army, reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -216050,7 +216050,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "During your Shooting phase:\n  - Select up to one enemy unit within 6\" of this unit visible to this model:\n    - Roll one D6: on a 2+, unless the selected unit has the VEHICLE keyword, that unit suffers D3 mortal wounds; if the selected unit has the VEHICLE keyword, that unit suffers 2D3 mortal wounds.",
+                "$text": "Once per battle per unit, during your Shooting phase:\n  - Select up to one enemy unit within 6\" of this unit visible to this model:\n    - Roll one D6: on a 2+, unless the selected unit has the VEHICLE keyword, that unit suffers D3 mortal wounds; if the selected unit has the VEHICLE keyword, that unit suffers 2D3 mortal wounds.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
