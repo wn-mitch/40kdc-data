@@ -302,3 +302,19 @@ describe("an imported target's build", () => {
     expect(rosterDefenderBuild(ds, roster, canoness, ds.units.getAny(canoness.ref.id!)!).wargear).toBeNull();
   });
 });
+
+describe("list keywords on the target", () => {
+  const dog = ds.units.getInFaction("war-dog-karnivore", "chaos-knights")!;
+  const build = (keywordOverrides: string[]) => ({
+    detachmentId: "houndpack-lance",
+    stratagemIds: [],
+    enhancementId: "panoply-of-the-cursed-knights-houndpack-lance-chaos-knights",
+    keywordOverrides,
+  });
+  const fromPanoply = (buffs: Buff[]) => buffs.filter((buff) => buff.source.kind === "ability" && buff.source.abilityId === "panoply-of-the-cursed-knights-houndpack-lance-chaos-knights");
+
+  it("gives a War Dog the list makes a CHARACTER its Houndpack Lance Enhancement, and an unmarked one none", () => {
+    expect(fromPanoply(defenderBuffs(ds, dog, build(["Character"]), { phase: "shooting" }))).not.toHaveLength(0);
+    expect(fromPanoply(defenderBuffs(ds, dog, build([]), { phase: "shooting" }))).toHaveLength(0);
+  });
+});

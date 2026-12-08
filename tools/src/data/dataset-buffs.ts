@@ -232,7 +232,7 @@ export function stackableBuffsFor(
   }
 
   // Enhancements a character in the combined unit could take from the detachment.
-  take(enhancementLevers(ds, { detachmentId: input.detachmentId, crunchedUnitId: input.unitId, bearers: combined, ctx, factionId, held }));
+  take(enhancementLevers(ds, { detachmentId: input.detachmentId, crunchedUnitId: input.unitId, bearers: combined, ctx, factionId, held, keywordOverrides: input.keywordOverrides }));
 
   const optionName = (option: StanceOptionRef) =>
     stanceOptionName((ds.abilities.getInFaction(option.ability_id, factionId) ?? ds.abilities.getAny(option.ability_id))?.raw.effect, option.option_id)

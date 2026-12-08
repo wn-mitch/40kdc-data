@@ -129,6 +129,7 @@
     salvo.defenderDetachmentId = build.detachmentId;
     salvo.defenderEnhancementId = build.enhancementId;
     salvo.defenderWargear = build.wargear && entry.ref.id ? { unitId: entry.ref.id, wargear: build.wargear } : null;
+    salvo.defenderKeywordOverrides = entry.ref.id ? { unitId: entry.ref.id, keywords: build.keywordOverrides } : null;
     salvo.manualTarget = {
       T: typeof p.T === "number" ? p.T : 4,
       Sv: typeof p.Sv === "number" ? p.Sv : 3,

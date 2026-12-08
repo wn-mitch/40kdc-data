@@ -134,6 +134,13 @@ describe("Dataset.stackableBuffsFor: costs and providers", () => {
     expect([...byId({ ...mob, attachedUnitIds: ["fix-hero"] }).levers.keys()].some((id) => id.startsWith("enhancement:"))).toBe(false);
   });
 
+  it("offers an Enhancement to a unit the list makes a CHARACTER, and only to that unit", () => {
+    const marked = byId({ ...mob, keywordOverrides: { "fix-mob": ["Character"] } });
+    expect(marked.levers.get("enhancement:fix-banner-e@fix-mob")).toMatchObject({ cost: { points: 20 }, group: "enhancement@fix-mob", enabled: false });
+    // A keyword the list gives another unit does not reach this one.
+    expect([...byId({ ...mob, keywordOverrides: { "fix-boss": ["Character"] } }).levers.keys()].some((id) => id.startsWith("enhancement:"))).toBe(false);
+  });
+
   it("keeps a granted record's usage limit on its stance options without capping each pick by it", () => {
     const raw = armyRaw();
     raw.abilities = raw.abilities.map((record) => record.ability_id === "fix-granted"

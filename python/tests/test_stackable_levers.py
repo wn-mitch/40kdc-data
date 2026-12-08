@@ -526,6 +526,17 @@ def test_enhancement_for_a_character_at_its_points_one_per_bearer_none_to_epic_h
     assert not any(id_.startswith("enhancement:") for id_ in hero_levers)
 
 
+def test_enhancement_for_a_unit_the_list_makes_a_character_and_only_that_unit() -> None:
+    levers, _ = by_id({**MOB, "keywordOverrides": {"fix-mob": ["Character"]}})
+    marked = levers["enhancement:fix-banner-e@fix-mob"]
+    assert marked["cost"] == {"points": 20}
+    assert marked["group"] == "enhancement@fix-mob"
+    assert marked["enabled"] is False
+    # A keyword the list gives another unit does not reach this one.
+    other, _ = by_id({**MOB, "keywordOverrides": {"fix-boss": ["Character"]}})
+    assert not any(id_.startswith("enhancement:") for id_ in other)
+
+
 def test_model_level_keyword_recipient_reads_every_models_keywords() -> None:
     def reroll(all_of: list[str]) -> dict[str, Any]:
         return {
