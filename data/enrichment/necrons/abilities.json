@@ -742,7 +742,7 @@
       }
     },
     "scope": {
-      "duration": "one-use"
+      "duration": "permanent"
     },
     "unit_ids": [
       "lokhust-lord",
@@ -750,8 +750,16 @@
       "overlord-with-translocation-shroud"
     ],
     "ability_type": "unit",
-    "behavior": "activated",
-    "faction_id": "necrons"
+    "behavior": "reactive",
+    "faction_id": "necrons",
+    "trigger": {
+      "event": "phase-ended",
+      "optional": true
+    },
+    "usage": {
+      "frequency": "n-per-battle",
+      "count": 1
+    }
   },
   {
     "ability_id": "adaptive-strategy-necrons",
@@ -1197,36 +1205,27 @@
     "source_digest": "99367f6b256463ce7f0278f881c7ebaaeb440513e5f111c7fc41ae968283bcd9",
     "version": "2025-q3",
     "effect": {
-      "type": "conditional",
-      "condition": {
-        "type": "phase-is",
-        "parameters": {
-          "phase": "fight"
-        }
-      },
-      "effect": {
-        "type": "sequence",
-        "steps": [
-          {
-            "type": "stat-modifier",
-            "target": "this-model",
-            "modifier": {
-              "stat": "A",
-              "operation": "multiply",
-              "value": 3
-            }
-          },
-          {
-            "type": "stat-modifier",
-            "target": "this-model",
-            "modifier": {
-              "stat": "S",
-              "operation": "multiply",
-              "value": 3
-            }
+      "type": "sequence",
+      "steps": [
+        {
+          "type": "stat-modifier",
+          "target": "this-model",
+          "modifier": {
+            "stat": "A",
+            "operation": "multiply",
+            "value": 3
           }
-        ]
-      }
+        },
+        {
+          "type": "stat-modifier",
+          "target": "this-model",
+          "modifier": {
+            "stat": "S",
+            "operation": "multiply",
+            "value": 3
+          }
+        }
+      ]
     },
     "scope": {
       "duration": "phase"
@@ -1235,8 +1234,22 @@
       "orikan-the-diviner"
     ],
     "ability_type": "unit",
-    "behavior": "activated",
-    "faction_id": "necrons"
+    "behavior": "reactive",
+    "faction_id": "necrons",
+    "trigger": {
+      "event": "phase-started",
+      "condition": {
+        "type": "phase-is",
+        "parameters": {
+          "phase": "fight"
+        }
+      },
+      "optional": true
+    },
+    "usage": {
+      "frequency": "n-per-battle",
+      "count": 1
+    }
   },
   {
     "ability_id": "powers-of-the-ctan-necrons",

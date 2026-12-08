@@ -11756,7 +11756,7 @@ Applies to: ADEPTA SORORITAS units.</characteristic>
           <profiles>
             <profile name="Manual of Saint Griselda" id="c1d4-f760-e38c-5485" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
               <characteristics>
-                <characteristic name="Description" typeId="9b8f-694b-e5e-b573">For the rest of the battle:
+                <characteristic name="Description" typeId="9b8f-694b-e5e-b573">At the start of your Command phase, you can use this ability:
   - Spend 2 Miracle dice.
   - You gain 1 Miracle die.
 Applies to: ADEPTA SORORITAS units.</characteristic>

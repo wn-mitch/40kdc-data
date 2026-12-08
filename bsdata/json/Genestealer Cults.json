@@ -13897,7 +13897,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "You gain 1 CP.",
+                "$text": "At the start of your Command phase, you gain 1 CP.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]

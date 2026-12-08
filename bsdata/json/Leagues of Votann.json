@@ -2802,7 +2802,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Select one friendly LEAGUES OF VOTANN unit within 12\" of this model that is Battle-shocked. That unit is no longer Battle-shocked.",
+                "$text": "At the start of each phase, you can use this ability, once per battle, select one friendly LEAGUES OF VOTANN unit within 12\" of this model that is Battle-shocked. That unit is no longer Battle-shocked.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -7846,7 +7846,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Select one friendly unit within 3\" of this unit with the LEAGUES OF VOTANN and VEHICLE keywords or with the EXOFRAME or IRONKIN STEELJACKS keyword (each unit can be selected for this ability at most once per turn across your army). That unit regains up to D3 lost wounds.",
+                "$text": "At the end of your Movement phase, you can use this ability, select one friendly unit within 3\" of this unit with the LEAGUES OF VOTANN and VEHICLE keywords or with the EXOFRAME or IRONKIN STEELJACKS keyword (each unit can be selected for this ability at most once per turn across your army). That unit regains up to D3 lost wounds.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -24090,7 +24090,7 @@
                   {
                     "name": "Optimal Application",
                     "id": "cc85-b9e0-a797-36bb",
-                    "description": "For the rest of the battle:\n  - During the Command phase, if you control one or more objectives, you gain 1 YP.\n  - During the Shooting phase:\n    - Spend 1 YP.\n    - You can re-roll Hit rolls of 1.",
+                    "description": "At the end of your Command phase, if you control one or more objectives, you gain 1 YP.\nDuring the Shooting phase:\n  - Spend 1 YP.\n  - You can re-roll Hit rolls of 1.",
                     "hidden": false
                   }
                 ]

@@ -730,7 +730,10 @@
     "ability_type": "unit",
     "behavior": "passive",
     "community_notes": "auto-generated, partial",
-    "faction_id": "aeldari"
+    "faction_id": "aeldari",
+    "trigger": {
+      "event": "battle-started"
+    }
   },
   {
     "ability_id": "wave-serpent-shield-aeldari",
@@ -7424,69 +7427,60 @@
     "source_digest": "7c177ebfa6e9dbc55372689f6fc5271ffa3b686847fe4ba3ce749036073aa680",
     "version": "2025-q3",
     "effect": {
-      "type": "conditional",
-      "condition": {
-        "type": "phase-is",
-        "parameters": {
-          "phase": "fight"
+      "type": "select-units",
+      "selector": {
+        "filter": {
+          "owner": "friendly",
+          "all_of": [
+            "YNNARI",
+            "INFANTRY"
+          ],
+          "within": {
+            "range": {
+              "inches": 6
+            },
+            "of": "this-model"
+          }
+        },
+        "count": {
+          "min": 1,
+          "max": 1
+        },
+        "eligibility": {
+          "operator": "and",
+          "operands": [
+            {
+              "type": "model-count",
+              "parameters": {
+                "max": 6
+              }
+            },
+            {
+              "operator": "not",
+              "operands": [
+                {
+                  "type": "matches",
+                  "parameters": {
+                    "filter": {
+                      "state": "engaged"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
         }
       },
       "effect": {
-        "type": "select-units",
-        "selector": {
-          "filter": {
-            "owner": "friendly",
-            "all_of": [
-              "YNNARI",
-              "INFANTRY"
-            ],
-            "within": {
-              "range": {
-                "inches": 6
-              },
-              "of": "this-model"
-            }
-          },
-          "count": {
-            "min": 1,
-            "max": 1
-          },
-          "eligibility": {
-            "operator": "and",
-            "operands": [
-              {
-                "type": "model-count",
-                "parameters": {
-                  "max": 6
-                }
-              },
-              {
-                "operator": "not",
-                "operands": [
-                  {
-                    "type": "matches",
-                    "parameters": {
-                      "filter": {
-                        "state": "engaged"
-                      }
-                    }
-                  }
-                ]
-              }
-            ]
-          }
-        },
-        "effect": {
-          "type": "permission",
-          "target": "selected-unit",
-          "modifier": {
-            "activity": "embark",
-            "allow": true,
-            "into": "this-model",
-            "despite": [
-              "disembarked-this-turn"
-            ]
-          }
+        "type": "permission",
+        "target": "selected-unit",
+        "modifier": {
+          "activity": "embark",
+          "allow": true,
+          "into": "this-model",
+          "despite": [
+            "disembarked-this-turn"
+          ]
         }
       }
     },
@@ -7497,8 +7491,18 @@
       "ynnari-venom"
     ],
     "ability_type": "unit",
-    "behavior": "passive",
-    "faction_id": "aeldari"
+    "behavior": "reactive",
+    "faction_id": "aeldari",
+    "trigger": {
+      "event": "phase-ended",
+      "condition": {
+        "type": "phase-is",
+        "parameters": {
+          "phase": "fight"
+        }
+      },
+      "optional": true
+    }
   },
   {
     "ability_id": "harassment-fire-aeldari",

@@ -6791,7 +6791,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "During the Fight phase, until the end of the phase:\n  - Multiply this model's Attacks characteristic by 3.\n  - Multiply this model's Strength characteristic by 3.",
+                "$text": "At the start of the Fight phase, you can use this ability, once per battle, until the end of the phase:\n  - Multiply this model's Attacks characteristic by 3.\n  - Multiply this model's Strength characteristic by 3.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -27000,7 +27000,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "While this model is leading a unit, this unit regains up to D6 lost wounds.",
+                "$text": "At the end of each phase, you can use this ability, once per battle, while this model is leading a unit, this unit regains up to D6 lost wounds.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]

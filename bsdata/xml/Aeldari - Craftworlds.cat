@@ -1186,7 +1186,7 @@
         </profile>
         <profile name="Fated Hero" id="19f8-e719-86fe-2825" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">If the target has the keyword selected for Fated Hero:
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">At the start of the battle, if the target has the keyword selected for Fated Hero:
   - You can re-roll Hit rolls of 1.
   - You can re-roll Wound rolls of 1.</characteristic>
           </characteristics>
@@ -16305,8 +16305,7 @@ When this model is set up, if this model is using Deep Strike, you can use this 
         </profile>
         <profile name="Lithe Embarkation" id="757c-7b3c-8fd0-b7dd" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">During the Fight phase:
-  - Select one friendly YNNARI INFANTRY unit within 6" of this model that contains at most 6 models and is unengaged. That unit is eligible to embark into this model even if it disembarked this turn.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">At the end of the Fight phase, you can use this ability, select one friendly YNNARI INFANTRY unit within 6" of this model that contains at most 6 models and is unengaged. That unit is eligible to embark into this model even if it disembarked this turn.</characteristic>
           </characteristics>
         </profile>
         <profile name="Deep Strike" id="32b4-2282-601c-1d9c" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">

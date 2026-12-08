@@ -37,7 +37,7 @@
             </profile>
             <profile name="Resurrection Orb" typeName="Abilities">
               <characteristics>
-                <characteristic name="Description">While this model is leading a unit, this unit regains up to D6 lost wounds.</characteristic>
+                <characteristic name="Description">At the end of each phase, you can use this ability, once per battle, while this model is leading a unit, this unit regains up to D6 lost wounds.</characteristic>
               </characteristics>
             </profile>
             <profile name="Reanimation Protocols" typeName="Abilities">

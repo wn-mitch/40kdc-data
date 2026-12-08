@@ -42613,7 +42613,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "For the rest of the battle:\n  - Spend 2 Miracle dice.\n  - You gain 1 Miracle die.\nApplies to: ADEPTA SORORITAS units.",
+                    "$text": "At the start of your Command phase, you can use this ability:\n  - Spend 2 Miracle dice.\n  - You gain 1 Miracle die.\nApplies to: ADEPTA SORORITAS units.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
