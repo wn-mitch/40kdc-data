@@ -316,14 +316,22 @@
       }
     },
     "scope": {
-      "duration": "one-use"
+      "duration": "permanent"
     },
     "unit_ids": [
       "grimnyr"
     ],
     "ability_type": "unit",
-    "behavior": "activated",
-    "faction_id": "leagues-of-votann"
+    "behavior": "reactive",
+    "faction_id": "leagues-of-votann",
+    "trigger": {
+      "event": "phase-started",
+      "optional": true
+    },
+    "usage": {
+      "frequency": "n-per-battle",
+      "count": 1
+    }
   },
   {
     "ability_id": "outflanking-mag-riders-leagues-of-votann",
@@ -1370,8 +1378,29 @@
       "brokhyr-iron-master"
     ],
     "ability_type": "unit",
-    "behavior": "passive",
-    "faction_id": "leagues-of-votann"
+    "behavior": "reactive",
+    "faction_id": "leagues-of-votann",
+    "trigger": {
+      "event": "phase-ended",
+      "condition": {
+        "operator": "and",
+        "operands": [
+          {
+            "type": "phase-is",
+            "parameters": {
+              "phase": "movement"
+            }
+          },
+          {
+            "type": "player-turn-is",
+            "parameters": {
+              "turn": "your-turn"
+            }
+          }
+        ]
+      },
+      "optional": true
+    }
   },
   {
     "ability_id": "break-the-foe-leagues-of-votann",
@@ -4097,27 +4126,39 @@
       "type": "sequence",
       "steps": [
         {
-          "type": "conditional",
-          "condition": {
-            "operator": "and",
-            "operands": [
-              {
-                "type": "phase-is",
-                "parameters": {
-                  "phase": "command"
+          "type": "ability-part",
+          "trigger": {
+            "event": "phase-ended",
+            "condition": {
+              "operator": "and",
+              "operands": [
+                {
+                  "type": "phase-is",
+                  "parameters": {
+                    "phase": "command"
+                  }
+                },
+                {
+                  "type": "player-turn-is",
+                  "parameters": {
+                    "turn": "your-turn"
+                  }
                 }
-              },
-              {
-                "type": "controls"
-              }
-            ]
+              ]
+            }
           },
           "effect": {
-            "type": "resource-gain",
-            "target": "this-model",
-            "modifier": {
-              "pool": "yp-pool",
-              "amount": 1
+            "type": "conditional",
+            "condition": {
+              "type": "controls"
+            },
+            "effect": {
+              "type": "resource-gain",
+              "target": "this-model",
+              "modifier": {
+                "pool": "yp-pool",
+                "amount": 1
+              }
             }
           }
         },
@@ -4154,7 +4195,7 @@
       ]
     },
     "scope": {
-      "duration": "battle"
+      "duration": "permanent"
     },
     "community_notes": "[APPROX] YP gain is 1 per controlled objective outside your deployment zone with an IRON-MASTER/MEMNYR STRATEGIST model within range (max 2 YP/turn); the model-proximity, deployment-zone exclusion, and 2 YP cap are not encoded. The Shooting-phase effect (optionally spend 1 YP so a selected BRÔKHYR/IRONKIN STEELJACKS/ARKANYST EVALUATOR unit re-rolls Hit rolls of 1) has its unit gating simplified. Full rule in raw-text store."
   },

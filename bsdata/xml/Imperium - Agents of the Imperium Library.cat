@@ -11694,7 +11694,7 @@ Your army can include only one OFFICIO ASSASSINORUM unit.</characteristic>
       <profiles>
         <profile name="Tome-skull" id="764b-1636-9c50-ac0a" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Enemy units within 6" must take a Battle-shock test.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">At the start of each phase, you can use this ability, once per battle, enemy units within 6" must take a Battle-shock test.</characteristic>
           </characteristics>
         </profile>
       </profiles>

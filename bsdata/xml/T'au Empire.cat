@@ -14724,9 +14724,8 @@ Applies to: T’AU EMPIRE units.</characteristic>
           <profiles>
             <profile name="Strategic Conqueror" id="7485-eb33-fc85-f7c1" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
               <characteristics>
-                <characteristic name="Description" typeId="9b8f-694b-e5e-b573">For the rest of the battle:
-  - The objective is designated as Strategic Conqueror.
-  - While this model is on the battlefield and a friendly T’AU EMPIRE model is within range of an objective marker tagged strategic conqueror, add 1 to that model's Objective Control characteristic.
+                <characteristic name="Description" typeId="9b8f-694b-e5e-b573">At the start of the first battle round, the objective is designated as Strategic Conqueror.
+While this model is on the battlefield and a friendly T’AU EMPIRE model is within range of an objective marker tagged strategic conqueror, add 1 to that model's Objective Control characteristic.
 Applies to: T’AU EMPIRE units.</characteristic>
               </characteristics>
             </profile>

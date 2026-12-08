@@ -46847,7 +46847,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Enemy units within 6\" must take a Battle-shock test.",
+                "$text": "At the start of each phase, you can use this ability, once per battle, enemy units within 6\" must take a Battle-shock test.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]

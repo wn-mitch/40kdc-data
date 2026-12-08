@@ -8862,13 +8862,26 @@
       "type": "sequence",
       "steps": [
         {
-          "type": "designate",
-          "target": "this-model",
-          "modifier": {
-            "subject": {
-              "objective": {}
-            },
-            "tag": "strategic-conqueror"
+          "type": "ability-part",
+          "trigger": {
+            "event": "round-started",
+            "condition": {
+              "type": "battle-round",
+              "parameters": {
+                "min": 1,
+                "max": 1
+              }
+            }
+          },
+          "effect": {
+            "type": "designate",
+            "target": "this-model",
+            "modifier": {
+              "subject": {
+                "objective": {}
+              },
+              "tag": "strategic-conqueror"
+            }
           }
         },
         {
@@ -8922,7 +8935,7 @@
       ]
     },
     "scope": {
-      "duration": "battle"
+      "duration": "permanent"
     },
     "applies_to": {
       "all_of": [

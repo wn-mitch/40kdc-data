@@ -7331,7 +7331,7 @@ If this unit has the TECH PRIEST keyword, during the Command phase:
               </constraints>
               <rules>
                 <rule name="Dauntless Defenders" id="8af9-99ac-8a61-6c24" hidden="false">
-                  <description>While this unit is within Defensive Line:
+                  <description>At the start of the first battle round, while this unit is within Defensive Line:
   - This unit ignores any modifiers to its Hit rolls.
   - This model's weapons gain [SUSTAINED HITS 1].</description>
                 </rule>

@@ -696,7 +696,7 @@
         </profile>
         <profile name="Grimnyr's Regard" id="c30d-dbc3-09a7-320f" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Select one friendly LEAGUES OF VOTANN unit within 12" of this model that is Battle-shocked. That unit is no longer Battle-shocked.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">At the start of each phase, you can use this ability, once per battle, select one friendly LEAGUES OF VOTANN unit within 12" of this model that is Battle-shocked. That unit is no longer Battle-shocked.</characteristic>
           </characteristics>
         </profile>
         <profile name="Leader" id="d8eb-a161-07a6-bfc6" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
@@ -2049,7 +2049,7 @@
         </profile>
         <profile name="Forgewrought Expertise" id="a870-ed95-cb99-4e82" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Select one friendly unit within 3" of this unit with the LEAGUES OF VOTANN and VEHICLE keywords or with the EXOFRAME or IRONKIN STEELJACKS keyword (each unit can be selected for this ability at most once per turn across your army). That unit regains up to D3 lost wounds.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">At the end of your Movement phase, you can use this ability, select one friendly unit within 3" of this unit with the LEAGUES OF VOTANN and VEHICLE keywords or with the EXOFRAME or IRONKIN STEELJACKS keyword (each unit can be selected for this ability at most once per turn across your army). That unit regains up to D3 lost wounds.</characteristic>
           </characteristics>
         </profile>
         <profile name="Leader" id="27e5-f48c-3e68-aba6" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
@@ -6749,11 +6749,10 @@ This unit's Heroic Intervention ability has no limit on its number of uses, and 
               </constraints>
               <rules>
                 <rule name="Optimal Application" id="cc85-b9e0-a797-36bb" hidden="false">
-                  <description>For the rest of the battle:
-  - During the Command phase, if you control one or more objectives, you gain 1 YP.
-  - During the Shooting phase:
-    - Spend 1 YP.
-    - You can re-roll Hit rolls of 1.</description>
+                  <description>At the end of your Command phase, if you control one or more objectives, you gain 1 YP.
+During the Shooting phase:
+  - Spend 1 YP.
+  - You can re-roll Hit rolls of 1.</description>
                 </rule>
               </rules>
               <categoryLinks>

@@ -1792,7 +1792,7 @@ While the target is within range of an objective marker, you can re-roll Wound r
         </profile>
         <profile name="The Stars Are Right" id="b234-4d02-b09a-b2dd" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">During the Fight phase, until the end of the phase:
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">At the start of the Fight phase, you can use this ability, once per battle, until the end of the phase:
   - Multiply this model's Attacks characteristic by 3.
   - Multiply this model's Strength characteristic by 3.</characteristic>
           </characteristics>
@@ -7458,7 +7458,7 @@ Against melee attacks, subtract 1 from the attacking unit's Hit rolls.</characte
       <profiles>
         <profile name="Resurrection Orb" id="65b8-095e-a7e4-5f4c" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">While this model is leading a unit, this unit regains up to D6 lost wounds.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">At the end of each phase, you can use this ability, once per battle, while this model is leading a unit, this unit regains up to D6 lost wounds.</characteristic>
           </characteristics>
         </profile>
       </profiles>

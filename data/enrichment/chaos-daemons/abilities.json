@@ -521,56 +521,47 @@
     "source_digest": "7d7d0226441e42303a31594b2661afd708253fb5ebcc4b7281a4a75b2b12b6bf",
     "version": "2025-q3",
     "effect": {
-      "type": "conditional",
-      "condition": {
-        "type": "phase-is",
-        "parameters": {
-          "phase": "fight"
+      "type": "select-units",
+      "selector": {
+        "filter": {
+          "owner": "enemy",
+          "within": {
+            "range": {
+              "inches": 24
+            },
+            "of": "this-model"
+          },
+          "visible": {
+            "to": "this-model"
+          }
+        },
+        "count": {
+          "min": 0,
+          "max": 1
         }
       },
       "effect": {
-        "type": "select-units",
-        "selector": {
-          "filter": {
-            "owner": "enemy",
-            "within": {
-              "range": {
-                "inches": 24
-              },
-              "of": "this-model"
-            },
-            "visible": {
-              "to": "this-model"
-            }
-          },
-          "count": {
-            "min": 0,
-            "max": 1
+        "type": "conditional",
+        "condition": {
+          "type": "same-unit",
+          "parameters": {
+            "subject": "defender",
+            "as": "selected-unit"
           }
         },
         "effect": {
-          "type": "conditional",
-          "condition": {
-            "type": "same-unit",
-            "parameters": {
-              "subject": "defender",
-              "as": "selected-unit"
-            }
+          "type": "stat-modifier",
+          "target": {
+            "owner": "friendly",
+            "all_of": [
+              "NURGLE",
+              "LEGIONES DAEMONICA"
+            ]
           },
-          "effect": {
-            "type": "stat-modifier",
-            "target": {
-              "owner": "friendly",
-              "all_of": [
-                "NURGLE",
-                "LEGIONES DAEMONICA"
-              ]
-            },
-            "modifier": {
-              "stat": "D",
-              "operation": "add",
-              "value": 1
-            }
+          "modifier": {
+            "stat": "D",
+            "operation": "add",
+            "value": 1
           }
         }
       }
@@ -582,8 +573,18 @@
       "rotigus"
     ],
     "ability_type": "unit",
-    "behavior": "passive",
-    "faction_id": "chaos-daemons"
+    "behavior": "reactive",
+    "faction_id": "chaos-daemons",
+    "trigger": {
+      "event": "phase-started",
+      "condition": {
+        "type": "phase-is",
+        "parameters": {
+          "phase": "fight"
+        }
+      },
+      "optional": true
+    }
   },
   {
     "ability_id": "deluge-of-nurgle-chaos-daemons",

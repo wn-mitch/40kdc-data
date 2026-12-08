@@ -28469,7 +28469,7 @@
                   {
                     "name": "Dauntless Defenders",
                     "id": "8af9-99ac-8a61-6c24",
-                    "description": "While this unit is within Defensive Line:\n  - This unit ignores any modifiers to its Hit rolls.\n  - This model's weapons gain [SUSTAINED HITS 1].",
+                    "description": "At the start of the first battle round, while this unit is within Defensive Line:\n  - This unit ignores any modifiers to its Hit rolls.\n  - This model's weapons gain [SUSTAINED HITS 1].",
                     "hidden": false
                   }
                 ]

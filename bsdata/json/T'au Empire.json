@@ -51807,7 +51807,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "For the rest of the battle:\n  - The objective is designated as Strategic Conqueror.\n  - While this model is on the battlefield and a friendly T’AU EMPIRE model is within range of an objective marker tagged strategic conqueror, add 1 to that model's Objective Control characteristic.\nApplies to: T’AU EMPIRE units.",
+                    "$text": "At the start of the first battle round, the objective is designated as Strategic Conqueror.\nWhile this model is on the battlefield and a friendly T’AU EMPIRE model is within range of an objective marker tagged strategic conqueror, add 1 to that model's Objective Control characteristic.\nApplies to: T’AU EMPIRE units.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]

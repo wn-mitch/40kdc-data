@@ -2330,8 +2330,28 @@
       "acolyte-hybrids-with-autopistols"
     ],
     "ability_type": "unit",
-    "behavior": "passive",
-    "faction_id": "genestealer-cults"
+    "behavior": "reactive",
+    "faction_id": "genestealer-cults",
+    "trigger": {
+      "event": "phase-started",
+      "condition": {
+        "operator": "and",
+        "operands": [
+          {
+            "type": "phase-is",
+            "parameters": {
+              "phase": "command"
+            }
+          },
+          {
+            "type": "player-turn-is",
+            "parameters": {
+              "turn": "your-turn"
+            }
+          }
+        ]
+      }
+    }
   },
   {
     "ability_id": "brood-surge-genestealer-cults",

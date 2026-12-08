@@ -4418,7 +4418,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "If the target has the keyword selected for Fated Hero:\n  - You can re-roll Hit rolls of 1.\n  - You can re-roll Wound rolls of 1.",
+                "$text": "At the start of the battle, if the target has the keyword selected for Fated Hero:\n  - You can re-roll Hit rolls of 1.\n  - You can re-roll Wound rolls of 1.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -59007,7 +59007,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "During the Fight phase:\n  - Select one friendly YNNARI INFANTRY unit within 6\" of this model that contains at most 6 models and is unengaged. That unit is eligible to embark into this model even if it disembarked this turn.",
+                "$text": "At the end of the Fight phase, you can use this ability, select one friendly YNNARI INFANTRY unit within 6\" of this model that contains at most 6 models and is unengaged. That unit is eligible to embark into this model even if it disembarked this turn.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
