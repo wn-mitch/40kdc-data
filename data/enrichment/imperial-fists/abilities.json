@@ -7,7 +7,7 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "1f1e60311a37473f91243ea51260940d017ce366c0b15678b87fac7487ff60c2",
+    "source_digest": "bf0220997f87c2d3e41656cdb87bae69d05b8c95b6d1a6b38b50bc574ee52fa7",
     "version": "2025-q3",
     "supersedes": null,
     "unit_ids": [],
@@ -16,30 +16,17 @@
     "ability_type": "detachment",
     "behavior": "passive",
     "effect": {
-      "type": "sequence",
-      "steps": [
-        {
-          "type": "re-roll",
-          "target": "this-unit",
-          "modifier": {
-            "roll": "hit",
-            "subset": "ones"
-          }
-        },
-        {
-          "type": "re-roll",
-          "target": "this-unit",
-          "modifier": {
-            "roll": "wound",
-            "subset": "ones"
-          }
-        }
-      ]
+      "type": "re-roll",
+      "target": "this-unit",
+      "modifier": {
+        "roll": "wound",
+        "subset": "ones"
+      }
     },
     "scope": {
       "duration": "permanent"
     },
-    "community_notes": "[APPROX] Models the re-roll of Hit rolls of 1 and Wound rolls of 1. The gating condition — the attacking unit being within a terrain feature — has no DSL predicate and is not modeled, nor is the separate conditional ENTRENCHED keyword grant. Full rule in raw-text store."
+    "community_notes": "[APPROX] Models the re-roll of Wound rolls of 1. The gating condition (the attacking unit being within a terrain area) has no DSL predicate and is not modeled, nor is the separate entrenched status. Full rule in raw-text store."
   },
   {
     "ability_id": "augmented-targeting-ceramite-sentinels-imperial-fists",

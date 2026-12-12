@@ -138,7 +138,7 @@
       "edition": "11th",
       "dataslate": "2026-10-14"
     },
-    "source_digest": "b63d506a424f93a363551fc88b650eb47f32b9245ff86d6bac708e4236a74856",
+    "source_digest": "5b122e76275d09925d05418f6b10c1aa4075b59093c0c543f5c28a23f10ad9e8",
     "version": "2025-q3",
     "supersedes": null,
     "unit_ids": [],
@@ -659,45 +659,18 @@
     "detachment_id": "medusas-wrath",
     "ability_type": "stratagem",
     "effect": {
-      "type": "sequence",
-      "steps": [
-        {
-          "type": "weapon-ability-grant",
-          "target": "this-unit",
-          "modifier": {
-            "keywords": [
-              {
-                "keyword_id": "sustained-hits",
-                "parameters": {
-                  "value": 1
-                }
-              }
-            ]
-          }
-        },
-        {
-          "type": "conditional",
-          "condition": {
-            "type": "matches",
+      "type": "weapon-ability-grant",
+      "target": "this-unit",
+      "modifier": {
+        "keywords": [
+          {
+            "keyword_id": "sustained-hits",
             "parameters": {
-              "filter": {
-                "all_of": [
-                  "VEHICLE"
-                ]
-              }
-            }
-          },
-          "effect": {
-            "type": "roll-modifier",
-            "target": "this-unit",
-            "modifier": {
-              "roll": "wound",
-              "operation": "add",
               "value": 1
             }
           }
-        }
-      ]
+        ]
+      }
     },
     "scope": {
       "duration": "phase"
@@ -715,7 +688,7 @@
         ]
       }
     },
-    "source_digest": "6e86fe1375956f11d8363fb894293844772c7fa070701c32e0ff6670f925cd31"
+    "source_digest": "b64930faa1dc51aa8b99f5c8e05cc704cf7344f6edfae236e7ebfbb4e9154fee"
   },
   {
     "ability_id": "power-of-the-machine-spirit-medusas-wrath-iron-hands",

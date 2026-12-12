@@ -470,6 +470,7 @@
       }
     ],
     "game_modes": [
+      "matched-play",
       "combat-patrol"
     ]
   },
@@ -23514,6 +23515,10 @@
       },
       {
         "namespace": "mfm",
+        "id": "4b2789ef-3ff3-4f14-837f-0991c505d5be"
+      },
+      {
+        "namespace": "mfm",
         "id": "515cceb5-7bca-45db-b384-c5b27ddb805f"
       },
       {
@@ -33178,5 +33183,61 @@
     "game_modes": [
       "combat-patrol"
     ]
+  },
+  {
+    "id": "spectral-weapon",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "5af641dd-2b2d-46fc-8c24-90ded7742de7"
+      }
+    ],
+    "name": "Spectral Weapon",
+    "type": "melee",
+    "profiles": [
+      {
+        "name": "Spectral Weapon",
+        "range": "Melee",
+        "stats": {
+          "A": 3,
+          "S": 5,
+          "AP": -3,
+          "D": 1,
+          "WS": 3
+        }
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    }
+  },
+  {
+    "id": "blazing-blade",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "1aad248a-00de-4267-96f6-cf206760984c"
+      }
+    ],
+    "name": "Blazing Blade",
+    "type": "melee",
+    "profiles": [
+      {
+        "name": "Blazing Blade",
+        "range": "Melee",
+        "stats": {
+          "A": 4,
+          "S": 6,
+          "AP": -3,
+          "D": 1,
+          "WS": 3
+        }
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    }
   }
 ]

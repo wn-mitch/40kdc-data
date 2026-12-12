@@ -897,7 +897,7 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "ce18022943fae3c7c7e98190f6241d1a90a9a398030a47fe986213502c08e74b",
+    "source_digest": "349c5a158bcd408ec59e51227f5476de773be95f05c2a3b0941b909b54c013e6",
     "version": "2025-q3",
     "supersedes": null,
     "unit_ids": [],
@@ -1400,7 +1400,7 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "1dddb19219ee130fd6bacc3dfed28f3d50619977f081c1cc43aad4ff65bcc209",
+    "source_digest": "4cf406cb605ca8b9988b7e73923356844652142c9fe54c34e9c83b4f6b1a3026",
     "version": "2025-q3",
     "effect": {
       "type": "conditional",
@@ -2005,7 +2005,7 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "9d9c114fbfdb0300b4a390215ad9a8f2a8cb0d57a953174acb605901617da029",
+    "source_digest": "35ba2ba0300ab3921266d1e2d8f316518fab6efc8e46958869f63b8d1f2ea22a",
     "version": "2025-q3",
     "effect": {
       "type": "conditional",
@@ -2614,7 +2614,7 @@
       "duration": "permanent"
     },
     "behavior": "passive",
-    "source_digest": "6d80d27d89cec9ec5510839fee9505250235621f29f68bc634d7d95bee058d40"
+    "source_digest": "60ea5a4a26e3f05c34598e4bd43b77530e1536e05072d23f56a7509abe2d99fa"
   },
   {
     "ability_id": "oath-of-moment-blood-angels",
@@ -3182,6 +3182,7 @@
       "astorath",
       "baal-predator",
       "blood-angels-captain",
+      "blood-angels-chaplain-with-jump-pack",
       "chief-librarian-mephiston",
       "commander-dante",
       "death-company-captain",
@@ -3893,5 +3894,79 @@
     },
     "behavior": "activated",
     "source_digest": "149212a370560f580ff7681e6327ca2bf454f3683dc5f7a89996e95d1d0fe5fa"
+  },
+  {
+    "ability_id": "exhortation-of-rage-blood-angels",
+    "name": "Exhortation of Rage",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "unit_ids": [
+      "blood-angels-chaplain-with-jump-pack"
+    ],
+    "faction_id": "blood-angels",
+    "detachment_id": null,
+    "ability_type": "unit",
+    "effect": {
+      "type": "conditional",
+      "condition": {
+        "type": "strength",
+        "parameters": {
+          "below": "half"
+        }
+      },
+      "effect": {
+        "type": "re-roll",
+        "target": "this-unit",
+        "modifier": {
+          "roll": "wound",
+          "result_scope": "any-result",
+          "weapons": {
+            "type": "melee"
+          }
+        }
+      }
+    },
+    "scope": {
+      "duration": "permanent"
+    },
+    "behavior": "passive",
+    "source_digest": "f3d3deee6017e961b477272f1004a4e694a1d749af941616413bc7a2e0db3739"
+  },
+  {
+    "ability_id": "litany-of-hate-blood-angels",
+    "name": "Litany of Hate",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "unit_ids": [
+      "blood-angels-chaplain-with-jump-pack"
+    ],
+    "faction_id": "blood-angels",
+    "detachment_id": null,
+    "ability_type": "unit",
+    "effect": {
+      "type": "weapon-ability-grant",
+      "target": "this-unit",
+      "modifier": {
+        "keywords": [
+          {
+            "keyword_id": "lance"
+          }
+        ],
+        "weapons": {
+          "type": "melee"
+        }
+      }
+    },
+    "scope": {
+      "duration": "permanent"
+    },
+    "behavior": "passive",
+    "source_digest": "adfade18b2e3199aa72d53f083bbe8a77d3ac36f3e5a64b59e20defed5dfef5c"
   }
 ]

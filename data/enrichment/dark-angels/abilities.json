@@ -1306,7 +1306,7 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "3e29093135d2643ca69754cfea7c305321d8d6ec97bb2304ef2836f90ab295cd",
+    "source_digest": "8e61bea5350ee78992a61f9cb9c069fe2893588c5d38049231fb9f86c1392bfe",
     "version": "2025-q3",
     "effect": {
       "type": "sequence",
@@ -1393,7 +1393,7 @@
       "edition": "11th",
       "dataslate": "2026-10-14"
     },
-    "source_digest": "d3df0e9092ebdb6ead8bba5bdcc5745179e788e422f4ed901bf80af13d424a56",
+    "source_digest": "2794a3018747379b29d3af0e99086c853c6ef77ae8885978f63c9ee4afb0d83e",
     "version": "2025-q3",
     "effect": {
       "type": "conditional",
@@ -1879,7 +1879,7 @@
       "edition": "11th",
       "dataslate": "2026-10-14"
     },
-    "source_digest": "fe9b43c80149d78a5bc28ab135365fdd04690fc281bc18e9eaebf45cd0062a11",
+    "source_digest": "f17d741a6e4beb0df68b4cabd2617d5c730f37d682513f1f6e5e094fc8cbac0f",
     "version": "2025-q3",
     "effect": {
       "type": "aura",
@@ -2260,7 +2260,7 @@
       "edition": "11th",
       "dataslate": "2026-10-14"
     },
-    "source_digest": "b03baead4fdd227c2511dd4c2ede8adbf959b7f1fa3a8f721b6ba23841618df0",
+    "source_digest": "15e145344af9fdb2b21ad9d50909f7377d20572a312920b9d3e01f3ddd3164dd",
     "version": "2025-q3",
     "effect": {
       "type": "choice",
@@ -3234,13 +3234,14 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "9b01541172954a810142aa66ae5787509d0c650e857c2a7b9ea34be565615e98",
+    "source_digest": "af3674d9504effa764480f1d4023cf3418102bbea034ac74c1be953a1c884234",
     "version": "2025-q3",
     "effect": {
       "type": "feel-no-pain",
       "target": "this-unit",
       "modifier": {
-        "threshold": 4
+        "threshold": 4,
+        "against": "mortal"
       }
     },
     "scope": {
@@ -4683,34 +4684,6 @@
     ],
     "behavior": "passive",
     "source_digest": "289c22b214142132934cb7818c33f615bd9960ba445b76309e97263b383d9af4"
-  },
-  {
-    "ability_id": "the-watchers-dark-angels",
-    "name": "The Watchers",
-    "authored_by": "40kdc-community",
-    "game_version": {
-      "edition": "11th",
-      "dataslate": "2026-10-14"
-    },
-    "unit_ids": [
-      "lion-eljonson"
-    ],
-    "faction_id": "dark-angels",
-    "detachment_id": null,
-    "ability_type": "unit",
-    "effect": {
-      "type": "feel-no-pain",
-      "target": "this-unit",
-      "modifier": {
-        "threshold": 4,
-        "against": "psychic-and-mortal"
-      }
-    },
-    "scope": {
-      "duration": "permanent"
-    },
-    "behavior": "passive",
-    "source_digest": "c23f7e2e898b843201fc20bee4d78eca1e917bb09c0b5d80c483a868060d7529"
   },
   {
     "ability_id": "transhuman-strategist-dark-angels",

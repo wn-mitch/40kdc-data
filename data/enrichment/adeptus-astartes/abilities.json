@@ -964,7 +964,7 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "e7e235af9ad73b7483179d4d56443409917bdf02986bc7fc7eccf3e27ece8ecc",
+    "source_digest": "4e59682cb08fb1e21db6f0757106e97320082f1a59401c0237e9e983186c2eb7",
     "version": "2025-q3",
     "effect": {
       "type": "conditional",
@@ -1715,7 +1715,7 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "4ef9ccc30518119f2aab3de4e3074df74b1a65dafb767d9e5c0eeddde9eecf6c",
+    "source_digest": "448f46a080596410e1f9e1506bdf3e1bb2cbe53230ba9268bae13a88cf841eb4",
     "version": "2025-q3",
     "effect": {
       "type": "conditional",
@@ -2158,7 +2158,7 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "f1325402ce1bedc47e671904e49d0a98da767894217320df90c16d85e6d50cc6",
+    "source_digest": "2620a0c755d604c157758c2c40fdd4fab0acb80f2f2e2f8d4d279eacc60b7bb1",
     "version": "2025-q3",
     "effect": {
       "type": "permission",
@@ -2232,7 +2232,7 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "d619ad286964a8a577385f1d9e87012a1c51ae4fcd9e5568d14d26e240b58854",
+    "source_digest": "98200d5013a5827402a7e5222fdc79f7e97802dad0dd135577a4967ecae0e72f",
     "version": "2025-q3",
     "effect": {
       "type": "stat-modifier",
@@ -2453,7 +2453,7 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "07303ebf255638798f51aa6b01ddb2702d523e4efa42b55ed7edfe81cf8b81b2",
+    "source_digest": "4e59682cb08fb1e21db6f0757106e97320082f1a59401c0237e9e983186c2eb7",
     "version": "2025-q3",
     "effect": {
       "type": "conditional",
@@ -3966,7 +3966,7 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "c6b0fd6c8be05b2a9a9798783379072149232aa4a75acf6ddd4f7a0b8f2f9b84",
+    "source_digest": "f1063d6338538c8993c3d1aa73e3982fc2af08ab09ffaf3065f8edbfb0328b50",
     "version": "2025-q3",
     "effect": {
       "type": "roll-modifier",
@@ -4825,7 +4825,7 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "09caef1dd2351f2a24947900d9fa0849c2f848966ecf248baea8ebbc7e830bd4",
+    "source_digest": "800ca8972e4656e250c5a4ea602921c2c8f429517ca3bb126fe81e50982ae8d7",
     "version": "2025-q3",
     "supersedes": null,
     "unit_ids": [],
@@ -5470,7 +5470,7 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "36702aca9ce0813019cd99fef5a8c27986f70b47da1554ad722f3d2d4d0ea8bd",
+    "source_digest": "f9e2332023b36503c6ef2f029c4bc61f27523ea34e546404b4fddb45fa68ccc0",
     "version": "2025-q3",
     "supersedes": null,
     "unit_ids": [],
@@ -16513,5 +16513,159 @@
       }
     },
     "source_digest": "b2cde3f8f732840b294c3d0d97daf88871f5ed308540e328bcb6ea0fd85f00c0"
+  },
+  {
+    "ability_id": "aid-unlooked-for-adeptus-astartes",
+    "name": "Aid Unlooked For",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "unit_ids": [
+      "damned-legionnaires"
+    ],
+    "faction_id": "adeptus-astartes",
+    "detachment_id": null,
+    "ability_type": "unit",
+    "effect": {
+      "type": "army-rule",
+      "target": "this-unit",
+      "modifier": {
+        "rule": "enhancement-forbidden"
+      }
+    },
+    "scope": {
+      "duration": "permanent"
+    },
+    "behavior": "passive",
+    "source_digest": "94f574138f81d8e39ebd97c6524e76206772ebfd2910d8b281499ec46f30572f"
+  },
+  {
+    "ability_id": "combat-squads-adeptus-astartes",
+    "name": "Combat Squads",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "stub": true,
+    "unit_ids": [
+      "damned-legionnaires"
+    ],
+    "faction_id": "adeptus-astartes",
+    "detachment_id": null,
+    "ability_type": "unit",
+    "effect": {
+      "type": "no-effect"
+    },
+    "scope": {
+      "duration": "permanent"
+    }
+  },
+  {
+    "ability_id": "legionnaire-banner-adeptus-astartes",
+    "name": "Legionnaire Banner",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "unit_ids": [
+      "damned-legionnaires"
+    ],
+    "faction_id": "adeptus-astartes",
+    "detachment_id": null,
+    "ability_type": "unit",
+    "effect": {
+      "type": "objective-sticky",
+      "target": "this-unit"
+    },
+    "scope": {
+      "duration": "battle"
+    },
+    "behavior": "reactive",
+    "trigger": {
+      "event": "phase-ended",
+      "condition": {
+        "operator": "and",
+        "operands": [
+          {
+            "type": "phase-is",
+            "parameters": {
+              "phase": "movement"
+            }
+          },
+          {
+            "type": "player-turn-is",
+            "parameters": {
+              "turn": "your-turn"
+            }
+          }
+        ]
+      }
+    },
+    "source_digest": "6dd39e54922d8b3b920afdf9505006c13a643cc855653adb2135873666dffc9a"
+  },
+  {
+    "ability_id": "vengeful-spectres-adeptus-astartes",
+    "name": "Vengeful Spectres",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "unit_ids": [
+      "damned-legionnaires"
+    ],
+    "faction_id": "adeptus-astartes",
+    "detachment_id": null,
+    "ability_type": "unit",
+    "effect": {
+      "type": "select-units",
+      "selector": {
+        "filter": {
+          "owner": "enemy",
+          "none_of": [
+            "MONSTER",
+            "VEHICLE"
+          ]
+        },
+        "count": {
+          "min": 1,
+          "max": 1
+        },
+        "eligibility": {
+          "type": "happened",
+          "parameters": {
+            "event": "after-roll",
+            "subject": "event-subject",
+            "object": "this-unit",
+            "filter": {
+              "roll": "hit",
+              "result": "success"
+            },
+            "window": "event"
+          }
+        }
+      },
+      "effect": {
+        "type": "test",
+        "target": "selected-unit",
+        "modifier": {
+          "test": "battle-shock",
+          "modifier": -1
+        }
+      }
+    },
+    "scope": {
+      "duration": "permanent"
+    },
+    "behavior": "reactive",
+    "trigger": {
+      "event": "attacks-resolved",
+      "subject": "this-unit"
+    },
+    "source_digest": "21e6163cd15288afb1600a2f7fcfbc722346f40d6c808c6b651d5ef35edee58a"
   }
 ]

@@ -973,9 +973,9 @@
         "min": 5,
         "max": 11,
         "default_weapon_ids": [
-          "close-combat-weapon",
+          "bolt-pistol",
           "bolt-rifle",
-          "bolt-pistol"
+          "knives-and-fists"
         ],
         "is_leader_model": false,
         "base_size_mm": {
@@ -10194,8 +10194,8 @@
       },
       {
         "name": "Kill Team Intercessor with Jump Pack",
-        "min": 5,
-        "max": 5,
+        "min": 4,
+        "max": 4,
         "default_weapon_ids": [
           "heavy-bolt-pistol",
           "chainsword"
@@ -10208,8 +10208,8 @@
       },
       {
         "name": "Kill Team Heavy Intercessor with Jump Pack",
-        "min": 4,
-        "max": 4,
+        "min": 5,
+        "max": 5,
         "default_weapon_ids": [
           "assault-bolters",
           "ceramite-fists"
@@ -10235,13 +10235,13 @@
           },
           {
             "name": "Kill Team Intercessor with Jump Pack",
-            "min": 5,
-            "max": 5
+            "min": 4,
+            "max": 4
           },
           {
             "name": "Kill Team Heavy Intercessor with Jump Pack",
-            "min": 4,
-            "max": 4
+            "min": 5,
+            "max": 5
           }
         ]
       }
@@ -21234,8 +21234,7 @@
         "default_weapon_ids": [
           "combi-weapon-lieutenant-with-combi-weapon",
           "paired-combat-blades-lieutenant-with-combi-weapon"
-        ],
-        "cannot_be_warlord": true
+        ]
       }
     ],
     "game_version": {
@@ -36202,5 +36201,63 @@
       ],
       "uniform": []
     }
+  },
+  {
+    "unit_id": "damned-legionnaires",
+    "faction_id": "adeptus-astartes",
+    "models": [
+      {
+        "name": "Legionnaire Sergeant",
+        "min": 1,
+        "max": 1,
+        "is_leader_model": true,
+        "base_size_mm": {
+          "shape": "round",
+          "diameter": 32
+        },
+        "default_weapon_ids": [
+          "bolt-pistol",
+          "chainsword"
+        ],
+        "excluded_from_enhancements": true,
+        "profile_name": "Legionnaire"
+      },
+      {
+        "name": "Legionnaire",
+        "min": 9,
+        "max": 9,
+        "is_leader_model": false,
+        "base_size_mm": {
+          "shape": "round",
+          "diameter": 32
+        },
+        "excluded_from_enhancements": true,
+        "default_weapon_ids": [
+          "boltgun",
+          "bolt-pistol",
+          "spectral-weapon"
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "tiers": [
+      {
+        "models": [
+          {
+            "name": "Legionnaire Sergeant",
+            "min": 1,
+            "max": 1
+          },
+          {
+            "name": "Legionnaire",
+            "min": 9,
+            "max": 9
+          }
+        ]
+      }
+    ]
   }
 ]

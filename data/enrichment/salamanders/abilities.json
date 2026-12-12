@@ -217,7 +217,7 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "280f09be68fa22d254bc508b4673051f9749a4feb31e8baf7170d7f56b4a632d",
+    "source_digest": "38061dea7e23f698c21a2e458fef206db72f69dd4b09cf096d08f6fa6eebd1e5",
     "version": "2025-q3",
     "supersedes": null,
     "unit_ids": [],
@@ -226,18 +226,36 @@
     "ability_type": "stratagem",
     "behavior": "activated",
     "effect": {
-      "type": "roll-modifier",
-      "target": "this-unit",
-      "modifier": {
-        "roll": "wound",
-        "operation": "add",
-        "value": 1
-      }
+      "type": "sequence",
+      "steps": [
+        {
+          "type": "re-roll",
+          "target": "this-unit",
+          "modifier": {
+            "roll": "hit",
+            "subset": "ones"
+          }
+        },
+        {
+          "type": "re-roll",
+          "target": "this-unit",
+          "modifier": {
+            "roll": "wound",
+            "subset": "ones"
+          }
+        }
+      ]
     },
     "scope": {
       "duration": "phase"
     },
-    "community_notes": "Applies to attacks against the closest eligible target within 6\". Infantry unit not yet selected to shoot or fight this phase"
+    "community_notes": "Used in your Shooting phase or the Fight phase when a friendly Adeptus Astartes Infantry unit is selected to attack an enemy unit within 6\"; that unit's attacks can re-roll Hit rolls of 1 and Wound rolls of 1.",
+    "applies_to": {
+      "all_of": [
+        "ADEPTUS ASTARTES",
+        "INFANTRY"
+      ]
+    }
   },
   {
     "ability_id": "forged-in-battle-forgefathers-seekers-salamanders",

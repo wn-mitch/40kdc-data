@@ -573,7 +573,7 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "ad8b4602a2d23317dd3e5a2386cc5878fd873e63aaa56011966c33abc503733e",
+    "source_digest": "352ddda209b7210b8d4fd03baeea2497e0ceb51ced58b5bc91331627d0b5d264",
     "version": "2025-q3",
     "effect": {
       "type": "conditional",
@@ -4254,51 +4254,20 @@
     "detachment_id": null,
     "ability_type": "unit",
     "effect": {
-      "type": "sequence",
-      "steps": [
-        {
-          "type": "ability-part",
-          "trigger": {
-            "event": "model-destroyed",
-            "object": {
-              "owner": "friendly",
-              "all_of": [
-                "CHAPLAIN GRIMALDUS"
-              ],
-              "level": "model"
-            }
-          },
-          "effect": {
-            "type": "destroy-models",
-            "target": {
-              "level": "model",
-              "member_of": "this-unit",
-              "all_of": [
-                "CENOBYTE SERVITOR"
-              ]
-            },
-            "modifier": {
-              "count": "all"
-            }
-          }
-        },
-        {
-          "type": "transport-capacity",
-          "target": "this-unit",
-          "modifier": {
-            "occupancy_kind": "fixed-model-spaces",
-            "subject_kind": "unit-models",
-            "model_keyword": "Cenobyte Servitor",
-            "spaces_per_model": 0
-          }
-        }
-      ]
+      "type": "transport-capacity",
+      "target": "this-unit",
+      "modifier": {
+        "occupancy_kind": "fixed-model-spaces",
+        "subject_kind": "unit-models",
+        "model_keyword": "Cenobyte Servitor",
+        "spaces_per_model": 0
+      }
     },
     "scope": {
       "duration": "permanent"
     },
-    "behavior": "reactive",
-    "source_digest": "339665b621e49e07f6a71843bccbbc547480412f2582169c2f9b3329b3b02d8a"
+    "behavior": "passive",
+    "source_digest": "db05c2930c94ff6690bdc1fd6e33ee8fb87c2055d730cc1a93687d9cea562230"
   },
   {
     "ability_id": "heirs-of-sigismund-vow-sworn-of-vedrenn-black-templars",

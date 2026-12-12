@@ -307,7 +307,7 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "1932a9069a89679fec8c06bb0995adab086eddeb56e983cbdfab4519f04a5538",
+    "source_digest": "c69db863c1aab1a5a171818b7efe9460a5e6dcf681caf4ddbc4e5f0a1e036e63",
     "version": "2025-q3",
     "effect": {
       "type": "invulnerable-save",
@@ -722,7 +722,7 @@
       "edition": "11th",
       "dataslate": "2026-10-14"
     },
-    "source_digest": "ae98819057eb4c08d9bdb153d7673f7aedfa91405d7751a0705fe11afdb8ce7f",
+    "source_digest": "18f82c7202511d392b667cf3b67e7a19212e2dd8d3b273249f73bce6ba21ec43",
     "version": "2025-q3",
     "effect": {
       "type": "aura",
@@ -808,7 +808,7 @@
       "edition": "11th",
       "dataslate": "2026-10-14"
     },
-    "source_digest": "2111e0fb604ddaa4e4815ed26525bcd7020bf39ee73dfd19324be256e81afde4",
+    "source_digest": "0661213c1d76f24d5fc985ae86d21dbc8ef806cbbace4e15bd0e6db286c5d522",
     "version": "2025-q3",
     "effect": {
       "type": "conditional",
@@ -1289,7 +1289,7 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "433858cfcd63302d5857b4def5fa4bdca14dcef7f99288f623a112f639b1e3c0",
+    "source_digest": "42cfe60c8f8cb328dd3ead427db77bdffd64fe585289f29896719b376be32151",
     "version": "2025-q3",
     "effect": {
       "type": "select-units",
@@ -1341,7 +1341,7 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "ef85841018642e3c57023b7a490f3d016d4f8e423a6fcca9586ee4790ff870e0",
+    "source_digest": "d3778f4986341c257260dbb06a03b05200ecb8de16f6870b0d7514556138e438",
     "version": "2025-q3",
     "effect": {
       "type": "conditional",
@@ -1388,16 +1388,22 @@
       },
       "effect": {
         "type": "stat-modifier",
-        "target": "this-unit",
+        "target": {
+          "level": "model",
+          "member_of": "this-unit",
+          "all_of": [
+            "HUNTING WOLF"
+          ]
+        },
         "modifier": {
           "stat": "OC",
-          "operation": "set",
+          "operation": "add",
           "value": 1
         }
       }
     },
     "scope": {
-      "duration": "battle-round"
+      "duration": "permanent"
     },
     "unit_ids": [
       "wolf-guard-headtakers",
@@ -1405,7 +1411,6 @@
     ],
     "ability_type": "unit",
     "behavior": "passive",
-    "community_notes": "community-authored from 10e source (provisional 11e); see #21",
     "faction_id": "space-wolves"
   },
   {
@@ -1851,7 +1856,7 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "2c74f0527d46491c5ca15ee326bef7f82e5b5658e34352ebe67152de73182d5b",
+    "source_digest": "35ba2ba0300ab3921266d1e2d8f316518fab6efc8e46958869f63b8d1f2ea22a",
     "version": "2025-q3",
     "effect": {
       "type": "conditional",
@@ -4060,7 +4065,7 @@
       "duration": "permanent"
     },
     "behavior": "passive",
-    "source_digest": "be1e1cfffd6554e66b2a861b1ced96ff42d770ed46dcd83953e4ab9f5a2c11a9"
+    "source_digest": "6d67000870df2328c00511393b23ba0b3023ab9d17c086dd4c5c1d39c3d57ea7"
   },
   {
     "ability_id": "litany-of-hate-space-wolves",
@@ -4885,7 +4890,7 @@
       "duration": "permanent"
     },
     "behavior": "passive",
-    "source_digest": "3d76376126a2706eaca033fe3531ac182fac8b54d6e5226e7a6359c8c2b57ce8"
+    "source_digest": "b5bd36859970ce337fa580ce69fd62981a3b0ca4e3a761e8109bd397886ebdc3"
   },
   {
     "ability_id": "wolf-totems-saga-of-the-great-wolf-space-wolves",
@@ -4965,7 +4970,13 @@
       "duration": "permanent"
     },
     "behavior": "passive",
-    "source_digest": "6c5c1a68fffd9bd3c1dadc8b6351b0cf3308b31a4c7b4a43c40d66fea3ceb1ab"
+    "source_digest": "cd746db859ed8ec36758ac85cf10602ca9a75415a02ba39c72488b6aa68eb35c",
+    "applies_to": {
+      "all_of": [
+        "ADEPTUS ASTARTES",
+        "INFANTRY"
+      ]
+    }
   },
   {
     "ability_id": "combat-doctrines-space-wolves",
