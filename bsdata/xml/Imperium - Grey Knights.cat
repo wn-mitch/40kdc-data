@@ -771,6 +771,7 @@
   </entryLinks>
   <infoLinks>
     <infoLink name="Gate of Infinity" id="6cb6-58e4-3e1f-2c49" hidden="false" targetId="1426-6657-b497-fa07" type="rule"/>
+    <infoLink name="Strategic Commander" id="e2b5-5a6f-f1fe-5990" hidden="false" targetId="077c-bb69-9d5d-78ac" type="rule"/>
   </infoLinks>
   <sharedSelectionEntries>
     <selectionEntry name="Land Raider Redeemer" id="ada7-eb0b-c920-d77f" hidden="false" import="true" type="model">
@@ -1010,7 +1011,7 @@
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">While the model has X or fewer wounds remaining, X being its rating, subtract 1 from this model's Hit rolls.</characteristic>
           </characteristics>
         </profile>
-        <profile name="Warrior Strategist" id="7cd3-313d-f001-fb73" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
+        <profile name="Tactical Leader (Once per battle round, per army)" id="b6af-41b5-6b02-2141" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Each time you target this unit with a Stratagem, you can use this ability, once per battle round per army, reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.</characteristic>
           </characteristics>
@@ -1018,6 +1019,7 @@
       </profiles>
       <infoLinks>
         <infoLink name="Gate of Infinity" id="806e-113a-20e3-0acc" hidden="false" targetId="1426-6657-b497-fa07" type="rule"/>
+        <infoLink name="Strategic Commander" id="91bb-6380-ac40-d83d" hidden="false" targetId="077c-bb69-9d5d-78ac" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Character" id="9b5b-d06f-fa23-4573" hidden="false" primary="true" targetId="9cfd-1c32-585f-7d5c"/>
@@ -1633,7 +1635,7 @@
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">When this unit ends an Ingress move, while this unit has the Deep Strike ability, the triggering unit can be set up on the battlefield more than 8" away from all enemy models.</characteristic>
           </characteristics>
         </profile>
-        <profile name="Warrior Strategist" id="effa-5578-f362-cfdb" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
+        <profile name="Tactical Leader (Once per battle round, per army)" id="33dc-91c2-fd37-bc28" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Each time you target this unit with a Stratagem, you can use this ability, once per battle round per army, reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.</characteristic>
           </characteristics>
@@ -1641,6 +1643,7 @@
       </profiles>
       <infoLinks>
         <infoLink name="Gate of Infinity" id="41f3-2291-9f08-5157" hidden="false" targetId="1426-6657-b497-fa07" type="rule"/>
+        <infoLink name="Strategic Commander" id="8b49-459c-8062-b3ef" hidden="false" targetId="077c-bb69-9d5d-78ac" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Character" id="72a6-024e-089a-0e64" hidden="false" primary="true" targetId="9cfd-1c32-585f-7d5c"/>
@@ -1944,7 +1947,7 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="75"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="80"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Purifier Squad" id="8865-df22-1629-bf02" hidden="false" import="true" type="unit">
@@ -2425,7 +2428,7 @@ This model is eligible to declare a charge in a turn in which it Fell Back.</cha
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="205"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="195"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Grey Knights Thunderhawk Gunship" id="8989-2fd2-4d29-e795" hidden="false" import="true" type="model">
@@ -2752,7 +2755,7 @@ This model is eligible to declare a charge in a turn in which it Fell Back.</cha
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="70"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="75"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Brother-Captain" id="dce9-6eb4-fa33-e869" hidden="false" import="true" type="model">
@@ -3148,6 +3151,7 @@ This model is eligible to declare a charge in a turn in which it Fell Back.</cha
       </profiles>
       <infoLinks>
         <infoLink name="Gate of Infinity" id="167d-b375-f7c2-4010" hidden="false" targetId="1426-6657-b497-fa07" type="rule"/>
+        <infoLink name="Strategic Commander" id="584c-7227-cd74-2323" hidden="false" targetId="077c-bb69-9d5d-78ac" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Epic Hero" id="55af-8781-bbfd-26ff" hidden="false" primary="true" targetId="4f3a-f0f7-6647-348d"/>
@@ -3758,7 +3762,7 @@ This model is eligible to declare a charge in a turn in which it Fell Back.</cha
         <entryLink name="Enhancements" id="a1c1-7546-2acb-79ef" hidden="false" import="true" targetId="bee6-c502-39a9-7315" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="95"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="85"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Brotherhood Champion" id="2c81-4e74-8707-3117" hidden="false" import="true" type="model">
@@ -4657,7 +4661,7 @@ This model is eligible to declare a charge in a turn in which it Fell Back.</cha
         <entryLink name="Enhancements" id="023d-4dba-b513-4874" hidden="false" import="true" targetId="bee6-c502-39a9-7315" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="70"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="60"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Paladin Squad" id="6528-4634-c2cf-2840" hidden="false" import="true" type="unit">
@@ -4667,12 +4671,12 @@ This model is eligible to declare a charge in a turn in which it Fell Back.</cha
             <condition childId="model" field="selections" includeChildSelections="true" scope="6528-4634-c2cf-2840" shared="true" type="atLeast" value="5"/>
           </conditions>
         </modifier>
-        <modifier field="51b2-306e-1021-d207" type="set" value="385">
+        <modifier field="51b2-306e-1021-d207" type="set" value="370">
           <conditions>
             <condition childId="model" field="selections" includeChildSelections="true" scope="6528-4634-c2cf-2840" shared="true" type="atLeast" value="6"/>
           </conditions>
         </modifier>
-        <modifier field="51b2-306e-1021-d207" type="set" value="490">
+        <modifier field="51b2-306e-1021-d207" type="set" value="460">
           <conditions>
             <condition childId="model" field="selections" includeChildSelections="true" scope="6528-4634-c2cf-2840" shared="true" type="atLeast" value="9"/>
           </conditions>
@@ -5555,6 +5559,7 @@ Against melee attacks, subtract 1 from the attacking unit's Hit rolls.</characte
       </profiles>
       <infoLinks>
         <infoLink name="Gate of Infinity" id="7fa8-1ae4-0451-b21e" hidden="false" targetId="1426-6657-b497-fa07" type="rule"/>
+        <infoLink name="Strategic Commander" id="76ac-99d8-30a9-d5f4" hidden="false" targetId="077c-bb69-9d5d-78ac" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Epic Hero" id="6610-62f4-a06c-d7fb" hidden="false" primary="true" targetId="4f3a-f0f7-6647-348d"/>
@@ -5617,7 +5622,7 @@ Against melee attacks, subtract 1 from the attacking unit's Hit rolls.</characte
         </entryLink>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="130"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="120"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Brotherhood Terminator Squad" id="a037-a89c-f59f-8b1e" hidden="false" import="true" type="unit">
@@ -9536,7 +9541,10 @@ This unit's Heroic Intervention ability has no limit on its number of uses, and 
           <profiles>
             <profile name="Sigil of Exigence" id="85c1-363d-a115-a211" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
               <characteristics>
-                <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Nothing happens.</characteristic>
+                <characteristic name="Description" typeId="9b8f-694b-e5e-b573">When an enemy unit targets this unit, you can use this ability, once per battle per unit, during your opponent's Shooting phase:
+  - This unit can be set up on the battlefield more than 8" away from all enemy models.
+  - The triggering unit can select new targets for those attacks.
+Applies to: GREY KNIGHTS units.</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -9771,6 +9779,9 @@ This unit's Heroic Intervention ability has no limit on its number of uses, and 
     <rule name="Gate of Infinity" id="1426-6657-b497-fa07" hidden="false">
       <description>At the end of your opponent's Fight phase, you can use this ability, if your Army Faction is GREY KNIGHTS:
   - Select up to 2/3/4 friendly units (Incursion/Strike Force/Onslaught) that is on the battlefield and unengaged and with the Gate of Infinity Crowes Sanctifiers ability. Those units can be placed into Strategic Reserves; they arrive in the Reinforcements step of your next Movement phase, even in the first battle round.</description>
+    </rule>
+    <rule name="Strategic Commander" id="077c-bb69-9d5d-78ac" hidden="false">
+      <description>At the start of the battle round, while this model has the Strategic Commander ability and this model is the Warlord, you gain 1 CP.</description>
     </rule>
   </sharedRules>
   <catalogueLinks>

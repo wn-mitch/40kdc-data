@@ -3065,6 +3065,13 @@
         "hidden": false,
         "targetId": "1426-6657-b497-fa07",
         "type": "rule"
+      },
+      {
+        "name": "Strategic Commander",
+        "id": "e2b5-5a6f-f1fe-5990",
+        "hidden": false,
+        "targetId": "077c-bb69-9d5d-78ac",
+        "type": "rule"
       }
     ],
     "sharedRules": [
@@ -3072,6 +3079,12 @@
         "name": "Gate of Infinity",
         "id": "1426-6657-b497-fa07",
         "description": "At the end of your opponent's Fight phase, you can use this ability, if your Army Faction is GREY KNIGHTS:\n  - Select up to 2/3/4 friendly units (Incursion/Strike Force/Onslaught) that is on the battlefield and unengaged and with the Gate of Infinity Crowes Sanctifiers ability. Those units can be placed into Strategic Reserves; they arrive in the Reinforcements step of your next Movement phase, even in the first battle round.",
+        "hidden": false
+      },
+      {
+        "name": "Strategic Commander",
+        "id": "077c-bb69-9d5d-78ac",
+        "description": "At the start of the battle round, while this model has the Strategic Commander ability and this model is the Warlord, you gain 1 CP.",
         "hidden": false
       }
     ],
@@ -3905,6 +3918,13 @@
             "hidden": false,
             "targetId": "1426-6657-b497-fa07",
             "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "91bb-6380-ac40-d83d",
+            "hidden": false,
+            "targetId": "077c-bb69-9d5d-78ac",
+            "type": "rule"
           }
         ],
         "modifiers": [
@@ -4073,8 +4093,8 @@
             ]
           },
           {
-            "name": "Warrior Strategist",
-            "id": "7cd3-313d-f001-fb73",
+            "name": "Tactical Leader (Once per battle round, per army)",
+            "id": "b6af-41b5-6b02-2141",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
@@ -6207,6 +6227,13 @@
             "hidden": false,
             "targetId": "1426-6657-b497-fa07",
             "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "8b49-459c-8062-b3ef",
+            "hidden": false,
+            "targetId": "077c-bb69-9d5d-78ac",
+            "type": "rule"
           }
         ],
         "modifiers": [
@@ -6321,8 +6348,8 @@
             ]
           },
           {
-            "name": "Warrior Strategist",
-            "id": "effa-5578-f362-cfdb",
+            "name": "Tactical Leader (Once per battle round, per army)",
+            "id": "33dc-91c2-fd37-bc28",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
@@ -6746,14 +6773,14 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 75
+            "value": 80
           }
         ],
         "modifiers": [
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 85,
+            "value": 90,
             "conditionGroups": [
               {
                 "type": "and",
@@ -8537,7 +8564,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 205
+            "value": 195
           }
         ],
         "infoLinks": [
@@ -8553,7 +8580,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 220,
+            "value": 210,
             "conditionGroups": [
               {
                 "type": "and",
@@ -9903,14 +9930,14 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 70
+            "value": 75
           }
         ],
         "modifiers": [
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 80,
+            "value": 85,
             "conditionGroups": [
               {
                 "type": "and",
@@ -11841,6 +11868,13 @@
             "hidden": false,
             "targetId": "1426-6657-b497-fa07",
             "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "584c-7227-cd74-2323",
+            "hidden": false,
+            "targetId": "077c-bb69-9d5d-78ac",
+            "type": "rule"
           }
         ],
         "profiles": [
@@ -13652,7 +13686,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 95
+            "value": 85
           }
         ],
         "entryLinks": [
@@ -13705,7 +13739,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 105,
+            "value": 95,
             "conditionGroups": [
               {
                 "type": "and",
@@ -17294,7 +17328,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 70
+            "value": 60
           }
         ],
         "entryLinks": [
@@ -17696,7 +17730,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 385,
+            "value": 370,
             "conditions": [
               {
                 "childId": "model",
@@ -17712,7 +17746,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 490,
+            "value": 460,
             "conditions": [
               {
                 "childId": "model",
@@ -17830,7 +17864,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 425,
+            "value": 410,
             "conditionGroups": [
               {
                 "type": "and",
@@ -17881,7 +17915,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 530,
+            "value": 500,
             "conditionGroups": [
               {
                 "type": "and",
@@ -21187,7 +21221,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 130
+            "value": 120
           }
         ],
         "entryLinks": [
@@ -21225,6 +21259,13 @@
             "id": "7fa8-1ae4-0451-b21e",
             "hidden": false,
             "targetId": "1426-6657-b497-fa07",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "76ac-99d8-30a9-d5f4",
+            "hidden": false,
+            "targetId": "077c-bb69-9d5d-78ac",
             "type": "rule"
           }
         ],
@@ -34946,7 +34987,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Nothing happens.",
+                    "$text": "When an enemy unit targets this unit, you can use this ability, once per battle per unit, during your opponent's Shooting phase:\n  - This unit can be set up on the battlefield more than 8\" away from all enemy models.\n  - The triggering unit can select new targets for those attacks.\nApplies to: GREY KNIGHTS units.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]

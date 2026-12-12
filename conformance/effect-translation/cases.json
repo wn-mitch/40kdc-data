@@ -30525,7 +30525,7 @@
     }
   },
   {
-    "caseId": "grey-knights-fidelity/warrior-strategist-grey-knights",
+    "caseId": "grey-knights-fidelity/tactical-leader-grey-knights",
     "effect": {
       "type": "cost-modifier",
       "target": "this-unit",
