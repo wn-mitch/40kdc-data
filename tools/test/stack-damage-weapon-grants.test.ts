@@ -105,7 +105,7 @@ describe("an Enhancement's weapon grant", () => {
       { unit: unit("captain"), role: "leader" },
     ], [dataset.detachments.getAny("assault-brethren")!])!;
     const leverId = "enhancement:imperiums-sword-assault-brethren-adeptus-astartes@captain";
-    expect(session.pool(spec).levers.find((lever) => lever.id === leverId)).toMatchObject({ buffs: [], cost: { points: 20 }, group: "enhancement@captain" });
+    expect(session.pool(spec).levers.find((lever) => lever.id === leverId)).toMatchObject({ buffs: [], cost: { points: 30 }, group: "enhancement@captain" });
     // An Enhancement lever passes the bearer and uniqueness checks like any other.
     expect(session.legalLeverSelection(spec, [leverId])).toBe(true);
     const plain = session.scoreStack(spec);

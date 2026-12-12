@@ -74,7 +74,7 @@ describe("range-priced tiers (models_max)", () => {
   });
 });
 
-// A Terminator Assault Squad's storm shields are priced per copy (5 pts each);
+// A Terminator Assault Squad's storm shields are priced per copy (10 pts each since the 2026-12-09 MFM);
 // the Victrix Honour Guard's Banner of Macragge is a priced non-weapon wargear
 // default (15 pts), and its Blades of Honour carry no cost.
 const tas = dataset.units.getInFaction("terminator-assault-squad", "adeptus-astartes")!.raw;
@@ -82,9 +82,9 @@ const vhg = dataset.units.getInFaction("victrix-honour-guard", "adeptus-astartes
 
 describe("wargearPoints — per-item MFM surcharge over a loadout", () => {
   it("charges each priced item per copy in the final loadout", () => {
-    expect(tas.wargear_costs).toContainEqual({ item_id: "storm-shield", cost: 5 });
-    expect(wargearPoints(tas, new Map([["storm-shield", 5]]))).toBe(25); // 5 shields × 5
-    expect(wargearPoints(tas, new Map([["storm-shield", 2]]))).toBe(10);
+    expect(tas.wargear_costs).toContainEqual({ item_id: "storm-shield", cost: 10 });
+    expect(wargearPoints(tas, new Map([["storm-shield", 5]]))).toBe(50); // 5 shields × 10
+    expect(wargearPoints(tas, new Map([["storm-shield", 2]]))).toBe(20);
   });
 
   it("charges a non-weapon wargear default (Banner of Macragge)", () => {
