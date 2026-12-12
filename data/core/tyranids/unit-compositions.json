@@ -3269,9 +3269,9 @@
           "length": 92
         },
         "default_weapon_ids": [
-          "scything-wings",
           "stinger-salvoes",
-          "twin-stranglethorn-cannon"
+          "stranglethorn-cannon-harpy",
+          "scything-wings"
         ]
       }
     ],
@@ -3305,7 +3305,7 @@
               "count": 1
             },
             {
-              "id": "twin-stranglethorn-cannon",
+              "id": "stranglethorn-cannon",
               "count": 1
             }
           ]
@@ -3324,13 +3324,33 @@
               "count": 1
             },
             {
-              "id": "twin-stranglethorn-cannon",
+              "id": "stranglethorn-cannon",
               "count": 1
             }
           ]
         }
       ],
       "slots": [
+        {
+          "model": "Harpy",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [
+              {
+                "id": "heavy-venom-cannon",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "stranglethorn-cannon",
+                "count": 1
+              }
+            ]
+          ]
+        },
         {
           "model": "Harpy",
           "picks": 1,
@@ -3348,30 +3368,16 @@
               }
             ]
           ]
-        },
-        {
-          "model": "Harpy",
-          "picks": 1,
-          "repeats": false,
-          "alternate": false,
-          "choices": [
-            [
-              {
-                "id": "twin-heavy-venom-cannon",
-                "count": 1
-              }
-            ],
-            [
-              {
-                "id": "twin-stranglethorn-cannon",
-                "count": 1
-              }
-            ]
-          ]
         }
       ],
       "limits": [],
       "options": [
+        {
+          "model": "Harpy",
+          "id": "heavy-venom-cannon",
+          "input": "checkbox",
+          "default": 0
+        },
         {
           "model": "Harpy",
           "id": "scything-wings",
@@ -3386,13 +3392,7 @@
         },
         {
           "model": "Harpy",
-          "id": "twin-heavy-venom-cannon",
-          "input": "checkbox",
-          "default": 0
-        },
-        {
-          "model": "Harpy",
-          "id": "twin-stranglethorn-cannon",
+          "id": "stranglethorn-cannon",
           "input": "checkbox",
           "default": 1
         }

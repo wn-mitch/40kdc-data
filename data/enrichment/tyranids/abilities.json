@@ -227,60 +227,6 @@
     "faction_id": "tyranids"
   },
   {
-    "ability_id": "will-of-the-hive-mind-tyranids",
-    "name": "Will of the Hive Mind",
-    "authored_by": "40kdc-community",
-    "game_version": {
-      "edition": "11th",
-      "dataslate": "2026-10-14"
-    },
-    "source_digest": "2ee42b23febd1cfb14990c1465bc635deac8c94a6801d1de8f4a4dd0f265a039",
-    "version": "2025-q3",
-    "effect": {
-      "type": "cost-modifier",
-      "target": "this-unit",
-      "modifier": {
-        "of": "stratagem",
-        "operation": "decrease",
-        "amount": 1,
-        "applies_to": "the-triggering-use"
-      }
-    },
-    "scope": {
-      "duration": "permanent"
-    },
-    "unit_ids": [
-      "hive-tyrant",
-      "winged-hive-tyrant"
-    ],
-    "ability_type": "unit",
-    "behavior": "reactive",
-    "faction_id": "tyranids",
-    "trigger": {
-      "event": "used",
-      "filter": {
-        "kind": "stratagem"
-      },
-      "object": {
-        "owner": "friendly",
-        "all_of": [
-          "TYRANIDS"
-        ],
-        "within": {
-          "of": "this-model",
-          "range": {
-            "inches": 12
-          }
-        }
-      },
-      "optional": true
-    },
-    "usage": {
-      "frequency": "once-per-battle-round",
-      "per": "army"
-    }
-  },
-  {
     "ability_id": "paroxysm-tyranids",
     "name": "Paroxysm (Psychic)",
     "authored_by": "40kdc-community",
@@ -851,65 +797,6 @@
     }
   },
   {
-    "ability_id": "hive-commander-tyranids",
-    "name": "Hive Commander",
-    "authored_by": "40kdc-community",
-    "game_version": {
-      "edition": "11th",
-      "dataslate": "2026-10-14"
-    },
-    "source_digest": "c854a368d449138189de6f6b20d2837404d478196ecd791f1bba0844dcabf804",
-    "version": "2025-q3",
-    "effect": {
-      "type": "conditional",
-      "condition": {
-        "type": "matches",
-        "parameters": {
-          "subject": "this-model",
-          "filter": {
-            "state": "on-battlefield"
-          }
-        }
-      },
-      "effect": {
-        "type": "cp-gain",
-        "target": "this-model",
-        "modifier": {
-          "amount": 1
-        }
-      }
-    },
-    "scope": {
-      "duration": "permanent"
-    },
-    "unit_ids": [
-      "the-swarmlord"
-    ],
-    "ability_type": "unit",
-    "behavior": "reactive",
-    "faction_id": "tyranids",
-    "trigger": {
-      "event": "phase-started",
-      "condition": {
-        "operator": "and",
-        "operands": [
-          {
-            "type": "phase-is",
-            "parameters": {
-              "phase": "command"
-            }
-          },
-          {
-            "type": "player-turn-is",
-            "parameters": {
-              "turn": "your-turn"
-            }
-          }
-        ]
-      }
-    }
-  },
-  {
     "ability_id": "malign-presence-tyranids",
     "name": "Malign Presence (Aura)",
     "authored_by": "40kdc-community",
@@ -1389,7 +1276,7 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "898036c733ea4a5cf7db13e3148a04bebd3dd97cd723d25a85cf9916af584476",
+    "source_digest": "122efcd63df281df43c6af23da9a83665e37d06f44af04fdef94ba246126091b",
     "version": "2025-q3",
     "effect": {
       "type": "sequence",
@@ -4664,7 +4551,7 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "21431e3bae40e21671177d66d90f1ddad563a66c79e201d126085daadfd4ae16",
+    "source_digest": "5b8fc5a47abb603aa3a5ce6df9497fbd62bea95e05822d51c8749681e6777295",
     "version": "2025-q3",
     "effect": {
       "type": "sequence",
@@ -6017,7 +5904,7 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "1e2de38ad4229d75d6fc48f4dcdc135f2d0f385251cd0c8ae22e84517ff7209a",
+    "source_digest": "6a5cafce572ec31a05f4a8b4c977191cdee8b406b84dcb3795a7260b5e7e52b5",
     "version": "2025-q3",
     "supersedes": null,
     "unit_ids": [],
@@ -8384,7 +8271,7 @@
         "removal": "after-destroyed-model-fights",
         "gate": {
           "dice": "D6",
-          "threshold": 3,
+          "threshold": 2,
           "comparison": "gte",
           "modifiers": []
         },
@@ -8428,7 +8315,7 @@
         "timing": "before-removal"
       }
     },
-    "source_digest": "a4450e67e766a912da0e8a7cb7cc7db2429a0ceeaea1036c392703f1c57ada8a"
+    "source_digest": "8d95fe6454cbd59d2f0ef21a1500c4f731764cd2c0b461c67167d77a24e77c73"
   },
   {
     "ability_id": "floating-death-spore-mines-tyranids",
@@ -8870,8 +8757,8 @@
     }
   },
   {
-    "ability_id": "massive-impact-crusher-stampede-tyranids",
-    "name": "Massive Impact",
+    "ability_id": "subdermal-cysts-crusher-stampede-tyranids",
+    "name": "Subdermal Cysts",
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
@@ -8882,59 +8769,42 @@
     "detachment_id": "crusher-stampede",
     "ability_type": "stratagem",
     "effect": {
-      "type": "select-units",
-      "selector": {
-        "filter": {
-          "owner": "enemy"
-        },
-        "count": {
-          "min": 1,
-          "max": 1
-        },
-        "eligibility": {
-          "type": "matches",
-          "parameters": {
-            "subject": "selected-unit",
-            "filter": {
-              "engaged_with": "this-model"
-            }
-          }
-        }
-      },
-      "effect": {
-        "type": "mortal-wounds",
-        "target": "selected-unit",
-        "modifier": {
-          "count": 1,
-          "per": "success",
-          "roll": {
-            "dice": 6,
-            "threshold": 4
-          }
-        }
+      "type": "stat-modifier",
+      "target": "attacker",
+      "modifier": {
+        "stat": "D",
+        "operation": "subtract",
+        "value": 1
       }
     },
     "scope": {
-      "duration": "permanent"
+      "duration": "phase"
     },
     "behavior": "reactive",
     "trigger": {
-      "event": "move-ended",
+      "event": "targets-selected",
+      "filter": {
+        "kind": "attack"
+      },
       "subject": {
+        "owner": "enemy"
+      },
+      "object": {
         "owner": "friendly",
         "all_of": [
-          "MONSTER",
-          "TYRANIDS"
-        ],
-        "level": "model"
-      },
-      "filter": {
-        "move_types": [
-          "charge"
+          "TYRANIDS",
+          "MONSTER"
         ]
       }
     },
-    "source_digest": "42d359c1f3f86405d1fb37ea6d9a2ba78d8a2a4825296b07d080f6f1af58cb69"
+    "source_digest": "7814a875f6c57871cb6b862323504b48ea409f07da7fdfb2ff4d788cece017d4",
+    "applies_to": {
+      "all_of": [
+        "TYRANIDS",
+        "MONSTER"
+      ]
+    },
+    "community_notes": "Your opponent's Shooting phase or the Fight phase: attacks that target the Tyranids Monster unit have -1 Damage until that enemy unit has attacked."
   },
   {
     "ability_id": "monstrous-nemesis-crusher-stampede-tyranids",
@@ -9133,8 +9003,8 @@
     "source_digest": "78c86dc0f2c3d9d4bf964fe509cec01edf846067ffb39f8cf8dba048d162ec16"
   },
   {
-    "ability_id": "null-nodules-crusher-stampede-tyranids",
-    "name": "Null Nodules",
+    "ability_id": "enhanced-senses-upgrade-crusher-stampede-tyranids",
+    "name": "Enhanced Senses (Upgrade)",
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
@@ -9145,27 +9015,24 @@
     "detachment_id": "crusher-stampede",
     "ability_type": "enhancement",
     "effect": {
-      "type": "feel-no-pain",
-      "target": "this-model",
+      "type": "stat-modifier",
+      "target": "this-unit",
       "modifier": {
-        "threshold": 5,
-        "against": "psychic"
+        "stat": "BS",
+        "operation": "improve",
+        "value": 1
       }
     },
     "scope": {
-      "duration": "phase"
+      "duration": "permanent"
     },
-    "behavior": "reactive",
-    "trigger": {
-      "event": "damage-allocated",
-      "optional": true
-    },
-    "usage": {
-      "frequency": "n-per-battle",
-      "count": 1,
-      "per": "model"
-    },
-    "source_digest": "1fa72a65260e1c4784a156bf0e9c3812590d2b69090e25d62afd30717c1f04d8"
+    "behavior": "passive",
+    "source_digest": "9f270fc0db87402b65bcec1b5592f753de94d24a7ccfa3956824ec7bd992cc73",
+    "applies_to": {
+      "all_of": [
+        "CARNIFEXES"
+      ]
+    }
   },
   {
     "ability_id": "ocular-adaptation-warrior-bioform-onslaught-tyranids",
@@ -11666,5 +11533,180 @@
     },
     "behavior": "passive",
     "source_digest": "381b01cb849eb8297013db835b0258d7093ac642a7497e17a39e7a618daa03c6"
+  },
+  {
+    "ability_id": "strategic-commander-tyranids",
+    "name": "Strategic Commander",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "unit_ids": [
+      "hive-tyrant",
+      "neurotyrant",
+      "tervigon",
+      "the-swarmlord",
+      "winged-hive-tyrant"
+    ],
+    "faction_id": "tyranids",
+    "detachment_id": null,
+    "ability_type": "faction",
+    "effect": {
+      "type": "conditional",
+      "condition": {
+        "operator": "and",
+        "operands": [
+          {
+            "type": "matches",
+            "parameters": {
+              "subject": "this-model",
+              "filter": {
+                "has_ability": [
+                  "strategic-commander-tyranids"
+                ]
+              }
+            }
+          },
+          {
+            "type": "matches",
+            "parameters": {
+              "subject": "this-model",
+              "filter": {
+                "designated": "warlord"
+              }
+            }
+          }
+        ]
+      },
+      "effect": {
+        "type": "cp-gain",
+        "target": "this-model",
+        "modifier": {
+          "amount": 1
+        }
+      }
+    },
+    "scope": {
+      "duration": "permanent"
+    },
+    "behavior": "reactive",
+    "trigger": {
+      "event": "round-started"
+    },
+    "source_digest": "81478b3fd3fffd4e3f8908ce41012074c69c27743954b785ff7b85680bdcb3e6"
+  },
+  {
+    "ability_id": "synapse-assault-brood-tyranids",
+    "name": "Synapse",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "unit_ids": [],
+    "faction_id": "tyranids",
+    "detachment_id": null,
+    "ability_type": "faction",
+    "effect": {
+      "type": "sequence",
+      "steps": [
+        {
+          "type": "roll-modifier",
+          "target": {
+            "owner": "friendly",
+            "all_of": [
+              "TYRANIDS"
+            ],
+            "within": {
+              "range": {
+                "inches": 6
+              },
+              "of": {
+                "owner": "friendly",
+                "all_of": [
+                  "SYNAPSE"
+                ],
+                "level": "model"
+              }
+            }
+          },
+          "modifier": {
+            "roll": "battle-shock",
+            "operation": "add",
+            "value": "D6"
+          }
+        },
+        {
+          "type": "stat-modifier",
+          "target": {
+            "owner": "friendly",
+            "within": {
+              "range": {
+                "inches": 6
+              }
+            }
+          },
+          "modifier": {
+            "stat": "S",
+            "operation": "add",
+            "value": 1,
+            "weapons": {
+              "type": "melee"
+            }
+          }
+        }
+      ]
+    },
+    "scope": {
+      "duration": "permanent"
+    },
+    "behavior": "passive",
+    "source_digest": "5b8fc5a47abb603aa3a5ce6df9497fbd62bea95e05822d51c8749681e6777295"
+  },
+  {
+    "ability_id": "tactical-leader-tyranids",
+    "name": "Tactical Leader (Once per battle round, per army)",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "unit_ids": [
+      "hive-tyrant",
+      "the-swarmlord",
+      "winged-hive-tyrant"
+    ],
+    "faction_id": "tyranids",
+    "detachment_id": null,
+    "ability_type": "unit",
+    "effect": {
+      "type": "cost-modifier",
+      "target": "this-unit",
+      "modifier": {
+        "of": "stratagem",
+        "operation": "decrease",
+        "amount": 1,
+        "applies_to": "the-triggering-use"
+      }
+    },
+    "scope": {
+      "duration": "permanent"
+    },
+    "behavior": "reactive",
+    "trigger": {
+      "event": "used",
+      "filter": {
+        "kind": "stratagem"
+      },
+      "object": "this-unit",
+      "optional": true
+    },
+    "usage": {
+      "frequency": "once-per-battle-round",
+      "per": "army"
+    },
+    "community_notes": "Core Stratagems only. The Stratagem event filter has no core/detachment discriminator, so the DSL matches any Stratagem.",
+    "source_digest": "ea20ef42ffe4845948aefa640fcc6180376f4dd966ac8e92105987eb50d222fe"
   }
 ]

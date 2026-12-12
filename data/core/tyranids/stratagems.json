@@ -1135,16 +1135,16 @@
     ]
   },
   {
-    "id": "massive-impact-crusher-stampede-tyranids",
+    "id": "subdermal-cysts-crusher-stampede-tyranids",
     "name": "MASSIVE IMPACT",
     "category": "detachment",
     "type": "epic-deed",
     "detachment_id": "crusher-stampede",
-    "cp_cost": 1,
+    "cp_cost": 2,
     "phases": [
       "charge"
     ],
-    "player_turn": "your-turn",
+    "player_turn": "either",
     "timing": "once-per-phase",
     "target_restrictions": {
       "required_keywords": [
@@ -1155,7 +1155,7 @@
       "selects": "model",
       "bound_to": "triggering-unit"
     },
-    "ability_id": "massive-impact-crusher-stampede-tyranids",
+    "ability_id": "subdermal-cysts-crusher-stampede-tyranids",
     "game_version": {
       "edition": "11th",
       "dataslate": "2026-10-14"

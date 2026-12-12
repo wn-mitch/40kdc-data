@@ -71270,7 +71270,7 @@
       "counts": {
         "scything-wings": 1,
         "stinger-salvoes": 1,
-        "twin-stranglethorn-cannon": 1
+        "stranglethorn-cannon": 1
       }
     },
     "expected": []
@@ -71286,7 +71286,7 @@
       "counts": {
         "scything-wings": 2,
         "stinger-salvoes": 1,
-        "twin-stranglethorn-cannon": 1
+        "stranglethorn-cannon": 1
       }
     },
     "expected": [
@@ -71307,7 +71307,7 @@
       "counts": {
         "scything-wings": 0,
         "stinger-salvoes": 1,
-        "twin-stranglethorn-cannon": 1
+        "stranglethorn-cannon": 1
       }
     },
     "expected": [
@@ -71318,7 +71318,7 @@
     ]
   },
   {
-    "name": "tyranids/harpy scything-wings->twin-heavy-venom-cannon",
+    "name": "tyranids/harpy scything-wings->heavy-venom-cannon",
     "args": {
       "unitId": "harpy",
       "factionId": "tyranids",
@@ -71326,10 +71326,10 @@
         "Harpy": 1
       },
       "counts": {
+        "heavy-venom-cannon": 1,
         "scything-wings": 0,
         "stinger-salvoes": 1,
-        "twin-heavy-venom-cannon": 1,
-        "twin-stranglethorn-cannon": 1
+        "stranglethorn-cannon": 1
       }
     },
     "expected": [
