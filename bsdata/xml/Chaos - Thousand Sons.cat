@@ -298,6 +298,7 @@
   <infoLinks>
     <infoLink name="Cabal of Sorcerers" id="53d1-4629-f679-355d" hidden="false" targetId="da67-e345-a357-4020" type="rule"/>
     <infoLink name="Pact of Sorcery" id="ffdd-cd7c-879c-f54d" hidden="false" targetId="cb84-1d12-885e-45f9" type="rule"/>
+    <infoLink name="Strategic Commander" id="6128-0876-b0d5-a184" hidden="false" targetId="56d0-5341-11fe-14ea" type="rule"/>
   </infoLinks>
   <catalogueLinks>
     <catalogueLink name="Chaos - Thousand Sons Library" id="20cf-483b-cfd2-b1fa" importRootEntries="false" targetId="de7c-a30b-44f3-5d5c" type="catalogue"/>
