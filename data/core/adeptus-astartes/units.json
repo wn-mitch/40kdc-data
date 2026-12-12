@@ -16434,6 +16434,10 @@
       "exhortation-of-rage-blood-angels",
       "leader",
       "litany-of-hate-blood-angels"
+    ],
+    "weapon_ids": [
+      "crozius-arcanum",
+      "inferno-pistol"
     ]
   }
 ]

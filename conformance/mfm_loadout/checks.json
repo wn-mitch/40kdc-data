@@ -4491,6 +4491,61 @@
     "expected": []
   },
   {
+    "name": "adeptus-astartes/blood-angels-chaplain-with-jump-pack default",
+    "args": {
+      "unitId": "blood-angels-chaplain-with-jump-pack",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Blood Angels Chaplain with Jump Pack": 1
+      },
+      "counts": {
+        "crozius-arcanum": 1,
+        "inferno-pistol": 1
+      }
+    },
+    "expected": []
+  },
+  {
+    "name": "adeptus-astartes/blood-angels-chaplain-with-jump-pack crozius-arcanum+1",
+    "args": {
+      "unitId": "blood-angels-chaplain-with-jump-pack",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Blood Angels Chaplain with Jump Pack": 1
+      },
+      "counts": {
+        "crozius-arcanum": 2,
+        "inferno-pistol": 1
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts within the unit's limits"
+      }
+    ]
+  },
+  {
+    "name": "adeptus-astartes/blood-angels-chaplain-with-jump-pack crozius-arcanum-1",
+    "args": {
+      "unitId": "blood-angels-chaplain-with-jump-pack",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Blood Angels Chaplain with Jump Pack": 1
+      },
+      "counts": {
+        "crozius-arcanum": 0,
+        "inferno-pistol": 1
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts"
+      }
+    ]
+  },
+  {
     "name": "adeptus-astartes/blood-claws default",
     "args": {
       "unitId": "blood-claws",

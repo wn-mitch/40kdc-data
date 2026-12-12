@@ -36506,5 +36506,109 @@
       ],
       "uniform": []
     }
+  },
+  {
+    "unit_id": "blood-angels-chaplain-with-jump-pack",
+    "faction_id": "adeptus-astartes",
+    "models": [
+      {
+        "name": "Blood Angels Chaplain with Jump Pack",
+        "min": 1,
+        "max": 1,
+        "is_leader_model": false,
+        "base_size_mm": {
+          "shape": "round",
+          "diameter": 32
+        },
+        "default_weapon_ids": [
+          "inferno-pistol",
+          "crozius-arcanum"
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "tiers": [
+      {
+        "models": [
+          {
+            "name": "Blood Angels Chaplain with Jump Pack",
+            "min": 1,
+            "max": 1
+          }
+        ]
+      }
+    ],
+    "loadout": {
+      "stock": [
+        {
+          "model": "Blood Angels Chaplain with Jump Pack",
+          "models": 1,
+          "items": [
+            {
+              "id": "inferno-pistol",
+              "count": 1
+            },
+            {
+              "id": "crozius-arcanum",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "templates": [
+        {
+          "model": "Blood Angels Chaplain with Jump Pack",
+          "items": [
+            {
+              "id": "inferno-pistol",
+              "count": 1
+            },
+            {
+              "id": "crozius-arcanum",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "slots": [
+        {
+          "model": "Blood Angels Chaplain with Jump Pack",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [
+              {
+                "id": "inferno-pistol",
+                "count": 1
+              },
+              {
+                "id": "crozius-arcanum",
+                "count": 1
+              }
+            ]
+          ]
+        }
+      ],
+      "limits": [],
+      "options": [
+        {
+          "model": "Blood Angels Chaplain with Jump Pack",
+          "id": "inferno-pistol",
+          "input": "checkbox",
+          "default": 1
+        },
+        {
+          "model": "Blood Angels Chaplain with Jump Pack",
+          "id": "crozius-arcanum",
+          "input": "checkbox",
+          "default": 1
+        }
+      ],
+      "uniform": []
+    }
   }
 ]

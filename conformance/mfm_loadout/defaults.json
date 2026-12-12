@@ -1140,6 +1140,22 @@
     }
   },
   {
+    "name": "adeptus-astartes/blood-angels-chaplain-with-jump-pack",
+    "args": {
+      "unitId": "blood-angels-chaplain-with-jump-pack",
+      "factionId": "adeptus-astartes"
+    },
+    "expected": {
+      "models": {
+        "Blood Angels Chaplain with Jump Pack": 1
+      },
+      "counts": {
+        "crozius-arcanum": 1,
+        "inferno-pistol": 1
+      }
+    }
+  },
+  {
     "name": "adeptus-astartes/blood-claws",
     "args": {
       "unitId": "blood-claws",
