@@ -3174,7 +3174,7 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "5c0545b14bbe7d50d79e55f32d4503bdbaeae9d0b837ffeed879a82890427d7f",
+    "source_digest": "e457667c69ce9e5ade50fa220e7f994264fd70ea98eb49b10d52a3b3e15e1e93",
     "version": "2025-q3",
     "effect": {
       "type": "conditional",
@@ -5204,87 +5204,6 @@
     }
   },
   {
-    "ability_id": "one-head-looks-forward-chaos-daemons",
-    "name": "One Head Looks Forward",
-    "authored_by": "40kdc-community",
-    "game_version": {
-      "edition": "11th",
-      "dataslate": "2026-10-14"
-    },
-    "source_digest": "12c7f47fe93fd15b92806206563292892ec5a08c4a53584bbd7bf1ec9b10fe32",
-    "version": "2025-q3",
-    "effect": {
-      "type": "conditional",
-      "condition": {
-        "type": "matches",
-        "parameters": {
-          "subject": "this-model",
-          "filter": {
-            "state": "on-battlefield"
-          }
-        }
-      },
-      "effect": {
-        "type": "sequence",
-        "steps": [
-          {
-            "type": "test",
-            "target": "this-model",
-            "modifier": {
-              "test": "leadership"
-            }
-          },
-          {
-            "type": "conditional",
-            "condition": {
-              "type": "roll-result",
-              "parameters": {
-                "roll": "leadership",
-                "result": "success"
-              }
-            },
-            "effect": {
-              "type": "cp-gain",
-              "target": "this-model",
-              "modifier": {
-                "amount": 1
-              }
-            }
-          }
-        ]
-      }
-    },
-    "scope": {
-      "duration": "permanent"
-    },
-    "unit_ids": [
-      "kairos-fateweaver"
-    ],
-    "ability_type": "unit",
-    "behavior": "reactive",
-    "faction_id": "chaos-daemons",
-    "trigger": {
-      "event": "phase-ended",
-      "condition": {
-        "operator": "and",
-        "operands": [
-          {
-            "type": "phase-is",
-            "parameters": {
-              "phase": "command"
-            }
-          },
-          {
-            "type": "player-turn-is",
-            "parameters": {
-              "turn": "your-turn"
-            }
-          }
-        ]
-      }
-    }
-  },
-  {
     "ability_id": "one-head-looks-back-chaos-daemons",
     "name": "One Head Looks Back (Aura)",
     "authored_by": "40kdc-community",
@@ -6705,7 +6624,7 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "0e524fdaf7ee64cb5f60c520242753f0c05646c113efae18dd564ffb571a0c74",
+    "source_digest": "9a81047220b783df353f1273286acece88609098e8e7403dcae406847e9233ac",
     "version": "2025-q3",
     "effect": {
       "type": "ability-part",
@@ -7908,7 +7827,7 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "7987989dbe50313c52203c2578055485906f9414400b0f31410a0faead9f32f8",
+    "source_digest": "764ad60cbe91cfe3fe6a7c0d183bea3f9c5d2fe2a64baadb30c22b21e4640749",
     "version": "2025-q3",
     "supersedes": null,
     "unit_ids": [],
@@ -12952,5 +12871,114 @@
       "object": "this-unit"
     },
     "source_digest": "b3aef94f3102fcedc4ac57d397153286fa948afbc4e80dba5e57231bdc476841"
+  },
+  {
+    "ability_id": "strategic-commander-chaos-daemons",
+    "name": "Strategic Commander",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "unit_ids": [
+      "belakor",
+      "bloodthirster",
+      "great-unclean-one",
+      "kairos-fateweaver",
+      "keeper-of-secrets",
+      "lord-of-change",
+      "rotigus",
+      "shalaxi-helbane",
+      "skarbrand"
+    ],
+    "faction_id": "chaos-daemons",
+    "detachment_id": null,
+    "ability_type": "faction",
+    "effect": {
+      "type": "conditional",
+      "condition": {
+        "operator": "and",
+        "operands": [
+          {
+            "type": "matches",
+            "parameters": {
+              "subject": "this-model",
+              "filter": {
+                "has_ability": [
+                  "strategic-commander-chaos-daemons"
+                ]
+              }
+            }
+          },
+          {
+            "type": "matches",
+            "parameters": {
+              "subject": "this-model",
+              "filter": {
+                "designated": "warlord"
+              }
+            }
+          }
+        ]
+      },
+      "effect": {
+        "type": "cp-gain",
+        "target": "this-model",
+        "modifier": {
+          "amount": 1
+        }
+      }
+    },
+    "scope": {
+      "duration": "permanent"
+    },
+    "behavior": "reactive",
+    "trigger": {
+      "event": "round-started"
+    },
+    "source_digest": "81478b3fd3fffd4e3f8908ce41012074c69c27743954b785ff7b85680bdcb3e6"
+  },
+  {
+    "ability_id": "tactical-leader-chaos-daemons",
+    "name": "Tactical Leader (Once per battle round, per army)",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "unit_ids": [
+      "kairos-fateweaver"
+    ],
+    "faction_id": "chaos-daemons",
+    "detachment_id": null,
+    "ability_type": "unit",
+    "effect": {
+      "type": "cost-modifier",
+      "target": "this-unit",
+      "modifier": {
+        "of": "stratagem",
+        "operation": "decrease",
+        "amount": 1,
+        "applies_to": "the-triggering-use"
+      }
+    },
+    "scope": {
+      "duration": "permanent"
+    },
+    "behavior": "reactive",
+    "trigger": {
+      "event": "used",
+      "filter": {
+        "kind": "stratagem"
+      },
+      "object": "this-unit",
+      "optional": true
+    },
+    "usage": {
+      "frequency": "once-per-battle-round",
+      "per": "army"
+    },
+    "community_notes": "Core Stratagems only. The Stratagem event filter has no core/detachment discriminator, so the DSL matches any Stratagem.",
+    "source_digest": "ea20ef42ffe4845948aefa640fcc6180376f4dd966ac8e92105987eb50d222fe"
   }
 ]
