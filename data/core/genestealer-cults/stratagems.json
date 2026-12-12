@@ -1435,7 +1435,7 @@
     "category": "detachment",
     "type": "battle-tactic",
     "detachment_id": "host-of-ascension",
-    "cp_cost": 2,
+    "cp_cost": 1,
     "phases": [
       "fight",
       "shooting"

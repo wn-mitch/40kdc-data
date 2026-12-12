@@ -266,7 +266,7 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "28beb1d396194b9c7f48b22e4d7b29e45c4daff0e77d5ed8691fba84e0b4ddd0",
+    "source_digest": "427b575ef781b89b4276a1f4587895473e6e37cf2460cd26a67c46b10a9686de",
     "version": "2025-q3",
     "effect": {
       "type": "conditional",
@@ -1236,7 +1236,7 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "93283135c68c2b76debc93c9d63a965425bf8214724d976589f6a9ec2601b39a",
+    "source_digest": "cb3610a7bf9f3ecc5f57a8106679dea71fe95a6b2c7a5161076e338eae02f45c",
     "version": "2025-q3",
     "effect": {
       "type": "marker",
@@ -1268,7 +1268,7 @@
       "edition": "11th",
       "dataslate": "2026-10-14"
     },
-    "source_digest": "c83ffdd49925c1e0af9c19b18dc7fc0a21ffdb2e302ad434e4735e17d741cf06",
+    "source_digest": "06fc854d9c5cf08eb14f8cd91a897395002b0edd2a4c52f86c61c9665367d85d",
     "version": "2025-q3",
     "effect": {
       "type": "conditional",
@@ -1412,7 +1412,7 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "743bc7c683a5d0792c3e36104ff25923e21d3395ac6df1ef1d826068735e3a88",
+    "source_digest": "16e8ff399aae23557da1bd615f462552bf2a3e4526535b99ccf063c3e0c5cee4",
     "version": "2025-q3",
     "effect": {
       "type": "stat-modifier",
@@ -1445,7 +1445,7 @@
       "edition": "11th",
       "dataslate": "2026-10-14"
     },
-    "source_digest": "0c18a87a2c04247adcbd309ef2afe78054802fe37ebc76424739a260c8e76225",
+    "source_digest": "0fc4a0e10763ac2f5612826c2dc3b1e37ef2468e50ebd2ca50b590f69869b429",
     "version": "2025-q3",
     "effect": {
       "type": "designate-target",
@@ -1521,7 +1521,7 @@
       "edition": "11th",
       "dataslate": "2026-10-14"
     },
-    "source_digest": "3e832dad6074f834b9398c5cc790b7e97ddc320ffba3cd31ea9b3e2d3d2fe14c",
+    "source_digest": "0ce98fed2c8e2578e0194a5619dcd97048bbb4efedc9120b1b40e4678638a7dc",
     "version": "2025-q3",
     "effect": {
       "type": "conditional",
@@ -1533,12 +1533,11 @@
         }
       },
       "effect": {
-        "type": "roll-modifier",
+        "type": "re-roll",
         "target": "this-unit",
         "modifier": {
           "roll": "hit",
-          "operation": "add",
-          "value": 1
+          "result_scope": "any-result"
         }
       }
     },
@@ -1746,48 +1745,6 @@
     "usage": {
       "frequency": "first-this-battle",
       "per": "model"
-    }
-  },
-  {
-    "ability_id": "battlefield-analysis-genestealer-cults",
-    "name": "Battlefield Analysis",
-    "authored_by": "40kdc-community",
-    "game_version": {
-      "edition": "11th",
-      "dataslate": "2026-10-14"
-    },
-    "source_digest": "09136a2ba1d01fd21bd6e339bd1d32f13fccfab2235cf0d0627601420c8e4f9d",
-    "version": "2025-q3",
-    "effect": {
-      "type": "cost-modifier",
-      "target": "this-unit",
-      "modifier": {
-        "of": "stratagem",
-        "operation": "decrease",
-        "amount": 1,
-        "applies_to": "the-triggering-use"
-      }
-    },
-    "scope": {
-      "duration": "permanent"
-    },
-    "unit_ids": [
-      "nexos"
-    ],
-    "ability_type": "unit",
-    "behavior": "reactive",
-    "faction_id": "genestealer-cults",
-    "trigger": {
-      "event": "used",
-      "filter": {
-        "kind": "stratagem"
-      },
-      "object": "this-unit",
-      "optional": true
-    },
-    "usage": {
-      "frequency": "once-per-battle-round",
-      "per": "army"
     }
   },
   {
@@ -3004,7 +2961,7 @@
       "edition": "11th",
       "dataslate": "2026-10-14"
     },
-    "source_digest": "b789b3562b8cd1589e849d6bc2adad94829776237337e4b9bb01d3531df251d3",
+    "source_digest": "ce19b6de89e1e49a915a7f59465398efad47b302d4f648a94270e725ab946564",
     "version": "2025-q3",
     "effect": {
       "type": "sequence",
@@ -4061,7 +4018,7 @@
       "edition": "11th",
       "dataslate": "2026-10-14"
     },
-    "source_digest": "8aa516f2b373bdb857509b43a43e501f86170794370aaabeccc09478be2069aa",
+    "source_digest": "c890e841c063b71fbaa159e190134342cf50a280425ab2392346f5bcb0011886",
     "version": "2025-q3",
     "supersedes": null,
     "unit_ids": [],
@@ -4070,17 +4027,29 @@
     "ability_type": "enhancement",
     "behavior": "passive",
     "effect": {
-      "type": "re-roll",
-      "target": "this-unit",
-      "modifier": {
-        "roll": "wound",
-        "subset": "ones"
-      }
+      "type": "sequence",
+      "steps": [
+        {
+          "type": "re-roll",
+          "target": "this-unit",
+          "modifier": {
+            "roll": "hit",
+            "subset": "ones"
+          }
+        },
+        {
+          "type": "re-roll",
+          "target": "this-unit",
+          "modifier": {
+            "roll": "wound",
+            "subset": "ones"
+          }
+        }
+      ]
     },
     "scope": {
       "duration": "permanent"
-    },
-    "community_notes": "community-authored from 10e source (provisional 11e); see #21"
+    }
   },
   {
     "ability_id": "hordes-of-the-faithful-genestealer-cults",
@@ -4560,7 +4529,7 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "14332e0291bef98e8b59941c246a9b3d6c4d52574b0320a9972821684d6029ce",
+    "source_digest": "0742be32bc80286230270d7b395e63f04be4ff7f1ee467ff31318150848294ab",
     "version": "2025-q3",
     "supersedes": null,
     "unit_ids": [],
@@ -4634,7 +4603,7 @@
       "edition": "11th",
       "dataslate": "2026-10-14"
     },
-    "source_digest": "a60bc040965f34bf939b98ab0e32e677aa639e8a3fceabea392d2a996857cda2",
+    "source_digest": "d8889266cda2783d8d724182e192dc6ad271ee57937f8dc7b13d950e2bcbbbd5",
     "version": "2025-q3",
     "supersedes": null,
     "unit_ids": [],
@@ -5957,6 +5926,12 @@
           "keywords": [
             {
               "keyword_id": "lethal-hits"
+            },
+            {
+              "keyword_id": "sustained-hits",
+              "parameters": {
+                "value": 1
+              }
             }
           ],
           "weapons": {
@@ -5969,7 +5944,7 @@
       "duration": "phase"
     },
     "behavior": "activated",
-    "source_digest": "ef130a88163346d3bf6e146f7bcafadd98d01ff97b8164efa521c3df7e64b81e"
+    "source_digest": "777b9b7b2cd6ea26a379f2a72ac94d6f724310f6461fb029220c3a77b9e4593a"
   },
   {
     "ability_id": "coordinated-trap-host-of-ascension-genestealer-cults",
@@ -7847,18 +7822,19 @@
     "detachment_id": "host-of-ascension",
     "ability_type": "stratagem",
     "effect": {
-      "type": "roll-result",
+      "type": "stat-modifier",
       "target": "this-unit",
       "modifier": {
-        "roll": "hit",
-        "critical_on": 5
+        "stat": "S",
+        "operation": "add",
+        "value": 1
       }
     },
     "scope": {
       "duration": "phase"
     },
     "behavior": "activated",
-    "source_digest": "34d8a68a44170b81eedb9ecebafc1f4c484624e6329e37b66ce215112bf7d01d"
+    "source_digest": "b653e809e18a051a3c9aeed8cb46251665db43fb03f15329079ef299ed8ff3a9"
   },
   {
     "ability_id": "priority-target-shanus-daskovian-genestealer-cults",
@@ -9396,5 +9372,107 @@
     "scope": {
       "duration": "permanent"
     }
+  },
+  {
+    "ability_id": "strategic-commander-genestealer-cults",
+    "name": "Strategic Commander",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "unit_ids": [
+      "patriarch",
+      "primus"
+    ],
+    "faction_id": "genestealer-cults",
+    "detachment_id": null,
+    "ability_type": "faction",
+    "effect": {
+      "type": "conditional",
+      "condition": {
+        "operator": "and",
+        "operands": [
+          {
+            "type": "matches",
+            "parameters": {
+              "subject": "this-model",
+              "filter": {
+                "has_ability": [
+                  "strategic-commander-genestealer-cults"
+                ]
+              }
+            }
+          },
+          {
+            "type": "matches",
+            "parameters": {
+              "subject": "this-model",
+              "filter": {
+                "designated": "warlord"
+              }
+            }
+          }
+        ]
+      },
+      "effect": {
+        "type": "cp-gain",
+        "target": "this-model",
+        "modifier": {
+          "amount": 1
+        }
+      }
+    },
+    "scope": {
+      "duration": "permanent"
+    },
+    "behavior": "reactive",
+    "trigger": {
+      "event": "round-started"
+    },
+    "source_digest": "81478b3fd3fffd4e3f8908ce41012074c69c27743954b785ff7b85680bdcb3e6"
+  },
+  {
+    "ability_id": "tactical-leader-genestealer-cults",
+    "name": "Tactical Leader (Once per battle round, per army)",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "unit_ids": [
+      "nexos"
+    ],
+    "faction_id": "genestealer-cults",
+    "detachment_id": null,
+    "ability_type": "unit",
+    "effect": {
+      "type": "cost-modifier",
+      "target": "this-unit",
+      "modifier": {
+        "of": "stratagem",
+        "operation": "decrease",
+        "amount": 1,
+        "applies_to": "the-triggering-use"
+      }
+    },
+    "scope": {
+      "duration": "permanent"
+    },
+    "behavior": "reactive",
+    "trigger": {
+      "event": "used",
+      "filter": {
+        "kind": "stratagem"
+      },
+      "object": "this-unit",
+      "optional": true
+    },
+    "usage": {
+      "frequency": "once-per-battle-round",
+      "per": "army"
+    },
+    "community_notes": "Core Stratagems only. The Stratagem event filter has no core/detachment discriminator, so the DSL matches any Stratagem.",
+    "source_digest": "ea20ef42ffe4845948aefa640fcc6180376f4dd966ac8e92105987eb50d222fe"
   }
 ]
