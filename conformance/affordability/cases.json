@@ -36,7 +36,7 @@
       },
       {
         "unitId": "daemon-prince-of-khorne",
-        "nextCopyCost": 200,
+        "nextCopyCost": 180,
         "affordable": true
       }
     ]
@@ -106,7 +106,7 @@
       },
       {
         "unitId": "daemon-prince-of-khorne",
-        "nextCopyCost": 200,
+        "nextCopyCost": 180,
         "affordable": false
       }
     ]
@@ -116,7 +116,7 @@
     "args": {
       "factionId": "world-eaters",
       "battleSize": "incursion",
-      "pointsLimitOverride": 297,
+      "pointsLimitOverride": 277,
       "units": [
         {
           "unitId": "daemon-prince-of-khorne",
@@ -185,7 +185,7 @@
       },
       {
         "unitId": "daemon-prince-of-khorne",
-        "nextCopyCost": 200,
+        "nextCopyCost": 180,
         "affordable": true
       }
     ]

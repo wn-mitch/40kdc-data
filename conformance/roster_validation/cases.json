@@ -227,6 +227,17 @@
             "hellforged-weapons": 1,
             "infernal-cannon": 1
           }
+        },
+        {
+          "unitId": "daemon-prince-of-khorne",
+          "modelCount": 1,
+          "isWarlord": false,
+          "enhancementId": null,
+          "leaderBodyguardId": null,
+          "counts": {
+            "hellforged-weapons": 1,
+            "infernal-cannon": 1
+          }
         }
       ]
     },
