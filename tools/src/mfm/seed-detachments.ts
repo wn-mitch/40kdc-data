@@ -166,6 +166,10 @@ export function collectSeedDetachments(dump: MfmDump): CandidateDet[] {
 
     const dispUuid = detDisp.get(det.id)?.[0]?.forceDispositionId;
     const disposition = dispUuid ? dispOf.get(dispUuid) : undefined;
+    // A Combat Patrol box can land in the dump before its force disposition does
+    // (data_version 1008: Tyranids "Assault Brood"). Hold it back rather than abort
+    // the whole pass, which every faction's ingest runs through.
+    if (!disposition && det.isCombatPatrol) continue;
     if (!disposition)
       throw new Error(
         `detachment "${name}" has no force disposition in the dump`,
