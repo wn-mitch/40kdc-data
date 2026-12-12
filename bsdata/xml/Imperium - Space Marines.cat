@@ -53604,6 +53604,38 @@ This unit gains Tactical Doctrine (Combat Doctrines).</characteristic>
         <categoryLink name="Blood Angels Chaplain with Jump Pack" id="d7b7-8442-0463-ffb7" hidden="false" primary="false" targetId="8054-65ec-fa10-4d1e"/>
         <categoryLink name="Leader" id="7279-e124-c7a6-f0ca" hidden="false" primary="false" targetId="1556-9b56-fba6-4370"/>
       </categoryLinks>
+      <selectionEntryGroups>
+        <selectionEntryGroup name="Wargear 1" id="fcde-f694-167b-ab49" hidden="false" defaultSelectionEntryId="3521-b575-bb74-47f3">
+          <constraints>
+            <constraint id="06e4-6b26-edee-1ec2" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="1099-49f1-2955-e6d9" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <selectionEntries>
+            <selectionEntry name="Inferno pistol, Crozius arcanum" id="3521-b575-bb74-47f3" hidden="false" collective="true" import="true" type="upgrade">
+              <constraints>
+                <constraint id="9a9b-3263-0b73-adc6" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <entryLinks>
+                <entryLink name="Inferno pistol" id="09bb-cdfa-6e96-0a35" collective="true" hidden="false" import="true" targetId="d8bf-e17f-d6fa-b7e8" type="selectionEntry">
+                  <constraints>
+                    <constraint id="6ab1-b9d0-9ea8-c757" field="selections" scope="parent" shared="true" type="min" value="1"/>
+                    <constraint id="f933-3233-b885-917e" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                  </constraints>
+                </entryLink>
+                <entryLink name="Crozius arcanum" id="1d63-2a80-3471-f8ec" collective="true" hidden="false" import="true" targetId="ed3d-89f4-4667-093f" type="selectionEntry">
+                  <constraints>
+                    <constraint id="35bd-a26b-a905-ca2e" field="selections" scope="parent" shared="true" type="min" value="1"/>
+                    <constraint id="05cf-6be9-ee12-49f5" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                  </constraints>
+                </entryLink>
+              </entryLinks>
+              <costs>
+                <cost name="pts" typeId="51b2-306e-1021-d207" value="0"/>
+              </costs>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
       <entryLinks>
         <entryLink name="Warlord" id="8f14-cc21-2a88-5640" hidden="false" import="true" targetId="caa-f869-3cbd-b48e" type="selectionEntry">
           <modifiers>

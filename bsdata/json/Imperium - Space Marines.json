@@ -180910,6 +180910,118 @@
               }
             ]
           }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Wargear 1",
+            "id": "fcde-f694-167b-ab49",
+            "defaultSelectionEntryId": "3521-b575-bb74-47f3",
+            "hidden": false,
+            "constraints": [
+              {
+                "id": "06e4-6b26-edee-1ec2",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "1099-49f1-2955-e6d9",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "selectionEntries": [
+              {
+                "name": "Inferno pistol, Crozius arcanum",
+                "id": "3521-b575-bb74-47f3",
+                "collective": true,
+                "defaultAmount": 1,
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
+                  {
+                    "id": "9a9b-3263-0b73-adc6",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "pts",
+                    "typeId": "51b2-306e-1021-d207",
+                    "value": 0
+                  }
+                ],
+                "entryLinks": [
+                  {
+                    "name": "Inferno pistol",
+                    "id": "09bb-cdfa-6e96-0a35",
+                    "collective": true,
+                    "defaultAmount": 1,
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "d8bf-e17f-d6fa-b7e8",
+                    "type": "selectionEntry",
+                    "constraints": [
+                      {
+                        "id": "6ab1-b9d0-9ea8-c757",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "min",
+                        "value": 1
+                      },
+                      {
+                        "id": "f933-3233-b885-917e",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "max",
+                        "value": 1
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Crozius arcanum",
+                    "id": "1d63-2a80-3471-f8ec",
+                    "collective": true,
+                    "defaultAmount": 1,
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "ed3d-89f4-4667-093f",
+                    "type": "selectionEntry",
+                    "constraints": [
+                      {
+                        "id": "35bd-a26b-a905-ca2e",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "min",
+                        "value": 1
+                      },
+                      {
+                        "id": "05cf-6be9-ee12-49f5",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "max",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
         ]
       },
       {
