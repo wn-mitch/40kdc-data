@@ -1690,6 +1690,13 @@
         "hidden": false,
         "targetId": "01d3-b088-6c56-897a",
         "type": "rule"
+      },
+      {
+        "name": "Strategic Commander",
+        "id": "b682-034e-fb46-6264",
+        "hidden": false,
+        "targetId": "c8a2-fe4c-ea5c-e0e8",
+        "type": "rule"
       }
     ]
   }

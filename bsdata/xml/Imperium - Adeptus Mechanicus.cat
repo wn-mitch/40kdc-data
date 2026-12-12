@@ -375,6 +375,7 @@
   </entryLinks>
   <infoLinks>
     <infoLink name="Doctrina Imperatives" id="3aee-76de-9965-3f70" hidden="false" targetId="01d3-b088-6c56-897a" type="rule"/>
+    <infoLink name="Strategic Commander" id="b682-034e-fb46-6264" hidden="false" targetId="c8a2-fe4c-ea5c-e0e8" type="rule"/>
   </infoLinks>
   <catalogueLinks>
     <catalogueLink name="Imperium - Adeptus Mechanicus Library" id="e2a7-ed8f-abcd-f13b" importRootEntries="false" targetId="cc02-17c0-408c-a028" type="catalogue"/>
