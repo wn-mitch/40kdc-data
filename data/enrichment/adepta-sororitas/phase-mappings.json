@@ -49,18 +49,6 @@
     "authored_by": "40kdc-community"
   },
   {
-    "source_id": "sacred-command-adepta-sororitas",
-    "source_type": "ability",
-    "phases": [
-      "command"
-    ],
-    "game_version": {
-      "edition": "11th",
-      "dataslate": "2026-10-14"
-    },
-    "authored_by": "40kdc-community"
-  },
-  {
     "source_id": "divine-deliverance-adepta-sororitas",
     "source_type": "ability",
     "phases": [
@@ -566,22 +554,6 @@
     "phases": [
       "movement",
       "charge"
-    ],
-    "game_version": {
-      "edition": "11th",
-      "dataslate": "2026-10-14"
-    },
-    "authored_by": "40kdc-community"
-  },
-  {
-    "source_id": "fiery-conviction-adepta-sororitas",
-    "source_type": "ability",
-    "phases": [
-      "command",
-      "movement",
-      "shooting",
-      "charge",
-      "fight"
     ],
     "game_version": {
       "edition": "11th",

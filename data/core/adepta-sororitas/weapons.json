@@ -2067,7 +2067,6 @@
       }
     ],
     "game_modes": [
-      "matched-play",
       "combat-patrol"
     ]
   },
@@ -4897,6 +4896,168 @@
     ],
     "game_modes": [
       "combat-patrol"
+    ]
+  },
+  {
+    "id": "combi-weapon-battle-sisters-squad",
+    "name": "Combi-weapon",
+    "type": "ranged",
+    "profiles": [
+      {
+        "name": "Combi-weapon",
+        "range": 24,
+        "stats": {
+          "A": 1,
+          "S": 5,
+          "AP": -1,
+          "D": 1,
+          "BS": 4
+        },
+        "keywords": [
+          {
+            "keyword_id": "anti",
+            "parameters": {
+              "target_keyword": "Infantry",
+              "threshold": 4
+            }
+          },
+          {
+            "keyword_id": "devastating-wounds"
+          },
+          {
+            "keyword_id": "rapid-fire",
+            "parameters": {
+              "value": 1
+            }
+          }
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-10-14"
+    },
+    "external_refs": [
+      {
+        "namespace": "bsdata",
+        "id": "40f1-67e5-1c41-661"
+      },
+      {
+        "namespace": "mfm",
+        "id": "5aa87370-6783-4c97-873a-86d30ba7acb6"
+      },
+      {
+        "namespace": "mfm",
+        "id": "a7475c3d-9d81-423c-b920-b7f7ff602f00"
+      }
+    ]
+  },
+  {
+    "id": "combi-weapon-dominion-squad",
+    "name": "Combi-weapon",
+    "type": "ranged",
+    "profiles": [
+      {
+        "name": "Combi-weapon",
+        "range": 24,
+        "stats": {
+          "A": 1,
+          "S": 5,
+          "AP": -1,
+          "D": 1,
+          "BS": 4
+        },
+        "keywords": [
+          {
+            "keyword_id": "anti",
+            "parameters": {
+              "target_keyword": "Infantry",
+              "threshold": 4
+            }
+          },
+          {
+            "keyword_id": "devastating-wounds"
+          },
+          {
+            "keyword_id": "rapid-fire",
+            "parameters": {
+              "value": 1
+            }
+          }
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-10-14"
+    },
+    "external_refs": [
+      {
+        "namespace": "bsdata",
+        "id": "40f1-67e5-1c41-661"
+      },
+      {
+        "namespace": "mfm",
+        "id": "5aa87370-6783-4c97-873a-86d30ba7acb6"
+      },
+      {
+        "namespace": "mfm",
+        "id": "a7475c3d-9d81-423c-b920-b7f7ff602f00"
+      }
+    ]
+  },
+  {
+    "id": "combi-weapon-retributor-squad",
+    "name": "Combi-weapon",
+    "type": "ranged",
+    "profiles": [
+      {
+        "name": "Combi-weapon",
+        "range": 24,
+        "stats": {
+          "A": 1,
+          "S": 5,
+          "AP": -1,
+          "D": 1,
+          "BS": 4
+        },
+        "keywords": [
+          {
+            "keyword_id": "anti",
+            "parameters": {
+              "target_keyword": "Infantry",
+              "threshold": 4
+            }
+          },
+          {
+            "keyword_id": "devastating-wounds"
+          },
+          {
+            "keyword_id": "rapid-fire",
+            "parameters": {
+              "value": 1
+            }
+          }
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-10-14"
+    },
+    "external_refs": [
+      {
+        "namespace": "bsdata",
+        "id": "40f1-67e5-1c41-661"
+      },
+      {
+        "namespace": "mfm",
+        "id": "5aa87370-6783-4c97-873a-86d30ba7acb6"
+      },
+      {
+        "namespace": "mfm",
+        "id": "a7475c3d-9d81-423c-b920-b7f7ff602f00"
+      }
     ]
   }
 ]

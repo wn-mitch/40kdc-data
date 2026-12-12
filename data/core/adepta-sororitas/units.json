@@ -76,7 +76,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -118,7 +118,7 @@
       },
       {
         "models": 2,
-        "cost": 130
+        "cost": 140
       }
     ],
     "keywords": [
@@ -165,7 +165,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -247,12 +247,13 @@
       "deep-strike",
       "divine-deliverance-adepta-sororitas",
       "leader",
-      "sacred-command-adepta-sororitas",
-      "acts-of-faith-adepta-sororitas"
+      "acts-of-faith-adepta-sororitas",
+      "strategic-commander-adepta-sororitas",
+      "tactical-leader-adepta-sororitas"
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -326,7 +327,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -456,7 +457,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -532,7 +533,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -570,7 +571,15 @@
     "points": [
       {
         "models": 10,
-        "cost": 115
+        "cost": 115,
+        "unit_count_min": 1,
+        "unit_count_max": 2
+      },
+      {
+        "models": 10,
+        "cost": 125,
+        "unit_count_min": 3,
+        "unit_count_max": null
       }
     ],
     "keywords": [
@@ -614,7 +623,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -669,7 +678,7 @@
     "points": [
       {
         "models": 1,
-        "cost": 55
+        "cost": 45
       }
     ],
     "keywords": [
@@ -703,7 +712,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -743,7 +752,7 @@
     "points": [
       {
         "models": 1,
-        "cost": 245
+        "cost": 260
       }
     ],
     "keywords": [
@@ -779,7 +788,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -878,7 +887,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -936,12 +945,29 @@
     "points": [
       {
         "models": 5,
-        "cost": 70
+        "cost": 70,
+        "unit_count_min": 1,
+        "unit_count_max": 2
       },
       {
         "models": 6,
         "models_max": 10,
-        "cost": 140
+        "cost": 150,
+        "unit_count_min": 1,
+        "unit_count_max": 2
+      },
+      {
+        "models": 5,
+        "cost": 80,
+        "unit_count_min": 3,
+        "unit_count_max": null
+      },
+      {
+        "models": 6,
+        "models_max": 10,
+        "cost": 160,
+        "unit_count_min": 3,
+        "unit_count_max": null
       }
     ],
     "keywords": [
@@ -977,7 +1003,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1016,7 +1042,7 @@
     "points": [
       {
         "models": 1,
-        "cost": 40
+        "cost": 30
       }
     ],
     "keywords": [
@@ -1048,7 +1074,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1088,7 +1114,7 @@
     "points": [
       {
         "models": 1,
-        "cost": 45
+        "cost": 35
       }
     ],
     "keywords": [
@@ -1121,7 +1147,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1161,13 +1187,13 @@
     "points": [
       {
         "models": 1,
-        "cost": 100,
+        "cost": 110,
         "unit_count_min": 1,
         "unit_count_max": 3
       },
       {
         "models": 1,
-        "cost": 115,
+        "cost": 125,
         "unit_count_min": 4,
         "unit_count_max": null
       }
@@ -1215,7 +1241,7 @@
     },
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1300,7 +1326,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1340,7 +1366,7 @@
     "points": [
       {
         "models": 1,
-        "cost": 215
+        "cost": 245
       }
     ],
     "keywords": [
@@ -1376,11 +1402,12 @@
         "id": "deadly-demise",
         "value": 1
       },
-      "acts-of-faith-adepta-sororitas"
+      "acts-of-faith-adepta-sororitas",
+      "strategic-commander-adepta-sororitas"
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1452,7 +1479,7 @@
       "boltgun",
       "chainsword-retributor-squad",
       "close-combat-weapon-retributor-squad",
-      "combi-weapon",
+      "combi-weapon-retributor-squad",
       "condemnor-boltgun",
       "heavy-bolter-retributor-squad",
       "inferno-pistol",
@@ -1469,7 +1496,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1569,7 +1596,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1678,7 +1705,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1717,13 +1744,13 @@
     "points": [
       {
         "models": 1,
-        "cost": 65,
+        "cost": 75,
         "unit_count_min": 1,
         "unit_count_max": 3
       },
       {
         "models": 1,
-        "cost": 75,
+        "cost": 85,
         "unit_count_min": 4,
         "unit_count_max": null
       }
@@ -1772,7 +1799,7 @@
     },
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1810,13 +1837,13 @@
     "points": [
       {
         "models": 3,
-        "cost": 165,
+        "cost": 185,
         "unit_count_min": 1,
         "unit_count_max": 2
       },
       {
         "models": 3,
-        "cost": 175,
+        "cost": 195,
         "unit_count_min": 3,
         "unit_count_max": null
       }
@@ -1855,14 +1882,14 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
     "wargear_costs": [
       {
         "item_id": "multi-melta-paragon-warsuits",
-        "cost": 10
+        "cost": 5
       }
     ],
     "external_refs": [
@@ -1899,13 +1926,13 @@
     "points": [
       {
         "models": 1,
-        "cost": 165,
+        "cost": 175,
         "unit_count_min": 1,
         "unit_count_max": 2
       },
       {
         "models": 1,
-        "cost": 185,
+        "cost": 195,
         "unit_count_min": 3,
         "unit_count_max": null
       }
@@ -1949,7 +1976,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1987,13 +2014,13 @@
     "points": [
       {
         "models": 1,
-        "cost": 175,
+        "cost": 180,
         "unit_count_min": 1,
         "unit_count_max": 2
       },
       {
         "models": 1,
-        "cost": 215,
+        "cost": 220,
         "unit_count_min": 3,
         "unit_count_max": null
       }
@@ -2036,7 +2063,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2120,7 +2147,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2186,18 +2213,19 @@
       "twin-ministorum-heavy-flamer"
     ],
     "ability_ids": [
-      "fiery-conviction-adepta-sororitas",
       "leader",
       "the-pulpit-of-saint-hollines-basilica-adepta-sororitas",
       {
         "id": "deadly-demise",
         "value": 1
       },
-      "acts-of-faith-adepta-sororitas"
+      "acts-of-faith-adepta-sororitas",
+      "strategic-commander-adepta-sororitas",
+      "tactical-leader-adepta-sororitas"
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2272,7 +2300,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2371,7 +2399,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2409,13 +2437,13 @@
     "points": [
       {
         "models": 10,
-        "cost": 90,
+        "cost": 100,
         "unit_count_min": 1,
         "unit_count_max": 2
       },
       {
         "models": 10,
-        "cost": 100,
+        "cost": 110,
         "unit_count_min": 3,
         "unit_count_max": null
       }
@@ -2443,7 +2471,7 @@
       "boltgun-dominion-squad",
       "chainsword-dominion-squad",
       "close-combat-weapon-dominion-squad",
-      "combi-weapon",
+      "combi-weapon-dominion-squad",
       "condemnor-boltgun",
       "inferno-pistol",
       "meltagun-dominion-squad",
@@ -2468,7 +2496,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2541,7 +2569,7 @@
     "points": [
       {
         "models": 3,
-        "cost": 135
+        "cost": 125
       }
     ],
     "keywords": [
@@ -2580,7 +2608,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2651,7 +2679,7 @@
       "boltgun",
       "chainsword-battle-sisters-squad",
       "close-combat-weapon-battle-sisters-squad",
-      "combi-weapon",
+      "combi-weapon-battle-sisters-squad",
       "condemnor-boltgun",
       "heavy-bolter-battle-sisters-squad",
       "inferno-pistol",
@@ -2674,7 +2702,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2776,12 +2804,13 @@
         "wargear": "rod-of-office"
       },
       "the-emperors-grace-adepta-sororitas",
-      "sacred-command-adepta-sororitas",
-      "acts-of-faith-adepta-sororitas"
+      "acts-of-faith-adepta-sororitas",
+      "strategic-commander-adepta-sororitas",
+      "tactical-leader-adepta-sororitas"
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2868,7 +2897,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2908,7 +2937,7 @@
     "points": [
       {
         "models": 1,
-        "cost": 135
+        "cost": 155
       }
     ],
     "keywords": [
@@ -2929,7 +2958,7 @@
     },
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2951,7 +2980,8 @@
       },
       "acts-of-faith-adepta-sororitas",
       "righteous-denunciation-adepta-sororitas",
-      "judged-for-execution-adepta-sororitas"
+      "judged-for-execution-adepta-sororitas",
+      "strategic-commander-adepta-sororitas"
     ],
     "base_size_mm": {
       "shape": "round",

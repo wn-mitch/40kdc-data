@@ -31886,39 +31886,22 @@
     }
   },
   {
-    "caseId": "adepta-sororitas-fidelity/sacred-command-adepta-sororitas",
+    "caseId": "adepta-sororitas-fidelity/tactical-leader-adepta-sororitas",
     "effect": {
-      "type": "conditional",
-      "condition": {
-        "type": "matches",
-        "parameters": {
-          "subject": "this-unit",
-          "filter": {
-            "has_ability": [
-              "sacred-command-adepta-sororitas"
-            ]
-          }
-        }
-      },
-      "effect": {
-        "type": "cost-modifier",
-        "target": "this-unit",
-        "modifier": {
-          "of": "stratagem",
-          "operation": "decrease",
-          "amount": 1,
-          "applies_to": "the-triggering-use"
-        }
+      "type": "cost-modifier",
+      "target": "this-unit",
+      "modifier": {
+        "of": "stratagem",
+        "operation": "decrease",
+        "amount": 1,
+        "applies_to": "the-triggering-use"
       }
     },
     "scope": {
       "duration": "permanent"
     },
     "trigger": {
-      "event": "targets-selected",
-      "subject": {
-        "owner": "friendly"
-      },
+      "event": "used",
       "filter": {
         "kind": "stratagem"
       },
@@ -31930,7 +31913,7 @@
       "per": "army"
     },
     "expected": {
-      "text": "When this model's unit is targeted with a Stratagem, you can use this ability, once per battle round per army, while this unit has the Sacred Command ability, reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP."
+      "text": "Each time you target this unit with a Stratagem, you can use this ability, once per battle round per army, reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP."
     }
   },
   {
@@ -33903,104 +33886,6 @@
     },
     "expected": {
       "text": "During the Shooting phase, the target must take a Battle-shock test."
-    }
-  },
-  {
-    "caseId": "adepta-sororitas-fidelity/fiery-conviction-adepta-sororitas",
-    "effect": {
-      "type": "conditional",
-      "condition": {
-        "type": "matches",
-        "parameters": {
-          "subject": "this-model",
-          "filter": {
-            "state": "on-battlefield"
-          }
-        }
-      },
-      "effect": {
-        "type": "choice",
-        "options": [
-          {
-            "type": "sequence",
-            "steps": [
-              {
-                "type": "resource-spend",
-                "target": "this-model",
-                "modifier": {
-                  "pool": "miracle-dice-pool",
-                  "amount": 1
-                }
-              },
-              {
-                "type": "cp-gain",
-                "target": "this-model",
-                "modifier": {
-                  "amount": 1
-                }
-              }
-            ]
-          },
-          {
-            "type": "sequence",
-            "steps": [
-              {
-                "type": "test",
-                "target": "this-model",
-                "modifier": {
-                  "test": "leadership"
-                }
-              },
-              {
-                "type": "conditional",
-                "condition": {
-                  "type": "roll-result",
-                  "parameters": {
-                    "roll": "leadership",
-                    "result": "success"
-                  }
-                },
-                "effect": {
-                  "type": "cp-gain",
-                  "target": "this-model",
-                  "modifier": {
-                    "amount": 1
-                  }
-                }
-              }
-            ]
-          }
-        ],
-        "min_choices": 1,
-        "max_choices": 1
-      }
-    },
-    "scope": {
-      "duration": "phase"
-    },
-    "trigger": {
-      "event": "phase-started",
-      "condition": {
-        "operator": "and",
-        "operands": [
-          {
-            "type": "phase-is",
-            "parameters": {
-              "phase": "command"
-            }
-          },
-          {
-            "type": "player-turn-is",
-            "parameters": {
-              "turn": "your-turn"
-            }
-          }
-        ]
-      },
-      "optional": true
-    },
-    "expected": {
-      "text": "At the start of your Command phase, you can use this ability, while this model is on the battlefield, until the end of the phase:\n  Choose one of the following:\n    - Spend 1 Miracle die; you gain 1 CP.\n    - This model must take a Leadership test; if the triggering leadership roll succeeded, you gain 1 CP."
     }
   },
   {

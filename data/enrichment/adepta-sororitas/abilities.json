@@ -142,66 +142,6 @@
     "faction_id": "adepta-sororitas"
   },
   {
-    "ability_id": "sacred-command-adepta-sororitas",
-    "name": "Sacred Command",
-    "authored_by": "40kdc-community",
-    "game_version": {
-      "edition": "11th",
-      "dataslate": "2026-10-14"
-    },
-    "source_digest": "98fc5d0ec136db92dbaf4239c7ea51df203850797714bd06c55387dada576772",
-    "version": "2025-q3",
-    "effect": {
-      "type": "conditional",
-      "condition": {
-        "type": "matches",
-        "parameters": {
-          "subject": "this-unit",
-          "filter": {
-            "has_ability": [
-              "sacred-command-adepta-sororitas"
-            ]
-          }
-        }
-      },
-      "effect": {
-        "type": "cost-modifier",
-        "target": "this-unit",
-        "modifier": {
-          "of": "stratagem",
-          "operation": "decrease",
-          "amount": 1,
-          "applies_to": "the-triggering-use"
-        }
-      }
-    },
-    "scope": {
-      "duration": "permanent"
-    },
-    "unit_ids": [
-      "canoness",
-      "canoness-with-jump-pack"
-    ],
-    "ability_type": "unit",
-    "behavior": "reactive",
-    "faction_id": "adepta-sororitas",
-    "trigger": {
-      "event": "targets-selected",
-      "subject": {
-        "owner": "friendly"
-      },
-      "filter": {
-        "kind": "stratagem"
-      },
-      "object": "this-unit",
-      "optional": true
-    },
-    "usage": {
-      "frequency": "once-per-battle-round",
-      "per": "army"
-    }
-  },
-  {
     "ability_id": "divine-deliverance-adepta-sororitas",
     "name": "Divine Deliverance",
     "authored_by": "40kdc-community",
@@ -608,7 +548,8 @@
         }
       }
     },
-    "faction_id": "adepta-sororitas"
+    "faction_id": "adepta-sororitas",
+    "source_digest": "91fa04e3a9ec91e10647cfbb608393653250a7c3866b4314b9fed3f894a145af"
   },
   {
     "ability_id": "attached-unit-sanctifiers-adepta-sororitas",
@@ -1112,7 +1053,7 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "d80acbee2500c4d6606bfbf8921363c2bff4480dbee2cf1b695db998a5a27a41",
+    "source_digest": "041b7aa2f379eafe2ba68cb3243488e707a8f8649a3b71721cd114b50b2a8743",
     "version": "2025-q3",
     "effect": {
       "type": "ability-part",
@@ -2960,115 +2901,6 @@
     "faction_id": "adepta-sororitas"
   },
   {
-    "ability_id": "fiery-conviction-adepta-sororitas",
-    "name": "Fiery Conviction",
-    "authored_by": "40kdc-community",
-    "game_version": {
-      "edition": "11th",
-      "dataslate": "2026-10-14"
-    },
-    "source_digest": "0b36290756bd677905f9c46e98521acc567a5fa6e4d53c5fcb42500bf9709023",
-    "version": "2025-q3",
-    "effect": {
-      "type": "conditional",
-      "condition": {
-        "type": "matches",
-        "parameters": {
-          "subject": "this-model",
-          "filter": {
-            "state": "on-battlefield"
-          }
-        }
-      },
-      "effect": {
-        "type": "choice",
-        "options": [
-          {
-            "type": "sequence",
-            "steps": [
-              {
-                "type": "resource-spend",
-                "target": "this-model",
-                "modifier": {
-                  "pool": "miracle-dice-pool",
-                  "amount": 1
-                }
-              },
-              {
-                "type": "cp-gain",
-                "target": "this-model",
-                "modifier": {
-                  "amount": 1
-                }
-              }
-            ]
-          },
-          {
-            "type": "sequence",
-            "steps": [
-              {
-                "type": "test",
-                "target": "this-model",
-                "modifier": {
-                  "test": "leadership"
-                }
-              },
-              {
-                "type": "conditional",
-                "condition": {
-                  "type": "roll-result",
-                  "parameters": {
-                    "roll": "leadership",
-                    "result": "success"
-                  }
-                },
-                "effect": {
-                  "type": "cp-gain",
-                  "target": "this-model",
-                  "modifier": {
-                    "amount": 1
-                  }
-                }
-              }
-            ]
-          }
-        ],
-        "min_choices": 1,
-        "max_choices": 1
-      }
-    },
-    "scope": {
-      "duration": "phase"
-    },
-    "unit_ids": [
-      "junith-eruita"
-    ],
-    "ability_type": "unit",
-    "behavior": "reactive",
-    "faction_id": "adepta-sororitas",
-    "trigger": {
-      "event": "phase-started",
-      "condition": {
-        "operator": "and",
-        "operands": [
-          {
-            "type": "phase-is",
-            "parameters": {
-              "phase": "command"
-            }
-          },
-          {
-            "type": "player-turn-is",
-            "parameters": {
-              "turn": "your-turn"
-            }
-          }
-        ]
-      },
-      "optional": true
-    }
-  },
-  {
     "ability_id": "righteous-smiting-adepta-sororitas",
     "name": "Righteous Smiting",
     "authored_by": "40kdc-community",
@@ -4030,7 +3862,7 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "3fa58ad179811c1e598fc098c1649d4d83d8ab7e2b8fd2d218830bfdba4b5137",
+    "source_digest": "28b95ca4b0564f444791c1225f485168b40ddcea09d6e760fec2b6fcf60a80b0",
     "version": "2025-q3",
     "effect": {
       "type": "resource-die",
@@ -5466,7 +5298,7 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "40a9f2fb5363abfcca0ee78a45764cee75955bb8dfd5dd2e9275e7c3c72be8c9",
+    "source_digest": "87b4a6bdf60ada3b580cd49b79b526463534134dd300880f42c513d4fc57e2ee",
     "version": "2025-q3",
     "supersedes": null,
     "unit_ids": [],
@@ -5871,7 +5703,7 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "50b05046da075241731433b917e0a91269ab807a16643aaf757cdfe2997afad0",
+    "source_digest": "08c241b8e36ebf9040c5544e77f169b95f6f8f186ac5e79574091edd640c5a50",
     "version": "2025-q3",
     "supersedes": null,
     "unit_ids": [],
@@ -6145,7 +5977,7 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "8fc09cc4a4ffbe41b2f0e021ee130dd058e8bc5e59db63e018b85c9885efa929",
+    "source_digest": "4c89e44d7001de9cafe12cd01ef7458b8399d4c505a39b0b95d7f997f4529d1c",
     "version": "2025-q3",
     "supersedes": null,
     "unit_ids": [],
@@ -7628,7 +7460,7 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "e9f658e6450434d62ceaeb07cb6e96a7e485562c2ee55ddea879e610ea81ef88",
+    "source_digest": "96e668278f569900ab22b738a786fa2f4fbc6065d12dc0a34780c259c32f954a",
     "version": "2025-q3",
     "supersedes": null,
     "unit_ids": [],
@@ -8435,7 +8267,7 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "1ab7090db2f682aeafb24492316e72acc28e9eec755e641ad27ad08f2fa70013",
+    "source_digest": "c7ef7fca3c76163fa3664798e18323a82dab40f4f6663b75dfa892ee7190cd82",
     "version": "2025-q3",
     "supersedes": null,
     "unit_ids": [],
@@ -10321,5 +10153,112 @@
       "object": "this-unit"
     },
     "source_digest": "1cd2c35b0bce8e0f44e7c41ddc5f876db528b0ba9665fc9867dc44c7895c580f"
+  },
+  {
+    "ability_id": "strategic-commander-adepta-sororitas",
+    "name": "Strategic Commander",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "unit_ids": [
+      "canoness",
+      "canoness-with-jump-pack",
+      "intranzia-fraye",
+      "junith-eruita",
+      "morvenn-vahl"
+    ],
+    "faction_id": "adepta-sororitas",
+    "detachment_id": null,
+    "ability_type": "faction",
+    "effect": {
+      "type": "conditional",
+      "condition": {
+        "operator": "and",
+        "operands": [
+          {
+            "type": "matches",
+            "parameters": {
+              "subject": "this-model",
+              "filter": {
+                "has_ability": [
+                  "strategic-commander-adepta-sororitas"
+                ]
+              }
+            }
+          },
+          {
+            "type": "matches",
+            "parameters": {
+              "subject": "this-model",
+              "filter": {
+                "designated": "warlord"
+              }
+            }
+          }
+        ]
+      },
+      "effect": {
+        "type": "cp-gain",
+        "target": "this-model",
+        "modifier": {
+          "amount": 1
+        }
+      }
+    },
+    "scope": {
+      "duration": "permanent"
+    },
+    "behavior": "reactive",
+    "trigger": {
+      "event": "round-started"
+    },
+    "source_digest": "81478b3fd3fffd4e3f8908ce41012074c69c27743954b785ff7b85680bdcb3e6"
+  },
+  {
+    "ability_id": "tactical-leader-adepta-sororitas",
+    "name": "Tactical Leader (Once per battle round, per army)",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "unit_ids": [
+      "canoness",
+      "canoness-with-jump-pack",
+      "junith-eruita"
+    ],
+    "faction_id": "adepta-sororitas",
+    "detachment_id": null,
+    "ability_type": "unit",
+    "effect": {
+      "type": "cost-modifier",
+      "target": "this-unit",
+      "modifier": {
+        "of": "stratagem",
+        "operation": "decrease",
+        "amount": 1,
+        "applies_to": "the-triggering-use"
+      }
+    },
+    "scope": {
+      "duration": "permanent"
+    },
+    "behavior": "reactive",
+    "trigger": {
+      "event": "used",
+      "filter": {
+        "kind": "stratagem"
+      },
+      "object": "this-unit",
+      "optional": true
+    },
+    "usage": {
+      "frequency": "once-per-battle-round",
+      "per": "army"
+    },
+    "community_notes": "Core Stratagems only. The Stratagem event filter has no core/detachment discriminator, so the DSL matches any Stratagem.",
+    "source_digest": "ea20ef42ffe4845948aefa640fcc6180376f4dd966ac8e92105987eb50d222fe"
   }
 ]
