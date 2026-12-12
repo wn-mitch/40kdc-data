@@ -131,6 +131,7 @@
   <infoLinks>
     <infoLink name="Synapse" id="312d-4416-0fd4-101a" hidden="false" targetId="e0e2-8974-2ab6-6227" type="rule"/>
     <infoLink name="Shadow in the Warp" id="dced-c712-7ac9-e5d5" hidden="false" targetId="8fb3-9af4-72df-3a00" type="rule"/>
+    <infoLink name="Strategic Commander" id="8e34-4faf-6427-c618" hidden="false" targetId="6a30-bbe8-79a3-96ed" type="rule"/>
   </infoLinks>
   <sharedSelectionEntries>
     <selectionEntry name="Trygon" id="56db-d7c-b349-677f" hidden="false" import="true" type="model">
@@ -886,20 +887,21 @@ This unit is eligible to declare a charge in a turn in which it Fell Back.</char
     - On 2-6: Select one enemy unit that is within 12" of this model and visible to this model; subtract 1 from that unit's Attacks characteristic.</characteristic>
           </characteristics>
         </profile>
-        <profile name="Will of the Hive Mind" id="3cba-f260-74c0-635e" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
-          <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Each time you target a friendly TYRANIDS unit within 12" of this model with a Stratagem, you can use this ability, once per battle round per army, reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.</characteristic>
-          </characteristics>
-        </profile>
         <profile name="Deep Strike" id="c29e-92e9-8055-a022" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">When this unit ends an Ingress move, while this unit has the Deep Strike ability, the triggering unit can be set up on the battlefield more than 8" away from all enemy models.</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Tactical Leader (Once per battle round, per army)" id="972d-a2a0-92ee-4ece" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Each time you target this unit with a Stratagem, you can use this ability, once per battle round per army, reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.</characteristic>
           </characteristics>
         </profile>
       </profiles>
       <infoLinks>
         <infoLink name="Shadow in the Warp" id="d673-f14c-bc9c-9709" hidden="false" targetId="8fb3-9af4-72df-3a00" type="rule"/>
         <infoLink name="Synapse" id="7223-3fb0-98fb-b507" hidden="false" targetId="e0e2-8974-2ab6-6227" type="rule"/>
+        <infoLink name="Strategic Commander" id="a87b-7766-9c27-9701" hidden="false" targetId="6a30-bbe8-79a3-96ed" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Character" id="debe-463a-a159-b9c1" hidden="false" primary="true" targetId="9cfd-1c32-585f-7d5c"/>
@@ -1634,11 +1636,6 @@ This unit's Heroic Intervention ability has no limit on its number of uses, and 
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">While a friendly TYRANIDS unit is within 9" of this model, that unit counts as being within Synapse Range of friendly units.</characteristic>
           </characteristics>
         </profile>
-        <profile name="Hive Commander" id="7f46-532a-ca34-98e0" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
-          <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">At the start of your Command phase, while this model is on the battlefield, you gain 1 CP.</characteristic>
-          </characteristics>
-        </profile>
         <profile name="Leader" id="30dd-d938-653b-bda1" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">This unit gains the Leader ability.</characteristic>
@@ -1654,10 +1651,16 @@ This unit's Heroic Intervention ability has no limit on its number of uses, and 
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">When this model is destroyed, after the units embarked within it have made their emergency disembark moves, roll one D6: on a 6+, for each unit: while this unit is within 6" of this model, that unit suffers a number of mortal wounds equal to its rating.</characteristic>
           </characteristics>
         </profile>
+        <profile name="Tactical Leader (Once per battle round, per army)" id="5b94-ee74-76ce-28a4" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Each time you target this unit with a Stratagem, you can use this ability, once per battle round per army, reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.</characteristic>
+          </characteristics>
+        </profile>
       </profiles>
       <infoLinks>
         <infoLink name="Shadow in the Warp" id="9b5b-5bd2-1dce-3bec" hidden="false" targetId="8fb3-9af4-72df-3a00" type="rule"/>
         <infoLink name="Synapse" id="2920-6d3a-61d1-3019" hidden="false" targetId="e0e2-8974-2ab6-6227" type="rule"/>
+        <infoLink name="Strategic Commander" id="18ff-77ea-5973-db7f" hidden="false" targetId="6a30-bbe8-79a3-96ed" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Epic Hero" id="d003-4bf3-4156-a8f0" hidden="false" primary="true" targetId="4f3a-f0f7-6647-348d"/>
@@ -1801,12 +1804,12 @@ This unit's Heroic Intervention ability has no limit on its number of uses, and 
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="135"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="145"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Venomthropes" id="b563-c6d3-d0e5-1b78" hidden="false" import="true" type="unit">
       <modifiers>
-        <modifier field="51b2-306e-1021-d207" type="set" value="110">
+        <modifier field="51b2-306e-1021-d207" type="set" value="140">
           <conditions>
             <condition childId="model" field="selections" includeChildSelections="true" scope="b563-c6d3-d0e5-1b78" shared="true" type="atLeast" value="4"/>
           </conditions>
@@ -1927,7 +1930,7 @@ This unit's Heroic Intervention ability has no limit on its number of uses, and 
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="55"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="85"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Tyranid Warriors with Melee Bio-weapons" id="5815-871c-9260-287a" hidden="false" import="true" type="unit">
@@ -3863,7 +3866,7 @@ At the start of the Battle Shock step in your opponent's turn, while an enemy un
         <entryLink name="Enhancements" id="b083-4ad2-0216-8418" hidden="false" import="true" targetId="647f-7033-b823-c9b8" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="80"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="85"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Harpy" id="c679-b06a-750b-e7f7" hidden="false" import="true" type="model">
@@ -3922,27 +3925,37 @@ At the start of the Battle Shock step in your opponent's turn, while an enemy un
         <categoryLink name="Harpy" id="4092-b7df-473e-3d61" hidden="false" primary="false" targetId="cc05-aeb3-b2d6-3732"/>
       </categoryLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Wargear 1" id="6ef6-5033-3764-eec1" hidden="false" defaultSelectionEntryId="3f8b-82ca-620d-d1b7">
+        <selectionEntryGroup name="Wargear 1" id="6ef6-5033-3764-eec1" hidden="false" defaultSelectionEntryId="6f0a-e1cd-6c5f-da16">
           <constraints>
             <constraint id="9b5d-7a00-3529-9716" field="selections" scope="parent" shared="true" type="min" value="1"/>
             <constraint id="f31c-b3c0-7a8c-b830" field="selections" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Scything wings, Stinger salvoes" id="3f8b-82ca-620d-d1b7" hidden="false" collective="true" import="true" type="upgrade">
+            <selectionEntry name="Heavy venom cannon" id="dd18-632d-0088-8fc7" hidden="false" collective="true" import="true" type="upgrade">
               <constraints>
-                <constraint id="26a6-0014-01da-2a6d" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                <constraint id="d530-0486-0e31-d96a" field="selections" scope="parent" shared="true" type="max" value="1"/>
               </constraints>
               <entryLinks>
-                <entryLink name="Scything wings" id="b4a0-0adf-7742-c210" collective="true" hidden="false" import="true" targetId="c705-2c24-41a3-ef5b" type="selectionEntry">
+                <entryLink name="Heavy venom cannon" id="62f3-708e-8580-744d" collective="true" hidden="false" import="true" targetId="d568-3cc-7adf-fa4e" type="selectionEntry">
                   <constraints>
-                    <constraint id="e571-162e-fc4c-7ae7" field="selections" scope="parent" shared="true" type="min" value="1"/>
-                    <constraint id="5918-836a-c147-fdef" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                    <constraint id="e694-e4ec-041d-22bc" field="selections" scope="parent" shared="true" type="min" value="1"/>
+                    <constraint id="189b-ddc6-36f8-b748" field="selections" scope="parent" shared="true" type="max" value="1"/>
                   </constraints>
                 </entryLink>
-                <entryLink name="Stinger salvoes" id="9a57-81bc-8373-71c1" collective="true" hidden="false" import="true" targetId="5e02-c4ce-b7e6-d59" type="selectionEntry">
+              </entryLinks>
+              <costs>
+                <cost name="pts" typeId="51b2-306e-1021-d207" value="0"/>
+              </costs>
+            </selectionEntry>
+            <selectionEntry name="Stranglethorn cannon" id="6f0a-e1cd-6c5f-da16" hidden="false" collective="true" import="true" type="upgrade">
+              <constraints>
+                <constraint id="84a6-94a7-ca9c-851b" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <entryLinks>
+                <entryLink name="Stranglethorn cannon" id="4a4d-646f-24bc-c162" collective="true" hidden="false" import="true" targetId="db68-3a0d-122e-9337" type="selectionEntry">
                   <constraints>
-                    <constraint id="6120-6237-ed5d-39ae" field="selections" scope="parent" shared="true" type="min" value="1"/>
-                    <constraint id="ac9b-f920-4812-7bd0" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                    <constraint id="87f0-4a01-30f7-ba54" field="selections" scope="parent" shared="true" type="min" value="1"/>
+                    <constraint id="9989-8a88-2325-88d7" field="selections" scope="parent" shared="true" type="max" value="1"/>
                   </constraints>
                 </entryLink>
               </entryLinks>
@@ -3952,37 +3965,27 @@ At the start of the Battle Shock step in your opponent's turn, while an enemy un
             </selectionEntry>
           </selectionEntries>
         </selectionEntryGroup>
-        <selectionEntryGroup name="Wargear 2" id="962f-ccb2-887c-ea2d" hidden="false" defaultSelectionEntryId="ef57-72f5-f644-2b45">
+        <selectionEntryGroup name="Wargear 2" id="962f-ccb2-887c-ea2d" hidden="false" defaultSelectionEntryId="15aa-d7f6-869a-cf5f">
           <constraints>
             <constraint id="470b-654a-b03b-0f29" field="selections" scope="parent" shared="true" type="min" value="1"/>
             <constraint id="8ef2-3075-69ed-8cc2" field="selections" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Twin heavy venom cannon" id="f2d0-6ea1-6981-ed11" hidden="false" collective="true" import="true" type="upgrade">
+            <selectionEntry name="Scything wings, Stinger salvoes" id="15aa-d7f6-869a-cf5f" hidden="false" collective="true" import="true" type="upgrade">
               <constraints>
-                <constraint id="a7cd-2477-6095-f16b" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                <constraint id="e914-fe18-06fe-c7ee" field="selections" scope="parent" shared="true" type="max" value="1"/>
               </constraints>
               <entryLinks>
-                <entryLink name="Twin heavy venom cannon" id="8acf-8271-6bfb-34c7" collective="true" hidden="false" import="true" targetId="1b79-a02e-5101-25f9" type="selectionEntry">
+                <entryLink name="Scything wings" id="fcdd-db8b-ea14-ddb6" collective="true" hidden="false" import="true" targetId="c705-2c24-41a3-ef5b" type="selectionEntry">
                   <constraints>
-                    <constraint id="0b76-ac6e-0b72-e27c" field="selections" scope="parent" shared="true" type="min" value="1"/>
-                    <constraint id="91b3-5293-1abc-6398" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                    <constraint id="e983-adf9-c5dd-c88a" field="selections" scope="parent" shared="true" type="min" value="1"/>
+                    <constraint id="9503-7888-97f3-be49" field="selections" scope="parent" shared="true" type="max" value="1"/>
                   </constraints>
                 </entryLink>
-              </entryLinks>
-              <costs>
-                <cost name="pts" typeId="51b2-306e-1021-d207" value="0"/>
-              </costs>
-            </selectionEntry>
-            <selectionEntry name="Twin stranglethorn cannon" id="ef57-72f5-f644-2b45" hidden="false" collective="true" import="true" type="upgrade">
-              <constraints>
-                <constraint id="c9e7-6d51-e0df-b34e" field="selections" scope="parent" shared="true" type="max" value="1"/>
-              </constraints>
-              <entryLinks>
-                <entryLink name="Twin stranglethorn cannon" id="ec89-dc85-a23a-91eb" collective="true" hidden="false" import="true" targetId="109b-84f8-daf5-a67f" type="selectionEntry">
+                <entryLink name="Stinger salvoes" id="47b9-40cd-9ae3-b406" collective="true" hidden="false" import="true" targetId="5e02-c4ce-b7e6-d59" type="selectionEntry">
                   <constraints>
-                    <constraint id="8664-4882-6ae1-6819" field="selections" scope="parent" shared="true" type="min" value="1"/>
-                    <constraint id="d3ec-1e16-4201-2d7f" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                    <constraint id="dd33-a7da-4b69-acc1" field="selections" scope="parent" shared="true" type="min" value="1"/>
+                    <constraint id="e7be-b084-b16c-740a" field="selections" scope="parent" shared="true" type="max" value="1"/>
                   </constraints>
                 </entryLink>
               </entryLinks>
@@ -3994,7 +3997,7 @@ At the start of the Battle Shock step in your opponent's turn, while an enemy un
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="185"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="175"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Parasite of Mortrex" id="d213-efd8-a2b4-42d2" hidden="false" import="true" type="model">
@@ -4610,7 +4613,7 @@ At the start of the Battle Shock step in your opponent's turn, while an enemy un
     </selectionEntry>
     <selectionEntry name="Genestealers" id="853e-48b8-4cc5-3704" hidden="false" import="true" type="unit">
       <modifiers>
-        <modifier field="51b2-306e-1021-d207" type="set" value="140">
+        <modifier field="51b2-306e-1021-d207" type="set" value="150">
           <conditions>
             <condition childId="model" field="selections" includeChildSelections="true" scope="853e-48b8-4cc5-3704" shared="true" type="atLeast" value="6"/>
           </conditions>
@@ -4732,7 +4735,7 @@ While the target is within range of an objective marker, you can re-roll Wound r
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="75"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="80"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Toxicrene" id="30d0-521c-1d45-f57b" hidden="false" import="true" type="model">
@@ -5018,6 +5021,7 @@ While the target is within range of an objective marker, you can re-roll Wound r
       <infoLinks>
         <infoLink name="Shadow in the Warp" id="4c5c-baf3-ad50-d651" hidden="false" targetId="8fb3-9af4-72df-3a00" type="rule"/>
         <infoLink name="Synapse" id="c219-c044-5591-9882" hidden="false" targetId="e0e2-8974-2ab6-6227" type="rule"/>
+        <infoLink name="Strategic Commander" id="73b1-64b7-9530-6fc8" hidden="false" targetId="6a30-bbe8-79a3-96ed" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Character" id="79a4-396a-b1fa-75a0" hidden="false" primary="true" targetId="9cfd-1c32-585f-7d5c"/>
@@ -6071,6 +6075,7 @@ While the target is within range of an objective marker, you can re-roll Wound r
       <infoLinks>
         <infoLink name="Shadow in the Warp" id="5ff9-0ae8-58b1-920e" hidden="false" targetId="8fb3-9af4-72df-3a00" type="rule"/>
         <infoLink name="Synapse" id="d9e7-1bec-8021-af8b" hidden="false" targetId="e0e2-8974-2ab6-6227" type="rule"/>
+        <infoLink name="Strategic Commander" id="63eb-56d1-a36b-c794" hidden="false" targetId="6a30-bbe8-79a3-96ed" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Character" id="d918-52ac-a3ce-eecb" hidden="false" primary="true" targetId="9cfd-1c32-585f-7d5c"/>
@@ -6251,7 +6256,7 @@ While the target is within range of an objective marker, you can re-roll Wound r
         </entryLink>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="130"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="140"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Maleceptor" id="2c2d-a2f9-61a8-a6c6" hidden="false" import="true" type="model">
@@ -6651,6 +6656,9 @@ While the target is within range of an objective marker, you can re-roll Wound r
                             <constraint id="2fb8-ff71-bf67-0159" field="selections" scope="parent" shared="true" type="min" value="1"/>
                             <constraint id="1501-1e0d-4368-2386" field="selections" scope="parent" shared="true" type="max" value="1"/>
                           </constraints>
+                          <costs>
+                            <cost name="pts" typeId="51b2-306e-1021-d207" value="5"/>
+                          </costs>
                         </entryLink>
                       </entryLinks>
                       <costs>
@@ -6821,6 +6829,9 @@ While the target is within range of an objective marker, you can re-roll Wound r
                             <constraint id="3b52-8fcf-7790-77d5" field="selections" scope="parent" shared="true" type="min" value="1"/>
                             <constraint id="a341-5ff9-5b4f-c94d" field="selections" scope="parent" shared="true" type="max" value="1"/>
                           </constraints>
+                          <costs>
+                            <cost name="pts" typeId="51b2-306e-1021-d207" value="5"/>
+                          </costs>
                         </entryLink>
                       </entryLinks>
                       <costs>
@@ -6887,6 +6898,9 @@ While the target is within range of an objective marker, you can re-roll Wound r
                             <constraint id="ff5d-9314-2878-e29a" field="selections" scope="parent" shared="true" type="min" value="1"/>
                             <constraint id="aa91-cfc9-747f-98c5" field="selections" scope="parent" shared="true" type="max" value="1"/>
                           </constraints>
+                          <costs>
+                            <cost name="pts" typeId="51b2-306e-1021-d207" value="5"/>
+                          </costs>
                         </entryLink>
                       </entryLinks>
                       <costs>
@@ -6947,6 +6961,9 @@ While the target is within range of an objective marker, you can re-roll Wound r
                             <constraint id="8919-40a4-b935-599c" field="selections" scope="parent" shared="true" type="min" value="1"/>
                             <constraint id="cf85-236c-410c-3ee3" field="selections" scope="parent" shared="true" type="max" value="1"/>
                           </constraints>
+                          <costs>
+                            <cost name="pts" typeId="51b2-306e-1021-d207" value="5"/>
+                          </costs>
                         </entryLink>
                       </entryLinks>
                       <costs>
@@ -7025,6 +7042,9 @@ While the target is within range of an objective marker, you can re-roll Wound r
           </selectionEntries>
         </selectionEntryGroup>
       </selectionEntryGroups>
+      <entryLinks>
+        <entryLink name="Enhancements" id="3b4b-c93c-b52c-200f" hidden="false" import="true" targetId="647f-7033-b823-c9b8" type="selectionEntryGroup"/>
+      </entryLinks>
       <costs>
         <cost name="pts" typeId="51b2-306e-1021-d207" value="90"/>
       </costs>
@@ -7068,15 +7088,16 @@ While the target is within range of an objective marker, you can re-roll Wound r
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">When this model is destroyed, after the units embarked within it have made their emergency disembark moves, roll one D6: on a 6+, for each unit: while this unit is within 6" of this model, that unit suffers a number of mortal wounds equal to its rating.</characteristic>
           </characteristics>
         </profile>
-        <profile name="Will of the Hive Mind" id="d511-5c21-634c-8909" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
+        <profile name="Tactical Leader (Once per battle round, per army)" id="4afc-53c1-4e32-77fc" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Each time you target a friendly TYRANIDS unit within 12" of this model with a Stratagem, you can use this ability, once per battle round per army, reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Each time you target this unit with a Stratagem, you can use this ability, once per battle round per army, reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.</characteristic>
           </characteristics>
         </profile>
       </profiles>
       <infoLinks>
         <infoLink name="Shadow in the Warp" id="3035-10bb-cdb8-ddcf" hidden="false" targetId="8fb3-9af4-72df-3a00" type="rule"/>
         <infoLink name="Synapse" id="b2ee-e33a-fd26-1fa0" hidden="false" targetId="e0e2-8974-2ab6-6227" type="rule"/>
+        <infoLink name="Strategic Commander" id="4b9c-07d1-ee28-c2d6" hidden="false" targetId="6a30-bbe8-79a3-96ed" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Character" id="fed5-c231-d904-5625" hidden="false" primary="true" targetId="9cfd-1c32-585f-7d5c"/>
@@ -7105,6 +7126,9 @@ While the target is within range of an objective marker, you can re-roll Wound r
                     <constraint id="05f3-9c51-4903-5a0a" field="selections" scope="parent" shared="true" type="min" value="1"/>
                     <constraint id="268e-a407-f136-df48" field="selections" scope="parent" shared="true" type="max" value="1"/>
                   </constraints>
+                  <costs>
+                    <cost name="pts" typeId="51b2-306e-1021-d207" value="10"/>
+                  </costs>
                 </entryLink>
                 <entryLink name="Monstrous bonesword and lash whip" id="f922-63df-dfb6-353d" collective="true" hidden="false" import="true" targetId="effb-d65d-a1b1-51d6" type="selectionEntry">
                   <constraints>
@@ -7127,6 +7151,9 @@ While the target is within range of an objective marker, you can re-roll Wound r
                     <constraint id="f1b5-583d-4a51-f248" field="selections" scope="parent" shared="true" type="min" value="1"/>
                     <constraint id="22cf-921e-9950-dd6b" field="selections" scope="parent" shared="true" type="max" value="1"/>
                   </constraints>
+                  <costs>
+                    <cost name="pts" typeId="51b2-306e-1021-d207" value="10"/>
+                  </costs>
                 </entryLink>
                 <entryLink name="Monstrous scything talons" id="5044-3055-2099-7ef3" collective="true" hidden="false" import="true" targetId="59a4-4504-cb52-93b1" type="selectionEntry">
                   <constraints>
@@ -7959,12 +7986,12 @@ While the target is within range of an objective marker, you can re-roll Wound r
         <profile name="Heavy venom cannon" id="ad0b-784a-16ac-6fcf" hidden="false" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons">
           <characteristics>
             <characteristic name="Range" typeId="9896-9419-16a1-92fc">36"</characteristic>
-            <characteristic name="A" typeId="3bb-c35f-f54-fb08">D3</characteristic>
+            <characteristic name="A" typeId="3bb-c35f-f54-fb08">2</characteristic>
             <characteristic name="BS" typeId="94d-8a98-cf90-183e">2+</characteristic>
-            <characteristic name="S" typeId="2229-f494-25db-c5d3">9</characteristic>
-            <characteristic name="AP" typeId="9ead-8a10-520-de15">-2</characteristic>
-            <characteristic name="D" typeId="a354-c1c8-a745-f9e3">3</characteristic>
-            <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Blast</characteristic>
+            <characteristic name="S" typeId="2229-f494-25db-c5d3">12</characteristic>
+            <characteristic name="AP" typeId="9ead-8a10-520-de15">-3</characteristic>
+            <characteristic name="D" typeId="a354-c1c8-a745-f9e3">D3+3</characteristic>
+            <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c"></characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -8013,12 +8040,12 @@ While the target is within range of an objective marker, you can re-roll Wound r
         <profile name="Stranglethorn cannon" id="061b-69d5-31fc-fc4d" hidden="false" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons">
           <characteristics>
             <characteristic name="Range" typeId="9896-9419-16a1-92fc">36"</characteristic>
-            <characteristic name="A" typeId="3bb-c35f-f54-fb08">D6+1</characteristic>
+            <characteristic name="A" typeId="3bb-c35f-f54-fb08">4</characteristic>
             <characteristic name="BS" typeId="94d-8a98-cf90-183e">2+</characteristic>
-            <characteristic name="S" typeId="2229-f494-25db-c5d3">7</characteristic>
-            <characteristic name="AP" typeId="9ead-8a10-520-de15">-1</characteristic>
+            <characteristic name="S" typeId="2229-f494-25db-c5d3">8</characteristic>
+            <characteristic name="AP" typeId="9ead-8a10-520-de15">-2</characteristic>
             <characteristic name="D" typeId="a354-c1c8-a745-f9e3">2</characteristic>
-            <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Blast</characteristic>
+            <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Blast 2</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -8289,7 +8316,7 @@ While the target is within range of an objective marker, you can re-roll Wound r
             <characteristic name="Range" typeId="9896-9419-16a1-92fc">36"</characteristic>
             <characteristic name="A" typeId="3bb-c35f-f54-fb08">D6+3</characteristic>
             <characteristic name="BS" typeId="94d-8a98-cf90-183e">3+</characteristic>
-            <characteristic name="S" typeId="2229-f494-25db-c5d3">9</characteristic>
+            <characteristic name="S" typeId="2229-f494-25db-c5d3">10</characteristic>
             <characteristic name="AP" typeId="9ead-8a10-520-de15">-3</characteristic>
             <characteristic name="D" typeId="a354-c1c8-a745-f9e3">3</characteristic>
             <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Blast, Heavy</characteristic>
@@ -8799,7 +8826,7 @@ While the target is within range of an objective marker, you can re-roll Wound r
             <characteristic name="WS" typeId="95d1-95f-45b4-11d6">2+</characteristic>
             <characteristic name="S" typeId="ab33-d393-96ce-ccba">6</characteristic>
             <characteristic name="AP" typeId="41a0-1301-112a-e2f2">-2</characteristic>
-            <characteristic name="D" typeId="3254-9fe6-d824-513e">2</characteristic>
+            <characteristic name="D" typeId="3254-9fe6-d824-513e">3</characteristic>
             <characteristic name="Keywords" typeId="893f-9000-ccf7-648e">Devastating Wounds, Twin-linked</characteristic>
           </characteristics>
         </profile>
@@ -8819,42 +8846,6 @@ While the target is within range of an objective marker, you can re-roll Wound r
             <characteristic name="AP" typeId="41a0-1301-112a-e2f2">-1</characteristic>
             <characteristic name="D" typeId="3254-9fe6-d824-513e">2</characteristic>
             <characteristic name="Keywords" typeId="893f-9000-ccf7-648e"></characteristic>
-          </characteristics>
-        </profile>
-      </profiles>
-      <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="0"/>
-      </costs>
-    </selectionEntry>
-    <selectionEntry name="Twin heavy venom cannon" id="1b79-a02e-5101-25f9" hidden="false" import="true" type="upgrade">
-      <profiles>
-        <profile name="Twin heavy venom cannon" id="f0a1-71a9-68d6-6392" hidden="false" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons">
-          <characteristics>
-            <characteristic name="Range" typeId="9896-9419-16a1-92fc">36"</characteristic>
-            <characteristic name="A" typeId="3bb-c35f-f54-fb08">D3</characteristic>
-            <characteristic name="BS" typeId="94d-8a98-cf90-183e">3+</characteristic>
-            <characteristic name="S" typeId="2229-f494-25db-c5d3">9</characteristic>
-            <characteristic name="AP" typeId="9ead-8a10-520-de15">-2</characteristic>
-            <characteristic name="D" typeId="a354-c1c8-a745-f9e3">3</characteristic>
-            <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Blast, Twin-linked</characteristic>
-          </characteristics>
-        </profile>
-      </profiles>
-      <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="0"/>
-      </costs>
-    </selectionEntry>
-    <selectionEntry name="Twin stranglethorn cannon" id="109b-84f8-daf5-a67f" hidden="false" import="true" type="upgrade">
-      <profiles>
-        <profile name="Twin stranglethorn cannon" id="0df8-865e-039d-0004" hidden="false" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons">
-          <characteristics>
-            <characteristic name="Range" typeId="9896-9419-16a1-92fc">36"</characteristic>
-            <characteristic name="A" typeId="3bb-c35f-f54-fb08">D6+1</characteristic>
-            <characteristic name="BS" typeId="94d-8a98-cf90-183e">2+</characteristic>
-            <characteristic name="S" typeId="2229-f494-25db-c5d3">7</characteristic>
-            <characteristic name="AP" typeId="9ead-8a10-520-de15">-1</characteristic>
-            <characteristic name="D" typeId="a354-c1c8-a745-f9e3">2</characteristic>
-            <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Blast, Twin-linked</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -9013,7 +9004,7 @@ While the target is within range of an objective marker, you can re-roll Wound r
             <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
             <characteristic name="A" typeId="2337-daa1-6682-b110">4</characteristic>
             <characteristic name="WS" typeId="95d1-95f-45b4-11d6">2+</characteristic>
-            <characteristic name="S" typeId="ab33-d393-96ce-ccba">4</characteristic>
+            <characteristic name="S" typeId="ab33-d393-96ce-ccba">6</characteristic>
             <characteristic name="AP" typeId="41a0-1301-112a-e2f2">-2</characteristic>
             <characteristic name="D" typeId="3254-9fe6-d824-513e">1</characteristic>
             <characteristic name="Keywords" typeId="893f-9000-ccf7-648e"></characteristic>
@@ -9498,25 +9489,25 @@ While the target is within range of an objective marker, you can re-roll Wound r
     </selectionEntry>
     <selectionEntry name="Old One Eye's claws and talons" id="f1fb-e2b5-7cde-8777" hidden="false" import="true" type="upgrade">
       <profiles>
-        <profile name="➤ Old One Eye's claws and talons - Sweep" id="9926-6b3a-87b5-e32a" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
-          <characteristics>
-            <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
-            <characteristic name="A" typeId="2337-daa1-6682-b110">12</characteristic>
-            <characteristic name="WS" typeId="95d1-95f-45b4-11d6">3+</characteristic>
-            <characteristic name="S" typeId="ab33-d393-96ce-ccba">6</characteristic>
-            <characteristic name="AP" typeId="41a0-1301-112a-e2f2">-1</characteristic>
-            <characteristic name="D" typeId="3254-9fe6-d824-513e">1</characteristic>
-            <characteristic name="Keywords" typeId="893f-9000-ccf7-648e"></characteristic>
-          </characteristics>
-        </profile>
-        <profile name="➤ Old One Eye's claws and talons - Strike" id="936e-3bcf-6f6d-a7d2" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
+        <profile name="➤ Old One Eye's claws and talons - strike" id="9926-6b3a-87b5-e32a" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
           <characteristics>
             <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
             <characteristic name="A" typeId="2337-daa1-6682-b110">6</characteristic>
-            <characteristic name="WS" typeId="95d1-95f-45b4-11d6">3+</characteristic>
+            <characteristic name="WS" typeId="95d1-95f-45b4-11d6">2+</characteristic>
             <characteristic name="S" typeId="ab33-d393-96ce-ccba">14</characteristic>
             <characteristic name="AP" typeId="41a0-1301-112a-e2f2">-3</characteristic>
             <characteristic name="D" typeId="3254-9fe6-d824-513e">D6+1</characteristic>
+            <characteristic name="Keywords" typeId="893f-9000-ccf7-648e"></characteristic>
+          </characteristics>
+        </profile>
+        <profile name="➤ Old One Eye's claws and talons - sweep" id="936e-3bcf-6f6d-a7d2" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
+          <characteristics>
+            <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
+            <characteristic name="A" typeId="2337-daa1-6682-b110">12</characteristic>
+            <characteristic name="WS" typeId="95d1-95f-45b4-11d6">2+</characteristic>
+            <characteristic name="S" typeId="ab33-d393-96ce-ccba">6</characteristic>
+            <characteristic name="AP" typeId="41a0-1301-112a-e2f2">-1</characteristic>
+            <characteristic name="D" typeId="3254-9fe6-d824-513e">2</characteristic>
             <characteristic name="Keywords" typeId="893f-9000-ccf7-648e"></characteristic>
           </characteristics>
         </profile>
@@ -9614,7 +9605,7 @@ While the target is within range of an objective marker, you can re-roll Wound r
           <characteristics>
             <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
             <characteristic name="A" typeId="2337-daa1-6682-b110">4</characteristic>
-            <characteristic name="WS" typeId="95d1-95f-45b4-11d6">4+</characteristic>
+            <characteristic name="WS" typeId="95d1-95f-45b4-11d6">3+</characteristic>
             <characteristic name="S" typeId="ab33-d393-96ce-ccba">12</characteristic>
             <characteristic name="AP" typeId="41a0-1301-112a-e2f2">-3</characteristic>
             <characteristic name="D" typeId="3254-9fe6-d824-513e">D6+1</characteristic>
@@ -9632,7 +9623,7 @@ While the target is within range of an objective marker, you can re-roll Wound r
           <characteristics>
             <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
             <characteristic name="A" typeId="2337-daa1-6682-b110">2</characteristic>
-            <characteristic name="WS" typeId="95d1-95f-45b4-11d6">4+</characteristic>
+            <characteristic name="WS" typeId="95d1-95f-45b4-11d6">3+</characteristic>
             <characteristic name="S" typeId="ab33-d393-96ce-ccba">9</characteristic>
             <characteristic name="AP" typeId="41a0-1301-112a-e2f2">-2</characteristic>
             <characteristic name="D" typeId="3254-9fe6-d824-513e">3</characteristic>
@@ -9650,7 +9641,7 @@ While the target is within range of an objective marker, you can re-roll Wound r
           <characteristics>
             <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
             <characteristic name="A" typeId="2337-daa1-6682-b110">6</characteristic>
-            <characteristic name="WS" typeId="95d1-95f-45b4-11d6">4+</characteristic>
+            <characteristic name="WS" typeId="95d1-95f-45b4-11d6">3+</characteristic>
             <characteristic name="S" typeId="ab33-d393-96ce-ccba">9</characteristic>
             <characteristic name="AP" typeId="41a0-1301-112a-e2f2">-2</characteristic>
             <characteristic name="D" typeId="3254-9fe6-d824-513e">3</characteristic>
@@ -9703,12 +9694,12 @@ While the target is within range of an objective marker, you can re-roll Wound r
         <profile name="Heavy venom cannon" id="e588-c26b-8b5b-2298" hidden="false" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons">
           <characteristics>
             <characteristic name="Range" typeId="9896-9419-16a1-92fc">36"</characteristic>
-            <characteristic name="A" typeId="3bb-c35f-f54-fb08">D3</characteristic>
+            <characteristic name="A" typeId="3bb-c35f-f54-fb08">2</characteristic>
             <characteristic name="BS" typeId="94d-8a98-cf90-183e">4+</characteristic>
-            <characteristic name="S" typeId="2229-f494-25db-c5d3">9</characteristic>
-            <characteristic name="AP" typeId="9ead-8a10-520-de15">-2</characteristic>
-            <characteristic name="D" typeId="a354-c1c8-a745-f9e3">3</characteristic>
-            <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Blast</characteristic>
+            <characteristic name="S" typeId="2229-f494-25db-c5d3">12</characteristic>
+            <characteristic name="AP" typeId="9ead-8a10-520-de15">-3</characteristic>
+            <characteristic name="D" typeId="a354-c1c8-a745-f9e3">D3+3</characteristic>
+            <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c"></characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -9721,12 +9712,12 @@ While the target is within range of an objective marker, you can re-roll Wound r
         <profile name="Stranglethorn cannon" id="4762-760e-4725-2499" hidden="false" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons">
           <characteristics>
             <characteristic name="Range" typeId="9896-9419-16a1-92fc">36"</characteristic>
-            <characteristic name="A" typeId="3bb-c35f-f54-fb08">D6+1</characteristic>
+            <characteristic name="A" typeId="3bb-c35f-f54-fb08">4</characteristic>
             <characteristic name="BS" typeId="94d-8a98-cf90-183e">4+</characteristic>
-            <characteristic name="S" typeId="2229-f494-25db-c5d3">7</characteristic>
-            <characteristic name="AP" typeId="9ead-8a10-520-de15">-1</characteristic>
+            <characteristic name="S" typeId="2229-f494-25db-c5d3">8</characteristic>
+            <characteristic name="AP" typeId="9ead-8a10-520-de15">-2</characteristic>
             <characteristic name="D" typeId="a354-c1c8-a745-f9e3">2</characteristic>
-            <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Blast</characteristic>
+            <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Blast 2</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -9996,7 +9987,7 @@ While a friendly MONSTER TYRANIDS unit is not Battle-shocked, unless that unit i
               </categoryLinks>
               <costs>
                 <cost name="pts" typeId="51b2-306e-1021-d207" value="0"/>
-                <cost name="Detachment Points" typeId="82ae-1066-5107-6ae0" value="2"/>
+                <cost name="Detachment Points" typeId="82ae-1066-5107-6ae0" value="1"/>
               </costs>
             </selectionEntry>
             <selectionEntry name="Vanguard Onslaught" id="f773-f91c-2999-c7e1" hidden="false" import="true" type="upgrade">
@@ -10546,7 +10537,7 @@ Improve the Strength characteristic of melee weapons equipped by this model by 1
           <profiles>
             <profile name="Enraged Reserves" id="5f78-94c2-223f-9e80" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
               <characteristics>
-                <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Before this model is removed from play, while making melee attacks, unless this model has fought this phase, roll one D6. On a 3+, leave that model on the battlefield; after the attacking unit has finished making its attacks, it can fight. Remove it after it has fought.</characteristic>
+                <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Before this model is removed from play, while making melee attacks, unless this model has fought this phase, roll one D6. On a 2+, leave that model on the battlefield; after the attacking unit has finished making its attacks, it can fight. Remove it after it has fought.</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -10555,7 +10546,7 @@ Improve the Strength characteristic of melee weapons equipped by this model by 1
             <cost name="Enhancements" typeId="f759-1bc4-cb3a-f0d2" value="1"/>
           </costs>
         </selectionEntry>
-        <selectionEntry name="Null Nodules" id="a871-eedb-51f1-d830" import="true" type="upgrade" hidden="false">
+        <selectionEntry name="Null Nodules" id="3c8a-d39c-a607-59c2" import="true" type="upgrade" hidden="false">
           <modifiers>
             <modifier field="hidden" type="set" value="true">
               <conditions>
@@ -10563,25 +10554,19 @@ Improve the Strength characteristic of melee weapons equipped by this model by 1
               </conditions>
             </modifier>
             <modifier field="hidden" type="set" value="true">
-              <conditionGroups>
-                <conditionGroup type="and">
-                  <conditions>
-                    <condition childId="fa68-fcb9-38c-cd0f" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
-                    <condition childId="1ae1-ed96-5100-eda5" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
-                    <condition childId="cd6d-87b3-125a-f372" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
-                    <condition childId="3e96-8098-3401-77af" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
-                  </conditions>
-                </conditionGroup>
-              </conditionGroups>
+              <conditions>
+                <condition childId="9efd-5564-f0f5-21ea" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
             </modifier>
           </modifiers>
           <constraints>
-            <constraint id="12ac-cafd-4c4f-1d48" field="selections" includeChildForces="true" includeChildSelections="true" scope="roster" shared="true" type="max" value="1"/>
+            <constraint id="9073-286d-1f2f-d152" field="selections" includeChildForces="true" includeChildSelections="true" scope="roster" shared="true" type="max" value="3"/>
           </constraints>
           <profiles>
-            <profile name="Null Nodules" id="75ff-6832-7fce-12cb" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
+            <profile name="Null Nodules" id="536f-c633-a30d-f1b4" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
               <characteristics>
-                <characteristic name="Description" typeId="9b8f-694b-e5e-b573">When damage is allocated, you can use this ability, once per battle per model, until the end of the phase, this model has Feel No Pain 5+ against Psychic Attacks.</characteristic>
+                <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Improve this unit's Ballistic Skill characteristic by 1.
+Applies to: CARNIFEXES units.</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -11404,6 +11389,9 @@ Add 1 to the Strength characteristic of melee weapons equipped by friendly units
     </rule>
     <rule name="Shadow in the Warp" id="8fb3-9af4-72df-3a00" hidden="false">
       <description>Enemy units within 6" must take a Battle-shock test.</description>
+    </rule>
+    <rule name="Strategic Commander" id="6a30-bbe8-79a3-96ed" hidden="false">
+      <description>At the start of the battle round, while this model has the Strategic Commander ability and this model is the Warlord, you gain 1 CP.</description>
     </rule>
   </sharedRules>
   <catalogueLinks>

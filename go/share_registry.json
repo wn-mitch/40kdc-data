@@ -1,5 +1,5 @@
 {
-  "version": 42,
+  "version": 43,
   "kinds": {
     "faction": [
       "adepta-sororitas",
@@ -5573,7 +5573,9 @@
       "shoota-ardmob-boyz",
       "slugga-ardmob-boyz",
       "slugga-ardmob-boyz-2",
-      "webber-inquisitors-hand-vigilant-squad"
+      "webber-inquisitors-hand-vigilant-squad",
+      "heavy-venom-cannon-harpy",
+      "stranglethorn-cannon-harpy"
     ],
     "enhancement": [
       "a-chink-in-their-armour",
@@ -8593,7 +8595,8 @@
       "sally-forth-solar-watch-adeptus-custodes",
       "shroud-of-the-hidden-blade-auric-champions-adeptus-custodes",
       "superior-creation-auric-champions-adeptus-custodes",
-      "unstoppable-destroyer-shadowkeepers-adeptus-custodes"
+      "unstoppable-destroyer-shadowkeepers-adeptus-custodes",
+      "enhanced-senses-upgrade-crusher-stampede-tyranids"
     ],
     "ally_rule": [
       "brood-brothers",
@@ -12325,6 +12328,7 @@
     "nomadic-hunter-kroot-hunting-pack",
     "nose-drill",
     "null-nodules-crusher-stampede",
+    "null-nodules-crusher-stampede-tyranids",
     "nurglings-claws-and-teeth",
     "oath-of-macragge-blade-of-ultramar",
     "oathbound-examplar-companions-of-vehemence",

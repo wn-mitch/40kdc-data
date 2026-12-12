@@ -62,15 +62,15 @@
       }
     },
     "weapon": {
-      "entities": 3691,
-      "with_external_refs": 3612,
+      "entities": 3693,
+      "with_external_refs": 3614,
       "covered_entities_by_namespace": {
-        "bsdata": 2917,
-        "mfm": 3595
+        "bsdata": 2919,
+        "mfm": 3597
       },
       "references_by_namespace": {
-        "bsdata": 3767,
-        "mfm": 5287
+        "bsdata": 3769,
+        "mfm": 5291
       }
     },
     "wargear": {
@@ -204,6 +204,22 @@
           "entity_type": "weapon",
           "id": "laspistol-death-korps-of-krieg",
           "faction_id": "astra-militarum"
+        }
+      ]
+    },
+    {
+      "namespace": "bsdata",
+      "id": "1504-4096-b992-65c3",
+      "targets": [
+        {
+          "entity_type": "weapon",
+          "id": "heavy-venom-cannon",
+          "faction_id": "tyranids"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "heavy-venom-cannon-harpy",
+          "faction_id": "tyranids"
         }
       ]
     },
@@ -6179,6 +6195,22 @@
     },
     {
       "namespace": "bsdata",
+      "id": "b9ec-cb81-44f6-49",
+      "targets": [
+        {
+          "entity_type": "weapon",
+          "id": "stranglethorn-cannon",
+          "faction_id": "tyranids"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "stranglethorn-cannon-harpy",
+          "faction_id": "tyranids"
+        }
+      ]
+    },
+    {
+      "namespace": "bsdata",
       "id": "ba38-62d3-698a-3f35",
       "targets": [
         {
@@ -9556,6 +9588,22 @@
     },
     {
       "namespace": "mfm",
+      "id": "06831dcc-838d-49ba-ae72-c1da9a23e3f0",
+      "targets": [
+        {
+          "entity_type": "weapon",
+          "id": "stranglethorn-cannon",
+          "faction_id": "tyranids"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "stranglethorn-cannon-harpy",
+          "faction_id": "tyranids"
+        }
+      ]
+    },
+    {
+      "namespace": "mfm",
       "id": "068a3202-65f1-447c-bad0-62ef1a5e27dd",
       "targets": [
         {
@@ -11321,6 +11369,22 @@
           "entity_type": "weapon",
           "id": "twin-pulse-blaster-drone",
           "faction_id": "tau-empire"
+        }
+      ]
+    },
+    {
+      "namespace": "mfm",
+      "id": "18dc6207-8fcd-4e7c-a554-11648ac49b7f",
+      "targets": [
+        {
+          "entity_type": "weapon",
+          "id": "heavy-venom-cannon",
+          "faction_id": "tyranids"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "heavy-venom-cannon-harpy",
+          "faction_id": "tyranids"
         }
       ]
     },
@@ -20317,6 +20381,22 @@
     },
     {
       "namespace": "mfm",
+      "id": "9e64fea5-0e6b-454e-aaf8-b2fb8be802a4",
+      "targets": [
+        {
+          "entity_type": "weapon",
+          "id": "stranglethorn-cannon-harpy",
+          "faction_id": "tyranids"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "twin-stranglethorn-cannon",
+          "faction_id": "tyranids"
+        }
+      ]
+    },
+    {
+      "namespace": "mfm",
       "id": "9f845a28-36b3-4775-9eb9-d521bc3d7501",
       "targets": [
         {
@@ -25464,6 +25544,22 @@
           "entity_type": "weapon",
           "id": "burst-cannon-commander-in-enforcer-battlesuit",
           "faction_id": "tau-empire"
+        }
+      ]
+    },
+    {
+      "namespace": "mfm",
+      "id": "ec87beb7-295b-4f08-bbf0-378918e020e5",
+      "targets": [
+        {
+          "entity_type": "weapon",
+          "id": "heavy-venom-cannon-harpy",
+          "faction_id": "tyranids"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "twin-heavy-venom-cannon",
+          "faction_id": "tyranids"
         }
       ]
     },
