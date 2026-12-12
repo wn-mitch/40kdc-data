@@ -4318,7 +4318,23 @@
     }
   },
   {
-    "caseId": "air-caste-colossus-tau-empire#90",
+    "caseId": "aid-unlooked-for-adeptus-astartes#90",
+    "effect": {
+      "type": "army-rule",
+      "target": "this-unit",
+      "modifier": {
+        "rule": "enhancement-forbidden"
+      }
+    },
+    "scope": {
+      "duration": "permanent"
+    },
+    "expected": {
+      "text": "This unit cannot be given Enhancements."
+    }
+  },
+  {
+    "caseId": "air-caste-colossus-tau-empire#91",
     "effect": {
       "type": "cost-modifier",
       "target": "this-unit",
@@ -4344,7 +4360,7 @@
     }
   },
   {
-    "caseId": "airborne-predator-emperors-children#91",
+    "caseId": "airborne-predator-emperors-children#92",
     "effect": {
       "type": "select-units",
       "selector": {
@@ -4443,7 +4459,7 @@
     }
   },
   {
-    "caseId": "alien-physiology-warrior-bioform-onslaught-tyranids#92",
+    "caseId": "alien-physiology-warrior-bioform-onslaught-tyranids#93",
     "effect": {
       "type": "conditional",
       "condition": {
@@ -4493,7 +4509,7 @@
     }
   },
   {
-    "caseId": "all-is-rot-tallyband-summoners-death-guard#93",
+    "caseId": "all-is-rot-tallyband-summoners-death-guard#94",
     "effect": {
       "type": "sequence",
       "steps": [
@@ -4565,7 +4581,7 @@
     }
   },
   {
-    "caseId": "all-seeing-mutant-hordes-thousand-sons#94",
+    "caseId": "all-seeing-mutant-hordes-thousand-sons#95",
     "effect": {
       "type": "sequence",
       "steps": [
@@ -4643,7 +4659,7 @@
     }
   },
   {
-    "caseId": "alliance-of-agony-drukhari#95",
+    "caseId": "alliance-of-agony-drukhari#96",
     "effect": {
       "type": "sequence",
       "steps": [
@@ -4774,7 +4790,7 @@
     }
   },
   {
-    "caseId": "along-shadowed-trails-outlander-claw-genestealer-cults#96",
+    "caseId": "along-shadowed-trails-outlander-claw-genestealer-cults#97",
     "effect": {
       "type": "marker",
       "target": "this-unit",
@@ -4798,7 +4814,7 @@
     }
   },
   {
-    "caseId": "alpha-leader-tyranids#97",
+    "caseId": "alpha-leader-tyranids#98",
     "effect": {
       "type": "conditional",
       "condition": {
@@ -4825,7 +4841,7 @@
     }
   },
   {
-    "caseId": "alpha-warrior-winged-tyranid-prime-tyranids#98",
+    "caseId": "alpha-warrior-winged-tyranid-prime-tyranids#99",
     "effect": {
       "type": "conditional",
       "condition": {
@@ -4858,7 +4874,7 @@
     }
   },
   {
-    "caseId": "altered-reality-chaos-daemons#99",
+    "caseId": "altered-reality-chaos-daemons#100",
     "effect": {
       "type": "roll-result",
       "target": "this-unit",
@@ -4902,7 +4918,7 @@
     }
   },
   {
-    "caseId": "amulet-of-auto-chastisement-ordo-xenos-alien-hunters-agents-of-the-imperium#100",
+    "caseId": "amulet-of-auto-chastisement-ordo-xenos-alien-hunters-agents-of-the-imperium#101",
     "effect": {
       "type": "select-units",
       "selector": {
@@ -5028,7 +5044,7 @@
     }
   },
   {
-    "caseId": "amulet-of-tainted-vigour-chaos-cult-chaos-space-marines#101",
+    "caseId": "amulet-of-tainted-vigour-chaos-cult-chaos-space-marines#102",
     "effect": {
       "type": "conditional",
       "condition": {
@@ -5074,7 +5090,7 @@
     }
   },
   {
-    "caseId": "an-honourable-death-in-combat-blood-angels#102",
+    "caseId": "an-honourable-death-in-combat-blood-angels#103",
     "effect": {
       "type": "choice",
       "options": [
@@ -5134,7 +5150,7 @@
     }
   },
   {
-    "caseId": "analytic-reprisals-eradication-cohort-adeptus-mechanicus#103",
+    "caseId": "analytic-reprisals-eradication-cohort-adeptus-mechanicus#104",
     "effect": {
       "type": "sequence",
       "steps": [
@@ -5200,7 +5216,7 @@
     }
   },
   {
-    "caseId": "anathema-blademastery-null-maiden-vigil-adeptus-custodes#104",
+    "caseId": "anathema-blademastery-null-maiden-vigil-adeptus-custodes#105",
     "effect": {
       "type": "choice",
       "options": [
@@ -5257,7 +5273,7 @@
     }
   },
   {
-    "caseId": "ancestral-crest-needgaard-oathband-leagues-of-votann#105",
+    "caseId": "ancestral-crest-needgaard-oathband-leagues-of-votann#106",
     "effect": {
       "type": "sequence",
       "steps": [
@@ -5302,7 +5318,7 @@
     }
   },
   {
-    "caseId": "ancestral-fortune-leagues-of-votann#106",
+    "caseId": "ancestral-fortune-leagues-of-votann#107",
     "effect": {
       "type": "sequence",
       "steps": [
@@ -5361,7 +5377,7 @@
     }
   },
   {
-    "caseId": "ancestral-sentence-needgaard-oathband-leagues-of-votann#107",
+    "caseId": "ancestral-sentence-needgaard-oathband-leagues-of-votann#108",
     "effect": {
       "type": "sequence",
       "steps": [
@@ -5463,7 +5479,7 @@
     }
   },
   {
-    "caseId": "ancient-collector-necrons#108",
+    "caseId": "ancient-collector-necrons#109",
     "effect": {
       "type": "conditional",
       "condition": {
@@ -5526,7 +5542,7 @@
     }
   },
   {
-    "caseId": "ancient-cover-necrons#109",
+    "caseId": "ancient-cover-necrons#110",
     "effect": {
       "type": "conditional",
       "condition": {
@@ -5568,7 +5584,7 @@
     }
   },
   {
-    "caseId": "angelic-judgement-adepta-sororitas#110",
+    "caseId": "angelic-judgement-adepta-sororitas#111",
     "effect": {
       "type": "ability-grant",
       "target": {
@@ -5689,7 +5705,7 @@
     }
   },
   {
-    "caseId": "angelic-terror-sanguinary-spearhead-blood-angels#111",
+    "caseId": "angelic-terror-sanguinary-spearhead-blood-angels#112",
     "effect": {
       "type": "select-units",
       "selector": {
@@ -5732,7 +5748,7 @@
     }
   },
   {
-    "caseId": "angelic-visage-blood-angels#112",
+    "caseId": "angelic-visage-blood-angels#113",
     "effect": {
       "type": "conditional",
       "condition": {
@@ -5759,7 +5775,7 @@
     }
   },
   {
-    "caseId": "angels-defiant-fist-of-the-god-emperor-black-templars#113",
+    "caseId": "angels-defiant-fist-of-the-god-emperor-black-templars#114",
     "effect": {
       "type": "conditional",
       "condition": {
@@ -5809,7 +5825,7 @@
     }
   },
   {
-    "caseId": "anguish-of-the-unredeemed-adepta-sororitas#114",
+    "caseId": "anguish-of-the-unredeemed-adepta-sororitas#115",
     "effect": {
       "type": "act-on-death",
       "target": "event-object",
@@ -5853,7 +5869,7 @@
     }
   },
   {
-    "caseId": "animalistic-rage-houndpack-lance-chaos-knights#115",
+    "caseId": "animalistic-rage-houndpack-lance-chaos-knights#116",
     "effect": {
       "type": "choice",
       "choice_label": "rage-attack",
@@ -5957,7 +5973,7 @@
     }
   },
   {
-    "caseId": "animus-curse-cryptek-conclave-necrons#116",
+    "caseId": "animus-curse-cryptek-conclave-necrons#117",
     "effect": {
       "type": "sequence",
       "steps": [
@@ -6012,7 +6028,7 @@
     }
   },
   {
-    "caseId": "animus-damper-pantheon-of-woe-necrons#117",
+    "caseId": "animus-damper-pantheon-of-woe-necrons#118",
     "effect": {
       "type": "select-units",
       "selector": {
@@ -6111,7 +6127,7 @@
     }
   },
   {
-    "caseId": "annihilation-protocol-necrons#118",
+    "caseId": "annihilation-protocol-necrons#119",
     "effect": {
       "type": "sequence",
       "steps": [
@@ -6210,7 +6226,7 @@
     }
   },
   {
-    "caseId": "annihilator-chaos-space-marines#119",
+    "caseId": "annihilator-chaos-space-marines#120",
     "effect": {
       "type": "conditional",
       "condition": {
@@ -6248,7 +6264,7 @@
     }
   },
   {
-    "caseId": "anvil-of-endurance-space-wolves#120",
+    "caseId": "anvil-of-endurance-space-wolves#121",
     "effect": {
       "type": "act-on-death",
       "target": "event-object",
@@ -6302,7 +6318,7 @@
     }
   },
   {
-    "caseId": "apoplectic-clarity-brazen-engines-world-eaters#121",
+    "caseId": "apoplectic-clarity-brazen-engines-world-eaters#122",
     "effect": {
       "type": "sequence",
       "steps": [
@@ -6357,7 +6373,7 @@
     }
   },
   {
-    "caseId": "apothecarys-narthecium-grey-knights#122",
+    "caseId": "apothecarys-narthecium-grey-knights#123",
     "effect": {
       "type": "conditional",
       "condition": {
@@ -6414,7 +6430,7 @@
     }
   },
   {
-    "caseId": "aquila-commander-adeptus-custodes#123",
+    "caseId": "aquila-commander-adeptus-custodes#124",
     "effect": {
       "type": "conditional",
       "condition": {
@@ -6461,7 +6477,7 @@
     }
   },
   {
-    "caseId": "aquilan-eye-grizzled-company-astra-militarum#124",
+    "caseId": "aquilan-eye-grizzled-company-astra-militarum#125",
     "effect": {
       "type": "ability-modifier",
       "target": "this-model",
@@ -6520,7 +6536,7 @@
     }
   },
   {
-    "caseId": "aquiline-prow-astra-militarum#125",
+    "caseId": "aquiline-prow-astra-militarum#126",
     "effect": {
       "type": "select-units",
       "selector": {
@@ -6611,7 +6627,7 @@
     }
   },
   {
-    "caseId": "arbites-medi-kit-agents-of-the-imperium#126",
+    "caseId": "arbites-medi-kit-agents-of-the-imperium#127",
     "effect": {
       "type": "conditional",
       "condition": {
@@ -6663,7 +6679,7 @@
     }
   },
   {
-    "caseId": "arcane-might-hexwarp-thrallband-thousand-sons#127",
+    "caseId": "arcane-might-hexwarp-thrallband-thousand-sons#128",
     "effect": {
       "type": "sequence",
       "steps": [
@@ -6742,7 +6758,7 @@
     }
   },
   {
-    "caseId": "arcane-shield-thousand-sons#128",
+    "caseId": "arcane-shield-thousand-sons#129",
     "effect": {
       "type": "conditional",
       "condition": {
@@ -6768,7 +6784,7 @@
     }
   },
   {
-    "caseId": "arcane-thralls-aura-rubricae-phalanx-thousand-sons#129",
+    "caseId": "arcane-thralls-aura-rubricae-phalanx-thousand-sons#130",
     "effect": {
       "type": "aura",
       "target": "friendly-within-aura",
@@ -6805,7 +6821,7 @@
     }
   },
   {
-    "caseId": "arcane-venting-sekhetar-cohort-thousand-sons#130",
+    "caseId": "arcane-venting-sekhetar-cohort-thousand-sons#131",
     "effect": {
       "type": "select-objective",
       "selector": {
@@ -6860,7 +6876,7 @@
     }
   },
   {
-    "caseId": "architect-of-ruin-chaos-space-marines#131",
+    "caseId": "architect-of-ruin-chaos-space-marines#132",
     "effect": {
       "type": "ability-part",
       "trigger": {
@@ -6937,7 +6953,7 @@
     }
   },
   {
-    "caseId": "archon-of-the-poisoned-tongue-drukhari#132",
+    "caseId": "archon-of-the-poisoned-tongue-drukhari#133",
     "effect": {
       "type": "conditional",
       "condition": {
@@ -7047,7 +7063,7 @@
     }
   },
   {
-    "caseId": "archons-will-drukhari#133",
+    "caseId": "archons-will-drukhari#134",
     "effect": {
       "type": "conditional",
       "condition": {
@@ -7139,7 +7155,7 @@
     }
   },
   {
-    "caseId": "ard-as-nails-orks#134",
+    "caseId": "ard-as-nails-orks#135",
     "effect": {
       "type": "sequence",
       "steps": [
@@ -7255,7 +7271,7 @@
     }
   },
   {
-    "caseId": "argath-the-king-of-blades-daemonic-incursion-chaos-daemons#135",
+    "caseId": "argath-the-king-of-blades-daemonic-incursion-chaos-daemons#136",
     "effect": {
       "type": "sequence",
       "steps": [
@@ -7350,7 +7366,7 @@
     }
   },
   {
-    "caseId": "argent-wrath-sanctic-spearhead-grey-knights#136",
+    "caseId": "argent-wrath-sanctic-spearhead-grey-knights#137",
     "effect": {
       "type": "aura",
       "target": "enemy-within-aura",
@@ -7395,7 +7411,7 @@
     }
   },
   {
-    "caseId": "arisen-tyrant-hypercrypt-legion-necrons#137",
+    "caseId": "arisen-tyrant-hypercrypt-legion-necrons#138",
     "effect": {
       "type": "sequence",
       "steps": [
@@ -7450,7 +7466,7 @@
     }
   },
   {
-    "caseId": "armour-obliteration-astra-militarum#138",
+    "caseId": "armour-obliteration-astra-militarum#139",
     "effect": {
       "type": "conditional",
       "condition": {
@@ -7480,7 +7496,7 @@
     }
   },
   {
-    "caseId": "armour-of-corruption-warpstrike-champions-chaos-space-marines#139",
+    "caseId": "armour-of-corruption-warpstrike-champions-chaos-space-marines#140",
     "effect": {
       "type": "damage-reduction",
       "target": "this-unit",
@@ -7518,7 +7534,7 @@
     }
   },
   {
-    "caseId": "armour-of-faith-black-templars#140",
+    "caseId": "armour-of-faith-black-templars#141",
     "effect": {
       "type": "damage-reduction",
       "target": "this-model",
@@ -7538,7 +7554,7 @@
     }
   },
   {
-    "caseId": "armoured-aegis-sanctic-spearhead-grey-knights#141",
+    "caseId": "armoured-aegis-sanctic-spearhead-grey-knights#142",
     "effect": {
       "type": "heal",
       "target": "this-unit",
@@ -7555,7 +7571,7 @@
     }
   },
   {
-    "caseId": "armoured-impact-gravis-linebreaker-force-adeptus-astartes#142",
+    "caseId": "armoured-impact-gravis-linebreaker-force-adeptus-astartes#143",
     "effect": {
       "type": "select-units",
       "selector": {
@@ -7627,7 +7643,7 @@
     }
   },
   {
-    "caseId": "artillery-support-astra-militarum#143",
+    "caseId": "artillery-support-astra-militarum#144",
     "effect": {
       "type": "choice",
       "options": [
@@ -7850,7 +7866,7 @@
     }
   },
   {
-    "caseId": "assailed-from-every-angle-leagues-of-votann#144",
+    "caseId": "assailed-from-every-angle-leagues-of-votann#145",
     "effect": {
       "type": "sequence",
       "steps": [
@@ -7966,7 +7982,7 @@
     }
   },
   {
-    "caseId": "assassins-poisons-drukhari#145",
+    "caseId": "assassins-poisons-drukhari#146",
     "effect": {
       "type": "conditional",
       "condition": {
@@ -8011,7 +8027,7 @@
     }
   },
   {
-    "caseId": "asset-manipulator-mercenary-oathband-leagues-of-votann#146",
+    "caseId": "asset-manipulator-mercenary-oathband-leagues-of-votann#147",
     "effect": {
       "type": "sequence",
       "steps": [
@@ -8064,7 +8080,7 @@
     }
   },
   {
-    "caseId": "assigned-agents-agents-of-the-imperium#147",
+    "caseId": "assigned-agents-agents-of-the-imperium#148",
     "effect": {
       "type": "army-rule",
       "target": {
@@ -8089,7 +8105,7 @@
     }
   },
   {
-    "caseId": "assigned-agents-inquisitors-hand-agents-of-the-imperium#148",
+    "caseId": "assigned-agents-inquisitors-hand-agents-of-the-imperium#149",
     "effect": {
       "type": "no-effect"
     },
@@ -8101,7 +8117,7 @@
     }
   },
   {
-    "caseId": "astartes-banner-dark-angels#149",
+    "caseId": "astartes-banner-dark-angels#150",
     "effect": {
       "type": "conditional",
       "condition": {
@@ -8130,7 +8146,7 @@
     }
   },
   {
-    "caseId": "at-all-costs-agents-of-the-imperium#150",
+    "caseId": "at-all-costs-agents-of-the-imperium#151",
     "effect": {
       "type": "ability-part",
       "trigger": {
@@ -8274,7 +8290,7 @@
     }
   },
   {
-    "caseId": "atavistic-instigation-necrons#151",
+    "caseId": "atavistic-instigation-necrons#152",
     "effect": {
       "type": "conditional",
       "condition": {
@@ -8301,7 +8317,7 @@
     }
   },
   {
-    "caseId": "attached-unit-chaos-space-marines#152",
+    "caseId": "attached-unit-chaos-space-marines#153",
     "effect": {
       "type": "army-rule",
       "target": "this-unit",
@@ -8332,73 +8348,6 @@
     },
     "expected": {
       "text": "A friendly CHARACTER unit (excluding EPIC HERO units) with the Leader ability that can be attached to friendly LEGIONARIES units can also be attached to this unit."
-    }
-  },
-  {
-    "caseId": "attached-unit-sanctifiers-adepta-sororitas#153",
-    "effect": {
-      "type": "sequence",
-      "steps": [
-        {
-          "type": "army-rule",
-          "target": "this-unit",
-          "modifier": {
-            "rule": "attachment",
-            "with": {
-              "owner": "friendly",
-              "all_of": [
-                "MINISTORUM PRIEST"
-              ],
-              "has_ability": [
-                "leader"
-              ]
-            },
-            "attach_as": {
-              "owner": "friendly",
-              "all_of": [
-                "BATTLE SISTERS SQUAD"
-              ]
-            }
-          }
-        },
-        {
-          "type": "ability-part",
-          "trigger": {
-            "event": "battle-formations-declared"
-          },
-          "effect": {
-            "type": "ability-grant",
-            "target": {
-              "level": "model",
-              "member_of": "this-unit",
-              "attachment_role": "leader",
-              "all_of": [
-                "MINISTORUM PRIEST"
-              ]
-            },
-            "modifier": {
-              "definition": {
-                "type": "ability-part",
-                "duration": "while-leading",
-                "effect": {
-                  "type": "ability-grant",
-                  "target": "this-model",
-                  "modifier": {
-                    "ability": "scouts",
-                    "value": 6
-                  }
-                }
-              }
-            }
-          }
-        }
-      ]
-    },
-    "scope": {
-      "duration": "permanent"
-    },
-    "expected": {
-      "text": "A friendly MINISTORUM PRIEST unit with the Leader ability that can be attached to friendly BATTLE SISTERS SQUAD units can also be attached to this unit.\nWhen declaring Battle Formations, MINISTORUM PRIEST Leader models in this unit gain the following rules (while this model is leading a unit, this model gains the Scouts 6\" ability)."
     }
   },
   {
@@ -18981,51 +18930,20 @@
   {
     "caseId": "faithful-cenobytes-black-templars#264",
     "effect": {
-      "type": "sequence",
-      "steps": [
-        {
-          "type": "ability-part",
-          "trigger": {
-            "event": "model-destroyed",
-            "object": {
-              "owner": "friendly",
-              "all_of": [
-                "CHAPLAIN GRIMALDUS"
-              ],
-              "level": "model"
-            }
-          },
-          "effect": {
-            "type": "destroy-models",
-            "target": {
-              "level": "model",
-              "member_of": "this-unit",
-              "all_of": [
-                "CENOBYTE SERVITOR"
-              ]
-            },
-            "modifier": {
-              "count": "all"
-            }
-          }
-        },
-        {
-          "type": "transport-capacity",
-          "target": "this-unit",
-          "modifier": {
-            "occupancy_kind": "fixed-model-spaces",
-            "subject_kind": "unit-models",
-            "model_keyword": "Cenobyte Servitor",
-            "spaces_per_model": 0
-          }
-        }
-      ]
+      "type": "transport-capacity",
+      "target": "this-unit",
+      "modifier": {
+        "occupancy_kind": "fixed-model-spaces",
+        "subject_kind": "unit-models",
+        "model_keyword": "Cenobyte Servitor",
+        "spaces_per_model": 0
+      }
     },
     "scope": {
       "duration": "permanent"
     },
     "expected": {
-      "text": "When a friendly CHAPLAIN GRIMALDUS model is destroyed, destroy CENOBYTE SERVITOR models in this unit.\nFor Transport capacity, each Cenobyte Servitor model occupies 0 model spaces."
+      "text": "For Transport capacity, each Cenobyte Servitor model occupies 0 model spaces."
     }
   },
   {

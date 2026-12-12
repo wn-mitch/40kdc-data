@@ -25,6 +25,7 @@
     <categoryEntry name="Bladeguard Ancient" id="2427-3b30-841d-5ea3" hidden="false"/>
     <categoryEntry name="Bladeguard Veteran Squad" id="930d-2875-125b-a65e" hidden="false"/>
     <categoryEntry name="Blood Angels Captain" id="d57c-ec0a-cbba-8815" hidden="false"/>
+    <categoryEntry name="Blood Angels Chaplain with Jump Pack" id="8054-65ec-fa10-4d1e" hidden="false"/>
     <categoryEntry name="Blood Claws" id="5624-6cb8-fa73-779e" hidden="false"/>
     <categoryEntry name="Brutalis Dreadnought" id="c0fd-10e-543a-273d" hidden="false"/>
     <categoryEntry name="Caanok Var" id="bc59-90e6-939a-f5d8" hidden="false"/>
@@ -51,6 +52,7 @@
     <categoryEntry name="Crusade Ancient" id="0a13-c3aa-6dbc-287a" hidden="false"/>
     <categoryEntry name="Crusader Squad" id="9e2c-48af-8c2b-ea68" hidden="false"/>
     <categoryEntry name="Crusader Squad wargear limit 1 [adeptus-astartes]" id="c2dd-43c8-b4a7-4d4b" hidden="true"/>
+    <categoryEntry name="Damned Legionnaires" id="a5f6-7548-7709-a6ca" hidden="false"/>
     <categoryEntry name="Darnath Lysander" id="f797-f718-df7d-8545" hidden="false"/>
     <categoryEntry name="Death Company" id="a079-31ec-7f2e-e11c" hidden="false"/>
     <categoryEntry name="Death Company Captain" id="884c-ba56-6749-94ad" hidden="false"/>
@@ -150,6 +152,7 @@
     <categoryEntry name="Ravenwing Command Squad wargear limit 1 [adeptus-astartes]" id="07bd-b43a-6a04-6d3b" hidden="true"/>
     <categoryEntry name="Ravenwing Dark Talon" id="a3a3-fd46-662d-bbc2" hidden="false"/>
     <categoryEntry name="Ravenwing Darkshroud" id="b5ab-60dc-a43a-770e" hidden="false"/>
+    <categoryEntry name="Redacted" id="3d87-835b-910a-d06d" hidden="false"/>
     <categoryEntry name="Redemptor Dreadnought" id="c7d9-a778-b8db-26d4" hidden="false"/>
     <categoryEntry name="Reiver Squad" id="e38d-551c-a280-3c38" hidden="false"/>
     <categoryEntry name="Repulsor" id="6f4f-95b8-5802-55b6" hidden="false"/>
@@ -664,6 +667,7 @@
     <entryLink name="Captain on Bike" id="82d1-d1d6-9bdb-53f9" hidden="false" import="true" targetId="faf9-bf62-8eb5-a3cb" type="selectionEntry"/>
     <entryLink name="Eradicator Squad with melta rifles" id="1b40-c5df-6f2f-bf67" hidden="false" import="true" targetId="c570-c6ba-c9dc-5a44" type="selectionEntry"/>
     <entryLink name="Invader ATVs" id="d75f-5b15-beab-efbb" hidden="false" import="true" targetId="9c0c-18cf-0037-d2a2" type="selectionEntry"/>
+    <entryLink name="Damned Legionnaires" id="6923-f7a7-c9e1-34f3" hidden="false" import="true" targetId="ad8c-5456-2b04-a2cc" type="selectionEntry"/>
     <entryLink name="Reaver Titan" id="5d7f-3110-2ffb-cf55" hidden="false" import="true" targetId="b7e8-f3ae-be53-9ba5" type="selectionEntry">
       <modifiers>
         <modifier field="hidden" type="set" value="true">
@@ -7270,7 +7274,7 @@ Add 1 to the Strength characteristic of melee weapons equipped by models in this
         </entryLink>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="125"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="115"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Gladiator Lancer" id="7814-107b-a498-96f6" hidden="false" import="true" type="model">
@@ -7622,7 +7626,7 @@ Add 1 to the Strength characteristic of melee weapons equipped by models in this
     </selectionEntry>
     <selectionEntry name="Terminator Squad" id="4808-a80b-309a-7933" hidden="false" import="true" type="unit">
       <modifiers>
-        <modifier field="51b2-306e-1021-d207" type="set" value="380">
+        <modifier field="51b2-306e-1021-d207" type="set" value="400">
           <conditions>
             <condition childId="model" field="selections" includeChildSelections="true" scope="4808-a80b-309a-7933" shared="true" type="atLeast" value="10"/>
           </conditions>
@@ -7764,6 +7768,9 @@ Each time an enemy unit ends a move, while the triggering unit is within 1" of a
                             <constraint id="c29d-d5b4-18e0-7806" field="selections" scope="parent" shared="true" type="min" value="1"/>
                             <constraint id="d482-48d7-3337-e53c" field="selections" scope="parent" shared="true" type="max" value="1"/>
                           </constraints>
+                          <costs>
+                            <cost name="pts" typeId="51b2-306e-1021-d207" value="5"/>
+                          </costs>
                         </entryLink>
                       </entryLinks>
                       <costs>
@@ -8049,6 +8056,9 @@ Each time an enemy unit ends a move, while the triggering unit is within 1" of a
                             <constraint id="0f19-c7a4-2dbd-36f0" field="selections" scope="parent" shared="true" type="min" value="1"/>
                             <constraint id="d8a2-b168-94d4-44e5" field="selections" scope="parent" shared="true" type="max" value="1"/>
                           </constraints>
+                          <costs>
+                            <cost name="pts" typeId="51b2-306e-1021-d207" value="5"/>
+                          </costs>
                         </entryLink>
                       </entryLinks>
                       <costs>
@@ -8324,17 +8334,17 @@ Each time an enemy unit ends a move, while the triggering unit is within 1" of a
     </selectionEntry>
     <selectionEntry name="Sword Brethren Squad" id="206c-6b4d-4aaa-7e79" hidden="false" import="true" type="unit">
       <modifiers>
-        <modifier field="51b2-306e-1021-d207" type="set" value="140">
+        <modifier field="51b2-306e-1021-d207" type="set" value="130">
           <conditions>
             <condition childId="model" field="selections" includeChildSelections="true" scope="206c-6b4d-4aaa-7e79" shared="true" type="atLeast" value="5"/>
           </conditions>
         </modifier>
-        <modifier field="51b2-306e-1021-d207" type="set" value="250">
+        <modifier field="51b2-306e-1021-d207" type="set" value="235">
           <conditions>
             <condition childId="model" field="selections" includeChildSelections="true" scope="206c-6b4d-4aaa-7e79" shared="true" type="atLeast" value="9"/>
           </conditions>
         </modifier>
-        <modifier field="51b2-306e-1021-d207" type="set" value="275">
+        <modifier field="51b2-306e-1021-d207" type="set" value="260">
           <conditions>
             <condition childId="model" field="selections" includeChildSelections="true" scope="206c-6b4d-4aaa-7e79" shared="true" type="atLeast" value="10"/>
           </conditions>
@@ -8778,7 +8788,7 @@ Each time an enemy unit ends a move, while the triggering unit is within 1" of a
         <entryLink name="Enhancements" id="9fbd-518a-e015-e2f8" hidden="false" import="true" targetId="bb38-5e2c-f140-748e" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="115"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="105"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Crusader Squad" id="8bbe-e7fc-44b7-ed94" hidden="false" import="true" type="unit">
@@ -10235,7 +10245,7 @@ Each time an enemy unit ends a move, while the triggering unit is within 1" of a
         <entryLink name="Enhancements" id="7746-ccfa-1812-6524" hidden="false" import="true" targetId="bb38-5e2c-f140-748e" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="230"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="220"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Chaplain Grimaldus" id="8165-e372-4fd6-3274" hidden="false" import="true" type="unit">
@@ -10396,8 +10406,7 @@ Each time an enemy unit ends a move, while the triggering unit is within 1" of a
         </profile>
         <profile name="Faithful Cenobytes" id="c53f-7c49-0ba1-7ea1" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">When a friendly CHAPLAIN GRIMALDUS model is destroyed, destroy CENOBYTE SERVITOR models in this unit.
-For Transport capacity, each Cenobyte Servitor model occupies 0 model spaces.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">For Transport capacity, each Cenobyte Servitor model occupies 0 model spaces.</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -10542,7 +10551,7 @@ For Transport capacity, each Cenobyte Servitor model occupies 0 model spaces.</c
         </entryLink>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="120"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="110"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Castellan" id="f151-e676-d3b8-200c" hidden="false" import="true" type="model">
@@ -10802,7 +10811,7 @@ For Transport capacity, each Cenobyte Servitor model occupies 0 model spaces.</c
         <entryLink name="Enhancements" id="d363-006e-37cb-e7ea" hidden="false" import="true" targetId="bb38-5e2c-f140-748e" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="75"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="65"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Emperor's Champion" id="ca2f-f408-c1bd-b87f" hidden="false" import="true" type="model">
@@ -11108,6 +11117,9 @@ For Transport capacity, each Cenobyte Servitor model occupies 0 model spaces.</c
                     <constraint id="12a2-77af-8d7f-6cd9" field="selections" scope="parent" shared="true" type="min" value="1"/>
                     <constraint id="6fd5-0785-c201-aad1" field="selections" scope="parent" shared="true" type="max" value="1"/>
                   </constraints>
+                  <costs>
+                    <cost name="pts" typeId="51b2-306e-1021-d207" value="5"/>
+                  </costs>
                 </entryLink>
               </entryLinks>
               <costs>
@@ -11124,6 +11136,9 @@ For Transport capacity, each Cenobyte Servitor model occupies 0 model spaces.</c
                     <constraint id="7030-3ab3-ad66-828c" field="selections" scope="parent" shared="true" type="min" value="1"/>
                     <constraint id="5848-9f65-ebf2-587b" field="selections" scope="parent" shared="true" type="max" value="1"/>
                   </constraints>
+                  <costs>
+                    <cost name="pts" typeId="51b2-306e-1021-d207" value="5"/>
+                  </costs>
                 </entryLink>
               </entryLinks>
               <costs>
@@ -11265,7 +11280,7 @@ For Transport capacity, each Cenobyte Servitor model occupies 0 model spaces.</c
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="70"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="90"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Impulsor" id="fa27-4bc1-72c9-894f" hidden="false" import="true" type="model">
@@ -11454,6 +11469,9 @@ For Transport capacity, each Cenobyte Servitor model occupies 0 model spaces.</c
                     <constraint id="1568-b8f9-df44-cf7e" field="selections" scope="parent" shared="true" type="min" value="1"/>
                     <constraint id="eb40-8ad4-ac05-2e39" field="selections" scope="parent" shared="true" type="max" value="1"/>
                   </constraints>
+                  <costs>
+                    <cost name="pts" typeId="51b2-306e-1021-d207" value="5"/>
+                  </costs>
                 </entryLink>
               </entryLinks>
               <costs>
@@ -11602,7 +11620,7 @@ For Transport capacity, each Cenobyte Servitor model occupies 0 model spaces.</c
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="70"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="90"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Repulsor Executioner" id="9259-f166-15f2-7f79" hidden="false" import="true" type="model">
@@ -11802,7 +11820,7 @@ For Transport capacity, each Cenobyte Servitor model occupies 0 model spaces.</c
         <entryLink name="Enhancements" id="2f01-9186-d657-6a5a" hidden="false" import="true" targetId="bb38-5e2c-f140-748e" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="260"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="270"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Repulsor Executioner" id="a344-192f-aae2-16e5" hidden="false" import="true" type="model">
@@ -12060,6 +12078,9 @@ For Transport capacity, each Cenobyte Servitor model occupies 0 model spaces.</c
                     <constraint id="144c-cca9-a7cd-f348" field="selections" scope="parent" shared="true" type="min" value="1"/>
                     <constraint id="79c3-adc2-b325-964c" field="selections" scope="parent" shared="true" type="max" value="1"/>
                   </constraints>
+                  <costs>
+                    <cost name="pts" typeId="51b2-306e-1021-d207" value="10"/>
+                  </costs>
                 </entryLink>
               </entryLinks>
               <costs>
@@ -12089,7 +12110,7 @@ For Transport capacity, each Cenobyte Servitor model occupies 0 model spaces.</c
         <entryLink name="Enhancements" id="7563-a717-efde-9c00" hidden="false" import="true" targetId="bb38-5e2c-f140-748e" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="265"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="270"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Gladiator Valiant" id="6b89-8147-9b6b-6db1" hidden="false" import="true" type="model">
@@ -12855,7 +12876,7 @@ For Transport capacity, each Cenobyte Servitor model occupies 0 model spaces.</c
         <entryLink name="Enhancements" id="8dc6-3c50-497b-8619" hidden="false" import="true" targetId="bb38-5e2c-f140-748e" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="190"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="200"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Repulsor" id="c3e8-3cde-8b39-4b19" hidden="false" import="true" type="model">
@@ -13179,7 +13200,7 @@ For Transport capacity, each Cenobyte Servitor model occupies 0 model spaces.</c
         <entryLink name="Enhancements" id="bcb2-00c7-1c8f-1365" hidden="false" import="true" targetId="bb38-5e2c-f140-748e" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="190"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="200"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Gladiator Reaper" id="ed20-824b-7419-aebc" hidden="false" import="true" type="model">
@@ -14224,6 +14245,7 @@ While this unit is not within 6" of a friendly BLOOD ANGELS CHARACTER unit or wh
         <categoryLink name="Captain" id="fb16-8a9c-9057-d4d6" hidden="false" primary="false" targetId="45ff-9989-22e6-a1e8"/>
         <categoryLink name="Explosives" id="50cb-2df9-93b1-23c0" hidden="false" primary="false" targetId="e6bc-26cb-8673-055a"/>
         <categoryLink name="Death Company Captain with Jump Pack" id="77e8-b8b7-d86d-b46e" hidden="false" primary="false" targetId="15e0-9fac-8aa7-23bc"/>
+        <categoryLink name="Imperium" id="d010-ff0c-16a4-aa28" hidden="false" primary="false" targetId="db06-0e8a-d112-5a40"/>
         <categoryLink name="Leader" id="e6f5-ced8-82a6-d924" hidden="false" primary="false" targetId="1556-9b56-fba6-4370"/>
       </categoryLinks>
       <selectionEntryGroups>
@@ -15790,7 +15812,7 @@ By paying this cost (spend 2 Psychic Levels), while this unit is not Battle-shoc
         </entryLink>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="175"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="160"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Lemartes" id="cbc2-18c9-45b6-6327" hidden="false" import="true" type="model">
@@ -16225,7 +16247,7 @@ This unit gains Tactical Doctrine (Combat Doctrines).</characteristic>
         </entryLink>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="140"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="130"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="The Sanguinor" id="29f1-bb28-6424-6d14" hidden="false" import="true" type="model">
@@ -16435,12 +16457,12 @@ This unit gains Tactical Doctrine (Combat Doctrines).</characteristic>
         </entryLink>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="120"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="110"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Sanguinary Guard" id="25e4-ead-faac-2531" hidden="false" import="true" type="unit">
       <modifiers>
-        <modifier field="51b2-306e-1021-d207" type="set" value="275">
+        <modifier field="51b2-306e-1021-d207" type="set" value="290">
           <conditions>
             <condition childId="model" field="selections" includeChildSelections="true" scope="25e4-ead-faac-2531" shared="true" type="atLeast" value="6"/>
           </conditions>
@@ -17067,12 +17089,12 @@ This unit gains Tactical Doctrine (Combat Doctrines).</characteristic>
         <entryLink name="Enhancements" id="4522-2fce-8c64-f9e6" hidden="false" import="true" targetId="bb38-5e2c-f140-748e" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="135"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="145"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Death Company Marines with Jump Packs" id="65f6-18df-f6df-7e39" hidden="false" import="true" type="unit">
       <modifiers>
-        <modifier field="51b2-306e-1021-d207" type="set" value="260">
+        <modifier field="51b2-306e-1021-d207" type="set" value="240">
           <conditions>
             <condition childId="model" field="selections" includeChildSelections="true" scope="65f6-18df-f6df-7e39" shared="true" type="atLeast" value="10"/>
           </conditions>
@@ -17494,7 +17516,7 @@ While this unit is not within 6" of a friendly BLOOD ANGELS CHARACTER unit or wh
         <entryLink name="Enhancements" id="1dcf-5629-c24b-bbb6" hidden="false" import="true" targetId="bb38-5e2c-f140-748e" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="130"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="120"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Death Company Captain" id="4743-6dc9-fda7-0a8c" hidden="false" import="true" type="model">
@@ -18023,7 +18045,7 @@ While this unit is not within 6" of a friendly BLOOD ANGELS CHARACTER unit or wh
         <entryLink name="Enhancements" id="3a31-31b9-4cce-4884" hidden="false" import="true" targetId="bb38-5e2c-f140-748e" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="80"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="110"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Ravenwing Black Knights" id="212d-f302-aaaf-5c12" hidden="false" import="true" type="unit">
@@ -18701,7 +18723,7 @@ When an enemy unit targets this unit, you can use this ability, until the end of
     </selectionEntry>
     <selectionEntry name="Deathwing Terminator Squad" id="6135-d842-8e61-889d" hidden="false" import="true" type="unit">
       <modifiers>
-        <modifier field="51b2-306e-1021-d207" type="set" value="380">
+        <modifier field="51b2-306e-1021-d207" type="set" value="400">
           <conditions>
             <condition childId="model" field="selections" includeChildSelections="true" scope="6135-d842-8e61-889d" shared="true" type="atLeast" value="10"/>
           </conditions>
@@ -18926,6 +18948,9 @@ This unit ignores any modifiers to its Hit rolls.</characteristic>
                             <constraint id="cb7e-ef0f-a454-e157" field="selections" scope="parent" shared="true" type="min" value="1"/>
                             <constraint id="1c18-a9db-5636-65a8" field="selections" scope="parent" shared="true" type="max" value="1"/>
                           </constraints>
+                          <costs>
+                            <cost name="pts" typeId="51b2-306e-1021-d207" value="5"/>
+                          </costs>
                         </entryLink>
                       </entryLinks>
                       <costs>
@@ -19280,6 +19305,9 @@ This unit ignores any modifiers to its Hit rolls.</characteristic>
                             <constraint id="11d1-d91f-3011-5dda" field="selections" scope="parent" shared="true" type="min" value="1"/>
                             <constraint id="7996-1907-ea68-ffc5" field="selections" scope="parent" shared="true" type="max" value="1"/>
                           </constraints>
+                          <costs>
+                            <cost name="pts" typeId="51b2-306e-1021-d207" value="5"/>
+                          </costs>
                         </entryLink>
                       </entryLinks>
                       <costs>
@@ -20062,7 +20090,7 @@ Against melee attacks, subtract 1 from the attacking unit's Hit rolls.</characte
         <entryLink name="Enhancements" id="258e-86d1-91d4-67c3" hidden="false" import="true" targetId="bb38-5e2c-f140-748e" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="150"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="160"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Nephilim Jetfighter" id="4f36-6609-efac-baa6" hidden="false" import="true" type="model">
@@ -20308,7 +20336,7 @@ Against melee attacks, subtract 1 from the attacking unit's Hit rolls.</characte
         <entryLink name="Enhancements" id="be9c-1a15-003e-6afe" hidden="false" import="true" targetId="bb38-5e2c-f140-748e" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="200"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="210"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Asmodai" id="9bf9-1e30-e4b4-939c" hidden="false" import="true" type="model">
@@ -21273,11 +21301,6 @@ Each time an enemy unit ends a move, while the triggering unit is within 1" of a
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">You can use this ability: During your Command phase, until the start of your next Command phase, select one option of Combat Doctrines for this unit, in addition to any already active.</characteristic>
           </characteristics>
         </profile>
-        <profile name="The Watchers" id="1cd8-2e8e-12f8-63cb" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
-          <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">This unit has Feel No Pain 4+ against Psychic Attacks and mortal wounds.</characteristic>
-          </characteristics>
-        </profile>
       </profiles>
       <infoLinks>
         <infoLink name="Combat Doctrines" id="cfb5-7160-be6c-a156" hidden="false" targetId="01e7-244b-8680-6560" type="rule"/>
@@ -21332,7 +21355,7 @@ Each time an enemy unit ends a move, while the triggering unit is within 1" of a
         <entryLink name="Warlord" id="3328-0c89-391a-8089" hidden="false" import="true" targetId="caa-f869-3cbd-b48e" type="selectionEntry"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="415"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="385"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Ravenwing Command Squad" id="e87d-f173-88b9-aa84" hidden="false" import="true" type="unit">
@@ -21864,7 +21887,7 @@ When you target this unit with the Heroic Intervention Stratagem, if this unit c
         <entryLink name="Enhancements" id="9e5e-c63c-3d55-9123" hidden="false" import="true" targetId="bb38-5e2c-f140-748e" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="115"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="135"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Lazarus" id="4b0d-45ff-fab3-7472" hidden="false" import="true" type="model">
@@ -22843,7 +22866,8 @@ When you target this unit with the Heroic Intervention Stratagem, if this unit c
       <profiles>
         <profile name="Indomitor Doctrines" id="83d8-d391-db98-9b45" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">During the Fight phase, if this unit charged this turn, add 2 to this unit's Strength characteristic.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">While making ranged attacks, if the target is the closest eligible target, add 1 to this unit's Strength characteristic.
+While making melee attacks, if this unit charged this turn, add 1 to this unit's Strength characteristic.</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -24893,8 +24917,8 @@ When you target this unit with the Heroic Intervention Stratagem, if this unit c
             </selectionEntry>
             <selectionEntry name="Kill Team Intercessor with Jump Pack" id="2a07-358b-ca61-bd59" hidden="false" import="true" type="model">
               <constraints>
-                <constraint id="db12-86dc-2eff-844f" field="selections" scope="parent" shared="true" type="min" value="5"/>
-                <constraint id="bdaa-6d9a-3d49-5e0b" field="selections" scope="parent" shared="true" type="max" value="5"/>
+                <constraint id="db12-86dc-2eff-844f" field="selections" scope="parent" shared="true" type="min" value="4"/>
+                <constraint id="bdaa-6d9a-3d49-5e0b" field="selections" scope="parent" shared="true" type="max" value="4"/>
               </constraints>
               <profiles>
                 <profile name="Kill Team Intercessor with Jump Pack" id="8c35-b76e-077b-0294" hidden="false" typeId="c547-1836-d8a-ff4f" typeName="Unit">
@@ -24971,8 +24995,8 @@ When you target this unit with the Heroic Intervention Stratagem, if this unit c
             </selectionEntry>
             <selectionEntry name="Kill Team Heavy Intercessor with Jump Pack" id="d7e3-190b-0c5e-52fd" hidden="false" import="true" type="model">
               <constraints>
-                <constraint id="6685-31c1-7464-7b99" field="selections" scope="parent" shared="true" type="min" value="4"/>
-                <constraint id="5ea3-9437-0b8e-fc94" field="selections" scope="parent" shared="true" type="max" value="4"/>
+                <constraint id="6685-31c1-7464-7b99" field="selections" scope="parent" shared="true" type="min" value="5"/>
+                <constraint id="5ea3-9437-0b8e-fc94" field="selections" scope="parent" shared="true" type="max" value="5"/>
               </constraints>
               <profiles>
                 <profile name="Kill Team Heavy Intercessor with Jump Pack" id="b7b5-25be-024b-4ad7" hidden="false" typeId="c547-1836-d8a-ff4f" typeName="Unit">
@@ -25596,7 +25620,7 @@ When this unit is selected to make a Fall Back move:
     </selectionEntry>
     <selectionEntry name="Deathwatch Terminator Squad" id="390e-706b-a059-378b" hidden="false" import="true" type="unit">
       <modifiers>
-        <modifier field="51b2-306e-1021-d207" type="set" value="380">
+        <modifier field="51b2-306e-1021-d207" type="set" value="400">
           <conditions>
             <condition childId="model" field="selections" includeChildSelections="true" scope="390e-706b-a059-378b" shared="true" type="atLeast" value="10"/>
           </conditions>
@@ -25834,6 +25858,9 @@ When this unit ends a Charge move:
                             <constraint id="3260-0de0-09e3-d39a" field="selections" scope="parent" shared="true" type="min" value="1"/>
                             <constraint id="1c55-f944-ac86-ec24" field="selections" scope="parent" shared="true" type="max" value="1"/>
                           </constraints>
+                          <costs>
+                            <cost name="pts" typeId="51b2-306e-1021-d207" value="5"/>
+                          </costs>
                         </entryLink>
                         <entryLink name="Storm Bolters" id="b5d7-3357-368a-d738" collective="true" hidden="false" import="true" targetId="4303-ed32-4b40-3e66" type="selectionEntry">
                           <constraints>
@@ -25915,7 +25942,7 @@ When this unit ends a Charge move:
                             <constraint id="b4fc-9be1-5180-4941" field="selections" scope="parent" shared="true" type="max" value="1"/>
                           </constraints>
                           <costs>
-                            <cost name="pts" typeId="51b2-306e-1021-d207" value="5"/>
+                            <cost name="pts" typeId="51b2-306e-1021-d207" value="10"/>
                           </costs>
                         </entryLink>
                         <entryLink name="Thunder hammer" id="d81a-7ba4-697e-5583" collective="true" hidden="false" import="true" targetId="f499-2f1b-c8cf-65cf" type="selectionEntry">
@@ -26055,6 +26082,9 @@ When this unit ends a Charge move:
                             <constraint id="ce3c-71ce-0181-28ea" field="selections" scope="parent" shared="true" type="min" value="1"/>
                             <constraint id="51a6-ed80-fd98-bde5" field="selections" scope="parent" shared="true" type="max" value="1"/>
                           </constraints>
+                          <costs>
+                            <cost name="pts" typeId="51b2-306e-1021-d207" value="5"/>
+                          </costs>
                         </entryLink>
                       </entryLinks>
                       <costs>
@@ -26215,6 +26245,9 @@ When this unit ends a Charge move:
                             <constraint id="b95c-f65b-1401-f4a7" field="selections" scope="parent" shared="true" type="min" value="1"/>
                             <constraint id="70c0-7085-27d1-5a56" field="selections" scope="parent" shared="true" type="max" value="1"/>
                           </constraints>
+                          <costs>
+                            <cost name="pts" typeId="51b2-306e-1021-d207" value="5"/>
+                          </costs>
                         </entryLink>
                         <entryLink name="Cyclone missile launcher" id="6b09-cb58-f755-21a1" collective="true" hidden="false" import="true" targetId="d287-cb62-5021-4725" type="selectionEntry">
                           <constraints>
@@ -26307,6 +26340,9 @@ When this unit ends a Charge move:
                             <constraint id="7126-8947-3ebb-ddc2" field="selections" scope="parent" shared="true" type="min" value="1"/>
                             <constraint id="73af-01ef-1049-32eb" field="selections" scope="parent" shared="true" type="max" value="1"/>
                           </constraints>
+                          <costs>
+                            <cost name="pts" typeId="51b2-306e-1021-d207" value="5"/>
+                          </costs>
                         </entryLink>
                         <entryLink name="Heavy flamer" id="d690-8618-650f-8f39" collective="true" hidden="false" import="true" targetId="b2ad-28cb-cbf2-2ec0" type="selectionEntry">
                           <constraints>
@@ -26390,12 +26426,18 @@ When this unit ends a Charge move:
                             <constraint id="5bb4-2f08-ad1e-b5eb" field="selections" scope="parent" shared="true" type="min" value="1"/>
                             <constraint id="515a-438d-a591-f32b" field="selections" scope="parent" shared="true" type="max" value="1"/>
                           </constraints>
+                          <costs>
+                            <cost name="pts" typeId="51b2-306e-1021-d207" value="5"/>
+                          </costs>
                         </entryLink>
                         <entryLink name="Plasma cannon" id="eb9f-30c8-128a-6aa0" collective="true" hidden="false" import="true" targetId="b0dc-db14-6d1b-df89" type="selectionEntry">
                           <constraints>
                             <constraint id="abe5-9eb1-f65f-d7e7" field="selections" scope="parent" shared="true" type="min" value="1"/>
                             <constraint id="2e2e-87c4-da01-027a" field="selections" scope="parent" shared="true" type="max" value="1"/>
                           </constraints>
+                          <costs>
+                            <cost name="pts" typeId="51b2-306e-1021-d207" value="10"/>
+                          </costs>
                         </entryLink>
                       </entryLinks>
                       <costs>
@@ -26412,6 +26454,9 @@ When this unit ends a Charge move:
                             <constraint id="ffbc-fa36-7d6e-9db0" field="selections" scope="parent" shared="true" type="min" value="1"/>
                             <constraint id="a843-fe08-fd0f-aefa" field="selections" scope="parent" shared="true" type="max" value="1"/>
                           </constraints>
+                          <costs>
+                            <cost name="pts" typeId="51b2-306e-1021-d207" value="5"/>
+                          </costs>
                         </entryLink>
                         <entryLink name="Storm Bolters" id="40ea-bcdf-8d51-058a" collective="true" hidden="false" import="true" targetId="4303-ed32-4b40-3e66" type="selectionEntry">
                           <constraints>
@@ -26845,6 +26890,9 @@ When this unit ends a Charge move:
                             <constraint id="93f5-abfe-b877-e17b" field="selections" scope="parent" shared="true" type="min" value="1"/>
                             <constraint id="9e5a-5eae-f440-61ca" field="selections" scope="parent" shared="true" type="max" value="1"/>
                           </constraints>
+                          <costs>
+                            <cost name="pts" typeId="51b2-306e-1021-d207" value="10"/>
+                          </costs>
                         </entryLink>
                         <entryLink name="Power fist" id="27fd-58a2-8407-d621" collective="true" hidden="false" import="true" targetId="7986-30d5-ae3c-03fd" type="selectionEntry">
                           <constraints>
@@ -26928,6 +26976,9 @@ When this unit ends a Charge move:
                             <constraint id="5402-ce78-c656-e397" field="selections" scope="parent" shared="true" type="min" value="1"/>
                             <constraint id="afd0-169f-3a3e-afad" field="selections" scope="parent" shared="true" type="max" value="1"/>
                           </constraints>
+                          <costs>
+                            <cost name="pts" typeId="51b2-306e-1021-d207" value="10"/>
+                          </costs>
                         </entryLink>
                         <entryLink name="Power weapon" id="3a20-2ed7-1d31-dbb3" collective="true" hidden="false" import="true" targetId="3a88-663e-a6f5-8429" type="selectionEntry">
                           <constraints>
@@ -27009,7 +27060,7 @@ When this unit ends a Charge move:
                             <constraint id="d6d2-c4a0-5a0f-47e0" field="selections" scope="parent" shared="true" type="max" value="1"/>
                           </constraints>
                           <costs>
-                            <cost name="pts" typeId="51b2-306e-1021-d207" value="5"/>
+                            <cost name="pts" typeId="51b2-306e-1021-d207" value="10"/>
                           </costs>
                         </entryLink>
                         <entryLink name="Thunder hammer" id="1d53-9f6a-9d9a-c375" collective="true" hidden="false" import="true" targetId="f499-2f1b-c8cf-65cf" type="selectionEntry">
@@ -29588,7 +29639,7 @@ When this unit ends a Charge move:
     </selectionEntry>
     <selectionEntry name="Assault Intercessor Squad" id="a10b-fbfe-b1fa-6f0c" hidden="false" import="true" type="unit">
       <modifiers>
-        <modifier field="51b2-306e-1021-d207" type="set" value="170">
+        <modifier field="51b2-306e-1021-d207" type="set" value="160">
           <conditions>
             <condition childId="model" field="selections" includeChildSelections="true" scope="a10b-fbfe-b1fa-6f0c" shared="true" type="atLeast" value="10"/>
           </conditions>
@@ -29904,7 +29955,7 @@ When this unit ends a Charge move:
         <entryLink name="Enhancements" id="fe9f-97ed-43cd-644d" hidden="false" import="true" targetId="bb38-5e2c-f140-748e" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="85"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="80"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Inceptor Squad" id="3e14-2a-d358-6ada" hidden="false" import="true" type="unit">
@@ -30350,7 +30401,7 @@ When this unit ends a Charge move:
         <entryLink name="Enhancements" id="04f4-3935-7edd-42f2" hidden="false" import="true" targetId="bb38-5e2c-f140-748e" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="75"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="95"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Storm Speeder Hailstrike" id="9cb9-9ab5-727f-80e5" hidden="false" import="true" type="model">
@@ -31493,7 +31544,7 @@ You can:
     </selectionEntry>
     <selectionEntry name="Terminator Assault Squad" id="ae9a-10e3-8091-20" hidden="false" import="true" type="unit">
       <modifiers>
-        <modifier field="51b2-306e-1021-d207" type="set" value="340">
+        <modifier field="51b2-306e-1021-d207" type="set" value="360">
           <conditions>
             <condition childId="model" field="selections" includeChildSelections="true" scope="ae9a-10e3-8091-20" shared="true" type="atLeast" value="10"/>
           </conditions>
@@ -31652,7 +31703,7 @@ Each time an enemy unit ends a move, while the triggering unit is within 1" of a
                             <constraint id="9a31-c370-d1e1-3898" field="selections" scope="parent" shared="true" type="max" value="1"/>
                           </constraints>
                           <costs>
-                            <cost name="pts" typeId="51b2-306e-1021-d207" value="5"/>
+                            <cost name="pts" typeId="51b2-306e-1021-d207" value="10"/>
                           </costs>
                         </entryLink>
                         <entryLink name="Thunder Hammer" id="bd0e-df41-b7a3-6143" collective="true" hidden="false" import="true" targetId="d2cd-d88b-2853-1999" type="selectionEntry">
@@ -31740,7 +31791,7 @@ Each time an enemy unit ends a move, while the triggering unit is within 1" of a
                             <constraint id="1574-9a8d-825d-2ddd" field="selections" scope="parent" shared="true" type="max" value="1"/>
                           </constraints>
                           <costs>
-                            <cost name="pts" typeId="51b2-306e-1021-d207" value="5"/>
+                            <cost name="pts" typeId="51b2-306e-1021-d207" value="10"/>
                           </costs>
                         </entryLink>
                         <entryLink name="Thunder Hammer" id="54c3-12e1-5853-5028" collective="true" hidden="false" import="true" targetId="d2cd-d88b-2853-1999" type="selectionEntry">
@@ -31789,7 +31840,7 @@ Each time an enemy unit ends a move, while the triggering unit is within 1" of a
     </selectionEntry>
     <selectionEntry name="Bladeguard Veteran Squad" id="7044-bf1-f949-c32d" hidden="false" import="true" type="unit">
       <modifiers>
-        <modifier field="51b2-306e-1021-d207" type="set" value="180">
+        <modifier field="51b2-306e-1021-d207" type="set" value="190">
           <conditions>
             <condition childId="model" field="selections" includeChildSelections="true" scope="7044-bf1-f949-c32d" shared="true" type="atLeast" value="6"/>
           </conditions>
@@ -32070,7 +32121,7 @@ Each time an enemy unit ends a move, while the triggering unit is within 1" of a
         <entryLink name="Enhancements" id="9499-7078-c5a0-6bc3" hidden="false" import="true" targetId="bb38-5e2c-f140-748e" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="90"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="95"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Firestrike Servo-turrets" id="edf8-643b-cd1-3c11" hidden="false" import="true" type="unit">
@@ -33398,7 +33449,7 @@ This unit gains Tactical Doctrine (Combat Doctrines).</characteristic>
         <entryLink name="Warlord" id="2f9c-3761-59ac-0d0e" hidden="false" import="true" targetId="caa-f869-3cbd-b48e" type="selectionEntry"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="415"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="430"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Drop Pod" id="4d57-c5c8-c1a1-e8a6" hidden="false" import="true" type="model">
@@ -33925,7 +33976,7 @@ Add 1 to this unit's Charge rolls.</characteristic>
         <entryLink name="Enhancements" id="a2d0-494e-9fa5-e74d" hidden="false" import="true" targetId="bb38-5e2c-f140-748e" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="140"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="155"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Librarian in Terminator Armour" id="2468-24f5-ad9b-8388" hidden="false" import="true" type="model">
@@ -34966,7 +35017,7 @@ Add 1 to this unit's Hazard rolls with Plasma pistol weapons.</characteristic>
         </entryLink>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="85"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="105"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Scout Squad" id="1117-cda-7f74-196b" hidden="false" import="true" type="unit">
@@ -35836,7 +35887,7 @@ You can:
         <entryLink name="Enhancements" id="17a0-1899-2af8-7200" hidden="false" import="true" targetId="bb38-5e2c-f140-748e" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="75"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="85"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Apothecary" id="8a9d-11f-fad-bd0f" hidden="false" import="true" type="model">
@@ -37165,6 +37216,7 @@ By paying this cost (spend 1 Psychic Level), during your Shooting phase, while t
         <categoryLink name="Psyker" id="5abe-9ac0-d7c6-a83e" hidden="false" primary="false" targetId="503e-93b0-209c-9a13"/>
         <categoryLink name="Tacticus" id="81ef-e537-0421-3ce8" hidden="false" primary="false" targetId="fa56-45b9-e4bc-d620"/>
         <categoryLink name="Chief Librarian Tigurius" id="9e48-a012-9e6a-6088" hidden="false" primary="false" targetId="2d6b-f80f-ac70-ecc7"/>
+        <categoryLink name="Imperium" id="40c4-d030-f059-77d6" hidden="false" primary="false" targetId="db06-0e8a-d112-5a40"/>
         <categoryLink name="Leader" id="1fec-97b7-4ba4-d304" hidden="false" primary="false" targetId="1556-9b56-fba6-4370"/>
       </categoryLinks>
       <selectionEntryGroups>
@@ -37584,6 +37636,9 @@ While the Assault Doctrine option of Combat Doctrines is active, melee weapons e
                             <constraint id="283d-b70a-4377-0e7b" field="selections" scope="parent" shared="true" type="min" value="1"/>
                             <constraint id="b82a-a22a-8b7c-5b7e" field="selections" scope="parent" shared="true" type="max" value="1"/>
                           </constraints>
+                          <costs>
+                            <cost name="pts" typeId="51b2-306e-1021-d207" value="5"/>
+                          </costs>
                         </entryLink>
                       </entryLinks>
                       <costs>
@@ -37703,6 +37758,9 @@ While the Assault Doctrine option of Combat Doctrines is active, melee weapons e
                             <constraint id="3152-fab7-8796-6067" field="selections" scope="parent" shared="true" type="min" value="1"/>
                             <constraint id="2a67-4bd7-1676-c3c5" field="selections" scope="parent" shared="true" type="max" value="1"/>
                           </constraints>
+                          <costs>
+                            <cost name="pts" typeId="51b2-306e-1021-d207" value="5"/>
+                          </costs>
                         </entryLink>
                       </entryLinks>
                       <costs>
@@ -37728,7 +37786,7 @@ While the Assault Doctrine option of Combat Doctrines is active, melee weapons e
     </selectionEntry>
     <selectionEntry name="Outrider Squad" id="b5e8-c34b-566b-8bda" hidden="false" import="true" type="unit">
       <modifiers>
-        <modifier field="51b2-306e-1021-d207" type="set" value="160">
+        <modifier field="51b2-306e-1021-d207" type="set" value="180">
           <conditions>
             <condition childId="model" field="selections" includeChildSelections="true" scope="b5e8-c34b-566b-8bda" shared="true" type="atLeast" value="6"/>
           </conditions>
@@ -38190,7 +38248,7 @@ While the Assault Doctrine option of Combat Doctrines is active, melee weapons e
         <entryLink name="Enhancements" id="343a-5556-7d12-284f" hidden="false" import="true" targetId="bb38-5e2c-f140-748e" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="80"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="90"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Desolation Squad" id="a3ea-7a0d-fef8-23bf" hidden="false" import="true" type="unit">
@@ -39192,7 +39250,7 @@ While the Assault Doctrine option of Combat Doctrines is active, melee weapons e
         </entryLink>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="115"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="135"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Redemptor Dreadnought" id="1d94-b3c8-9205-827e" hidden="false" import="true" type="model">
@@ -39444,7 +39502,7 @@ While the Assault Doctrine option of Combat Doctrines is active, melee weapons e
         <entryLink name="Enhancements" id="4211-7f4b-05d5-31fb" hidden="false" import="true" targetId="bb38-5e2c-f140-748e" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="170"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="180"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Ancient" id="6562-d718-b8e0-c457" hidden="false" import="true" type="model">
@@ -39844,6 +39902,15 @@ While the Assault Doctrine option of Combat Doctrines is active, melee weapons e
         </selectionEntryGroup>
       </selectionEntryGroups>
       <entryLinks>
+        <entryLink name="Warlord" id="6b46-b95d-b30e-d1db" hidden="false" import="true" targetId="caa-f869-3cbd-b48e" type="selectionEntry">
+          <modifiers>
+            <modifier field="hidden" type="set" value="true">
+              <conditions>
+                <condition childId="75fe-c657-43c6-7c09" field="selections" includeChildForces="true" includeChildSelections="true" scope="roster" shared="true" type="atLeast" value="1"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+        </entryLink>
         <entryLink name="Enhancements" id="6243-3572-4959-07ed" hidden="false" import="true" targetId="bb38-5e2c-f140-748e" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
@@ -40071,12 +40138,12 @@ While the Assault Doctrine option of Combat Doctrines is active, melee weapons e
         <entryLink name="Enhancements" id="8de9-9510-b353-70f2" hidden="false" import="true" targetId="bb38-5e2c-f140-748e" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="90"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="95"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Assault Intercessors with Jump Packs" id="cdd9-efda-95-e7b2" hidden="false" import="true" type="unit">
       <modifiers>
-        <modifier field="51b2-306e-1021-d207" type="set" value="190">
+        <modifier field="51b2-306e-1021-d207" type="set" value="180">
           <conditions>
             <condition childId="model" field="selections" includeChildSelections="true" scope="cdd9-efda-95-e7b2" shared="true" type="atLeast" value="10"/>
           </conditions>
@@ -40410,7 +40477,7 @@ While the Assault Doctrine option of Combat Doctrines is active, melee weapons e
         <entryLink name="Enhancements" id="36ab-f0d2-e06a-82f7" hidden="false" import="true" targetId="bb38-5e2c-f140-748e" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="95"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="90"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Caanok Var" id="efbb-2823-7b70-5a7a" hidden="false" import="true" type="model">
@@ -40612,12 +40679,12 @@ While the Assault Doctrine option of Combat Doctrines is active, melee weapons e
         </entryLink>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="100"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="110"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Vanguard Veteran Squad with Jump Packs" id="9e9c-bf4d-2d40-be82" hidden="false" import="true" type="unit">
       <modifiers>
-        <modifier field="51b2-306e-1021-d207" type="set" value="220">
+        <modifier field="51b2-306e-1021-d207" type="set" value="210">
           <conditions>
             <condition childId="model" field="selections" includeChildSelections="true" scope="9e9c-bf4d-2d40-be82" shared="true" type="atLeast" value="10"/>
           </conditions>
@@ -41044,7 +41111,7 @@ While the Assault Doctrine option of Combat Doctrines is active, melee weapons e
         <entryLink name="Enhancements" id="d3d1-b649-bef8-f2a4" hidden="false" import="true" targetId="bb38-5e2c-f140-748e" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="110"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="100"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Company Heroes" id="2f2e-d99b-b235-163a" hidden="false" import="true" type="unit">
@@ -41074,13 +41141,13 @@ While the Assault Doctrine option of Combat Doctrines is active, melee weapons e
         <infoLink name="Combat Doctrines" id="b0b1-262e-f732-db87" hidden="false" targetId="b872-9bc1-1978-41ae" type="rule"/>
       </infoLinks>
       <categoryLinks>
-        <categoryLink name="Character" id="d094-8784-9c7d-4aad" hidden="false" primary="true" targetId="9cfd-1c32-585f-7d5c"/>
+        <categoryLink name="Infantry" id="5d53-01a4-86e8-98e5" hidden="false" primary="true" targetId="cf47-a0d7-7207-29dc"/>
         <categoryLink name="Faction: Adeptus Astartes" id="2c3a-6f87-ee79-a4b8" hidden="false" primary="false" targetId="6e7-40c-58d9-e402"/>
-        <categoryLink name="Infantry" id="5d53-01a4-86e8-98e5" hidden="false" primary="false" targetId="cf47-a0d7-7207-29dc"/>
         <categoryLink name="Explosives" id="cea9-a677-938a-77d2" hidden="false" primary="false" targetId="e6bc-26cb-8673-055a"/>
         <categoryLink name="Imperium" id="e451-b774-9fb0-f60d" hidden="false" primary="false" targetId="db06-0e8a-d112-5a40"/>
         <categoryLink name="Tacticus" id="b945-85d3-c990-633b" hidden="false" primary="false" targetId="fa56-45b9-e4bc-d620"/>
         <categoryLink name="Company Heroes" id="ec62-bb40-d870-cbbc" hidden="false" primary="false" targetId="5956-471c-16ba-af95"/>
+        <categoryLink name="Ancient" id="0aec-958b-6e3d-a122" hidden="false" primary="false" targetId="9bb1-7b6c-326a-da2c"/>
       </categoryLinks>
       <selectionEntryGroups>
         <selectionEntryGroup name="Models" id="5e17-d3f3-e05a-d67f" hidden="false">
@@ -41331,24 +41398,15 @@ While the Assault Doctrine option of Combat Doctrines is active, melee weapons e
         </selectionEntryGroup>
       </selectionEntryGroups>
       <entryLinks>
-        <entryLink name="Warlord" id="fff3-153c-f1de-fec4" hidden="false" import="true" targetId="caa-f869-3cbd-b48e" type="selectionEntry">
-          <modifiers>
-            <modifier field="hidden" type="set" value="true">
-              <conditions>
-                <condition childId="75fe-c657-43c6-7c09" field="selections" includeChildForces="true" includeChildSelections="true" scope="roster" shared="true" type="atLeast" value="1"/>
-              </conditions>
-            </modifier>
-          </modifiers>
-        </entryLink>
         <entryLink name="Enhancements" id="e88e-8792-92aa-118d" hidden="false" import="true" targetId="bb38-5e2c-f140-748e" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="125"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="135"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Aggressor Squad" id="129d-2da5-66f3-f4ec" hidden="false" import="true" type="unit">
       <modifiers>
-        <modifier field="51b2-306e-1021-d207" type="set" value="180">
+        <modifier field="51b2-306e-1021-d207" type="set" value="190">
           <conditions>
             <condition childId="model" field="selections" includeChildSelections="true" scope="129d-2da5-66f3-f4ec" shared="true" type="atLeast" value="6"/>
           </conditions>
@@ -41670,7 +41728,7 @@ While the Assault Doctrine option of Combat Doctrines is active, melee weapons e
         <entryLink name="Enhancements" id="51cb-6cd8-db80-958a" hidden="false" import="true" targetId="bb38-5e2c-f140-748e" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="90"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="95"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Captain" id="6c10-5b51-5bc0-8d2c" hidden="false" import="true" type="model">
@@ -42045,7 +42103,7 @@ While the Assault Doctrine option of Combat Doctrines is active, melee weapons e
         <entryLink name="Enhancements" id="25e7-1d22-4ed5-dfb8" hidden="false" import="true" targetId="bb38-5e2c-f140-748e" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="75"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="85"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Captain in Phobos Armour" id="a976-7cd5-9657-d91a" hidden="false" import="true" type="model">
@@ -42298,7 +42356,7 @@ At the end of your opponent's Fight phase, while this unit is engaged, this unit
     </selectionEntry>
     <selectionEntry name="Intercessor Squad" id="8da0-4570-c3c-819f" hidden="false" import="true" type="unit">
       <modifiers>
-        <modifier field="51b2-306e-1021-d207" type="set" value="170">
+        <modifier field="51b2-306e-1021-d207" type="set" value="150">
           <conditions>
             <condition childId="model" field="selections" includeChildSelections="true" scope="8da0-4570-c3c-819f" shared="true" type="atLeast" value="10"/>
           </conditions>
@@ -43068,7 +43126,7 @@ Each time this unit uses action, this unit is eligible to shoot even if it is pe
         <entryLink name="Enhancements" id="0744-542c-d4d9-3a76" hidden="false" import="true" targetId="bb38-5e2c-f140-748e" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="85"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="80"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Astraeus" id="98db-fff3-b1b2-e22f" hidden="false" import="true" type="model">
@@ -43499,7 +43557,7 @@ Each time this unit uses action, this unit is eligible to shoot even if it is pe
         <entryLink name="Enhancements" id="cbcd-78d0-3dcc-a333" hidden="false" import="true" targetId="bb38-5e2c-f140-748e" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="245"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="260"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Thunderhawk Gunship" id="3416-dfee-84ee-e21d" hidden="false" import="true" type="model">
@@ -43769,7 +43827,7 @@ This unit's Smokescreen ability has no limit on its number of uses, and this use
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="70"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="75"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Infiltrator Squad" id="70dc-ed18-2788-b35a" hidden="false" import="true" type="unit">
@@ -45286,7 +45344,7 @@ Subtract 3" from this unit's detection range.</characteristic>
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="135"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="145"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Bladeguard Ancient" id="9ca5-e5f4-f85d-bcca" hidden="false" import="true" type="model">
@@ -45711,7 +45769,7 @@ Subtract 3" from this unit's detection range.</characteristic>
         <entryLink name="Enhancements" id="5a26-e64a-7c33-bcb6" hidden="false" import="true" targetId="bb38-5e2c-f140-748e" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="130"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="140"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Ragnar Blackmane" id="23d2-ea9a-cc45-476" hidden="false" import="true" type="model">
@@ -45926,7 +45984,7 @@ Subtract 3" from this unit's detection range.</characteristic>
     </selectionEntry>
     <selectionEntry name="Thunderwolf Cavalry" id="7a50-3722-8195-5877" hidden="false" import="true" type="unit">
       <modifiers>
-        <modifier field="51b2-306e-1021-d207" type="set" value="230">
+        <modifier field="51b2-306e-1021-d207" type="set" value="240">
           <conditions>
             <condition childId="model" field="selections" includeChildSelections="true" scope="7a50-3722-8195-5877" shared="true" type="atLeast" value="6"/>
           </conditions>
@@ -46183,7 +46241,7 @@ Subtract 3" from this unit's detection range.</characteristic>
                             <constraint id="9230-d221-6382-22b6" field="selections" scope="parent" shared="true" type="max" value="1"/>
                           </constraints>
                           <costs>
-                            <cost name="pts" typeId="51b2-306e-1021-d207" value="5"/>
+                            <cost name="pts" typeId="51b2-306e-1021-d207" value="10"/>
                           </costs>
                         </entryLink>
                       </entryLinks>
@@ -46345,7 +46403,7 @@ Subtract 3" from this unit's detection range.</characteristic>
                             <constraint id="282f-1597-3955-da8f" field="selections" scope="parent" shared="true" type="max" value="1"/>
                           </constraints>
                           <costs>
-                            <cost name="pts" typeId="51b2-306e-1021-d207" value="5"/>
+                            <cost name="pts" typeId="51b2-306e-1021-d207" value="10"/>
                           </costs>
                         </entryLink>
                       </entryLinks>
@@ -47405,7 +47463,7 @@ Subtract 3" from this unit's detection range.</characteristic>
         </profile>
         <profile name="Hunting Hounds" id="7b4a-0aaf-06b5-4a97" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">While this unit is not Battle-shocked and this unit is within 6" of a friendly SPACE WOLVES CHARACTER model (excluding WULFEN models), until the end of the battle round, set this unit's Objective Control characteristic to 1.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">While this unit is not Battle-shocked and this unit is within 6" of a friendly SPACE WOLVES CHARACTER model (excluding WULFEN models), add 1 to HUNTING WOLF models in this unit's Objective Control characteristic.</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -48869,12 +48927,12 @@ You can:
         </entryLink>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="150"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="170"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Wolf Guard Terminators" id="ca30-caf3-d7a8-1d32" hidden="false" import="true" type="unit">
       <modifiers>
-        <modifier field="51b2-306e-1021-d207" type="set" value="365">
+        <modifier field="51b2-306e-1021-d207" type="set" value="385">
           <conditions>
             <condition childId="model" field="selections" includeChildSelections="true" scope="ca30-caf3-d7a8-1d32" shared="true" type="atLeast" value="10"/>
           </conditions>
@@ -49140,7 +49198,7 @@ You can:
                             <constraint id="2946-b841-17bc-b45e" field="selections" scope="parent" shared="true" type="max" value="1"/>
                           </constraints>
                           <costs>
-                            <cost name="pts" typeId="51b2-306e-1021-d207" value="5"/>
+                            <cost name="pts" typeId="51b2-306e-1021-d207" value="10"/>
                           </costs>
                         </entryLink>
                       </entryLinks>
@@ -49296,7 +49354,7 @@ You can:
                             <constraint id="9e3b-dc61-a2e9-b4d0" field="selections" scope="parent" shared="true" type="max" value="1"/>
                           </constraints>
                           <costs>
-                            <cost name="pts" typeId="51b2-306e-1021-d207" value="5"/>
+                            <cost name="pts" typeId="51b2-306e-1021-d207" value="10"/>
                           </costs>
                         </entryLink>
                       </entryLinks>
@@ -49591,7 +49649,7 @@ You can:
     </selectionEntry>
     <selectionEntry name="Wulfen with Storm Shields" id="4c72-3f0c-7f94-af96" hidden="false" import="true" type="unit">
       <modifiers>
-        <modifier field="51b2-306e-1021-d207" type="set" value="250">
+        <modifier field="51b2-306e-1021-d207" type="set" value="275">
           <conditions>
             <condition childId="model" field="selections" includeChildSelections="true" scope="4c72-3f0c-7f94-af96" shared="true" type="atLeast" value="10"/>
           </conditions>
@@ -49868,7 +49926,7 @@ You can:
         <entryLink name="Enhancements" id="bcd8-6a65-f3d9-e844" hidden="false" import="true" targetId="bb38-5e2c-f140-748e" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="125"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="130"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Bjorn the Fell-Handed" id="c35a-6d78-2169-3d23" hidden="false" import="true" type="model">
@@ -50746,7 +50804,7 @@ While the target is within 6" of this unit, you can re-roll Hit rolls of 1.</cha
         </profile>
         <profile name="Hunting Hounds" id="21fa-46e5-bd5e-5ddb" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">While this unit is not Battle-shocked and this unit is within 6" of a friendly SPACE WOLVES CHARACTER model (excluding WULFEN models), until the end of the battle round, set this unit's Objective Control characteristic to 1.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">While this unit is not Battle-shocked and this unit is within 6" of a friendly SPACE WOLVES CHARACTER model (excluding WULFEN models), add 1 to HUNTING WOLF models in this unit's Objective Control characteristic.</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -51999,7 +52057,7 @@ You can re-roll the Charge roll.</characteristic>
         <entryLink name="Enhancements" id="2cc0-2d6f-148d-83a2" hidden="false" import="true" targetId="bb38-5e2c-f140-748e" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="105"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="115"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Captain on Bike" id="faf9-bf62-8eb5-a3cb" hidden="false" import="true" type="model">
@@ -52330,6 +52388,7 @@ You can re-roll the Charge roll.</characteristic>
         <categoryLink name="Explosives" id="aa83-eb74-10c2-45dd" hidden="false" primary="false" targetId="e6bc-26cb-8673-055a"/>
         <categoryLink name="Tacticus" id="dd1b-d9f7-965b-adf0" hidden="false" primary="false" targetId="fa56-45b9-e4bc-d620"/>
         <categoryLink name="Kaius Konorius" id="d431-0970-c887-82fb" hidden="false" primary="false" targetId="425e-78ef-748e-9501"/>
+        <categoryLink name="Imperium" id="e2ce-5732-602a-99d4" hidden="false" primary="false" targetId="db06-0e8a-d112-5a40"/>
         <categoryLink name="Support" id="1d54-5473-32bf-74e0" hidden="false" primary="false" targetId="7dcd-7f61-69a7-0294"/>
       </categoryLinks>
       <selectionEntryGroups>
@@ -52626,7 +52685,7 @@ You can re-roll the Charge roll.</characteristic>
         <entryLink name="Enhancements" id="b322-2189-aab1-6148" hidden="false" import="true" targetId="bb38-5e2c-f140-748e" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="100"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="110"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Invader ATVs" id="9c0c-18cf-0037-d2a2" hidden="false" import="true" type="unit">
@@ -53026,7 +53085,356 @@ This unit gains Tactical Doctrine (Combat Doctrines).</characteristic>
         </entryLink>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="180"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="200"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="Damned Legionnaires" id="ad8c-5456-2b04-a2cc" hidden="false" import="true" type="unit">
+      <modifiers>
+        <modifier field="10d0-ccd2-4737-3e7d" type="set" value="2">
+          <conditions>
+            <condition childId="d62d-db22-4893-4bc0" field="selections" includeChildForces="true" includeChildSelections="true" scope="roster" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint id="10d0-ccd2-4737-3e7d" field="selections" includeChildSelections="true" scope="force" shared="true" type="max" value="3"/>
+      </constraints>
+      <profiles>
+        <profile name="Aid Unlooked For" id="1be7-d1e3-174b-6722" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">This unit cannot be given Enhancements.</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Combat Squads" id="6dae-1b61-08ea-abb7" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Nothing happens.</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Deep Strike" id="cc6c-5bc4-f239-1603" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">When this unit ends an Ingress move, while this unit has the Deep Strike ability, the triggering unit can be set up on the battlefield more than 8" away from all enemy models.</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Vengeful Spectres" id="821b-789e-3ef2-f100" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">After this unit resolves its attacks, select one enemy unit (excluding MONSTER or VEHICLE units) that was hit by an attack made by the triggering unit during that shooting sequence. That unit must take a Battle-shock test, applying -1 to that test.</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink name="Infantry" id="ebe8-0703-f764-522b" hidden="false" primary="true" targetId="cf47-a0d7-7207-29dc"/>
+        <categoryLink name="Faction: Adeptus Astartes" id="f168-45ba-e8bd-eb95" hidden="false" primary="false" targetId="6e7-40c-58d9-e402"/>
+        <categoryLink name="Explosives" id="d3be-17d0-4d17-6b87" hidden="false" primary="false" targetId="e6bc-26cb-8673-055a"/>
+        <categoryLink name="Imperium" id="b12a-e6e3-24e6-5aed" hidden="false" primary="false" targetId="db06-0e8a-d112-5a40"/>
+        <categoryLink name="Redacted" id="47e6-32a6-9789-9a15" hidden="false" primary="false" targetId="3d87-835b-910a-d06d"/>
+        <categoryLink name="Damned Legionnaires" id="8d90-9b2a-ac33-babe" hidden="false" primary="false" targetId="a5f6-7548-7709-a6ca"/>
+      </categoryLinks>
+      <selectionEntryGroups>
+        <selectionEntryGroup name="Models" id="e063-c51a-dcb0-0567" hidden="false">
+          <constraints>
+            <constraint id="5b07-1d85-de19-3912" field="selections" includeChildSelections="false" scope="parent" shared="true" type="min" value="10"/>
+            <constraint id="4a7a-dd40-3414-85fa" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="10"/>
+          </constraints>
+          <selectionEntries>
+            <selectionEntry name="Legionnaire Sergeant" id="d9a7-9334-c19a-675c" hidden="false" import="true" type="model">
+              <constraints>
+                <constraint id="1a9f-2d38-6e02-21bd" field="selections" scope="parent" shared="true" type="min" value="1"/>
+                <constraint id="5096-5d04-4ac0-c3fb" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <profiles>
+                <profile name="Legionnaire Sergeant" id="b8f2-7928-cb5f-a40c" hidden="false" typeId="c547-1836-d8a-ff4f" typeName="Unit">
+                  <characteristics>
+                    <characteristic name="M" typeId="e703-ecb6-5ce7-aec1">6"</characteristic>
+                    <characteristic name="T" typeId="d29d-cf75-fc2d-34a4">5</characteristic>
+                    <characteristic name="Sv" typeId="450-a17e-9d5e-29da">3+</characteristic>
+                    <characteristic name="W" typeId="750a-a2ec-90d3-21fe">2</characteristic>
+                    <characteristic name="LD" typeId="58d2-b879-49c7-43bc">6+</characteristic>
+                    <characteristic name="OC" typeId="bef7-942a-1a23-59f8">1</characteristic>
+                    <characteristic name="InSv" typeId="55a7-5b54-c60d-11dc"></characteristic>
+                    <characteristic name="Base" typeId="nr-base-size">32mm</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <costs>
+                <cost name="pts" typeId="51b2-306e-1021-d207" value="0"/>
+              </costs>
+            </selectionEntry>
+            <selectionEntry name="Legionnaire" id="5cb3-23c6-328b-a89c" hidden="false" import="true" type="model">
+              <constraints>
+                <constraint id="d099-383b-3892-03ef" field="selections" scope="parent" shared="true" type="min" value="9"/>
+                <constraint id="338a-7a04-8052-8564" field="selections" scope="parent" shared="true" type="max" value="9"/>
+              </constraints>
+              <profiles>
+                <profile name="Legionnaire" id="cce3-0ad3-563f-488b" hidden="false" typeId="c547-1836-d8a-ff4f" typeName="Unit">
+                  <characteristics>
+                    <characteristic name="M" typeId="e703-ecb6-5ce7-aec1">6"</characteristic>
+                    <characteristic name="T" typeId="d29d-cf75-fc2d-34a4">5</characteristic>
+                    <characteristic name="Sv" typeId="450-a17e-9d5e-29da">3+</characteristic>
+                    <characteristic name="W" typeId="750a-a2ec-90d3-21fe">2</characteristic>
+                    <characteristic name="LD" typeId="58d2-b879-49c7-43bc">6+</characteristic>
+                    <characteristic name="OC" typeId="bef7-942a-1a23-59f8">1</characteristic>
+                    <characteristic name="InSv" typeId="55a7-5b54-c60d-11dc"></characteristic>
+                    <characteristic name="Base" typeId="nr-base-size">32mm</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <costs>
+                <cost name="pts" typeId="51b2-306e-1021-d207" value="0"/>
+              </costs>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <entryLinks>
+        <entryLink name="Blazing Blade" id="7c91-a0e3-83c6-f234" hidden="false" import="true" targetId="f129-8d20-3ed9-718e" type="selectionEntry">
+          <constraints>
+            <constraint id="444f-d8f1-f443-b1ca" field="selections" scope="parent" shared="true" type="min" value="0"/>
+            <constraint id="48a3-1925-0bcd-6033" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="Bolt pistol" id="dab0-c580-6a79-b168" hidden="false" import="true" targetId="b273-b85e-4018-a0cd" type="selectionEntry">
+          <constraints>
+            <constraint id="cb73-85ba-3402-4c9d" field="selections" scope="parent" shared="true" type="min" value="9"/>
+            <constraint id="9691-838e-f64c-14de" field="selections" scope="parent" shared="true" type="max" value="10"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="Boltgun" id="08e7-463c-0e7a-2719" hidden="false" import="true" targetId="beac-9df8-7247-c8ab" type="selectionEntry">
+          <constraints>
+            <constraint id="0dfa-45cb-b889-9e54" field="selections" scope="parent" shared="true" type="min" value="0"/>
+            <constraint id="6d66-7ad6-4363-3115" field="selections" scope="parent" shared="true" type="max" value="18"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="Chainsword" id="2141-adbb-1335-f7c3" hidden="false" import="true" targetId="69b8-df4c-cb14-78e2" type="selectionEntry">
+          <constraints>
+            <constraint id="f3cc-e67c-74a3-ee2e" field="selections" scope="parent" shared="true" type="min" value="0"/>
+            <constraint id="67e6-1b18-a1e2-d0c0" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="Heavy flamer" id="e7e5-c11d-595d-c308" hidden="false" import="true" targetId="6fd4-de4b-4310-c71d" type="selectionEntry">
+          <constraints>
+            <constraint id="db8b-769c-a929-6b1c" field="selections" scope="parent" shared="true" type="min" value="0"/>
+            <constraint id="aac9-c07e-c03e-3720" field="selections" scope="parent" shared="true" type="max" value="9"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="Legionnaire Banner" id="1cea-a906-7a53-1b7b" hidden="false" import="true" targetId="61e5-51bd-b9c8-8e96" type="selectionEntry">
+          <constraints>
+            <constraint id="8d15-645b-db57-321c" field="selections" scope="parent" shared="true" type="min" value="0"/>
+            <constraint id="360d-d0ad-1196-bfd4" field="selections" scope="parent" shared="true" type="max" value="9"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="Meltagun" id="56cd-a5b7-d869-3358" hidden="false" import="true" targetId="958-24c7-8843-459f" type="selectionEntry">
+          <constraints>
+            <constraint id="5566-8b89-c795-fef6" field="selections" scope="parent" shared="true" type="min" value="0"/>
+            <constraint id="7854-684a-6276-0e43" field="selections" scope="parent" shared="true" type="max" value="9"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="Plasma gun" id="eb45-7e16-d651-d667" hidden="false" import="true" targetId="4f0e-770d-bae4-bfc3" type="selectionEntry">
+          <constraints>
+            <constraint id="75ec-3576-65c7-e797" field="selections" scope="parent" shared="true" type="min" value="0"/>
+            <constraint id="5cef-852a-0448-bb83" field="selections" scope="parent" shared="true" type="max" value="9"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="Plasma pistol" id="5361-20f1-2e6c-2559" hidden="false" import="true" targetId="25c2-104f-fa0c-809e" type="selectionEntry">
+          <constraints>
+            <constraint id="3146-933a-001c-78fc" field="selections" scope="parent" shared="true" type="min" value="0"/>
+            <constraint id="b992-4190-8ec9-26a0" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="Spectral Weapon" id="9adc-a6fb-e5f3-225f" hidden="false" import="true" targetId="672d-69df-5a0c-6415" type="selectionEntry">
+          <constraints>
+            <constraint id="c11f-361a-5d58-91da" field="selections" scope="parent" shared="true" type="min" value="9"/>
+            <constraint id="302d-068f-8490-be98" field="selections" scope="parent" shared="true" type="max" value="9"/>
+          </constraints>
+        </entryLink>
+      </entryLinks>
+      <costs>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="165"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="Blood Angels Chaplain with Jump Pack" id="ffc6-fda1-207e-900c" hidden="false" import="true" type="model">
+      <modifiers>
+        <modifier field="16a1-30cf-ed2e-8b4f" type="set" value="2">
+          <conditions>
+            <condition childId="d62d-db22-4893-4bc0" field="selections" includeChildForces="true" includeChildSelections="true" scope="roster" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="hidden" type="set" value="true">
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition childId="3000-9a97-6f30-5a00" field="selections" includeChildSelections="true" scope="force" shared="true" type="atLeast" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier field="16a1-30cf-ed2e-8b4f" type="set" value="0">
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition childId="3000-9a97-6f30-5a00" field="selections" includeChildSelections="true" scope="force" shared="true" type="atLeast" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier field="hidden" type="set" value="true">
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition childId="0039-32e7-d0ff-adc4" field="selections" includeChildSelections="true" scope="force" shared="true" type="atLeast" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier field="16a1-30cf-ed2e-8b4f" type="set" value="0">
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition childId="0039-32e7-d0ff-adc4" field="selections" includeChildSelections="true" scope="force" shared="true" type="atLeast" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier field="hidden" type="set" value="true">
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition childId="dd81-2af4-e7d9-bd07" field="selections" includeChildSelections="true" scope="force" shared="true" type="atLeast" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier field="16a1-30cf-ed2e-8b4f" type="set" value="0">
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition childId="dd81-2af4-e7d9-bd07" field="selections" includeChildSelections="true" scope="force" shared="true" type="atLeast" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier field="hidden" type="set" value="true">
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition childId="e073-8fe8-5b59-48f0" field="selections" includeChildSelections="true" scope="force" shared="true" type="atLeast" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier field="16a1-30cf-ed2e-8b4f" type="set" value="0">
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition childId="e073-8fe8-5b59-48f0" field="selections" includeChildSelections="true" scope="force" shared="true" type="atLeast" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier field="hidden" type="set" value="true">
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition childId="6d9d-6462-1738-6bb3" field="selections" includeChildSelections="true" scope="force" shared="true" type="atLeast" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier field="16a1-30cf-ed2e-8b4f" type="set" value="0">
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition childId="6d9d-6462-1738-6bb3" field="selections" includeChildSelections="true" scope="force" shared="true" type="atLeast" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier field="hidden" type="set" value="true">
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition childId="0256-e74f-0e54-3e45" field="selections" includeChildSelections="true" scope="force" shared="true" type="atLeast" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier field="16a1-30cf-ed2e-8b4f" type="set" value="0">
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition childId="0256-e74f-0e54-3e45" field="selections" includeChildSelections="true" scope="force" shared="true" type="atLeast" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint id="16a1-30cf-ed2e-8b4f" field="selections" includeChildSelections="true" scope="force" shared="true" type="max" value="3"/>
+      </constraints>
+      <profiles>
+        <profile name="Blood Angels Chaplain with Jump Pack" id="5479-8c5f-bbb3-8d23" hidden="false" typeId="c547-1836-d8a-ff4f" typeName="Unit">
+          <characteristics>
+            <characteristic name="M" typeId="e703-ecb6-5ce7-aec1">12"</characteristic>
+            <characteristic name="T" typeId="d29d-cf75-fc2d-34a4">5</characteristic>
+            <characteristic name="Sv" typeId="450-a17e-9d5e-29da">3+</characteristic>
+            <characteristic name="W" typeId="750a-a2ec-90d3-21fe">4</characteristic>
+            <characteristic name="LD" typeId="58d2-b879-49c7-43bc">5+</characteristic>
+            <characteristic name="OC" typeId="bef7-942a-1a23-59f8">1</characteristic>
+            <characteristic name="InSv" typeId="55a7-5b54-c60d-11dc"></characteristic>
+            <characteristic name="Base" typeId="nr-base-size">32mm</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Deep Strike" id="19d7-9efe-5bd9-a191" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">When this unit ends an Ingress move, while this unit has the Deep Strike ability, the triggering unit can be set up on the battlefield more than 8" away from all enemy models.</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Exhortation of Rage" id="356c-d581-28c2-6c94" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">While this unit is Below Half-strength, you can re-roll Wound rolls with melee weapons.</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Leader" id="9c11-3f59-62c2-ce5d" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">This unit gains the Leader ability.</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Litany of Hate" id="7c25-404c-53fc-55c1" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Melee weapons equipped by models in this unit gain [LANCE].</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink name="Combat Doctrines" id="9be3-4491-f94c-9057" hidden="false" targetId="cecd-94c8-5c77-601f" type="rule"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink name="Character" id="be75-0f4e-7140-969d" hidden="false" primary="true" targetId="9cfd-1c32-585f-7d5c"/>
+        <categoryLink name="Faction: Adeptus Astartes" id="4cb4-acf5-dbb3-51c7" hidden="false" primary="false" targetId="6e7-40c-58d9-e402"/>
+        <categoryLink name="Faction: Blood Angels" id="d50b-fd96-d4a8-da5b" hidden="false" primary="false" targetId="62ac-ef42-27b4-ae7"/>
+        <categoryLink name="Chaplain" id="7e9a-3b4e-a554-c798" hidden="false" primary="false" targetId="1fb1-3603-a4bd-485"/>
+        <categoryLink name="Explosives" id="79d5-2860-c64e-f594" hidden="false" primary="false" targetId="e6bc-26cb-8673-055a"/>
+        <categoryLink name="Fly" id="2a18-ecf4-6593-8305" hidden="false" primary="false" targetId="696a-e464-c82e-b4da"/>
+        <categoryLink name="Imperium" id="31ab-1816-160b-0a8f" hidden="false" primary="false" targetId="db06-0e8a-d112-5a40"/>
+        <categoryLink name="Infantry" id="8a1b-4a92-e2d1-96e6" hidden="false" primary="false" targetId="cf47-a0d7-7207-29dc"/>
+        <categoryLink name="Jump Pack" id="c51f-2bbf-54ab-5546" hidden="false" primary="false" targetId="3a17-1793-6db2-0104"/>
+        <categoryLink name="Tacticus" id="a673-fe89-21c0-60c5" hidden="false" primary="false" targetId="fa56-45b9-e4bc-d620"/>
+        <categoryLink name="Blood Angels Chaplain with Jump Pack" id="d7b7-8442-0463-ffb7" hidden="false" primary="false" targetId="8054-65ec-fa10-4d1e"/>
+        <categoryLink name="Leader" id="7279-e124-c7a6-f0ca" hidden="false" primary="false" targetId="1556-9b56-fba6-4370"/>
+      </categoryLinks>
+      <entryLinks>
+        <entryLink name="Warlord" id="8f14-cc21-2a88-5640" hidden="false" import="true" targetId="caa-f869-3cbd-b48e" type="selectionEntry">
+          <modifiers>
+            <modifier field="hidden" type="set" value="true">
+              <conditions>
+                <condition childId="75fe-c657-43c6-7c09" field="selections" includeChildForces="true" includeChildSelections="true" scope="roster" shared="true" type="atLeast" value="1"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+        </entryLink>
+        <entryLink name="Enhancements" id="40cd-4ac0-bd4d-1b32" hidden="false" import="true" targetId="bb38-5e2c-f140-748e" type="selectionEntryGroup"/>
+      </entryLinks>
+      <costs>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="75"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Ferocity" id="bf75-495d-d02e-9298" hidden="false" import="true" type="upgrade">
@@ -56043,7 +56451,7 @@ This unit gains Tactical Doctrine (Combat Doctrines).</characteristic>
       <profiles>
         <profile name="Watcher in the Dark" id="6caa-f02b-f033-5fa6" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Once per battle, until the end of the phase, this unit has Feel No Pain 4+.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Once per battle, until the end of the phase, this unit has Feel No Pain 4+ against mortal wounds.</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -64702,6 +65110,90 @@ When this unit is selected to fight, you can use this ability, once per battle p
         <cost name="pts" typeId="51b2-306e-1021-d207" value="0"/>
       </costs>
     </selectionEntry>
+    <selectionEntry name="Blazing Blade" id="f129-8d20-3ed9-718e" hidden="false" import="true" type="upgrade">
+      <profiles>
+        <profile name="Blazing Blade" id="6b03-70f3-a508-6ecf" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
+          <characteristics>
+            <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
+            <characteristic name="A" typeId="2337-daa1-6682-b110">4</characteristic>
+            <characteristic name="WS" typeId="95d1-95f-45b4-11d6">3+</characteristic>
+            <characteristic name="S" typeId="ab33-d393-96ce-ccba">6</characteristic>
+            <characteristic name="AP" typeId="41a0-1301-112a-e2f2">-3</characteristic>
+            <characteristic name="D" typeId="3254-9fe6-d824-513e">1</characteristic>
+            <characteristic name="Keywords" typeId="893f-9000-ccf7-648e"></characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <costs>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="Heavy flamer" id="6fd4-de4b-4310-c71d" hidden="false" import="true" type="upgrade">
+      <profiles>
+        <profile name="Heavy flamer" id="b876-2376-d399-0f65" hidden="false" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons">
+          <characteristics>
+            <characteristic name="Range" typeId="9896-9419-16a1-92fc">12"</characteristic>
+            <characteristic name="A" typeId="3bb-c35f-f54-fb08">D6</characteristic>
+            <characteristic name="BS" typeId="94d-8a98-cf90-183e">N/A</characteristic>
+            <characteristic name="S" typeId="2229-f494-25db-c5d3">5</characteristic>
+            <characteristic name="AP" typeId="9ead-8a10-520-de15">-1</characteristic>
+            <characteristic name="D" typeId="a354-c1c8-a745-f9e3">1</characteristic>
+            <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Ignores Cover, Torrent</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <costs>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="Legionnaire Banner" id="61e5-51bd-b9c8-8e96" hidden="false" import="true" type="upgrade">
+      <profiles>
+        <profile name="Legionnaire Banner" id="c16a-3779-537d-46a7" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">At the end of your Movement phase, for the rest of the battle, objective markers this unit controls remain under your control until your opponent's Level of Control over them is greater than yours at the end of a phase.</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <costs>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="Meltagun" id="958-24c7-8843-459f" hidden="false" import="true" type="upgrade">
+      <profiles>
+        <profile name="Meltagun" id="61ad-96a2-e7cd-11f9" hidden="false" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons">
+          <characteristics>
+            <characteristic name="Range" typeId="9896-9419-16a1-92fc">12"</characteristic>
+            <characteristic name="A" typeId="3bb-c35f-f54-fb08">1</characteristic>
+            <characteristic name="BS" typeId="94d-8a98-cf90-183e">3+</characteristic>
+            <characteristic name="S" typeId="2229-f494-25db-c5d3">9</characteristic>
+            <characteristic name="AP" typeId="9ead-8a10-520-de15">-4</characteristic>
+            <characteristic name="D" typeId="a354-c1c8-a745-f9e3">D6</characteristic>
+            <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Melta 2</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <costs>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="Spectral Weapon" id="672d-69df-5a0c-6415" hidden="false" import="true" type="upgrade">
+      <profiles>
+        <profile name="Spectral Weapon" id="a783-7043-a408-94a1" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
+          <characteristics>
+            <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
+            <characteristic name="A" typeId="2337-daa1-6682-b110">3</characteristic>
+            <characteristic name="WS" typeId="95d1-95f-45b4-11d6">3+</characteristic>
+            <characteristic name="S" typeId="ab33-d393-96ce-ccba">5</characteristic>
+            <characteristic name="AP" typeId="41a0-1301-112a-e2f2">-3</characteristic>
+            <characteristic name="D" typeId="3254-9fe6-d824-513e">1</characteristic>
+            <characteristic name="Keywords" typeId="893f-9000-ccf7-648e"></characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <costs>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="0"/>
+      </costs>
+    </selectionEntry>
     <selectionEntry name="Warlord" id="caa-f869-3cbd-b48e" hidden="false" import="true" type="upgrade">
       <constraints>
         <constraint id="67cd-9da2-a291-85c7" field="selections" scope="parent" shared="true" type="max" value="1"/>
@@ -65285,6 +65777,7 @@ Friendly OUTRIDER SQUAD units gain the BATTLELINE keyword.</description>
               </rules>
               <categoryLinks>
                 <categoryLink name="Reconnaissance" id="40bf-a37d-8237-72d3" hidden="false" primary="false" targetId="b4a7-5083-fe94-4d24"/>
+                <categoryLink name="Detachment Tag: ironstorm" id="47c3-707b-441d-d33d" hidden="false" primary="false" targetId="0d72-279d-8bcc-f12a"/>
               </categoryLinks>
               <costs>
                 <cost name="pts" typeId="51b2-306e-1021-d207" value="0"/>
@@ -65329,8 +65822,7 @@ Friendly OUTRIDER SQUAD units gain the BATTLELINE keyword.</description>
               </constraints>
               <rules>
                 <rule name="Adaptive Defence" id="82f1-bf6e-80f2-ded1" hidden="false">
-                  <description>You can re-roll Hit rolls of 1.
-You can re-roll Wound rolls of 1.</description>
+                  <description>You can re-roll Wound rolls of 1.</description>
                 </rule>
               </rules>
               <categoryLinks>
@@ -65655,7 +66147,6 @@ When this unit is selected to fight, you can use this ability, once per battle p
                     <condition childId="6562-d718-b8e0-c457" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="c026-b762-d0a6-5ef1" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="109f-f71d-56-d9eb" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
-                    <condition childId="2f2e-d99b-b235-163a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="6c10-5b51-5bc0-8d2c" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="5d1d-2230-8199-3ab3" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="a976-7cd5-9657-d91a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
@@ -65667,6 +66158,7 @@ When this unit is selected to fight, you can use this ability, once per battle p
                     <condition childId="3212-bec7-a50e-3363" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="bbdb-49fd-da4d-3d7a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="faf9-bf62-8eb5-a3cb" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+                    <condition childId="ffc6-fda1-207e-900c" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                   </conditions>
                 </conditionGroup>
               </conditionGroups>
@@ -65769,7 +66261,6 @@ Applies to: CAPTAIN units.</characteristic>
                     <condition childId="6562-d718-b8e0-c457" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="c026-b762-d0a6-5ef1" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="109f-f71d-56-d9eb" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
-                    <condition childId="2f2e-d99b-b235-163a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="6c10-5b51-5bc0-8d2c" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="5d1d-2230-8199-3ab3" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="a976-7cd5-9657-d91a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
@@ -65781,6 +66272,7 @@ Applies to: CAPTAIN units.</characteristic>
                     <condition childId="3212-bec7-a50e-3363" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="bbdb-49fd-da4d-3d7a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="faf9-bf62-8eb5-a3cb" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+                    <condition childId="ffc6-fda1-207e-900c" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                   </conditions>
                 </conditionGroup>
               </conditionGroups>
@@ -66017,7 +66509,6 @@ Applies to: ADEPTUS ASTARTES VEHICLE units (excluding DEDICATED TRANSPORT, FLY o
                     <condition childId="6562-d718-b8e0-c457" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="c026-b762-d0a6-5ef1" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="109f-f71d-56-d9eb" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
-                    <condition childId="2f2e-d99b-b235-163a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="6c10-5b51-5bc0-8d2c" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="5d1d-2230-8199-3ab3" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="a976-7cd5-9657-d91a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
@@ -66029,6 +66520,7 @@ Applies to: ADEPTUS ASTARTES VEHICLE units (excluding DEDICATED TRANSPORT, FLY o
                     <condition childId="3212-bec7-a50e-3363" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="bbdb-49fd-da4d-3d7a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="faf9-bf62-8eb5-a3cb" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+                    <condition childId="ffc6-fda1-207e-900c" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                   </conditions>
                 </conditionGroup>
               </conditionGroups>
@@ -66045,7 +66537,7 @@ Applies to: ADEPTUS ASTARTES VEHICLE units (excluding DEDICATED TRANSPORT, FLY o
             </profile>
           </profiles>
           <costs>
-            <cost name="pts" typeId="51b2-306e-1021-d207" value="20"/>
+            <cost name="pts" typeId="51b2-306e-1021-d207" value="30"/>
             <cost name="Enhancements" typeId="f759-1bc4-cb3a-f0d2" value="1"/>
           </costs>
         </selectionEntry>
@@ -66138,6 +66630,7 @@ Applies to: ADEPTUS ASTARTES VEHICLE units (excluding DEDICATED TRANSPORT, FLY o
                     <condition childId="d937-bd7d-618d-4e2d" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="3bc7-8328-a080-3958" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="c570-c6ba-c9dc-5a44" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+                    <condition childId="ffc6-fda1-207e-900c" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                   </conditions>
                 </conditionGroup>
               </conditionGroups>
@@ -66154,7 +66647,7 @@ Applies to: ADEPTUS ASTARTES VEHICLE units (excluding DEDICATED TRANSPORT, FLY o
             </profile>
           </profiles>
           <costs>
-            <cost name="pts" typeId="51b2-306e-1021-d207" value="10"/>
+            <cost name="pts" typeId="51b2-306e-1021-d207" value="15"/>
             <cost name="Enhancements" typeId="f759-1bc4-cb3a-f0d2" value="1"/>
           </costs>
         </selectionEntry>
@@ -66195,7 +66688,6 @@ Applies to: ADEPTUS ASTARTES VEHICLE units (excluding DEDICATED TRANSPORT, FLY o
                     <condition childId="6562-d718-b8e0-c457" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="c026-b762-d0a6-5ef1" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="109f-f71d-56-d9eb" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
-                    <condition childId="2f2e-d99b-b235-163a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="6c10-5b51-5bc0-8d2c" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="5d1d-2230-8199-3ab3" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="a976-7cd5-9657-d91a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
@@ -66207,6 +66699,7 @@ Applies to: ADEPTUS ASTARTES VEHICLE units (excluding DEDICATED TRANSPORT, FLY o
                     <condition childId="3212-bec7-a50e-3363" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="bbdb-49fd-da4d-3d7a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="faf9-bf62-8eb5-a3cb" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+                    <condition childId="ffc6-fda1-207e-900c" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                   </conditions>
                 </conditionGroup>
               </conditionGroups>
@@ -66268,7 +66761,6 @@ Applies to: ADEPTUS ASTARTES VEHICLE units (excluding DEDICATED TRANSPORT, FLY o
                     <condition childId="6562-d718-b8e0-c457" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="c026-b762-d0a6-5ef1" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="109f-f71d-56-d9eb" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
-                    <condition childId="2f2e-d99b-b235-163a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="6c10-5b51-5bc0-8d2c" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="5d1d-2230-8199-3ab3" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="a976-7cd5-9657-d91a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
@@ -66280,6 +66772,7 @@ Applies to: ADEPTUS ASTARTES VEHICLE units (excluding DEDICATED TRANSPORT, FLY o
                     <condition childId="3212-bec7-a50e-3363" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="bbdb-49fd-da4d-3d7a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="faf9-bf62-8eb5-a3cb" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+                    <condition childId="ffc6-fda1-207e-900c" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                   </conditions>
                 </conditionGroup>
               </conditionGroups>
@@ -66337,7 +66830,6 @@ While the Devastator Doctrine option of Combat Doctrines is active, you can re-r
                     <condition childId="6562-d718-b8e0-c457" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="c026-b762-d0a6-5ef1" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="109f-f71d-56-d9eb" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
-                    <condition childId="2f2e-d99b-b235-163a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="6c10-5b51-5bc0-8d2c" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="a976-7cd5-9657-d91a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="23f1-2df2-7085-cf41" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
@@ -66347,6 +66839,7 @@ While the Devastator Doctrine option of Combat Doctrines is active, you can re-r
                     <condition childId="b3b1-d1df-d9be-d48e" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="3212-bec7-a50e-3363" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="bbdb-49fd-da4d-3d7a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+                    <condition childId="ffc6-fda1-207e-900c" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                   </conditions>
                 </conditionGroup>
               </conditionGroups>
@@ -66805,7 +67298,6 @@ Applies to: PHOBOS units.</characteristic>
                     <condition childId="6562-d718-b8e0-c457" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="c026-b762-d0a6-5ef1" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="109f-f71d-56-d9eb" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
-                    <condition childId="2f2e-d99b-b235-163a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="6c10-5b51-5bc0-8d2c" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="5d1d-2230-8199-3ab3" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="a976-7cd5-9657-d91a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
@@ -66817,6 +67309,7 @@ Applies to: PHOBOS units.</characteristic>
                     <condition childId="3212-bec7-a50e-3363" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="bbdb-49fd-da4d-3d7a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="faf9-bf62-8eb5-a3cb" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+                    <condition childId="ffc6-fda1-207e-900c" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                   </conditions>
                 </conditionGroup>
               </conditionGroups>
@@ -66906,13 +67399,13 @@ Applies to: PHOBOS units.</characteristic>
                     <condition childId="8a9d-11f-fad-bd0f" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="ce15-e87e-7cff-b129" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="6562-d718-b8e0-c457" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
-                    <condition childId="2f2e-d99b-b235-163a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="6c10-5b51-5bc0-8d2c" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="23f1-2df2-7085-cf41" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="ceb5-55c7-2d49-d952" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="9ca5-e5f4-f85d-bcca" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="b3b1-d1df-d9be-d48e" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="bbdb-49fd-da4d-3d7a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+                    <condition childId="ffc6-fda1-207e-900c" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                   </conditions>
                 </conditionGroup>
               </conditionGroups>
@@ -66961,13 +67454,13 @@ You can re-roll one Wound roll.</characteristic>
                     <condition childId="8a9d-11f-fad-bd0f" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="ce15-e87e-7cff-b129" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="6562-d718-b8e0-c457" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
-                    <condition childId="2f2e-d99b-b235-163a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="6c10-5b51-5bc0-8d2c" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="23f1-2df2-7085-cf41" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="ceb5-55c7-2d49-d952" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="9ca5-e5f4-f85d-bcca" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="b3b1-d1df-d9be-d48e" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="bbdb-49fd-da4d-3d7a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+                    <condition childId="ffc6-fda1-207e-900c" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                   </conditions>
                 </conditionGroup>
               </conditionGroups>
@@ -67015,13 +67508,13 @@ You can re-roll one Wound roll.</characteristic>
                     <condition childId="8a9d-11f-fad-bd0f" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="ce15-e87e-7cff-b129" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="6562-d718-b8e0-c457" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
-                    <condition childId="2f2e-d99b-b235-163a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="6c10-5b51-5bc0-8d2c" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="23f1-2df2-7085-cf41" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="ceb5-55c7-2d49-d952" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="9ca5-e5f4-f85d-bcca" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="b3b1-d1df-d9be-d48e" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="bbdb-49fd-da4d-3d7a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+                    <condition childId="ffc6-fda1-207e-900c" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                   </conditions>
                 </conditionGroup>
               </conditionGroups>
@@ -67074,13 +67567,13 @@ You can re-roll one Wound roll.</characteristic>
                     <condition childId="8a9d-11f-fad-bd0f" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="ce15-e87e-7cff-b129" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="6562-d718-b8e0-c457" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
-                    <condition childId="2f2e-d99b-b235-163a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="6c10-5b51-5bc0-8d2c" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="23f1-2df2-7085-cf41" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="ceb5-55c7-2d49-d952" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="9ca5-e5f4-f85d-bcca" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="b3b1-d1df-d9be-d48e" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="bbdb-49fd-da4d-3d7a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+                    <condition childId="ffc6-fda1-207e-900c" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                   </conditions>
                 </conditionGroup>
               </conditionGroups>
@@ -67291,7 +67784,6 @@ You can re-roll one Wound roll.</characteristic>
                     <condition childId="6562-d718-b8e0-c457" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="c026-b762-d0a6-5ef1" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="109f-f71d-56-d9eb" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
-                    <condition childId="2f2e-d99b-b235-163a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="6c10-5b51-5bc0-8d2c" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="a976-7cd5-9657-d91a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="23f1-2df2-7085-cf41" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
@@ -67301,6 +67793,7 @@ You can re-roll one Wound roll.</characteristic>
                     <condition childId="b3b1-d1df-d9be-d48e" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="3212-bec7-a50e-3363" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="bbdb-49fd-da4d-3d7a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+                    <condition childId="ffc6-fda1-207e-900c" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                   </conditions>
                 </conditionGroup>
               </conditionGroups>
@@ -67358,7 +67851,6 @@ You can re-roll one Wound roll.</characteristic>
                     <condition childId="6562-d718-b8e0-c457" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="c026-b762-d0a6-5ef1" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="109f-f71d-56-d9eb" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
-                    <condition childId="2f2e-d99b-b235-163a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="6c10-5b51-5bc0-8d2c" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="5d1d-2230-8199-3ab3" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="a976-7cd5-9657-d91a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
@@ -67370,6 +67862,7 @@ You can re-roll one Wound roll.</characteristic>
                     <condition childId="3212-bec7-a50e-3363" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="bbdb-49fd-da4d-3d7a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="faf9-bf62-8eb5-a3cb" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+                    <condition childId="ffc6-fda1-207e-900c" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                   </conditions>
                 </conditionGroup>
               </conditionGroups>
@@ -67428,7 +67921,6 @@ You can re-roll one Wound roll.</characteristic>
                     <condition childId="6562-d718-b8e0-c457" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="c026-b762-d0a6-5ef1" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="109f-f71d-56-d9eb" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
-                    <condition childId="2f2e-d99b-b235-163a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="6c10-5b51-5bc0-8d2c" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="5d1d-2230-8199-3ab3" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="a976-7cd5-9657-d91a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
@@ -67440,6 +67932,7 @@ You can re-roll one Wound roll.</characteristic>
                     <condition childId="3212-bec7-a50e-3363" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="bbdb-49fd-da4d-3d7a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="faf9-bf62-8eb5-a3cb" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+                    <condition childId="ffc6-fda1-207e-900c" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                   </conditions>
                 </conditionGroup>
               </conditionGroups>
@@ -67477,6 +67970,7 @@ You can re-roll one Wound roll.</characteristic>
                     <condition childId="5d1d-2230-8199-3ab3" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="23f1-2df2-7085-cf41" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="ceb5-55c7-2d49-d952" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+                    <condition childId="ffc6-fda1-207e-900c" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                   </conditions>
                 </conditionGroup>
               </conditionGroups>
@@ -67534,7 +68028,6 @@ You can re-roll one Wound roll.</characteristic>
                     <condition childId="6562-d718-b8e0-c457" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="c026-b762-d0a6-5ef1" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="109f-f71d-56-d9eb" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
-                    <condition childId="2f2e-d99b-b235-163a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="6c10-5b51-5bc0-8d2c" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="5d1d-2230-8199-3ab3" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="a976-7cd5-9657-d91a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
@@ -67546,6 +68039,7 @@ You can re-roll one Wound roll.</characteristic>
                     <condition childId="3212-bec7-a50e-3363" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="bbdb-49fd-da4d-3d7a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="faf9-bf62-8eb5-a3cb" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+                    <condition childId="ffc6-fda1-207e-900c" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                   </conditions>
                 </conditionGroup>
               </conditionGroups>
@@ -67603,7 +68097,6 @@ You can re-roll one Wound roll.</characteristic>
                     <condition childId="6562-d718-b8e0-c457" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="c026-b762-d0a6-5ef1" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="109f-f71d-56-d9eb" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
-                    <condition childId="2f2e-d99b-b235-163a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="6c10-5b51-5bc0-8d2c" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="5d1d-2230-8199-3ab3" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="a976-7cd5-9657-d91a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
@@ -67615,6 +68108,7 @@ You can re-roll one Wound roll.</characteristic>
                     <condition childId="3212-bec7-a50e-3363" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="bbdb-49fd-da4d-3d7a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="faf9-bf62-8eb5-a3cb" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+                    <condition childId="ffc6-fda1-207e-900c" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                   </conditions>
                 </conditionGroup>
               </conditionGroups>
@@ -67673,7 +68167,6 @@ Applies to: ADEPTUS ASTARTES units.</characteristic>
                     <condition childId="6562-d718-b8e0-c457" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="c026-b762-d0a6-5ef1" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="109f-f71d-56-d9eb" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
-                    <condition childId="2f2e-d99b-b235-163a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="6c10-5b51-5bc0-8d2c" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="5d1d-2230-8199-3ab3" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="a976-7cd5-9657-d91a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
@@ -67685,6 +68178,7 @@ Applies to: ADEPTUS ASTARTES units.</characteristic>
                     <condition childId="3212-bec7-a50e-3363" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="bbdb-49fd-da4d-3d7a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="faf9-bf62-8eb5-a3cb" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+                    <condition childId="ffc6-fda1-207e-900c" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                   </conditions>
                 </conditionGroup>
               </conditionGroups>
@@ -67743,7 +68237,6 @@ Applies to: ADEPTUS ASTARTES INFANTRY units.</characteristic>
                     <condition childId="6562-d718-b8e0-c457" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="c026-b762-d0a6-5ef1" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="109f-f71d-56-d9eb" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
-                    <condition childId="2f2e-d99b-b235-163a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="6c10-5b51-5bc0-8d2c" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="5d1d-2230-8199-3ab3" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="a976-7cd5-9657-d91a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
@@ -67755,6 +68248,7 @@ Applies to: ADEPTUS ASTARTES INFANTRY units.</characteristic>
                     <condition childId="3212-bec7-a50e-3363" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="bbdb-49fd-da4d-3d7a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="faf9-bf62-8eb5-a3cb" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+                    <condition childId="ffc6-fda1-207e-900c" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                   </conditions>
                 </conditionGroup>
               </conditionGroups>
@@ -67813,7 +68307,6 @@ Applies to: ADEPTUS ASTARTES units.</characteristic>
                     <condition childId="6562-d718-b8e0-c457" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="c026-b762-d0a6-5ef1" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="109f-f71d-56-d9eb" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
-                    <condition childId="2f2e-d99b-b235-163a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="6c10-5b51-5bc0-8d2c" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="5d1d-2230-8199-3ab3" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="a976-7cd5-9657-d91a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
@@ -67825,6 +68318,7 @@ Applies to: ADEPTUS ASTARTES units.</characteristic>
                     <condition childId="3212-bec7-a50e-3363" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="bbdb-49fd-da4d-3d7a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="faf9-bf62-8eb5-a3cb" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+                    <condition childId="ffc6-fda1-207e-900c" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                   </conditions>
                 </conditionGroup>
               </conditionGroups>
@@ -67861,6 +68355,7 @@ Applies to: ADEPTUS ASTARTES units.</characteristic>
                     <condition childId="2574-a949-ae3f-58c2" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="1319-45d-bb95-dfd4" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="23f1-2df2-7085-cf41" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+                    <condition childId="ffc6-fda1-207e-900c" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                   </conditions>
                 </conditionGroup>
               </conditionGroups>
@@ -67896,6 +68391,7 @@ Applies to: ADEPTUS ASTARTES JUMP PACK units.</characteristic>
                     <condition childId="2574-a949-ae3f-58c2" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="1319-45d-bb95-dfd4" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="23f1-2df2-7085-cf41" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+                    <condition childId="ffc6-fda1-207e-900c" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                   </conditions>
                 </conditionGroup>
               </conditionGroups>
@@ -68097,7 +68593,6 @@ Applies to: DEATH COMPANY units.</characteristic>
                     <condition childId="6562-d718-b8e0-c457" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="c026-b762-d0a6-5ef1" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="109f-f71d-56-d9eb" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
-                    <condition childId="2f2e-d99b-b235-163a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="6c10-5b51-5bc0-8d2c" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="5d1d-2230-8199-3ab3" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="a976-7cd5-9657-d91a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
@@ -68109,6 +68604,7 @@ Applies to: DEATH COMPANY units.</characteristic>
                     <condition childId="3212-bec7-a50e-3363" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="bbdb-49fd-da4d-3d7a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="faf9-bf62-8eb5-a3cb" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+                    <condition childId="ffc6-fda1-207e-900c" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                   </conditions>
                 </conditionGroup>
               </conditionGroups>
@@ -68235,7 +68731,6 @@ Applies to: DEATH COMPANY units.</characteristic>
                     <condition childId="6562-d718-b8e0-c457" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="c026-b762-d0a6-5ef1" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="109f-f71d-56-d9eb" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
-                    <condition childId="2f2e-d99b-b235-163a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="6c10-5b51-5bc0-8d2c" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="5d1d-2230-8199-3ab3" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="a976-7cd5-9657-d91a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
@@ -68247,6 +68742,7 @@ Applies to: DEATH COMPANY units.</characteristic>
                     <condition childId="3212-bec7-a50e-3363" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="bbdb-49fd-da4d-3d7a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="faf9-bf62-8eb5-a3cb" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+                    <condition childId="ffc6-fda1-207e-900c" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                   </conditions>
                 </conditionGroup>
               </conditionGroups>
@@ -68421,7 +68917,6 @@ You can re-roll the Hazard roll.</characteristic>
                     <condition childId="6562-d718-b8e0-c457" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="c026-b762-d0a6-5ef1" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="109f-f71d-56-d9eb" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
-                    <condition childId="2f2e-d99b-b235-163a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="6c10-5b51-5bc0-8d2c" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="5d1d-2230-8199-3ab3" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="a976-7cd5-9657-d91a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
@@ -68433,6 +68928,7 @@ You can re-roll the Hazard roll.</characteristic>
                     <condition childId="3212-bec7-a50e-3363" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="bbdb-49fd-da4d-3d7a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="faf9-bf62-8eb5-a3cb" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+                    <condition childId="ffc6-fda1-207e-900c" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                   </conditions>
                 </conditionGroup>
               </conditionGroups>
@@ -68604,7 +69100,6 @@ Applies to: GRAVIS units.</characteristic>
                     <condition childId="6562-d718-b8e0-c457" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="c026-b762-d0a6-5ef1" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="109f-f71d-56-d9eb" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
-                    <condition childId="2f2e-d99b-b235-163a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="6c10-5b51-5bc0-8d2c" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="5d1d-2230-8199-3ab3" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="a976-7cd5-9657-d91a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
@@ -68616,6 +69111,7 @@ Applies to: GRAVIS units.</characteristic>
                     <condition childId="3212-bec7-a50e-3363" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="bbdb-49fd-da4d-3d7a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="faf9-bf62-8eb5-a3cb" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+                    <condition childId="ffc6-fda1-207e-900c" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                   </conditions>
                 </conditionGroup>
               </conditionGroups>
@@ -68674,7 +69170,6 @@ Applies to: ADEPTUS ASTARTES units.</characteristic>
                     <condition childId="6562-d718-b8e0-c457" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="c026-b762-d0a6-5ef1" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="109f-f71d-56-d9eb" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
-                    <condition childId="2f2e-d99b-b235-163a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="6c10-5b51-5bc0-8d2c" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="5d1d-2230-8199-3ab3" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="a976-7cd5-9657-d91a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
@@ -68686,6 +69181,7 @@ Applies to: ADEPTUS ASTARTES units.</characteristic>
                     <condition childId="3212-bec7-a50e-3363" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="bbdb-49fd-da4d-3d7a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="faf9-bf62-8eb5-a3cb" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+                    <condition childId="ffc6-fda1-207e-900c" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                   </conditions>
                 </conditionGroup>
               </conditionGroups>
@@ -68749,7 +69245,6 @@ Applies to: ADEPTUS ASTARTES units.</characteristic>
                     <condition childId="6562-d718-b8e0-c457" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="c026-b762-d0a6-5ef1" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="109f-f71d-56-d9eb" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
-                    <condition childId="2f2e-d99b-b235-163a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="6c10-5b51-5bc0-8d2c" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="5d1d-2230-8199-3ab3" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="a976-7cd5-9657-d91a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
@@ -68761,6 +69256,7 @@ Applies to: ADEPTUS ASTARTES units.</characteristic>
                     <condition childId="3212-bec7-a50e-3363" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="bbdb-49fd-da4d-3d7a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="faf9-bf62-8eb5-a3cb" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+                    <condition childId="ffc6-fda1-207e-900c" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                   </conditions>
                 </conditionGroup>
               </conditionGroups>
@@ -68887,7 +69383,6 @@ Applies to: TECHMARINE units.</characteristic>
                     <condition childId="6562-d718-b8e0-c457" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="c026-b762-d0a6-5ef1" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="109f-f71d-56-d9eb" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
-                    <condition childId="2f2e-d99b-b235-163a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="6c10-5b51-5bc0-8d2c" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="5d1d-2230-8199-3ab3" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="a976-7cd5-9657-d91a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
@@ -68899,6 +69394,7 @@ Applies to: TECHMARINE units.</characteristic>
                     <condition childId="3212-bec7-a50e-3363" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="bbdb-49fd-da4d-3d7a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="faf9-bf62-8eb5-a3cb" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+                    <condition childId="ffc6-fda1-207e-900c" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                   </conditions>
                 </conditionGroup>
               </conditionGroups>
@@ -68957,7 +69453,6 @@ Applies to: TECHMARINE units.</characteristic>
                     <condition childId="6562-d718-b8e0-c457" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="c026-b762-d0a6-5ef1" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="109f-f71d-56-d9eb" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
-                    <condition childId="2f2e-d99b-b235-163a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="6c10-5b51-5bc0-8d2c" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="5d1d-2230-8199-3ab3" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="a976-7cd5-9657-d91a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
@@ -68969,6 +69464,7 @@ Applies to: TECHMARINE units.</characteristic>
                     <condition childId="3212-bec7-a50e-3363" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="bbdb-49fd-da4d-3d7a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="faf9-bf62-8eb5-a3cb" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+                    <condition childId="ffc6-fda1-207e-900c" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                   </conditions>
                 </conditionGroup>
               </conditionGroups>
@@ -69027,7 +69523,6 @@ Applies to: ADEPTUS ASTARTES units.</characteristic>
                     <condition childId="6562-d718-b8e0-c457" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="c026-b762-d0a6-5ef1" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="109f-f71d-56-d9eb" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
-                    <condition childId="2f2e-d99b-b235-163a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="6c10-5b51-5bc0-8d2c" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="a976-7cd5-9657-d91a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="23f1-2df2-7085-cf41" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
@@ -69037,6 +69532,7 @@ Applies to: ADEPTUS ASTARTES units.</characteristic>
                     <condition childId="b3b1-d1df-d9be-d48e" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="3212-bec7-a50e-3363" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="bbdb-49fd-da4d-3d7a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+                    <condition childId="ffc6-fda1-207e-900c" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                   </conditions>
                 </conditionGroup>
               </conditionGroups>
@@ -69093,7 +69589,6 @@ Applies to: ADEPTUS ASTARTES units.</characteristic>
                     <condition childId="6562-d718-b8e0-c457" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="c026-b762-d0a6-5ef1" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="109f-f71d-56-d9eb" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
-                    <condition childId="2f2e-d99b-b235-163a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="6c10-5b51-5bc0-8d2c" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="a976-7cd5-9657-d91a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="23f1-2df2-7085-cf41" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
@@ -69103,6 +69598,7 @@ Applies to: ADEPTUS ASTARTES units.</characteristic>
                     <condition childId="b3b1-d1df-d9be-d48e" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="3212-bec7-a50e-3363" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="bbdb-49fd-da4d-3d7a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+                    <condition childId="ffc6-fda1-207e-900c" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                   </conditions>
                 </conditionGroup>
               </conditionGroups>
@@ -69161,7 +69657,6 @@ This model gains the Lone Operative ability.</characteristic>
                     <condition childId="6562-d718-b8e0-c457" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="c026-b762-d0a6-5ef1" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="109f-f71d-56-d9eb" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
-                    <condition childId="2f2e-d99b-b235-163a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="6c10-5b51-5bc0-8d2c" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="5d1d-2230-8199-3ab3" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="a976-7cd5-9657-d91a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
@@ -69173,6 +69668,7 @@ This model gains the Lone Operative ability.</characteristic>
                     <condition childId="3212-bec7-a50e-3363" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="bbdb-49fd-da4d-3d7a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="faf9-bf62-8eb5-a3cb" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+                    <condition childId="ffc6-fda1-207e-900c" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                   </conditions>
                 </conditionGroup>
               </conditionGroups>
@@ -69266,7 +69762,6 @@ Applies to: ADEPTUS ASTARTES MOUNTED units.</characteristic>
                     <condition childId="6562-d718-b8e0-c457" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="c026-b762-d0a6-5ef1" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="109f-f71d-56-d9eb" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
-                    <condition childId="2f2e-d99b-b235-163a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="6c10-5b51-5bc0-8d2c" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="5d1d-2230-8199-3ab3" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="a976-7cd5-9657-d91a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
@@ -69278,6 +69773,7 @@ Applies to: ADEPTUS ASTARTES MOUNTED units.</characteristic>
                     <condition childId="3212-bec7-a50e-3363" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="bbdb-49fd-da4d-3d7a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="faf9-bf62-8eb5-a3cb" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+                    <condition childId="ffc6-fda1-207e-900c" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                   </conditions>
                 </conditionGroup>
               </conditionGroups>
@@ -69337,7 +69833,6 @@ Applies to: ADEPTUS ASTARTES units.</characteristic>
                     <condition childId="6562-d718-b8e0-c457" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="c026-b762-d0a6-5ef1" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="109f-f71d-56-d9eb" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
-                    <condition childId="2f2e-d99b-b235-163a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="6c10-5b51-5bc0-8d2c" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="5d1d-2230-8199-3ab3" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="a976-7cd5-9657-d91a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
@@ -69349,6 +69844,7 @@ Applies to: ADEPTUS ASTARTES units.</characteristic>
                     <condition childId="3212-bec7-a50e-3363" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="bbdb-49fd-da4d-3d7a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="faf9-bf62-8eb5-a3cb" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+                    <condition childId="ffc6-fda1-207e-900c" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                   </conditions>
                 </conditionGroup>
               </conditionGroups>
@@ -69407,7 +69903,6 @@ Applies to: ADEPTUS ASTARTES units.</characteristic>
                     <condition childId="6562-d718-b8e0-c457" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="c026-b762-d0a6-5ef1" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="109f-f71d-56-d9eb" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
-                    <condition childId="2f2e-d99b-b235-163a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="6c10-5b51-5bc0-8d2c" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="5d1d-2230-8199-3ab3" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="a976-7cd5-9657-d91a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
@@ -69419,6 +69914,7 @@ Applies to: ADEPTUS ASTARTES units.</characteristic>
                     <condition childId="3212-bec7-a50e-3363" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="bbdb-49fd-da4d-3d7a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="faf9-bf62-8eb5-a3cb" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+                    <condition childId="ffc6-fda1-207e-900c" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                   </conditions>
                 </conditionGroup>
               </conditionGroups>
@@ -69478,7 +69974,6 @@ Applies to: ADEPTUS ASTARTES INFANTRY units.</characteristic>
                     <condition childId="6562-d718-b8e0-c457" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="c026-b762-d0a6-5ef1" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="109f-f71d-56-d9eb" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
-                    <condition childId="2f2e-d99b-b235-163a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="6c10-5b51-5bc0-8d2c" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="5d1d-2230-8199-3ab3" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="a976-7cd5-9657-d91a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
@@ -69490,6 +69985,7 @@ Applies to: ADEPTUS ASTARTES INFANTRY units.</characteristic>
                     <condition childId="3212-bec7-a50e-3363" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="bbdb-49fd-da4d-3d7a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="faf9-bf62-8eb5-a3cb" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+                    <condition childId="ffc6-fda1-207e-900c" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                   </conditions>
                 </conditionGroup>
               </conditionGroups>
@@ -69547,7 +70043,6 @@ Applies to: ADEPTUS ASTARTES INFANTRY units.</characteristic>
                     <condition childId="6562-d718-b8e0-c457" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="c026-b762-d0a6-5ef1" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="109f-f71d-56-d9eb" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
-                    <condition childId="2f2e-d99b-b235-163a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="6c10-5b51-5bc0-8d2c" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="5d1d-2230-8199-3ab3" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="a976-7cd5-9657-d91a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
@@ -69559,6 +70054,7 @@ Applies to: ADEPTUS ASTARTES INFANTRY units.</characteristic>
                     <condition childId="3212-bec7-a50e-3363" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="bbdb-49fd-da4d-3d7a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="faf9-bf62-8eb5-a3cb" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+                    <condition childId="ffc6-fda1-207e-900c" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                   </conditions>
                 </conditionGroup>
               </conditionGroups>
@@ -69604,7 +70100,6 @@ Applies to: ADEPTUS ASTARTES INFANTRY units.</characteristic>
                     <condition childId="2574-a949-ae3f-58c2" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="829b-da42-2d62-6daf" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="4743-6dc9-fda7-0a8c" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
-                    <condition childId="e87d-f173-88b9-aa84" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="f7c3-45d2-a7ac-d8bc" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="1d56-1cc3-de57-10e2" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="fc7f-8176-c10c-ca8" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
@@ -69621,9 +70116,7 @@ Applies to: ADEPTUS ASTARTES INFANTRY units.</characteristic>
                     <condition childId="6562-d718-b8e0-c457" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="c026-b762-d0a6-5ef1" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="109f-f71d-56-d9eb" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
-                    <condition childId="2f2e-d99b-b235-163a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="6c10-5b51-5bc0-8d2c" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
-                    <condition childId="5d1d-2230-8199-3ab3" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="a976-7cd5-9657-d91a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="23f1-2df2-7085-cf41" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="fe0e-6070-e7b-d4b8" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
@@ -69632,7 +70125,7 @@ Applies to: ADEPTUS ASTARTES INFANTRY units.</characteristic>
                     <condition childId="b3b1-d1df-d9be-d48e" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="3212-bec7-a50e-3363" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="bbdb-49fd-da4d-3d7a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
-                    <condition childId="faf9-bf62-8eb5-a3cb" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+                    <condition childId="ffc6-fda1-207e-900c" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                   </conditions>
                 </conditionGroup>
               </conditionGroups>
@@ -69645,12 +70138,13 @@ Applies to: ADEPTUS ASTARTES INFANTRY units.</characteristic>
             <profile name="Wolf-Touched" id="ef70-fbf7-c00e-7bc9" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
               <characteristics>
                 <characteristic name="Description" typeId="9b8f-694b-e5e-b573">This unit gains the WULFEN keyword.
-Add 2" to this unit's Move characteristic.</characteristic>
+Add 2" to this unit's Move characteristic.
+Applies to: ADEPTUS ASTARTES INFANTRY units.</characteristic>
               </characteristics>
             </profile>
           </profiles>
           <costs>
-            <cost name="pts" typeId="51b2-306e-1021-d207" value="15"/>
+            <cost name="pts" typeId="51b2-306e-1021-d207" value="25"/>
             <cost name="Enhancements" typeId="f759-1bc4-cb3a-f0d2" value="1"/>
           </costs>
         </selectionEntry>
@@ -69690,7 +70184,6 @@ Add 2" to this unit's Move characteristic.</characteristic>
                     <condition childId="6562-d718-b8e0-c457" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="c026-b762-d0a6-5ef1" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="109f-f71d-56-d9eb" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
-                    <condition childId="2f2e-d99b-b235-163a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="6c10-5b51-5bc0-8d2c" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="a976-7cd5-9657-d91a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="23f1-2df2-7085-cf41" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
@@ -69700,6 +70193,7 @@ Add 2" to this unit's Move characteristic.</characteristic>
                     <condition childId="b3b1-d1df-d9be-d48e" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="3212-bec7-a50e-3363" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="bbdb-49fd-da4d-3d7a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+                    <condition childId="ffc6-fda1-207e-900c" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                   </conditions>
                 </conditionGroup>
               </conditionGroups>
@@ -69756,7 +70250,6 @@ Add 2" to this unit's Move characteristic.</characteristic>
                     <condition childId="6562-d718-b8e0-c457" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="c026-b762-d0a6-5ef1" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="109f-f71d-56-d9eb" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
-                    <condition childId="2f2e-d99b-b235-163a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="6c10-5b51-5bc0-8d2c" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="a976-7cd5-9657-d91a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="23f1-2df2-7085-cf41" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
@@ -69766,6 +70259,7 @@ Add 2" to this unit's Move characteristic.</characteristic>
                     <condition childId="b3b1-d1df-d9be-d48e" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="3212-bec7-a50e-3363" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="bbdb-49fd-da4d-3d7a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+                    <condition childId="ffc6-fda1-207e-900c" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                   </conditions>
                 </conditionGroup>
               </conditionGroups>
@@ -69885,7 +70379,6 @@ Improve the Strength characteristic of melee weapons equipped by this model by 1
                     <condition childId="6562-d718-b8e0-c457" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="c026-b762-d0a6-5ef1" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="109f-f71d-56-d9eb" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
-                    <condition childId="2f2e-d99b-b235-163a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="6c10-5b51-5bc0-8d2c" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="5d1d-2230-8199-3ab3" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="a976-7cd5-9657-d91a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
@@ -69897,6 +70390,7 @@ Improve the Strength characteristic of melee weapons equipped by this model by 1
                     <condition childId="3212-bec7-a50e-3363" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="bbdb-49fd-da4d-3d7a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="faf9-bf62-8eb5-a3cb" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+                    <condition childId="ffc6-fda1-207e-900c" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                   </conditions>
                 </conditionGroup>
               </conditionGroups>
@@ -70029,7 +70523,6 @@ Improve the Strength characteristic of melee weapons equipped by this model by 1
                     <condition childId="6562-d718-b8e0-c457" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="c026-b762-d0a6-5ef1" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="109f-f71d-56-d9eb" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
-                    <condition childId="2f2e-d99b-b235-163a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="6c10-5b51-5bc0-8d2c" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="5d1d-2230-8199-3ab3" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="a976-7cd5-9657-d91a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
@@ -70041,6 +70534,7 @@ Improve the Strength characteristic of melee weapons equipped by this model by 1
                     <condition childId="3212-bec7-a50e-3363" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="bbdb-49fd-da4d-3d7a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="faf9-bf62-8eb5-a3cb" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+                    <condition childId="ffc6-fda1-207e-900c" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                   </conditions>
                 </conditionGroup>
               </conditionGroups>
@@ -70099,7 +70593,6 @@ This model has Feel No Pain 5+.</characteristic>
                     <condition childId="6562-d718-b8e0-c457" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="c026-b762-d0a6-5ef1" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="109f-f71d-56-d9eb" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
-                    <condition childId="2f2e-d99b-b235-163a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="6c10-5b51-5bc0-8d2c" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="5d1d-2230-8199-3ab3" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="a976-7cd5-9657-d91a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
@@ -70111,6 +70604,7 @@ This model has Feel No Pain 5+.</characteristic>
                     <condition childId="3212-bec7-a50e-3363" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="bbdb-49fd-da4d-3d7a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="faf9-bf62-8eb5-a3cb" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+                    <condition childId="ffc6-fda1-207e-900c" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                   </conditions>
                 </conditionGroup>
               </conditionGroups>
@@ -70173,7 +70667,6 @@ While the Assault Doctrine option of Combat Doctrines is active:
                     <condition childId="6562-d718-b8e0-c457" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="c026-b762-d0a6-5ef1" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="109f-f71d-56-d9eb" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
-                    <condition childId="2f2e-d99b-b235-163a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="6c10-5b51-5bc0-8d2c" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="5d1d-2230-8199-3ab3" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="a976-7cd5-9657-d91a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
@@ -70185,6 +70678,7 @@ While the Assault Doctrine option of Combat Doctrines is active:
                     <condition childId="3212-bec7-a50e-3363" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="bbdb-49fd-da4d-3d7a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="faf9-bf62-8eb5-a3cb" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+                    <condition childId="ffc6-fda1-207e-900c" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                   </conditions>
                 </conditionGroup>
               </conditionGroups>
@@ -70242,7 +70736,6 @@ While the Assault Doctrine option of Combat Doctrines is active:
                     <condition childId="6562-d718-b8e0-c457" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="c026-b762-d0a6-5ef1" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="109f-f71d-56-d9eb" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
-                    <condition childId="2f2e-d99b-b235-163a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="6c10-5b51-5bc0-8d2c" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="5d1d-2230-8199-3ab3" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="a976-7cd5-9657-d91a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
@@ -70254,6 +70747,7 @@ While the Assault Doctrine option of Combat Doctrines is active:
                     <condition childId="3212-bec7-a50e-3363" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="bbdb-49fd-da4d-3d7a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="faf9-bf62-8eb5-a3cb" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+                    <condition childId="ffc6-fda1-207e-900c" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                   </conditions>
                 </conditionGroup>
               </conditionGroups>
@@ -70355,7 +70849,6 @@ While the Assault Doctrine option of Combat Doctrines is active:
                     <condition childId="6562-d718-b8e0-c457" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="c026-b762-d0a6-5ef1" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="109f-f71d-56-d9eb" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
-                    <condition childId="2f2e-d99b-b235-163a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="6c10-5b51-5bc0-8d2c" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="5d1d-2230-8199-3ab3" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="a976-7cd5-9657-d91a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
@@ -70367,6 +70860,7 @@ While the Assault Doctrine option of Combat Doctrines is active:
                     <condition childId="3212-bec7-a50e-3363" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="bbdb-49fd-da4d-3d7a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="faf9-bf62-8eb5-a3cb" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+                    <condition childId="ffc6-fda1-207e-900c" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                   </conditions>
                 </conditionGroup>
               </conditionGroups>
@@ -70424,7 +70918,6 @@ While the Assault Doctrine option of Combat Doctrines is active:
                     <condition childId="6562-d718-b8e0-c457" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="c026-b762-d0a6-5ef1" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="109f-f71d-56-d9eb" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
-                    <condition childId="2f2e-d99b-b235-163a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="6c10-5b51-5bc0-8d2c" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="5d1d-2230-8199-3ab3" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="a976-7cd5-9657-d91a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
@@ -70436,6 +70929,7 @@ While the Assault Doctrine option of Combat Doctrines is active:
                     <condition childId="3212-bec7-a50e-3363" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="bbdb-49fd-da4d-3d7a" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                     <condition childId="faf9-bf62-8eb5-a3cb" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+                    <condition childId="ffc6-fda1-207e-900c" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
                   </conditions>
                 </conditionGroup>
               </conditionGroups>

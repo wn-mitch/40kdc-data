@@ -1382,6 +1382,14 @@
         "type": "selectionEntry"
       },
       {
+        "name": "Blood Angels Chaplain with Jump Pack",
+        "id": "e0b4-c02b-acce-265d",
+        "hidden": false,
+        "import": true,
+        "targetId": "ffc6-fda1-207e-900c",
+        "type": "selectionEntry"
+      },
+      {
         "name": "Reaver Titan",
         "id": "9705-0e99-3622-1307",
         "hidden": false,

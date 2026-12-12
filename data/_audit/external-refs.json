@@ -14,17 +14,17 @@
       }
     },
     "unit": {
-      "entities": 1120,
-      "with_external_refs": 1120,
+      "entities": 1122,
+      "with_external_refs": 1122,
       "covered_entities_by_namespace": {
         "bsdata": 961,
         "game-datacards": 961,
-        "mfm": 1120
+        "mfm": 1122
       },
       "references_by_namespace": {
         "bsdata": 1018,
         "game-datacards": 961,
-        "mfm": 1125
+        "mfm": 1127
       }
     },
     "detachment": {
@@ -62,25 +62,25 @@
       }
     },
     "weapon": {
-      "entities": 3691,
-      "with_external_refs": 3612,
+      "entities": 3693,
+      "with_external_refs": 3614,
       "covered_entities_by_namespace": {
         "bsdata": 2917,
-        "mfm": 3595
+        "mfm": 3597
       },
       "references_by_namespace": {
         "bsdata": 3767,
-        "mfm": 5287
+        "mfm": 5290
       }
     },
     "wargear": {
-      "entities": 202,
-      "with_external_refs": 149,
+      "entities": 203,
+      "with_external_refs": 150,
       "covered_entities_by_namespace": {
-        "mfm": 149
+        "mfm": 150
       },
       "references_by_namespace": {
-        "mfm": 179
+        "mfm": 180
       }
     }
   },
