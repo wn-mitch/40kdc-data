@@ -151,6 +151,7 @@
     <infoLink name="Harbingers of Dread" id="809e-9889-bab2-443f" hidden="false" targetId="8265-ea2e-0549-6dd3" type="rule"/>
     <infoLink name="Super-heavy Walker" id="d3df-bbaf-caef-cfa6" hidden="false" targetId="3431-b503-f58f-5cf2" type="rule"/>
     <infoLink name="Dreadblades" id="c235-8801-32fb-88c9" hidden="false" targetId="4f9f-100a-111e-c163" type="rule"/>
+    <infoLink name="Strategic Commander" id="0710-f87f-bbc2-05d4" hidden="false" targetId="b027-48d5-deae-9090" type="rule"/>
   </infoLinks>
   <sharedSelectionEntries>
     <selectionEntry name="War Dog Huntsman" id="6e6d-7950-ce6d-4cd4" hidden="false" import="true" type="model">
@@ -1433,6 +1434,7 @@ Improve the Objective Control characteristic of friendly WAR DOG models within 9
       <infoLinks>
         <infoLink name="Harbingers of Dread" id="c9ca-0297-f737-ea0d" hidden="false" targetId="8265-ea2e-0549-6dd3" type="rule"/>
         <infoLink name="Super-heavy Walker" id="fa64-942c-9308-0713" hidden="false" targetId="3431-b503-f58f-5cf2" type="rule"/>
+        <infoLink name="Strategic Commander" id="db0a-389e-2909-5365" hidden="false" targetId="b027-48d5-deae-9090" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Character" id="6f22-eb78-29d8-4eba" hidden="false" primary="true" targetId="9cfd-1c32-585f-7d5c"/>
@@ -1862,6 +1864,7 @@ Improve the Objective Control characteristic of friendly WAR DOG models within 9
       <infoLinks>
         <infoLink name="Harbingers of Dread" id="bd84-67b1-3126-d7f8" hidden="false" targetId="8265-ea2e-0549-6dd3" type="rule"/>
         <infoLink name="Super-heavy Walker" id="76bc-4b68-b94f-5b48" hidden="false" targetId="3431-b503-f58f-5cf2" type="rule"/>
+        <infoLink name="Strategic Commander" id="17c5-ec19-05d0-6534" hidden="false" targetId="b027-48d5-deae-9090" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Character" id="1b57-d647-34f1-0e7e" hidden="false" primary="true" targetId="9cfd-1c32-585f-7d5c"/>
@@ -2020,6 +2023,7 @@ Improve the Objective Control characteristic of friendly WAR DOG models within 9
       <infoLinks>
         <infoLink name="Harbingers of Dread" id="c0d5-7a00-acd8-e5d9" hidden="false" targetId="8265-ea2e-0549-6dd3" type="rule"/>
         <infoLink name="Super-heavy Walker" id="0f29-c31b-16b6-e7ac" hidden="false" targetId="3431-b503-f58f-5cf2" type="rule"/>
+        <infoLink name="Strategic Commander" id="b353-df40-77d5-6454" hidden="false" targetId="b027-48d5-deae-9090" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Character" id="b157-4e95-fffb-8e3e" hidden="false" primary="true" targetId="9cfd-1c32-585f-7d5c"/>
@@ -2178,6 +2182,7 @@ Improve the Objective Control characteristic of friendly WAR DOG models within 9
       <infoLinks>
         <infoLink name="Harbingers of Dread" id="41ed-8af2-8681-9634" hidden="false" targetId="8265-ea2e-0549-6dd3" type="rule"/>
         <infoLink name="Super-heavy Walker" id="1065-cb7b-beaa-f1c8" hidden="false" targetId="3431-b503-f58f-5cf2" type="rule"/>
+        <infoLink name="Strategic Commander" id="7487-afe0-f860-27f0" hidden="false" targetId="b027-48d5-deae-9090" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Character" id="7704-0ede-c538-78dd" hidden="false" primary="true" targetId="9cfd-1c32-585f-7d5c"/>
@@ -2359,14 +2364,21 @@ Improve the Objective Control characteristic of friendly WAR DOG models within 9
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">While the model is Damaged, subtract its rating from this model's Objective Control characteristic.</characteristic>
           </characteristics>
         </profile>
+        <profile name="A Class of Their Own" id="110f-6f97-99af-0c4a" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Nothing happens.</characteristic>
+          </characteristics>
+        </profile>
       </profiles>
       <infoLinks>
         <infoLink name="Harbingers of Dread" id="9ac0-c92a-b776-8087" hidden="false" targetId="8265-ea2e-0549-6dd3" type="rule"/>
         <infoLink name="Super-heavy Walker" id="d189-2d05-a1bb-f022" hidden="false" targetId="3431-b503-f58f-5cf2" type="rule"/>
+        <infoLink name="Strategic Commander" id="6940-acee-50a6-f465" hidden="false" targetId="b027-48d5-deae-9090" type="rule"/>
       </infoLinks>
       <categoryLinks>
-        <categoryLink name="Vehicle" id="ecf7-59c7-f110-9c31" hidden="false" primary="true" targetId="dbd4-63-af05-998"/>
+        <categoryLink name="Character" id="6a25-fb50-101b-f827" hidden="false" primary="true" targetId="9cfd-1c32-585f-7d5c"/>
         <categoryLink name="Faction: Chaos Knights" id="bcd7-bd5f-6ab6-fbab" hidden="false" primary="false" targetId="bb67-f191-6562-acc7"/>
+        <categoryLink name="Vehicle" id="ecf7-59c7-f110-9c31" hidden="false" primary="false" targetId="dbd4-63-af05-998"/>
         <categoryLink name="Walker" id="117a-5e04-5fed-0589" hidden="false" primary="false" targetId="7925-4add-72db-e314"/>
         <categoryLink name="Titanic" id="eba0-7911-33bb-7851" hidden="false" primary="false" targetId="9bcd-80e7-1eed-43d7"/>
         <categoryLink name="Towering" id="0eb9-484a-b866-71ff" hidden="false" primary="false" targetId="6e7f-0e7e-0c75-d7ac"/>
@@ -2510,6 +2522,36 @@ Improve the Objective Control characteristic of friendly WAR DOG models within 9
           </selectionEntries>
         </selectionEntryGroup>
       </selectionEntryGroups>
+      <entryLinks>
+        <entryLink name="Warlord" id="9437-3bdc-9f46-9720" hidden="false" import="true" targetId="e26f-ca97-339f-9152" type="selectionEntry">
+          <modifiers>
+            <modifier field="hidden" type="set" value="true">
+              <conditionGroups>
+                <conditionGroup type="and">
+                  <conditionGroups>
+                    <conditionGroup type="or">
+                      <conditions>
+                        <condition childId="03fe-a162-4c02-f07b" field="selections" scope="primary-catalogue" shared="true" type="instanceOf" value="1"/>
+                        <condition childId="1069-10ff-3ba9-873b" field="selections" scope="primary-catalogue" shared="true" type="instanceOf" value="1"/>
+                        <condition childId="5108-f98-63c2-53cb" field="selections" scope="primary-catalogue" shared="true" type="instanceOf" value="1"/>
+                        <condition childId="880c-c7e-4a43-a0c1" field="selections" scope="primary-catalogue" shared="true" type="instanceOf" value="1"/>
+                        <condition childId="c8da-e875-58f7-f6d6" field="selections" scope="primary-catalogue" shared="true" type="instanceOf" value="1"/>
+                        <condition childId="d265-877b-e03d-30ca" field="selections" scope="primary-catalogue" shared="true" type="instanceOf" value="1"/>
+                        <condition childId="df9a-59b2-f464-59ad" field="selections" scope="primary-catalogue" shared="true" type="instanceOf" value="1"/>
+                      </conditions>
+                    </conditionGroup>
+                  </conditionGroups>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+            <modifier field="hidden" type="set" value="true">
+              <conditions>
+                <condition childId="75fe-c657-43c6-7c09" field="selections" includeChildForces="true" includeChildSelections="true" scope="roster" shared="true" type="atLeast" value="1"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+        </entryLink>
+      </entryLinks>
       <costs>
         <cost name="pts" typeId="51b2-306e-1021-d207" value="725"/>
       </costs>
@@ -2570,6 +2612,7 @@ Applies to: WAR DOG units.</characteristic>
       <infoLinks>
         <infoLink name="Harbingers of Dread" id="6380-080b-9d24-9055" hidden="false" targetId="8265-ea2e-0549-6dd3" type="rule"/>
         <infoLink name="Super-heavy Walker" id="3c6b-4b28-8783-b0c5" hidden="false" targetId="3431-b503-f58f-5cf2" type="rule"/>
+        <infoLink name="Strategic Commander" id="fabb-c852-4253-3798" hidden="false" targetId="b027-48d5-deae-9090" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Character" id="5d86-edc1-0d52-e7fe" hidden="false" primary="true" targetId="9cfd-1c32-585f-7d5c"/>
@@ -2718,14 +2761,21 @@ Applies to: WAR DOG units.</characteristic>
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">While the model is Damaged, subtract its rating from this model's Objective Control characteristic.</characteristic>
           </characteristics>
         </profile>
+        <profile name="A Class of Their Own" id="6665-5b2c-1af6-79c9" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Nothing happens.</characteristic>
+          </characteristics>
+        </profile>
       </profiles>
       <infoLinks>
         <infoLink name="Harbingers of Dread" id="7531-f0da-8b20-b04f" hidden="false" targetId="8265-ea2e-0549-6dd3" type="rule"/>
         <infoLink name="Super-heavy Walker" id="2a53-c216-d4de-a2e5" hidden="false" targetId="3431-b503-f58f-5cf2" type="rule"/>
+        <infoLink name="Strategic Commander" id="cab2-eff6-ac65-98c0" hidden="false" targetId="b027-48d5-deae-9090" type="rule"/>
       </infoLinks>
       <categoryLinks>
-        <categoryLink name="Vehicle" id="8b35-c3a8-3c1f-cb2a" hidden="false" primary="true" targetId="dbd4-63-af05-998"/>
+        <categoryLink name="Character" id="2eb8-e912-e97c-e86a" hidden="false" primary="true" targetId="9cfd-1c32-585f-7d5c"/>
         <categoryLink name="Faction: Chaos Knights" id="c610-f982-4182-c77e" hidden="false" primary="false" targetId="bb67-f191-6562-acc7"/>
+        <categoryLink name="Vehicle" id="8b35-c3a8-3c1f-cb2a" hidden="false" primary="false" targetId="dbd4-63-af05-998"/>
         <categoryLink name="Walker" id="186f-8a13-a677-0df7" hidden="false" primary="false" targetId="7925-4add-72db-e314"/>
         <categoryLink name="Titanic" id="eed8-9649-2acc-6741" hidden="false" primary="false" targetId="9bcd-80e7-1eed-43d7"/>
         <categoryLink name="Towering" id="7849-f81a-c29b-c973" hidden="false" primary="false" targetId="6e7f-0e7e-0c75-d7ac"/>
@@ -2779,6 +2829,36 @@ Applies to: WAR DOG units.</characteristic>
           </selectionEntries>
         </selectionEntryGroup>
       </selectionEntryGroups>
+      <entryLinks>
+        <entryLink name="Warlord" id="0a53-119f-0cf2-cc16" hidden="false" import="true" targetId="e26f-ca97-339f-9152" type="selectionEntry">
+          <modifiers>
+            <modifier field="hidden" type="set" value="true">
+              <conditionGroups>
+                <conditionGroup type="and">
+                  <conditionGroups>
+                    <conditionGroup type="or">
+                      <conditions>
+                        <condition childId="03fe-a162-4c02-f07b" field="selections" scope="primary-catalogue" shared="true" type="instanceOf" value="1"/>
+                        <condition childId="1069-10ff-3ba9-873b" field="selections" scope="primary-catalogue" shared="true" type="instanceOf" value="1"/>
+                        <condition childId="5108-f98-63c2-53cb" field="selections" scope="primary-catalogue" shared="true" type="instanceOf" value="1"/>
+                        <condition childId="880c-c7e-4a43-a0c1" field="selections" scope="primary-catalogue" shared="true" type="instanceOf" value="1"/>
+                        <condition childId="c8da-e875-58f7-f6d6" field="selections" scope="primary-catalogue" shared="true" type="instanceOf" value="1"/>
+                        <condition childId="d265-877b-e03d-30ca" field="selections" scope="primary-catalogue" shared="true" type="instanceOf" value="1"/>
+                        <condition childId="df9a-59b2-f464-59ad" field="selections" scope="primary-catalogue" shared="true" type="instanceOf" value="1"/>
+                      </conditions>
+                    </conditionGroup>
+                  </conditionGroups>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+            <modifier field="hidden" type="set" value="true">
+              <conditions>
+                <condition childId="75fe-c657-43c6-7c09" field="selections" includeChildForces="true" includeChildSelections="true" scope="roster" shared="true" type="atLeast" value="1"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+        </entryLink>
+      </entryLinks>
       <costs>
         <cost name="pts" typeId="51b2-306e-1021-d207" value="785"/>
       </costs>
@@ -2839,6 +2919,7 @@ Applies to: WAR DOG units.</characteristic>
       <infoLinks>
         <infoLink name="Harbingers of Dread" id="d535-787f-29fb-b656" hidden="false" targetId="8265-ea2e-0549-6dd3" type="rule"/>
         <infoLink name="Super-heavy Walker" id="5887-56b0-922b-422b" hidden="false" targetId="3431-b503-f58f-5cf2" type="rule"/>
+        <infoLink name="Strategic Commander" id="99ad-4e04-92ee-6e45" hidden="false" targetId="b027-48d5-deae-9090" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Character" id="b011-0dfa-ede8-ab7c" hidden="false" primary="true" targetId="9cfd-1c32-585f-7d5c"/>
@@ -2991,6 +3072,7 @@ This model's Crushing Impact ability has no limit on its number of uses, and thi
       <infoLinks>
         <infoLink name="Harbingers of Dread" id="13b2-02dd-eece-c348" hidden="false" targetId="8265-ea2e-0549-6dd3" type="rule"/>
         <infoLink name="Super-heavy Walker" id="7b61-a2aa-7ef4-eed3" hidden="false" targetId="3431-b503-f58f-5cf2" type="rule"/>
+        <infoLink name="Strategic Commander" id="aca5-c53d-2c6e-8321" hidden="false" targetId="b027-48d5-deae-9090" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Character" id="7b87-b97b-4497-45e0" hidden="false" primary="true" targetId="9cfd-1c32-585f-7d5c"/>
@@ -3136,6 +3218,7 @@ This model's Crushing Impact ability has no limit on its number of uses, and thi
       <infoLinks>
         <infoLink name="Harbingers of Dread" id="a162-835a-66a1-769d" hidden="false" targetId="8265-ea2e-0549-6dd3" type="rule"/>
         <infoLink name="Super-heavy Walker" id="7108-97b3-b859-653d" hidden="false" targetId="3431-b503-f58f-5cf2" type="rule"/>
+        <infoLink name="Strategic Commander" id="86b1-f701-a20f-1d67" hidden="false" targetId="b027-48d5-deae-9090" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Character" id="a4cf-bd5a-2f00-f9d2" hidden="false" primary="true" targetId="9cfd-1c32-585f-7d5c"/>
@@ -3292,6 +3375,7 @@ This model's Crushing Impact ability has no limit on its number of uses, and thi
       <infoLinks>
         <infoLink name="Harbingers of Dread" id="4be4-3008-4980-42a7" hidden="false" targetId="8265-ea2e-0549-6dd3" type="rule"/>
         <infoLink name="Super-heavy Walker" id="46e4-164a-56d5-37fb" hidden="false" targetId="3431-b503-f58f-5cf2" type="rule"/>
+        <infoLink name="Strategic Commander" id="c9da-48c2-9015-e731" hidden="false" targetId="b027-48d5-deae-9090" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Character" id="98c8-9203-f3ff-1a5f" hidden="false" primary="true" targetId="9cfd-1c32-585f-7d5c"/>
@@ -3467,7 +3551,7 @@ This model's Crushing Impact ability has no limit on its number of uses, and thi
         </profile>
         <profile name="Infernal Aegis (Aura)" id="a1a7-4998-6981-986d" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">When this unit selects its targets, while a friendly WAR DOG unit is within 6" of this model, that unit has the Benefit of Cover.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">While a friendly WAR DOG unit is within 6" of this model, that unit has Feel No Pain 6+.</characteristic>
           </characteristics>
         </profile>
         <profile name="Deadly Demise" id="cf22-b05c-2130-4903" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
@@ -3489,6 +3573,7 @@ This model's Crushing Impact ability has no limit on its number of uses, and thi
       <infoLinks>
         <infoLink name="Harbingers of Dread" id="88a6-4425-10a2-bde7" hidden="false" targetId="8265-ea2e-0549-6dd3" type="rule"/>
         <infoLink name="Super-heavy Walker" id="5342-7d91-4981-79c8" hidden="false" targetId="3431-b503-f58f-5cf2" type="rule"/>
+        <infoLink name="Strategic Commander" id="ee2c-edcf-4042-e8ae" hidden="false" targetId="b027-48d5-deae-9090" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Character" id="afeb-4e57-a91f-fde6" hidden="false" primary="true" targetId="9cfd-1c32-585f-7d5c"/>
@@ -3686,7 +3771,7 @@ This model's Crushing Impact ability has no limit on its number of uses, and thi
         </entryLink>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="390"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="400"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Knight Abominant" id="a78d-828b-302b-1bec" hidden="false" import="true" type="model">
@@ -3743,6 +3828,7 @@ This model's Crushing Impact ability has no limit on its number of uses, and thi
       <infoLinks>
         <infoLink name="Harbingers of Dread" id="e9d0-667e-166f-ac10" hidden="false" targetId="8265-ea2e-0549-6dd3" type="rule"/>
         <infoLink name="Super-heavy Walker" id="c70b-c566-50a9-be02" hidden="false" targetId="3431-b503-f58f-5cf2" type="rule"/>
+        <infoLink name="Strategic Commander" id="9ebc-55f4-cb1b-7305" hidden="false" targetId="b027-48d5-deae-9090" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Character" id="a239-5e50-92e8-e589" hidden="false" primary="true" targetId="9cfd-1c32-585f-7d5c"/>
@@ -3910,6 +3996,7 @@ This model's Crushing Impact ability has no limit on its number of uses, and thi
       <infoLinks>
         <infoLink name="Harbingers of Dread" id="0321-4357-c6df-2032" hidden="false" targetId="8265-ea2e-0549-6dd3" type="rule"/>
         <infoLink name="Super-heavy Walker" id="c345-7cf5-9812-c90f" hidden="false" targetId="3431-b503-f58f-5cf2" type="rule"/>
+        <infoLink name="Strategic Commander" id="c333-87af-e323-a831" hidden="false" targetId="b027-48d5-deae-9090" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Character" id="25a2-4892-0590-ce67" hidden="false" primary="true" targetId="9cfd-1c32-585f-7d5c"/>
@@ -4499,25 +4586,25 @@ This model's Crushing Impact ability has no limit on its number of uses, and thi
     </selectionEntry>
     <selectionEntry name="Reaper chainsword" id="5eca-c264-36cf-172e" hidden="false" import="true" type="upgrade">
       <profiles>
-        <profile name="➤ Reaper chainsword - Sweep" id="4aaf-e327-64df-959d" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
+        <profile name="➤ Reaper chainsword - strike" id="4aaf-e327-64df-959d" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
           <characteristics>
             <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
-            <characteristic name="A" typeId="2337-daa1-6682-b110">12</characteristic>
-            <characteristic name="WS" typeId="95d1-95f-45b4-11d6">3+</characteristic>
-            <characteristic name="S" typeId="ab33-d393-96ce-ccba">9</characteristic>
-            <characteristic name="AP" typeId="41a0-1301-112a-e2f2">-3</characteristic>
-            <characteristic name="D" typeId="3254-9fe6-d824-513e">2</characteristic>
-            <characteristic name="Keywords" typeId="893f-9000-ccf7-648e"></characteristic>
-          </characteristics>
-        </profile>
-        <profile name="➤ Reaper chainsword - Strike" id="1a66-d120-76d2-8256" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
-          <characteristics>
-            <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
-            <characteristic name="A" typeId="2337-daa1-6682-b110">4</characteristic>
+            <characteristic name="A" typeId="2337-daa1-6682-b110">5</characteristic>
             <characteristic name="WS" typeId="95d1-95f-45b4-11d6">3+</characteristic>
             <characteristic name="S" typeId="ab33-d393-96ce-ccba">14</characteristic>
             <characteristic name="AP" typeId="41a0-1301-112a-e2f2">-4</characteristic>
             <characteristic name="D" typeId="3254-9fe6-d824-513e">6</characteristic>
+            <characteristic name="Keywords" typeId="893f-9000-ccf7-648e"></characteristic>
+          </characteristics>
+        </profile>
+        <profile name="➤ Reaper chainsword - sweep" id="1a66-d120-76d2-8256" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
+          <characteristics>
+            <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
+            <characteristic name="A" typeId="2337-daa1-6682-b110">15</characteristic>
+            <characteristic name="WS" typeId="95d1-95f-45b4-11d6">3+</characteristic>
+            <characteristic name="S" typeId="ab33-d393-96ce-ccba">9</characteristic>
+            <characteristic name="AP" typeId="41a0-1301-112a-e2f2">-3</characteristic>
+            <characteristic name="D" typeId="3254-9fe6-d824-513e">2</characteristic>
             <characteristic name="Keywords" typeId="893f-9000-ccf7-648e"></characteristic>
           </characteristics>
         </profile>
@@ -4528,25 +4615,25 @@ This model's Crushing Impact ability has no limit on its number of uses, and thi
     </selectionEntry>
     <selectionEntry name="Warpstrike claw" id="5623-efa6-bed8-fa42" hidden="false" import="true" type="upgrade">
       <profiles>
-        <profile name="➤ Warpstrike claw - Sweep" id="d685-7c82-985c-4e42" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
+        <profile name="➤ Warpstrike claw - strike" id="d685-7c82-985c-4e42" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
           <characteristics>
             <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
-            <characteristic name="A" typeId="2337-daa1-6682-b110">8</characteristic>
-            <characteristic name="WS" typeId="95d1-95f-45b4-11d6">3+</characteristic>
-            <characteristic name="S" typeId="ab33-d393-96ce-ccba">10</characteristic>
-            <characteristic name="AP" typeId="41a0-1301-112a-e2f2">-2</characteristic>
-            <characteristic name="D" typeId="3254-9fe6-d824-513e">3</characteristic>
-            <characteristic name="Keywords" typeId="893f-9000-ccf7-648e"></characteristic>
-          </characteristics>
-        </profile>
-        <profile name="➤ Warpstrike claw - Strike" id="07c1-a4f2-728c-8646" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
-          <characteristics>
-            <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
-            <characteristic name="A" typeId="2337-daa1-6682-b110">4</characteristic>
+            <characteristic name="A" typeId="2337-daa1-6682-b110">5</characteristic>
             <characteristic name="WS" typeId="95d1-95f-45b4-11d6">3+</characteristic>
             <characteristic name="S" typeId="ab33-d393-96ce-ccba">20</characteristic>
             <characteristic name="AP" typeId="41a0-1301-112a-e2f2">-3</characteristic>
             <characteristic name="D" typeId="3254-9fe6-d824-513e">8</characteristic>
+            <characteristic name="Keywords" typeId="893f-9000-ccf7-648e"></characteristic>
+          </characteristics>
+        </profile>
+        <profile name="➤ Warpstrike claw - sweep" id="07c1-a4f2-728c-8646" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
+          <characteristics>
+            <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
+            <characteristic name="A" typeId="2337-daa1-6682-b110">10</characteristic>
+            <characteristic name="WS" typeId="95d1-95f-45b4-11d6">3+</characteristic>
+            <characteristic name="S" typeId="ab33-d393-96ce-ccba">10</characteristic>
+            <characteristic name="AP" typeId="41a0-1301-112a-e2f2">-2</characteristic>
+            <characteristic name="D" typeId="3254-9fe6-d824-513e">3</characteristic>
             <characteristic name="Keywords" typeId="893f-9000-ccf7-648e"></characteristic>
           </characteristics>
         </profile>
@@ -4578,12 +4665,12 @@ This model's Crushing Impact ability has no limit on its number of uses, and thi
         <profile name="Acheron flame cannon" id="b937-e307-7905-425c" hidden="false" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons">
           <characteristics>
             <characteristic name="Range" typeId="9896-9419-16a1-92fc">18"</characteristic>
-            <characteristic name="A" typeId="3bb-c35f-f54-fb08">2D6</characteristic>
+            <characteristic name="A" typeId="3bb-c35f-f54-fb08">D6+6</characteristic>
             <characteristic name="BS" typeId="94d-8a98-cf90-183e">N/A</characteristic>
-            <characteristic name="S" typeId="2229-f494-25db-c5d3">8</characteristic>
-            <characteristic name="AP" typeId="9ead-8a10-520-de15">-1</characteristic>
+            <characteristic name="S" typeId="2229-f494-25db-c5d3">10</characteristic>
+            <characteristic name="AP" typeId="9ead-8a10-520-de15">-2</characteristic>
             <characteristic name="D" typeId="a354-c1c8-a745-f9e3">2</characteristic>
-            <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Ignores Cover, Torrent</characteristic>
+            <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Torrent</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -4593,25 +4680,25 @@ This model's Crushing Impact ability has no limit on its number of uses, and thi
     </selectionEntry>
     <selectionEntry name="Reaper chainfist" id="b4e0-25f1-54a4-4308" hidden="false" import="true" type="upgrade">
       <profiles>
-        <profile name="➤ Reaper chainfist - Sweep" id="c7b3-a676-688d-172a" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
+        <profile name="➤ Reaper chainfist - strike" id="c7b3-a676-688d-172a" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
           <characteristics>
             <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
-            <characteristic name="A" typeId="2337-daa1-6682-b110">12</characteristic>
-            <characteristic name="WS" typeId="95d1-95f-45b4-11d6">3+</characteristic>
-            <characteristic name="S" typeId="ab33-d393-96ce-ccba">9</characteristic>
-            <characteristic name="AP" typeId="41a0-1301-112a-e2f2">-3</characteristic>
-            <characteristic name="D" typeId="3254-9fe6-d824-513e">2</characteristic>
-            <characteristic name="Keywords" typeId="893f-9000-ccf7-648e"></characteristic>
-          </characteristics>
-        </profile>
-        <profile name="➤ Reaper chainfist - Strike" id="3ac2-ef2a-e47a-3aec" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
-          <characteristics>
-            <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
-            <characteristic name="A" typeId="2337-daa1-6682-b110">4</characteristic>
+            <characteristic name="A" typeId="2337-daa1-6682-b110">5</characteristic>
             <characteristic name="WS" typeId="95d1-95f-45b4-11d6">3+</characteristic>
             <characteristic name="S" typeId="ab33-d393-96ce-ccba">14</characteristic>
             <characteristic name="AP" typeId="41a0-1301-112a-e2f2">-4</characteristic>
             <characteristic name="D" typeId="3254-9fe6-d824-513e">6</characteristic>
+            <characteristic name="Keywords" typeId="893f-9000-ccf7-648e"></characteristic>
+          </characteristics>
+        </profile>
+        <profile name="➤ Reaper chainfist - sweep" id="3ac2-ef2a-e47a-3aec" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
+          <characteristics>
+            <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
+            <characteristic name="A" typeId="2337-daa1-6682-b110">15</characteristic>
+            <characteristic name="WS" typeId="95d1-95f-45b4-11d6">3+</characteristic>
+            <characteristic name="S" typeId="ab33-d393-96ce-ccba">9</characteristic>
+            <characteristic name="AP" typeId="41a0-1301-112a-e2f2">-3</characteristic>
+            <characteristic name="D" typeId="3254-9fe6-d824-513e">2</characteristic>
             <characteristic name="Keywords" typeId="893f-9000-ccf7-648e"></characteristic>
           </characteristics>
         </profile>
@@ -4646,9 +4733,9 @@ This model's Crushing Impact ability has no limit on its number of uses, and thi
             <characteristic name="A" typeId="3bb-c35f-f54-fb08">D6+6</characteristic>
             <characteristic name="BS" typeId="94d-8a98-cf90-183e">N/A</characteristic>
             <characteristic name="S" typeId="2229-f494-25db-c5d3">8</characteristic>
-            <characteristic name="AP" typeId="9ead-8a10-520-de15">-1</characteristic>
+            <characteristic name="AP" typeId="9ead-8a10-520-de15">-2</characteristic>
             <characteristic name="D" typeId="a354-c1c8-a745-f9e3">2</characteristic>
-            <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Torrent, Ignores Cover</characteristic>
+            <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Torrent</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -4658,26 +4745,26 @@ This model's Crushing Impact ability has no limit on its number of uses, and thi
     </selectionEntry>
     <selectionEntry name="Fellbore" id="f075-4ccc-9a91-5e6d" hidden="false" import="true" type="upgrade">
       <profiles>
-        <profile name="➤ Fellbore - Sweep" id="43f2-82e9-b3a6-45d7" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
+        <profile name="➤ Fellbore - strike" id="43f2-82e9-b3a6-45d7" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
           <characteristics>
             <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
-            <characteristic name="A" typeId="2337-daa1-6682-b110">10</characteristic>
-            <characteristic name="WS" typeId="95d1-95f-45b4-11d6">3+</characteristic>
-            <characteristic name="S" typeId="ab33-d393-96ce-ccba">9</characteristic>
-            <characteristic name="AP" typeId="41a0-1301-112a-e2f2">-2</characteristic>
-            <characteristic name="D" typeId="3254-9fe6-d824-513e">2</characteristic>
-            <characteristic name="Keywords" typeId="893f-9000-ccf7-648e"></characteristic>
-          </characteristics>
-        </profile>
-        <profile name="➤ Fellbore - Strike" id="3d55-c374-4a65-d388" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
-          <characteristics>
-            <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
-            <characteristic name="A" typeId="2337-daa1-6682-b110">4</characteristic>
+            <characteristic name="A" typeId="2337-daa1-6682-b110">5</characteristic>
             <characteristic name="WS" typeId="95d1-95f-45b4-11d6">3+</characteristic>
             <characteristic name="S" typeId="ab33-d393-96ce-ccba">14</characteristic>
             <characteristic name="AP" typeId="41a0-1301-112a-e2f2">-3</characteristic>
             <characteristic name="D" typeId="3254-9fe6-d824-513e">6</characteristic>
             <characteristic name="Keywords" typeId="893f-9000-ccf7-648e">Anti-Monster 2+, Anti-Vehicle 2+</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="➤ Fellbore - sweep" id="3d55-c374-4a65-d388" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
+          <characteristics>
+            <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
+            <characteristic name="A" typeId="2337-daa1-6682-b110">10</characteristic>
+            <characteristic name="WS" typeId="95d1-95f-45b4-11d6">3+</characteristic>
+            <characteristic name="S" typeId="ab33-d393-96ce-ccba">10</characteristic>
+            <characteristic name="AP" typeId="41a0-1301-112a-e2f2">-2</characteristic>
+            <characteristic name="D" typeId="3254-9fe6-d824-513e">2</characteristic>
+            <characteristic name="Keywords" typeId="893f-9000-ccf7-648e"></characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -4689,10 +4776,10 @@ This model's Crushing Impact ability has no limit on its number of uses, and thi
       <profiles>
         <profile name="Terrorpulse missiles" id="6f01-a1e9-1715-2328" hidden="false" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons">
           <characteristics>
-            <characteristic name="Range" typeId="9896-9419-16a1-92fc">36"</characteristic>
+            <characteristic name="Range" typeId="9896-9419-16a1-92fc">18"</characteristic>
             <characteristic name="A" typeId="3bb-c35f-f54-fb08">D6+6</characteristic>
             <characteristic name="BS" typeId="94d-8a98-cf90-183e">3+</characteristic>
-            <characteristic name="S" typeId="2229-f494-25db-c5d3">8</characteristic>
+            <characteristic name="S" typeId="2229-f494-25db-c5d3">10</characteristic>
             <characteristic name="AP" typeId="9ead-8a10-520-de15">-2</characteristic>
             <characteristic name="D" typeId="a354-c1c8-a745-f9e3">2</characteristic>
             <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Blast</characteristic>
@@ -5009,7 +5096,7 @@ This model's Crushing Impact ability has no limit on its number of uses, and thi
             <characteristic name="S" typeId="2229-f494-25db-c5d3">6</characteristic>
             <characteristic name="AP" typeId="9ead-8a10-520-de15">-2</characteristic>
             <characteristic name="D" typeId="a354-c1c8-a745-f9e3">2</characteristic>
-            <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Twin-linked</characteristic>
+            <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Ignores Cover, Twin-linked</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -5019,25 +5106,25 @@ This model's Crushing Impact ability has no limit on its number of uses, and thi
     </selectionEntry>
     <selectionEntry name="Tempest warblade" id="fb4f-9321-e4de-99da" hidden="false" import="true" type="upgrade">
       <profiles>
-        <profile name="➤ Tempest warblade - Sweep" id="9508-9c26-0288-6653" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
+        <profile name="➤ Tempest warblade - strike" id="9508-9c26-0288-6653" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
           <characteristics>
             <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
-            <characteristic name="A" typeId="2337-daa1-6682-b110">12</characteristic>
-            <characteristic name="WS" typeId="95d1-95f-45b4-11d6">3+</characteristic>
-            <characteristic name="S" typeId="ab33-d393-96ce-ccba">9</characteristic>
-            <characteristic name="AP" typeId="41a0-1301-112a-e2f2">-3</characteristic>
-            <characteristic name="D" typeId="3254-9fe6-d824-513e">2</characteristic>
-            <characteristic name="Keywords" typeId="893f-9000-ccf7-648e"></characteristic>
-          </characteristics>
-        </profile>
-        <profile name="➤ Tempest warblade - Strike" id="4bd4-426a-b645-fc33" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
-          <characteristics>
-            <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
-            <characteristic name="A" typeId="2337-daa1-6682-b110">4</characteristic>
+            <characteristic name="A" typeId="2337-daa1-6682-b110">5</characteristic>
             <characteristic name="WS" typeId="95d1-95f-45b4-11d6">3+</characteristic>
             <characteristic name="S" typeId="ab33-d393-96ce-ccba">14</characteristic>
             <characteristic name="AP" typeId="41a0-1301-112a-e2f2">-4</characteristic>
             <characteristic name="D" typeId="3254-9fe6-d824-513e">6</characteristic>
+            <characteristic name="Keywords" typeId="893f-9000-ccf7-648e"></characteristic>
+          </characteristics>
+        </profile>
+        <profile name="➤ Tempest warblade - sweep" id="4bd4-426a-b645-fc33" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
+          <characteristics>
+            <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
+            <characteristic name="A" typeId="2337-daa1-6682-b110">15</characteristic>
+            <characteristic name="WS" typeId="95d1-95f-45b4-11d6">3+</characteristic>
+            <characteristic name="S" typeId="ab33-d393-96ce-ccba">9</characteristic>
+            <characteristic name="AP" typeId="41a0-1301-112a-e2f2">-3</characteristic>
+            <characteristic name="D" typeId="3254-9fe6-d824-513e">2</characteristic>
             <characteristic name="Keywords" typeId="893f-9000-ccf7-648e"></characteristic>
           </characteristics>
         </profile>
@@ -5247,23 +5334,23 @@ This model's Crushing Impact ability has no limit on its number of uses, and thi
     </selectionEntry>
     <selectionEntry name="Ectoplasma decimator" id="066b-50ed-3045-b896" hidden="false" import="true" type="upgrade">
       <profiles>
-        <profile name="➤ Ectoplasma decimator - Standard" id="ca68-f792-3c74-703b" hidden="false" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons">
-          <characteristics>
-            <characteristic name="Range" typeId="9896-9419-16a1-92fc">36"</characteristic>
-            <characteristic name="A" typeId="3bb-c35f-f54-fb08">D6+3</characteristic>
-            <characteristic name="BS" typeId="94d-8a98-cf90-183e">3+</characteristic>
-            <characteristic name="S" typeId="2229-f494-25db-c5d3">8</characteristic>
-            <characteristic name="AP" typeId="9ead-8a10-520-de15">-3</characteristic>
-            <characteristic name="D" typeId="a354-c1c8-a745-f9e3">2</characteristic>
-            <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Blast</characteristic>
-          </characteristics>
-        </profile>
-        <profile name="➤ Ectoplasma decimator - Supercharge" id="6b4a-1c24-37da-5eaf" hidden="false" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons">
+        <profile name="➤ Ectoplasma decimator - standard" id="ca68-f792-3c74-703b" hidden="false" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons">
           <characteristics>
             <characteristic name="Range" typeId="9896-9419-16a1-92fc">36"</characteristic>
             <characteristic name="A" typeId="3bb-c35f-f54-fb08">D6+3</characteristic>
             <characteristic name="BS" typeId="94d-8a98-cf90-183e">3+</characteristic>
             <characteristic name="S" typeId="2229-f494-25db-c5d3">9</characteristic>
+            <characteristic name="AP" typeId="9ead-8a10-520-de15">-3</characteristic>
+            <characteristic name="D" typeId="a354-c1c8-a745-f9e3">2</characteristic>
+            <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Blast</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="➤ Ectoplasma decimator - supercharge" id="6b4a-1c24-37da-5eaf" hidden="false" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons">
+          <characteristics>
+            <characteristic name="Range" typeId="9896-9419-16a1-92fc">36"</characteristic>
+            <characteristic name="A" typeId="3bb-c35f-f54-fb08">D6+3</characteristic>
+            <characteristic name="BS" typeId="94d-8a98-cf90-183e">3+</characteristic>
+            <characteristic name="S" typeId="2229-f494-25db-c5d3">10</characteristic>
             <characteristic name="AP" typeId="9ead-8a10-520-de15">-4</characteristic>
             <characteristic name="D" typeId="a354-c1c8-a745-f9e3">3</characteristic>
             <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Blast, Hazardous</characteristic>
@@ -5279,12 +5366,12 @@ This model's Crushing Impact ability has no limit on its number of uses, and thi
         <profile name="Darkflame cannon" id="fb2a-7383-03f4-a7fe" hidden="false" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons">
           <characteristics>
             <characteristic name="Range" typeId="9896-9419-16a1-92fc">18"</characteristic>
-            <characteristic name="A" typeId="3bb-c35f-f54-fb08">3D6</characteristic>
+            <characteristic name="A" typeId="3bb-c35f-f54-fb08">D6+6</characteristic>
             <characteristic name="BS" typeId="94d-8a98-cf90-183e">N/A</characteristic>
-            <characteristic name="S" typeId="2229-f494-25db-c5d3">8</characteristic>
-            <characteristic name="AP" typeId="9ead-8a10-520-de15">-1</characteristic>
+            <characteristic name="S" typeId="2229-f494-25db-c5d3">10</characteristic>
+            <characteristic name="AP" typeId="9ead-8a10-520-de15">-2</characteristic>
             <characteristic name="D" typeId="a354-c1c8-a745-f9e3">2</characteristic>
-            <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Ignores Cover, Torrent</characteristic>
+            <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Torrent</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -5586,7 +5673,7 @@ Applies to: CHAOS KNIGHTS CHARACTER units.</description>
               </constraints>
               <rules>
                 <rule name="Annihilate the Unworthy" id="7832-1a2e-3e2c-af73" hidden="false">
-                  <description>While the target is Battle-shocked, add 1 to friendly KNIGHT TYRANT units' Hit rolls.
+                  <description>While the target unit is below its Starting Strength, add 1 to friendly KNIGHT TYRANT units' Hit rolls.
 Applies to: KNIGHT TYRANT units.</description>
                 </rule>
               </rules>
@@ -5604,7 +5691,8 @@ Applies to: KNIGHT TYRANT units.</description>
               </constraints>
               <rules>
                 <rule name="Scenting Fear" id="5e87-043d-7028-6032" hidden="false">
-                  <description>Once per battle round per army, until the end of the phase, during your Shooting phase, select one enemy unit visible to this model that is within 12" of a friendly WAR DOG unit; add 6" to that unit's detection range.
+                  <description>Friendly WAR DOG units gain the Scenting Fear ability:
+  - Until the end of the phase, you can: during your Shooting phase, select one enemy unit visible to this model that is within 24" of this unit; add 3" to that unit's detection range.
 You cannot select this Detachment together with another WAR DOGS Detachment.</description>
                 </rule>
               </rules>
@@ -5817,7 +5905,7 @@ Once per battle per model, until the end of the phase, during the Fight phase, t
             </profile>
           </profiles>
           <costs>
-            <cost name="pts" typeId="51b2-306e-1021-d207" value="35"/>
+            <cost name="pts" typeId="51b2-306e-1021-d207" value="25"/>
             <cost name="Enhancements" typeId="f759-1bc4-cb3a-f0d2" value="1"/>
           </costs>
         </selectionEntry>
@@ -5992,7 +6080,7 @@ After a saving throw is made, you can use this ability, once per battle per mode
             </profile>
           </profiles>
           <costs>
-            <cost name="pts" typeId="51b2-306e-1021-d207" value="20"/>
+            <cost name="pts" typeId="51b2-306e-1021-d207" value="30"/>
             <cost name="Enhancements" typeId="f759-1bc4-cb3a-f0d2" value="1"/>
           </costs>
         </selectionEntry>
@@ -6080,7 +6168,7 @@ Each time this unit uses ability, you can use this ability: you can re-roll the 
             </profile>
           </profiles>
           <costs>
-            <cost name="pts" typeId="51b2-306e-1021-d207" value="35"/>
+            <cost name="pts" typeId="51b2-306e-1021-d207" value="25"/>
             <cost name="Enhancements" typeId="f759-1bc4-cb3a-f0d2" value="1"/>
           </costs>
         </selectionEntry>
@@ -6386,12 +6474,12 @@ While this model has the Unholy Hunger ability, this model ignores any modifiers
           <profiles>
             <profile name="Malevolent Heraldry" id="9d10-962d-b2d0-3756" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
               <characteristics>
-                <characteristic name="Description" typeId="9b8f-694b-e5e-b573">While this model is on the battlefield, you can re-roll any roll for this model by spending a die from your Harbingers of Dread.</characteristic>
+                <characteristic name="Description" typeId="9b8f-694b-e5e-b573">While an enemy unit is within 9" of this model, worsen that unit's Leadership characteristic by 1.</characteristic>
               </characteristics>
             </profile>
           </profiles>
           <costs>
-            <cost name="pts" typeId="51b2-306e-1021-d207" value="30"/>
+            <cost name="pts" typeId="51b2-306e-1021-d207" value="20"/>
             <cost name="Enhancements" typeId="f759-1bc4-cb3a-f0d2" value="1"/>
           </costs>
         </selectionEntry>
@@ -6660,7 +6748,7 @@ Applies to: KNIGHT ABOMINANT units.</characteristic>
           <profiles>
             <profile name="Aspect of the Beast" id="ccfc-5c50-f0e4-76f2" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
               <characteristics>
-                <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Until the start of your next Command phase, increase the number of selections of this model's Harbingers of Dread ability by 1.</characteristic>
+                <characteristic name="Description" typeId="9b8f-694b-e5e-b573">While a friendly WAR DOG unit is within 9" of this model, you can re-roll Wound rolls of 1 for attacks made by that unit.</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -6750,6 +6838,9 @@ When this model moves through terrain over 4" tall:
     - Your army can include at most 3 models from WAR DOG units.
   - Friendly TITANIC CHAOS KNIGHTS or WAR DOG units cannot be your Warlord.
   - Friendly TITANIC CHAOS KNIGHTS or WAR DOG units cannot be given Enhancements.</description>
+    </rule>
+    <rule name="Strategic Commander" id="b027-48d5-deae-9090" hidden="false">
+      <description>At the start of the battle round, while this model has the Strategic Commander ability and this model is the Warlord, you gain 1 CP.</description>
     </rule>
   </sharedRules>
 </catalogue>

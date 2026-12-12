@@ -456,6 +456,7 @@
     <infoLink name="Harbingers of Dread" id="809e-9889-bab2-443f" hidden="false" targetId="8265-ea2e-0549-6dd3" type="rule"/>
     <infoLink name="Super-heavy Walker" id="d3df-bbaf-caef-cfa6" hidden="false" targetId="3431-b503-f58f-5cf2" type="rule"/>
     <infoLink name="Dreadblades" id="c235-8801-32fb-88c9" hidden="false" targetId="4f9f-100a-111e-c163" type="rule"/>
+    <infoLink name="Strategic Commander" id="0710-f87f-bbc2-05d4" hidden="false" targetId="b027-48d5-deae-9090" type="rule"/>
   </infoLinks>
   <catalogueLinks>
     <catalogueLink name="Chaos - Chaos Knights Library" id="3ac6-39e3-7125-e72a" importRootEntries="false" targetId="4d13-39bb-3d9b-fd5e" type="catalogue"/>
