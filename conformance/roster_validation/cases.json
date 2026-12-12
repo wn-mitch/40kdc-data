@@ -1148,7 +1148,7 @@
     "args": {
       "factionId": "chaos-space-marines",
       "battleSize": "strike-force",
-      "forceDisposition": "disruption",
+      "forceDisposition": "purge-the-foe",
       "detachments": [
         {
           "id": "warpstrike-champions"
@@ -1177,7 +1177,7 @@
     "args": {
       "factionId": "chaos-space-marines",
       "battleSize": "strike-force",
-      "forceDisposition": "disruption",
+      "forceDisposition": "purge-the-foe",
       "detachments": [
         {
           "id": "warpstrike-champions"

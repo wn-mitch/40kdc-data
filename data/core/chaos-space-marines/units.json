@@ -53,12 +53,13 @@
         "id": "deadly-demise",
         "value": "D3"
       },
-      "lord-of-chaos-heretic-astartes-daemon-prince-chaos-space-marines",
-      "dark-pacts-chaos-space-marines"
+      "lord-of-chaos-chaos-space-marines",
+      "dark-pacts-chaos-space-marines",
+      "strategic-commander-chaos-space-marines"
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -151,11 +152,12 @@
         "value": "D3"
       },
       "daemonic-allegiance-chaos-space-marines",
-      "dark-pacts-chaos-space-marines"
+      "dark-pacts-chaos-space-marines",
+      "strategic-commander-chaos-space-marines"
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -253,7 +255,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -385,7 +387,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -506,7 +508,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -514,14 +516,14 @@
     "allied_points": [
       {
         "models": 1,
-        "cost": 100,
+        "cost": 95,
         "unit_count_min": 1,
         "unit_count_max": 2,
         "host_faction": "thousand-sons"
       },
       {
         "models": 1,
-        "cost": 110,
+        "cost": 105,
         "unit_count_min": 3,
         "unit_count_max": null,
         "host_faction": "thousand-sons"
@@ -650,7 +652,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -746,7 +748,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -807,13 +809,13 @@
     "points": [
       {
         "models": 2,
-        "cost": 160,
+        "cost": 150,
         "unit_count_min": 1,
         "unit_count_max": 2
       },
       {
         "models": 2,
-        "cost": 170,
+        "cost": 160,
         "unit_count_min": 3,
         "unit_count_max": null
       }
@@ -846,7 +848,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -942,11 +944,12 @@
     "ability_ids": [
       "corrupt-machine-spirits-chaos-space-marines",
       "spirit-thief-chaos-space-marines",
-      "dark-pacts-chaos-space-marines"
+      "dark-pacts-chaos-space-marines",
+      "strategic-commander-chaos-space-marines"
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1013,20 +1016,20 @@
       {
         "models": 6,
         "models_max": 10,
-        "cost": 370,
+        "cost": 390,
         "unit_count_min": 1,
         "unit_count_max": 2
       },
       {
         "models": 5,
-        "cost": 215,
+        "cost": 225,
         "unit_count_min": 3,
         "unit_count_max": null
       },
       {
         "models": 6,
         "models_max": 10,
-        "cost": 400,
+        "cost": 430,
         "unit_count_min": 3,
         "unit_count_max": null
       }
@@ -1065,7 +1068,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1199,7 +1202,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1319,7 +1322,7 @@
     },
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1409,7 +1412,7 @@
     "points": [
       {
         "models": 5,
-        "cost": 130,
+        "cost": 120,
         "unit_count_min": 1,
         "unit_count_max": 2
       },
@@ -1422,7 +1425,7 @@
       },
       {
         "models": 5,
-        "cost": 150,
+        "cost": 140,
         "unit_count_min": 3,
         "unit_count_max": null
       },
@@ -1464,7 +1467,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1583,7 +1586,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1698,7 +1701,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1799,7 +1802,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1885,13 +1888,13 @@
     "points": [
       {
         "models": 1,
-        "cost": 140,
+        "cost": 130,
         "unit_count_min": 1,
         "unit_count_max": 2
       },
       {
         "models": 1,
-        "cost": 150,
+        "cost": 140,
         "unit_count_min": 3,
         "unit_count_max": null
       }
@@ -1937,38 +1940,24 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
     "allied_points": [
       {
         "models": 1,
-        "cost": 130,
+        "cost": 140,
         "unit_count_min": 1,
         "unit_count_max": 2,
-        "host_faction": "death-guard"
+        "host_faction": "thousand-sons"
       },
       {
         "models": 1,
-        "cost": 140,
+        "cost": 150,
         "unit_count_min": 3,
         "unit_count_max": null,
-        "host_faction": "death-guard"
-      },
-      {
-        "models": 1,
-        "cost": 130,
-        "unit_count_min": 1,
-        "unit_count_max": 2,
-        "host_faction": "world-eaters"
-      },
-      {
-        "models": 1,
-        "cost": 140,
-        "unit_count_min": 3,
-        "unit_count_max": null,
-        "host_faction": "world-eaters"
+        "host_faction": "thousand-sons"
       }
     ],
     "external_refs": [
@@ -2070,7 +2059,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2130,13 +2119,13 @@
     "points": [
       {
         "models": 5,
-        "cost": 135,
+        "cost": 125,
         "unit_count_min": 1,
         "unit_count_max": 2
       },
       {
         "models": 5,
-        "cost": 145,
+        "cost": 135,
         "unit_count_min": 3,
         "unit_count_max": null
       }
@@ -2179,7 +2168,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2273,7 +2262,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2333,27 +2322,27 @@
     "points": [
       {
         "models": 5,
-        "cost": 115,
+        "cost": 105,
         "unit_count_min": 1,
         "unit_count_max": 2
       },
       {
         "models": 6,
         "models_max": 10,
-        "cost": 225,
+        "cost": 210,
         "unit_count_min": 1,
         "unit_count_max": 2
       },
       {
         "models": 5,
-        "cost": 125,
+        "cost": 115,
         "unit_count_min": 3,
         "unit_count_max": null
       },
       {
         "models": 6,
         "models_max": 10,
-        "cost": 235,
+        "cost": 220,
         "unit_count_min": 3,
         "unit_count_max": null
       }
@@ -2397,7 +2386,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2524,14 +2513,14 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
     "wargear_costs": [
       {
         "item_id": "hades-lascannon",
-        "cost": 15
+        "cost": 10
       },
       {
         "item_id": "heavy-reaper-autocannon",
@@ -2610,13 +2599,13 @@
     "points": [
       {
         "models": 1,
-        "cost": 145,
+        "cost": 135,
         "unit_count_min": 1,
         "unit_count_max": 2
       },
       {
         "models": 1,
-        "cost": 155,
+        "cost": 145,
         "unit_count_min": 3,
         "unit_count_max": null
       }
@@ -2662,7 +2651,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2766,27 +2755,27 @@
     "points": [
       {
         "models": 5,
-        "cost": 140,
+        "cost": 130,
         "unit_count_min": 1,
         "unit_count_max": 2
       },
       {
         "models": 6,
         "models_max": 10,
-        "cost": 280,
+        "cost": 260,
         "unit_count_min": 1,
         "unit_count_max": 2
       },
       {
         "models": 5,
-        "cost": 150,
+        "cost": 140,
         "unit_count_min": 3,
         "unit_count_max": null
       },
       {
         "models": 6,
         "models_max": 10,
-        "cost": 290,
+        "cost": 270,
         "unit_count_min": 3,
         "unit_count_max": null
       }
@@ -2827,7 +2816,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2964,7 +2953,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -3042,7 +3031,7 @@
     "points": [
       {
         "models": 1,
-        "cost": 175
+        "cost": 155
       }
     ],
     "keywords": [
@@ -3084,7 +3073,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -3123,6 +3112,13 @@
         "keyword": "Tzeentch",
         "choice_group": "mark-of-chaos-pactbound-zealots"
       }
+    ],
+    "allied_points": [
+      {
+        "models": 1,
+        "cost": 160,
+        "host_faction": "thousand-sons"
+      }
     ]
   },
   {
@@ -3144,13 +3140,13 @@
     "points": [
       {
         "models": 1,
-        "cost": 180,
+        "cost": 170,
         "unit_count_min": 1,
         "unit_count_max": 2
       },
       {
         "models": 1,
-        "cost": 190,
+        "cost": 180,
         "unit_count_min": 3,
         "unit_count_max": null
       }
@@ -3194,7 +3190,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -3215,14 +3211,14 @@
     "allied_points": [
       {
         "models": 1,
-        "cost": 185,
+        "cost": 175,
         "unit_count_min": 1,
         "unit_count_max": 2,
         "host_faction": "thousand-sons"
       },
       {
         "models": 1,
-        "cost": 195,
+        "cost": 185,
         "unit_count_min": 3,
         "unit_count_max": null,
         "host_faction": "thousand-sons"
@@ -3321,7 +3317,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -3348,14 +3344,14 @@
       },
       {
         "models": 1,
-        "cost": 140,
+        "cost": 150,
         "unit_count_min": 1,
         "unit_count_max": 2,
         "host_faction": "world-eaters"
       },
       {
         "models": 1,
-        "cost": 155,
+        "cost": 165,
         "unit_count_min": 3,
         "unit_count_max": null,
         "host_faction": "world-eaters"
@@ -3455,7 +3451,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -3551,12 +3547,13 @@
       "formidably-resilient-chaos-space-marines",
       "leader",
       "deep-strike",
-      "lord-of-chaos-chaos-space-marines",
-      "dark-pacts-chaos-space-marines"
+      "dark-pacts-chaos-space-marines",
+      "strategic-commander-chaos-space-marines",
+      "tactical-leader-chaos-space-marines"
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -3621,27 +3618,27 @@
     "points": [
       {
         "models": 5,
-        "cost": 120,
+        "cost": 110,
         "unit_count_min": 1,
         "unit_count_max": 2
       },
       {
         "models": 6,
         "models_max": 10,
-        "cost": 220,
+        "cost": 200,
         "unit_count_min": 1,
         "unit_count_max": 2
       },
       {
         "models": 5,
-        "cost": 130,
+        "cost": 120,
         "unit_count_min": 3,
         "unit_count_max": null
       },
       {
         "models": 6,
         "models_max": 10,
-        "cost": 230,
+        "cost": 210,
         "unit_count_min": 3,
         "unit_count_max": null
       }
@@ -3678,7 +3675,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -3739,7 +3736,7 @@
     "points": [
       {
         "models": 1,
-        "cost": 75
+        "cost": 65
       }
     ],
     "keywords": [
@@ -3772,7 +3769,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -3910,7 +3907,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -4015,7 +4012,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -4032,7 +4029,7 @@
       },
       {
         "models": 1,
-        "cost": 110,
+        "cost": 100,
         "host_faction": "thousand-sons"
       }
     ],
@@ -4097,7 +4094,7 @@
     "points": [
       {
         "models": 1,
-        "cost": 85
+        "cost": 75
       }
     ],
     "keywords": [
@@ -4132,12 +4129,13 @@
       "cruel-hunter-chaos-space-marines",
       "leader",
       "deep-strike",
-      "lord-of-chaos-chaos-space-marines",
-      "dark-pacts-chaos-space-marines"
+      "dark-pacts-chaos-space-marines",
+      "strategic-commander-chaos-space-marines",
+      "tactical-leader-chaos-space-marines"
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -4241,7 +4239,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -4333,12 +4331,13 @@
     "ability_ids": [
       "chance-for-glory-chaos-space-marines",
       "leader",
-      "lord-of-chaos-chaos-space-marines",
-      "dark-pacts-chaos-space-marines"
+      "dark-pacts-chaos-space-marines",
+      "strategic-commander-chaos-space-marines",
+      "tactical-leader-chaos-space-marines"
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -4403,7 +4402,7 @@
     "points": [
       {
         "models": 3,
-        "cost": 80
+        "cost": 75
       },
       {
         "models": 4,
@@ -4452,7 +4451,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -4531,7 +4530,7 @@
     "points": [
       {
         "models": 5,
-        "cost": 130,
+        "cost": 115,
         "unit_count_min": 1,
         "unit_count_max": 2
       },
@@ -4544,7 +4543,7 @@
       },
       {
         "models": 5,
-        "cost": 140,
+        "cost": 125,
         "unit_count_min": 3,
         "unit_count_max": null
       },
@@ -4586,7 +4585,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -4682,7 +4681,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -4799,7 +4798,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -4904,13 +4903,13 @@
     "points": [
       {
         "models": 1,
-        "cost": 65,
+        "cost": 75,
         "unit_count_min": 1,
         "unit_count_max": 3
       },
       {
         "models": 1,
-        "cost": 75,
+        "cost": 85,
         "unit_count_min": 4,
         "unit_count_max": null
       }
@@ -4961,38 +4960,24 @@
     },
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
     "allied_points": [
       {
         "models": 1,
-        "cost": 75,
-        "unit_count_min": 1,
-        "unit_count_max": 3,
-        "host_faction": "world-eaters"
-      },
-      {
-        "models": 1,
-        "cost": 85,
-        "unit_count_min": 4,
-        "unit_count_max": null,
-        "host_faction": "world-eaters"
-      },
-      {
-        "models": 1,
-        "cost": 70,
-        "unit_count_min": 1,
-        "unit_count_max": 3,
-        "host_faction": "emperors-children"
-      },
-      {
-        "models": 1,
         "cost": 80,
+        "unit_count_min": 1,
+        "unit_count_max": 3,
+        "host_faction": "world-eaters"
+      },
+      {
+        "models": 1,
+        "cost": 90,
         "unit_count_min": 4,
         "unit_count_max": null,
-        "host_faction": "emperors-children"
+        "host_faction": "world-eaters"
       },
       {
         "models": 1,
@@ -5010,14 +4995,14 @@
       },
       {
         "models": 1,
-        "cost": 75,
+        "cost": 85,
         "unit_count_min": 1,
         "unit_count_max": 3,
         "host_faction": "death-guard"
       },
       {
         "models": 1,
-        "cost": 85,
+        "cost": 95,
         "unit_count_min": 4,
         "unit_count_max": null,
         "host_faction": "death-guard"
@@ -5080,12 +5065,12 @@
     "points": [
       {
         "models": 5,
-        "cost": 95
+        "cost": 85
       },
       {
         "models": 6,
         "models_max": 10,
-        "cost": 180
+        "cost": 165
       }
     ],
     "keywords": [
@@ -5134,7 +5119,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -5256,11 +5241,12 @@
       "leader",
       "raiders-due-chaos-space-marines",
       "infiltrators",
-      "dark-pacts-chaos-space-marines"
+      "dark-pacts-chaos-space-marines",
+      "strategic-commander-chaos-space-marines"
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -5332,7 +5318,7 @@
     "points": [
       {
         "models": 5,
-        "cost": 150
+        "cost": 140
       }
     ],
     "keywords": [
@@ -5376,7 +5362,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -5456,11 +5442,12 @@
         "id": "damaged",
         "value": 4
       },
-      "dark-pacts-chaos-space-marines"
+      "dark-pacts-chaos-space-marines",
+      "strategic-commander-chaos-space-marines"
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -5534,11 +5521,12 @@
         "id": "feel-no-pain",
         "value": 5
       },
-      "dark-pacts-chaos-space-marines"
+      "dark-pacts-chaos-space-marines",
+      "strategic-commander-chaos-space-marines"
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -5578,7 +5566,7 @@
     "points": [
       {
         "models": 1,
-        "cost": 95
+        "cost": 85
       }
     ],
     "keywords": [
@@ -5611,11 +5599,12 @@
       "herald-of-the-apocalypse-chaos-space-marines",
       "leader",
       "deep-strike",
-      "dark-pacts-chaos-space-marines"
+      "dark-pacts-chaos-space-marines",
+      "strategic-commander-chaos-space-marines"
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -5683,16 +5672,17 @@
       "talon-of-horus"
     ],
     "ability_ids": [
-      "dark-destiny-chaos-space-marines",
       "leader",
       "supreme-commander-chaos-space-marines",
       "warmaster-chaos-space-marines",
       "deep-strike",
-      "dark-pacts-chaos-space-marines"
+      "dark-pacts-chaos-space-marines",
+      "strategic-commander-chaos-space-marines",
+      "tactical-leader-chaos-space-marines"
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -5783,7 +5773,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -5827,7 +5817,7 @@
     "points": [
       {
         "models": 1,
-        "cost": 95
+        "cost": 90
       }
     ],
     "keywords": [
@@ -5861,7 +5851,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -5957,7 +5947,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -6049,7 +6039,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -6131,7 +6121,7 @@
     },
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -6165,7 +6155,8 @@
       "deep-strike",
       "headlong-destruction-chaos-space-marines",
       "leader",
-      "dark-pacts-chaos-space-marines"
+      "dark-pacts-chaos-space-marines",
+      "strategic-commander-chaos-space-marines"
     ]
   },
   {

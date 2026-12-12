@@ -22,9 +22,8 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "detachment_points": 3,
+    "detachment_points": 2,
     "force_dispositions": [
-      "disruption",
       "purge-the-foe"
     ],
     "external_refs": [
@@ -92,9 +91,8 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "detachment_points": 3,
+    "detachment_points": 2,
     "force_dispositions": [
-      "priority-assets",
       "reconnaissance"
     ],
     "external_refs": [
@@ -391,7 +389,7 @@
     },
     "detachment_points": 2,
     "force_dispositions": [
-      "disruption"
+      "reconnaissance"
     ],
     "tags": [
       "nightmare"
@@ -467,9 +465,8 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "detachment_points": 3,
+    "detachment_points": 2,
     "force_dispositions": [
-      "take-and-hold",
       "purge-the-foe"
     ],
     "external_refs": [
@@ -575,7 +572,7 @@
     },
     "detachment_points": 2,
     "force_dispositions": [
-      "disruption"
+      "purge-the-foe"
     ],
     "external_refs": [
       {

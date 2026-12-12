@@ -107,56 +107,6 @@
     ]
   },
   {
-    "ability_id": "lord-of-chaos-heretic-astartes-daemon-prince-chaos-space-marines",
-    "name": "Lord of Chaos",
-    "authored_by": "40kdc-community",
-    "game_version": {
-      "edition": "11th",
-      "dataslate": "2026-10-14"
-    },
-    "source_digest": "c6e2fafb314905368cf7c0cd80a7ea62ebd8cd92871ff75ed73ea78e240d01fa",
-    "version": "2025-q3",
-    "effect": {
-      "type": "conditional",
-      "condition": {
-        "type": "matches",
-        "parameters": {
-          "filter": {
-            "within": {
-              "range": {
-                "inches": 3
-              },
-              "of": {
-                "owner": "friendly",
-                "all_of": [
-                  "HERETIC ASTARTES",
-                  "INFANTRY"
-                ]
-              }
-            }
-          },
-          "subject": "this-model"
-        }
-      },
-      "effect": {
-        "type": "ability-grant",
-        "target": "this-model",
-        "modifier": {
-          "ability": "lone-operative"
-        }
-      }
-    },
-    "scope": {
-      "duration": "permanent"
-    },
-    "unit_ids": [
-      "heretic-astartes-daemon-prince"
-    ],
-    "ability_type": "unit",
-    "behavior": "passive",
-    "faction_id": "chaos-space-marines"
-  },
-  {
     "ability_id": "daemonic-allegiance-chaos-space-marines",
     "name": "Daemonic Allegiance",
     "authored_by": "40kdc-community",
@@ -2757,7 +2707,7 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "7d1c3097109fbdb7045ab533b6ca158d61db94b067f30f953d2f1b6161a271c3",
+    "source_digest": "806ecadba7ae7aac5eb2439428691b8d641dbb082c520f760d3c3e5c0a4b9b35",
     "version": "2025-q3",
     "effect": {
       "type": "conditional",
@@ -3434,7 +3384,7 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "990761afb59c7f545a66cae4df65967d1cc7d5280ac6db81e475bdaf202e0075",
+    "source_digest": "c2b384135d8d68b608c103b7d28959a26aa0c364f4e76b22e463ca32dc2d7f71",
     "version": "2025-q3",
     "effect": {
       "type": "conditional",
@@ -5072,33 +5022,6 @@
     ]
   },
   {
-    "ability_id": "dark-destiny-chaos-space-marines",
-    "name": "Dark Destiny",
-    "authored_by": "40kdc-community",
-    "game_version": {
-      "edition": "11th",
-      "dataslate": "pre-launch-provisional"
-    },
-    "source_digest": "dce33a7d004726be244a9c0e46c57d57847c6e3bda95f2ae4c37566c561c573a",
-    "version": "2025-q3",
-    "effect": {
-      "type": "cp-gain",
-      "target": "this-model",
-      "modifier": {
-        "amount": 1
-      }
-    },
-    "scope": {
-      "duration": "permanent"
-    },
-    "unit_ids": [
-      "abaddon-the-despoiler"
-    ],
-    "ability_type": "unit",
-    "behavior": "passive",
-    "faction_id": "chaos-space-marines"
-  },
-  {
     "ability_id": "supreme-commander-chaos-space-marines",
     "name": "Supreme Commander",
     "authored_by": "40kdc-community",
@@ -6018,7 +5941,7 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "5f82edc34be9b8cab95a77af1659bb70d1584068bd70ed7c4b304a00eb4960b0",
+    "source_digest": "ac0bf1c0e57d821901bfc49ab44813b53c35cd52623925ffbb1ad416ca90c34f",
     "version": "2025-q3",
     "supersedes": null,
     "unit_ids": [],
@@ -6676,7 +6599,7 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "94cb6f5d0b86581d4bacc5858f7adf0c38ac7bf051a6aa990cc0fc0081780787",
+    "source_digest": "930ecdeda37de1e68a436c371ab2419cb39339eb7506320aa684d55c64dac805",
     "version": "2025-q3",
     "supersedes": null,
     "unit_ids": [],
@@ -6743,7 +6666,7 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "005358619408b8cce4eee3efdd19b67a9950e1546a53995f4f72e04acdbb37f3",
+    "source_digest": "6d7b943bddbc44eb126775c5fdc46cdc44f2da2f9f67bb96fb777ded4b94f234",
     "version": "2025-q3",
     "supersedes": null,
     "unit_ids": [],
@@ -6875,7 +6798,7 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "cdbf479ebf46b1c651d5162bc5415e33ece71ae8a244327dd0be320db332fdfd",
+    "source_digest": "542e3c25b7802f144a39a9e8eed88db04ecd147a70d6cc26c9cf5ab9d12b2a00",
     "version": "2025-q3",
     "supersedes": null,
     "unit_ids": [],
@@ -7998,7 +7921,7 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "8c7c18d9ca564abadcfe02ea67c5b64f741faa3d9afc19f9f87c9e113c224ef4",
+    "source_digest": "28acf17f97951cef5b51989aa47272afac3dd7af77053ba03494446f3344828a",
     "version": "2025-q3",
     "supersedes": null,
     "unit_ids": [],
@@ -8326,7 +8249,7 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "ab794f08b77e2978b969e912dc93b48f0d9963a2e7fd0a51aa744fb3746aba7d",
+    "source_digest": "23b9302daf980a395d7224e5a180db1eb722ad3fdcee50351789f73d0f21547e",
     "version": "2025-q3",
     "supersedes": null,
     "unit_ids": [],
@@ -13788,9 +13711,7 @@
       "dataslate": "2026-10-14"
     },
     "unit_ids": [
-      "chaos-lord",
-      "chaos-lord-in-terminator-armour",
-      "chaos-lord-with-jump-pack"
+      "heretic-astartes-daemon-prince"
     ],
     "faction_id": "chaos-space-marines",
     "detachment_id": null,
@@ -13800,45 +13721,35 @@
       "condition": {
         "type": "matches",
         "parameters": {
-          "subject": "this-unit",
           "filter": {
-            "has_ability": [
-              "lord-of-chaos-chaos-space-marines"
-            ]
+            "within": {
+              "of": {
+                "owner": "friendly",
+                "all_of": [
+                  "HERETIC ASTARTES",
+                  "INFANTRY"
+                ]
+              },
+              "range": {
+                "inches": 3
+              }
+            }
           }
         }
       },
       "effect": {
-        "type": "cost-modifier",
-        "target": "this-unit",
+        "type": "ability-grant",
+        "target": "this-model",
         "modifier": {
-          "of": "stratagem",
-          "operation": "decrease",
-          "amount": 1,
-          "applies_to": "the-triggering-use"
+          "ability": "lone-operative"
         }
       }
     },
     "scope": {
       "duration": "permanent"
     },
-    "behavior": "reactive",
-    "trigger": {
-      "event": "targets-selected",
-      "subject": {
-        "owner": "friendly"
-      },
-      "filter": {
-        "kind": "stratagem"
-      },
-      "object": "this-unit",
-      "optional": true
-    },
-    "usage": {
-      "frequency": "once-per-battle-round",
-      "per": "army"
-    },
-    "source_digest": "98fc5d0ec136db92dbaf4239c7ea51df203850797714bd06c55387dada576772"
+    "behavior": "passive",
+    "source_digest": "c6e2fafb314905368cf7c0cd80a7ea62ebd8cd92871ff75ed73ea78e240d01fa"
   },
   {
     "ability_id": "malicious-surge-nightmare-hunt-chaos-space-marines",
@@ -15738,7 +15649,7 @@
         }
       }
     },
-    "source_digest": "e97cce87cb23ce8c15f7460a63e2caeba5f5a5f6bb3ff7a0a1f78823772c1e5c"
+    "source_digest": "c8e8f6745de66c288544149d6473e989af7c14c7da95b87e443d7e3796c09caf"
   },
   {
     "ability_id": "screaming-descent-dread-talons-chaos-space-marines",
@@ -16010,7 +15921,7 @@
         "modifier": {
           "roll": "charge",
           "operation": "subtract",
-          "value": 2,
+          "value": 1,
           "not_cumulative": "negative-modifiers"
         }
       }
@@ -16039,7 +15950,7 @@
         ]
       }
     },
-    "source_digest": "537a08c6b1ed734720a1cce18b8191ef237e401f1b025d4b285167fa20fc1e7d"
+    "source_digest": "5816c494f959921a16b1818239450469bb09744c67876332eedaf764439bcc52"
   },
   {
     "ability_id": "skinshift-pactbound-zealots-chaos-space-marines",
@@ -17579,5 +17490,120 @@
       }
     },
     "source_digest": "fcce4c1aae904d62d7197ff96511d69cc5b75fb2c7dc1318cc7c831f8c3aa3f5"
+  },
+  {
+    "ability_id": "strategic-commander-chaos-space-marines",
+    "name": "Strategic Commander",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "unit_ids": [
+      "abaddon-the-despoiler",
+      "chaos-lord",
+      "chaos-lord-in-terminator-armour",
+      "chaos-lord-with-jump-pack",
+      "haarken-worldclaimer",
+      "heretic-astartes-daemon-prince",
+      "heretic-astartes-daemon-prince-with-wings",
+      "huron-blackheart",
+      "kravek-morne",
+      "lord-discordant-on-helstalker",
+      "red-corsairs-reave-captain",
+      "vashtorr-the-arkifane"
+    ],
+    "faction_id": "chaos-space-marines",
+    "detachment_id": null,
+    "ability_type": "faction",
+    "effect": {
+      "type": "conditional",
+      "condition": {
+        "operator": "and",
+        "operands": [
+          {
+            "type": "matches",
+            "parameters": {
+              "subject": "this-model",
+              "filter": {
+                "has_ability": [
+                  "strategic-commander-chaos-space-marines"
+                ]
+              }
+            }
+          },
+          {
+            "type": "matches",
+            "parameters": {
+              "subject": "this-model",
+              "filter": {
+                "designated": "warlord"
+              }
+            }
+          }
+        ]
+      },
+      "effect": {
+        "type": "cp-gain",
+        "target": "this-model",
+        "modifier": {
+          "amount": 1
+        }
+      }
+    },
+    "scope": {
+      "duration": "permanent"
+    },
+    "behavior": "reactive",
+    "trigger": {
+      "event": "round-started"
+    },
+    "source_digest": "81478b3fd3fffd4e3f8908ce41012074c69c27743954b785ff7b85680bdcb3e6"
+  },
+  {
+    "ability_id": "tactical-leader-chaos-space-marines",
+    "name": "Tactical Leader (Once per battle round, per army)",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "unit_ids": [
+      "abaddon-the-despoiler",
+      "chaos-lord",
+      "chaos-lord-in-terminator-armour",
+      "chaos-lord-with-jump-pack"
+    ],
+    "faction_id": "chaos-space-marines",
+    "detachment_id": null,
+    "ability_type": "unit",
+    "effect": {
+      "type": "cost-modifier",
+      "target": "this-unit",
+      "modifier": {
+        "of": "stratagem",
+        "operation": "decrease",
+        "amount": 1,
+        "applies_to": "the-triggering-use"
+      }
+    },
+    "scope": {
+      "duration": "permanent"
+    },
+    "behavior": "reactive",
+    "trigger": {
+      "event": "used",
+      "filter": {
+        "kind": "stratagem"
+      },
+      "object": "this-unit",
+      "optional": true
+    },
+    "usage": {
+      "frequency": "once-per-battle-round",
+      "per": "army"
+    },
+    "community_notes": "Core Stratagems only. The Stratagem event filter has no core/detachment discriminator, so the DSL matches any Stratagem.",
+    "source_digest": "ea20ef42ffe4845948aefa640fcc6180376f4dd966ac8e92105987eb50d222fe"
   }
 ]

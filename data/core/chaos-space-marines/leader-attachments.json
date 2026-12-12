@@ -59,7 +59,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     }
   },
   {
@@ -74,16 +74,6 @@
           "nemesis-claw",
           "red-corsairs-raiders"
         ],
-        "excluded_detachment_id": "pactbound-zealots"
-      },
-      {
-        "role": "leader",
-        "eligible_bodyguard_ids": [
-          "chosen",
-          "legionaries",
-          "nemesis-claw",
-          "red-corsairs-raiders"
-        ],
         "required_detachment_id": "pactbound-zealots",
         "required_shared_keyword": "Chaos Undivided"
       },
@@ -130,11 +120,21 @@
         ],
         "required_detachment_id": "pactbound-zealots",
         "required_shared_keyword": "Slaanesh"
+      },
+      {
+        "role": "leader",
+        "eligible_bodyguard_ids": [
+          "chosen",
+          "legionaries",
+          "nemesis-claw",
+          "red-corsairs-raiders"
+        ],
+        "excluded_detachment_id": "pactbound-zealots"
       }
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     }
   },
   {
@@ -146,13 +146,6 @@
         "eligible_bodyguard_ids": [
           "chaos-terminator-squad"
         ],
-        "excluded_detachment_id": "pactbound-zealots"
-      },
-      {
-        "role": "leader",
-        "eligible_bodyguard_ids": [
-          "chaos-terminator-squad"
-        ],
         "required_detachment_id": "pactbound-zealots",
         "required_shared_keyword": "Chaos Undivided"
       },
@@ -187,11 +180,18 @@
         ],
         "required_detachment_id": "pactbound-zealots",
         "required_shared_keyword": "Slaanesh"
+      },
+      {
+        "role": "leader",
+        "eligible_bodyguard_ids": [
+          "chaos-terminator-squad"
+        ],
+        "excluded_detachment_id": "pactbound-zealots"
       }
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     }
   },
   {
@@ -248,7 +248,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     }
   },
   {
@@ -311,7 +311,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     }
   },
   {
@@ -398,7 +398,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     }
   },
   {
@@ -461,7 +461,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     }
   },
   {
@@ -542,20 +542,13 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     }
   },
   {
     "leader_id": "haarken-worldclaimer",
     "eligible_bodyguard_ids": [],
     "conditional_groups": [
-      {
-        "role": "leader",
-        "eligible_bodyguard_ids": [
-          "raptors"
-        ],
-        "excluded_detachment_id": "pactbound-zealots"
-      },
       {
         "role": "leader",
         "eligible_bodyguard_ids": [
@@ -595,11 +588,18 @@
         ],
         "required_detachment_id": "pactbound-zealots",
         "required_shared_keyword": "Slaanesh"
+      },
+      {
+        "role": "leader",
+        "eligible_bodyguard_ids": [
+          "raptors"
+        ],
+        "excluded_detachment_id": "pactbound-zealots"
       }
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     }
   },
   {
@@ -674,7 +674,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     }
   },
   {
@@ -743,7 +743,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     }
   },
   {
@@ -818,7 +818,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     }
   },
   {
@@ -899,7 +899,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     }
   },
   {
@@ -968,7 +968,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     }
   },
   {
@@ -983,16 +983,6 @@
           "nemesis-claw",
           "red-corsairs-raiders"
         ],
-        "excluded_detachment_id": "pactbound-zealots"
-      },
-      {
-        "role": "leader",
-        "eligible_bodyguard_ids": [
-          "chosen",
-          "legionaries",
-          "nemesis-claw",
-          "red-corsairs-raiders"
-        ],
         "required_detachment_id": "pactbound-zealots",
         "required_shared_keyword": "Chaos Undivided"
       },
@@ -1039,11 +1029,21 @@
         ],
         "required_detachment_id": "pactbound-zealots",
         "required_shared_keyword": "Slaanesh"
+      },
+      {
+        "role": "leader",
+        "eligible_bodyguard_ids": [
+          "chosen",
+          "legionaries",
+          "nemesis-claw",
+          "red-corsairs-raiders"
+        ],
+        "excluded_detachment_id": "pactbound-zealots"
       }
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     }
   },
   {
@@ -1058,16 +1058,6 @@
           "nemesis-claw",
           "red-corsairs-raiders"
         ],
-        "excluded_detachment_id": "pactbound-zealots"
-      },
-      {
-        "role": "leader",
-        "eligible_bodyguard_ids": [
-          "chosen",
-          "legionaries",
-          "nemesis-claw",
-          "red-corsairs-raiders"
-        ],
         "required_detachment_id": "pactbound-zealots",
         "required_shared_keyword": "Chaos Undivided"
       },
@@ -1114,11 +1104,21 @@
         ],
         "required_detachment_id": "pactbound-zealots",
         "required_shared_keyword": "Slaanesh"
+      },
+      {
+        "role": "leader",
+        "eligible_bodyguard_ids": [
+          "chosen",
+          "legionaries",
+          "nemesis-claw",
+          "red-corsairs-raiders"
+        ],
+        "excluded_detachment_id": "pactbound-zealots"
       }
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     }
   },
   {
@@ -1130,13 +1130,6 @@
         "eligible_bodyguard_ids": [
           "chaos-terminator-squad"
         ],
-        "excluded_detachment_id": "pactbound-zealots"
-      },
-      {
-        "role": "leader",
-        "eligible_bodyguard_ids": [
-          "chaos-terminator-squad"
-        ],
         "required_detachment_id": "pactbound-zealots",
         "required_shared_keyword": "Chaos Undivided"
       },
@@ -1171,11 +1164,18 @@
         ],
         "required_detachment_id": "pactbound-zealots",
         "required_shared_keyword": "Slaanesh"
+      },
+      {
+        "role": "leader",
+        "eligible_bodyguard_ids": [
+          "chaos-terminator-squad"
+        ],
+        "excluded_detachment_id": "pactbound-zealots"
       }
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     }
   },
   {
@@ -1232,24 +1232,13 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     }
   },
   {
     "leader_id": "warpsmith",
     "eligible_bodyguard_ids": [],
     "conditional_groups": [
-      {
-        "role": "leader",
-        "eligible_bodyguard_ids": [
-          "chosen",
-          "havocs",
-          "legionaries",
-          "nemesis-claw",
-          "red-corsairs-raiders"
-        ],
-        "excluded_detachment_id": "pactbound-zealots"
-      },
       {
         "role": "leader",
         "eligible_bodyguard_ids": [
@@ -1309,11 +1298,22 @@
         ],
         "required_detachment_id": "pactbound-zealots",
         "required_shared_keyword": "Slaanesh"
+      },
+      {
+        "role": "leader",
+        "eligible_bodyguard_ids": [
+          "chosen",
+          "havocs",
+          "legionaries",
+          "nemesis-claw",
+          "red-corsairs-raiders"
+        ],
+        "excluded_detachment_id": "pactbound-zealots"
       }
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     }
   }
 ]
