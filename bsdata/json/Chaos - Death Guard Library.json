@@ -686,6 +686,13 @@
         "hidden": false,
         "targetId": "6a4d-ab07-7a66-17e6",
         "type": "rule"
+      },
+      {
+        "name": "Strategic Commander",
+        "id": "a25e-989b-fcbd-1958",
+        "hidden": false,
+        "targetId": "8817-f016-2aad-0a0a",
+        "type": "rule"
       }
     ],
     "sharedRules": [
@@ -699,6 +706,12 @@
         "name": "Pact of Decay",
         "id": "6a4d-ab07-7a66-17e6",
         "description": "You cannot select Plague Legions as your Army Faction.",
+        "hidden": false
+      },
+      {
+        "name": "Strategic Commander",
+        "id": "8817-f016-2aad-0a0a",
+        "description": "At the start of the battle round, while this model has the Strategic Commander ability and this model is the Warlord, you gain 1 CP.",
         "hidden": false
       }
     ],
@@ -858,6 +871,13 @@
             "id": "03ca-5eb1-8c06-0cf8",
             "hidden": false,
             "targetId": "060a-4f66-a08e-c72b",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "3632-993a-2360-fb1c",
+            "hidden": false,
+            "targetId": "8817-f016-2aad-0a0a",
             "type": "rule"
           }
         ],
@@ -1582,7 +1602,7 @@
                       {
                         "name": "pts",
                         "typeId": "51b2-306e-1021-d207",
-                        "value": 15
+                        "value": 10
                       }
                     ]
                   }
@@ -1900,7 +1920,7 @@
                       {
                         "name": "pts",
                         "typeId": "51b2-306e-1021-d207",
-                        "value": 15
+                        "value": 10
                       }
                     ]
                   },
@@ -1990,7 +2010,7 @@
                       {
                         "name": "pts",
                         "typeId": "51b2-306e-1021-d207",
-                        "value": 15
+                        "value": 10
                       }
                     ]
                   },
@@ -2080,7 +2100,7 @@
                       {
                         "name": "pts",
                         "typeId": "51b2-306e-1021-d207",
-                        "value": 15
+                        "value": 10
                       }
                     ]
                   },
@@ -2177,7 +2197,7 @@
                       {
                         "name": "pts",
                         "typeId": "51b2-306e-1021-d207",
-                        "value": 15
+                        "value": 10
                       }
                     ]
                   }
@@ -3543,7 +3563,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 130,
+            "value": 140,
             "conditions": [
               {
                 "childId": "model",
@@ -4159,6 +4179,13 @@
             "id": "c355-9b99-ef4f-acc4",
             "hidden": false,
             "targetId": "060a-4f66-a08e-c72b",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "04a3-5a7d-3e01-e4c4",
+            "hidden": false,
+            "targetId": "8817-f016-2aad-0a0a",
             "type": "rule"
           }
         ],
@@ -7509,7 +7536,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 90
+            "value": 100
           }
         ],
         "entryLinks": [
@@ -7573,7 +7600,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 175,
+            "value": 190,
             "conditions": [
               {
                 "childId": "model",
@@ -9989,7 +10016,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 185
+            "value": 170
           }
         ],
         "entryLinks": [
@@ -10035,6 +10062,13 @@
             "id": "137b-68f8-2241-7b48",
             "hidden": false,
             "targetId": "060a-4f66-a08e-c72b",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "686c-0444-bf40-d14b",
+            "hidden": false,
+            "targetId": "8817-f016-2aad-0a0a",
             "type": "rule"
           }
         ],
@@ -10122,20 +10156,6 @@
             ]
           },
           {
-            "name": "Fevered Strategist",
-            "id": "2997-6a7c-8e39-d129",
-            "hidden": false,
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities",
-            "characteristics": [
-              {
-                "name": "Description",
-                "$text": "Each time you target a friendly DEATH GUARD unit within 12\" of this model with a Stratagem, you can use this ability, once per battle round per army, reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.",
-                "typeId": "9b8f-694b-e5e-b573"
-              }
-            ]
-          },
-          {
             "name": "Miasma of Pestilence (Aura)",
             "id": "4ce7-56ff-0c7c-25ea",
             "hidden": false,
@@ -10159,6 +10179,20 @@
               {
                 "name": "Description",
                 "$text": "When this model is destroyed, after the units embarked within it have made their emergency disembark moves, roll one D6: on a 6+, for each unit: while this unit is within 6\" of this model, that unit suffers a number of mortal wounds equal to its rating.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "Tactical Leader (Once per battle round, per army)",
+            "id": "ea85-cafa-5b9f-5547",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "Each time you target this unit with a Stratagem, you can use this ability, once per battle round per army, reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -11436,6 +11470,13 @@
             "hidden": false,
             "targetId": "060a-4f66-a08e-c72b",
             "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "105c-5181-86cc-457b",
+            "hidden": false,
+            "targetId": "8817-f016-2aad-0a0a",
+            "type": "rule"
           }
         ],
         "modifiers": [
@@ -12674,6 +12715,13 @@
             "id": "c37c-5dbc-cc42-a6ba",
             "hidden": false,
             "targetId": "060a-4f66-a08e-c72b",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "bbc5-0859-4cb0-cfaf",
+            "hidden": false,
+            "targetId": "8817-f016-2aad-0a0a",
             "type": "rule"
           }
         ],
@@ -17969,7 +18017,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 95
+            "value": 105
           }
         ],
         "entryLinks": [
@@ -17996,6 +18044,97 @@
             "field": "51b2-306e-1021-d207",
             "type": "set",
             "value": 190,
+            "conditions": [
+              {
+                "childId": "model",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "e3f4-9f58-df01-ca76",
+                "shared": true,
+                "type": "atLeast",
+                "value": 2
+              }
+            ]
+          },
+          {
+            "field": "51b2-306e-1021-d207",
+            "type": "set",
+            "value": 115,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "localConditionGroups": [
+                  {
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "repeats": 1,
+                    "scope": "parent",
+                    "type": "atLeast",
+                    "value": 2,
+                    "conditions": [
+                      {
+                        "childId": "any",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "type": "before",
+                        "value": 1
+                      },
+                      {
+                        "childId": "e3f4-9f58-df01-ca76",
+                        "childName": "Myphitic Blight-haulers",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "field": "51b2-306e-1021-d207",
+            "type": "set",
+            "value": 200,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "localConditionGroups": [
+                  {
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "repeats": 1,
+                    "scope": "parent",
+                    "type": "atLeast",
+                    "value": 2,
+                    "conditions": [
+                      {
+                        "childId": "any",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "type": "before",
+                        "value": 1
+                      },
+                      {
+                        "childId": "e3f4-9f58-df01-ca76",
+                        "childName": "Myphitic Blight-haulers",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
             "conditions": [
               {
                 "childId": "model",
@@ -18549,7 +18688,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 375
+            "value": 390
           }
         ],
         "entryLinks": [
@@ -18568,6 +18707,13 @@
             "id": "1a2b-4d3b-d28f-babc",
             "hidden": false,
             "targetId": "060a-4f66-a08e-c72b",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "0a6c-0ccb-1500-b1c3",
+            "hidden": false,
+            "targetId": "8817-f016-2aad-0a0a",
             "type": "rule"
           }
         ],
@@ -18979,7 +19125,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 60
+            "value": 75
           }
         ],
         "entryLinks": [
@@ -19029,6 +19175,46 @@
           }
         ],
         "modifiers": [
+          {
+            "field": "51b2-306e-1021-d207",
+            "type": "set",
+            "value": 85,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "localConditionGroups": [
+                  {
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "repeats": 1,
+                    "scope": "parent",
+                    "type": "atLeast",
+                    "value": 2,
+                    "conditions": [
+                      {
+                        "childId": "any",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "type": "before",
+                        "value": 1
+                      },
+                      {
+                        "childId": "9900-77d7-10e3-5c91",
+                        "childName": "Malignant Plaguecaster",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
           {
             "field": "d0c0-2b85-893a-ff43",
             "type": "set",
@@ -19374,7 +19560,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 75
+            "value": 85
           }
         ],
         "infoLinks": [
@@ -19390,7 +19576,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 85,
+            "value": 95,
             "conditionGroups": [
               {
                 "type": "and",
@@ -21826,7 +22012,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 90
+            "value": 105
           }
         ],
         "entryLinks": [
@@ -21864,6 +22050,13 @@
             "id": "9e8a-3f58-4605-6ebf",
             "hidden": false,
             "targetId": "060a-4f66-a08e-c72b",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "be22-d28a-3861-07eb",
+            "hidden": false,
+            "targetId": "8817-f016-2aad-0a0a",
             "type": "rule"
           }
         ],
@@ -22166,7 +22359,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 370,
+            "value": 390,
             "conditions": [
               {
                 "childId": "model",
@@ -22284,7 +22477,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 400,
+            "value": 420,
             "conditionGroups": [
               {
                 "type": "and",
@@ -24827,7 +25020,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 265
+            "value": 255
           }
         ],
         "entryLinks": [
@@ -24853,7 +25046,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 280,
+            "value": 270,
             "conditionGroups": [
               {
                 "type": "and",
@@ -25474,7 +25667,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 45
+            "value": 40
           }
         ],
         "infoLinks": [
@@ -25912,7 +26105,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 110
+            "value": 100
           }
         ],
         "infoLinks": [
@@ -25928,7 +26121,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 220,
+            "value": 200,
             "conditions": [
               {
                 "childId": "model",
@@ -26868,7 +27061,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 115
+            "value": 105
           }
         ],
         "infoLinks": [
@@ -27585,7 +27778,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 280
+            "value": 270
           }
         ],
         "infoLinks": [
@@ -36996,7 +37189,7 @@
               {
                 "name": "pts",
                 "typeId": "51b2-306e-1021-d207",
-                "value": 35
+                "value": 20
               },
               {
                 "name": "Enhancements",
@@ -38677,7 +38870,7 @@
               {
                 "name": "pts",
                 "typeId": "51b2-306e-1021-d207",
-                "value": 20
+                "value": 30
               },
               {
                 "name": "Enhancements",
@@ -38819,7 +39012,7 @@
               {
                 "name": "pts",
                 "typeId": "51b2-306e-1021-d207",
-                "value": 40
+                "value": 25
               },
               {
                 "name": "Enhancements",

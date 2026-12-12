@@ -300,6 +300,7 @@
   <infoLinks>
     <infoLink name="Nurgle's Gift (Aura)" id="2169-236e-d660-83dd" hidden="false" targetId="060a-4f66-a08e-c72b" type="rule"/>
     <infoLink name="Pact of Decay" id="7274-b5e6-3348-432d" hidden="false" targetId="6a4d-ab07-7a66-17e6" type="rule"/>
+    <infoLink name="Strategic Commander" id="a25e-989b-fcbd-1958" hidden="false" targetId="8817-f016-2aad-0a0a" type="rule"/>
   </infoLinks>
   <catalogueLinks>
     <catalogueLink name="Chaos - Death Guard Library" id="ca35-9ce3-2e61-9cb3" importRootEntries="false" targetId="fb4a-fea9-2e89-6fb0" type="catalogue"/>
