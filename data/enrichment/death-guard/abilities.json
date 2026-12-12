@@ -608,7 +608,7 @@
       "edition": "11th",
       "dataslate": "2026-10-14"
     },
-    "source_digest": "cb662d91b53aedc479246ce1922b7d0c241e6b157e7cfa49813f2d6fd6c82821",
+    "source_digest": "b2965ba1eeb0b6beac20d5cac0a68f4d94b3674cc247e1f91f31c69e986bea17",
     "version": "2025-q3",
     "effect": {
       "type": "ability-part",
@@ -1729,59 +1729,6 @@
     "ability_type": "unit",
     "behavior": "passive",
     "faction_id": "death-guard"
-  },
-  {
-    "ability_id": "fevered-strategist-death-guard",
-    "name": "Fevered Strategist",
-    "authored_by": "40kdc-community",
-    "game_version": {
-      "edition": "11th",
-      "dataslate": "2026-10-14"
-    },
-    "source_digest": "e7c00ec9753f172491785ae9a392cec956e6691dcb5b82205f8685752d7dade7",
-    "version": "2025-q3",
-    "effect": {
-      "type": "cost-modifier",
-      "target": "this-unit",
-      "modifier": {
-        "of": "stratagem",
-        "operation": "decrease",
-        "amount": 1,
-        "applies_to": "the-triggering-use"
-      }
-    },
-    "scope": {
-      "duration": "permanent"
-    },
-    "unit_ids": [
-      "daemon-prince-of-nurgle"
-    ],
-    "ability_type": "unit",
-    "behavior": "reactive",
-    "faction_id": "death-guard",
-    "trigger": {
-      "event": "used",
-      "filter": {
-        "kind": "stratagem"
-      },
-      "object": {
-        "owner": "friendly",
-        "all_of": [
-          "DEATH GUARD"
-        ],
-        "within": {
-          "of": "this-model",
-          "range": {
-            "inches": 12
-          }
-        }
-      },
-      "optional": true
-    },
-    "usage": {
-      "frequency": "once-per-battle-round",
-      "per": "army"
-    }
   },
   {
     "ability_id": "miasma-of-pestilence-death-guard",
@@ -6225,7 +6172,7 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "9a496ed14d8d7d44537d438be68639e143c2a8c3f2adfb1e7bdd724ab1eac27e",
+    "source_digest": "2e12597a581417c87226182809beeaf607b0e1a4cc39670df4a605a4bcc9f05f",
     "version": "2025-q3",
     "unit_ids": [
       "maggot-lords-deathshroud-terminators"
@@ -10537,5 +10484,112 @@
       "optional": true
     },
     "source_digest": "ee7bd3e4162238ff481760797acac6bf4b20eaca3c6091defe4927bac83643a5"
+  },
+  {
+    "ability_id": "strategic-commander-death-guard",
+    "name": "Strategic Commander",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "unit_ids": [
+      "daemon-prince-of-nurgle",
+      "daemon-prince-of-nurgle-with-wings",
+      "lord-of-contagion",
+      "lord-of-poxes",
+      "lord-of-virulence",
+      "mortarion",
+      "typhus"
+    ],
+    "faction_id": "death-guard",
+    "detachment_id": null,
+    "ability_type": "faction",
+    "effect": {
+      "type": "conditional",
+      "condition": {
+        "operator": "and",
+        "operands": [
+          {
+            "type": "matches",
+            "parameters": {
+              "subject": "this-model",
+              "filter": {
+                "has_ability": [
+                  "strategic-commander-death-guard"
+                ]
+              }
+            }
+          },
+          {
+            "type": "matches",
+            "parameters": {
+              "subject": "this-model",
+              "filter": {
+                "designated": "warlord"
+              }
+            }
+          }
+        ]
+      },
+      "effect": {
+        "type": "cp-gain",
+        "target": "this-model",
+        "modifier": {
+          "amount": 1
+        }
+      }
+    },
+    "scope": {
+      "duration": "permanent"
+    },
+    "behavior": "reactive",
+    "trigger": {
+      "event": "round-started"
+    },
+    "source_digest": "81478b3fd3fffd4e3f8908ce41012074c69c27743954b785ff7b85680bdcb3e6"
+  },
+  {
+    "ability_id": "tactical-leader-death-guard",
+    "name": "Tactical Leader (Once per battle round, per army)",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "unit_ids": [
+      "daemon-prince-of-nurgle"
+    ],
+    "faction_id": "death-guard",
+    "detachment_id": null,
+    "ability_type": "unit",
+    "effect": {
+      "type": "cost-modifier",
+      "target": "this-unit",
+      "modifier": {
+        "of": "stratagem",
+        "operation": "decrease",
+        "amount": 1,
+        "applies_to": "the-triggering-use"
+      }
+    },
+    "scope": {
+      "duration": "permanent"
+    },
+    "behavior": "reactive",
+    "trigger": {
+      "event": "used",
+      "filter": {
+        "kind": "stratagem"
+      },
+      "object": "this-unit",
+      "optional": true
+    },
+    "usage": {
+      "frequency": "once-per-battle-round",
+      "per": "army"
+    },
+    "community_notes": "Core Stratagems only. The Stratagem event filter has no core/detachment discriminator, so the DSL matches any Stratagem.",
+    "source_digest": "ea20ef42ffe4845948aefa640fcc6180376f4dd966ac8e92105987eb50d222fe"
   }
 ]

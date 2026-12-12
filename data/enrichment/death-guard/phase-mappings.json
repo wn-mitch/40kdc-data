@@ -274,18 +274,6 @@
     "authored_by": "40kdc-community"
   },
   {
-    "source_id": "fevered-strategist-death-guard",
-    "source_type": "ability",
-    "phases": [
-      "command"
-    ],
-    "game_version": {
-      "edition": "11th",
-      "dataslate": "2026-10-14"
-    },
-    "authored_by": "40kdc-community"
-  },
-  {
     "source_id": "miasma-of-pestilence-death-guard",
     "source_type": "ability",
     "phases": [
