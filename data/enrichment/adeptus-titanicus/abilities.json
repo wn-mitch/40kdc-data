@@ -19,7 +19,8 @@
     "ability_type": "faction",
     "behavior": "passive",
     "faction_id": "adeptus-titanicus",
-    "community_notes": "[APPROX] Army-construction rule: Adeptus Titanicus datasheets can represent Titanicus Traitoris models, swapping the Imperium keyword for Chaos and the faction keyword for Titanicus Traitoris, at the Adeptus Titanicus points. Modelled by the titanicus-traitoris faction's own units; unmodelled in the DSL by design."
+    "community_notes": "[APPROX] Army-construction rule: Adeptus Titanicus datasheets can represent Titanicus Traitoris models, swapping the Imperium keyword for Chaos and the faction keyword for Titanicus Traitoris, at the Adeptus Titanicus points. Modelled by the titanicus-traitoris faction's own units; unmodelled in the DSL by design.",
+    "source_digest": "99c36d0249f3f5653608c8c61eb70492dc25ad7ce5102cea5c2b1b7f7002e11a"
   },
   {
     "ability_id": "titanic-support-adeptus-titanicus",
@@ -91,7 +92,8 @@
     "ability_type": "faction",
     "behavior": "passive",
     "faction_id": "adeptus-titanicus",
-    "community_notes": "[APPROX] Army-construction rule: a ADEPTUS TITANICUS army takes no detachment rules and can choose a non-CHARACTER ADEPTUS TITANICUS model as its WARLORD; the army has the Take and Hold force disposition. Warlord eligibility is modelled by can_be_non_character_warlord on the unit compositions; the rest is unmodelled in the DSL by design."
+    "community_notes": "[APPROX] Army-construction rule: a ADEPTUS TITANICUS army takes no detachment rules and can choose a non-CHARACTER ADEPTUS TITANICUS model as its WARLORD; the army has the Take and Hold force disposition. Warlord eligibility is modelled by can_be_non_character_warlord on the unit compositions; the rest is unmodelled in the DSL by design.",
+    "source_digest": "2d167442d103585faa4552482c917b99767ca8ebca3a90de86db65166cd56594"
   },
   {
     "ability_id": "flank-speed-adeptus-titanicus",

@@ -69,7 +69,8 @@
     "ability_type": "faction",
     "behavior": "passive",
     "faction_id": "titanicus-traitoris",
-    "community_notes": "[APPROX] Army-construction rule: a TITANICUS TRAITORIS army takes no detachment rules and can choose a non-CHARACTER TITANICUS TRAITORIS model as its WARLORD. Warlord eligibility is modelled by can_be_non_character_warlord on the unit compositions; the rest is unmodelled in the DSL by design."
+    "community_notes": "[APPROX] Army-construction rule: a TITANICUS TRAITORIS army takes no detachment rules and can choose a non-CHARACTER TITANICUS TRAITORIS model as its WARLORD. Warlord eligibility is modelled by can_be_non_character_warlord on the unit compositions; the rest is unmodelled in the DSL by design.",
+    "source_digest": "b51ddd2e74f28e885ede54fad7e4229507f14e4c9ccecdee4f1f9fd8a17b0f03"
   },
   {
     "ability_id": "titanicus-traitoris",
@@ -91,7 +92,8 @@
     "ability_type": "faction",
     "behavior": "passive",
     "faction_id": "titanicus-traitoris",
-    "community_notes": "[APPROX] Army-construction rule: Adeptus Titanicus datasheets can represent Titanicus Traitoris models, swapping the Imperium keyword for Chaos and the faction keyword for Titanicus Traitoris, at the Adeptus Titanicus points. Modelled by the titanicus-traitoris faction's own units; unmodelled in the DSL by design."
+    "community_notes": "[APPROX] Army-construction rule: Adeptus Titanicus datasheets can represent Titanicus Traitoris models, swapping the Imperium keyword for Chaos and the faction keyword for Titanicus Traitoris, at the Adeptus Titanicus points. Modelled by the titanicus-traitoris faction's own units; unmodelled in the DSL by design.",
+    "source_digest": "99c36d0249f3f5653608c8c61eb70492dc25ad7ce5102cea5c2b1b7f7002e11a"
   },
   {
     "ability_id": "flank-speed-titanicus-traitoris",
