@@ -49,6 +49,8 @@ function dump(): MfmDump {
       detachment_force_disposition: [
         { detachmentId: "det-zerk", forceDispositionId: "fd-pth" },
         { detachmentId: "det-storm", forceDispositionId: "fd-tah" },
+        // A 3-DP detachment grants a choice of two dispositions: one row each.
+        { detachmentId: "det-storm", forceDispositionId: "fd-pth" },
       ],
       // The current dump's override table is empty; the reader still honours a row.
       detachment_faction_detachment_points_cost: [
@@ -67,10 +69,10 @@ describe("dispositionIdMap", () => {
 });
 
 describe("buildCanon", () => {
-  it("derives base DP + disposition per detachment slug", () => {
+  it("derives base DP + every disposition per detachment slug, in dump order", () => {
     const { bySlug } = buildCanon(dump());
-    expect(bySlug.get("berzerker-warband")).toEqual({ dp: 3, disposition: "purge-the-foe" });
-    expect(bySlug.get("stormlance-task-force")).toEqual({ dp: 3, disposition: "take-and-hold" });
+    expect(bySlug.get("berzerker-warband")).toEqual({ dp: 3, dispositions: ["purge-the-foe"] });
+    expect(bySlug.get("stormlance-task-force")).toEqual({ dp: 3, dispositions: ["take-and-hold", "purge-the-foe"] });
   });
 
   it("keys per-faction DP overrides by (slug, repo dir)", () => {

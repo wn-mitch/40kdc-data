@@ -11,7 +11,7 @@
  * Dump shape:
  *   force_disposition                 5 rows; UUID → name → repo disposition id
  *   detachment.detachmentPointsCost   base DP (1–3)
- *   detachment_force_disposition      detachment UUID → disposition UUID (1:1)
+ *   detachment_force_disposition      detachment UUID → disposition UUID (one, or two for 3-DP)
  *   detachment_faction_detachment_points_cost   per-faction DP override (rare)
  *
  * Repo detachments are duplicated per chapter dir, which lets us honor a
@@ -55,7 +55,8 @@ interface DetRecord {
 
 interface Canon {
   dp: number | null;
-  disposition: string | null;
+  /** Every disposition the detachment grants, in dump row order (3-DP detachments grant two). */
+  dispositions: string[];
 }
 
 export interface DirDispResult {
@@ -107,11 +108,12 @@ export function buildCanon(dump: MfmDump): {
       continue;
     }
     uuidToSlug.set(det.id, slug);
-    const dispUuid = detDisp.get(det.id)?.[0]?.forceDispositionId;
-    bySlug.set(slug, {
-      dp: det.detachmentPointsCost,
-      disposition: dispUuid ? (dispOf.get(dispUuid) ?? null) : null,
-    });
+    const dispositions: string[] = [];
+    for (const row of detDisp.get(det.id) ?? []) {
+      const id = row.forceDispositionId ? dispOf.get(row.forceDispositionId) : undefined;
+      if (id && !dispositions.includes(id)) dispositions.push(id);
+    }
+    bySlug.set(slug, { dp: det.detachmentPointsCost, dispositions });
   }
 
   // Per-faction DP overrides → keyed by `${slug}@@${dir}`.
@@ -184,7 +186,7 @@ export function runDispositions(
       matchedSlugs.add(det.id);
       res.matched++;
       const targetDp = overrideBySlugDir.get(`${det.id}@@${dir}`) ?? canon.dp;
-      const targetDisp = canon.disposition ? [canon.disposition] : [];
+      const targetDisp = [...canon.dispositions];
 
       if (det.detachment_points !== targetDp) {
         res.dpChanged.push({ id: det.id, from: det.detachment_points, to: targetDp });
@@ -202,7 +204,8 @@ export function runDispositions(
       // here would over-claim; the `dataslates` pass stamps it once the
       // detachment's rules verify too.
       det.detachment_points = targetDp;
-      det.force_dispositions = targetDisp;
+      // Same set in another order is not drift: keep the authored order.
+      if (!dispEqual(det.force_dispositions, targetDisp)) det.force_dispositions = targetDisp;
       if (cpSlugs.has(det.id)) det.game_modes = ["combat-patrol"];
     }
     staged.push({ path: p, value: dets });
