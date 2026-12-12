@@ -53,6 +53,7 @@
     <categoryEntry name="Crusader Squad" id="9e2c-48af-8c2b-ea68" hidden="false"/>
     <categoryEntry name="Crusader Squad wargear limit 1 [adeptus-astartes]" id="c2dd-43c8-b4a7-4d4b" hidden="true"/>
     <categoryEntry name="Damned Legionnaires" id="a5f6-7548-7709-a6ca" hidden="false"/>
+    <categoryEntry name="Damned Legionnaires wargear limit 1 [adeptus-astartes]" id="b0b7-5b43-315c-c615" hidden="true"/>
     <categoryEntry name="Darnath Lysander" id="f797-f718-df7d-8545" hidden="false"/>
     <categoryEntry name="Death Company" id="a079-31ec-7f2e-e11c" hidden="false"/>
     <categoryEntry name="Death Company Captain" id="884c-ba56-6749-94ad" hidden="false"/>
@@ -9093,33 +9094,33 @@ Each time an enemy unit ends a move, while the triggering unit is within 1" of a
                 </profile>
               </profiles>
               <selectionEntryGroups>
-                <selectionEntryGroup name="Wargear 1" id="6266-1606-ddbd-e9ef" hidden="false" defaultSelectionEntryId="4545-845d-6ac3-2fa0">
+                <selectionEntryGroup name="Wargear 1" id="6266-1606-ddbd-e9ef" hidden="false" defaultSelectionEntryId="7331-7066-030f-ad37">
                   <constraints>
                     <constraint id="1c1b-3df8-4a83-b8ba" field="selections" scope="parent" shared="true" type="min" value="1"/>
                     <constraint id="27da-0ce1-e82b-ad2e" field="selections" scope="parent" shared="true" type="max" value="1"/>
                   </constraints>
                   <selectionEntries>
-                    <selectionEntry name="Bolt pistol, Bolt Rifles, Close combat weapon" id="4545-845d-6ac3-2fa0" hidden="false" collective="true" import="true" type="upgrade">
+                    <selectionEntry name="Bolt pistol, Bolt Rifles, Knives and Fists" id="7331-7066-030f-ad37" hidden="false" collective="true" import="true" type="upgrade">
                       <constraints>
-                        <constraint id="e210-217b-616e-2ff5" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                        <constraint id="cb4b-1338-b337-5422" field="selections" scope="parent" shared="true" type="max" value="1"/>
                       </constraints>
                       <entryLinks>
-                        <entryLink name="Bolt pistol" id="ad8e-0ce4-226e-9aca" collective="true" hidden="false" import="true" targetId="b273-b85e-4018-a0cd" type="selectionEntry">
+                        <entryLink name="Bolt pistol" id="4635-eb3e-66d9-a352" collective="true" hidden="false" import="true" targetId="b273-b85e-4018-a0cd" type="selectionEntry">
                           <constraints>
-                            <constraint id="69af-3ae9-8dec-776f" field="selections" scope="parent" shared="true" type="min" value="1"/>
-                            <constraint id="3def-2723-e9bf-b2ad" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                            <constraint id="d5c7-01f4-6de8-a9bb" field="selections" scope="parent" shared="true" type="min" value="1"/>
+                            <constraint id="c900-31bd-5004-a89f" field="selections" scope="parent" shared="true" type="max" value="1"/>
                           </constraints>
                         </entryLink>
-                        <entryLink name="Bolt Rifles" id="346d-841f-60ef-3667" collective="true" hidden="false" import="true" targetId="b8bc-cc4-1d6a-559e" type="selectionEntry">
+                        <entryLink name="Bolt Rifles" id="f0ce-9eed-43b8-6c41" collective="true" hidden="false" import="true" targetId="b8bc-cc4-1d6a-559e" type="selectionEntry">
                           <constraints>
-                            <constraint id="142d-544c-2be2-7fa8" field="selections" scope="parent" shared="true" type="min" value="1"/>
-                            <constraint id="0110-31ab-426f-c086" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                            <constraint id="782d-c14e-b502-b792" field="selections" scope="parent" shared="true" type="min" value="1"/>
+                            <constraint id="f2b8-d922-2041-4a34" field="selections" scope="parent" shared="true" type="max" value="1"/>
                           </constraints>
                         </entryLink>
-                        <entryLink name="Close combat weapon" id="ad99-ab3b-b478-1d5d" collective="true" hidden="false" import="true" targetId="6e7b-4796-0ba3-a2d0" type="selectionEntry">
+                        <entryLink name="Knives and Fists" id="1b2b-bdd1-bde3-2499" collective="true" hidden="false" import="true" targetId="b552-e2fb-4634-b098" type="selectionEntry">
                           <constraints>
-                            <constraint id="d3c0-79ee-64da-7dcd" field="selections" scope="parent" shared="true" type="min" value="1"/>
-                            <constraint id="97c8-8a89-25d1-3fe2" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                            <constraint id="259f-1e13-b8eb-d5a9" field="selections" scope="parent" shared="true" type="min" value="1"/>
+                            <constraint id="2899-4c71-899d-61c8" field="selections" scope="parent" shared="true" type="max" value="1"/>
                           </constraints>
                         </entryLink>
                       </entryLinks>
@@ -9127,33 +9128,33 @@ Each time an enemy unit ends a move, while the triggering unit is within 1" of a
                         <cost name="pts" typeId="51b2-306e-1021-d207" value="0"/>
                       </costs>
                     </selectionEntry>
-                    <selectionEntry name="Bolt pistol, Close combat weapon, Heavy bolt pistol, Initiate Chainsword" id="1810-d0f4-86ac-ed3e" hidden="false" collective="true" import="true" type="upgrade">
+                    <selectionEntry name="Bolt pistol, Heavy bolt pistol, Initiate Chainsword, Knives and Fists" id="a360-3d4a-959e-2bd9" hidden="false" collective="true" import="true" type="upgrade">
                       <constraints>
-                        <constraint id="fe04-1e56-e185-244f" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                        <constraint id="aa37-bd4c-6ca9-d7d8" field="selections" scope="parent" shared="true" type="max" value="1"/>
                       </constraints>
                       <entryLinks>
-                        <entryLink name="Bolt pistol" id="35c2-27c4-5005-e544" collective="true" hidden="false" import="true" targetId="b273-b85e-4018-a0cd" type="selectionEntry">
+                        <entryLink name="Bolt pistol" id="bc8e-55e0-5661-4604" collective="true" hidden="false" import="true" targetId="b273-b85e-4018-a0cd" type="selectionEntry">
                           <constraints>
-                            <constraint id="d4a0-4ac3-3673-d635" field="selections" scope="parent" shared="true" type="min" value="1"/>
-                            <constraint id="5c6e-2378-f792-88ce" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                            <constraint id="4d95-a4a0-9f65-8c4b" field="selections" scope="parent" shared="true" type="min" value="1"/>
+                            <constraint id="079a-f169-da50-c48d" field="selections" scope="parent" shared="true" type="max" value="1"/>
                           </constraints>
                         </entryLink>
-                        <entryLink name="Close combat weapon" id="2ec7-f010-cf86-3d30" collective="true" hidden="false" import="true" targetId="6e7b-4796-0ba3-a2d0" type="selectionEntry">
+                        <entryLink name="Heavy bolt pistol" id="dd21-5fc8-aee1-e62f" collective="true" hidden="false" import="true" targetId="83a1-feb8-d495-aa28" type="selectionEntry">
                           <constraints>
-                            <constraint id="55c2-5974-a26c-6535" field="selections" scope="parent" shared="true" type="min" value="1"/>
-                            <constraint id="07c8-7391-7706-c4d7" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                            <constraint id="f8b9-341a-6696-c251" field="selections" scope="parent" shared="true" type="min" value="1"/>
+                            <constraint id="b27a-2631-0d89-5c4b" field="selections" scope="parent" shared="true" type="max" value="1"/>
                           </constraints>
                         </entryLink>
-                        <entryLink name="Heavy bolt pistol" id="c5ad-bf5c-f5a2-1da8" collective="true" hidden="false" import="true" targetId="83a1-feb8-d495-aa28" type="selectionEntry">
+                        <entryLink name="Initiate Chainsword" id="d26e-bfaf-786f-270d" collective="true" hidden="false" import="true" targetId="cb83-916c-890f-3056" type="selectionEntry">
                           <constraints>
-                            <constraint id="16a1-0a55-41b5-2942" field="selections" scope="parent" shared="true" type="min" value="1"/>
-                            <constraint id="52e5-9b5a-ba6e-4218" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                            <constraint id="1eb4-0589-336f-f3fc" field="selections" scope="parent" shared="true" type="min" value="1"/>
+                            <constraint id="51a5-facb-9c05-ba26" field="selections" scope="parent" shared="true" type="max" value="1"/>
                           </constraints>
                         </entryLink>
-                        <entryLink name="Initiate Chainsword" id="0619-1117-21c3-c99d" collective="true" hidden="false" import="true" targetId="cb83-916c-890f-3056" type="selectionEntry">
+                        <entryLink name="Knives and Fists" id="345d-dc8e-4705-950b" collective="true" hidden="false" import="true" targetId="b552-e2fb-4634-b098" type="selectionEntry">
                           <constraints>
-                            <constraint id="6dd1-7871-e3b0-beaf" field="selections" scope="parent" shared="true" type="min" value="1"/>
-                            <constraint id="bfe9-17b5-b45f-d19f" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                            <constraint id="a287-df15-b957-0169" field="selections" scope="parent" shared="true" type="min" value="1"/>
+                            <constraint id="1553-d93b-91fb-0896" field="selections" scope="parent" shared="true" type="max" value="1"/>
                           </constraints>
                         </entryLink>
                       </entryLinks>
@@ -9161,25 +9162,25 @@ Each time an enemy unit ends a move, while the triggering unit is within 1" of a
                         <cost name="pts" typeId="51b2-306e-1021-d207" value="0"/>
                       </costs>
                     </selectionEntry>
-                    <selectionEntry name="Bolt pistol, Close combat weapon, Heavy bolt pistol, Power fist" id="702d-5f05-1393-5215" hidden="false" collective="true" import="true" type="upgrade">
+                    <selectionEntry name="Bolt pistol, Heavy bolt pistol, Knives and Fists, Power fist" id="558f-d2cb-ef4c-131d" hidden="false" collective="true" import="true" type="upgrade">
                       <modifiers>
-                        <modifier field="364f-dfbd-651e-32fe" type="set" value="4">
+                        <modifier field="93a6-fb09-12d4-b2c1" type="set" value="4">
                           <conditions>
                             <condition childId="model" field="selections" includeChildSelections="true" scope="8bbe-e7fc-44b7-ed94" shared="true" type="atLeast" value="20"/>
                           </conditions>
                         </modifier>
-                        <modifier type="decrement" field="364f-dfbd-651e-32fe" value="1">
+                        <modifier type="decrement" field="93a6-fb09-12d4-b2c1" value="1">
                           <repeats>
-                            <repeat childId="cab9-616b-169c-4721" field="selections" scope="unit" value="1" repeats="1" roundUp="false" shared="true" includeChildSelections="true"/>
+                            <repeat childId="5f61-021e-edd7-564f" field="selections" scope="unit" value="1" repeats="1" roundUp="false" shared="true" includeChildSelections="true"/>
                           </repeats>
                         </modifier>
-                        <modifier field="364f-dfbd-651e-32fe" type="set" value="0">
+                        <modifier field="93a6-fb09-12d4-b2c1" type="set" value="0">
                           <conditions>
                             <condition childId="c2dd-43c8-b4a7-4d4b" field="selections" includeChildSelections="true" scope="unit" shared="true" type="atLeast" value="3"/>
                             <condition childId="model" field="selections" includeChildSelections="true" scope="8bbe-e7fc-44b7-ed94" shared="true" type="lessThan" value="20"/>
                           </conditions>
                         </modifier>
-                        <modifier field="364f-dfbd-651e-32fe" type="set" value="0">
+                        <modifier field="93a6-fb09-12d4-b2c1" type="set" value="0">
                           <conditions>
                             <condition childId="c2dd-43c8-b4a7-4d4b" field="selections" includeChildSelections="true" scope="unit" shared="true" type="atLeast" value="5"/>
                             <condition childId="model" field="selections" includeChildSelections="true" scope="8bbe-e7fc-44b7-ed94" shared="true" type="atLeast" value="20"/>
@@ -9187,35 +9188,35 @@ Each time an enemy unit ends a move, while the triggering unit is within 1" of a
                         </modifier>
                       </modifiers>
                       <constraints>
-                        <constraint id="ea9b-adeb-8c92-a629" field="selections" scope="parent" shared="true" type="max" value="1"/>
-                        <constraint id="364f-dfbd-651e-32fe" field="selections" includeChildSelections="true" scope="unit" shared="true" type="max" value="2"/>
+                        <constraint id="2536-3a05-3b43-53c6" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                        <constraint id="93a6-fb09-12d4-b2c1" field="selections" includeChildSelections="true" scope="unit" shared="true" type="max" value="2"/>
                       </constraints>
                       <categoryLinks>
-                        <categoryLink name="Crusader Squad wargear limit 1 [adeptus-astartes]" id="7660-ada8-21f4-12a3" hidden="false" primary="false" targetId="c2dd-43c8-b4a7-4d4b"/>
+                        <categoryLink name="Crusader Squad wargear limit 1 [adeptus-astartes]" id="7514-3dec-27ab-f67a" hidden="false" primary="false" targetId="c2dd-43c8-b4a7-4d4b"/>
                       </categoryLinks>
                       <entryLinks>
-                        <entryLink name="Bolt pistol" id="f2ff-0414-3e65-5818" collective="true" hidden="false" import="true" targetId="b273-b85e-4018-a0cd" type="selectionEntry">
+                        <entryLink name="Bolt pistol" id="4da7-cebd-7d5f-6c2d" collective="true" hidden="false" import="true" targetId="b273-b85e-4018-a0cd" type="selectionEntry">
                           <constraints>
-                            <constraint id="b121-2bc1-e871-bb9b" field="selections" scope="parent" shared="true" type="min" value="1"/>
-                            <constraint id="c5e5-31b4-5a10-ac5e" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                            <constraint id="891d-5c85-96b7-b5f5" field="selections" scope="parent" shared="true" type="min" value="1"/>
+                            <constraint id="0820-7e93-adb0-c016" field="selections" scope="parent" shared="true" type="max" value="1"/>
                           </constraints>
                         </entryLink>
-                        <entryLink name="Close combat weapon" id="85c9-f7b0-4b0d-e4d2" collective="true" hidden="false" import="true" targetId="6e7b-4796-0ba3-a2d0" type="selectionEntry">
+                        <entryLink name="Heavy bolt pistol" id="b2c9-4f34-7805-6fb3" collective="true" hidden="false" import="true" targetId="83a1-feb8-d495-aa28" type="selectionEntry">
                           <constraints>
-                            <constraint id="1938-c355-f5f7-cb7f" field="selections" scope="parent" shared="true" type="min" value="1"/>
-                            <constraint id="3fe6-736d-094a-e6ee" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                            <constraint id="74de-c2e6-a06a-1aa6" field="selections" scope="parent" shared="true" type="min" value="1"/>
+                            <constraint id="8c3d-ee80-5b9d-6d11" field="selections" scope="parent" shared="true" type="max" value="1"/>
                           </constraints>
                         </entryLink>
-                        <entryLink name="Heavy bolt pistol" id="6857-5c08-3751-5f8e" collective="true" hidden="false" import="true" targetId="83a1-feb8-d495-aa28" type="selectionEntry">
+                        <entryLink name="Knives and Fists" id="5349-7b4f-d88d-6f7a" collective="true" hidden="false" import="true" targetId="b552-e2fb-4634-b098" type="selectionEntry">
                           <constraints>
-                            <constraint id="1412-bdb6-27e1-a484" field="selections" scope="parent" shared="true" type="min" value="1"/>
-                            <constraint id="5fa3-68f5-7192-876d" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                            <constraint id="43cc-b45a-5836-674a" field="selections" scope="parent" shared="true" type="min" value="1"/>
+                            <constraint id="a211-1a59-8a29-38a7" field="selections" scope="parent" shared="true" type="max" value="1"/>
                           </constraints>
                         </entryLink>
-                        <entryLink name="Power fist" id="dcb8-6413-e7a0-7f11" collective="true" hidden="false" import="true" targetId="7986-30d5-ae3c-03fd" type="selectionEntry">
+                        <entryLink name="Power fist" id="8057-81ff-f32d-46e8" collective="true" hidden="false" import="true" targetId="7986-30d5-ae3c-03fd" type="selectionEntry">
                           <constraints>
-                            <constraint id="d094-5eaf-abe0-321c" field="selections" scope="parent" shared="true" type="min" value="1"/>
-                            <constraint id="746d-2945-0074-e41f" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                            <constraint id="4260-cdb3-4ea7-230b" field="selections" scope="parent" shared="true" type="min" value="1"/>
+                            <constraint id="beb8-8cef-a124-bb66" field="selections" scope="parent" shared="true" type="max" value="1"/>
                           </constraints>
                         </entryLink>
                       </entryLinks>
@@ -9223,25 +9224,25 @@ Each time an enemy unit ends a move, while the triggering unit is within 1" of a
                         <cost name="pts" typeId="51b2-306e-1021-d207" value="0"/>
                       </costs>
                     </selectionEntry>
-                    <selectionEntry name="Bolt pistol, Close combat weapon, Pyreblaster" id="cab9-616b-169c-4721" hidden="false" collective="true" import="true" type="upgrade">
+                    <selectionEntry name="Bolt pistol, Knives and Fists, Pyreblaster" id="5f61-021e-edd7-564f" hidden="false" collective="true" import="true" type="upgrade">
                       <modifiers>
-                        <modifier field="5a3b-229d-b8f5-0963" type="set" value="4">
+                        <modifier field="fd70-e484-1e8f-e28d" type="set" value="4">
                           <conditions>
                             <condition childId="model" field="selections" includeChildSelections="true" scope="8bbe-e7fc-44b7-ed94" shared="true" type="atLeast" value="20"/>
                           </conditions>
                         </modifier>
-                        <modifier type="decrement" field="5a3b-229d-b8f5-0963" value="1">
+                        <modifier type="decrement" field="fd70-e484-1e8f-e28d" value="1">
                           <repeats>
-                            <repeat childId="702d-5f05-1393-5215" field="selections" scope="unit" value="1" repeats="1" roundUp="false" shared="true" includeChildSelections="true"/>
+                            <repeat childId="558f-d2cb-ef4c-131d" field="selections" scope="unit" value="1" repeats="1" roundUp="false" shared="true" includeChildSelections="true"/>
                           </repeats>
                         </modifier>
-                        <modifier field="5a3b-229d-b8f5-0963" type="set" value="0">
+                        <modifier field="fd70-e484-1e8f-e28d" type="set" value="0">
                           <conditions>
                             <condition childId="c2dd-43c8-b4a7-4d4b" field="selections" includeChildSelections="true" scope="unit" shared="true" type="atLeast" value="3"/>
                             <condition childId="model" field="selections" includeChildSelections="true" scope="8bbe-e7fc-44b7-ed94" shared="true" type="lessThan" value="20"/>
                           </conditions>
                         </modifier>
-                        <modifier field="5a3b-229d-b8f5-0963" type="set" value="0">
+                        <modifier field="fd70-e484-1e8f-e28d" type="set" value="0">
                           <conditions>
                             <condition childId="c2dd-43c8-b4a7-4d4b" field="selections" includeChildSelections="true" scope="unit" shared="true" type="atLeast" value="5"/>
                             <condition childId="model" field="selections" includeChildSelections="true" scope="8bbe-e7fc-44b7-ed94" shared="true" type="atLeast" value="20"/>
@@ -9249,29 +9250,29 @@ Each time an enemy unit ends a move, while the triggering unit is within 1" of a
                         </modifier>
                       </modifiers>
                       <constraints>
-                        <constraint id="919c-4da3-3cad-6916" field="selections" scope="parent" shared="true" type="max" value="1"/>
-                        <constraint id="5a3b-229d-b8f5-0963" field="selections" includeChildSelections="true" scope="unit" shared="true" type="max" value="2"/>
+                        <constraint id="57ed-f37a-d4b1-c3aa" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                        <constraint id="fd70-e484-1e8f-e28d" field="selections" includeChildSelections="true" scope="unit" shared="true" type="max" value="2"/>
                       </constraints>
                       <categoryLinks>
-                        <categoryLink name="Crusader Squad wargear limit 1 [adeptus-astartes]" id="7cb5-1ee3-69ee-fbd9" hidden="false" primary="false" targetId="c2dd-43c8-b4a7-4d4b"/>
+                        <categoryLink name="Crusader Squad wargear limit 1 [adeptus-astartes]" id="86c0-e20a-e7cf-0b87" hidden="false" primary="false" targetId="c2dd-43c8-b4a7-4d4b"/>
                       </categoryLinks>
                       <entryLinks>
-                        <entryLink name="Bolt pistol" id="43fd-360a-adb8-dc75" collective="true" hidden="false" import="true" targetId="b273-b85e-4018-a0cd" type="selectionEntry">
+                        <entryLink name="Bolt pistol" id="482c-d9ba-dc3c-5821" collective="true" hidden="false" import="true" targetId="b273-b85e-4018-a0cd" type="selectionEntry">
                           <constraints>
-                            <constraint id="66c4-6e24-7fbd-9f9f" field="selections" scope="parent" shared="true" type="min" value="1"/>
-                            <constraint id="2e3b-b8a9-95ab-0593" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                            <constraint id="a726-6943-dd80-b952" field="selections" scope="parent" shared="true" type="min" value="1"/>
+                            <constraint id="4a46-4d3d-906c-714d" field="selections" scope="parent" shared="true" type="max" value="1"/>
                           </constraints>
                         </entryLink>
-                        <entryLink name="Close combat weapon" id="170e-3c99-f821-c6a8" collective="true" hidden="false" import="true" targetId="6e7b-4796-0ba3-a2d0" type="selectionEntry">
+                        <entryLink name="Knives and Fists" id="6b04-3bde-1b5a-d5ba" collective="true" hidden="false" import="true" targetId="b552-e2fb-4634-b098" type="selectionEntry">
                           <constraints>
-                            <constraint id="f509-87c7-be03-f141" field="selections" scope="parent" shared="true" type="min" value="1"/>
-                            <constraint id="f6c5-55b7-c3c1-db38" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                            <constraint id="86dc-c8ec-612b-21a1" field="selections" scope="parent" shared="true" type="min" value="1"/>
+                            <constraint id="fb6d-a2fd-65f8-98b2" field="selections" scope="parent" shared="true" type="max" value="1"/>
                           </constraints>
                         </entryLink>
-                        <entryLink name="Pyreblaster" id="c13c-4e1b-015d-07c1" collective="true" hidden="false" import="true" targetId="bcf-9f6b-f51e-6332" type="selectionEntry">
+                        <entryLink name="Pyreblaster" id="6c35-d936-ae36-6b4d" collective="true" hidden="false" import="true" targetId="bcf-9f6b-f51e-6332" type="selectionEntry">
                           <constraints>
-                            <constraint id="4414-adf5-2922-ee2d" field="selections" scope="parent" shared="true" type="min" value="1"/>
-                            <constraint id="dd4c-5031-3270-9a45" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                            <constraint id="1f28-1c65-1639-57d7" field="selections" scope="parent" shared="true" type="min" value="1"/>
+                            <constraint id="40ff-1024-7b5b-7cb0" field="selections" scope="parent" shared="true" type="max" value="1"/>
                           </constraints>
                         </entryLink>
                       </entryLinks>
@@ -10518,7 +10519,7 @@ Each time an enemy unit ends a move, while the triggering unit is within 1" of a
                         <constraint id="d69a-aead-8ff1-30e7" field="selections" scope="parent" shared="true" type="max" value="1"/>
                       </constraints>
                       <entryLinks>
-                        <entryLink name="Close combat weapon" id="2672-9584-210e-cfd6" collective="true" hidden="false" import="true" targetId="d49e-2cf9-b53b-045e" type="selectionEntry">
+                        <entryLink name="Close combat weapon" id="2672-9584-210e-cfd6" collective="true" hidden="false" import="true" targetId="6e7b-4796-0ba3-a2d0" type="selectionEntry">
                           <constraints>
                             <constraint id="4508-b017-efc9-920d" field="selections" scope="parent" shared="true" type="min" value="1"/>
                             <constraint id="f581-6480-8ec3-43ba" field="selections" scope="parent" shared="true" type="max" value="1"/>
@@ -53155,6 +53156,88 @@ This unit gains Tactical Doctrine (Combat Doctrines).</characteristic>
                   </characteristics>
                 </profile>
               </profiles>
+              <selectionEntryGroups>
+                <selectionEntryGroup name="Wargear 1" id="ee7e-f265-9ba5-6765" hidden="false" defaultSelectionEntryId="289c-0ecf-400e-a39f">
+                  <constraints>
+                    <constraint id="3c1e-f9dc-4c56-c0e5" field="selections" scope="parent" shared="true" type="min" value="1"/>
+                    <constraint id="249a-bdaf-9522-b444" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                  </constraints>
+                  <selectionEntries>
+                    <selectionEntry name="Blazing Blade" id="dc90-8b0e-7a05-53de" hidden="false" collective="true" import="true" type="upgrade">
+                      <constraints>
+                        <constraint id="de2a-4a70-a082-ef5d" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                      </constraints>
+                      <entryLinks>
+                        <entryLink name="Blazing Blade" id="62ce-de67-4c21-27ba" collective="true" hidden="false" import="true" targetId="f129-8d20-3ed9-718e" type="selectionEntry">
+                          <constraints>
+                            <constraint id="6a31-e7d6-3488-f004" field="selections" scope="parent" shared="true" type="min" value="1"/>
+                            <constraint id="2df7-a643-d2ec-6e34" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                          </constraints>
+                        </entryLink>
+                      </entryLinks>
+                      <costs>
+                        <cost name="pts" typeId="51b2-306e-1021-d207" value="0"/>
+                      </costs>
+                    </selectionEntry>
+                    <selectionEntry name="Chainsword" id="289c-0ecf-400e-a39f" hidden="false" collective="true" import="true" type="upgrade">
+                      <constraints>
+                        <constraint id="7f56-2dcb-3978-ea7b" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                      </constraints>
+                      <entryLinks>
+                        <entryLink name="Chainsword" id="8b86-57d0-a8fd-fb19" collective="true" hidden="false" import="true" targetId="69b8-df4c-cb14-78e2" type="selectionEntry">
+                          <constraints>
+                            <constraint id="d062-c8aa-5523-4c7e" field="selections" scope="parent" shared="true" type="min" value="1"/>
+                            <constraint id="989e-3088-caa8-8ef5" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                          </constraints>
+                        </entryLink>
+                      </entryLinks>
+                      <costs>
+                        <cost name="pts" typeId="51b2-306e-1021-d207" value="0"/>
+                      </costs>
+                    </selectionEntry>
+                  </selectionEntries>
+                </selectionEntryGroup>
+                <selectionEntryGroup name="Wargear 2" id="bb16-8afa-c893-5715" hidden="false" defaultSelectionEntryId="54c8-c80d-04f3-39ae">
+                  <constraints>
+                    <constraint id="27cc-c056-19e6-8aa1" field="selections" scope="parent" shared="true" type="min" value="1"/>
+                    <constraint id="9279-8bdf-3cea-8ebb" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                  </constraints>
+                  <selectionEntries>
+                    <selectionEntry name="Bolt pistol" id="54c8-c80d-04f3-39ae" hidden="false" collective="true" import="true" type="upgrade">
+                      <constraints>
+                        <constraint id="8174-ab09-fc61-8fb4" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                      </constraints>
+                      <entryLinks>
+                        <entryLink name="Bolt pistol" id="5b7b-2fab-e559-cc13" collective="true" hidden="false" import="true" targetId="b273-b85e-4018-a0cd" type="selectionEntry">
+                          <constraints>
+                            <constraint id="bdf6-beb8-e1e2-5362" field="selections" scope="parent" shared="true" type="min" value="1"/>
+                            <constraint id="423f-b17b-0c39-853c" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                          </constraints>
+                        </entryLink>
+                      </entryLinks>
+                      <costs>
+                        <cost name="pts" typeId="51b2-306e-1021-d207" value="0"/>
+                      </costs>
+                    </selectionEntry>
+                    <selectionEntry name="Plasma pistol" id="e476-1f46-5e63-e4b5" hidden="false" collective="true" import="true" type="upgrade">
+                      <constraints>
+                        <constraint id="15e6-14fd-0324-8366" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                      </constraints>
+                      <entryLinks>
+                        <entryLink name="Plasma pistol" id="5011-6d6c-fcac-2ada" collective="true" hidden="false" import="true" targetId="25c2-104f-fa0c-809e" type="selectionEntry">
+                          <constraints>
+                            <constraint id="7f01-fb48-7720-6f22" field="selections" scope="parent" shared="true" type="min" value="1"/>
+                            <constraint id="5019-83e3-6c4f-04dc" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                          </constraints>
+                        </entryLink>
+                      </entryLinks>
+                      <costs>
+                        <cost name="pts" typeId="51b2-306e-1021-d207" value="0"/>
+                      </costs>
+                    </selectionEntry>
+                  </selectionEntries>
+                </selectionEntryGroup>
+              </selectionEntryGroups>
               <costs>
                 <cost name="pts" typeId="51b2-306e-1021-d207" value="0"/>
               </costs>
@@ -53178,6 +53261,168 @@ This unit gains Tactical Doctrine (Combat Doctrines).</characteristic>
                   </characteristics>
                 </profile>
               </profiles>
+              <selectionEntryGroups>
+                <selectionEntryGroup name="Wargear 3" id="e2b3-9776-c7a8-510e" hidden="false" defaultSelectionEntryId="ef14-bc09-73b6-bb4b">
+                  <constraints>
+                    <constraint id="b061-e5e6-4f59-f1a6" field="selections" scope="parent" shared="true" type="min" value="1"/>
+                    <constraint id="ec04-0863-68ed-09d9" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                  </constraints>
+                  <selectionEntries>
+                    <selectionEntry name="Bolt pistol, Spectral Weapon" id="ef14-bc09-73b6-bb4b" hidden="false" collective="true" import="true" type="upgrade">
+                      <constraints>
+                        <constraint id="df40-d536-187a-35b3" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                      </constraints>
+                      <entryLinks>
+                        <entryLink name="Bolt pistol" id="50ec-ab5a-ea58-546d" collective="true" hidden="false" import="true" targetId="b273-b85e-4018-a0cd" type="selectionEntry">
+                          <constraints>
+                            <constraint id="2d91-387f-ef1b-cf87" field="selections" scope="parent" shared="true" type="min" value="1"/>
+                            <constraint id="20db-d981-5382-2845" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                          </constraints>
+                        </entryLink>
+                        <entryLink name="Spectral Weapon" id="aa05-73d0-1261-8799" collective="true" hidden="false" import="true" targetId="672d-69df-5a0c-6415" type="selectionEntry">
+                          <constraints>
+                            <constraint id="9670-a43f-7994-dc69" field="selections" scope="parent" shared="true" type="min" value="1"/>
+                            <constraint id="084c-1fb7-e210-5187" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                          </constraints>
+                        </entryLink>
+                      </entryLinks>
+                      <costs>
+                        <cost name="pts" typeId="51b2-306e-1021-d207" value="0"/>
+                      </costs>
+                    </selectionEntry>
+                  </selectionEntries>
+                </selectionEntryGroup>
+                <selectionEntryGroup name="Wargear 4" id="f823-e646-bf68-b00f" hidden="false" defaultSelectionEntryId="9647-41b4-3dc7-1d33">
+                  <constraints>
+                    <constraint id="2b75-5d0d-fddd-b111" field="selections" scope="parent" shared="true" type="min" value="1"/>
+                    <constraint id="ef4e-edc4-049d-51cb" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                  </constraints>
+                  <selectionEntries>
+                    <selectionEntry name="Boltgun, Legionnaire Banner" id="e212-9d78-aa83-2e3d" hidden="false" collective="true" import="true" type="upgrade">
+                      <constraints>
+                        <constraint id="38fe-f0ca-b85e-ff3c" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                        <constraint id="c3e1-d681-6a77-48e4" field="selections" includeChildSelections="true" scope="unit" shared="true" type="max" value="1"/>
+                      </constraints>
+                      <entryLinks>
+                        <entryLink name="Boltgun" id="0cc3-7ac2-4d38-9ec2" collective="true" hidden="false" import="true" targetId="beac-9df8-7247-c8ab" type="selectionEntry">
+                          <constraints>
+                            <constraint id="f133-edf1-6e43-e5b2" field="selections" scope="parent" shared="true" type="min" value="1"/>
+                            <constraint id="6331-08ca-61d8-fcf4" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                          </constraints>
+                        </entryLink>
+                        <entryLink name="Legionnaire Banner" id="d06e-ad28-7999-4a7a" collective="true" hidden="false" import="true" targetId="61e5-51bd-b9c8-8e96" type="selectionEntry">
+                          <constraints>
+                            <constraint id="2fa4-37bb-3b68-9b43" field="selections" scope="parent" shared="true" type="min" value="1"/>
+                            <constraint id="afbc-7cb8-fb93-5a7d" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                          </constraints>
+                        </entryLink>
+                      </entryLinks>
+                      <costs>
+                        <cost name="pts" typeId="51b2-306e-1021-d207" value="0"/>
+                      </costs>
+                    </selectionEntry>
+                    <selectionEntry name="Boltgun" id="9647-41b4-3dc7-1d33" hidden="false" collective="true" import="true" type="upgrade">
+                      <constraints>
+                        <constraint id="f675-ff7c-12dd-e281" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                      </constraints>
+                      <entryLinks>
+                        <entryLink name="Boltgun" id="1806-0bf3-68e5-df96" collective="true" hidden="false" import="true" targetId="beac-9df8-7247-c8ab" type="selectionEntry">
+                          <constraints>
+                            <constraint id="4ccc-e2d7-4988-5e15" field="selections" scope="parent" shared="true" type="min" value="1"/>
+                            <constraint id="0681-d94d-0456-80b4" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                          </constraints>
+                        </entryLink>
+                      </entryLinks>
+                      <costs>
+                        <cost name="pts" typeId="51b2-306e-1021-d207" value="0"/>
+                      </costs>
+                    </selectionEntry>
+                    <selectionEntry name="Heavy flamer" id="e476-5b86-5906-deda" hidden="false" collective="true" import="true" type="upgrade">
+                      <constraints>
+                        <constraint id="72e4-1361-ed81-208a" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                        <constraint id="63fc-db8b-ea10-34f1" field="selections" includeChildSelections="true" scope="unit" shared="true" type="max" value="1"/>
+                      </constraints>
+                      <entryLinks>
+                        <entryLink name="Heavy flamer" id="c466-a107-9fc7-adbe" collective="true" hidden="false" import="true" targetId="6fd4-de4b-4310-c71d" type="selectionEntry">
+                          <constraints>
+                            <constraint id="bb41-c186-a812-3876" field="selections" scope="parent" shared="true" type="min" value="1"/>
+                            <constraint id="6d8e-2bcd-f23b-75ed" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                          </constraints>
+                        </entryLink>
+                      </entryLinks>
+                      <costs>
+                        <cost name="pts" typeId="51b2-306e-1021-d207" value="0"/>
+                      </costs>
+                    </selectionEntry>
+                    <selectionEntry name="Meltagun" id="639b-f1c2-06ae-5327" hidden="false" collective="true" import="true" type="upgrade">
+                      <modifiers>
+                        <modifier type="decrement" field="18e9-bd7a-b9fb-7c0c" value="1">
+                          <repeats>
+                            <repeat childId="726a-c022-8068-be14" field="selections" scope="unit" value="1" repeats="1" roundUp="false" shared="true" includeChildSelections="true"/>
+                          </repeats>
+                        </modifier>
+                        <modifier field="18e9-bd7a-b9fb-7c0c" type="set" value="0">
+                          <conditions>
+                            <condition childId="b0b7-5b43-315c-c615" field="selections" includeChildSelections="true" scope="unit" shared="true" type="atLeast" value="2"/>
+                          </conditions>
+                        </modifier>
+                      </modifiers>
+                      <constraints>
+                        <constraint id="823a-0689-e6c0-e2c6" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                        <constraint id="18e9-bd7a-b9fb-7c0c" field="selections" includeChildSelections="true" scope="unit" shared="true" type="max" value="1"/>
+                        <constraint id="dad9-1c5d-82c0-db08" field="selections" includeChildSelections="true" scope="unit" shared="true" type="max" value="1"/>
+                      </constraints>
+                      <categoryLinks>
+                        <categoryLink name="Damned Legionnaires wargear limit 1 [adeptus-astartes]" id="f93b-92d1-f7ae-b583" hidden="false" primary="false" targetId="b0b7-5b43-315c-c615"/>
+                      </categoryLinks>
+                      <entryLinks>
+                        <entryLink name="Meltagun" id="ef63-565c-6126-f32b" collective="true" hidden="false" import="true" targetId="958-24c7-8843-459f" type="selectionEntry">
+                          <constraints>
+                            <constraint id="6748-661d-ebb2-6d61" field="selections" scope="parent" shared="true" type="min" value="1"/>
+                            <constraint id="b3cc-0bd6-bbeb-5b78" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                          </constraints>
+                        </entryLink>
+                      </entryLinks>
+                      <costs>
+                        <cost name="pts" typeId="51b2-306e-1021-d207" value="0"/>
+                      </costs>
+                    </selectionEntry>
+                    <selectionEntry name="Plasma gun" id="726a-c022-8068-be14" hidden="false" collective="true" import="true" type="upgrade">
+                      <modifiers>
+                        <modifier type="decrement" field="7c10-658d-bb9e-ce3b" value="1">
+                          <repeats>
+                            <repeat childId="639b-f1c2-06ae-5327" field="selections" scope="unit" value="1" repeats="1" roundUp="false" shared="true" includeChildSelections="true"/>
+                          </repeats>
+                        </modifier>
+                        <modifier field="7c10-658d-bb9e-ce3b" type="set" value="0">
+                          <conditions>
+                            <condition childId="b0b7-5b43-315c-c615" field="selections" includeChildSelections="true" scope="unit" shared="true" type="atLeast" value="2"/>
+                          </conditions>
+                        </modifier>
+                      </modifiers>
+                      <constraints>
+                        <constraint id="dd8f-7054-e0ee-b497" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                        <constraint id="7c10-658d-bb9e-ce3b" field="selections" includeChildSelections="true" scope="unit" shared="true" type="max" value="1"/>
+                        <constraint id="7a11-cd27-c0d1-fdc7" field="selections" includeChildSelections="true" scope="unit" shared="true" type="max" value="1"/>
+                      </constraints>
+                      <categoryLinks>
+                        <categoryLink name="Damned Legionnaires wargear limit 1 [adeptus-astartes]" id="50f7-7282-ae5a-c832" hidden="false" primary="false" targetId="b0b7-5b43-315c-c615"/>
+                      </categoryLinks>
+                      <entryLinks>
+                        <entryLink name="Plasma gun" id="d242-6f4a-d9fd-b489" collective="true" hidden="false" import="true" targetId="4f0e-770d-bae4-bfc3" type="selectionEntry">
+                          <constraints>
+                            <constraint id="4142-bf71-379a-2b22" field="selections" scope="parent" shared="true" type="min" value="1"/>
+                            <constraint id="739d-3f30-0430-f364" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                          </constraints>
+                        </entryLink>
+                      </entryLinks>
+                      <costs>
+                        <cost name="pts" typeId="51b2-306e-1021-d207" value="0"/>
+                      </costs>
+                    </selectionEntry>
+                  </selectionEntries>
+                </selectionEntryGroup>
+              </selectionEntryGroups>
               <costs>
                 <cost name="pts" typeId="51b2-306e-1021-d207" value="0"/>
               </costs>
@@ -53185,68 +53430,6 @@ This unit gains Tactical Doctrine (Combat Doctrines).</characteristic>
           </selectionEntries>
         </selectionEntryGroup>
       </selectionEntryGroups>
-      <entryLinks>
-        <entryLink name="Blazing Blade" id="7c91-a0e3-83c6-f234" hidden="false" import="true" targetId="f129-8d20-3ed9-718e" type="selectionEntry">
-          <constraints>
-            <constraint id="444f-d8f1-f443-b1ca" field="selections" scope="parent" shared="true" type="min" value="0"/>
-            <constraint id="48a3-1925-0bcd-6033" field="selections" scope="parent" shared="true" type="max" value="1"/>
-          </constraints>
-        </entryLink>
-        <entryLink name="Bolt pistol" id="dab0-c580-6a79-b168" hidden="false" import="true" targetId="b273-b85e-4018-a0cd" type="selectionEntry">
-          <constraints>
-            <constraint id="cb73-85ba-3402-4c9d" field="selections" scope="parent" shared="true" type="min" value="9"/>
-            <constraint id="9691-838e-f64c-14de" field="selections" scope="parent" shared="true" type="max" value="10"/>
-          </constraints>
-        </entryLink>
-        <entryLink name="Boltgun" id="08e7-463c-0e7a-2719" hidden="false" import="true" targetId="beac-9df8-7247-c8ab" type="selectionEntry">
-          <constraints>
-            <constraint id="0dfa-45cb-b889-9e54" field="selections" scope="parent" shared="true" type="min" value="0"/>
-            <constraint id="6d66-7ad6-4363-3115" field="selections" scope="parent" shared="true" type="max" value="18"/>
-          </constraints>
-        </entryLink>
-        <entryLink name="Chainsword" id="2141-adbb-1335-f7c3" hidden="false" import="true" targetId="69b8-df4c-cb14-78e2" type="selectionEntry">
-          <constraints>
-            <constraint id="f3cc-e67c-74a3-ee2e" field="selections" scope="parent" shared="true" type="min" value="0"/>
-            <constraint id="67e6-1b18-a1e2-d0c0" field="selections" scope="parent" shared="true" type="max" value="1"/>
-          </constraints>
-        </entryLink>
-        <entryLink name="Heavy flamer" id="e7e5-c11d-595d-c308" hidden="false" import="true" targetId="6fd4-de4b-4310-c71d" type="selectionEntry">
-          <constraints>
-            <constraint id="db8b-769c-a929-6b1c" field="selections" scope="parent" shared="true" type="min" value="0"/>
-            <constraint id="aac9-c07e-c03e-3720" field="selections" scope="parent" shared="true" type="max" value="9"/>
-          </constraints>
-        </entryLink>
-        <entryLink name="Legionnaire Banner" id="1cea-a906-7a53-1b7b" hidden="false" import="true" targetId="61e5-51bd-b9c8-8e96" type="selectionEntry">
-          <constraints>
-            <constraint id="8d15-645b-db57-321c" field="selections" scope="parent" shared="true" type="min" value="0"/>
-            <constraint id="360d-d0ad-1196-bfd4" field="selections" scope="parent" shared="true" type="max" value="9"/>
-          </constraints>
-        </entryLink>
-        <entryLink name="Meltagun" id="56cd-a5b7-d869-3358" hidden="false" import="true" targetId="958-24c7-8843-459f" type="selectionEntry">
-          <constraints>
-            <constraint id="5566-8b89-c795-fef6" field="selections" scope="parent" shared="true" type="min" value="0"/>
-            <constraint id="7854-684a-6276-0e43" field="selections" scope="parent" shared="true" type="max" value="9"/>
-          </constraints>
-        </entryLink>
-        <entryLink name="Plasma gun" id="eb45-7e16-d651-d667" hidden="false" import="true" targetId="4f0e-770d-bae4-bfc3" type="selectionEntry">
-          <constraints>
-            <constraint id="75ec-3576-65c7-e797" field="selections" scope="parent" shared="true" type="min" value="0"/>
-            <constraint id="5cef-852a-0448-bb83" field="selections" scope="parent" shared="true" type="max" value="9"/>
-          </constraints>
-        </entryLink>
-        <entryLink name="Plasma pistol" id="5361-20f1-2e6c-2559" hidden="false" import="true" targetId="25c2-104f-fa0c-809e" type="selectionEntry">
-          <constraints>
-            <constraint id="3146-933a-001c-78fc" field="selections" scope="parent" shared="true" type="min" value="0"/>
-            <constraint id="b992-4190-8ec9-26a0" field="selections" scope="parent" shared="true" type="max" value="1"/>
-          </constraints>
-        </entryLink>
-        <entryLink name="Spectral Weapon" id="9adc-a6fb-e5f3-225f" hidden="false" import="true" targetId="672d-69df-5a0c-6415" type="selectionEntry">
-          <constraints>
-            <constraint id="c11f-361a-5d58-91da" field="selections" scope="parent" shared="true" type="min" value="9"/>
-            <constraint id="302d-068f-8490-be98" field="selections" scope="parent" shared="true" type="max" value="9"/>
-          </constraints>
-        </entryLink>
-      </entryLinks>
       <costs>
         <cost name="pts" typeId="51b2-306e-1021-d207" value="165"/>
       </costs>
@@ -53993,14 +54176,14 @@ This unit gains Tactical Doctrine (Combat Doctrines).</characteristic>
         <cost name="pts" typeId="51b2-306e-1021-d207" value="0"/>
       </costs>
     </selectionEntry>
-    <selectionEntry name="Close combat weapon" id="6e7b-4796-0ba3-a2d0" hidden="false" import="true" type="upgrade">
+    <selectionEntry name="Knives and Fists" id="b552-e2fb-4634-b098" hidden="false" import="true" type="upgrade">
       <profiles>
-        <profile name="Close combat weapon" id="56aa-0511-6af4-f39b" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
+        <profile name="Knives and Fists" id="a23e-f1b4-b9c1-73a6" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
           <characteristics>
             <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
             <characteristic name="A" typeId="2337-daa1-6682-b110">3</characteristic>
             <characteristic name="WS" typeId="95d1-95f-45b4-11d6">3+</characteristic>
-            <characteristic name="S" typeId="ab33-d393-96ce-ccba">4</characteristic>
+            <characteristic name="S" typeId="ab33-d393-96ce-ccba">5</characteristic>
             <characteristic name="AP" typeId="41a0-1301-112a-e2f2">0</characteristic>
             <characteristic name="D" typeId="3254-9fe6-d824-513e">1</characteristic>
             <characteristic name="Keywords" typeId="893f-9000-ccf7-648e"></characteristic>
@@ -54447,7 +54630,7 @@ This unit gains Tactical Doctrine (Combat Doctrines).</characteristic>
         <cost name="pts" typeId="51b2-306e-1021-d207" value="0"/>
       </costs>
     </selectionEntry>
-    <selectionEntry name="Close combat weapon" id="d49e-2cf9-b53b-045e" hidden="false" import="true" type="upgrade">
+    <selectionEntry name="Close combat weapon" id="6e7b-4796-0ba3-a2d0" hidden="false" import="true" type="upgrade">
       <profiles>
         <profile name="Close combat weapon" id="05f3-034c-cab1-2e3b" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
           <characteristics>
@@ -57414,24 +57597,6 @@ This unit gains Tactical Doctrine (Combat Doctrines).</characteristic>
             <characteristic name="AP" typeId="9ead-8a10-520-de15">-1</characteristic>
             <characteristic name="D" typeId="a354-c1c8-a745-f9e3">2</characteristic>
             <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Assault</characteristic>
-          </characteristics>
-        </profile>
-      </profiles>
-      <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="0"/>
-      </costs>
-    </selectionEntry>
-    <selectionEntry name="Knives and Fists" id="b552-e2fb-4634-b098" hidden="false" import="true" type="upgrade">
-      <profiles>
-        <profile name="Knives and Fists" id="a23e-f1b4-b9c1-73a6" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
-          <characteristics>
-            <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
-            <characteristic name="A" typeId="2337-daa1-6682-b110">3</characteristic>
-            <characteristic name="WS" typeId="95d1-95f-45b4-11d6">3+</characteristic>
-            <characteristic name="S" typeId="ab33-d393-96ce-ccba">5</characteristic>
-            <characteristic name="AP" typeId="41a0-1301-112a-e2f2">0</characteristic>
-            <characteristic name="D" typeId="3254-9fe6-d824-513e">1</characteristic>
-            <characteristic name="Keywords" typeId="893f-9000-ccf7-648e"></characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -65128,17 +65293,17 @@ When this unit is selected to fight, you can use this ability, once per battle p
         <cost name="pts" typeId="51b2-306e-1021-d207" value="0"/>
       </costs>
     </selectionEntry>
-    <selectionEntry name="Heavy flamer" id="6fd4-de4b-4310-c71d" hidden="false" import="true" type="upgrade">
+    <selectionEntry name="Spectral Weapon" id="672d-69df-5a0c-6415" hidden="false" import="true" type="upgrade">
       <profiles>
-        <profile name="Heavy flamer" id="b876-2376-d399-0f65" hidden="false" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons">
+        <profile name="Spectral Weapon" id="a783-7043-a408-94a1" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
           <characteristics>
-            <characteristic name="Range" typeId="9896-9419-16a1-92fc">12"</characteristic>
-            <characteristic name="A" typeId="3bb-c35f-f54-fb08">D6</characteristic>
-            <characteristic name="BS" typeId="94d-8a98-cf90-183e">N/A</characteristic>
-            <characteristic name="S" typeId="2229-f494-25db-c5d3">5</characteristic>
-            <characteristic name="AP" typeId="9ead-8a10-520-de15">-1</characteristic>
-            <characteristic name="D" typeId="a354-c1c8-a745-f9e3">1</characteristic>
-            <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Ignores Cover, Torrent</characteristic>
+            <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
+            <characteristic name="A" typeId="2337-daa1-6682-b110">3</characteristic>
+            <characteristic name="WS" typeId="95d1-95f-45b4-11d6">3+</characteristic>
+            <characteristic name="S" typeId="ab33-d393-96ce-ccba">5</characteristic>
+            <characteristic name="AP" typeId="41a0-1301-112a-e2f2">-3</characteristic>
+            <characteristic name="D" typeId="3254-9fe6-d824-513e">1</characteristic>
+            <characteristic name="Keywords" typeId="893f-9000-ccf7-648e"></characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -65158,6 +65323,24 @@ When this unit is selected to fight, you can use this ability, once per battle p
         <cost name="pts" typeId="51b2-306e-1021-d207" value="0"/>
       </costs>
     </selectionEntry>
+    <selectionEntry name="Heavy flamer" id="6fd4-de4b-4310-c71d" hidden="false" import="true" type="upgrade">
+      <profiles>
+        <profile name="Heavy flamer" id="b876-2376-d399-0f65" hidden="false" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons">
+          <characteristics>
+            <characteristic name="Range" typeId="9896-9419-16a1-92fc">12"</characteristic>
+            <characteristic name="A" typeId="3bb-c35f-f54-fb08">D6</characteristic>
+            <characteristic name="BS" typeId="94d-8a98-cf90-183e">N/A</characteristic>
+            <characteristic name="S" typeId="2229-f494-25db-c5d3">5</characteristic>
+            <characteristic name="AP" typeId="9ead-8a10-520-de15">-1</characteristic>
+            <characteristic name="D" typeId="a354-c1c8-a745-f9e3">1</characteristic>
+            <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Ignores Cover, Torrent</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <costs>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="0"/>
+      </costs>
+    </selectionEntry>
     <selectionEntry name="Meltagun" id="958-24c7-8843-459f" hidden="false" import="true" type="upgrade">
       <profiles>
         <profile name="Meltagun" id="61ad-96a2-e7cd-11f9" hidden="false" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons">
@@ -65169,24 +65352,6 @@ When this unit is selected to fight, you can use this ability, once per battle p
             <characteristic name="AP" typeId="9ead-8a10-520-de15">-4</characteristic>
             <characteristic name="D" typeId="a354-c1c8-a745-f9e3">D6</characteristic>
             <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Melta 2</characteristic>
-          </characteristics>
-        </profile>
-      </profiles>
-      <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="0"/>
-      </costs>
-    </selectionEntry>
-    <selectionEntry name="Spectral Weapon" id="672d-69df-5a0c-6415" hidden="false" import="true" type="upgrade">
-      <profiles>
-        <profile name="Spectral Weapon" id="a783-7043-a408-94a1" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
-          <characteristics>
-            <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
-            <characteristic name="A" typeId="2337-daa1-6682-b110">3</characteristic>
-            <characteristic name="WS" typeId="95d1-95f-45b4-11d6">3+</characteristic>
-            <characteristic name="S" typeId="ab33-d393-96ce-ccba">5</characteristic>
-            <characteristic name="AP" typeId="41a0-1301-112a-e2f2">-3</characteristic>
-            <characteristic name="D" typeId="3254-9fe6-d824-513e">1</characteristic>
-            <characteristic name="Keywords" typeId="893f-9000-ccf7-648e"></characteristic>
           </characteristics>
         </profile>
       </profiles>

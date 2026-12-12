@@ -1042,8 +1042,8 @@
     "expected": [
       "bolt-pistol:9",
       "bolt-rifle:5",
-      "close-combat-weapon:5",
       "heavy-bolt-pistol:1",
+      "knives-and-fists:5",
       "master-crafted-power-weapon-crusader-squad:1",
       "neophyte-chainsword:4"
     ]

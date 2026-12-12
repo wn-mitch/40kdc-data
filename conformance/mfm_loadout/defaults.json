@@ -1558,10 +1558,29 @@
       "counts": {
         "bolt-pistol": 9,
         "bolt-rifle": 5,
-        "close-combat-weapon": 5,
         "heavy-bolt-pistol": 1,
+        "knives-and-fists": 5,
         "master-crafted-power-weapon-crusader-squad": 1,
         "neophyte-chainsword": 4
+      }
+    }
+  },
+  {
+    "name": "adeptus-astartes/damned-legionnaires",
+    "args": {
+      "unitId": "damned-legionnaires",
+      "factionId": "adeptus-astartes"
+    },
+    "expected": {
+      "models": {
+        "Legionnaire": 9,
+        "Legionnaire Sergeant": 1
+      },
+      "counts": {
+        "bolt-pistol": 10,
+        "boltgun": 9,
+        "chainsword": 1,
+        "spectral-weapon": 9
       }
     }
   },
@@ -3296,15 +3315,15 @@
     },
     "expected": {
       "models": {
-        "Kill Team Heavy Intercessor with Jump Pack": 4,
-        "Kill Team Intercessor with Jump Pack": 5,
+        "Kill Team Heavy Intercessor with Jump Pack": 5,
+        "Kill Team Intercessor with Jump Pack": 4,
         "Kill Team Sergeant with Jump Pack": 1
       },
       "counts": {
-        "assault-bolters": 4,
-        "ceramite-fists": 4,
-        "chainsword": 6,
-        "heavy-bolt-pistol": 6
+        "assault-bolters": 5,
+        "ceramite-fists": 5,
+        "chainsword": 5,
+        "heavy-bolt-pistol": 5
       }
     }
   },

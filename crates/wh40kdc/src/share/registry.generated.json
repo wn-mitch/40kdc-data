@@ -1,5 +1,5 @@
 {
-  "version": 42,
+  "version": 43,
   "kinds": {
     "faction": [
       "adepta-sororitas",
@@ -1640,7 +1640,8 @@
       "repulsor-black-templars",
       "repulsor-executioner-black-templars",
       "ardmob-boyz-2",
-      "coven-of-agonies-wracks-2"
+      "coven-of-agonies-wracks-2",
+      "blood-angels-chaplain-with-jump-pack"
     ],
     "wargear": [
       "a-bolt-rifle-can-be-equipped-with-1-astartes-grenade-launcher",
@@ -5573,7 +5574,10 @@
       "shoota-ardmob-boyz",
       "slugga-ardmob-boyz",
       "slugga-ardmob-boyz-2",
-      "webber-inquisitors-hand-vigilant-squad"
+      "webber-inquisitors-hand-vigilant-squad",
+      "blazing-blade",
+      "legionnaire-banner",
+      "spectral-weapon"
     ],
     "enhancement": [
       "a-chink-in-their-armour",
