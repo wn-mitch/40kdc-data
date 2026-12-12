@@ -3130,7 +3130,8 @@
     ],
     "ability_type": "unit",
     "behavior": "passive",
-    "faction_id": "adeptus-mechanicus"
+    "faction_id": "adeptus-mechanicus",
+    "source_digest": "4e604408fdf704318d0df9445f202728423d1f50bbf5c623cf71bd5ff29abadd"
   },
   {
     "ability_id": "vengeance-for-the-omnissiah-adeptus-mechanicus",
@@ -4460,7 +4461,7 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "40965e2d84f40f683db0c10a0da6f09bc87af2af4dd7eb7cc78602cd88a8a89d",
+    "source_digest": "065b935bc63442916e50fd58aa7c38ef12519e683efee76b65cd6afbf1903de2",
     "version": "2025-q3",
     "supersedes": null,
     "unit_ids": [],
@@ -4763,7 +4764,7 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "af4fadbac06dca41d6f6bae8d1a2237f148cacb6e1a2670cd9ff0d52df5b5858",
+    "source_digest": "4d70b4a254a03cee7b931296a391ddefa0ed4c0f0b8655981f4c0a511dd8258b",
     "version": "2025-q3",
     "supersedes": null,
     "unit_ids": [],
@@ -5236,7 +5237,7 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "0b4dca1e0b16990f778c47ff0e19b9cd04b1fa65b157e61a8f079cff941ee8a5",
+    "source_digest": "b0b225a385bf06ba2f88efbfce140d986d4197f3d966a9992df525be7a84d043",
     "version": "2025-q3",
     "supersedes": null,
     "unit_ids": [],
@@ -5270,7 +5271,7 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "6768311a4b3fb149f1b52cde61463d7dc00e637edca11a772c3f983e33f1529b",
+    "source_digest": "21e3b15878bbaf4670d4825dbf1b2bd5d4313a1c540c635dcd3293d221f45708",
     "version": "2025-q3",
     "supersedes": null,
     "unit_ids": [],
@@ -6084,7 +6085,7 @@
       "edition": "11th",
       "dataslate": "2026-10-14"
     },
-    "source_digest": "74be6cf7ac76f54f201ff507f879ba95bbf696a7cd7c0aa3c6c36eedf56e4406",
+    "source_digest": "ec25dfd5f33f56906c6a487c041c81e2c385ade8a6b88963b63da327882816fc",
     "version": "2025-q3",
     "supersedes": null,
     "unit_ids": [],
@@ -7150,7 +7151,7 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "ac35d9337e4586e8285303e4a9cc8ad1f2e7415b7e98a19eb3993684681d3165",
+    "source_digest": "de770afdf8266f6eff617a6a7cc0c74ebabd910b0dc9564c8bf87661f330ff05",
     "version": "2025-q3",
     "effect": {
       "type": "weapon-ability-grant",
@@ -11123,5 +11124,66 @@
       "object": "this-unit"
     },
     "source_digest": "87790b05a26aa0d444cc9d6aa8824ccc134f3cf4922c4c714b0853a6d39b4979"
+  },
+  {
+    "ability_id": "strategic-commander-adeptus-mechanicus",
+    "name": "Strategic Commander",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "unit_ids": [
+      "belisarius-cawl",
+      "tech-priest-dominus",
+      "tech-priest-manipulus",
+      "thulia-ghuld"
+    ],
+    "faction_id": "adeptus-mechanicus",
+    "detachment_id": null,
+    "ability_type": "faction",
+    "effect": {
+      "type": "conditional",
+      "condition": {
+        "operator": "and",
+        "operands": [
+          {
+            "type": "matches",
+            "parameters": {
+              "subject": "this-model",
+              "filter": {
+                "has_ability": [
+                  "strategic-commander-adeptus-mechanicus"
+                ]
+              }
+            }
+          },
+          {
+            "type": "matches",
+            "parameters": {
+              "subject": "this-model",
+              "filter": {
+                "designated": "warlord"
+              }
+            }
+          }
+        ]
+      },
+      "effect": {
+        "type": "cp-gain",
+        "target": "this-model",
+        "modifier": {
+          "amount": 1
+        }
+      }
+    },
+    "scope": {
+      "duration": "permanent"
+    },
+    "behavior": "reactive",
+    "trigger": {
+      "event": "round-started"
+    },
+    "source_digest": "81478b3fd3fffd4e3f8908ce41012074c69c27743954b785ff7b85680bdcb3e6"
   }
 ]
