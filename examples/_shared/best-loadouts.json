@@ -225,6 +225,18 @@
           "relic-weapon-captain-with-jump-pack": 1
         }
       },
+      "damned-legionnaires": {
+        "10": {
+          "blazing-blade": 1,
+          "bolt-pistol": 9,
+          "boltgun": 7,
+          "heavy-flamer": 1,
+          "legionnaire-banner": 1,
+          "meltagun": 1,
+          "plasma-pistol": 1,
+          "spectral-weapon": 9
+        }
+      },
       "desolation-squad": {
         "5": {
           "bolt-pistol-desolation-squad": 5,
@@ -236,8 +248,9 @@
       "eliminator-squad": {
         "3": {
           "bolt-pistol-eliminator-squad": 3,
+          "bolt-sniper-rifle-eliminator-squad": 2,
           "ceramite-fists-eliminator-squad": 3,
-          "las-fusil-eliminator-squad": 3
+          "instigator-bolt-carbine-eliminator-squad": 1
         }
       },
       "eradicator-squad-with-melta-rifles": {
@@ -278,14 +291,6 @@
           "heavy-bolter-heavy-intercessor-squad": 2
         }
       },
-      "impulsor": {
-        "1": {
-          "armoured-hull-impulsor": 1,
-          "bellicatus-missile-array": 1,
-          "ironhail-heavy-stubber-impulsor": 1,
-          "storm-bolter-impulsor": 1
-        }
-      },
       "inceptor-squad": {
         "3": {
           "ceramite-fists-inceptor-squad": 3,
@@ -299,17 +304,19 @@
       "intercessor-squad": {
         "5": {
           "bolt-pistol-intercessor-squad": 5,
-          "bolt-rifle-intercessor-squad": 5,
-          "chainsword-intercessor-squad": 1,
+          "bolt-rifle-intercessor-squad": 4,
           "grenade-launcher": 1,
-          "knives-and-fists": 4
+          "knives-and-fists": 4,
+          "power-weapon-intercessor-squad": 1,
+          "thunder-hammer-intercessor-squad": 1
         },
         "10": {
           "bolt-pistol-intercessor-squad": 10,
-          "bolt-rifle-intercessor-squad": 10,
-          "chainsword-intercessor-squad": 1,
+          "bolt-rifle-intercessor-squad": 9,
           "grenade-launcher": 2,
-          "knives-and-fists": 9
+          "knives-and-fists": 9,
+          "power-weapon-intercessor-squad": 1,
+          "thunder-hammer-intercessor-squad": 1
         }
       },
       "invictor-tactical-warsuit": {
@@ -429,10 +436,11 @@
           "power-fist-sternguard-veteran-squad": 1
         },
         "10": {
-          "artificer-firearm-sternguard-veteran-squad": 10,
+          "artificer-firearm-sternguard-veteran-squad": 8,
           "bolt-pistol": 10,
           "ceramite-fists-sternguard-veteran-squad": 9,
-          "power-fist-sternguard-veteran-squad": 1
+          "chainsword-sternguard-veteran-squad": 1,
+          "heavy-bolter-sternguard-veteran-squad": 2
         }
       },
       "terminator-squad": {

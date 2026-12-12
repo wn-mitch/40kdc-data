@@ -1057,7 +1057,7 @@
               "count": 5
             },
             {
-              "id": "close-combat-weapon",
+              "id": "knives-and-fists",
               "count": 5
             }
           ]
@@ -1104,7 +1104,7 @@
               "count": 1
             },
             {
-              "id": "close-combat-weapon",
+              "id": "knives-and-fists",
               "count": 1
             }
           ]
@@ -1153,17 +1153,13 @@
                 "count": 1
               },
               {
-                "id": "close-combat-weapon",
+                "id": "knives-and-fists",
                 "count": 1
               }
             ],
             [
               {
                 "id": "bolt-pistol",
-                "count": 1
-              },
-              {
-                "id": "close-combat-weapon",
                 "count": 1
               },
               {
@@ -1173,6 +1169,10 @@
               {
                 "id": "initiate-chainsword",
                 "count": 1
+              },
+              {
+                "id": "knives-and-fists",
+                "count": 1
               }
             ],
             [
@@ -1181,11 +1181,11 @@
                 "count": 1
               },
               {
-                "id": "close-combat-weapon",
+                "id": "heavy-bolt-pistol",
                 "count": 1
               },
               {
-                "id": "heavy-bolt-pistol",
+                "id": "knives-and-fists",
                 "count": 1
               },
               {
@@ -1199,7 +1199,7 @@
                 "count": 1
               },
               {
-                "id": "close-combat-weapon",
+                "id": "knives-and-fists",
                 "count": 1
               },
               {
@@ -1316,12 +1316,6 @@
         },
         {
           "model": "Initiate",
-          "id": "close-combat-weapon",
-          "input": "stepper",
-          "default": 5
-        },
-        {
-          "model": "Initiate",
           "id": "heavy-bolt-pistol",
           "input": "stepper",
           "default": 0
@@ -1337,6 +1331,12 @@
           "id": "initiate-chainsword",
           "input": "stepper",
           "default": 0
+        },
+        {
+          "model": "Initiate",
+          "id": "knives-and-fists",
+          "input": "stepper",
+          "default": 5
         },
         {
           "model": "Initiate",
@@ -10250,29 +10250,29 @@
       "stock": [
         {
           "model": "Kill Team Heavy Intercessor with Jump Pack",
-          "models": 4,
+          "models": 5,
           "items": [
             {
               "id": "assault-bolters",
-              "count": 4
+              "count": 5
             },
             {
               "id": "ceramite-fists",
-              "count": 4
+              "count": 5
             }
           ]
         },
         {
           "model": "Kill Team Intercessor with Jump Pack",
-          "models": 5,
+          "models": 4,
           "items": [
             {
               "id": "chainsword",
-              "count": 5
+              "count": 4
             },
             {
               "id": "heavy-bolt-pistol",
-              "count": 5
+              "count": 4
             }
           ]
         },
@@ -10526,13 +10526,13 @@
           "model": "Kill Team Heavy Intercessor with Jump Pack",
           "id": "assault-bolters",
           "input": "stepper",
-          "default": 4
+          "default": 5
         },
         {
           "model": "Kill Team Heavy Intercessor with Jump Pack",
           "id": "ceramite-fists",
           "input": "stepper",
-          "default": 4
+          "default": 5
         },
         {
           "model": "Kill Team Heavy Intercessor with Jump Pack",
@@ -10544,13 +10544,13 @@
           "model": "Kill Team Intercessor with Jump Pack",
           "id": "chainsword",
           "input": "stepper",
-          "default": 5
+          "default": 4
         },
         {
           "model": "Kill Team Intercessor with Jump Pack",
           "id": "heavy-bolt-pistol",
           "input": "stepper",
-          "default": 5
+          "default": 4
         },
         {
           "model": "Kill Team Intercessor with Jump Pack",
@@ -35472,24 +35472,7 @@
       "templates": [
         {
           "model": "Gladiator Valiant",
-          "items": [
-            {
-              "id": "armoured-hull-gladiator-valiant",
-              "count": 1
-            },
-            {
-              "id": "defensive-array-gladiator-valiant",
-              "count": 1
-            },
-            {
-              "id": "multi-melta-gladiator-valiant",
-              "count": 2
-            },
-            {
-              "id": "twin-las-talon",
-              "count": 1
-            }
-          ]
+          "items": []
         }
       ],
       "slots": [
@@ -36258,6 +36241,270 @@
           }
         ]
       }
-    ]
+    ],
+    "loadout": {
+      "stock": [
+        {
+          "model": "Legionnaire Sergeant",
+          "models": 1,
+          "items": [
+            {
+              "id": "bolt-pistol",
+              "count": 1
+            },
+            {
+              "id": "chainsword",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "model": "Legionnaire",
+          "models": 9,
+          "items": [
+            {
+              "id": "bolt-pistol",
+              "count": 9
+            },
+            {
+              "id": "boltgun",
+              "count": 9
+            },
+            {
+              "id": "spectral-weapon",
+              "count": 9
+            }
+          ]
+        }
+      ],
+      "templates": [
+        {
+          "model": "Legionnaire Sergeant",
+          "items": [
+            {
+              "id": "bolt-pistol",
+              "count": 1
+            },
+            {
+              "id": "chainsword",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "model": "Legionnaire",
+          "items": [
+            {
+              "id": "bolt-pistol",
+              "count": 1
+            },
+            {
+              "id": "boltgun",
+              "count": 1
+            },
+            {
+              "id": "spectral-weapon",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "slots": [
+        {
+          "model": "Legionnaire Sergeant",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [
+              {
+                "id": "blazing-blade",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "chainsword",
+                "count": 1
+              }
+            ]
+          ]
+        },
+        {
+          "model": "Legionnaire Sergeant",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [
+              {
+                "id": "bolt-pistol",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "plasma-pistol",
+                "count": 1
+              }
+            ]
+          ]
+        },
+        {
+          "model": "Legionnaire",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [
+              {
+                "id": "bolt-pistol",
+                "count": 1
+              },
+              {
+                "id": "spectral-weapon",
+                "count": 1
+              }
+            ]
+          ]
+        },
+        {
+          "model": "Legionnaire",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [
+              {
+                "id": "boltgun",
+                "count": 1
+              },
+              {
+                "id": "legionnaire-banner",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "boltgun",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "heavy-flamer",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "meltagun",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "plasma-gun",
+                "count": 1
+              }
+            ]
+          ]
+        }
+      ],
+      "limits": [
+        {
+          "model": "Legionnaire",
+          "breakpoints": [
+            {
+              "models": 0,
+              "choices": 1
+            }
+          ],
+          "choices": [
+            [
+              {
+                "id": "meltagun",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "plasma-gun",
+                "count": 1
+              }
+            ]
+          ]
+        }
+      ],
+      "options": [
+        {
+          "model": "Legionnaire Sergeant",
+          "id": "blazing-blade",
+          "input": "checkbox",
+          "default": 0
+        },
+        {
+          "model": "Legionnaire Sergeant",
+          "id": "bolt-pistol",
+          "input": "checkbox",
+          "default": 1
+        },
+        {
+          "model": "Legionnaire Sergeant",
+          "id": "chainsword",
+          "input": "checkbox",
+          "default": 1
+        },
+        {
+          "model": "Legionnaire Sergeant",
+          "id": "plasma-pistol",
+          "input": "checkbox",
+          "default": 0
+        },
+        {
+          "model": "Legionnaire",
+          "id": "bolt-pistol",
+          "input": "stepper",
+          "default": 9
+        },
+        {
+          "model": "Legionnaire",
+          "id": "boltgun",
+          "input": "stepper",
+          "default": 9
+        },
+        {
+          "model": "Legionnaire",
+          "id": "heavy-flamer",
+          "input": "checkbox",
+          "default": 0
+        },
+        {
+          "model": "Legionnaire",
+          "id": "legionnaire-banner",
+          "input": "checkbox",
+          "default": 0
+        },
+        {
+          "model": "Legionnaire",
+          "id": "meltagun",
+          "input": "checkbox",
+          "default": 0
+        },
+        {
+          "model": "Legionnaire",
+          "id": "plasma-gun",
+          "input": "checkbox",
+          "default": 0
+        },
+        {
+          "model": "Legionnaire",
+          "id": "spectral-weapon",
+          "input": "stepper",
+          "default": 9
+        }
+      ],
+      "uniform": []
+    }
   }
 ]
