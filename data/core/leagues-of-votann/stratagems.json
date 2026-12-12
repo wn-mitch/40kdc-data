@@ -2655,7 +2655,7 @@
     "category": "detachment",
     "type": "battle-tactic",
     "detachment_id": "hearthfyre-arsenal",
-    "cp_cost": 2,
+    "cp_cost": 1,
     "phases": [
       "shooting"
     ],
