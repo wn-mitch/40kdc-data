@@ -606,6 +606,13 @@
         "hidden": false,
         "targetId": "2ec9-1af5-cacd-4db7",
         "type": "rule"
+      },
+      {
+        "name": "Strategic Commander",
+        "id": "2a5f-7672-0d0f-21ab",
+        "hidden": false,
+        "targetId": "3911-483a-2a7d-4268",
+        "type": "rule"
       }
     ],
     "sharedRules": [
@@ -619,6 +626,12 @@
         "name": "Pact of Excess",
         "id": "2ec9-1af5-cacd-4db7",
         "description": "You cannot select Legions of Excess as your Army Faction.",
+        "hidden": false
+      },
+      {
+        "name": "Strategic Commander",
+        "id": "3911-483a-2a7d-4268",
+        "description": "At the start of the battle round, while this model has the Strategic Commander ability and this model is the Warlord, you gain 1 CP.",
         "hidden": false
       }
     ],
@@ -6163,6 +6176,13 @@
             "hidden": false,
             "targetId": "3e41-919c-e639-f8bf",
             "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "c0a0-5f26-e353-8509",
+            "hidden": false,
+            "targetId": "3911-483a-2a7d-4268",
+            "type": "rule"
           }
         ],
         "modifiers": [
@@ -7745,6 +7765,13 @@
             "hidden": false,
             "targetId": "3e41-919c-e639-f8bf",
             "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "ecdb-a3c5-b096-4f12",
+            "hidden": false,
+            "targetId": "3911-483a-2a7d-4268",
+            "type": "rule"
           }
         ],
         "modifiers": [
@@ -8094,7 +8121,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 160
+            "value": 150
           }
         ],
         "infoLinks": [
@@ -8110,7 +8137,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 175,
+            "value": 165,
             "conditionGroups": [
               {
                 "type": "and",
@@ -8386,7 +8413,7 @@
                   {
                     "name": "Wargear 2",
                     "id": "a5aa-fc83-6ae5-b746",
-                    "defaultSelectionEntryId": "d685-7542-c88f-321d",
+                    "defaultSelectionEntryId": "6abf-e690-d0cc-6bf8",
                     "hidden": false,
                     "constraints": [
                       {
@@ -8411,7 +8438,6 @@
                         "name": "Power sword, Screamer pistol",
                         "id": "d685-7542-c88f-321d",
                         "collective": true,
-                        "defaultAmount": 1,
                         "hidden": false,
                         "import": true,
                         "type": "upgrade",
@@ -8495,6 +8521,7 @@
                         "name": "Sonic blaster",
                         "id": "6abf-e690-d0cc-6bf8",
                         "collective": true,
+                        "defaultAmount": 1,
                         "hidden": false,
                         "import": true,
                         "type": "upgrade",
@@ -8549,280 +8576,189 @@
                     ]
                   }
                 ]
-              }
-            ],
-            "selectionEntryGroups": [
+              },
               {
                 "name": "Noise Marine",
-                "id": "83cd-444b-5e9e-1e73",
+                "id": "6615-8c14-9437-51f1",
                 "hidden": false,
+                "import": true,
+                "type": "model",
                 "constraints": [
                   {
-                    "id": "96d2-91b1-c0e0-d24f",
+                    "id": "5c79-6d43-cadd-3e8f",
                     "field": "selections",
-                    "includeChildSelections": false,
                     "scope": "parent",
                     "shared": true,
                     "type": "min",
                     "value": 5
                   },
                   {
-                    "id": "a767-0acd-c773-9864",
+                    "id": "f339-f01e-3fa6-b5ca",
                     "field": "selections",
-                    "includeChildSelections": false,
                     "scope": "parent",
                     "shared": true,
                     "type": "max",
                     "value": 5
                   }
                 ],
-                "selectionEntries": [
+                "costs": [
+                  {
+                    "name": "pts",
+                    "typeId": "51b2-306e-1021-d207",
+                    "value": 0
+                  }
+                ],
+                "profiles": [
                   {
                     "name": "Noise Marine",
-                    "id": "6615-8c14-9437-51f1",
-                    "defaultAmount": 4,
+                    "id": "5276-7b80-c699-e940",
                     "hidden": false,
-                    "import": true,
-                    "type": "model",
+                    "typeId": "c547-1836-d8a-ff4f",
+                    "typeName": "Unit",
+                    "characteristics": [
+                      {
+                        "name": "M",
+                        "$text": "6\"",
+                        "typeId": "e703-ecb6-5ce7-aec1"
+                      },
+                      {
+                        "name": "T",
+                        "$text": "5",
+                        "typeId": "d29d-cf75-fc2d-34a4"
+                      },
+                      {
+                        "name": "Sv",
+                        "$text": "3+",
+                        "typeId": "450-a17e-9d5e-29da"
+                      },
+                      {
+                        "name": "W",
+                        "$text": "3",
+                        "typeId": "750a-a2ec-90d3-21fe"
+                      },
+                      {
+                        "name": "LD",
+                        "$text": "6+",
+                        "typeId": "58d2-b879-49c7-43bc"
+                      },
+                      {
+                        "name": "OC",
+                        "$text": "1",
+                        "typeId": "bef7-942a-1a23-59f8"
+                      },
+                      {
+                        "name": "InSv",
+                        "$text": "",
+                        "typeId": "55a7-5b54-c60d-11dc"
+                      },
+                      {
+                        "name": "Base",
+                        "$text": "40mm",
+                        "typeId": "nr-base-size"
+                      }
+                    ]
+                  }
+                ],
+                "selectionEntryGroups": [
+                  {
+                    "name": "Wargear 3",
+                    "id": "7e3c-ad87-6550-c552",
+                    "defaultSelectionEntryId": "3c6c-0b6b-3fcb-00d5",
+                    "hidden": false,
                     "constraints": [
                       {
-                        "id": "5c79-6d43-cadd-3e8f",
+                        "id": "741f-1bfb-4404-4736",
                         "field": "selections",
                         "scope": "parent",
                         "shared": true,
                         "type": "min",
-                        "value": 0
+                        "value": 1
                       },
                       {
-                        "id": "f339-f01e-3fa6-b5ca",
+                        "id": "e56b-cdb3-44cf-22c3",
                         "field": "selections",
                         "scope": "parent",
                         "shared": true,
                         "type": "max",
-                        "value": 5
+                        "value": 1
                       }
                     ],
-                    "costs": [
+                    "selectionEntries": [
                       {
-                        "name": "pts",
-                        "typeId": "51b2-306e-1021-d207",
-                        "value": 0
-                      }
-                    ],
-                    "profiles": [
-                      {
-                        "name": "Noise Marine",
-                        "id": "5276-7b80-c699-e940",
+                        "name": "Blastmaster",
+                        "id": "e52c-638c-d093-38ff",
+                        "collective": true,
                         "hidden": false,
-                        "typeId": "c547-1836-d8a-ff4f",
-                        "typeName": "Unit",
-                        "characteristics": [
-                          {
-                            "name": "M",
-                            "$text": "6\"",
-                            "typeId": "e703-ecb6-5ce7-aec1"
-                          },
-                          {
-                            "name": "T",
-                            "$text": "5",
-                            "typeId": "d29d-cf75-fc2d-34a4"
-                          },
-                          {
-                            "name": "Sv",
-                            "$text": "3+",
-                            "typeId": "450-a17e-9d5e-29da"
-                          },
-                          {
-                            "name": "W",
-                            "$text": "3",
-                            "typeId": "750a-a2ec-90d3-21fe"
-                          },
-                          {
-                            "name": "LD",
-                            "$text": "6+",
-                            "typeId": "58d2-b879-49c7-43bc"
-                          },
-                          {
-                            "name": "OC",
-                            "$text": "1",
-                            "typeId": "bef7-942a-1a23-59f8"
-                          },
-                          {
-                            "name": "InSv",
-                            "$text": "",
-                            "typeId": "55a7-5b54-c60d-11dc"
-                          },
-                          {
-                            "name": "Base",
-                            "$text": "40mm",
-                            "typeId": "nr-base-size"
-                          }
-                        ]
-                      }
-                    ],
-                    "selectionEntryGroups": [
-                      {
-                        "name": "Wargear 3",
-                        "id": "7e3c-ad87-6550-c552",
-                        "defaultSelectionEntryId": "3c6c-0b6b-3fcb-00d5",
-                        "hidden": false,
+                        "import": true,
+                        "type": "upgrade",
                         "constraints": [
                           {
-                            "id": "741f-1bfb-4404-4736",
-                            "field": "selections",
-                            "scope": "parent",
-                            "shared": true,
-                            "type": "min",
-                            "value": 1
-                          },
-                          {
-                            "id": "e56b-cdb3-44cf-22c3",
+                            "id": "7d8d-2c8a-2a7a-76ef",
                             "field": "selections",
                             "scope": "parent",
                             "shared": true,
                             "type": "max",
                             "value": 1
-                          }
-                        ],
-                        "selectionEntries": [
-                          {
-                            "name": "Blastmaster",
-                            "id": "e52c-638c-d093-38ff",
-                            "collective": true,
-                            "hidden": false,
-                            "import": true,
-                            "type": "upgrade",
-                            "constraints": [
-                              {
-                                "id": "7d8d-2c8a-2a7a-76ef",
-                                "field": "selections",
-                                "scope": "parent",
-                                "shared": true,
-                                "type": "max",
-                                "value": 1
-                              },
-                              {
-                                "id": "6786-18df-954c-e1d1",
-                                "field": "selections",
-                                "includeChildSelections": true,
-                                "scope": "unit",
-                                "shared": true,
-                                "type": "max",
-                                "value": 2
-                              }
-                            ],
-                            "costs": [
-                              {
-                                "name": "pts",
-                                "typeId": "51b2-306e-1021-d207",
-                                "value": 0
-                              }
-                            ],
-                            "entryLinks": [
-                              {
-                                "name": "Blastmaster",
-                                "id": "330d-0987-e883-6b05",
-                                "collective": true,
-                                "defaultAmount": 1,
-                                "hidden": false,
-                                "import": true,
-                                "targetId": "bc5c-a180-faf7-1093",
-                                "type": "selectionEntry",
-                                "constraints": [
-                                  {
-                                    "id": "deda-2d89-1686-0b20",
-                                    "field": "selections",
-                                    "scope": "parent",
-                                    "shared": true,
-                                    "type": "min",
-                                    "value": 1
-                                  },
-                                  {
-                                    "id": "72de-bd8d-b1ad-c099",
-                                    "field": "selections",
-                                    "scope": "parent",
-                                    "shared": true,
-                                    "type": "max",
-                                    "value": 1
-                                  }
-                                ]
-                              }
-                            ]
                           },
                           {
-                            "name": "Sonic blaster",
-                            "id": "3c6c-0b6b-3fcb-00d5",
+                            "id": "6786-18df-954c-e1d1",
+                            "field": "selections",
+                            "includeChildSelections": true,
+                            "scope": "unit",
+                            "shared": true,
+                            "type": "max",
+                            "value": 2
+                          }
+                        ],
+                        "costs": [
+                          {
+                            "name": "pts",
+                            "typeId": "51b2-306e-1021-d207",
+                            "value": 0
+                          }
+                        ],
+                        "entryLinks": [
+                          {
+                            "name": "Blastmaster",
+                            "id": "330d-0987-e883-6b05",
                             "collective": true,
                             "defaultAmount": 1,
                             "hidden": false,
                             "import": true,
-                            "type": "upgrade",
+                            "targetId": "bc5c-a180-faf7-1093",
+                            "type": "selectionEntry",
                             "constraints": [
                               {
-                                "id": "557d-789c-308f-fa9e",
+                                "id": "deda-2d89-1686-0b20",
+                                "field": "selections",
+                                "scope": "parent",
+                                "shared": true,
+                                "type": "min",
+                                "value": 1
+                              },
+                              {
+                                "id": "72de-bd8d-b1ad-c099",
                                 "field": "selections",
                                 "scope": "parent",
                                 "shared": true,
                                 "type": "max",
                                 "value": 1
-                              }
-                            ],
-                            "costs": [
-                              {
-                                "name": "pts",
-                                "typeId": "51b2-306e-1021-d207",
-                                "value": 0
-                              }
-                            ],
-                            "entryLinks": [
-                              {
-                                "name": "Sonic blaster",
-                                "id": "02dd-16a1-c852-5751",
-                                "collective": true,
-                                "defaultAmount": 1,
-                                "hidden": false,
-                                "import": true,
-                                "targetId": "5086-e851-0cbc-3762",
-                                "type": "selectionEntry",
-                                "constraints": [
-                                  {
-                                    "id": "acef-ed48-93a2-800f",
-                                    "field": "selections",
-                                    "scope": "parent",
-                                    "shared": true,
-                                    "type": "min",
-                                    "value": 1
-                                  },
-                                  {
-                                    "id": "8469-2500-4bb3-d8f1",
-                                    "field": "selections",
-                                    "scope": "parent",
-                                    "shared": true,
-                                    "type": "max",
-                                    "value": 1
-                                  }
-                                ]
                               }
                             ]
                           }
                         ]
                       },
                       {
-                        "name": "Wargear 4",
-                        "id": "f4ed-9c14-500f-f26d",
-                        "defaultSelectionEntryId": "8029-3b5d-768a-b456",
+                        "name": "Sonic blaster",
+                        "id": "3c6c-0b6b-3fcb-00d5",
+                        "collective": true,
+                        "defaultAmount": 1,
                         "hidden": false,
+                        "import": true,
+                        "type": "upgrade",
                         "constraints": [
                           {
-                            "id": "7e96-456c-3afb-649e",
-                            "field": "selections",
-                            "scope": "parent",
-                            "shared": true,
-                            "type": "min",
-                            "value": 1
-                          },
-                          {
-                            "id": "a862-54e8-23a2-a7dd",
+                            "id": "557d-789c-308f-fa9e",
                             "field": "selections",
                             "scope": "parent",
                             "shared": true,
@@ -8830,60 +8766,39 @@
                             "value": 1
                           }
                         ],
-                        "selectionEntries": [
+                        "costs": [
                           {
-                            "name": "Close combat weapon",
-                            "id": "8029-3b5d-768a-b456",
+                            "name": "pts",
+                            "typeId": "51b2-306e-1021-d207",
+                            "value": 0
+                          }
+                        ],
+                        "entryLinks": [
+                          {
+                            "name": "Sonic blaster",
+                            "id": "02dd-16a1-c852-5751",
                             "collective": true,
                             "defaultAmount": 1,
                             "hidden": false,
                             "import": true,
-                            "type": "upgrade",
+                            "targetId": "5086-e851-0cbc-3762",
+                            "type": "selectionEntry",
                             "constraints": [
                               {
-                                "id": "fe80-67cf-720e-a56a",
+                                "id": "acef-ed48-93a2-800f",
+                                "field": "selections",
+                                "scope": "parent",
+                                "shared": true,
+                                "type": "min",
+                                "value": 1
+                              },
+                              {
+                                "id": "8469-2500-4bb3-d8f1",
                                 "field": "selections",
                                 "scope": "parent",
                                 "shared": true,
                                 "type": "max",
                                 "value": 1
-                              }
-                            ],
-                            "costs": [
-                              {
-                                "name": "pts",
-                                "typeId": "51b2-306e-1021-d207",
-                                "value": 0
-                              }
-                            ],
-                            "entryLinks": [
-                              {
-                                "name": "Close combat weapon",
-                                "id": "7a92-5be5-e334-843a",
-                                "collective": true,
-                                "defaultAmount": 1,
-                                "hidden": false,
-                                "import": true,
-                                "targetId": "6b77-8df5-3648-14a2",
-                                "type": "selectionEntry",
-                                "constraints": [
-                                  {
-                                    "id": "127c-9cee-9817-e757",
-                                    "field": "selections",
-                                    "scope": "parent",
-                                    "shared": true,
-                                    "type": "min",
-                                    "value": 1
-                                  },
-                                  {
-                                    "id": "30e7-e8aa-d189-3321",
-                                    "field": "selections",
-                                    "scope": "parent",
-                                    "shared": true,
-                                    "type": "max",
-                                    "value": 1
-                                  }
-                                ]
                               }
                             ]
                           }
@@ -8892,15 +8807,21 @@
                     ]
                   },
                   {
-                    "name": "Noise Marine (no wargear)",
-                    "id": "e4b1-5860-afeb-eac4",
-                    "defaultAmount": 1,
+                    "name": "Wargear 4",
+                    "id": "f4ed-9c14-500f-f26d",
+                    "defaultSelectionEntryId": "8029-3b5d-768a-b456",
                     "hidden": false,
-                    "import": true,
-                    "type": "model",
                     "constraints": [
                       {
-                        "id": "8d49-86cd-4d9d-efb7",
+                        "id": "7e96-456c-3afb-649e",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "min",
+                        "value": 1
+                      },
+                      {
+                        "id": "a862-54e8-23a2-a7dd",
                         "field": "selections",
                         "scope": "parent",
                         "shared": true,
@@ -8908,60 +8829,60 @@
                         "value": 1
                       }
                     ],
-                    "costs": [
+                    "selectionEntries": [
                       {
-                        "name": "pts",
-                        "typeId": "51b2-306e-1021-d207",
-                        "value": 0
-                      }
-                    ],
-                    "profiles": [
-                      {
-                        "name": "Noise Marine",
-                        "id": "45d3-a304-88ed-e130",
+                        "name": "Close combat weapon",
+                        "id": "8029-3b5d-768a-b456",
+                        "collective": true,
+                        "defaultAmount": 1,
                         "hidden": false,
-                        "typeId": "c547-1836-d8a-ff4f",
-                        "typeName": "Unit",
-                        "characteristics": [
+                        "import": true,
+                        "type": "upgrade",
+                        "constraints": [
                           {
-                            "name": "M",
-                            "$text": "6\"",
-                            "typeId": "e703-ecb6-5ce7-aec1"
-                          },
+                            "id": "fe80-67cf-720e-a56a",
+                            "field": "selections",
+                            "scope": "parent",
+                            "shared": true,
+                            "type": "max",
+                            "value": 1
+                          }
+                        ],
+                        "costs": [
                           {
-                            "name": "T",
-                            "$text": "5",
-                            "typeId": "d29d-cf75-fc2d-34a4"
-                          },
+                            "name": "pts",
+                            "typeId": "51b2-306e-1021-d207",
+                            "value": 0
+                          }
+                        ],
+                        "entryLinks": [
                           {
-                            "name": "Sv",
-                            "$text": "3+",
-                            "typeId": "450-a17e-9d5e-29da"
-                          },
-                          {
-                            "name": "W",
-                            "$text": "3",
-                            "typeId": "750a-a2ec-90d3-21fe"
-                          },
-                          {
-                            "name": "LD",
-                            "$text": "6+",
-                            "typeId": "58d2-b879-49c7-43bc"
-                          },
-                          {
-                            "name": "OC",
-                            "$text": "1",
-                            "typeId": "bef7-942a-1a23-59f8"
-                          },
-                          {
-                            "name": "InSv",
-                            "$text": "",
-                            "typeId": "55a7-5b54-c60d-11dc"
-                          },
-                          {
-                            "name": "Base",
-                            "$text": "40mm",
-                            "typeId": "nr-base-size"
+                            "name": "Close combat weapon",
+                            "id": "7a92-5be5-e334-843a",
+                            "collective": true,
+                            "defaultAmount": 1,
+                            "hidden": false,
+                            "import": true,
+                            "targetId": "6b77-8df5-3648-14a2",
+                            "type": "selectionEntry",
+                            "constraints": [
+                              {
+                                "id": "127c-9cee-9817-e757",
+                                "field": "selections",
+                                "scope": "parent",
+                                "shared": true,
+                                "type": "min",
+                                "value": 1
+                              },
+                              {
+                                "id": "30e7-e8aa-d189-3321",
+                                "field": "selections",
+                                "scope": "parent",
+                                "shared": true,
+                                "type": "max",
+                                "value": 1
+                              }
+                            ]
                           }
                         ]
                       }
@@ -10268,7 +10189,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 70
+            "value": 75
           }
         ],
         "infoLinks": [
@@ -10284,7 +10205,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 80,
+            "value": 85,
             "conditionGroups": [
               {
                 "type": "and",
@@ -11238,7 +11159,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 205
+            "value": 190
           }
         ],
         "entryLinks": [
@@ -11285,13 +11206,20 @@
             "hidden": false,
             "targetId": "3e41-919c-e639-f8bf",
             "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "05f1-01a1-cd2c-43d3",
+            "hidden": false,
+            "targetId": "3911-483a-2a7d-4268",
+            "type": "rule"
           }
         ],
         "modifiers": [
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 225,
+            "value": 210,
             "conditionGroups": [
               {
                 "type": "and",
@@ -11674,7 +11602,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 340
+            "value": 315
           }
         ],
         "entryLinks": [
@@ -11693,6 +11621,13 @@
             "id": "2dd1-c520-b4a3-8b96",
             "hidden": false,
             "targetId": "3e41-919c-e639-f8bf",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "321a-0299-f75e-0cdd",
+            "hidden": false,
+            "targetId": "3911-483a-2a7d-4268",
             "type": "rule"
           }
         ],
@@ -11755,7 +11690,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "At the start of your opponent's Command phase, until the end of the battle round:\n  - At the start of your opponent's Command phase:\n    - Select one:\n      - Beguiling Form: Each time an attack targets this model, subtract 1 from the Hit roll.\n      - Daemonic Speed: This model gains the Fights First ability.\n      - Enthralling Hypnosis: The triggering unit takes a Leadership test; if failed, enemy units within 6\" of this model cannot Fall Back.",
+                "$text": "At the start of your opponent's Command phase:\n  - Select one:\n    - Beguiling Form: Each time an attack targets this model, subtract 1 from the Hit roll.\n    - Daemonic Speed: This model gains the Fights First ability.\n    - Enthralling Hypnosis: The triggering unit takes a Leadership test; if failed, enemy units within 6\" of this model cannot Fall Back.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -11769,7 +11704,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "At the start of your opponent's Command phase, until the end of the battle round:\n  - At the start of your opponent's Command phase, each time an attack targets this model, subtract 1 from the Hit roll.",
+                "$text": "At the start of your opponent's Command phase, each time an attack targets this model, subtract 1 from the Hit roll.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -11783,7 +11718,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "At the start of your opponent's Command phase, until the end of the battle round:\n  - At the start of your opponent's Command phase, this model gains the Fights First ability.",
+                "$text": "At the start of your opponent's Command phase, this model gains the Fights First ability.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -11797,7 +11732,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "At the start of your opponent's Command phase, until the end of the battle round:\n  - At the start of your opponent's Command phase:\n    - The triggering unit takes a Leadership test; if failed, enemy units within 6\" of this model cannot Fall Back.",
+                "$text": "At the start of your opponent's Command phase, the triggering unit takes a Leadership test; if failed, enemy units within 6\" of this model cannot Fall Back.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -12163,6 +12098,13 @@
             "hidden": false,
             "targetId": "3e41-919c-e639-f8bf",
             "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "b5a3-20a7-16fa-5503",
+            "hidden": false,
+            "targetId": "3911-483a-2a7d-4268",
+            "type": "rule"
           }
         ],
         "profiles": [
@@ -12471,7 +12413,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 175
+            "value": 155
           }
         ],
         "infoLinks": [
@@ -12913,7 +12855,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 95
+            "value": 90
           }
         ],
         "infoLinks": [
@@ -14797,7 +14739,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 100
+            "value": 90
           }
         ],
         "infoLinks": [
@@ -15522,7 +15464,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 190,
+            "value": 180,
             "conditions": [
               {
                 "childId": "model",
@@ -18498,7 +18440,7 @@
                       {
                         "name": "pts",
                         "typeId": "51b2-306e-1021-d207",
-                        "value": 15
+                        "value": 10
                       }
                     ]
                   }
@@ -18816,7 +18758,7 @@
                       {
                         "name": "pts",
                         "typeId": "51b2-306e-1021-d207",
-                        "value": 15
+                        "value": 10
                       }
                     ]
                   },
@@ -18906,7 +18848,7 @@
                       {
                         "name": "pts",
                         "typeId": "51b2-306e-1021-d207",
-                        "value": 15
+                        "value": 10
                       }
                     ]
                   },
@@ -18996,7 +18938,7 @@
                       {
                         "name": "pts",
                         "typeId": "51b2-306e-1021-d207",
-                        "value": 15
+                        "value": 10
                       }
                     ]
                   },
@@ -19093,7 +19035,7 @@
                       {
                         "name": "pts",
                         "typeId": "51b2-306e-1021-d207",
-                        "value": 15
+                        "value": 10
                       }
                     ]
                   }

@@ -268,6 +268,7 @@
   <infoLinks>
     <infoLink name="Thrill Seekers" id="4a27-3d4b-75ee-2e38" hidden="false" targetId="3e41-919c-e639-f8bf" type="rule"/>
     <infoLink name="Pact of Excess" id="ab8d-ae44-74f6-94e4" hidden="false" targetId="2ec9-1af5-cacd-4db7" type="rule"/>
+    <infoLink name="Strategic Commander" id="2a5f-7672-0d0f-21ab" hidden="false" targetId="3911-483a-2a7d-4268" type="rule"/>
   </infoLinks>
   <catalogueLinks>
     <catalogueLink name="Chaos - Emperor's Children Library" id="3398-c398-a830-5168" importRootEntries="false" targetId="5533-e22a-b2e4-eec5" type="catalogue"/>
