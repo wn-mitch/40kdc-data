@@ -41,11 +41,13 @@ describe("dump dataslate mapping", () => {
   it("is registered in the real game-versions.json", () => {
     expect(gameVersionForDataVersion(963)).toEqual(NOW);
     expect(gameVersionForDataVersion(995)).toEqual({ edition: "11th", dataslate: "2026-10-14" });
+    expect(gameVersionForDataVersion(1008)).toEqual({ edition: "11th", dataslate: "2026-12-09" });
   });
 
   it("re-verifies a record stamped by an older dump against a newer one", () => {
     const newer = { edition: "11th", dataslate: "2026-10-14" };
     expect(DUMP_CONFIRMED_DATASLATES.has("2026-10-14")).toBe(true);
+    expect(DUMP_CONFIRMED_DATASLATES.has("2026-12-09")).toBe(true);
     expect(stampAction(NOW, true, newer)).toEqual({ action: "promote", next: newer });
     expect(stampAction(NOW, false, newer)).toEqual({
       action: "demote",

@@ -74,7 +74,7 @@
             "x-mfm": {
               "ipClass": "display-name",
               "observedNulls": 0,
-              "observedPresent": 578,
+              "observedPresent": 606,
               "shapeReview": "observed"
             }
           }
@@ -86,7 +86,7 @@
         "x-mfm": {
           "ipClass": "structural",
           "observedNulls": 0,
-          "observedPresent": 578,
+          "observedPresent": 606,
           "shapeReview": "observed"
         }
       },
@@ -358,8 +358,8 @@
             ],
             "x-mfm": {
               "ipClass": "structural",
-              "observedNulls": 137,
-              "observedPresent": 4086,
+              "observedNulls": 133,
+              "observedPresent": 4142,
               "shapeReview": "observed"
             }
           },
@@ -371,8 +371,8 @@
             ],
             "x-mfm": {
               "ipClass": "prose",
-              "observedNulls": 3250,
-              "observedPresent": 4086,
+              "observedNulls": 3306,
+              "observedPresent": 4142,
               "shapeReview": "observed"
             }
           },
@@ -382,7 +382,7 @@
             "x-mfm": {
               "ipClass": "display-name",
               "observedNulls": 0,
-              "observedPresent": 4086,
+              "observedPresent": 4142,
               "shapeReview": "observed"
             }
           },
@@ -392,7 +392,7 @@
             "x-mfm": {
               "ipClass": "prose",
               "observedNulls": 0,
-              "observedPresent": 4086,
+              "observedPresent": 4142,
               "shapeReview": "observed"
             }
           }
@@ -407,7 +407,7 @@
         "x-mfm": {
           "ipClass": "structural",
           "observedNulls": 0,
-          "observedPresent": 4086,
+          "observedPresent": 4142,
           "shapeReview": "observed"
         }
       },
@@ -423,8 +423,8 @@
             ],
             "x-mfm": {
               "ipClass": "prose",
-              "observedNulls": 7366,
-              "observedPresent": 7607,
+              "observedNulls": 7465,
+              "observedPresent": 7706,
               "shapeReview": "observed"
             }
           },
@@ -434,7 +434,7 @@
             "x-mfm": {
               "ipClass": "display-name",
               "observedNulls": 0,
-              "observedPresent": 7607,
+              "observedPresent": 7706,
               "shapeReview": "observed"
             }
           },
@@ -444,7 +444,7 @@
             "x-mfm": {
               "ipClass": "prose",
               "observedNulls": 0,
-              "observedPresent": 7607,
+              "observedPresent": 7706,
               "shapeReview": "observed"
             }
           },
@@ -456,8 +456,8 @@
             ],
             "x-mfm": {
               "ipClass": "display-name",
-              "observedNulls": 7547,
-              "observedPresent": 7607,
+              "observedNulls": 7647,
+              "observedPresent": 7706,
               "shapeReview": "observed"
             }
           }
@@ -472,7 +472,7 @@
         "x-mfm": {
           "ipClass": "structural",
           "observedNulls": 0,
-          "observedPresent": 7607,
+          "observedPresent": 7706,
           "shapeReview": "observed"
         }
       },
@@ -528,8 +528,8 @@
             ],
             "x-mfm": {
               "ipClass": "prose",
-              "observedNulls": 4556,
-              "observedPresent": 4560,
+              "observedNulls": 4720,
+              "observedPresent": 4724,
               "shapeReview": "observed"
             }
           }
@@ -541,7 +541,7 @@
         "x-mfm": {
           "ipClass": "structural",
           "observedNulls": 0,
-          "observedPresent": 4560,
+          "observedPresent": 4724,
           "shapeReview": "observed"
         }
       },
@@ -555,7 +555,7 @@
             "x-mfm": {
               "ipClass": "display-name",
               "observedNulls": 0,
-              "observedPresent": 2947,
+              "observedPresent": 2963,
               "shapeReview": "observed"
             }
           },
@@ -565,7 +565,7 @@
             "x-mfm": {
               "ipClass": "prose",
               "observedNulls": 0,
-              "observedPresent": 2947,
+              "observedPresent": 2963,
               "shapeReview": "observed"
             }
           }
@@ -578,7 +578,7 @@
         "x-mfm": {
           "ipClass": "structural",
           "observedNulls": 0,
-          "observedPresent": 2947,
+          "observedPresent": 2963,
           "shapeReview": "observed"
         }
       },
@@ -592,7 +592,7 @@
             "x-mfm": {
               "ipClass": "display-name",
               "observedNulls": 0,
-              "observedPresent": 276,
+              "observedPresent": 273,
               "shapeReview": "observed"
             }
           },
@@ -602,7 +602,7 @@
             "x-mfm": {
               "ipClass": "prose",
               "observedNulls": 0,
-              "observedPresent": 276,
+              "observedPresent": 273,
               "shapeReview": "observed"
             }
           }
@@ -615,7 +615,7 @@
         "x-mfm": {
           "ipClass": "structural",
           "observedNulls": 0,
-          "observedPresent": 276,
+          "observedPresent": 273,
           "shapeReview": "observed"
         }
       },
@@ -629,7 +629,7 @@
             "x-mfm": {
               "ipClass": "display-name",
               "observedNulls": 0,
-              "observedPresent": 1311,
+              "observedPresent": 1319,
               "shapeReview": "observed"
             }
           }
@@ -641,7 +641,7 @@
         "x-mfm": {
           "ipClass": "structural",
           "observedNulls": 0,
-          "observedPresent": 1311,
+          "observedPresent": 1319,
           "shapeReview": "observed"
         }
       },
@@ -707,7 +707,7 @@
             "x-mfm": {
               "ipClass": "display-name",
               "observedNulls": 0,
-              "observedPresent": 1321,
+              "observedPresent": 1329,
               "shapeReview": "observed"
             }
           }
@@ -719,7 +719,7 @@
         "x-mfm": {
           "ipClass": "structural",
           "observedNulls": 0,
-          "observedPresent": 1321,
+          "observedPresent": 1329,
           "shapeReview": "observed"
         }
       },
@@ -733,7 +733,7 @@
             "x-mfm": {
               "ipClass": "prose",
               "observedNulls": 0,
-              "observedPresent": 3158,
+              "observedPresent": 3174,
               "shapeReview": "observed"
             }
           },
@@ -743,7 +743,7 @@
             "x-mfm": {
               "ipClass": "display-name",
               "observedNulls": 0,
-              "observedPresent": 3158,
+              "observedPresent": 3174,
               "shapeReview": "observed"
             }
           },
@@ -753,7 +753,7 @@
             "x-mfm": {
               "ipClass": "prose",
               "observedNulls": 0,
-              "observedPresent": 3158,
+              "observedPresent": 3174,
               "shapeReview": "observed"
             }
           }
@@ -767,7 +767,7 @@
         "x-mfm": {
           "ipClass": "structural",
           "observedNulls": 0,
-          "observedPresent": 3158,
+          "observedPresent": 3174,
           "shapeReview": "observed"
         }
       },
@@ -834,8 +834,8 @@
             ],
             "x-mfm": {
               "ipClass": "prose",
-              "observedNulls": 588,
-              "observedPresent": 1284,
+              "observedNulls": 2724,
+              "observedPresent": 3781,
               "shapeReview": "observed"
             }
           },
@@ -847,8 +847,8 @@
             ],
             "x-mfm": {
               "ipClass": "prose",
-              "observedNulls": 697,
-              "observedPresent": 1284,
+              "observedNulls": 1058,
+              "observedPresent": 3781,
               "shapeReview": "observed"
             }
           },
@@ -860,8 +860,8 @@
             ],
             "x-mfm": {
               "ipClass": "prose",
-              "observedNulls": 697,
-              "observedPresent": 1284,
+              "observedNulls": 1058,
+              "observedPresent": 3781,
               "shapeReview": "observed"
             }
           },
@@ -873,8 +873,8 @@
             ],
             "x-mfm": {
               "ipClass": "prose",
-              "observedNulls": 587,
-              "observedPresent": 1284,
+              "observedNulls": 2723,
+              "observedPresent": 3781,
               "shapeReview": "observed"
             }
           }
@@ -889,7 +889,7 @@
         "x-mfm": {
           "ipClass": "structural",
           "observedNulls": 0,
-          "observedPresent": 1284,
+          "observedPresent": 3781,
           "shapeReview": "observed"
         }
       },
@@ -931,8 +931,8 @@
             ],
             "x-mfm": {
               "ipClass": "prose",
-              "observedNulls": 608,
-              "observedPresent": 664,
+              "observedNulls": 612,
+              "observedPresent": 668,
               "shapeReview": "observed"
             }
           }
@@ -944,7 +944,7 @@
         "x-mfm": {
           "ipClass": "structural",
           "observedNulls": 0,
-          "observedPresent": 664,
+          "observedPresent": 668,
           "shapeReview": "observed"
         }
       },
@@ -958,7 +958,7 @@
             "x-mfm": {
               "ipClass": "display-name",
               "observedNulls": 0,
-              "observedPresent": 2286,
+              "observedPresent": 2332,
               "shapeReview": "observed"
             }
           }
@@ -970,7 +970,7 @@
         "x-mfm": {
           "ipClass": "structural",
           "observedNulls": 0,
-          "observedPresent": 2286,
+          "observedPresent": 2332,
           "shapeReview": "observed"
         }
       },
@@ -984,7 +984,7 @@
             "x-mfm": {
               "ipClass": "display-name",
               "observedNulls": 0,
-              "observedPresent": 5891,
+              "observedPresent": 5971,
               "shapeReview": "observed"
             }
           }
@@ -996,7 +996,7 @@
         "x-mfm": {
           "ipClass": "structural",
           "observedNulls": 0,
-          "observedPresent": 5891,
+          "observedPresent": 5971,
           "shapeReview": "observed"
         }
       },
@@ -1161,8 +1161,8 @@
             "type": "null",
             "x-mfm": {
               "ipClass": "prose",
-              "observedNulls": 408,
-              "observedPresent": 408,
+              "observedNulls": 416,
+              "observedPresent": 416,
               "shapeReview": "null-only"
             }
           },
@@ -1174,8 +1174,8 @@
             ],
             "x-mfm": {
               "ipClass": "prose",
-              "observedNulls": 360,
-              "observedPresent": 408,
+              "observedNulls": 368,
+              "observedPresent": 416,
               "shapeReview": "observed"
             }
           },
@@ -1185,7 +1185,7 @@
             "x-mfm": {
               "ipClass": "prose",
               "observedNulls": 0,
-              "observedPresent": 408,
+              "observedPresent": 416,
               "shapeReview": "observed"
             }
           },
@@ -1195,7 +1195,7 @@
             "x-mfm": {
               "ipClass": "display-name",
               "observedNulls": 0,
-              "observedPresent": 408,
+              "observedPresent": 416,
               "shapeReview": "observed"
             }
           }
@@ -1210,7 +1210,7 @@
         "x-mfm": {
           "ipClass": "structural",
           "observedNulls": 0,
-          "observedPresent": 408,
+          "observedPresent": 416,
           "shapeReview": "observed"
         }
       },
@@ -1319,7 +1319,7 @@
             "x-mfm": {
               "ipClass": "display-name",
               "observedNulls": 0,
-              "observedPresent": 1016,
+              "observedPresent": 1032,
               "shapeReview": "observed"
             }
           },
@@ -1332,7 +1332,7 @@
             "x-mfm": {
               "ipClass": "prose",
               "observedNulls": 168,
-              "observedPresent": 1016,
+              "observedPresent": 1032,
               "shapeReview": "observed"
             }
           }
@@ -1345,7 +1345,7 @@
         "x-mfm": {
           "ipClass": "structural",
           "observedNulls": 0,
-          "observedPresent": 1016,
+          "observedPresent": 1032,
           "shapeReview": "observed"
         }
       },
@@ -1359,7 +1359,7 @@
             "x-mfm": {
               "ipClass": "prose",
               "observedNulls": 0,
-              "observedPresent": 1360,
+              "observedPresent": 1376,
               "shapeReview": "observed"
             }
           }
@@ -1371,7 +1371,7 @@
         "x-mfm": {
           "ipClass": "structural",
           "observedNulls": 0,
-          "observedPresent": 1360,
+          "observedPresent": 1376,
           "shapeReview": "observed"
         }
       },
@@ -1388,7 +1388,7 @@
             "x-mfm": {
               "ipClass": "display-name",
               "observedNulls": 194,
-              "observedPresent": 402,
+              "observedPresent": 403,
               "shapeReview": "observed"
             }
           },
@@ -1398,7 +1398,7 @@
             "x-mfm": {
               "ipClass": "display-name",
               "observedNulls": 0,
-              "observedPresent": 402,
+              "observedPresent": 403,
               "shapeReview": "observed"
             }
           }
@@ -1411,7 +1411,70 @@
         "x-mfm": {
           "ipClass": "structural",
           "observedNulls": 0,
-          "observedPresent": 402,
+          "observedPresent": 403,
+          "shapeReview": "observed"
+        }
+      },
+      "publication_art": {
+        "additionalProperties": false,
+        "description": "Contains the publication art display payload for one locale.",
+        "properties": {
+          "introduction": {
+            "description": "Reserves localized introduction prose for the publication art entry.",
+            "type": "null",
+            "x-mfm": {
+              "ipClass": "prose",
+              "observedNulls": 8,
+              "observedPresent": 8,
+              "shapeReview": "null-only"
+            }
+          },
+          "title": {
+            "description": "Provides the localized publication art title.",
+            "type": "string",
+            "x-mfm": {
+              "ipClass": "display-name",
+              "observedNulls": 0,
+              "observedPresent": 8,
+              "shapeReview": "observed"
+            }
+          }
+        },
+        "required": [
+          "introduction",
+          "title"
+        ],
+        "type": "object",
+        "x-mfm": {
+          "ipClass": "structural",
+          "observedNulls": 0,
+          "observedPresent": 8,
+          "shapeReview": "observed"
+        }
+      },
+      "publication_lore": {
+        "additionalProperties": false,
+        "description": "Contains the publication lore display payload for one locale.",
+        "properties": {
+          "title": {
+            "description": "Provides the localized publication lore title.",
+            "type": "string",
+            "x-mfm": {
+              "ipClass": "display-name",
+              "observedNulls": 0,
+              "observedPresent": 8,
+              "shapeReview": "observed"
+            }
+          }
+        },
+        "required": [
+          "title"
+        ],
+        "type": "object",
+        "x-mfm": {
+          "ipClass": "structural",
+          "observedNulls": 0,
+          "observedPresent": 8,
           "shapeReview": "observed"
         }
       },
@@ -1427,8 +1490,8 @@
             ],
             "x-mfm": {
               "ipClass": "display-name",
-              "observedNulls": 1676,
-              "observedPresent": 3301,
+              "observedNulls": 1708,
+              "observedPresent": 3340,
               "shapeReview": "observed"
             }
           },
@@ -1438,7 +1501,7 @@
             "x-mfm": {
               "ipClass": "display-name",
               "observedNulls": 0,
-              "observedPresent": 3301,
+              "observedPresent": 3340,
               "shapeReview": "observed"
             }
           }
@@ -1451,7 +1514,7 @@
         "x-mfm": {
           "ipClass": "structural",
           "observedNulls": 0,
-          "observedPresent": 3301,
+          "observedPresent": 3340,
           "shapeReview": "observed"
         }
       },
@@ -1467,8 +1530,8 @@
             ],
             "x-mfm": {
               "ipClass": "prose",
-              "observedNulls": 8841,
-              "observedPresent": 8868,
+              "observedNulls": 8994,
+              "observedPresent": 9020,
               "shapeReview": "observed"
             }
           },
@@ -1480,8 +1543,8 @@
             ],
             "x-mfm": {
               "ipClass": "prose",
-              "observedNulls": 8814,
-              "observedPresent": 8868,
+              "observedNulls": 8966,
+              "observedPresent": 9020,
               "shapeReview": "observed"
             }
           },
@@ -1493,8 +1556,8 @@
             ],
             "x-mfm": {
               "ipClass": "display-name",
-              "observedNulls": 8818,
-              "observedPresent": 8868,
+              "observedNulls": 8970,
+              "observedPresent": 9020,
               "shapeReview": "observed"
             }
           },
@@ -1506,8 +1569,8 @@
             ],
             "x-mfm": {
               "ipClass": "prose",
-              "observedNulls": 54,
-              "observedPresent": 8868,
+              "observedNulls": 56,
+              "observedPresent": 9020,
               "shapeReview": "observed"
             }
           },
@@ -1519,8 +1582,8 @@
             ],
             "x-mfm": {
               "ipClass": "display-name",
-              "observedNulls": 6105,
-              "observedPresent": 8868,
+              "observedNulls": 6222,
+              "observedPresent": 9020,
               "shapeReview": "observed"
             }
           },
@@ -1532,8 +1595,8 @@
             ],
             "x-mfm": {
               "ipClass": "prose",
-              "observedNulls": 8814,
-              "observedPresent": 8868,
+              "observedNulls": 8966,
+              "observedPresent": 9020,
               "shapeReview": "observed"
             }
           }
@@ -1550,7 +1613,7 @@
         "x-mfm": {
           "ipClass": "structural",
           "observedNulls": 0,
-          "observedPresent": 8868,
+          "observedPresent": 9020,
           "shapeReview": "observed"
         }
       },
@@ -1796,7 +1859,7 @@
             "x-mfm": {
               "ipClass": "prose",
               "observedNulls": 0,
-              "observedPresent": 4659,
+              "observedPresent": 4682,
               "shapeReview": "observed"
             }
           },
@@ -1806,7 +1869,7 @@
             "x-mfm": {
               "ipClass": "prose",
               "observedNulls": 0,
-              "observedPresent": 4659,
+              "observedPresent": 4682,
               "shapeReview": "observed"
             }
           },
@@ -1816,7 +1879,7 @@
             "x-mfm": {
               "ipClass": "display-name",
               "observedNulls": 0,
-              "observedPresent": 4659,
+              "observedPresent": 4682,
               "shapeReview": "observed"
             }
           },
@@ -1828,8 +1891,8 @@
             ],
             "x-mfm": {
               "ipClass": "prose",
-              "observedNulls": 4552,
-              "observedPresent": 4659,
+              "observedNulls": 4575,
+              "observedPresent": 4682,
               "shapeReview": "observed"
             }
           },
@@ -1841,8 +1904,8 @@
             ],
             "x-mfm": {
               "ipClass": "prose",
-              "observedNulls": 4635,
-              "observedPresent": 4659,
+              "observedNulls": 4666,
+              "observedPresent": 4682,
               "shapeReview": "observed"
             }
           },
@@ -1852,7 +1915,7 @@
             "x-mfm": {
               "ipClass": "prose",
               "observedNulls": 0,
-              "observedPresent": 4659,
+              "observedPresent": 4682,
               "shapeReview": "observed"
             }
           },
@@ -1862,7 +1925,7 @@
             "x-mfm": {
               "ipClass": "prose",
               "observedNulls": 0,
-              "observedPresent": 4659,
+              "observedPresent": 4682,
               "shapeReview": "observed"
             }
           }
@@ -1880,7 +1943,7 @@
         "x-mfm": {
           "ipClass": "structural",
           "observedNulls": 0,
-          "observedPresent": 4659,
+          "observedPresent": 4682,
           "shapeReview": "observed"
         }
       },
@@ -1945,7 +2008,7 @@
             "x-mfm": {
               "ipClass": "display-name",
               "observedNulls": 0,
-              "observedPresent": 16259,
+              "observedPresent": 16430,
               "shapeReview": "observed"
             }
           },
@@ -1957,8 +2020,8 @@
             ],
             "x-mfm": {
               "ipClass": "prose",
-              "observedNulls": 15698,
-              "observedPresent": 16259,
+              "observedNulls": 15861,
+              "observedPresent": 16430,
               "shapeReview": "observed"
             }
           }
@@ -1971,7 +2034,7 @@
         "x-mfm": {
           "ipClass": "structural",
           "observedNulls": 0,
-          "observedPresent": 16259,
+          "observedPresent": 16430,
           "shapeReview": "observed"
         }
       },
@@ -1987,8 +2050,8 @@
             ],
             "x-mfm": {
               "ipClass": "structural",
-              "observedNulls": 17940,
-              "observedPresent": 18036,
+              "observedNulls": 18120,
+              "observedPresent": 18216,
               "shapeReview": "observed"
             }
           },
@@ -1998,7 +2061,7 @@
             "x-mfm": {
               "ipClass": "display-name",
               "observedNulls": 0,
-              "observedPresent": 18036,
+              "observedPresent": 18216,
               "shapeReview": "observed"
             }
           }
@@ -2011,7 +2074,7 @@
         "x-mfm": {
           "ipClass": "structural",
           "observedNulls": 0,
-          "observedPresent": 18036,
+          "observedPresent": 18216,
           "shapeReview": "observed"
         }
       },
@@ -2025,7 +2088,7 @@
             "x-mfm": {
               "ipClass": "prose",
               "observedNulls": 0,
-              "observedPresent": 8471,
+              "observedPresent": 8535,
               "shapeReview": "observed"
             }
           }
@@ -2037,7 +2100,7 @@
         "x-mfm": {
           "ipClass": "structural",
           "observedNulls": 0,
-          "observedPresent": 8471,
+          "observedPresent": 8535,
           "shapeReview": "observed"
         }
       },
@@ -2051,7 +2114,7 @@
             "x-mfm": {
               "ipClass": "prose",
               "observedNulls": 0,
-              "observedPresent": 4022,
+              "observedPresent": 4062,
               "shapeReview": "observed"
             }
           }
@@ -2063,7 +2126,7 @@
         "x-mfm": {
           "ipClass": "structural",
           "observedNulls": 0,
-          "observedPresent": 4022,
+          "observedPresent": 4062,
           "shapeReview": "observed"
         }
       }
@@ -2603,7 +2666,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 336,
+              "observedPresent": 335,
               "relation": {
                 "cardinality": "many-to-many-edge",
                 "edge_peer": "allied_faction_datasheet.datasheetId",
@@ -2624,7 +2687,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 336,
+              "observedPresent": 335,
               "relation": {
                 "cardinality": "many-to-many-edge",
                 "edge_peer": "allied_faction_datasheet.alliedFactionId",
@@ -2665,7 +2728,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 54,
+              "observedPresent": 60,
               "relation": {
                 "cardinality": "many-to-one",
                 "meaning": "eligibility",
@@ -2685,7 +2748,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 54,
+              "observedPresent": 60,
               "relation": {
                 "cardinality": "many-to-one",
                 "meaning": "eligibility",
@@ -2705,7 +2768,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 54,
+              "observedPresent": 60,
               "shapeReview": "observed"
             }
           },
@@ -2715,7 +2778,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 54,
+              "observedPresent": 60,
               "relation": {
                 "cardinality": "many-to-one",
                 "meaning": "eligibility",
@@ -2735,7 +2798,7 @@
             "x-mfm": {
               "ipClass": "numeric",
               "observedNulls": 0,
-              "observedPresent": 54,
+              "observedPresent": 60,
               "shapeReview": "observed"
             }
           },
@@ -2744,8 +2807,8 @@
             "type": "null",
             "x-mfm": {
               "ipClass": "identifier",
-              "observedNulls": 54,
-              "observedPresent": 54,
+              "observedNulls": 60,
+              "observedPresent": 60,
               "relation": {
                 "cardinality": null,
                 "meaning": "eligibility",
@@ -3023,7 +3086,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 42,
+              "observedPresent": 39,
               "relation": {
                 "cardinality": "many-to-one",
                 "meaning": "applicability",
@@ -3043,7 +3106,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 42,
+              "observedPresent": 39,
               "relation": {
                 "cardinality": "many-to-one",
                 "meaning": "applicability",
@@ -3063,7 +3126,7 @@
             "x-mfm": {
               "ipClass": "numeric",
               "observedNulls": 0,
-              "observedPresent": 42,
+              "observedPresent": 39,
               "shapeReview": "observed"
             }
           }
@@ -3094,7 +3157,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 35,
+              "observedPresent": 36,
               "relation": {
                 "cardinality": "many-to-many-edge",
                 "edge_peer": "allied_faction_required_detachment.detachmentId",
@@ -3115,7 +3178,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 35,
+              "observedPresent": 36,
               "relation": {
                 "cardinality": "many-to-many-edge",
                 "edge_peer": "allied_faction_required_detachment.alliedFactionId",
@@ -3156,7 +3219,7 @@
             "x-mfm": {
               "ipClass": "numeric",
               "observedNulls": 0,
-              "observedPresent": 109,
+              "observedPresent": 130,
               "shapeReview": "observed"
             }
           },
@@ -3166,7 +3229,7 @@
             "x-mfm": {
               "ipClass": "structural",
               "observedNulls": 0,
-              "observedPresent": 109,
+              "observedPresent": 130,
               "shapeReview": "observed"
             }
           },
@@ -3176,7 +3239,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 109,
+              "observedPresent": 130,
               "shapeReview": "observed"
             }
           },
@@ -3202,7 +3265,7 @@
                 "zh"
               ],
               "observedNulls": 0,
-              "observedPresent": 109,
+              "observedPresent": 130,
               "shapeReview": "observed"
             }
           },
@@ -3212,7 +3275,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 109,
+              "observedPresent": 130,
               "relation": {
                 "cardinality": "many-to-one",
                 "meaning": "ownership",
@@ -3399,7 +3462,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 52,
+              "observedPresent": 64,
               "relation": {
                 "cardinality": "many-to-many-edge",
                 "edge_peer": "army_rule_faction_keyword.factionKeywordId",
@@ -3420,7 +3483,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 52,
+              "observedPresent": 64,
               "relation": {
                 "cardinality": "many-to-many-edge",
                 "edge_peer": "army_rule_faction_keyword.armyRuleId",
@@ -3461,7 +3524,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 1334,
+              "observedPresent": 1344,
               "relation": {
                 "cardinality": "many-to-one",
                 "meaning": "ownership",
@@ -3481,7 +3544,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 1334,
+              "observedPresent": 1344,
               "shapeReview": "observed"
             }
           },
@@ -3491,7 +3554,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 1334,
+              "observedPresent": 1344,
               "relation": {
                 "cardinality": "many-to-one",
                 "meaning": "applicability",
@@ -3531,7 +3594,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 3192,
+              "observedPresent": 3205,
               "relation": {
                 "cardinality": "many-to-many-edge",
                 "edge_peer": "base_miniature_loadout_wargear_option.wargearOptionId",
@@ -3552,7 +3615,7 @@
             "x-mfm": {
               "ipClass": "numeric",
               "observedNulls": 0,
-              "observedPresent": 3192,
+              "observedPresent": 3205,
               "shapeReview": "observed"
             }
           },
@@ -3562,7 +3625,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 3192,
+              "observedPresent": 3205,
               "shapeReview": "observed"
             }
           },
@@ -3572,7 +3635,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 3192,
+              "observedPresent": 3205,
               "relation": {
                 "cardinality": "many-to-many-edge",
                 "edge_peer": "base_miniature_loadout_wargear_option.baseMiniatureLoadoutId",
@@ -3870,7 +3933,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 345,
+              "observedPresent": 352,
               "relation": {
                 "cardinality": "many-to-one",
                 "meaning": "applicability",
@@ -3890,7 +3953,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 345,
+              "observedPresent": 352,
               "shapeReview": "observed"
             }
           },
@@ -3900,7 +3963,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 345,
+              "observedPresent": 352,
               "relation": {
                 "cardinality": "many-to-one",
                 "meaning": "applicability",
@@ -3922,8 +3985,8 @@
             ],
             "x-mfm": {
               "ipClass": "identifier",
-              "observedNulls": 100,
-              "observedPresent": 345,
+              "observedNulls": 107,
+              "observedPresent": 352,
               "relation": {
                 "cardinality": "many-to-one",
                 "meaning": "eligibility",
@@ -3946,7 +4009,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 276,
-              "observedPresent": 345,
+              "observedPresent": 352,
               "relation": {
                 "cardinality": "many-to-one",
                 "meaning": "eligibility",
@@ -3968,8 +4031,8 @@
             ],
             "x-mfm": {
               "ipClass": "identifier",
-              "observedNulls": 314,
-              "observedPresent": 345,
+              "observedNulls": 321,
+              "observedPresent": 352,
               "relation": {
                 "cardinality": "many-to-one",
                 "meaning": "eligibility",
@@ -3991,8 +4054,8 @@
             ],
             "x-mfm": {
               "ipClass": "identifier",
-              "observedNulls": 344,
-              "observedPresent": 345,
+              "observedNulls": 351,
+              "observedPresent": 352,
               "relation": {
                 "cardinality": "many-to-one",
                 "meaning": "eligibility",
@@ -4038,8 +4101,8 @@
             ],
             "x-mfm": {
               "ipClass": "identifier",
-              "observedNulls": 1111,
-              "observedPresent": 1174,
+              "observedNulls": 1118,
+              "observedPresent": 1181,
               "relation": {
                 "cardinality": "many-to-one",
                 "meaning": "general",
@@ -4059,7 +4122,7 @@
             "x-mfm": {
               "ipClass": "artwork-reference",
               "observedNulls": 0,
-              "observedPresent": 1174,
+              "observedPresent": 1181,
               "shapeReview": "observed"
             }
           },
@@ -4069,7 +4132,7 @@
             "x-mfm": {
               "ipClass": "numeric",
               "observedNulls": 0,
-              "observedPresent": 1174,
+              "observedPresent": 1181,
               "shapeReview": "observed"
             }
           },
@@ -4079,7 +4142,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 1174,
+              "observedPresent": 1181,
               "shapeReview": "observed"
             }
           },
@@ -4089,7 +4152,7 @@
             "x-mfm": {
               "ipClass": "structural",
               "observedNulls": 0,
-              "observedPresent": 1174,
+              "observedPresent": 1181,
               "shapeReview": "observed"
             }
           },
@@ -4099,7 +4162,7 @@
             "x-mfm": {
               "ipClass": "structural",
               "observedNulls": 0,
-              "observedPresent": 1174,
+              "observedPresent": 1181,
               "shapeReview": "observed"
             }
           },
@@ -4109,7 +4172,7 @@
             "x-mfm": {
               "ipClass": "structural",
               "observedNulls": 0,
-              "observedPresent": 1174,
+              "observedPresent": 1181,
               "shapeReview": "observed"
             }
           },
@@ -4135,7 +4198,7 @@
                 "zh"
               ],
               "observedNulls": 0,
-              "observedPresent": 1174,
+              "observedPresent": 1181,
               "shapeReview": "observed"
             }
           },
@@ -4147,8 +4210,8 @@
             ],
             "x-mfm": {
               "ipClass": "numeric",
-              "observedNulls": 1166,
-              "observedPresent": 1174,
+              "observedNulls": 1173,
+              "observedPresent": 1181,
               "shapeReview": "observed"
             }
           },
@@ -4158,7 +4221,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 1174,
+              "observedPresent": 1181,
               "relation": {
                 "cardinality": "many-to-one",
                 "meaning": "ownership",
@@ -4178,7 +4241,7 @@
             "x-mfm": {
               "ipClass": "artwork-reference",
               "observedNulls": 0,
-              "observedPresent": 1174,
+              "observedPresent": 1181,
               "shapeReview": "observed"
             }
           }
@@ -4216,7 +4279,7 @@
             "x-mfm": {
               "ipClass": "structural",
               "observedNulls": 0,
-              "observedPresent": 2329,
+              "observedPresent": 2365,
               "shapeReview": "observed"
             }
           },
@@ -4228,8 +4291,8 @@
             ],
             "x-mfm": {
               "ipClass": "identifier",
-              "observedNulls": 2244,
-              "observedPresent": 2329,
+              "observedNulls": 2259,
+              "observedPresent": 2365,
               "relation": {
                 "cardinality": "many-to-one",
                 "meaning": "general",
@@ -4248,8 +4311,8 @@
             "type": "null",
             "x-mfm": {
               "ipClass": "identifier",
-              "observedNulls": 2329,
-              "observedPresent": 2329,
+              "observedNulls": 2365,
+              "observedPresent": 2365,
               "relation": {
                 "cardinality": "many-to-one",
                 "meaning": "general",
@@ -4269,7 +4332,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 2329,
+              "observedPresent": 2365,
               "shapeReview": "observed"
             }
           },
@@ -4279,7 +4342,7 @@
             "x-mfm": {
               "ipClass": "structural",
               "observedNulls": 0,
-              "observedPresent": 2329,
+              "observedPresent": 2365,
               "shapeReview": "observed"
             }
           },
@@ -4289,7 +4352,7 @@
             "x-mfm": {
               "ipClass": "structural",
               "observedNulls": 0,
-              "observedPresent": 2329,
+              "observedPresent": 2365,
               "shapeReview": "observed"
             }
           },
@@ -4299,7 +4362,7 @@
             "x-mfm": {
               "ipClass": "structural",
               "observedNulls": 0,
-              "observedPresent": 2329,
+              "observedPresent": 2365,
               "shapeReview": "observed"
             }
           },
@@ -4309,7 +4372,7 @@
             "x-mfm": {
               "ipClass": "structural",
               "observedNulls": 0,
-              "observedPresent": 2329,
+              "observedPresent": 2365,
               "shapeReview": "observed"
             }
           },
@@ -4335,7 +4398,7 @@
                 "zh"
               ],
               "observedNulls": 0,
-              "observedPresent": 2329,
+              "observedPresent": 2365,
               "shapeReview": "observed"
             }
           }
@@ -4371,7 +4434,7 @@
             "x-mfm": {
               "ipClass": "structural",
               "observedNulls": 0,
-              "observedPresent": 1291,
+              "observedPresent": 1300,
               "shapeReview": "observed"
             }
           },
@@ -4381,7 +4444,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 1291,
+              "observedPresent": 1300,
               "relation": {
                 "cardinality": "many-to-one",
                 "meaning": "eligibility",
@@ -4403,8 +4466,8 @@
             ],
             "x-mfm": {
               "ipClass": "identifier",
-              "observedNulls": 1231,
-              "observedPresent": 1291,
+              "observedNulls": 1240,
+              "observedPresent": 1300,
               "relation": {
                 "cardinality": "many-to-one",
                 "meaning": "eligibility",
@@ -4423,8 +4486,8 @@
             "type": "null",
             "x-mfm": {
               "ipClass": "identifier",
-              "observedNulls": 1291,
-              "observedPresent": 1291,
+              "observedNulls": 1300,
+              "observedPresent": 1300,
               "relation": {
                 "cardinality": null,
                 "meaning": "eligibility",
@@ -4444,7 +4507,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 1291,
+              "observedPresent": 1300,
               "shapeReview": "observed"
             }
           },
@@ -4456,8 +4519,8 @@
             ],
             "x-mfm": {
               "ipClass": "identifier",
-              "observedNulls": 991,
-              "observedPresent": 1291,
+              "observedNulls": 1000,
+              "observedPresent": 1300,
               "relation": {
                 "cardinality": "many-to-one",
                 "meaning": "eligibility",
@@ -4479,8 +4542,8 @@
             ],
             "x-mfm": {
               "ipClass": "identifier",
-              "observedNulls": 991,
-              "observedPresent": 1291,
+              "observedNulls": 1000,
+              "observedPresent": 1300,
               "relation": {
                 "cardinality": "many-to-one",
                 "meaning": "eligibility",
@@ -4524,7 +4587,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 1287,
+              "observedPresent": 1296,
               "relation": {
                 "cardinality": "many-to-many-edge",
                 "edge_peer": "datasheet_bodyguard_group_datasheet.datasheetId",
@@ -4545,7 +4608,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 1287,
+              "observedPresent": 1296,
               "relation": {
                 "cardinality": "many-to-many-edge",
                 "edge_peer": "datasheet_bodyguard_group_datasheet.datasheetBodyguardGroupId",
@@ -4873,7 +4936,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 4560,
+              "observedPresent": 4724,
               "relation": {
                 "cardinality": "many-to-many-edge",
                 "edge_peer": "datasheet_datasheet_ability.datasheetId",
@@ -4894,7 +4957,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 4560,
+              "observedPresent": 4724,
               "relation": {
                 "cardinality": "many-to-many-edge",
                 "edge_peer": "datasheet_datasheet_ability.datasheetAbilityId",
@@ -4915,7 +4978,7 @@
             "x-mfm": {
               "ipClass": "numeric",
               "observedNulls": 0,
-              "observedPresent": 4560,
+              "observedPresent": 4724,
               "shapeReview": "observed"
             }
           },
@@ -4925,7 +4988,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 4560,
+              "observedPresent": 4724,
               "shapeReview": "observed"
             }
           },
@@ -4944,7 +5007,7 @@
                 "en"
               ],
               "observedNulls": 0,
-              "observedPresent": 4560,
+              "observedPresent": 4724,
               "shapeReview": "observed"
             }
           }
@@ -4976,7 +5039,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 1283,
+              "observedPresent": 1291,
               "relation": {
                 "cardinality": "many-to-many-edge",
                 "edge_peer": "datasheet_faction_keyword.factionKeywordId",
@@ -4997,7 +5060,7 @@
             "x-mfm": {
               "ipClass": "numeric",
               "observedNulls": 0,
-              "observedPresent": 1283,
+              "observedPresent": 1291,
               "shapeReview": "observed"
             }
           },
@@ -5007,7 +5070,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 1283,
+              "observedPresent": 1291,
               "relation": {
                 "cardinality": "many-to-many-edge",
                 "edge_peer": "datasheet_faction_keyword.datasheetId",
@@ -5028,7 +5091,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 1283,
+              "observedPresent": 1291,
               "shapeReview": "observed"
             }
           }
@@ -5059,7 +5122,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 403,
+              "observedPresent": 413,
               "relation": {
                 "cardinality": "many-to-one",
                 "meaning": "general",
@@ -5079,7 +5142,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 403,
+              "observedPresent": 413,
               "shapeReview": "observed"
             }
           },
@@ -5089,7 +5152,7 @@
             "x-mfm": {
               "ipClass": "numeric",
               "observedNulls": 0,
-              "observedPresent": 403,
+              "observedPresent": 413,
               "shapeReview": "observed"
             }
           },
@@ -5099,7 +5162,7 @@
             "x-mfm": {
               "ipClass": "numeric",
               "observedNulls": 0,
-              "observedPresent": 403,
+              "observedPresent": 413,
               "shapeReview": "observed"
             }
           }
@@ -5130,7 +5193,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 497,
+              "observedPresent": 499,
               "relation": {
                 "cardinality": "many-to-one",
                 "meaning": "general",
@@ -5150,7 +5213,7 @@
             "x-mfm": {
               "ipClass": "numeric",
               "observedNulls": 0,
-              "observedPresent": 497,
+              "observedPresent": 499,
               "shapeReview": "observed"
             }
           },
@@ -5160,7 +5223,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 497,
+              "observedPresent": 499,
               "shapeReview": "observed"
             }
           },
@@ -5169,8 +5232,8 @@
             "type": "null",
             "x-mfm": {
               "ipClass": "artwork-reference",
-              "observedNulls": 497,
-              "observedPresent": 497,
+              "observedNulls": 499,
+              "observedPresent": 499,
               "shapeReview": "null-only"
             }
           },
@@ -5196,7 +5259,7 @@
                 "zh"
               ],
               "observedNulls": 0,
-              "observedPresent": 497,
+              "observedPresent": 499,
               "shapeReview": "observed"
             }
           }
@@ -5228,7 +5291,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 80,
+              "observedPresent": 77,
               "relation": {
                 "cardinality": "many-to-one",
                 "meaning": "general",
@@ -5248,7 +5311,7 @@
             "x-mfm": {
               "ipClass": "numeric",
               "observedNulls": 0,
-              "observedPresent": 80,
+              "observedPresent": 77,
               "shapeReview": "observed"
             }
           },
@@ -5258,7 +5321,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 80,
+              "observedPresent": 77,
               "shapeReview": "observed"
             }
           },
@@ -5284,7 +5347,7 @@
                 "zh"
               ],
               "observedNulls": 0,
-              "observedPresent": 80,
+              "observedPresent": 77,
               "shapeReview": "observed"
             }
           }
@@ -5315,7 +5378,7 @@
             "x-mfm": {
               "ipClass": "artwork-reference",
               "observedNulls": 0,
-              "observedPresent": 282,
+              "observedPresent": 283,
               "shapeReview": "observed"
             }
           },
@@ -5325,7 +5388,7 @@
             "x-mfm": {
               "ipClass": "numeric",
               "observedNulls": 0,
-              "observedPresent": 282,
+              "observedPresent": 283,
               "shapeReview": "observed"
             }
           },
@@ -5335,7 +5398,7 @@
             "x-mfm": {
               "ipClass": "numeric",
               "observedNulls": 0,
-              "observedPresent": 282,
+              "observedPresent": 283,
               "shapeReview": "observed"
             }
           },
@@ -5345,7 +5408,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 282,
+              "observedPresent": 283,
               "shapeReview": "observed"
             }
           },
@@ -5355,7 +5418,7 @@
             "x-mfm": {
               "ipClass": "structural",
               "observedNulls": 0,
-              "observedPresent": 282,
+              "observedPresent": 283,
               "shapeReview": "observed"
             }
           },
@@ -5365,7 +5428,7 @@
             "x-mfm": {
               "ipClass": "structural",
               "observedNulls": 0,
-              "observedPresent": 282,
+              "observedPresent": 283,
               "shapeReview": "observed"
             }
           },
@@ -5391,7 +5454,7 @@
                 "zh"
               ],
               "observedNulls": 0,
-              "observedPresent": 282,
+              "observedPresent": 283,
               "shapeReview": "observed"
             }
           },
@@ -5400,8 +5463,8 @@
             "type": "null",
             "x-mfm": {
               "ipClass": "structural",
-              "observedNulls": 282,
-              "observedPresent": 282,
+              "observedNulls": 283,
+              "observedPresent": 283,
               "shapeReview": "null-only"
             }
           },
@@ -5411,7 +5474,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 282,
+              "observedPresent": 283,
               "relation": {
                 "cardinality": "many-to-one",
                 "meaning": "ownership",
@@ -5431,7 +5494,7 @@
             "x-mfm": {
               "ipClass": "artwork-reference",
               "observedNulls": 0,
-              "observedPresent": 282,
+              "observedPresent": 283,
               "shapeReview": "observed"
             }
           }
@@ -5687,7 +5750,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 460,
+              "observedPresent": 462,
               "relation": {
                 "cardinality": "many-to-many-edge",
                 "edge_peer": "detachment_faction_keyword.factionKeywordId",
@@ -5708,7 +5771,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 460,
+              "observedPresent": 462,
               "relation": {
                 "cardinality": "many-to-many-edge",
                 "edge_peer": "detachment_faction_keyword.detachmentId",
@@ -5746,7 +5809,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 316,
+              "observedPresent": 309,
               "relation": {
                 "cardinality": "many-to-many-edge",
                 "edge_peer": "detachment_force_disposition.forceDispositionId",
@@ -5767,7 +5830,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 316,
+              "observedPresent": 309,
               "relation": {
                 "cardinality": "many-to-many-edge",
                 "edge_peer": "detachment_force_disposition.detachmentId",
@@ -5864,7 +5927,7 @@
             "x-mfm": {
               "ipClass": "numeric",
               "observedNulls": 0,
-              "observedPresent": 113,
+              "observedPresent": 118,
               "shapeReview": "observed"
             }
           },
@@ -5874,7 +5937,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 113,
+              "observedPresent": 118,
               "relation": {
                 "cardinality": "many-to-many-edge",
                 "edge_peer": "detachment_linked_datasheet.detachmentId",
@@ -5895,7 +5958,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 113,
+              "observedPresent": 118,
               "relation": {
                 "cardinality": "many-to-many-edge",
                 "edge_peer": "detachment_linked_datasheet.datasheetId",
@@ -5916,7 +5979,7 @@
             "x-mfm": {
               "ipClass": "structural",
               "observedNulls": 0,
-              "observedPresent": 113,
+              "observedPresent": 118,
               "shapeReview": "observed"
             }
           }
@@ -6004,7 +6067,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 292,
+              "observedPresent": 293,
               "relation": {
                 "cardinality": "many-to-one",
                 "meaning": "general",
@@ -6024,7 +6087,7 @@
             "x-mfm": {
               "ipClass": "numeric",
               "observedNulls": 0,
-              "observedPresent": 292,
+              "observedPresent": 293,
               "shapeReview": "observed"
             }
           },
@@ -6034,7 +6097,7 @@
             "x-mfm": {
               "ipClass": "structural",
               "observedNulls": 0,
-              "observedPresent": 292,
+              "observedPresent": 293,
               "shapeReview": "observed"
             }
           },
@@ -6044,7 +6107,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 292,
+              "observedPresent": 293,
               "shapeReview": "observed"
             }
           },
@@ -6070,7 +6133,7 @@
                 "zh"
               ],
               "observedNulls": 0,
-              "observedPresent": 292,
+              "observedPresent": 293,
               "shapeReview": "observed"
             }
           }
@@ -6102,7 +6165,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 47,
+              "observedPresent": 48,
               "relation": {
                 "cardinality": "many-to-many-edge",
                 "edge_peer": "detachment_unique_keyword.keywordId",
@@ -6123,7 +6186,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 47,
+              "observedPresent": 48,
               "relation": {
                 "cardinality": "many-to-many-edge",
                 "edge_peer": "detachment_unique_keyword.detachmentId",
@@ -6164,7 +6227,7 @@
             "x-mfm": {
               "ipClass": "numeric",
               "observedNulls": 48,
-              "observedPresent": 869,
+              "observedPresent": 871,
               "shapeReview": "observed"
             }
           },
@@ -6174,7 +6237,7 @@
             "x-mfm": {
               "ipClass": "structural",
               "observedNulls": 0,
-              "observedPresent": 869,
+              "observedPresent": 871,
               "shapeReview": "observed"
             }
           },
@@ -6184,7 +6247,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 869,
+              "observedPresent": 871,
               "relation": {
                 "cardinality": "many-to-one",
                 "meaning": "general",
@@ -6204,7 +6267,7 @@
             "x-mfm": {
               "ipClass": "numeric",
               "observedNulls": 0,
-              "observedPresent": 869,
+              "observedPresent": 871,
               "shapeReview": "observed"
             }
           },
@@ -6214,7 +6277,7 @@
             "x-mfm": {
               "ipClass": "structural",
               "observedNulls": 0,
-              "observedPresent": 869,
+              "observedPresent": 871,
               "shapeReview": "observed"
             }
           },
@@ -6224,7 +6287,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 869,
+              "observedPresent": 871,
               "shapeReview": "observed"
             }
           },
@@ -6234,7 +6297,7 @@
             "x-mfm": {
               "ipClass": "structural",
               "observedNulls": 0,
-              "observedPresent": 869,
+              "observedPresent": 871,
               "shapeReview": "observed"
             }
           },
@@ -6244,7 +6307,7 @@
             "x-mfm": {
               "ipClass": "structural",
               "observedNulls": 0,
-              "observedPresent": 869,
+              "observedPresent": 871,
               "shapeReview": "observed"
             }
           },
@@ -6254,7 +6317,7 @@
             "x-mfm": {
               "ipClass": "structural",
               "observedNulls": 0,
-              "observedPresent": 869,
+              "observedPresent": 871,
               "shapeReview": "observed"
             }
           },
@@ -6264,7 +6327,7 @@
             "x-mfm": {
               "ipClass": "structural",
               "observedNulls": 0,
-              "observedPresent": 869,
+              "observedPresent": 871,
               "shapeReview": "observed"
             }
           },
@@ -6274,7 +6337,7 @@
             "x-mfm": {
               "ipClass": "structural",
               "observedNulls": 0,
-              "observedPresent": 869,
+              "observedPresent": 871,
               "shapeReview": "observed"
             }
           },
@@ -6284,7 +6347,7 @@
             "x-mfm": {
               "ipClass": "numeric",
               "observedNulls": 0,
-              "observedPresent": 869,
+              "observedPresent": 871,
               "shapeReview": "observed"
             }
           },
@@ -6310,7 +6373,7 @@
                 "zh"
               ],
               "observedNulls": 0,
-              "observedPresent": 869,
+              "observedPresent": 871,
               "shapeReview": "observed"
             }
           },
@@ -6320,7 +6383,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 869,
+              "observedPresent": 871,
               "relation": {
                 "cardinality": "many-to-one",
                 "meaning": "ownership",
@@ -6631,8 +6694,8 @@
             ],
             "x-mfm": {
               "ipClass": "identifier",
-              "observedNulls": 835,
-              "observedPresent": 980,
+              "observedNulls": 836,
+              "observedPresent": 983,
               "relation": {
                 "cardinality": "many-to-one",
                 "meaning": "eligibility",
@@ -6652,7 +6715,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 980,
+              "observedPresent": 983,
               "relation": {
                 "cardinality": "many-to-one",
                 "meaning": "eligibility",
@@ -6672,7 +6735,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 980,
+              "observedPresent": 983,
               "shapeReview": "observed"
             }
           }
@@ -6761,7 +6824,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 599,
+              "observedPresent": 602,
               "relation": {
                 "cardinality": "many-to-many-edge",
                 "edge_peer": "enhancement_required_keyword_group_keyword.keywordId",
@@ -6782,7 +6845,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 599,
+              "observedPresent": 602,
               "relation": {
                 "cardinality": "many-to-many-edge",
                 "edge_peer": "enhancement_required_keyword_group_keyword.enhancementRequiredKeywordGroupId",
@@ -7217,7 +7280,7 @@
             "x-mfm": {
               "ipClass": "numeric",
               "observedNulls": 0,
-              "observedPresent": 675,
+              "observedPresent": 981,
               "shapeReview": "observed"
             }
           },
@@ -7227,7 +7290,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 675,
+              "observedPresent": 981,
               "shapeReview": "observed"
             }
           },
@@ -7253,7 +7316,7 @@
                 "zh"
               ],
               "observedNulls": 0,
-              "observedPresent": 675,
+              "observedPresent": 981,
               "shapeReview": "observed"
             }
           },
@@ -7263,7 +7326,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 675,
+              "observedPresent": 981,
               "relation": {
                 "cardinality": "many-to-one",
                 "meaning": "ownership",
@@ -7306,8 +7369,8 @@
             ],
             "x-mfm": {
               "ipClass": "identifier",
-              "observedNulls": 921,
-              "observedPresent": 955,
+              "observedNulls": 1304,
+              "observedPresent": 1355,
               "relation": {
                 "cardinality": "many-to-one",
                 "meaning": "applicability",
@@ -7329,8 +7392,8 @@
             ],
             "x-mfm": {
               "ipClass": "identifier",
-              "observedNulls": 356,
-              "observedPresent": 955,
+              "observedNulls": 482,
+              "observedPresent": 1355,
               "relation": {
                 "cardinality": "many-to-one",
                 "meaning": "applicability",
@@ -7352,8 +7415,8 @@
             ],
             "x-mfm": {
               "ipClass": "identifier",
-              "observedNulls": 903,
-              "observedPresent": 955,
+              "observedNulls": 1268,
+              "observedPresent": 1355,
               "relation": {
                 "cardinality": "many-to-one",
                 "meaning": "applicability",
@@ -7375,8 +7438,8 @@
             ],
             "x-mfm": {
               "ipClass": "identifier",
-              "observedNulls": 897,
-              "observedPresent": 955,
+              "observedNulls": 1286,
+              "observedPresent": 1355,
               "relation": {
                 "cardinality": "many-to-one",
                 "meaning": "applicability",
@@ -7396,7 +7459,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 955,
+              "observedPresent": 1355,
               "relation": {
                 "cardinality": "many-to-one",
                 "meaning": "general",
@@ -7416,7 +7479,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 955,
+              "observedPresent": 1355,
               "shapeReview": "observed"
             }
           },
@@ -7426,7 +7489,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 955,
+              "observedPresent": 1355,
               "relation": {
                 "cardinality": "many-to-one",
                 "meaning": "ownership",
@@ -7448,8 +7511,8 @@
             ],
             "x-mfm": {
               "ipClass": "identifier",
-              "observedNulls": 874,
-              "observedPresent": 955,
+              "observedNulls": 1249,
+              "observedPresent": 1355,
               "relation": {
                 "cardinality": "many-to-one",
                 "meaning": "applicability",
@@ -7471,8 +7534,8 @@
             ],
             "x-mfm": {
               "ipClass": "identifier",
-              "observedNulls": 825,
-              "observedPresent": 955,
+              "observedNulls": 1187,
+              "observedPresent": 1355,
               "relation": {
                 "cardinality": "many-to-one",
                 "meaning": "applicability",
@@ -7726,7 +7789,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 664,
+              "observedPresent": 668,
               "relation": {
                 "cardinality": "many-to-one",
                 "meaning": "general",
@@ -7746,7 +7809,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 664,
+              "observedPresent": 668,
               "shapeReview": "observed"
             }
           },
@@ -7765,7 +7828,7 @@
                 "en"
               ],
               "observedNulls": 0,
-              "observedPresent": 664,
+              "observedPresent": 668,
               "shapeReview": "observed"
             }
           },
@@ -7777,8 +7840,8 @@
             ],
             "x-mfm": {
               "ipClass": "numeric",
-              "observedNulls": 662,
-              "observedPresent": 664,
+              "observedNulls": 666,
+              "observedPresent": 668,
               "shapeReview": "observed"
             }
           },
@@ -7790,8 +7853,8 @@
             ],
             "x-mfm": {
               "ipClass": "identifier",
-              "observedNulls": 662,
-              "observedPresent": 664,
+              "observedNulls": 666,
+              "observedPresent": 668,
               "relation": {
                 "cardinality": "many-to-one",
                 "meaning": "general",
@@ -7813,8 +7876,8 @@
             ],
             "x-mfm": {
               "ipClass": "numeric",
-              "observedNulls": 663,
-              "observedPresent": 664,
+              "observedNulls": 667,
+              "observedPresent": 668,
               "shapeReview": "observed"
             }
           },
@@ -7827,7 +7890,7 @@
             "x-mfm": {
               "ipClass": "numeric",
               "observedNulls": 2,
-              "observedPresent": 664,
+              "observedPresent": 668,
               "shapeReview": "observed"
             }
           }
@@ -7863,8 +7926,8 @@
             ],
             "x-mfm": {
               "ipClass": "identifier",
-              "observedNulls": 1172,
-              "observedPresent": 1173,
+              "observedNulls": 1173,
+              "observedPresent": 1177,
               "relation": {
                 "cardinality": "many-to-one",
                 "meaning": "eligibility",
@@ -7886,8 +7949,8 @@
             ],
             "x-mfm": {
               "ipClass": "identifier",
-              "observedNulls": 1172,
-              "observedPresent": 1173,
+              "observedNulls": 1173,
+              "observedPresent": 1177,
               "relation": {
                 "cardinality": "many-to-one",
                 "meaning": "eligibility",
@@ -7907,7 +7970,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 1173,
+              "observedPresent": 1177,
               "shapeReview": "observed"
             }
           },
@@ -7933,7 +7996,7 @@
                 "zh"
               ],
               "observedNulls": 0,
-              "observedPresent": 1173,
+              "observedPresent": 1177,
               "shapeReview": "observed"
             }
           }
@@ -8134,7 +8197,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 492,
+              "observedPresent": 494,
               "shapeReview": "observed"
             }
           },
@@ -8144,7 +8207,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 492,
+              "observedPresent": 494,
               "relation": {
                 "cardinality": "many-to-one",
                 "meaning": "ownership",
@@ -8183,7 +8246,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 327,
+              "observedPresent": 328,
               "relation": {
                 "cardinality": "many-to-one",
                 "meaning": "ownership",
@@ -8203,7 +8266,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 327,
+              "observedPresent": 328,
               "shapeReview": "observed"
             }
           },
@@ -8213,7 +8276,7 @@
             "x-mfm": {
               "ipClass": "structural",
               "observedNulls": 0,
-              "observedPresent": 327,
+              "observedPresent": 328,
               "shapeReview": "observed"
             }
           },
@@ -8226,7 +8289,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 67,
-              "observedPresent": 327,
+              "observedPresent": 328,
               "relation": {
                 "cardinality": "many-to-one",
                 "meaning": "applicability",
@@ -8267,7 +8330,7 @@
             "x-mfm": {
               "ipClass": "numeric",
               "observedNulls": 0,
-              "observedPresent": 554,
+              "observedPresent": 556,
               "shapeReview": "observed"
             }
           },
@@ -8277,7 +8340,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 554,
+              "observedPresent": 556,
               "shapeReview": "observed"
             }
           },
@@ -8287,7 +8350,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 554,
+              "observedPresent": 556,
               "relation": {
                 "cardinality": "many-to-many-edge",
                 "edge_peer": "limited_wargear_choice_wargear_item.wargearItemId",
@@ -8308,7 +8371,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 554,
+              "observedPresent": 556,
               "relation": {
                 "cardinality": "many-to-many-edge",
                 "edge_peer": "limited_wargear_choice_wargear_item.limitedWargearChoiceId",
@@ -8350,7 +8413,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 5413,
+              "observedPresent": 5433,
               "shapeReview": "observed"
             }
           },
@@ -8360,7 +8423,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 5413,
+              "observedPresent": 5433,
               "relation": {
                 "cardinality": "many-to-one",
                 "meaning": "ownership",
@@ -8399,7 +8462,7 @@
             "x-mfm": {
               "ipClass": "structural",
               "observedNulls": 0,
-              "observedPresent": 2466,
+              "observedPresent": 2479,
               "shapeReview": "observed"
             }
           },
@@ -8409,7 +8472,7 @@
             "x-mfm": {
               "ipClass": "structural",
               "observedNulls": 0,
-              "observedPresent": 2466,
+              "observedPresent": 2479,
               "shapeReview": "observed"
             }
           },
@@ -8419,7 +8482,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 2466,
+              "observedPresent": 2479,
               "relation": {
                 "cardinality": "many-to-one",
                 "meaning": "ownership",
@@ -8439,7 +8502,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 2466,
+              "observedPresent": 2479,
               "shapeReview": "observed"
             }
           },
@@ -8449,7 +8512,7 @@
             "x-mfm": {
               "ipClass": "numeric",
               "observedNulls": 0,
-              "observedPresent": 2466,
+              "observedPresent": 2479,
               "shapeReview": "observed"
             }
           },
@@ -8462,7 +8525,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 17,
-              "observedPresent": 2466,
+              "observedPresent": 2479,
               "relation": {
                 "cardinality": "many-to-one",
                 "meaning": "applicability",
@@ -8505,7 +8568,7 @@
             "x-mfm": {
               "ipClass": "numeric",
               "observedNulls": 0,
-              "observedPresent": 8540,
+              "observedPresent": 8563,
               "shapeReview": "observed"
             }
           },
@@ -8515,7 +8578,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 8540,
+              "observedPresent": 8563,
               "shapeReview": "observed"
             }
           },
@@ -8525,7 +8588,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 8540,
+              "observedPresent": 8563,
               "relation": {
                 "cardinality": "many-to-many-edge",
                 "edge_peer": "loadout_choice_wargear_item.wargearItemId",
@@ -8546,7 +8609,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 8540,
+              "observedPresent": 8563,
               "relation": {
                 "cardinality": "many-to-many-edge",
                 "edge_peer": "loadout_choice_wargear_item.loadoutChoiceId",
@@ -8588,7 +8651,7 @@
             "x-mfm": {
               "ipClass": "structural",
               "observedNulls": 0,
-              "observedPresent": 1593,
+              "observedPresent": 1603,
               "shapeReview": "observed"
             }
           },
@@ -8598,7 +8661,7 @@
             "x-mfm": {
               "ipClass": "structural",
               "observedNulls": 0,
-              "observedPresent": 1593,
+              "observedPresent": 1603,
               "shapeReview": "observed"
             }
           },
@@ -8608,7 +8671,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 1593,
+              "observedPresent": 1603,
               "relation": {
                 "cardinality": "many-to-one",
                 "meaning": "general",
@@ -8628,7 +8691,7 @@
             "x-mfm": {
               "ipClass": "numeric",
               "observedNulls": 0,
-              "observedPresent": 1593,
+              "observedPresent": 1603,
               "shapeReview": "observed"
             }
           },
@@ -8638,7 +8701,7 @@
             "x-mfm": {
               "ipClass": "structural",
               "observedNulls": 0,
-              "observedPresent": 1593,
+              "observedPresent": 1603,
               "shapeReview": "observed"
             }
           },
@@ -8648,7 +8711,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 1593,
+              "observedPresent": 1603,
               "shapeReview": "observed"
             }
           },
@@ -8658,7 +8721,7 @@
             "x-mfm": {
               "ipClass": "structural",
               "observedNulls": 0,
-              "observedPresent": 1593,
+              "observedPresent": 1603,
               "shapeReview": "observed"
             }
           },
@@ -8668,7 +8731,7 @@
             "x-mfm": {
               "ipClass": "structural",
               "observedNulls": 0,
-              "observedPresent": 1593,
+              "observedPresent": 1603,
               "shapeReview": "observed"
             }
           },
@@ -8678,7 +8741,7 @@
             "x-mfm": {
               "ipClass": "numeric",
               "observedNulls": 0,
-              "observedPresent": 1593,
+              "observedPresent": 1603,
               "shapeReview": "observed"
             }
           },
@@ -8704,7 +8767,7 @@
                 "zh"
               ],
               "observedNulls": 0,
-              "observedPresent": 1593,
+              "observedPresent": 1603,
               "shapeReview": "observed"
             }
           },
@@ -8714,7 +8777,7 @@
             "x-mfm": {
               "ipClass": "numeric",
               "observedNulls": 0,
-              "observedPresent": 1593,
+              "observedPresent": 1603,
               "shapeReview": "observed"
             }
           },
@@ -8724,7 +8787,7 @@
             "x-mfm": {
               "ipClass": "numeric",
               "observedNulls": 0,
-              "observedPresent": 1593,
+              "observedPresent": 1603,
               "shapeReview": "observed"
             }
           },
@@ -8734,7 +8797,7 @@
             "x-mfm": {
               "ipClass": "numeric",
               "observedNulls": 0,
-              "observedPresent": 1593,
+              "observedPresent": 1603,
               "shapeReview": "observed"
             }
           },
@@ -8744,7 +8807,7 @@
             "x-mfm": {
               "ipClass": "numeric",
               "observedNulls": 0,
-              "observedPresent": 1593,
+              "observedPresent": 1603,
               "shapeReview": "observed"
             }
           },
@@ -8754,7 +8817,7 @@
             "x-mfm": {
               "ipClass": "structural",
               "observedNulls": 0,
-              "observedPresent": 1593,
+              "observedPresent": 1603,
               "shapeReview": "observed"
             }
           },
@@ -8764,7 +8827,7 @@
             "x-mfm": {
               "ipClass": "numeric",
               "observedNulls": 0,
-              "observedPresent": 1593,
+              "observedPresent": 1603,
               "shapeReview": "observed"
             }
           },
@@ -8774,7 +8837,7 @@
             "x-mfm": {
               "ipClass": "numeric",
               "observedNulls": 0,
-              "observedPresent": 1593,
+              "observedPresent": 1603,
               "shapeReview": "observed"
             }
           }
@@ -8818,7 +8881,7 @@
             "x-mfm": {
               "ipClass": "numeric",
               "observedNulls": 0,
-              "observedPresent": 8568,
+              "observedPresent": 8628,
               "shapeReview": "observed"
             }
           },
@@ -8828,7 +8891,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 8568,
+              "observedPresent": 8628,
               "shapeReview": "observed"
             }
           },
@@ -8838,7 +8901,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 8568,
+              "observedPresent": 8628,
               "relation": {
                 "cardinality": "many-to-many-edge",
                 "edge_peer": "miniature_keyword.miniatureId",
@@ -8859,7 +8922,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 8568,
+              "observedPresent": 8628,
               "relation": {
                 "cardinality": "many-to-many-edge",
                 "edge_peer": "miniature_keyword.keywordId",
@@ -9426,7 +9489,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 25,
-              "observedPresent": 51,
+              "observedPresent": 52,
               "relation": {
                 "cardinality": "many-to-one",
                 "meaning": "applicability",
@@ -9446,7 +9509,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 51,
+              "observedPresent": 52,
               "shapeReview": "observed"
             }
           },
@@ -9472,7 +9535,7 @@
                 "zh"
               ],
               "observedNulls": 0,
-              "observedPresent": 51,
+              "observedPresent": 52,
               "shapeReview": "observed"
             }
           },
@@ -9482,7 +9545,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 51,
+              "observedPresent": 52,
               "relation": {
                 "cardinality": "many-to-one",
                 "meaning": "general",
@@ -9599,7 +9662,7 @@
             "x-mfm": {
               "ipClass": "numeric",
               "observedNulls": 0,
-              "observedPresent": 127,
+              "observedPresent": 129,
               "shapeReview": "observed"
             }
           },
@@ -9609,7 +9672,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 127,
+              "observedPresent": 129,
               "shapeReview": "observed"
             }
           },
@@ -9635,7 +9698,7 @@
                 "zh"
               ],
               "observedNulls": 0,
-              "observedPresent": 127,
+              "observedPresent": 129,
               "shapeReview": "observed"
             }
           },
@@ -9645,7 +9708,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 127,
+              "observedPresent": 129,
               "relation": {
                 "cardinality": "many-to-one",
                 "meaning": "general",
@@ -9686,7 +9749,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 455,
+              "observedPresent": 464,
               "relation": {
                 "cardinality": "many-to-one",
                 "meaning": "general",
@@ -9706,7 +9769,7 @@
             "x-mfm": {
               "ipClass": "structural",
               "observedNulls": 0,
-              "observedPresent": 455,
+              "observedPresent": 464,
               "shapeReview": "observed"
             }
           }
@@ -9733,7 +9796,7 @@
             "x-mfm": {
               "ipClass": "numeric",
               "observedNulls": 0,
-              "observedPresent": 170,
+              "observedPresent": 172,
               "shapeReview": "observed"
             }
           },
@@ -9743,7 +9806,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 170,
+              "observedPresent": 172,
               "shapeReview": "observed"
             }
           },
@@ -9753,7 +9816,7 @@
             "x-mfm": {
               "ipClass": "structural",
               "observedNulls": 0,
-              "observedPresent": 170,
+              "observedPresent": 172,
               "shapeReview": "observed"
             }
           },
@@ -9763,7 +9826,7 @@
             "x-mfm": {
               "ipClass": "structural",
               "observedNulls": 0,
-              "observedPresent": 170,
+              "observedPresent": 172,
               "shapeReview": "observed"
             }
           },
@@ -9773,7 +9836,7 @@
             "x-mfm": {
               "ipClass": "structural",
               "observedNulls": 0,
-              "observedPresent": 170,
+              "observedPresent": 172,
               "shapeReview": "observed"
             }
           },
@@ -9799,7 +9862,7 @@
                 "zh"
               ],
               "observedNulls": 0,
-              "observedPresent": 170,
+              "observedPresent": 172,
               "shapeReview": "observed"
             }
           },
@@ -9809,7 +9872,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 170,
+              "observedPresent": 172,
               "relation": {
                 "cardinality": "many-to-one",
                 "meaning": "general",
@@ -9829,7 +9892,7 @@
             "x-mfm": {
               "ipClass": "numeric",
               "observedNulls": 0,
-              "observedPresent": 170,
+              "observedPresent": 172,
               "shapeReview": "observed"
             }
           }
@@ -9864,7 +9927,7 @@
             "x-mfm": {
               "ipClass": "numeric",
               "observedNulls": 0,
-              "observedPresent": 80,
+              "observedPresent": 81,
               "shapeReview": "observed"
             }
           },
@@ -9876,8 +9939,8 @@
             ],
             "x-mfm": {
               "ipClass": "structural",
-              "observedNulls": 48,
-              "observedPresent": 80,
+              "observedNulls": 47,
+              "observedPresent": 81,
               "shapeReview": "observed"
             }
           },
@@ -9887,7 +9950,7 @@
             "x-mfm": {
               "ipClass": "artwork-reference",
               "observedNulls": 0,
-              "observedPresent": 80,
+              "observedPresent": 81,
               "shapeReview": "observed"
             }
           },
@@ -9900,7 +9963,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 4,
-              "observedPresent": 80,
+              "observedPresent": 81,
               "relation": {
                 "cardinality": "many-to-one",
                 "meaning": "ownership",
@@ -9920,7 +9983,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 80,
+              "observedPresent": 81,
               "shapeReview": "observed"
             }
           },
@@ -9930,7 +9993,7 @@
             "x-mfm": {
               "ipClass": "structural",
               "observedNulls": 0,
-              "observedPresent": 80,
+              "observedPresent": 81,
               "shapeReview": "observed"
             }
           },
@@ -9940,7 +10003,7 @@
             "x-mfm": {
               "ipClass": "structural",
               "observedNulls": 0,
-              "observedPresent": 80,
+              "observedPresent": 81,
               "shapeReview": "observed"
             }
           },
@@ -9950,7 +10013,7 @@
             "x-mfm": {
               "ipClass": "structural",
               "observedNulls": 0,
-              "observedPresent": 80,
+              "observedPresent": 81,
               "shapeReview": "observed"
             }
           },
@@ -9976,7 +10039,7 @@
                 "zh"
               ],
               "observedNulls": 0,
-              "observedPresent": 80,
+              "observedPresent": 81,
               "shapeReview": "observed"
             }
           },
@@ -9988,8 +10051,8 @@
             ],
             "x-mfm": {
               "ipClass": "identifier",
-              "observedNulls": 58,
-              "observedPresent": 80,
+              "observedNulls": 59,
+              "observedPresent": 81,
               "relation": {
                 "cardinality": null,
                 "meaning": "general",
@@ -10015,6 +10078,213 @@
           "isLegends",
           "localisations",
           "productId"
+        ],
+        "type": "object",
+        "x-mfm": {
+          "identity": {
+            "fields": [
+              "id"
+            ],
+            "status": "verified"
+          }
+        }
+      },
+      "publication_art": {
+        "additionalProperties": false,
+        "description": "Defines a publication art gallery entry presented with released content.",
+        "properties": {
+          "displayOrder": {
+            "description": "Orders art entries within their publication.",
+            "type": "integer",
+            "x-mfm": {
+              "ipClass": "numeric",
+              "observedNulls": 0,
+              "observedPresent": 1,
+              "shapeReview": "observed"
+            }
+          },
+          "id": {
+            "description": "Identifies the publication art row.",
+            "type": "string",
+            "x-mfm": {
+              "ipClass": "identifier",
+              "observedNulls": 0,
+              "observedPresent": 1,
+              "shapeReview": "observed"
+            }
+          },
+          "localisations": {
+            "additionalProperties": false,
+            "description": "Maps locale identifiers to publication art display payloads.",
+            "patternProperties": {
+              "^[a-z]{2}(?:-[A-Z]{2})?$": {
+                "$ref": "#/$defs/localisations/publication_art"
+              }
+            },
+            "type": "object",
+            "x-mfm": {
+              "ipClass": "structural",
+              "observedLocales": [
+                "de",
+                "en",
+                "es",
+                "fr",
+                "it",
+                "ja",
+                "ko",
+                "zh"
+              ],
+              "observedNulls": 0,
+              "observedPresent": 1,
+              "shapeReview": "observed"
+            }
+          },
+          "publicationId": {
+            "description": "References the publication that owns the art entry.",
+            "type": "string",
+            "x-mfm": {
+              "ipClass": "identifier",
+              "observedNulls": 0,
+              "observedPresent": 1,
+              "relation": {
+                "cardinality": "many-to-one",
+                "meaning": "ownership",
+                "nullable": false,
+                "source_field": "publicationId",
+                "source_table": "publication_art",
+                "status": "verified",
+                "target_field": "id",
+                "target_table": "publication"
+              },
+              "shapeReview": "observed"
+            }
+          },
+          "publishDate": {
+            "description": "Records the date the publication art entry was published.",
+            "type": "string",
+            "x-mfm": {
+              "ipClass": "structural",
+              "observedNulls": 0,
+              "observedPresent": 1,
+              "shapeReview": "observed"
+            }
+          }
+        },
+        "required": [
+          "displayOrder",
+          "id",
+          "localisations",
+          "publicationId",
+          "publishDate"
+        ],
+        "type": "object",
+        "x-mfm": {
+          "identity": {
+            "fields": [
+              "id"
+            ],
+            "status": "verified"
+          }
+        }
+      },
+      "publication_lore": {
+        "additionalProperties": false,
+        "description": "Defines a publication lore entry presented with released content.",
+        "properties": {
+          "bannerImage": {
+            "description": "References banner artwork for the publication lore entry.",
+            "type": "string",
+            "x-mfm": {
+              "ipClass": "artwork-reference",
+              "observedNulls": 0,
+              "observedPresent": 1,
+              "shapeReview": "observed"
+            }
+          },
+          "displayOrder": {
+            "description": "Orders lore entries within their publication.",
+            "type": "integer",
+            "x-mfm": {
+              "ipClass": "numeric",
+              "observedNulls": 0,
+              "observedPresent": 1,
+              "shapeReview": "observed"
+            }
+          },
+          "id": {
+            "description": "Identifies the publication lore row.",
+            "type": "string",
+            "x-mfm": {
+              "ipClass": "identifier",
+              "observedNulls": 0,
+              "observedPresent": 1,
+              "shapeReview": "observed"
+            }
+          },
+          "localisations": {
+            "additionalProperties": false,
+            "description": "Maps locale identifiers to publication lore display payloads.",
+            "patternProperties": {
+              "^[a-z]{2}(?:-[A-Z]{2})?$": {
+                "$ref": "#/$defs/localisations/publication_lore"
+              }
+            },
+            "type": "object",
+            "x-mfm": {
+              "ipClass": "structural",
+              "observedLocales": [
+                "de",
+                "en",
+                "es",
+                "fr",
+                "it",
+                "ja",
+                "ko",
+                "zh"
+              ],
+              "observedNulls": 0,
+              "observedPresent": 1,
+              "shapeReview": "observed"
+            }
+          },
+          "publicationId": {
+            "description": "References the publication that owns the lore entry.",
+            "type": "string",
+            "x-mfm": {
+              "ipClass": "identifier",
+              "observedNulls": 0,
+              "observedPresent": 1,
+              "relation": {
+                "cardinality": "many-to-one",
+                "meaning": "ownership",
+                "nullable": false,
+                "source_field": "publicationId",
+                "source_table": "publication_lore",
+                "status": "verified",
+                "target_field": "id",
+                "target_table": "publication"
+              },
+              "shapeReview": "observed"
+            }
+          },
+          "publishDate": {
+            "description": "Records the date the publication lore entry was published.",
+            "type": "string",
+            "x-mfm": {
+              "ipClass": "structural",
+              "observedNulls": 0,
+              "observedPresent": 1,
+              "shapeReview": "observed"
+            }
+          }
+        },
+        "required": [
+          "bannerImage",
+          "displayOrder",
+          "id",
+          "localisations",
+          "publicationId",
+          "publishDate"
         ],
         "type": "object",
         "x-mfm": {
@@ -10136,8 +10406,8 @@
             ],
             "x-mfm": {
               "ipClass": "identifier",
-              "observedNulls": 400,
-              "observedPresent": 421,
+              "observedNulls": 404,
+              "observedPresent": 425,
               "relation": {
                 "cardinality": "one-to-one",
                 "meaning": "general",
@@ -10157,7 +10427,7 @@
             "x-mfm": {
               "ipClass": "structural",
               "observedNulls": 0,
-              "observedPresent": 421,
+              "observedPresent": 425,
               "shapeReview": "observed"
             }
           },
@@ -10167,7 +10437,7 @@
             "x-mfm": {
               "ipClass": "numeric",
               "observedNulls": 0,
-              "observedPresent": 421,
+              "observedPresent": 425,
               "shapeReview": "observed"
             }
           },
@@ -10177,7 +10447,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 421,
+              "observedPresent": 425,
               "shapeReview": "observed"
             }
           },
@@ -10203,7 +10473,7 @@
                 "zh"
               ],
               "observedNulls": 0,
-              "observedPresent": 421,
+              "observedPresent": 425,
               "shapeReview": "observed"
             }
           },
@@ -10213,7 +10483,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 421,
+              "observedPresent": 425,
               "relation": {
                 "cardinality": "many-to-one",
                 "meaning": "ownership",
@@ -10235,8 +10505,8 @@
             ],
             "x-mfm": {
               "ipClass": "identifier",
-              "observedNulls": 411,
-              "observedPresent": 421,
+              "observedNulls": 415,
+              "observedPresent": 425,
               "relation": {
                 "cardinality": "one-to-one",
                 "meaning": "applicability",
@@ -10282,8 +10552,8 @@
             ],
             "x-mfm": {
               "ipClass": "identifier",
-              "observedNulls": 1335,
-              "observedPresent": 1747,
+              "observedNulls": 1355,
+              "observedPresent": 1808,
               "relation": {
                 "cardinality": "many-to-one",
                 "meaning": "ownership",
@@ -10305,8 +10575,8 @@
             ],
             "x-mfm": {
               "ipClass": "structural",
-              "observedNulls": 1721,
-              "observedPresent": 1747,
+              "observedNulls": 1782,
+              "observedPresent": 1808,
               "shapeReview": "observed"
             }
           },
@@ -10318,8 +10588,8 @@
             ],
             "x-mfm": {
               "ipClass": "identifier",
-              "observedNulls": 1039,
-              "observedPresent": 1747,
+              "observedNulls": 1098,
+              "observedPresent": 1808,
               "relation": {
                 "cardinality": "many-to-one",
                 "meaning": "ownership",
@@ -10339,7 +10609,7 @@
             "x-mfm": {
               "ipClass": "numeric",
               "observedNulls": 0,
-              "observedPresent": 1747,
+              "observedPresent": 1808,
               "shapeReview": "observed"
             }
           },
@@ -10349,7 +10619,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 1747,
+              "observedPresent": 1808,
               "shapeReview": "observed"
             }
           },
@@ -10361,8 +10631,8 @@
             ],
             "x-mfm": {
               "ipClass": "artwork-reference",
-              "observedNulls": 1626,
-              "observedPresent": 1747,
+              "observedNulls": 1679,
+              "observedPresent": 1808,
               "shapeReview": "observed"
             }
           },
@@ -10388,7 +10658,7 @@
                 "zh"
               ],
               "observedNulls": 0,
-              "observedPresent": 1747,
+              "observedPresent": 1808,
               "shapeReview": "observed"
             }
           },
@@ -10397,8 +10667,8 @@
             "type": "null",
             "x-mfm": {
               "ipClass": "identifier",
-              "observedNulls": 1747,
-              "observedPresent": 1747,
+              "observedNulls": 1808,
+              "observedPresent": 1808,
               "relation": {
                 "cardinality": null,
                 "meaning": "general",
@@ -10417,8 +10687,8 @@
             "type": "null",
             "x-mfm": {
               "ipClass": "identifier",
-              "observedNulls": 1747,
-              "observedPresent": 1747,
+              "observedNulls": 1808,
+              "observedPresent": 1808,
               "relation": {
                 "cardinality": null,
                 "meaning": "general",
@@ -10432,6 +10702,52 @@
               "shapeReview": "null-only"
             }
           },
+          "publicationArtId": {
+            "description": "References the optional publication art entry that presents the component.",
+            "type": [
+              "null",
+              "string"
+            ],
+            "x-mfm": {
+              "ipClass": "identifier",
+              "observedNulls": 1806,
+              "observedPresent": 1808,
+              "relation": {
+                "cardinality": "many-to-one",
+                "meaning": "ownership",
+                "nullable": true,
+                "source_field": "publicationArtId",
+                "source_table": "rule_container_component",
+                "status": "verified",
+                "target_field": "id",
+                "target_table": "publication_art"
+              },
+              "shapeReview": "observed"
+            }
+          },
+          "publicationLoreId": {
+            "description": "References the optional publication lore entry that presents the component.",
+            "type": [
+              "null",
+              "string"
+            ],
+            "x-mfm": {
+              "ipClass": "identifier",
+              "observedNulls": 1807,
+              "observedPresent": 1808,
+              "relation": {
+                "cardinality": "many-to-one",
+                "meaning": "ownership",
+                "nullable": true,
+                "source_field": "publicationLoreId",
+                "source_table": "rule_container_component",
+                "status": "verified",
+                "target_field": "id",
+                "target_table": "publication_lore"
+              },
+              "shapeReview": "observed"
+            }
+          },
           "ruleContainerId": {
             "description": "References the optional rule container that owns the component placement.",
             "type": [
@@ -10440,8 +10756,8 @@
             ],
             "x-mfm": {
               "ipClass": "identifier",
-              "observedNulls": 1120,
-              "observedPresent": 1747,
+              "observedNulls": 1166,
+              "observedPresent": 1808,
               "relation": {
                 "cardinality": "many-to-one",
                 "meaning": "ownership",
@@ -10460,8 +10776,8 @@
             "type": "null",
             "x-mfm": {
               "ipClass": "identifier",
-              "observedNulls": 1747,
-              "observedPresent": 1747,
+              "observedNulls": 1808,
+              "observedPresent": 1808,
               "relation": {
                 "cardinality": null,
                 "meaning": "general",
@@ -10481,7 +10797,7 @@
             "x-mfm": {
               "ipClass": "structural",
               "observedNulls": 0,
-              "observedPresent": 1747,
+              "observedPresent": 1808,
               "shapeReview": "observed"
             }
           }
@@ -10496,6 +10812,8 @@
           "localisations",
           "missionTwistId",
           "objectiveId",
+          "publicationArtId",
+          "publicationLoreId",
           "ruleContainerId",
           "secondaryObjectiveId",
           "type"
@@ -11058,8 +11376,8 @@
             ],
             "x-mfm": {
               "ipClass": "structural",
-              "observedNulls": 481,
-              "observedPresent": 1292,
+              "observedNulls": 484,
+              "observedPresent": 1294,
               "shapeReview": "observed"
             }
           },
@@ -11069,7 +11387,7 @@
             "x-mfm": {
               "ipClass": "numeric",
               "observedNulls": 0,
-              "observedPresent": 1292,
+              "observedPresent": 1294,
               "shapeReview": "observed"
             }
           },
@@ -11081,8 +11399,8 @@
             ],
             "x-mfm": {
               "ipClass": "identifier",
-              "observedNulls": 11,
-              "observedPresent": 1292,
+              "observedNulls": 10,
+              "observedPresent": 1294,
               "relation": {
                 "cardinality": "many-to-one",
                 "meaning": "applicability",
@@ -11102,7 +11420,7 @@
             "x-mfm": {
               "ipClass": "numeric",
               "observedNulls": 0,
-              "observedPresent": 1292,
+              "observedPresent": 1294,
               "shapeReview": "observed"
             }
           },
@@ -11112,7 +11430,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 1292,
+              "observedPresent": 1294,
               "shapeReview": "observed"
             }
           },
@@ -11122,7 +11440,7 @@
             "x-mfm": {
               "ipClass": "structural",
               "observedNulls": 0,
-              "observedPresent": 1292,
+              "observedPresent": 1294,
               "shapeReview": "observed"
             }
           },
@@ -11148,7 +11466,7 @@
                 "zh"
               ],
               "observedNulls": 0,
-              "observedPresent": 1292,
+              "observedPresent": 1294,
               "shapeReview": "observed"
             }
           },
@@ -11158,7 +11476,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 1292,
+              "observedPresent": 1294,
               "relation": {
                 "cardinality": "many-to-one",
                 "meaning": "ownership",
@@ -11180,8 +11498,8 @@
             ],
             "x-mfm": {
               "ipClass": "numeric",
-              "observedNulls": 1290,
-              "observedPresent": 1292,
+              "observedNulls": 1292,
+              "observedPresent": 1294,
               "shapeReview": "observed"
             }
           },
@@ -11191,7 +11509,7 @@
             "x-mfm": {
               "ipClass": "structural",
               "observedNulls": 0,
-              "observedPresent": 1292,
+              "observedPresent": 1294,
               "shapeReview": "observed"
             }
           }
@@ -11228,7 +11546,7 @@
             "x-mfm": {
               "ipClass": "structural",
               "observedNulls": 0,
-              "observedPresent": 1824,
+              "observedPresent": 1826,
               "shapeReview": "observed"
             }
           },
@@ -11238,7 +11556,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 1824,
+              "observedPresent": 1826,
               "relation": {
                 "cardinality": "many-to-one",
                 "meaning": "applicability",
@@ -11275,7 +11593,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 1526,
+              "observedPresent": 1533,
               "relation": {
                 "cardinality": "many-to-one",
                 "meaning": "ownership",
@@ -11295,7 +11613,7 @@
             "x-mfm": {
               "ipClass": "numeric",
               "observedNulls": 0,
-              "observedPresent": 1526,
+              "observedPresent": 1533,
               "shapeReview": "observed"
             }
           },
@@ -11305,7 +11623,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 1526,
+              "observedPresent": 1533,
               "shapeReview": "observed"
             }
           },
@@ -11315,7 +11633,7 @@
             "x-mfm": {
               "ipClass": "structural",
               "observedNulls": 0,
-              "observedPresent": 1526,
+              "observedPresent": 1533,
               "shapeReview": "observed"
             }
           },
@@ -11328,7 +11646,7 @@
             "x-mfm": {
               "ipClass": "numeric",
               "observedNulls": 107,
-              "observedPresent": 1526,
+              "observedPresent": 1533,
               "shapeReview": "observed"
             }
           },
@@ -11340,8 +11658,8 @@
             ],
             "x-mfm": {
               "ipClass": "identifier",
-              "observedNulls": 1493,
-              "observedPresent": 1526,
+              "observedNulls": 1500,
+              "observedPresent": 1533,
               "relation": {
                 "cardinality": "many-to-one",
                 "meaning": "applicability",
@@ -11384,7 +11702,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 2218,
+              "observedPresent": 2228,
               "shapeReview": "observed"
             }
           },
@@ -11394,7 +11712,7 @@
             "x-mfm": {
               "ipClass": "numeric",
               "observedNulls": 0,
-              "observedPresent": 2218,
+              "observedPresent": 2228,
               "shapeReview": "observed"
             }
           },
@@ -11404,7 +11722,7 @@
             "x-mfm": {
               "ipClass": "numeric",
               "observedNulls": 0,
-              "observedPresent": 2218,
+              "observedPresent": 2228,
               "shapeReview": "observed"
             }
           },
@@ -11414,7 +11732,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 2218,
+              "observedPresent": 2228,
               "relation": {
                 "cardinality": "many-to-many-edge",
                 "edge_peer": "unit_composition_miniature.unitCompositionId",
@@ -11435,7 +11753,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 2218,
+              "observedPresent": 2228,
               "relation": {
                 "cardinality": "many-to-many-edge",
                 "edge_peer": "unit_composition_miniature.miniatureId",
@@ -11653,7 +11971,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 4150,
+              "observedPresent": 4174,
               "shapeReview": "observed"
             }
           },
@@ -11679,7 +11997,7 @@
                 "zh"
               ],
               "observedNulls": 0,
-              "observedPresent": 4150,
+              "observedPresent": 4174,
               "shapeReview": "observed"
             }
           },
@@ -11689,7 +12007,7 @@
             "x-mfm": {
               "ipClass": "structural",
               "observedNulls": 0,
-              "observedPresent": 4150,
+              "observedPresent": 4174,
               "shapeReview": "observed"
             }
           },
@@ -11699,7 +12017,7 @@
             "x-mfm": {
               "ipClass": "structural",
               "observedNulls": 0,
-              "observedPresent": 4150,
+              "observedPresent": 4174,
               "shapeReview": "observed"
             }
           }
@@ -11730,7 +12048,7 @@
             "x-mfm": {
               "ipClass": "numeric",
               "observedNulls": 0,
-              "observedPresent": 4485,
+              "observedPresent": 4511,
               "shapeReview": "observed"
             }
           },
@@ -11740,7 +12058,7 @@
             "x-mfm": {
               "ipClass": "numeric",
               "observedNulls": 0,
-              "observedPresent": 4485,
+              "observedPresent": 4511,
               "shapeReview": "observed"
             }
           },
@@ -11752,8 +12070,8 @@
             ],
             "x-mfm": {
               "ipClass": "numeric",
-              "observedNulls": 1740,
-              "observedPresent": 4485,
+              "observedNulls": 1756,
+              "observedPresent": 4511,
               "shapeReview": "observed"
             }
           },
@@ -11763,7 +12081,7 @@
             "x-mfm": {
               "ipClass": "numeric",
               "observedNulls": 0,
-              "observedPresent": 4485,
+              "observedPresent": 4511,
               "shapeReview": "observed"
             }
           },
@@ -11773,7 +12091,7 @@
             "x-mfm": {
               "ipClass": "numeric",
               "observedNulls": 0,
-              "observedPresent": 4485,
+              "observedPresent": 4511,
               "shapeReview": "observed"
             }
           },
@@ -11783,7 +12101,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 4485,
+              "observedPresent": 4511,
               "shapeReview": "observed"
             }
           },
@@ -11809,7 +12127,7 @@
                 "zh"
               ],
               "observedNulls": 0,
-              "observedPresent": 4485,
+              "observedPresent": 4511,
               "shapeReview": "observed"
             }
           },
@@ -11819,7 +12137,7 @@
             "x-mfm": {
               "ipClass": "numeric",
               "observedNulls": 0,
-              "observedPresent": 4485,
+              "observedPresent": 4511,
               "shapeReview": "observed"
             }
           },
@@ -11829,7 +12147,7 @@
             "x-mfm": {
               "ipClass": "numeric",
               "observedNulls": 0,
-              "observedPresent": 4485,
+              "observedPresent": 4511,
               "shapeReview": "observed"
             }
           },
@@ -11839,7 +12157,7 @@
             "x-mfm": {
               "ipClass": "structural",
               "observedNulls": 0,
-              "observedPresent": 4485,
+              "observedPresent": 4511,
               "shapeReview": "observed"
             }
           },
@@ -11849,7 +12167,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 4485,
+              "observedPresent": 4511,
               "relation": {
                 "cardinality": "many-to-one",
                 "meaning": "general",
@@ -11871,8 +12189,8 @@
             ],
             "x-mfm": {
               "ipClass": "numeric",
-              "observedNulls": 2745,
-              "observedPresent": 4485,
+              "observedNulls": 2755,
+              "observedPresent": 4511,
               "shapeReview": "observed"
             }
           }
@@ -11911,7 +12229,7 @@
             "x-mfm": {
               "ipClass": "numeric",
               "observedNulls": 0,
-              "observedPresent": 5312,
+              "observedPresent": 5342,
               "shapeReview": "observed"
             }
           },
@@ -11921,7 +12239,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 5312,
+              "observedPresent": 5342,
               "shapeReview": "observed"
             }
           },
@@ -11931,7 +12249,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 5312,
+              "observedPresent": 5342,
               "relation": {
                 "cardinality": "many-to-many-edge",
                 "edge_peer": "wargear_item_profile_wargear_ability.wargearItemProfileId",
@@ -11952,7 +12270,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 5312,
+              "observedPresent": 5342,
               "relation": {
                 "cardinality": "many-to-many-edge",
                 "edge_peer": "wargear_item_profile_wargear_ability.wargearAbilityId",
@@ -11994,7 +12312,7 @@
             "x-mfm": {
               "ipClass": "numeric",
               "observedNulls": 0,
-              "observedPresent": 480,
+              "observedPresent": 481,
               "shapeReview": "observed"
             }
           },
@@ -12006,8 +12324,8 @@
             ],
             "x-mfm": {
               "ipClass": "numeric",
-              "observedNulls": 463,
-              "observedPresent": 480,
+              "observedNulls": 464,
+              "observedPresent": 481,
               "shapeReview": "observed"
             }
           },
@@ -12017,7 +12335,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 480,
+              "observedPresent": 481,
               "shapeReview": "observed"
             }
           },
@@ -12027,7 +12345,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 480,
+              "observedPresent": 481,
               "relation": {
                 "cardinality": "many-to-one",
                 "meaning": "general",
@@ -12047,7 +12365,7 @@
             "x-mfm": {
               "ipClass": "numeric",
               "observedNulls": 0,
-              "observedPresent": 480,
+              "observedPresent": 481,
               "shapeReview": "observed"
             }
           }
@@ -12079,7 +12397,7 @@
             "x-mfm": {
               "ipClass": "numeric",
               "observedNulls": 0,
-              "observedPresent": 6334,
+              "observedPresent": 6357,
               "shapeReview": "observed"
             }
           },
@@ -12089,7 +12407,7 @@
             "x-mfm": {
               "ipClass": "numeric",
               "observedNulls": 0,
-              "observedPresent": 6334,
+              "observedPresent": 6357,
               "shapeReview": "observed"
             }
           },
@@ -12099,7 +12417,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 6334,
+              "observedPresent": 6357,
               "shapeReview": "observed"
             }
           },
@@ -12109,7 +12427,7 @@
             "x-mfm": {
               "ipClass": "structural",
               "observedNulls": 0,
-              "observedPresent": 6334,
+              "observedPresent": 6357,
               "shapeReview": "observed"
             }
           },
@@ -12119,7 +12437,7 @@
             "x-mfm": {
               "ipClass": "numeric",
               "observedNulls": 0,
-              "observedPresent": 6334,
+              "observedPresent": 6357,
               "shapeReview": "observed"
             }
           },
@@ -12129,7 +12447,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 6334,
+              "observedPresent": 6357,
               "relation": {
                 "cardinality": "many-to-one",
                 "meaning": "general",
@@ -12149,7 +12467,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 6334,
+              "observedPresent": 6357,
               "relation": {
                 "cardinality": "many-to-one",
                 "meaning": "ownership",
@@ -12193,7 +12511,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 3053,
+              "observedPresent": 3068,
               "relation": {
                 "cardinality": "many-to-one",
                 "meaning": "ownership",
@@ -12213,7 +12531,7 @@
             "x-mfm": {
               "ipClass": "numeric",
               "observedNulls": 0,
-              "observedPresent": 3053,
+              "observedPresent": 3068,
               "shapeReview": "observed"
             }
           },
@@ -12223,7 +12541,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 3053,
+              "observedPresent": 3068,
               "shapeReview": "observed"
             }
           },
@@ -12233,7 +12551,7 @@
             "x-mfm": {
               "ipClass": "structural",
               "observedNulls": 0,
-              "observedPresent": 3053,
+              "observedPresent": 3068,
               "shapeReview": "observed"
             }
           },
@@ -12259,7 +12577,7 @@
                 "zh"
               ],
               "observedNulls": 0,
-              "observedPresent": 3053,
+              "observedPresent": 3068,
               "shapeReview": "observed"
             }
           },
@@ -12272,7 +12590,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 17,
-              "observedPresent": 3053,
+              "observedPresent": 3068,
               "relation": {
                 "cardinality": "many-to-one",
                 "meaning": "applicability",
@@ -12315,7 +12633,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 1411,
+              "observedPresent": 1416,
               "relation": {
                 "cardinality": "many-to-one",
                 "meaning": "ownership",
@@ -12335,7 +12653,7 @@
             "x-mfm": {
               "ipClass": "numeric",
               "observedNulls": 0,
-              "observedPresent": 1411,
+              "observedPresent": 1416,
               "shapeReview": "observed"
             }
           },
@@ -12345,7 +12663,7 @@
             "x-mfm": {
               "ipClass": "identifier",
               "observedNulls": 0,
-              "observedPresent": 1411,
+              "observedPresent": 1416,
               "shapeReview": "observed"
             }
           },
@@ -12371,7 +12689,7 @@
                 "zh"
               ],
               "observedNulls": 0,
-              "observedPresent": 1411,
+              "observedPresent": 1416,
               "shapeReview": "observed"
             }
           }
@@ -12485,7 +12803,7 @@
           },
           "type": "array",
           "x-mfm": {
-            "observedRows": 336,
+            "observedRows": 335,
             "rowShape": "observed"
           }
         },
@@ -12495,7 +12813,7 @@
           },
           "type": "array",
           "x-mfm": {
-            "observedRows": 54,
+            "observedRows": 60,
             "rowShape": "observed"
           }
         },
@@ -12545,7 +12863,7 @@
           },
           "type": "array",
           "x-mfm": {
-            "observedRows": 42,
+            "observedRows": 39,
             "rowShape": "observed"
           }
         },
@@ -12555,7 +12873,7 @@
           },
           "type": "array",
           "x-mfm": {
-            "observedRows": 35,
+            "observedRows": 36,
             "rowShape": "observed"
           }
         },
@@ -12574,7 +12892,7 @@
           },
           "type": "array",
           "x-mfm": {
-            "observedRows": 109,
+            "observedRows": 130,
             "rowShape": "observed"
           }
         },
@@ -12604,7 +12922,7 @@
           },
           "type": "array",
           "x-mfm": {
-            "observedRows": 52,
+            "observedRows": 64,
             "rowShape": "observed"
           }
         },
@@ -12614,7 +12932,7 @@
           },
           "type": "array",
           "x-mfm": {
-            "observedRows": 1334,
+            "observedRows": 1344,
             "rowShape": "observed"
           }
         },
@@ -12624,7 +12942,7 @@
           },
           "type": "array",
           "x-mfm": {
-            "observedRows": 3192,
+            "observedRows": 3205,
             "rowShape": "observed"
           }
         },
@@ -12664,7 +12982,7 @@
           },
           "type": "array",
           "x-mfm": {
-            "observedRows": 345,
+            "observedRows": 352,
             "rowShape": "observed"
           }
         },
@@ -12674,7 +12992,7 @@
           },
           "type": "array",
           "x-mfm": {
-            "observedRows": 1174,
+            "observedRows": 1181,
             "rowShape": "observed"
           }
         },
@@ -12684,7 +13002,7 @@
           },
           "type": "array",
           "x-mfm": {
-            "observedRows": 2329,
+            "observedRows": 2365,
             "rowShape": "observed"
           }
         },
@@ -12694,7 +13012,7 @@
           },
           "type": "array",
           "x-mfm": {
-            "observedRows": 1291,
+            "observedRows": 1300,
             "rowShape": "observed"
           }
         },
@@ -12704,7 +13022,7 @@
           },
           "type": "array",
           "x-mfm": {
-            "observedRows": 1287,
+            "observedRows": 1296,
             "rowShape": "observed"
           }
         },
@@ -12754,7 +13072,7 @@
           },
           "type": "array",
           "x-mfm": {
-            "observedRows": 4560,
+            "observedRows": 4724,
             "rowShape": "observed"
           }
         },
@@ -12764,7 +13082,7 @@
           },
           "type": "array",
           "x-mfm": {
-            "observedRows": 1283,
+            "observedRows": 1291,
             "rowShape": "observed"
           }
         },
@@ -12774,7 +13092,7 @@
           },
           "type": "array",
           "x-mfm": {
-            "observedRows": 403,
+            "observedRows": 413,
             "rowShape": "observed"
           }
         },
@@ -12784,7 +13102,7 @@
           },
           "type": "array",
           "x-mfm": {
-            "observedRows": 497,
+            "observedRows": 499,
             "rowShape": "observed"
           }
         },
@@ -12794,7 +13112,7 @@
           },
           "type": "array",
           "x-mfm": {
-            "observedRows": 80,
+            "observedRows": 77,
             "rowShape": "observed"
           }
         },
@@ -12804,7 +13122,7 @@
           },
           "type": "array",
           "x-mfm": {
-            "observedRows": 282,
+            "observedRows": 283,
             "rowShape": "observed"
           }
         },
@@ -12853,7 +13171,7 @@
           },
           "type": "array",
           "x-mfm": {
-            "observedRows": 460,
+            "observedRows": 462,
             "rowShape": "observed"
           }
         },
@@ -12863,7 +13181,7 @@
           },
           "type": "array",
           "x-mfm": {
-            "observedRows": 316,
+            "observedRows": 309,
             "rowShape": "observed"
           }
         },
@@ -12883,7 +13201,7 @@
           },
           "type": "array",
           "x-mfm": {
-            "observedRows": 113,
+            "observedRows": 118,
             "rowShape": "observed"
           }
         },
@@ -12912,7 +13230,7 @@
           },
           "type": "array",
           "x-mfm": {
-            "observedRows": 292,
+            "observedRows": 293,
             "rowShape": "observed"
           }
         },
@@ -12922,7 +13240,7 @@
           },
           "type": "array",
           "x-mfm": {
-            "observedRows": 47,
+            "observedRows": 48,
             "rowShape": "observed"
           }
         },
@@ -12932,7 +13250,7 @@
           },
           "type": "array",
           "x-mfm": {
-            "observedRows": 869,
+            "observedRows": 871,
             "rowShape": "observed"
           }
         },
@@ -13000,7 +13318,7 @@
           },
           "type": "array",
           "x-mfm": {
-            "observedRows": 980,
+            "observedRows": 983,
             "rowShape": "observed"
           }
         },
@@ -13020,7 +13338,7 @@
           },
           "type": "array",
           "x-mfm": {
-            "observedRows": 599,
+            "observedRows": 602,
             "rowShape": "observed"
           }
         },
@@ -13089,7 +13407,7 @@
           },
           "type": "array",
           "x-mfm": {
-            "observedRows": 675,
+            "observedRows": 981,
             "rowShape": "observed"
           }
         },
@@ -13099,7 +13417,7 @@
           },
           "type": "array",
           "x-mfm": {
-            "observedRows": 955,
+            "observedRows": 1355,
             "rowShape": "observed"
           }
         },
@@ -13139,7 +13457,7 @@
           },
           "type": "array",
           "x-mfm": {
-            "observedRows": 664,
+            "observedRows": 668,
             "rowShape": "observed"
           }
         },
@@ -13149,7 +13467,7 @@
           },
           "type": "array",
           "x-mfm": {
-            "observedRows": 1173,
+            "observedRows": 1177,
             "rowShape": "observed"
           }
         },
@@ -13179,7 +13497,7 @@
           },
           "type": "array",
           "x-mfm": {
-            "observedRows": 492,
+            "observedRows": 494,
             "rowShape": "observed"
           }
         },
@@ -13189,7 +13507,7 @@
           },
           "type": "array",
           "x-mfm": {
-            "observedRows": 327,
+            "observedRows": 328,
             "rowShape": "observed"
           }
         },
@@ -13199,7 +13517,7 @@
           },
           "type": "array",
           "x-mfm": {
-            "observedRows": 554,
+            "observedRows": 556,
             "rowShape": "observed"
           }
         },
@@ -13209,7 +13527,7 @@
           },
           "type": "array",
           "x-mfm": {
-            "observedRows": 5413,
+            "observedRows": 5433,
             "rowShape": "observed"
           }
         },
@@ -13219,7 +13537,7 @@
           },
           "type": "array",
           "x-mfm": {
-            "observedRows": 2466,
+            "observedRows": 2479,
             "rowShape": "observed"
           }
         },
@@ -13229,7 +13547,7 @@
           },
           "type": "array",
           "x-mfm": {
-            "observedRows": 8540,
+            "observedRows": 8563,
             "rowShape": "observed"
           }
         },
@@ -13239,7 +13557,7 @@
           },
           "type": "array",
           "x-mfm": {
-            "observedRows": 1593,
+            "observedRows": 1603,
             "rowShape": "observed"
           }
         },
@@ -13249,7 +13567,7 @@
           },
           "type": "array",
           "x-mfm": {
-            "observedRows": 8568,
+            "observedRows": 8628,
             "rowShape": "observed"
           }
         },
@@ -13391,7 +13709,7 @@
           },
           "type": "array",
           "x-mfm": {
-            "observedRows": 51,
+            "observedRows": 52,
             "rowShape": "observed"
           }
         },
@@ -13411,7 +13729,7 @@
           },
           "type": "array",
           "x-mfm": {
-            "observedRows": 127,
+            "observedRows": 129,
             "rowShape": "observed"
           }
         },
@@ -13421,7 +13739,7 @@
           },
           "type": "array",
           "x-mfm": {
-            "observedRows": 455,
+            "observedRows": 464,
             "rowShape": "observed"
           }
         },
@@ -13431,7 +13749,7 @@
           },
           "type": "array",
           "x-mfm": {
-            "observedRows": 170,
+            "observedRows": 172,
             "rowShape": "observed"
           }
         },
@@ -13441,7 +13759,27 @@
           },
           "type": "array",
           "x-mfm": {
-            "observedRows": 80,
+            "observedRows": 81,
+            "rowShape": "observed"
+          }
+        },
+        "publication_art": {
+          "items": {
+            "$ref": "#/$defs/tables/publication_art"
+          },
+          "type": "array",
+          "x-mfm": {
+            "observedRows": 1,
+            "rowShape": "observed"
+          }
+        },
+        "publication_lore": {
+          "items": {
+            "$ref": "#/$defs/tables/publication_lore"
+          },
+          "type": "array",
+          "x-mfm": {
+            "observedRows": 1,
             "rowShape": "observed"
           }
         },
@@ -13461,7 +13799,7 @@
           },
           "type": "array",
           "x-mfm": {
-            "observedRows": 421,
+            "observedRows": 425,
             "rowShape": "observed"
           }
         },
@@ -13471,7 +13809,7 @@
           },
           "type": "array",
           "x-mfm": {
-            "observedRows": 1747,
+            "observedRows": 1808,
             "rowShape": "observed"
           }
         },
@@ -13558,7 +13896,7 @@
           },
           "type": "array",
           "x-mfm": {
-            "observedRows": 1292,
+            "observedRows": 1294,
             "rowShape": "observed"
           }
         },
@@ -13568,7 +13906,7 @@
           },
           "type": "array",
           "x-mfm": {
-            "observedRows": 1824,
+            "observedRows": 1826,
             "rowShape": "observed"
           }
         },
@@ -13578,7 +13916,7 @@
           },
           "type": "array",
           "x-mfm": {
-            "observedRows": 1526,
+            "observedRows": 1533,
             "rowShape": "observed"
           }
         },
@@ -13588,7 +13926,7 @@
           },
           "type": "array",
           "x-mfm": {
-            "observedRows": 2218,
+            "observedRows": 2228,
             "rowShape": "observed"
           }
         },
@@ -13628,7 +13966,7 @@
           },
           "type": "array",
           "x-mfm": {
-            "observedRows": 4150,
+            "observedRows": 4174,
             "rowShape": "observed"
           }
         },
@@ -13638,7 +13976,7 @@
           },
           "type": "array",
           "x-mfm": {
-            "observedRows": 4485,
+            "observedRows": 4511,
             "rowShape": "observed"
           }
         },
@@ -13648,7 +13986,7 @@
           },
           "type": "array",
           "x-mfm": {
-            "observedRows": 5312,
+            "observedRows": 5342,
             "rowShape": "observed"
           }
         },
@@ -13658,7 +13996,7 @@
           },
           "type": "array",
           "x-mfm": {
-            "observedRows": 480,
+            "observedRows": 481,
             "rowShape": "observed"
           }
         },
@@ -13668,7 +14006,7 @@
           },
           "type": "array",
           "x-mfm": {
-            "observedRows": 6334,
+            "observedRows": 6357,
             "rowShape": "observed"
           }
         },
@@ -13678,7 +14016,7 @@
           },
           "type": "array",
           "x-mfm": {
-            "observedRows": 3053,
+            "observedRows": 3068,
             "rowShape": "observed"
           }
         },
@@ -13688,7 +14026,7 @@
           },
           "type": "array",
           "x-mfm": {
-            "observedRows": 1411,
+            "observedRows": 1416,
             "rowShape": "observed"
           }
         }
@@ -13800,6 +14138,8 @@
         "primary_mission_objective_scorable_period",
         "primary_mission_objective_scoring",
         "publication",
+        "publication_art",
+        "publication_lore",
         "restriction_group_detachment_limit",
         "rule_container",
         "rule_container_component",
@@ -13868,6 +14208,6 @@
   "type": "object",
   "x-mfm": {
     "catalogVersion": 1,
-    "dataVersion": 995
+    "dataVersion": 1008
   }
 }
