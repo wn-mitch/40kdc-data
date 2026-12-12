@@ -74,7 +74,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -167,7 +167,7 @@
     },
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -261,7 +261,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -404,7 +404,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -503,7 +503,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -592,7 +592,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -690,7 +690,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -805,7 +805,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -913,7 +913,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -984,7 +984,7 @@
     "points": [
       {
         "models": 10,
-        "cost": 70
+        "cost": 65
       }
     ],
     "keywords": [
@@ -1036,7 +1036,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1084,7 +1084,7 @@
     "points": [
       {
         "models": 2,
-        "cost": 240
+        "cost": 250
       }
     ],
     "keywords": [
@@ -1130,7 +1130,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1224,7 +1224,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1348,7 +1348,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1438,7 +1438,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1485,13 +1485,13 @@
     "points": [
       {
         "models": 1,
-        "cost": 375,
+        "cost": 360,
         "unit_count_min": 1,
         "unit_count_max": 1
       },
       {
         "models": 1,
-        "cost": 400,
+        "cost": 385,
         "unit_count_min": 2,
         "unit_count_max": null
       }
@@ -1546,7 +1546,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1626,7 +1626,7 @@
     },
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1703,7 +1703,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1750,7 +1750,7 @@
     "points": [
       {
         "models": 1,
-        "cost": 50
+        "cost": 40
       }
     ],
     "keywords": [
@@ -1796,7 +1796,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1835,13 +1835,13 @@
     "points": [
       {
         "models": 1,
-        "cost": 190,
+        "cost": 180,
         "unit_count_min": 1,
         "unit_count_max": 2
       },
       {
         "models": 1,
-        "cost": 220,
+        "cost": 210,
         "unit_count_min": 3,
         "unit_count_max": null
       }
@@ -1894,7 +1894,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1969,14 +1969,15 @@
     "ability_ids": [
       "independent-power-tau-empire",
       "leader",
-      "puretides-teachings-tau-empire",
       "way-of-the-short-blade-tau-empire",
       "deep-strike",
-      "for-the-greater-good-tau-empire"
+      "for-the-greater-good-tau-empire",
+      "strategic-commander-tau-empire",
+      "tactical-leader-tau-empire"
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2058,7 +2059,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2141,11 +2142,12 @@
       "supreme-commander-tau-empire",
       "stealth",
       "infiltrators",
-      "for-the-greater-good-tau-empire"
+      "for-the-greater-good-tau-empire",
+      "strategic-commander-tau-empire"
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2244,7 +2246,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2338,7 +2340,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2422,7 +2424,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2501,7 +2503,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2601,11 +2603,12 @@
         "id": "weapon-support-system-tau-empire",
         "wargear": "weapon-support-system"
       },
-      "for-the-greater-good-tau-empire"
+      "for-the-greater-good-tau-empire",
+      "strategic-commander-tau-empire"
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2721,7 +2724,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2800,7 +2803,7 @@
     },
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2931,7 +2934,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -3036,11 +3039,12 @@
         "id": "weapon-support-system-tau-empire",
         "wargear": "weapon-support-system"
       },
-      "for-the-greater-good-tau-empire"
+      "for-the-greater-good-tau-empire",
+      "strategic-commander-tau-empire"
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -3117,7 +3121,7 @@
     "points": [
       {
         "models": 1,
-        "cost": 50
+        "cost": 40
       }
     ],
     "keywords": [
@@ -3161,7 +3165,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -3242,7 +3246,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -3334,7 +3338,7 @@
     },
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -3411,7 +3415,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -3505,7 +3509,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -3585,7 +3589,7 @@
     },
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -3677,7 +3681,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -3773,7 +3777,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -3855,7 +3859,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -3935,17 +3939,17 @@
     "ability_ids": [
       "leader",
       "root-of-honour-tau-empire",
-      "war-leader-tau-empire",
       "stealth",
       "infiltrators",
       {
         "id": "scouts",
         "value": 7
-      }
+      },
+      "tactical-leader-tau-empire"
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -4026,7 +4030,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -4104,7 +4108,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,

@@ -647,27 +647,99 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "1a8c79f0b21f00a92f01de2ed1986619e1fe8468128fa71630e02ed6617bc869",
+    "source_digest": "fa649496039baa794b95b9466c022fe38ecb345c0019fd3792a0bb7e54a03767",
     "version": "2025-q3",
     "effect": {
-      "type": "cost-modifier",
-      "target": "this-model",
-      "modifier": {
-        "of": "stratagem",
-        "operation": "set",
-        "amount": 0,
-        "applies_to": "targeting-this-unit"
-      }
+      "type": "sequence",
+      "steps": [
+        {
+          "type": "ability-part",
+          "trigger": {
+            "event": "battle-started",
+            "optional": true
+          },
+          "effect": {
+            "type": "marker",
+            "target": "this-unit",
+            "modifier": {
+              "label": "homing-beacon-token",
+              "operation": "place"
+            }
+          }
+        },
+        {
+          "type": "ability-part",
+          "trigger": {
+            "event": "used",
+            "filter": {
+              "kind": "stratagem",
+              "id": "rapid-ingress"
+            },
+            "subject": {
+              "owner": "friendly"
+            },
+            "optional": true
+          },
+          "effect": {
+            "type": "sequence",
+            "steps": [
+              {
+                "type": "cost-modifier",
+                "target": "stratagem-target",
+                "modifier": {
+                  "of": "stratagem",
+                  "operation": "set",
+                  "amount": 0,
+                  "applies_to": "the-triggering-use"
+                }
+              },
+              {
+                "type": "set-up",
+                "target": "stratagem-target",
+                "modifier": {
+                  "to": "battlefield",
+                  "min_enemy_distance": {
+                    "inches": 8
+                  },
+                  "mandatory": true,
+                  "near": [
+                    {
+                      "of": "this-unit",
+                      "range": {
+                        "inches": 3
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "type": "marker",
+                "target": "this-unit",
+                "modifier": {
+                  "label": "homing-beacon-token",
+                  "operation": "remove"
+                }
+              }
+            ]
+          },
+          "duration": "resolution"
+        }
+      ]
     },
     "scope": {
-      "duration": "one-use"
+      "duration": "permanent"
     },
     "unit_ids": [
       "stealth-battlesuits"
     ],
     "ability_type": "unit",
-    "behavior": "activated",
-    "faction_id": "tau-empire"
+    "behavior": "reactive",
+    "faction_id": "tau-empire",
+    "usage": {
+      "frequency": "n-per-battle",
+      "count": 1,
+      "per": "unit"
+    }
   },
   {
     "ability_id": "pulse-bombs-tau-empire",
@@ -2505,65 +2577,6 @@
     "faction_id": "tau-empire"
   },
   {
-    "ability_id": "puretides-teachings-tau-empire",
-    "name": "Puretide’s Teachings",
-    "authored_by": "40kdc-community",
-    "game_version": {
-      "edition": "11th",
-      "dataslate": "2026-10-14"
-    },
-    "source_digest": "98fc5d0ec136db92dbaf4239c7ea51df203850797714bd06c55387dada576772",
-    "version": "2025-q3",
-    "effect": {
-      "type": "conditional",
-      "condition": {
-        "type": "matches",
-        "parameters": {
-          "subject": "this-unit",
-          "filter": {
-            "has_ability": [
-              "my-will-be-done-necrons"
-            ]
-          }
-        }
-      },
-      "effect": {
-        "type": "cost-modifier",
-        "target": "this-unit",
-        "modifier": {
-          "of": "stratagem",
-          "operation": "decrease",
-          "amount": 1,
-          "applies_to": "the-triggering-use"
-        }
-      }
-    },
-    "scope": {
-      "duration": "permanent"
-    },
-    "unit_ids": [
-      "commander-farsight"
-    ],
-    "ability_type": "unit",
-    "behavior": "reactive",
-    "faction_id": "tau-empire",
-    "trigger": {
-      "event": "targets-selected",
-      "subject": {
-        "owner": "friendly"
-      },
-      "filter": {
-        "kind": "stratagem"
-      },
-      "object": "this-unit",
-      "optional": true
-    },
-    "usage": {
-      "frequency": "once-per-battle-round",
-      "per": "army"
-    }
-  },
-  {
     "ability_id": "independent-power-tau-empire",
     "name": "Independent Power",
     "authored_by": "40kdc-community",
@@ -4214,65 +4227,6 @@
     "faction_id": "tau-empire"
   },
   {
-    "ability_id": "war-leader-tau-empire",
-    "name": "War Leader",
-    "authored_by": "40kdc-community",
-    "game_version": {
-      "edition": "11th",
-      "dataslate": "2026-10-14"
-    },
-    "source_digest": "98fc5d0ec136db92dbaf4239c7ea51df203850797714bd06c55387dada576772",
-    "version": "2025-q3",
-    "effect": {
-      "type": "conditional",
-      "condition": {
-        "type": "matches",
-        "parameters": {
-          "subject": "this-unit",
-          "filter": {
-            "has_ability": [
-              "war-leader-tau-empire"
-            ]
-          }
-        }
-      },
-      "effect": {
-        "type": "cost-modifier",
-        "target": "this-unit",
-        "modifier": {
-          "of": "stratagem",
-          "operation": "decrease",
-          "amount": 1,
-          "applies_to": "the-triggering-use"
-        }
-      }
-    },
-    "scope": {
-      "duration": "permanent"
-    },
-    "unit_ids": [
-      "kroot-war-shaper"
-    ],
-    "ability_type": "unit",
-    "behavior": "reactive",
-    "faction_id": "tau-empire",
-    "trigger": {
-      "event": "targets-selected",
-      "subject": {
-        "owner": "friendly"
-      },
-      "filter": {
-        "kind": "stratagem"
-      },
-      "object": "this-unit",
-      "optional": true
-    },
-    "usage": {
-      "frequency": "once-per-battle-round",
-      "per": "army"
-    }
-  },
-  {
     "ability_id": "root-of-honour-tau-empire",
     "name": "Root of Honour",
     "authored_by": "40kdc-community",
@@ -5333,7 +5287,7 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "7fb05a19053dd3fb2e69d8c62f152791a705b75921ae2b33d71acbaffbdf8c97",
+    "source_digest": "f1c84ce46a3881a9d910294fb31a9b2d78538b61d601d7bc5603fe470962c7ba",
     "version": "2025-q3",
     "supersedes": null,
     "unit_ids": [],
@@ -5991,7 +5945,7 @@
       "edition": "11th",
       "dataslate": "2026-10-14"
     },
-    "source_digest": "3e2a7e9835fe73b65456a4799c1c6ac5b228347e7e4c18f1199e7461e129dc00",
+    "source_digest": "a2f946fd2306ecb0ef958e8481d69a6fb53d3f0ef54e99300ed8d8dc08c1a529",
     "version": "2025-q3",
     "supersedes": null,
     "unit_ids": [],
@@ -6062,7 +6016,7 @@
                               "within": {
                                 "of": "this-unit",
                                 "range": {
-                                  "inches": 12
+                                  "inches": 24
                                 }
                               }
                             }
@@ -6115,6 +6069,7 @@
                 "owner": "friendly",
                 "any_of": [
                   "GHOSTKEEL BATTLESUIT",
+                  "PATHFINDER TEAM",
                   "STEALTH BATTLESUITS"
                 ]
               },
@@ -6131,7 +6086,7 @@
                     "target": "friendly-within-aura",
                     "modifier": {
                       "range": {
-                        "inches": 6
+                        "inches": 9
                       },
                       "effect": {
                         "type": "rule-state",
@@ -7903,7 +7858,7 @@
       "edition": "11th",
       "dataslate": "2026-10-14"
     },
-    "source_digest": "8897ac4b313e677eea8959c6643e9f8536ceb380fb4abb2e9cd4ac1f66dcb14e",
+    "source_digest": "93a1244af98b77b0383b5103900a078d4723b05ac68a1b9f2c066321d780c815",
     "version": "2025-q3",
     "supersedes": null,
     "unit_ids": [],
@@ -7927,7 +7882,7 @@
           "modifier": {
             "roll": "charge",
             "operation": "subtract",
-            "value": 2
+            "value": 1
           }
         }
       ]
@@ -7941,7 +7896,7 @@
         "GRENADES"
       ]
     },
-    "community_notes": "Used just after an enemy unit declares a charge against this unengaged unit: the charging unit takes a Battle-shock test and has -2 to Charge rolls this phase.",
+    "community_notes": "Used just after an enemy unit declares a charge against this unengaged unit: the charging unit takes a Battle-shock test and has -1 to Charge rolls this phase.",
     "trigger": {
       "event": "targets-selected",
       "filter": {
@@ -8086,7 +8041,7 @@
       "edition": "11th",
       "dataslate": "2026-10-14"
     },
-    "source_digest": "73170c1360d2b49d3b59c60115424740f4c589a032e63fde841cb10b55aec501",
+    "source_digest": "f050bf1c577e38398258784267c73c0fb073e7b58b197acb5bf46321ccd87041",
     "version": "2025-q3",
     "supersedes": null,
     "unit_ids": [],
@@ -8131,7 +8086,7 @@
       "edition": "11th",
       "dataslate": "2026-10-14"
     },
-    "source_digest": "90c916c4c72719f5a84540ceafd5c75b9fba3368a94e49bfd14f040d71f5f308",
+    "source_digest": "b10f5f0e29ab6085dbab271ade71e6b64bdf88947355b8f24173acffa4ccd0f1",
     "version": "2025-q3",
     "supersedes": null,
     "unit_ids": [],
@@ -8140,18 +8095,32 @@
     "ability_type": "stratagem",
     "behavior": "reactive",
     "effect": {
-      "type": "stat-modifier",
-      "target": "this-unit",
-      "modifier": {
-        "stat": "AP",
-        "operation": "improve",
-        "value": 1
-      }
+      "type": "sequence",
+      "steps": [
+        {
+          "type": "stat-modifier",
+          "target": "this-unit",
+          "modifier": {
+            "stat": "AP",
+            "operation": "improve",
+            "value": 1
+          }
+        },
+        {
+          "type": "stat-modifier",
+          "target": "this-unit",
+          "modifier": {
+            "stat": "S",
+            "operation": "add",
+            "value": 1
+          }
+        }
+      ]
     },
     "scope": {
       "duration": "phase"
     },
-    "community_notes": "Kroot or Vespid Stingwings unit only; applies to the unit's attacks when selected to attack in the Shooting or Fight phase.",
+    "community_notes": "Kroot or Vespid Stingwings unit only; +1 AP and +1 S to the unit's attacks when selected to attack in the Shooting or Fight phase.",
     "trigger": {
       "event": "selected",
       "filter": {
@@ -8809,7 +8778,7 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "74b77f51ee0fd9ba04d1434509450d6d5467fe10f3be3530d871b6409cd9be87",
+    "source_digest": "7b019f345eb5ba029154c797cf7cc189a7fb60ef61238bd24436c32e3cd177b4",
     "version": "2025-q3",
     "supersedes": null,
     "unit_ids": [],
@@ -10177,7 +10146,8 @@
     "scope": {
       "duration": "permanent"
     },
-    "faction_id": "tau-empire"
+    "faction_id": "tau-empire",
+    "source_digest": "98200d5013a5827402a7e5222fdc79f7e97802dad0dd135577a4967ecae0e72f"
   },
   {
     "ability_id": "superior-weapon-support-system-tau-empire",
@@ -10230,7 +10200,8 @@
     "scope": {
       "duration": "permanent"
     },
-    "faction_id": "tau-empire"
+    "faction_id": "tau-empire",
+    "source_digest": "cb9dd1e7987cb2cdd33cc48ab33ed73c40b6b5f24a58fa395cec2e92133c4721"
   },
   {
     "ability_id": "breach-and-clear-sudden-dawn-cadre-breacher-team-tau-empire",
@@ -10401,7 +10372,6 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "stub": true,
     "unit_ids": [
       "commander-in-coldstar-battlesuit",
       "commander-in-enforcer-battlesuit"
@@ -10410,11 +10380,22 @@
     "detachment_id": null,
     "ability_type": "unit",
     "effect": {
-      "type": "no-effect"
+      "type": "permission",
+      "target": "this-unit",
+      "modifier": {
+        "activity": "shoot",
+        "allow": true,
+        "despite": [
+          "fell-back"
+        ]
+      }
     },
     "scope": {
       "duration": "permanent"
-    }
+    },
+    "behavior": "passive",
+    "community_notes": "Only models equipped with a battlesuit support system can make ranged attacks when the unit shoots after Falling Back; that model restriction is not encoded.",
+    "source_digest": "84485096d48620c0058698d08d66686520608b2fe5145d3070eec04853bdd217"
   },
   {
     "ability_id": "co-ordinated-eradication-tau-empire",
@@ -10961,5 +10942,110 @@
     "behavior": "activated",
     "source_digest": "61e10e3e8ec8f70cfb2e0fb35a9fc6a3406397993798f0bbd286b027a8e2df8a",
     "optional": true
+  },
+  {
+    "ability_id": "strategic-commander-tau-empire",
+    "name": "Strategic Commander",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "unit_ids": [
+      "commander-farsight",
+      "commander-in-coldstar-battlesuit",
+      "commander-in-enforcer-battlesuit",
+      "commander-shadowsun"
+    ],
+    "faction_id": "tau-empire",
+    "detachment_id": null,
+    "ability_type": "faction",
+    "effect": {
+      "type": "conditional",
+      "condition": {
+        "operator": "and",
+        "operands": [
+          {
+            "type": "matches",
+            "parameters": {
+              "subject": "this-model",
+              "filter": {
+                "has_ability": [
+                  "strategic-commander-tau-empire"
+                ]
+              }
+            }
+          },
+          {
+            "type": "matches",
+            "parameters": {
+              "subject": "this-model",
+              "filter": {
+                "designated": "warlord"
+              }
+            }
+          }
+        ]
+      },
+      "effect": {
+        "type": "cp-gain",
+        "target": "this-model",
+        "modifier": {
+          "amount": 1
+        }
+      }
+    },
+    "scope": {
+      "duration": "permanent"
+    },
+    "behavior": "reactive",
+    "trigger": {
+      "event": "round-started"
+    },
+    "source_digest": "81478b3fd3fffd4e3f8908ce41012074c69c27743954b785ff7b85680bdcb3e6"
+  },
+  {
+    "ability_id": "tactical-leader-tau-empire",
+    "name": "Tactical Leader (Once per battle round, per army)",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "unit_ids": [
+      "commander-farsight",
+      "kroot-war-shaper"
+    ],
+    "faction_id": "tau-empire",
+    "detachment_id": null,
+    "ability_type": "unit",
+    "effect": {
+      "type": "cost-modifier",
+      "target": "this-unit",
+      "modifier": {
+        "of": "stratagem",
+        "operation": "decrease",
+        "amount": 1,
+        "applies_to": "the-triggering-use"
+      }
+    },
+    "scope": {
+      "duration": "permanent"
+    },
+    "behavior": "reactive",
+    "trigger": {
+      "event": "used",
+      "filter": {
+        "kind": "stratagem"
+      },
+      "object": "this-unit",
+      "optional": true
+    },
+    "usage": {
+      "frequency": "once-per-battle-round",
+      "per": "army"
+    },
+    "community_notes": "Core Stratagems only. The Stratagem event filter has no core/detachment discriminator, so the DSL matches any Stratagem.",
+    "source_digest": "ea20ef42ffe4845948aefa640fcc6180376f4dd966ac8e92105987eb50d222fe"
   }
 ]
