@@ -7644,6 +7644,21 @@
           "repeats": false,
           "alternate": false,
           "choices": [
+            [],
+            [
+              {
+                "id": "hurricane-bolter",
+                "count": 1
+              }
+            ]
+          ]
+        },
+        {
+          "model": "Corvus Blackstar",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
             [
               {
                 "id": "armoured-hull",

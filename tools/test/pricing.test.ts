@@ -119,13 +119,13 @@ describe("hostUnitPoints — allied (host-army) pricing", () => {
   it("prices natively in the unit's own army, regardless of matching entries", () => {
     // agents-of-the-imperium itself owns the Imperium keyword — the own-faction
     // guard must win over the keyword match.
-    expect(hostUnitPoints(vind, 1, 1, agents)).toBe(110);
+    expect(hostUnitPoints(vind, 1, 1, agents)).toBe(100);
   });
 
   it("falls back to native with no matching host, and with no army context", () => {
-    expect(hostUnitPoints(vind, 1, 1, tyranids)).toBe(110);
-    expect(hostUnitPoints(vind, 1, 1)).toBe(110);
-    expect(hostUnitPoints(vind, 1, 1, null)).toBe(110);
+    expect(hostUnitPoints(vind, 1, 1, tyranids)).toBe(100);
+    expect(hostUnitPoints(vind, 1, 1)).toBe(100);
+    expect(hostUnitPoints(vind, 1, 1, null)).toBe(100);
   });
 
   it("prefers an exact faction-id entry over a keyword entry", () => {

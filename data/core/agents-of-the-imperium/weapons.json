@@ -4404,12 +4404,12 @@
     "type": "ranged",
     "profiles": [
       {
-        "name": "Hurricane bolter",
+        "name": "Hurricane Bolter",
         "range": 24,
         "stats": {
           "A": 6,
-          "S": 4,
-          "AP": 0,
+          "S": 5,
+          "AP": -1,
           "D": 1,
           "BS": 3
         },
@@ -4438,6 +4438,10 @@
       {
         "namespace": "mfm",
         "id": "3c334083-8354-4918-941f-e1aaa4d6ab82"
+      },
+      {
+        "namespace": "mfm",
+        "id": "a99b90d9-3ad5-4071-a720-03b9a9c38040"
       }
     ]
   },
@@ -5503,8 +5507,8 @@
         "range": 24,
         "stats": {
           "A": 1,
-          "S": 4,
-          "AP": 0,
+          "S": 5,
+          "AP": -1,
           "D": 1,
           "BS": 4
         },

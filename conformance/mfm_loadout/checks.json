@@ -26734,7 +26734,7 @@
     ]
   },
   {
-    "name": "agents-of-the-imperium/corvus-blackstar armoured-hull->stormstrike-missile-launcher",
+    "name": "agents-of-the-imperium/corvus-blackstar armoured-hull->hurricane-bolter",
     "args": {
       "unitId": "corvus-blackstar",
       "factionId": "agents-of-the-imperium",
@@ -26745,7 +26745,7 @@
         "armoured-hull": 0,
         "auspex-array": 1,
         "blackstar-rocket-launcher": 2,
-        "stormstrike-missile-launcher": 1,
+        "hurricane-bolter": 1,
         "twin-assault-cannon": 1
       }
     },
