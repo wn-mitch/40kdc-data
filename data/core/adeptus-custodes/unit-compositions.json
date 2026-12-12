@@ -4535,18 +4535,50 @@
         {
           "model": "Shield-Captain",
           "models": 1,
-          "items": []
+          "items": [
+            {
+              "id": "eternity-pattern-paragon-blade",
+              "count": 1
+            }
+          ]
         }
       ],
       "templates": [
         {
           "model": "Shield-Captain",
-          "items": []
+          "items": [
+            {
+              "id": "eternity-pattern-paragon-blade",
+              "count": 1
+            }
+          ]
         }
       ],
-      "slots": [],
+      "slots": [
+        {
+          "model": "Shield-Captain",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [
+              {
+                "id": "eternity-pattern-paragon-blade",
+                "count": 1
+              }
+            ]
+          ]
+        }
+      ],
       "limits": [],
-      "options": [],
+      "options": [
+        {
+          "model": "Shield-Captain",
+          "id": "eternity-pattern-paragon-blade",
+          "input": "checkbox",
+          "default": 1
+        }
+      ],
       "uniform": []
     }
   },
