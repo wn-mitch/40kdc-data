@@ -988,7 +988,7 @@
         <entryLink name="Enhancements" id="7755-ad14-7da3-9eaa" hidden="false" import="true" targetId="c2ee-d55a-3d87-e3a5" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="280"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="290"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Contemptor-Achillus Dreadnought" id="db3b-02cd-87a2-3b52" hidden="false" import="true" type="model">
@@ -1208,7 +1208,7 @@
         <entryLink name="Enhancements" id="8a1b-a136-321f-0a46" hidden="false" import="true" targetId="c2ee-d55a-3d87-e3a5" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="220"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="230"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Blade Champion" id="48b7-e713-d5b1-f11c" hidden="false" import="true" type="model">
@@ -1309,7 +1309,7 @@ You can re-roll the Charge roll.</characteristic>
         <entryLink name="Enhancements" id="268f-3c9d-c134-9b29" hidden="false" import="true" targetId="c2ee-d55a-3d87-e3a5" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="175"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="165"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Caladius Grav-tank" id="3ee2-62a9-af84-1a90" hidden="false" import="true" type="model">
@@ -2405,7 +2405,7 @@ You can re-roll the Charge roll.</characteristic>
         <entryLink name="Enhancements" id="5deb-3b65-4b2b-3c99" hidden="false" import="true" targetId="c2ee-d55a-3d87-e3a5" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="240"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="230"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Orion Assault Dropship" id="9c1a-7efd-ed36-440e" hidden="false" import="true" type="model">
@@ -3006,12 +3006,12 @@ You can re-roll the Advance roll.</characteristic>
         <entryLink name="Enhancements" id="37e6-51a6-93e8-425e" hidden="false" import="true" targetId="c2ee-d55a-3d87-e3a5" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="260"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="250"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Custodian Wardens" id="9610-b148-8433-93b8" hidden="false" import="true" type="unit">
       <modifiers>
-        <modifier field="51b2-306e-1021-d207" type="set" value="295">
+        <modifier field="51b2-306e-1021-d207" type="set" value="285">
           <conditions>
             <condition childId="model" field="selections" includeChildSelections="true" scope="9610-b148-8433-93b8" shared="true" type="atLeast" value="3"/>
           </conditions>
@@ -3209,7 +3209,7 @@ You can re-roll the Advance roll.</characteristic>
         <entryLink name="Enhancements" id="d7c8-ed44-01fa-1ba5" hidden="false" import="true" targetId="c2ee-d55a-3d87-e3a5" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="200"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="190"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Pallas Grav-attack" id="06df-2fb2-8dfa-2fce" hidden="false" import="true" type="model">
@@ -3325,7 +3325,7 @@ You can re-roll the Advance roll.</characteristic>
         <entryLink name="Enhancements" id="d642-286f-11ba-86ef" hidden="false" import="true" targetId="c2ee-d55a-3d87-e3a5" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="135"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="125"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Vertus Praetors" id="918b-c9ed-7af7-74df" hidden="false" import="true" type="unit">
@@ -3755,7 +3755,7 @@ This unit's Rapid Ingress ability has no limit on its number of uses, and this u
         <entryLink name="Enhancements" id="53cb-54c2-a5fc-ffa1" hidden="false" import="true" targetId="c2ee-d55a-3d87-e3a5" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="185"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="175"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Aquilon Terminators with Solarite Power Gauntlets" id="9d57-6156-aebd-73e9" hidden="false" import="true" type="unit">
@@ -3858,7 +3858,7 @@ This unit's Rapid Ingress ability has no limit on its number of uses, and this u
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="285"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="270"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Coronus Grav-carrier" id="f35e-ef9c-9ef4-77e1" hidden="false" import="true" type="model">
@@ -3995,7 +3995,7 @@ This unit's Rapid Ingress ability has no limit on its number of uses, and this u
         <entryLink name="Enhancements" id="2a48-0322-58e5-a072" hidden="false" import="true" targetId="c2ee-d55a-3d87-e3a5" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="225"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="210"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Prosecutor Squad" id="3ec3-a4df-fdbf-5507" hidden="false" import="true" type="unit">
@@ -4300,7 +4300,7 @@ This unit's Rapid Ingress ability has no limit on its number of uses, and this u
                     <constraint id="42d3-8eb5-064b-7e58" field="selections" scope="parent" shared="true" type="max" value="1"/>
                   </constraints>
                   <costs>
-                    <cost name="pts" typeId="51b2-306e-1021-d207" value="25"/>
+                    <cost name="pts" typeId="51b2-306e-1021-d207" value="35"/>
                   </costs>
                 </entryLink>
               </entryLinks>
@@ -4335,7 +4335,7 @@ This unit's Rapid Ingress ability has no limit on its number of uses, and this u
                     <constraint id="7161-5d1d-b5d9-b7fe" field="selections" scope="parent" shared="true" type="max" value="1"/>
                   </constraints>
                   <costs>
-                    <cost name="pts" typeId="51b2-306e-1021-d207" value="25"/>
+                    <cost name="pts" typeId="51b2-306e-1021-d207" value="35"/>
                   </costs>
                 </entryLink>
                 <entryLink name="Pyrithite spear" id="57c4-1e21-0c10-0f46" collective="true" hidden="false" import="true" targetId="924e-ec17-169f-707b" type="selectionEntry">
@@ -4470,7 +4470,7 @@ This unit's Rapid Ingress ability has no limit on its number of uses, and this u
         <entryLink name="Warlord" id="4cc1-ce3a-c748-f47e" hidden="false" import="true" targetId="0574-f558-2957-584f" type="selectionEntry"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="265"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="280"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Aquilon Terminators with Solarite Power Talons" id="67a7-0ebe-3c5f-c0f9" hidden="false" import="true" type="unit">
@@ -4621,7 +4621,7 @@ This unit's Rapid Ingress ability has no limit on its number of uses, and this u
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="275"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="260"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Caladius Annihilator Grav-Tank" id="dbf0-5211-463c-40ec" hidden="false" import="true" type="model">
@@ -4896,7 +4896,7 @@ This unit's Rapid Ingress ability has no limit on its number of uses, and this u
         <entryLink name="Enhancements" id="26c0-8e9f-e543-128b" hidden="false" import="true" targetId="c2ee-d55a-3d87-e3a5" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="240"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="230"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Venatari with Kinetic Destroyers" id="201e-e502-a8d1-3974" hidden="false" import="true" type="unit">
@@ -5016,7 +5016,7 @@ This unit's Rapid Ingress ability has no limit on its number of uses, and this u
         <entryLink name="Enhancements" id="44d7-6955-4776-1a11" hidden="false" import="true" targetId="c2ee-d55a-3d87-e3a5" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="255"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="230"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Adrathic Desolator" id="6445-6811-f628-9750" hidden="false" import="true" type="upgrade">
@@ -6861,7 +6861,7 @@ Applies to: ADEPTUS CUSTODES INFANTRY units.</characteristic>
             </profile>
           </profiles>
           <costs>
-            <cost name="pts" typeId="51b2-306e-1021-d207" value="30"/>
+            <cost name="pts" typeId="51b2-306e-1021-d207" value="35"/>
             <cost name="Enhancements" typeId="f759-1bc4-cb3a-f0d2" value="1"/>
           </costs>
         </selectionEntry>
@@ -6992,7 +6992,7 @@ Add 1 to the Damage characteristic of melee weapons equipped by this model.</cha
             </profile>
           </profiles>
           <costs>
-            <cost name="pts" typeId="51b2-306e-1021-d207" value="30"/>
+            <cost name="pts" typeId="51b2-306e-1021-d207" value="40"/>
             <cost name="Enhancements" typeId="f759-1bc4-cb3a-f0d2" value="1"/>
           </costs>
         </selectionEntry>
@@ -7728,7 +7728,7 @@ Friendly ANATHEMA PSYKANA units cannot be your Warlord.</description>
     </rule>
     <rule name="Martial Ka'tah" id="9356-9dd6-9900-f9c7" hidden="false">
       <description>At the start of your Command phase, friendly ADEPTUS CUSTODES units with the Martial Katah ability are readied.
-You can: while this unit is readied, select one: Conversai (until the end of the turn, this unit is no longer readied; during your Command phase, this unit is eligible to start an Action even if it is within Engagement Range of enemy units or it is Battle-shocked; this unit is eligible to shoot even if it is performing an Action) / Calistus (when this unit is selected to move, until the end of the phase, this unit is no longer readied; during your Movement phase, this unit can move over models as though they were not there, during its Normal, Advance and Fall Back moves) / Salvus (when this unit is selected to shoot, until the end of the phase, this unit is no longer readied; during your Shooting phase, this unit ignores any modifiers to its Ballistic Skill characteristics; this unit ignores any modifiers to its Hit and Wound rolls) / Dacatarai (at the start of the Fight phase, until the end of the phase, this unit is no longer readied; while making melee attacks against an enemy unit (excluding MONSTER or VEHICLE units), you can re-roll Hit rolls of 1) / Kaptaris (at the start of the Fight phase, until the end of the phase, this unit is no longer readied; against melee attacks, subtract 1 from the attacking unit's Hit rolls) / Rendax (when this unit is selected to fight, until the end of the phase, this unit is no longer readied; during the Fight phase against MONSTER or VEHICLE targets, melee weapons equipped by models in this unit gain [LETHAL HITS]).</description>
+You can: while this unit is readied, select one: Conservai (until the end of the turn, this unit is no longer readied; during your Command phase, this unit is eligible to start an Action even if it is within Engagement Range of enemy units or it is Battle-shocked; this unit is eligible to shoot even if it is performing an Action) / Calistus (when this unit is selected to move, until the end of the phase, this unit is no longer readied; during your Movement phase, this unit can move over models as though they were not there, during its Normal, Advance and Fall Back moves) / Salvus (when this unit is selected to shoot, until the end of the phase, this unit is no longer readied; during your Shooting phase, this unit ignores any modifiers to its Ballistic Skill characteristics; this unit ignores any modifiers to its Hit and Wound rolls) / Dacatarai (at the start of the Fight phase, until the end of the phase, this unit is no longer readied; while making melee attacks against an enemy unit (excluding MONSTER or VEHICLE units), you can re-roll Hit rolls of 1) / Kaptaris (at the start of the Fight phase, until the end of the phase, this unit is no longer readied; against melee attacks, subtract 1 from the attacking unit's Hit rolls) / Rendax (when this unit is selected to fight, until the end of the phase, this unit is no longer readied; during the Fight phase against MONSTER or VEHICLE targets, melee weapons equipped by models in this unit gain [LETHAL HITS]).</description>
     </rule>
     <rule name="Special Move Types" id="75a8-6c0d-0448-faaa" hidden="false">
       <description>Shock Disembark Move (the Shock mode of a Disembark move):
