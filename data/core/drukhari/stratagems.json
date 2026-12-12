@@ -64,7 +64,7 @@
     ]
   },
   {
-    "id": "acrobatic-display-exhibition-of-slaughter-drukhari",
+    "id": "archdisruptor-darts-exhibition-of-slaughter-drukhari",
     "name": "Acrobatic Display",
     "category": "detachment",
     "detachment_id": "exhibition-of-slaughter",
@@ -82,7 +82,7 @@
       "selects": "unit",
       "bound_to": "attacked-unit"
     },
-    "ability_id": "acrobatic-display-exhibition-of-slaughter-drukhari",
+    "ability_id": "archdisruptor-darts-exhibition-of-slaughter-drukhari",
     "game_version": {
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
@@ -1789,7 +1789,7 @@
     ]
   },
   {
-    "id": "salting-the-wound-tools-of-torment-drukhari",
+    "id": "sacrificial-sloughskin-tools-of-torment-drukhari",
     "name": "Salting the Wound",
     "category": "detachment",
     "detachment_id": "tools-of-torment",
@@ -1808,7 +1808,7 @@
       "selects": "unit",
       "bound_to": "triggering-unit"
     },
-    "ability_id": "salting-the-wound-tools-of-torment-drukhari",
+    "ability_id": "sacrificial-sloughskin-tools-of-torment-drukhari",
     "game_version": {
       "edition": "11th",
       "dataslate": "2026-10-14"

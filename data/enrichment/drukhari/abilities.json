@@ -3506,48 +3506,6 @@
     }
   },
   {
-    "ability_id": "devious-mastermind-drukhari",
-    "name": "Devious Mastermind",
-    "authored_by": "40kdc-community",
-    "game_version": {
-      "edition": "11th",
-      "dataslate": "2026-10-14"
-    },
-    "source_digest": "09136a2ba1d01fd21bd6e339bd1d32f13fccfab2235cf0d0627601420c8e4f9d",
-    "version": "2025-q3",
-    "effect": {
-      "type": "cost-modifier",
-      "target": "this-unit",
-      "modifier": {
-        "of": "stratagem",
-        "operation": "decrease",
-        "amount": 1,
-        "applies_to": "the-triggering-use"
-      }
-    },
-    "scope": {
-      "duration": "permanent"
-    },
-    "unit_ids": [
-      "archon"
-    ],
-    "ability_type": "unit",
-    "behavior": "reactive",
-    "faction_id": "drukhari",
-    "trigger": {
-      "event": "used",
-      "filter": {
-        "kind": "stratagem"
-      },
-      "object": "this-unit",
-      "optional": true
-    },
-    "usage": {
-      "frequency": "once-per-battle-round",
-      "per": "army"
-    }
-  },
-  {
     "ability_id": "shadowfield-drukhari",
     "name": "Shadowfield",
     "authored_by": "40kdc-community",
@@ -5478,7 +5436,7 @@
       "edition": "11th",
       "dataslate": "2026-10-14"
     },
-    "source_digest": "6b47cb774520bc834d071574f74d5c0e14d3bf05a9a7ab55991adce35e586ed3",
+    "source_digest": "22e76d408cf54525afd0e6cee4e4d9b43b8ae1c3472ee35f947c26656b3cb756",
     "version": "2025-q3",
     "supersedes": null,
     "unit_ids": [],
@@ -5655,14 +5613,14 @@
     }
   },
   {
-    "ability_id": "acrobatic-display-exhibition-of-slaughter-drukhari",
-    "name": "Acrobatic Display",
+    "ability_id": "archdisruptor-darts-exhibition-of-slaughter-drukhari",
+    "name": "Archdisruptor Darts",
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "46d738557d14e62aa8e1a308aa24184d07809f9afd5d9a13189084841f6f3c6d",
+    "source_digest": "10768cfe4ff25a2a6df55e1dc593d03d400eecab2b028bcc3dc42079af30f96f",
     "version": "2025-q3",
     "supersedes": null,
     "unit_ids": [],
@@ -5671,41 +5629,69 @@
     "ability_type": "stratagem",
     "behavior": "reactive",
     "effect": {
-      "type": "invulnerable-save",
-      "target": "this-unit",
-      "modifier": {
-        "invuln_sv": 5
+      "type": "select-units",
+      "selector": {
+        "filter": {
+          "owner": "enemy",
+          "any_of": [
+            "MONSTER",
+            "VEHICLE"
+          ]
+        },
+        "count": {
+          "min": 1,
+          "max": 1
+        },
+        "eligibility": {
+          "type": "matches",
+          "parameters": {
+            "subject": "selected-unit",
+            "filter": {
+              "engaged_with": "this-unit"
+            }
+          }
+        }
+      },
+      "effect": {
+        "type": "mortal-wounds",
+        "target": "selected-unit",
+        "modifier": {
+          "count": 1,
+          "per": "success",
+          "roll": {
+            "dice": 6,
+            "threshold": 4
+          }
+        }
       }
     },
     "scope": {
       "duration": "phase"
     },
-    "community_notes": "community-authored from 10e source (provisional 11e); see #21",
     "trigger": {
-      "event": "targets-selected",
-      "filter": {
-        "kind": "attack"
-      },
+      "event": "move-ended",
       "subject": {
-        "owner": "enemy"
-      },
-      "object": {
         "owner": "friendly",
         "all_of": [
           "WYCH CULT"
+        ]
+      },
+      "filter": {
+        "move_types": [
+          "charge"
         ]
       }
     }
   },
   {
-    "ability_id": "periapt-of-torments-exhibition-of-slaughter-drukhari",
-    "name": "Periapt of Torments",
+    "ability_id": "prelude-performer-exhibition-of-slaughter-drukhari",
+    "name": "Prelude Performer",
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
       "dataslate": "2026-10-14"
     },
-    "source_digest": "8fdf4bf6fa614654557f97d666f078f9cbb118c9b55aa8b3522c6a92a01f0378",
+    "source_digest": "3f880d3bc4a154fea652c7e2c1add8d1a3de92001b9cfd861de28d7a661c55b5",
     "version": "2025-q3",
     "supersedes": null,
     "unit_ids": [],
@@ -5714,18 +5700,16 @@
     "ability_type": "enhancement",
     "behavior": "passive",
     "effect": {
-      "type": "rule-state",
+      "type": "ability-grant",
       "target": "this-unit",
       "modifier": {
-        "direction": "suppressed",
-        "rule_kind": "core-rule",
-        "rule": "overwatch-against-bearer"
+        "ability": "scouts",
+        "value": 8
       }
     },
     "scope": {
       "duration": "permanent"
-    },
-    "community_notes": "community-authored from 10e source (provisional 11e); see #21"
+    }
   },
   {
     "ability_id": "hyperstimm-trafficker-exhibition-of-slaughter-drukhari",
@@ -5765,7 +5749,7 @@
       "edition": "11th",
       "dataslate": "2026-10-14"
     },
-    "source_digest": "2935b919bd97065d5697bb294bd919afd9ae66b9a4cf379a6ec774db9e025dd8",
+    "source_digest": "348cc4101b3b132684838f33b6804ec51ce00b88c8c56b34d002d3dacdabf41a",
     "version": "2025-q3",
     "supersedes": null,
     "unit_ids": [],
@@ -5862,7 +5846,7 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "1d72d497bd1e4e22d9ab917893e26109b6b150af17a1dcb9073faf9c45a63852",
+    "source_digest": "0b40109ff357fd4ec2b24698bd2894b021a79627e86b5c05ab7674ac9182a3d1",
     "version": "2025-q3",
     "supersedes": null,
     "unit_ids": [],
@@ -6107,7 +6091,7 @@
       "edition": "11th",
       "dataslate": "2026-10-14"
     },
-    "source_digest": "ecb344080ec3d937c139237cfe049775b069672d3db622817daa72ee4f355985",
+    "source_digest": "07034011c49a147ec317e57d3f600b860163e8224a12ebb8eeb38043abfec05a",
     "version": "2025-q3",
     "supersedes": null,
     "unit_ids": [],
@@ -6119,47 +6103,18 @@
       "type": "sequence",
       "steps": [
         {
-          "type": "conditional",
-          "condition": {
-            "operator": "and",
-            "operands": [
-              {
-                "type": "matches",
-                "parameters": {
-                  "subject": "defender",
-                  "filter": {
-                    "owner": "friendly",
-                    "any_of": [
-                      "CRONOS",
-                      "TALOS"
-                    ]
-                  }
-                }
-              },
-              {
-                "type": "attack-compare",
-                "parameters": {
-                  "left": {
-                    "of": "attacker",
-                    "stat": "S"
-                  },
-                  "comparison": "gt",
-                  "right": {
-                    "of": "defender",
-                    "stat": "T"
-                  }
-                }
-              }
+          "type": "stat-modifier",
+          "target": {
+            "owner": "friendly",
+            "any_of": [
+              "CRONOS",
+              "TALOS"
             ]
           },
-          "effect": {
-            "type": "roll-modifier",
-            "target": "attacker",
-            "modifier": {
-              "roll": "wound",
-              "operation": "subtract",
-              "value": 1
-            }
+          "modifier": {
+            "stat": "T",
+            "operation": "add",
+            "value": 2
           }
         },
         {
@@ -6174,18 +6129,17 @@
     },
     "scope": {
       "duration": "permanent"
-    },
-    "community_notes": "community-authored from 10e source (provisional 11e); see #21"
+    }
   },
   {
-    "ability_id": "salting-the-wound-tools-of-torment-drukhari",
-    "name": "Salting the Wound",
+    "ability_id": "sacrificial-sloughskin-tools-of-torment-drukhari",
+    "name": "Sacrificial Sloughskin",
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
       "dataslate": "2026-10-14"
     },
-    "source_digest": "57a674918552542ecbdc4b67daab8897c93ef4e44c7e2d16df5817607ed9a2d3",
+    "source_digest": "29e4afb89ed2025b50d7c3926bab31c0983995f07b0b3d4c1f09b4443f149aac",
     "version": "2025-q3",
     "supersedes": null,
     "unit_ids": [],
@@ -6194,45 +6148,33 @@
     "ability_type": "stratagem",
     "behavior": "reactive",
     "effect": {
-      "type": "conditional",
-      "condition": {
-        "type": "matches",
-        "parameters": {
-          "subject": "defender",
-          "filter": {
-            "state": "battle-shocked"
-          }
-        }
-      },
-      "effect": {
-        "type": "weapon-ability-grant",
-        "target": "this-unit",
-        "modifier": {
-          "keywords": [
-            {
-              "keyword_id": "devastating-wounds"
-            }
-          ]
-        }
+      "type": "stat-modifier",
+      "target": "attacker",
+      "modifier": {
+        "stat": "AP",
+        "operation": "worsen",
+        "value": 1
       }
     },
     "scope": {
       "duration": "phase"
     },
-    "community_notes": "community-authored from 10e source (provisional 11e); see #21",
     "trigger": {
-      "event": "selected",
+      "event": "targets-selected",
       "filter": {
-        "to": "fight"
+        "kind": "attack"
       },
       "subject": {
+        "owner": "enemy"
+      },
+      "object": {
         "owner": "friendly",
-        "any_of": [
-          "CRONOS",
-          "TALOS"
+        "all_of": [
+          "HAEMONCULUS COVENS"
         ]
       }
-    }
+    },
+    "community_notes": "Your opponent's Shooting phase or the Fight phase: attacks that target the Haemonculus Covens unit have -1 AP until that enemy unit has attacked."
   },
   {
     "ability_id": "dividends-of-agony-tools-of-torment-drukhari",
@@ -6242,7 +6184,7 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "6b92d4226f792ef50fb9eed741df6e5cd62d791cbff9fda48345f2a76d5003c3",
+    "source_digest": "a8d3fa391d9d33aa7f44385da6e1ef36f0658eec302bf01f389ab7762e889882",
     "version": "2025-q3",
     "supersedes": null,
     "unit_ids": [],
@@ -6312,7 +6254,7 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "bf93c1333d92868f2faa0565f28a81d252715f8a378ac62a3f7e76551384570d",
+    "source_digest": "09a0980f002e1abfb3ccfd4aa5ab84c5841590d9bd9aeea02620634e843c8484",
     "version": "2025-q3",
     "supersedes": null,
     "unit_ids": [],
@@ -6321,17 +6263,35 @@
     "ability_type": "stratagem",
     "behavior": "reactive",
     "effect": {
-      "type": "permission",
-      "target": "this-unit",
-      "modifier": {
-        "activity": "declare-charge",
-        "allow": true
-      }
+      "type": "sequence",
+      "steps": [
+        {
+          "type": "permission",
+          "target": "this-unit",
+          "modifier": {
+            "activity": "shoot",
+            "allow": true,
+            "despite": [
+              "fell-back"
+            ]
+          }
+        },
+        {
+          "type": "permission",
+          "target": "this-unit",
+          "modifier": {
+            "activity": "declare-charge",
+            "allow": true,
+            "despite": [
+              "fell-back"
+            ]
+          }
+        }
+      ]
     },
     "scope": {
       "duration": "phase"
     },
-    "community_notes": "community-authored from 10e source (provisional 11e); see #21",
     "trigger": {
       "event": "selected",
       "filter": {
@@ -9038,84 +8998,53 @@
     "detachment_id": "realspace-raiders",
     "ability_type": "enhancement",
     "effect": {
-      "type": "conditional",
-      "condition": {
-        "type": "matches",
-        "parameters": {
-          "subject": "this-model",
-          "filter": {
-            "state": "on-battlefield"
+      "type": "sequence",
+      "steps": [
+        {
+          "type": "weapon-ability-grant",
+          "target": "this-unit",
+          "modifier": {
+            "keywords": [
+              {
+                "keyword_id": "assault"
+              }
+            ],
+            "weapons": {
+              "type": "ranged"
+            }
+          }
+        },
+        {
+          "type": "permission",
+          "target": "this-unit",
+          "modifier": {
+            "activity": "shoot",
+            "allow": true,
+            "despite": [
+              "advanced",
+              "fell-back"
+            ]
+          }
+        },
+        {
+          "type": "permission",
+          "target": "this-unit",
+          "modifier": {
+            "activity": "declare-charge",
+            "allow": true,
+            "despite": [
+              "advanced",
+              "fell-back"
+            ]
           }
         }
-      },
-      "effect": {
-        "type": "choice",
-        "options": [
-          {
-            "type": "sequence",
-            "steps": [
-              {
-                "type": "resource-spend",
-                "target": "this-model",
-                "modifier": {
-                  "pool": "pain-token-pool",
-                  "amount": 1
-                }
-              },
-              {
-                "type": "cp-gain",
-                "target": "this-model",
-                "modifier": {
-                  "amount": 1
-                }
-              }
-            ]
-          },
-          {
-            "type": "dice-gated",
-            "dice": "D6",
-            "threshold": 4,
-            "comparison": "gte",
-            "on_success": {
-              "type": "cp-gain",
-              "target": "this-model",
-              "modifier": {
-                "amount": 1
-              }
-            },
-            "on_fail": null
-          }
-        ],
-        "min_choices": 1,
-        "max_choices": 1
-      }
+      ]
     },
     "scope": {
       "duration": "permanent"
     },
-    "behavior": "reactive",
-    "trigger": {
-      "event": "phase-started",
-      "condition": {
-        "operator": "and",
-        "operands": [
-          {
-            "type": "phase-is",
-            "parameters": {
-              "phase": "command"
-            }
-          },
-          {
-            "type": "player-turn-is",
-            "parameters": {
-              "turn": "your-turn"
-            }
-          }
-        ]
-      },
-      "optional": true
-    },
-    "source_digest": "44e2d5482dcf2faed37a14785c63b91e8d0163bbaebaed832db0fc7c68732151"
+    "behavior": "passive",
+    "source_digest": "3b8b3474d406b0891e8463aa341a0b70947ded4998e5531d8ccd80e1bfe5da32"
   },
   {
     "ability_id": "leechbite-plate-kabalite-cartel-drukhari",
@@ -10377,6 +10306,7 @@
       "hellions",
       "incubi",
       "kabalite-warriors",
+      "lady-malys",
       "lelith-hesperax",
       "mandrakes",
       "raider",
@@ -10528,7 +10458,7 @@
       "duration": "permanent"
     },
     "behavior": "reactive",
-    "source_digest": "85a34fca269c9b5af99cad8e07e018e380a24a6980d761c6228a743d84ef2d8c"
+    "source_digest": "0142ea29fc686b22ec8c2c3a8a002e79a886b1bfd5ede11b9b44a70eb396cb3e"
   },
   {
     "ability_id": "powerful-creations-coven-of-agonies-drukhari",
@@ -11804,5 +11734,107 @@
     "scope": {
       "duration": "permanent"
     }
+  },
+  {
+    "ability_id": "strategic-commander-drukhari",
+    "name": "Strategic Commander",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "unit_ids": [
+      "archon",
+      "lady-malys"
+    ],
+    "faction_id": "drukhari",
+    "detachment_id": null,
+    "ability_type": "faction",
+    "effect": {
+      "type": "conditional",
+      "condition": {
+        "operator": "and",
+        "operands": [
+          {
+            "type": "matches",
+            "parameters": {
+              "subject": "this-model",
+              "filter": {
+                "has_ability": [
+                  "strategic-commander-drukhari"
+                ]
+              }
+            }
+          },
+          {
+            "type": "matches",
+            "parameters": {
+              "subject": "this-model",
+              "filter": {
+                "designated": "warlord"
+              }
+            }
+          }
+        ]
+      },
+      "effect": {
+        "type": "cp-gain",
+        "target": "this-model",
+        "modifier": {
+          "amount": 1
+        }
+      }
+    },
+    "scope": {
+      "duration": "permanent"
+    },
+    "behavior": "reactive",
+    "trigger": {
+      "event": "round-started"
+    },
+    "source_digest": "81478b3fd3fffd4e3f8908ce41012074c69c27743954b785ff7b85680bdcb3e6"
+  },
+  {
+    "ability_id": "tactical-leader-drukhari",
+    "name": "Tactical Leader (Once per battle round, per army)",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "unit_ids": [
+      "archon"
+    ],
+    "faction_id": "drukhari",
+    "detachment_id": null,
+    "ability_type": "unit",
+    "effect": {
+      "type": "cost-modifier",
+      "target": "this-unit",
+      "modifier": {
+        "of": "stratagem",
+        "operation": "decrease",
+        "amount": 1,
+        "applies_to": "the-triggering-use"
+      }
+    },
+    "scope": {
+      "duration": "permanent"
+    },
+    "behavior": "reactive",
+    "trigger": {
+      "event": "used",
+      "filter": {
+        "kind": "stratagem"
+      },
+      "object": "this-unit",
+      "optional": true
+    },
+    "usage": {
+      "frequency": "once-per-battle-round",
+      "per": "army"
+    },
+    "community_notes": "Core Stratagems only. The Stratagem event filter has no core/detachment discriminator, so the DSL matches any Stratagem.",
+    "source_digest": "ea20ef42ffe4845948aefa640fcc6180376f4dd966ac8e92105987eb50d222fe"
   }
 ]

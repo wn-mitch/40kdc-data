@@ -575,18 +575,6 @@
     "authored_by": "40kdc-community"
   },
   {
-    "source_id": "devious-mastermind-drukhari",
-    "source_type": "ability",
-    "phases": [
-      "command"
-    ],
-    "game_version": {
-      "edition": "11th",
-      "dataslate": "2026-10-14"
-    },
-    "authored_by": "40kdc-community"
-  },
-  {
     "source_id": "soul-trap-drukhari",
     "source_type": "ability",
     "phases": [
