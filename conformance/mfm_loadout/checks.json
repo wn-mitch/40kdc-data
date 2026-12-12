@@ -15748,9 +15748,49 @@
       "models": {
         "Shield-Captain": 1
       },
-      "counts": {}
+      "counts": {
+        "eternity-pattern-paragon-blade": 1
+      }
     },
     "expected": []
+  },
+  {
+    "name": "adeptus-custodes/aquilan-wing-shield-captain eternity-pattern-paragon-blade+1",
+    "args": {
+      "unitId": "aquilan-wing-shield-captain",
+      "factionId": "adeptus-custodes",
+      "models": {
+        "Shield-Captain": 1
+      },
+      "counts": {
+        "eternity-pattern-paragon-blade": 2
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts within the unit's limits"
+      }
+    ]
+  },
+  {
+    "name": "adeptus-custodes/aquilan-wing-shield-captain eternity-pattern-paragon-blade-1",
+    "args": {
+      "unitId": "aquilan-wing-shield-captain",
+      "factionId": "adeptus-custodes",
+      "models": {
+        "Shield-Captain": 1
+      },
+      "counts": {
+        "eternity-pattern-paragon-blade": 0
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts within the unit's limits"
+      }
+    ]
   },
   {
     "name": "adeptus-custodes/aquilan-wing-venatari-with-kinetic-destroyers default",
