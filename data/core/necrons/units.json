@@ -61,7 +61,7 @@
     },
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -153,7 +153,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -229,7 +229,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -268,12 +268,12 @@
     "points": [
       {
         "models": 10,
-        "cost": 85
+        "cost": 80
       },
       {
         "models": 11,
         "models_max": 20,
-        "cost": 190
+        "cost": 180
       }
     ],
     "keywords": [
@@ -303,7 +303,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -386,7 +386,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -465,7 +465,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -549,7 +549,7 @@
     },
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -617,16 +617,17 @@
     "ability_ids": [
       "implacable-resilience-necrons",
       "leader",
-      "my-will-be-done-necrons",
       {
         "id": "resurrection-orb-necrons",
         "wargear": "resurrection-orb"
       },
-      "reanimation-protocols-necrons"
+      "reanimation-protocols-necrons",
+      "strategic-commander-necrons",
+      "tactical-leader-necrons"
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -697,7 +698,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -736,7 +737,7 @@
     "points": [
       {
         "models": 1,
-        "cost": 130
+        "cost": 125
       }
     ],
     "keywords": [
@@ -776,7 +777,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -820,7 +821,7 @@
       {
         "models": 6,
         "models_max": 10,
-        "cost": 130
+        "cost": 120
       }
     ],
     "keywords": [
@@ -850,7 +851,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -918,7 +919,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -991,7 +992,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1080,7 +1081,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1188,7 +1189,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1258,7 +1259,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1360,7 +1361,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1452,7 +1453,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1529,7 +1530,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1609,7 +1610,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1699,7 +1700,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1786,7 +1787,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1851,14 +1852,15 @@
       "staff-of-the-destroyer"
     ],
     "ability_ids": [
-      "grand-strategist-necrons",
       "leader",
       "lord-of-the-storm-necrons",
-      "reanimation-protocols-necrons"
+      "reanimation-protocols-necrons",
+      "strategic-commander-necrons",
+      "tactical-leader-necrons"
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1951,7 +1953,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2024,7 +2026,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2105,11 +2107,12 @@
         "id": "resurrection-orb-catacomb-command-barge-necrons",
         "wargear": "resurrection-orb"
       },
-      "reanimation-protocols-necrons"
+      "reanimation-protocols-necrons",
+      "strategic-commander-necrons"
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2226,7 +2229,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2301,7 +2304,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2398,7 +2401,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2464,16 +2467,17 @@
     "ability_ids": [
       "leader",
       "translocation-shroud-necrons",
-      "my-will-be-done-necrons",
       {
         "id": "resurrection-orb-necrons",
         "wargear": "resurrection-orb"
       },
-      "reanimation-protocols-necrons"
+      "reanimation-protocols-necrons",
+      "strategic-commander-necrons",
+      "tactical-leader-necrons"
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2548,7 +2552,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2641,7 +2645,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2708,11 +2712,12 @@
       "ancient-collector-necrons",
       "leader",
       "surrogate-hosts-necrons",
-      "reanimation-protocols-necrons"
+      "reanimation-protocols-necrons",
+      "strategic-commander-necrons"
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2796,7 +2801,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2878,7 +2883,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2957,7 +2962,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -3034,7 +3039,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -3110,7 +3115,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -3189,7 +3194,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -3259,7 +3264,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -3352,7 +3357,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -3422,7 +3427,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -3511,7 +3516,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -3550,7 +3555,7 @@
     "points": [
       {
         "models": 1,
-        "cost": 75
+        "cost": 65
       }
     ],
     "keywords": [
@@ -3583,7 +3588,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -3665,7 +3670,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -3754,7 +3759,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -3839,7 +3844,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -3878,7 +3883,7 @@
     "points": [
       {
         "models": 1,
-        "cost": 75
+        "cost": 65
       }
     ],
     "keywords": [
@@ -3910,7 +3915,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -3999,11 +4004,12 @@
       "triarch-abilities-necrons",
       "triarchal-menhirs-necrons",
       "damaged-1-6-wounds-remaining-necrons",
-      "reanimation-protocols-necrons"
+      "reanimation-protocols-necrons",
+      "strategic-commander-necrons"
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -4042,13 +4048,13 @@
     "points": [
       {
         "models": 1,
-        "cost": 70,
+        "cost": 60,
         "unit_count_min": 1,
         "unit_count_max": 1
       },
       {
         "models": 1,
-        "cost": 80,
+        "cost": 70,
         "unit_count_min": 2,
         "unit_count_max": null
       }
@@ -4081,7 +4087,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -4171,7 +4177,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -4225,11 +4231,11 @@
     "points": [
       {
         "models": 1,
-        "cost": 65
+        "cost": 60
       },
       {
         "models": 2,
-        "cost": 110
+        "cost": 100
       }
     ],
     "keywords": [
@@ -4272,7 +4278,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,

@@ -6199,6 +6199,18 @@
               "value": 1
             }
           }
+        },
+        {
+          "type": "ability-grant",
+          "target": {
+            "owner": "friendly",
+            "all_of": [
+              "NEKROSOR AMMENTAR"
+            ]
+          },
+          "modifier": {
+            "ability": "strategic-commander-necrons"
+          }
         }
       ]
     },
@@ -6206,7 +6218,7 @@
       "duration": "permanent"
     },
     "expected": {
-      "text": "After a friendly DESTROYER CULT or FLAYED ONES unit selects targets for its charge but before it makes a Charge move, you can use this ability:\n  - You can re-roll the Charge roll.\n  - While the target unit is Below Half-strength, add 1 to this unit's Charge rolls.\nWhile making ranged attacks, if the target is the closest eligible target, improve friendly DESTROYER CULT units' Armour Penetration characteristic by 1."
+      "text": "After a friendly DESTROYER CULT or FLAYED ONES unit selects targets for its charge but before it makes a Charge move, you can use this ability:\n  - You can re-roll the Charge roll.\n  - While the target unit is Below Half-strength, add 1 to this unit's Charge rolls.\nWhile making ranged attacks, if the target is the closest eligible target, improve friendly DESTROYER CULT units' Armour Penetration characteristic by 1.\nFriendly NEKROSOR AMMENTAR units gain the Strategic Commander ability."
     }
   },
   {

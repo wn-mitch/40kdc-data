@@ -160,18 +160,6 @@
     "authored_by": "40kdc-community"
   },
   {
-    "source_id": "my-will-be-done-necrons",
-    "source_type": "ability",
-    "phases": [
-      "command"
-    ],
-    "game_version": {
-      "edition": "11th",
-      "dataslate": "2026-10-14"
-    },
-    "authored_by": "40kdc-community"
-  },
-  {
     "source_id": "resurrection-orb-necrons",
     "source_type": "ability",
     "phases": [
@@ -458,18 +446,6 @@
     "source_type": "ability",
     "phases": [
       "shooting"
-    ],
-    "game_version": {
-      "edition": "11th",
-      "dataslate": "2026-10-14"
-    },
-    "authored_by": "40kdc-community"
-  },
-  {
-    "source_id": "grand-strategist-necrons",
-    "source_type": "ability",
-    "phases": [
-      "command"
     ],
     "game_version": {
       "edition": "11th",

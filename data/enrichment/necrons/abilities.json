@@ -626,66 +626,6 @@
     }
   },
   {
-    "ability_id": "my-will-be-done-necrons",
-    "name": "My Will Be Done",
-    "authored_by": "40kdc-community",
-    "game_version": {
-      "edition": "11th",
-      "dataslate": "2026-10-14"
-    },
-    "source_digest": "98fc5d0ec136db92dbaf4239c7ea51df203850797714bd06c55387dada576772",
-    "version": "2025-q3",
-    "effect": {
-      "type": "conditional",
-      "condition": {
-        "type": "matches",
-        "parameters": {
-          "subject": "this-unit",
-          "filter": {
-            "has_ability": [
-              "my-will-be-done-necrons"
-            ]
-          }
-        }
-      },
-      "effect": {
-        "type": "cost-modifier",
-        "target": "this-unit",
-        "modifier": {
-          "of": "stratagem",
-          "operation": "decrease",
-          "amount": 1,
-          "applies_to": "the-triggering-use"
-        }
-      }
-    },
-    "scope": {
-      "duration": "permanent"
-    },
-    "unit_ids": [
-      "overlord",
-      "overlord-with-translocation-shroud"
-    ],
-    "ability_type": "unit",
-    "behavior": "reactive",
-    "faction_id": "necrons",
-    "trigger": {
-      "event": "targets-selected",
-      "subject": {
-        "owner": "friendly"
-      },
-      "filter": {
-        "kind": "stratagem"
-      },
-      "object": "this-unit",
-      "optional": true
-    },
-    "usage": {
-      "frequency": "once-per-battle-round",
-      "per": "army"
-    }
-  },
-  {
     "ability_id": "implacable-resilience-necrons",
     "name": "Implacable Resilience",
     "authored_by": "40kdc-community",
@@ -722,7 +662,7 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "3bc071ec533b6e8c09d41121f93bf3cbaca1e8fb14ef4936bbced8fead51fba3",
+    "source_digest": "9110ee6bb251a4e6c1732f805a70379abf96e7dc6f7a2a6b2ecca8d6bd985786",
     "version": "2025-q3",
     "effect": {
       "type": "conditional",
@@ -2355,65 +2295,6 @@
     }
   },
   {
-    "ability_id": "grand-strategist-necrons",
-    "name": "Grand Strategist",
-    "authored_by": "40kdc-community",
-    "game_version": {
-      "edition": "11th",
-      "dataslate": "2026-10-14"
-    },
-    "source_digest": "c854a368d449138189de6f6b20d2837404d478196ecd791f1bba0844dcabf804",
-    "version": "2025-q3",
-    "effect": {
-      "type": "conditional",
-      "condition": {
-        "type": "matches",
-        "parameters": {
-          "subject": "this-model",
-          "filter": {
-            "state": "on-battlefield"
-          }
-        }
-      },
-      "effect": {
-        "type": "cp-gain",
-        "target": "this-model",
-        "modifier": {
-          "amount": 1
-        }
-      }
-    },
-    "scope": {
-      "duration": "permanent"
-    },
-    "unit_ids": [
-      "imotekh-the-stormlord"
-    ],
-    "ability_type": "unit",
-    "behavior": "reactive",
-    "faction_id": "necrons",
-    "trigger": {
-      "event": "phase-started",
-      "condition": {
-        "operator": "and",
-        "operands": [
-          {
-            "type": "phase-is",
-            "parameters": {
-              "phase": "command"
-            }
-          },
-          {
-            "type": "player-turn-is",
-            "parameters": {
-              "turn": "your-turn"
-            }
-          }
-        ]
-      }
-    }
-  },
-  {
     "ability_id": "lord-of-the-storm-necrons",
     "name": "Lord of the Storm",
     "authored_by": "40kdc-community",
@@ -3800,7 +3681,7 @@
       "edition": "11th",
       "dataslate": "2026-10-14"
     },
-    "source_digest": "a656846895ab39c3c384afb5f1b4c5fcf7645d87a033330779db861c241d11ca",
+    "source_digest": "d5fecb6dab13d27d551a325ebbe69675b2bc9f336a28197b10680d078ad86f41",
     "version": "2025-q3",
     "effect": {
       "type": "conditional",
@@ -5785,7 +5666,7 @@
       "edition": "11th",
       "dataslate": "2026-10-14"
     },
-    "source_digest": "e6aa1c66abf819af5ec9fc5713117e3b5ca4ac0611420f4a2f326073e19c0f02",
+    "source_digest": "713ebdb767831d84acf0a4c9b4348db53b033786eb6cda2172f72b85d87735aa",
     "version": "2025-q3",
     "effect": {
       "type": "conditional",
@@ -6177,7 +6058,7 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "5fc94107a64f370ee1a92ab7ed70f3491f1e033b9ef645380063d699d29ea62d",
+    "source_digest": "e72c746cfeabcf0aa74462577e9cd71ccb113b42cc503bbff0cdf6725a7365f6",
     "version": "2025-q3",
     "effect": {
       "type": "conditional",
@@ -6859,7 +6740,7 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "9976eb5258af38ed17477ebd6fc5a0b0fce8b72bd8b68f291cae6b24fe5d497e",
+    "source_digest": "045380bcd5091ce523f8e14f8e0e09dd2ce248c3256a27999b97edc132f44094",
     "version": "2025-q3",
     "supersedes": null,
     "unit_ids": [],
@@ -7007,7 +6888,7 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "73d90613b689f449b572866fcedb3d984629c217cabb7e6cf310fceb2c6d373a",
+    "source_digest": "ece27ac950f2cd0e0efa491177ab3460f4a9b172629c430aba80b592aa0a3841",
     "version": "2025-q3",
     "supersedes": null,
     "unit_ids": [],
@@ -7598,7 +7479,7 @@
       "edition": "11th",
       "dataslate": "2026-10-14"
     },
-    "source_digest": "bf9e594b2112b433969fc1bddb4b9a2d10ddfaa48959c89335761706a9b1b672",
+    "source_digest": "6eccd6028c248e2dfc788c9a42ae2c6e1b1503919c849595caf4a6454cfa364c",
     "version": "2025-q3",
     "supersedes": null,
     "unit_ids": [],
@@ -7685,6 +7566,18 @@
             "frequency": "first-time-this-turn"
           },
           "duration": "turn"
+        },
+        {
+          "type": "ability-grant",
+          "target": {
+            "owner": "friendly",
+            "all_of": [
+              "NEKROSOR AMMENTAR"
+            ]
+          },
+          "modifier": {
+            "ability": "strategic-commander-necrons"
+          }
         }
       ]
     },
@@ -7701,7 +7594,7 @@
       "edition": "11th",
       "dataslate": "2026-10-14"
     },
-    "source_digest": "6d3053ec0533ef0c21d97d8391ec8d0f8a4e3a284d3f9c194c528b9cc2c3fe10",
+    "source_digest": "e5bd2c6092a612367024dd9956c4a1850ff7a90008560bf78a06a0120ff9ed2d",
     "version": "2025-q3",
     "supersedes": null,
     "unit_ids": [],
@@ -7796,6 +7689,18 @@
               "value": 1
             }
           }
+        },
+        {
+          "type": "ability-grant",
+          "target": {
+            "owner": "friendly",
+            "all_of": [
+              "NEKROSOR AMMENTAR"
+            ]
+          },
+          "modifier": {
+            "ability": "strategic-commander-necrons"
+          }
         }
       ]
     },
@@ -7884,7 +7789,7 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "6d7f8624875e11380f017e0a990848fb4bc816503c1b98ad8baad2b618916ddb",
+    "source_digest": "567b48c6650062bbc67ac85e7bfc0c722c7cbd0b56b07e94392612b4ab4da9ba",
     "version": "2025-q3",
     "supersedes": null,
     "unit_ids": [],
@@ -13994,5 +13899,113 @@
       "object": "model-in-this-unit"
     },
     "source_digest": "fe8f8aac55dd957482416f47bdf78f82043692783d70ac6bff5d02a1624e7234"
+  },
+  {
+    "ability_id": "strategic-commander-necrons",
+    "name": "Strategic Commander",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "unit_ids": [
+      "catacomb-command-barge",
+      "imotekh-the-stormlord",
+      "overlord",
+      "overlord-with-translocation-shroud",
+      "the-silent-king",
+      "trazyn-the-infinite"
+    ],
+    "faction_id": "necrons",
+    "detachment_id": null,
+    "ability_type": "faction",
+    "effect": {
+      "type": "conditional",
+      "condition": {
+        "operator": "and",
+        "operands": [
+          {
+            "type": "matches",
+            "parameters": {
+              "subject": "this-model",
+              "filter": {
+                "has_ability": [
+                  "strategic-commander-necrons"
+                ]
+              }
+            }
+          },
+          {
+            "type": "matches",
+            "parameters": {
+              "subject": "this-model",
+              "filter": {
+                "designated": "warlord"
+              }
+            }
+          }
+        ]
+      },
+      "effect": {
+        "type": "cp-gain",
+        "target": "this-model",
+        "modifier": {
+          "amount": 1
+        }
+      }
+    },
+    "scope": {
+      "duration": "permanent"
+    },
+    "behavior": "reactive",
+    "trigger": {
+      "event": "round-started"
+    },
+    "source_digest": "81478b3fd3fffd4e3f8908ce41012074c69c27743954b785ff7b85680bdcb3e6"
+  },
+  {
+    "ability_id": "tactical-leader-necrons",
+    "name": "Tactical Leader (Once per battle round, per army)",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "unit_ids": [
+      "imotekh-the-stormlord",
+      "overlord",
+      "overlord-with-translocation-shroud"
+    ],
+    "faction_id": "necrons",
+    "detachment_id": null,
+    "ability_type": "unit",
+    "effect": {
+      "type": "cost-modifier",
+      "target": "this-unit",
+      "modifier": {
+        "of": "stratagem",
+        "operation": "decrease",
+        "amount": 1,
+        "applies_to": "the-triggering-use"
+      }
+    },
+    "scope": {
+      "duration": "permanent"
+    },
+    "behavior": "reactive",
+    "trigger": {
+      "event": "used",
+      "filter": {
+        "kind": "stratagem"
+      },
+      "object": "this-unit",
+      "optional": true
+    },
+    "usage": {
+      "frequency": "once-per-battle-round",
+      "per": "army"
+    },
+    "community_notes": "Core Stratagems only. The Stratagem event filter has no core/detachment discriminator, so the DSL matches any Stratagem.",
+    "source_digest": "ea20ef42ffe4845948aefa640fcc6180376f4dd966ac8e92105987eb50d222fe"
   }
 ]
