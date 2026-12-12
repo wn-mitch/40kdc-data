@@ -855,6 +855,13 @@
         "hidden": false,
         "targetId": "6d84-ef1e-8ab6-e6da",
         "type": "rule"
+      },
+      {
+        "name": "Strategic Commander",
+        "id": "a13e-2701-e7aa-4a9e",
+        "hidden": false,
+        "targetId": "d3e6-a23d-28b1-8624",
+        "type": "rule"
       }
     ],
     "sharedRules": [
@@ -862,6 +869,12 @@
         "name": "Reanimation Protocols",
         "id": "6d84-ef1e-8ab6-e6da",
         "description": "If your Army Faction is NECRONS:\n  - At the end of your Command phase:\n    For each friendly unit with the Reanimation Protocols ability: While this unit is on the battlefield, that unit resolves the Reanimation Protocols ability now.\n  - When you use Reanimation Protocols, this unit regains up to D3 lost wounds.",
+        "hidden": false
+      },
+      {
+        "name": "Strategic Commander",
+        "id": "d3e6-a23d-28b1-8624",
+        "description": "At the start of the battle round, while this model has the Strategic Commander ability and this model is the Warlord, you gain 1 CP.",
         "hidden": false
       }
     ],
@@ -2303,7 +2316,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 85
+            "value": 80
           }
         ],
         "entryLinks": [
@@ -2329,7 +2342,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 190,
+            "value": 180,
             "conditions": [
               {
                 "childId": "model",
@@ -4390,6 +4403,13 @@
             "hidden": false,
             "targetId": "6d84-ef1e-8ab6-e6da",
             "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "9fca-8e92-a8b9-73d2",
+            "hidden": false,
+            "targetId": "d3e6-a23d-28b1-8624",
+            "type": "rule"
           }
         ],
         "modifiers": [
@@ -4490,15 +4510,15 @@
             ]
           },
           {
-            "name": "My Will Be Done",
-            "id": "ac8a-412c-4fc3-8e3d",
+            "name": "Tactical Leader (Once per battle round, per army)",
+            "id": "7d9d-658e-a00f-c607",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "When this model's unit is targeted with a Stratagem, you can use this ability, once per battle round per army, while this unit has the My Will Be Done ability, reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.",
+                "$text": "Each time you target this unit with a Stratagem, you can use this ability, once per battle round per army, reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -5329,7 +5349,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 130
+            "value": 125
           }
         ],
         "infoLinks": [
@@ -5691,7 +5711,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 130,
+            "value": 120,
             "conditions": [
               {
                 "childId": "model",
@@ -12156,6 +12176,13 @@
             "hidden": false,
             "targetId": "6d84-ef1e-8ab6-e6da",
             "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "e7cf-4c0c-0223-0751",
+            "hidden": false,
+            "targetId": "d3e6-a23d-28b1-8624",
+            "type": "rule"
           }
         ],
         "profiles": [
@@ -12209,20 +12236,6 @@
             ]
           },
           {
-            "name": "Grand Strategist",
-            "id": "d4dc-ede2-39bb-e47e",
-            "hidden": false,
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities",
-            "characteristics": [
-              {
-                "name": "Description",
-                "$text": "At the start of your Command phase, while this model is on the battlefield, you gain 1 CP.",
-                "typeId": "9b8f-694b-e5e-b573"
-              }
-            ]
-          },
-          {
             "name": "Leader",
             "id": "4a9a-fd91-b167-637e",
             "hidden": false,
@@ -12246,6 +12259,20 @@
               {
                 "name": "Description",
                 "$text": "At the end of your Command phase, you can use this ability, once per battle per unit:\n  For each enemy unit within 12\" of this model:\n    - Roll one D6:\n      - On 1: Nothing happens.\n      - On 2-5: That unit suffers D3 mortal wounds.\n      - On 6: That unit suffers D3+3 mortal wounds.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "Tactical Leader (Once per battle round, per army)",
+            "id": "d022-2129-9f21-c927",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "Each time you target this unit with a Stratagem, you can use this ability, once per battle round per army, reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -13157,6 +13184,13 @@
             "id": "025c-10c8-49d5-28dd",
             "hidden": false,
             "targetId": "6d84-ef1e-8ab6-e6da",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "c12b-4f81-2c56-18fa",
+            "hidden": false,
+            "targetId": "d3e6-a23d-28b1-8624",
             "type": "rule"
           }
         ],
@@ -15577,6 +15611,13 @@
             "hidden": false,
             "targetId": "6d84-ef1e-8ab6-e6da",
             "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "5693-85c4-435f-0478",
+            "hidden": false,
+            "targetId": "d3e6-a23d-28b1-8624",
+            "type": "rule"
           }
         ],
         "modifiers": [
@@ -15677,15 +15718,15 @@
             ]
           },
           {
-            "name": "My Will Be Done",
-            "id": "6b4f-838a-e5b2-d2d1",
+            "name": "Tactical Leader (Once per battle round, per army)",
+            "id": "0626-6848-34dd-05ec",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "When this model's unit is targeted with a Stratagem, you can use this ability, once per battle round per army, while this unit has the My Will Be Done ability, reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.",
+                "$text": "Each time you target this unit with a Stratagem, you can use this ability, once per battle round per army, reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -17105,6 +17146,13 @@
             "id": "9606-0322-1858-f3c2",
             "hidden": false,
             "targetId": "6d84-ef1e-8ab6-e6da",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "7d02-266e-5846-4df8",
+            "hidden": false,
+            "targetId": "d3e6-a23d-28b1-8624",
             "type": "rule"
           }
         ],
@@ -21621,7 +21669,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 75
+            "value": 65
           }
         ],
         "entryLinks": [
@@ -23075,7 +23123,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 75
+            "value": 65
           }
         ],
         "entryLinks": [
@@ -23427,6 +23475,13 @@
             "id": "ffe1-c089-2bbe-3399",
             "hidden": false,
             "targetId": "6d84-ef1e-8ab6-e6da",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "2832-6ef9-55e2-0d03",
+            "hidden": false,
+            "targetId": "d3e6-a23d-28b1-8624",
             "type": "rule"
           }
         ],
@@ -24110,7 +24165,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 70
+            "value": 60
           }
         ],
         "entryLinks": [
@@ -24163,7 +24218,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 80,
+            "value": 70,
             "conditionGroups": [
               {
                 "type": "and",
@@ -24919,7 +24974,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 65
+            "value": 60
           }
         ],
         "infoLinks": [
@@ -24935,7 +24990,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 110,
+            "value": 100,
             "conditions": [
               {
                 "childId": "model",
@@ -33739,7 +33794,7 @@
                   {
                     "name": "Cold Fervour",
                     "id": "6a79-f1c3-b654-9b5a",
-                    "description": "Add 2 to friendly DESTROYER CULT models' Strength characteristic.\nAfter a friendly DESTROYER CULT unit resolves its attacks, if the triggering unit has destroyed one or more units with those attacks or a unit became Below Half-strength, the first time each turn, until the end of the turn, add 2 to friendly NECRONS models (excluding DESTROYER CULT, MONSTER or TITANIC models)'s Strength characteristic.",
+                    "description": "Add 2 to friendly DESTROYER CULT models' Strength characteristic.\nAfter a friendly DESTROYER CULT unit resolves its attacks, if the triggering unit has destroyed one or more units with those attacks or a unit became Below Half-strength, the first time each turn, until the end of the turn, add 2 to friendly NECRONS models (excluding DESTROYER CULT, MONSTER or TITANIC models)'s Strength characteristic.\nFriendly NEKROSOR AMMENTAR units gain the Strategic Commander ability.",
                     "hidden": false
                   }
                 ]
@@ -33786,7 +33841,7 @@
                   {
                     "name": "Annihilation Protocol",
                     "id": "d28e-71f1-db43-3fc3",
-                    "description": "After a friendly DESTROYER CULT or FLAYED ONES unit selects targets for its charge but before it makes a Charge move, you can use this ability:\n  - You can re-roll the Charge roll.\n  - While the target unit is Below Half-strength, add 1 to this unit's Charge rolls.\nWhile making ranged attacks, if the target is the closest eligible target, improve friendly DESTROYER CULT units' Armour Penetration characteristic by 1.",
+                    "description": "After a friendly DESTROYER CULT or FLAYED ONES unit selects targets for its charge but before it makes a Charge move, you can use this ability:\n  - You can re-roll the Charge roll.\n  - While the target unit is Below Half-strength, add 1 to this unit's Charge rolls.\nWhile making ranged attacks, if the target is the closest eligible target, improve friendly DESTROYER CULT units' Armour Penetration characteristic by 1.\nFriendly NEKROSOR AMMENTAR units gain the Strategic Commander ability.",
                     "hidden": false
                   }
                 ]
