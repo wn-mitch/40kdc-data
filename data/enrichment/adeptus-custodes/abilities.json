@@ -1751,7 +1751,7 @@
       "edition": "11th",
       "dataslate": "2026-10-14"
     },
-    "source_digest": "054df9398739fb193589f8bba052dd74b4aee8e77779f763c04bfe0961bad22b",
+    "source_digest": "f0f548267f47b1f6c0d1bd1d3e67487c62b946443624376d5b91a068104a7e2d",
     "version": "2025-q3",
     "effect": {
       "type": "sequence",
@@ -1814,7 +1814,7 @@
               "options": [
                 {
                   "id": "conversai",
-                  "name": "Conversai",
+                  "name": "Conservai",
                   "effect": {
                     "type": "ability-part",
                     "effect": {
@@ -2759,7 +2759,7 @@
       "edition": "11th",
       "dataslate": "2026-10-14"
     },
-    "source_digest": "5c8fa5000bb0fdd236d1bd80943a5d50da0f5f172f419dd81af430623b983c89",
+    "source_digest": "2de0e4120360f046f0a061c0e4142cb1396d62493159d9dde70c8e93577cc4b6",
     "version": "2025-q3",
     "supersedes": null,
     "unit_ids": [],
@@ -2780,10 +2780,11 @@
     },
     "applies_to": {
       "all_of": [
-        "ADEPTUS CUSTODES"
+        "ADEPTUS CUSTODES",
+        "TERMINATOR"
       ]
     },
-    "community_notes": "Used in your Command phase on one Allarus Custodians or Aquilon Custodians unit on the battlefield: the unit is split into separate single-model units, each with a Starting Strength of 1."
+    "community_notes": "Used in your Command phase on one Adeptus Custodes Terminator unit that has 2+ models: one model (a Character model if the unit is attached) stays in the unit and the rest are split into separate single-model units, each with a Starting Strength of 1."
   },
   {
     "ability_id": "vigil-unending-lions-of-the-emperor-adeptus-custodes",
@@ -4130,7 +4131,7 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "1368eb269443861da9368c68d3c39f59adaddebb7e02c37eccd79a77eacba08f",
+    "source_digest": "4a2f4da2547f18cd16345fbafbce2a6704439a0f65f83295ca4f89bb5af4f506",
     "version": "2025-q3",
     "effect": {
       "type": "feel-no-pain",
@@ -5601,7 +5602,7 @@
               "options": [
                 {
                   "id": "conversai",
-                  "name": "Conversai",
+                  "name": "Conservai",
                   "effect": {
                     "type": "ability-part",
                     "effect": {
@@ -5995,7 +5996,7 @@
       "duration": "permanent"
     },
     "behavior": "reactive",
-    "source_digest": "054df9398739fb193589f8bba052dd74b4aee8e77779f763c04bfe0961bad22b"
+    "source_digest": "f0f548267f47b1f6c0d1bd1d3e67487c62b946443624376d5b91a068104a7e2d"
   },
   {
     "ability_id": "master-of-katahs-adeptus-custodes",

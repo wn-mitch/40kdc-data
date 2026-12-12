@@ -4506,7 +4506,10 @@
         "base_size_mm": {
           "shape": "round",
           "diameter": 40
-        }
+        },
+        "default_weapon_ids": [
+          "eternity-pattern-paragon-blade"
+        ]
       }
     ],
     "game_version": {
