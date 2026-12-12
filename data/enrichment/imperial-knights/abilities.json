@@ -1040,33 +1040,27 @@
       "edition": "11th",
       "dataslate": "2026-10-14"
     },
-    "source_digest": "73a745030ded85684a4547570e58a4003d4691c5f19167c4fd019f5afa3455f4",
+    "source_digest": "1df36aac49237ad4ecc1bbe3be7720121ca2a196a96f0cc0a0c7a4e045773bd6",
     "version": "2025-q3",
     "effect": {
-      "type": "conditional",
-      "condition": {
-        "type": "attack-is",
-        "parameters": {
-          "attack_type": "ranged"
-        }
-      },
-      "effect": {
-        "type": "ability-grant",
-        "target": {
+      "type": "aura",
+      "target": "friendly-within-aura",
+      "modifier": {
+        "range": {
+          "inches": 6
+        },
+        "effect": {
+          "type": "feel-no-pain",
+          "target": "recipient",
+          "modifier": {
+            "threshold": 6
+          }
+        },
+        "eligible": {
           "owner": "friendly",
           "all_of": [
             "ARMIGER"
-          ],
-          "level": "model",
-          "within": {
-            "range": {
-              "inches": 6
-            },
-            "of": "this-model"
-          }
-        },
-        "modifier": {
-          "ability": "benefit-of-cover"
+          ]
         }
       }
     },
@@ -1273,44 +1267,10 @@
       "duration": "permanent"
     },
     "unit_ids": [
-      "canis-rex",
-      "sir-hekhtur"
-    ],
-    "ability_type": "unit",
-    "behavior": "passive",
-    "faction_id": "imperial-knights"
-  },
-  {
-    "ability_id": "legendary-freeblade-imperial-knights",
-    "name": "Legendary Freeblade",
-    "authored_by": "40kdc-community",
-    "game_version": {
-      "edition": "11th",
-      "dataslate": "pre-launch-provisional"
-    },
-    "source_digest": "9df360e0574bc6db53f975ed2d8b02a5e16afbe80f5806dbe5e902ff3eb5c685",
-    "version": "2025-q3",
-    "effect": {
-      "type": "cost-modifier",
-      "target": "this-model",
-      "modifier": {
-        "of": "stratagem",
-        "operation": "set",
-        "amount": 0,
-        "applies_to": "targeting-this-unit"
-      }
-    },
-    "scope": {
-      "duration": "permanent"
-    },
-    "unit_ids": [
       "canis-rex"
     ],
     "ability_type": "unit",
     "behavior": "passive",
-    "usage": {
-      "frequency": "once-per-turn"
-    },
     "faction_id": "imperial-knights"
   },
   {
@@ -2144,7 +2104,7 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "aab7413a0a763daece310953264ba72735ce38be8baa8d8f85ee36e09d0b398e",
+    "source_digest": "606d50cb29c281d34df78d94f899f3f512897a5aff932d2f0def253f273dc984",
     "version": "2025-q3",
     "supersedes": null,
     "unit_ids": [],
@@ -2406,7 +2366,7 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "f7c2cbd68c7b329925c4f56528f07c506c7d18e8190a34a29b7d6e33edb48e9d",
+    "source_digest": "6d0f9e31800248ab97439fdd6a3a8bf03b0964f3b9a31784017cef5cd5a60f16",
     "version": "2025-q3",
     "supersedes": null,
     "unit_ids": [],
@@ -2861,7 +2821,7 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "2fcd24870b5958e2f024f9b3f847032da362f4b344637cc29703a220ee582c92",
+    "source_digest": "9b460610caa00c9cb920e4ea7eaac2fbfa8283ffcb2ef7cd02206b6ef46b651f",
     "version": "2025-q3",
     "supersedes": null,
     "unit_ids": [],
@@ -3376,7 +3336,7 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "f25761127f0a34578221a1256247d357f3631e0f6b2cd6fd9c121335e6c41dd4",
+    "source_digest": "3ab90747f4a8a779daccb8254a64069b0cc937313e7b18de390ea825b3211548",
     "version": "2025-q3",
     "supersedes": null,
     "unit_ids": [],
@@ -3520,7 +3480,7 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "34b1569e251a84d8a24d022b310b7807bb7583484cae5228a7584163db4bd802",
+    "source_digest": "67b9a19e00d3cc449976ff85b8ff219c7cf9326c6369d385a12a1e755dea4cf8",
     "version": "2025-q3",
     "supersedes": null,
     "unit_ids": [],
@@ -7655,6 +7615,169 @@
         "to": "shoot"
       },
       "optional": true
+    }
+  },
+  {
+    "ability_id": "a-class-of-their-own-imperial-knights",
+    "name": "A Class of Their Own",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "stub": true,
+    "unit_ids": [
+      "acastus-knight-asterius",
+      "acastus-knight-porphyrion"
+    ],
+    "faction_id": "imperial-knights",
+    "detachment_id": null,
+    "ability_type": "unit",
+    "effect": {
+      "type": "no-effect"
+    },
+    "scope": {
+      "duration": "permanent"
+    }
+  },
+  {
+    "ability_id": "strategic-commander-imperial-knights",
+    "name": "Strategic Commander",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "unit_ids": [
+      "acastus-knight-asterius",
+      "acastus-knight-porphyrion",
+      "canis-rex",
+      "cerastus-knight-acheron",
+      "cerastus-knight-atrapos",
+      "cerastus-knight-castigator",
+      "cerastus-knight-lancer",
+      "knight-castellan",
+      "knight-crusader",
+      "knight-defender",
+      "knight-errant",
+      "knight-gallant",
+      "knight-paladin",
+      "knight-preceptor",
+      "knight-valiant",
+      "knight-warden",
+      "questoris-knight-magaera",
+      "questoris-knight-styrix"
+    ],
+    "faction_id": "imperial-knights",
+    "detachment_id": null,
+    "ability_type": "faction",
+    "effect": {
+      "type": "conditional",
+      "condition": {
+        "operator": "and",
+        "operands": [
+          {
+            "type": "matches",
+            "parameters": {
+              "subject": "this-model",
+              "filter": {
+                "has_ability": [
+                  "strategic-commander-imperial-knights"
+                ]
+              }
+            }
+          },
+          {
+            "type": "matches",
+            "parameters": {
+              "subject": "this-model",
+              "filter": {
+                "designated": "warlord"
+              }
+            }
+          }
+        ]
+      },
+      "effect": {
+        "type": "cp-gain",
+        "target": "this-model",
+        "modifier": {
+          "amount": 1
+        }
+      }
+    },
+    "scope": {
+      "duration": "permanent"
+    },
+    "behavior": "reactive",
+    "trigger": {
+      "event": "round-started"
+    },
+    "source_digest": "81478b3fd3fffd4e3f8908ce41012074c69c27743954b785ff7b85680bdcb3e6"
+  },
+  {
+    "ability_id": "tactical-leader-imperial-knights",
+    "name": "Tactical Leader (Once per battle round, per army)",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "unit_ids": [
+      "canis-rex"
+    ],
+    "faction_id": "imperial-knights",
+    "detachment_id": null,
+    "ability_type": "unit",
+    "effect": {
+      "type": "cost-modifier",
+      "target": "this-unit",
+      "modifier": {
+        "of": "stratagem",
+        "operation": "decrease",
+        "amount": 1,
+        "applies_to": "the-triggering-use"
+      }
+    },
+    "scope": {
+      "duration": "permanent"
+    },
+    "behavior": "reactive",
+    "trigger": {
+      "event": "used",
+      "filter": {
+        "kind": "stratagem"
+      },
+      "object": "this-unit",
+      "optional": true
+    },
+    "usage": {
+      "frequency": "once-per-battle-round",
+      "per": "army"
+    },
+    "community_notes": "Core Stratagems only. The Stratagem event filter has no core/detachment discriminator, so the DSL matches any Stratagem.",
+    "source_digest": "ea20ef42ffe4845948aefa640fcc6180376f4dd966ac8e92105987eb50d222fe"
+  },
+  {
+    "ability_id": "using-sir-hekhtur-sir-hekhtur-imperial-knights",
+    "name": "Using Sir Hekhtur",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "stub": true,
+    "unit_ids": [
+      "sir-hekhtur"
+    ],
+    "faction_id": "imperial-knights",
+    "detachment_id": null,
+    "ability_type": "unit",
+    "effect": {
+      "type": "no-effect"
+    },
+    "scope": {
+      "duration": "permanent"
     }
   }
 ]

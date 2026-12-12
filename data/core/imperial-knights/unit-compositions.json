@@ -19,7 +19,8 @@
           "asterius-volkite-culverin",
           "karacnos-mortar-battery"
         ],
-        "hull_shape_id": "acastus"
+        "hull_shape_id": "acastus",
+        "excluded_from_enhancements": true
       }
     ],
     "game_version": {
@@ -423,7 +424,8 @@
           "twin-magna-lascannon",
           "acastus-ironstorm-missile-pod"
         ],
-        "hull_shape_id": "acastus"
+        "hull_shape_id": "acastus",
+        "excluded_from_enhancements": true
       }
     ],
     "game_version": {

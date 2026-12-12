@@ -239,18 +239,6 @@
     "authored_by": "40kdc-community"
   },
   {
-    "source_id": "legendary-freeblade-imperial-knights",
-    "source_type": "ability",
-    "phases": [
-      "command"
-    ],
-    "game_version": {
-      "edition": "11th",
-      "dataslate": "pre-launch-provisional"
-    },
-    "authored_by": "40kdc-community"
-  },
-  {
     "source_id": "chainbreaker-imperial-knights",
     "source_type": "ability",
     "phases": [
