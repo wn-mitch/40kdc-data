@@ -1,5 +1,5 @@
 {
-  "version": 42,
+  "version": 43,
   "kinds": {
     "faction": [
       "adepta-sororitas",
@@ -8593,7 +8593,8 @@
       "sally-forth-solar-watch-adeptus-custodes",
       "shroud-of-the-hidden-blade-auric-champions-adeptus-custodes",
       "superior-creation-auric-champions-adeptus-custodes",
-      "unstoppable-destroyer-shadowkeepers-adeptus-custodes"
+      "unstoppable-destroyer-shadowkeepers-adeptus-custodes",
+      "prelude-performer-exhibition-of-slaughter-drukhari"
     ],
     "ally_rule": [
       "brood-brothers",
@@ -12403,6 +12404,7 @@
     "perfectly-adapted-invasion-fleet",
     "perfervid-haste-sacred-champions",
     "periapt-of-torments-exhibition-of-slaughter",
+    "periapt-of-torments-exhibition-of-slaughter-drukhari",
     "periapt-of-torments-spectacle-of-spite",
     "perplexing-cloak-warpforged-cabal",
     "petition-of-stability-upgrade-dark-age-arsenal",
