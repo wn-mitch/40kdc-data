@@ -39,7 +39,7 @@ describe("Grey Knights canonical fidelity", () => {
     "force-edge-grey-knights",
     "champion-of-the-order-of-purifiers-grey-knights",
     "might-of-titan-grey-knights",
-    "warrior-strategist-grey-knights",
+    "tactical-leader-grey-knights",
     "surge-of-wrath-grey-knights",
     "sanctuary-grey-knights",
     "hammer-aflame-grey-knights",
@@ -142,9 +142,9 @@ describe("Grey Knights canonical fidelity", () => {
     expect(e.effect.steps.every((s: Json) => s.target === "selected-unit")).toBe(true);
   });
   it("cost reductions and both repeated-use directions are explicit permissions", () => {
-    const a = ability("warrior-strategist-grey-knights");
+    const a = ability("tactical-leader-grey-knights");
     expect(a.usage).toEqual({ frequency: "once-per-battle-round", per: "army" });
-    expect(modifiers("warrior-strategist-grey-knights", "cost-modifier")).toEqual([{ of: "stratagem", operation: "decrease", amount: 1, applies_to: "the-triggering-use" }]);
+    expect(modifiers("tactical-leader-grey-knights", "cost-modifier")).toEqual([{ of: "stratagem", operation: "decrease", amount: 1, applies_to: "the-triggering-use" }]);
     expect(modifiers("guardians-of-the-machine-grey-knights", "cost-modifier")).toEqual([{ of: "stratagem", operation: "decrease", amount: 1, applies_to: "the-triggering-use" }]);
     // Both directions: this unit may be targeted again despite earlier uses, and this use spends none
     // of the shared limit, so other units can still be targeted.
@@ -157,9 +157,9 @@ describe("Grey Knights canonical fidelity", () => {
     expect(JSON.stringify(ability("guardians-of-the-machine-grey-knights"))).not.toContain("overwatch");
     expect(JSON.stringify([a, ability("guardians-of-the-machine-grey-knights")])).not.toMatch(/cp-refund|stratagem-cost-modifier/);
   });
-  it("Grand Master and Dreadknight each reference the Warrior Strategist their datasheet prints", () => {
-    // The two datasheets print different Warrior Strategist text, so each has its own record (D10).
-    for (const [id, rule] of [["grand-master", "warrior-strategist-grey-knights"], ["grand-master-in-nemesis-dreadknight", "warrior-strategist-grand-master-in-nemesis-dreadknight-grey-knights"]]) {
+  it("Grand Master and Dreadknight each reference the Tactical Leader their datasheet prints", () => {
+    // MFM 1008 replaced both Warrior Strategist printings with the shared Tactical Leader rule.
+    for (const [id, rule] of [["grand-master", "tactical-leader-grey-knights"], ["grand-master-in-nemesis-dreadknight", "tactical-leader-grey-knights"]]) {
       expect(units.find((u) => u.id === id).ability_ids).toContain(rule);
       expect(ability(rule).unit_ids).toContain(id);
     }
@@ -291,7 +291,7 @@ describe("new fidelity grammar rejects misleading alternatives", () => {
     invalid("channelled-force-grey-knights", (a) => { a.effect.threshold = 6; });
     invalid("channelled-force-grey-knights", (a) => { a.effect.comparison = "lte"; });
   });
-  it("rejects reduction without an amount", () => invalid("warrior-strategist-grey-knights", (a) => { delete nodes(a.effect).find((n) => n.type === "cost-modifier").modifier.amount; }));
+  it("rejects reduction without an amount", () => invalid("tactical-leader-grey-knights", (a) => { delete nodes(a.effect).find((n) => n.type === "cost-modifier").modifier.amount; }));
   it("rejects a generic repeated-Stratagem permission without its named restriction", () => invalid("guardians-of-the-machine-grey-knights", (a) => { delete nodes(a.effect).find((n) => n.type === "permission").modifier.stratagem; }));
   it("rejects an unbound source-ability selection event", () => invalid("searing-soulflame-grey-knights", (a) => { delete a.trigger.source_ability; }));
   it("rejects a source-ability filter on an unrelated event", () => invalid("searing-soulflame-grey-knights", (a) => { a.trigger.event = "selected"; a.trigger.filter = { to: "fight" }; }));

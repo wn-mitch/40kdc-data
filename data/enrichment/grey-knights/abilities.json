@@ -134,48 +134,6 @@
     "optional": true
   },
   {
-    "ability_id": "warrior-strategist-grey-knights",
-    "name": "Warrior Strategist",
-    "authored_by": "40kdc-community",
-    "game_version": {
-      "edition": "11th",
-      "dataslate": "2026-10-14"
-    },
-    "source_digest": "09136a2ba1d01fd21bd6e339bd1d32f13fccfab2235cf0d0627601420c8e4f9d",
-    "version": "2025-q3",
-    "effect": {
-      "type": "cost-modifier",
-      "target": "this-unit",
-      "modifier": {
-        "of": "stratagem",
-        "operation": "decrease",
-        "amount": 1,
-        "applies_to": "the-triggering-use"
-      }
-    },
-    "scope": {
-      "duration": "permanent"
-    },
-    "unit_ids": [
-      "grand-master"
-    ],
-    "ability_type": "unit",
-    "behavior": "reactive",
-    "trigger": {
-      "event": "used",
-      "filter": {
-        "kind": "stratagem"
-      },
-      "object": "this-unit",
-      "optional": true
-    },
-    "usage": {
-      "frequency": "once-per-battle-round",
-      "per": "army"
-    },
-    "faction_id": "grey-knights"
-  },
-  {
     "ability_id": "might-of-titan-grey-knights",
     "name": "Might of Titan (Psychic)",
     "authored_by": "40kdc-community",
@@ -5150,7 +5108,7 @@
       },
       "optional": true
     },
-    "source_digest": "b547f7c676511b540ef04b64ca0af4d2623df3c9d407e779840d650bc151443e"
+    "source_digest": "fae3e609cc64d0a896ba74476565dc251d0c34aaccb042430c56f59032e2d869"
   },
   {
     "ability_id": "giants-of-the-battlefield-hallowed-conclave-grey-knights",
@@ -7217,17 +7175,80 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "stub": true,
     "unit_ids": [],
     "faction_id": "grey-knights",
     "detachment_id": "sanctic-spearhead",
     "ability_type": "enhancement",
     "effect": {
-      "type": "no-effect"
+      "type": "conditional",
+      "condition": {
+        "operator": "and",
+        "operands": [
+          {
+            "type": "phase-is",
+            "parameters": {
+              "phase": "shooting"
+            }
+          },
+          {
+            "type": "player-turn-is",
+            "parameters": {
+              "turn": "opponent-turn"
+            }
+          }
+        ]
+      },
+      "effect": {
+        "type": "sequence",
+        "steps": [
+          {
+            "type": "set-up",
+            "target": "this-unit",
+            "modifier": {
+              "to": "battlefield",
+              "min_enemy_distance": {
+                "inches": 8
+              }
+            }
+          },
+          {
+            "type": "targeting",
+            "target": "event-subject",
+            "modifier": {
+              "may": "reselect",
+              "kind": "attack"
+            }
+          }
+        ]
+      }
     },
     "scope": {
       "duration": "permanent"
-    }
+    },
+    "applies_to": {
+      "all_of": [
+        "GREY KNIGHTS"
+      ]
+    },
+    "behavior": "reactive",
+    "trigger": {
+      "event": "targets-selected",
+      "filter": {
+        "kind": "attack"
+      },
+      "subject": {
+        "owner": "enemy"
+      },
+      "object": "this-unit",
+      "optional": true
+    },
+    "usage": {
+      "frequency": "n-per-battle",
+      "count": 1,
+      "per": "unit"
+    },
+    "community_notes": "Removed and set back up more than 8\" horizontally from every enemy unit; if no longer an eligible target, the attacker can select new targets.",
+    "source_digest": "546049fc05360ee27d4b2960bb5493cbb56bbc8aaf775d1d647ce67bd9235c73"
   },
   {
     "ability_id": "sigil-of-the-hunt-banishers-grey-knights",
@@ -7958,14 +7979,76 @@
     "source_digest": "ed14390f85a377aba64937cee1ae2c614ef60e477477df795957fa71859015ce"
   },
   {
-    "ability_id": "warrior-strategist-grand-master-in-nemesis-dreadknight-grey-knights",
-    "name": "Warrior Strategist",
+    "ability_id": "strategic-commander-grey-knights",
+    "name": "Strategic Commander",
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "pre-launch-provisional"
     },
     "unit_ids": [
+      "castellan-crowe",
+      "grand-master",
+      "grand-master-in-nemesis-dreadknight",
+      "grand-master-voldus"
+    ],
+    "faction_id": "grey-knights",
+    "detachment_id": null,
+    "ability_type": "faction",
+    "effect": {
+      "type": "conditional",
+      "condition": {
+        "operator": "and",
+        "operands": [
+          {
+            "type": "matches",
+            "parameters": {
+              "subject": "this-model",
+              "filter": {
+                "has_ability": [
+                  "strategic-commander-grey-knights"
+                ]
+              }
+            }
+          },
+          {
+            "type": "matches",
+            "parameters": {
+              "subject": "this-model",
+              "filter": {
+                "designated": "warlord"
+              }
+            }
+          }
+        ]
+      },
+      "effect": {
+        "type": "cp-gain",
+        "target": "this-model",
+        "modifier": {
+          "amount": 1
+        }
+      }
+    },
+    "scope": {
+      "duration": "permanent"
+    },
+    "behavior": "reactive",
+    "trigger": {
+      "event": "round-started"
+    },
+    "source_digest": "81478b3fd3fffd4e3f8908ce41012074c69c27743954b785ff7b85680bdcb3e6"
+  },
+  {
+    "ability_id": "tactical-leader-grey-knights",
+    "name": "Tactical Leader (Once per battle round, per army)",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "unit_ids": [
+      "grand-master",
       "grand-master-in-nemesis-dreadknight"
     ],
     "faction_id": "grey-knights",
@@ -7997,6 +8080,6 @@
       "frequency": "once-per-battle-round",
       "per": "army"
     },
-    "source_digest": "09136a2ba1d01fd21bd6e339bd1d32f13fccfab2235cf0d0627601420c8e4f9d"
+    "source_digest": "ea20ef42ffe4845948aefa640fcc6180376f4dd966ac8e92105987eb50d222fe"
   }
 ]
