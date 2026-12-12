@@ -275,6 +275,7 @@
   <infoLinks>
     <infoLink name="Blessings of Khorne" id="f26a-25e2-2432-dbe3" hidden="false" targetId="04d0-95eb-5267-baf6" type="rule"/>
     <infoLink name="Pact of Blood" id="4b24-b589-b98a-d162" hidden="false" targetId="6c8f-eed0-235f-8442" type="rule"/>
+    <infoLink name="Strategic Commander" id="1c51-5eab-c466-52b1" hidden="false" targetId="e893-08fe-c116-ce2f" type="rule"/>
   </infoLinks>
   <catalogueLinks>
     <catalogueLink name="Chaos - World Eaters Library" id="ba85-354a-b28f-1b00" importRootEntries="false" targetId="54ed-c115-c58f-b491" type="catalogue"/>
