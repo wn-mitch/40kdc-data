@@ -62,15 +62,15 @@
       }
     },
     "weapon": {
-      "entities": 3691,
-      "with_external_refs": 3612,
+      "entities": 3694,
+      "with_external_refs": 3615,
       "covered_entities_by_namespace": {
-        "bsdata": 2917,
-        "mfm": 3595
+        "bsdata": 2920,
+        "mfm": 3598
       },
       "references_by_namespace": {
-        "bsdata": 3767,
-        "mfm": 5287
+        "bsdata": 3770,
+        "mfm": 5293
       }
     },
     "wargear": {
@@ -2118,6 +2118,32 @@
           "entity_type": "weapon",
           "id": "laser-lance-dragon-knights",
           "faction_id": "aeldari"
+        }
+      ]
+    },
+    {
+      "namespace": "bsdata",
+      "id": "40f1-67e5-1c41-661",
+      "targets": [
+        {
+          "entity_type": "weapon",
+          "id": "combi-weapon",
+          "faction_id": "adepta-sororitas"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "combi-weapon-battle-sisters-squad",
+          "faction_id": "adepta-sororitas"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "combi-weapon-dominion-squad",
+          "faction_id": "adepta-sororitas"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "combi-weapon-retributor-squad",
+          "faction_id": "adepta-sororitas"
         }
       ]
     },
@@ -16510,6 +16536,32 @@
     },
     {
       "namespace": "mfm",
+      "id": "5aa87370-6783-4c97-873a-86d30ba7acb6",
+      "targets": [
+        {
+          "entity_type": "weapon",
+          "id": "combi-weapon",
+          "faction_id": "adepta-sororitas"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "combi-weapon-battle-sisters-squad",
+          "faction_id": "adepta-sororitas"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "combi-weapon-dominion-squad",
+          "faction_id": "adepta-sororitas"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "combi-weapon-retributor-squad",
+          "faction_id": "adepta-sororitas"
+        }
+      ]
+    },
+    {
+      "namespace": "mfm",
       "id": "5aaee186-0feb-4484-ab43-05fded6351a5",
       "targets": [
         {
@@ -20614,6 +20666,11 @@
         },
         {
           "entity_type": "weapon",
+          "id": "combi-weapon-battle-sisters-squad",
+          "faction_id": "adepta-sororitas"
+        },
+        {
+          "entity_type": "weapon",
           "id": "combi-weapon-chaos-land-raider",
           "faction_id": "chaos-space-marines"
         },
@@ -20671,6 +20728,16 @@
           "entity_type": "weapon",
           "id": "combi-weapon-deathwatch-kill-team",
           "faction_id": "agents-of-the-imperium"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "combi-weapon-dominion-squad",
+          "faction_id": "adepta-sororitas"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "combi-weapon-retributor-squad",
+          "faction_id": "adepta-sororitas"
         },
         {
           "entity_type": "weapon",

@@ -792,6 +792,7 @@
   </entryLinks>
   <infoLinks>
     <infoLink name="Acts of Faith" id="def2-9427-3194-6b45" hidden="false" targetId="fd17-e5fe-9e2b-1163" type="rule"/>
+    <infoLink name="Strategic Commander" id="165e-fa8e-6805-7f95" hidden="false" targetId="98ab-3e91-6d48-d277" type="rule"/>
   </infoLinks>
   <sharedSelectionEntries>
     <selectionEntry name="Celestian Sacresants" id="f1af-4984-1a52-c5" hidden="false" import="true" type="unit">
@@ -1119,7 +1120,7 @@
     </selectionEntry>
     <selectionEntry name="Mortifiers" id="3c3f-f02d-c05c-492a" hidden="false" import="true" type="unit">
       <modifiers>
-        <modifier field="51b2-306e-1021-d207" type="set" value="130">
+        <modifier field="51b2-306e-1021-d207" type="set" value="140">
           <conditions>
             <condition childId="model" field="selections" includeChildSelections="true" scope="3c3f-f02d-c05c-492a" shared="true" type="atLeast" value="2"/>
           </conditions>
@@ -1424,14 +1425,15 @@
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">This unit gains the Leader ability.</characteristic>
           </characteristics>
         </profile>
-        <profile name="Sacred Command" id="ed1d-be49-1e90-cd07" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
+        <profile name="Tactical Leader (Once per battle round, per army)" id="1f47-a1a5-9b6e-c24d" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">When this model's unit is targeted with a Stratagem, you can use this ability, once per battle round per army, while this unit has the Sacred Command ability, reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Each time you target this unit with a Stratagem, you can use this ability, once per battle round per army, reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.</characteristic>
           </characteristics>
         </profile>
       </profiles>
       <infoLinks>
         <infoLink name="Acts of Faith" id="c2b6-d35f-da88-9313" hidden="false" targetId="fd17-e5fe-9e2b-1163" type="rule"/>
+        <infoLink name="Strategic Commander" id="e2dd-b4b3-fefa-c36f" hidden="false" targetId="98ab-3e91-6d48-d277" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Character" id="8f31-6f62-6dc0-e095" hidden="false" primary="true" targetId="9cfd-1c32-585f-7d5c"/>
@@ -2983,7 +2985,7 @@ When declaring Battle Formations, MINISTORUM PRIEST Leader models in this unit g
         <entryLink name="Enhancements" id="574d-5ee2-fee1-0dd5" hidden="false" import="true" targetId="0389-fe44-bc76-b183" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="55"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="45"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Triumph of Saint Katherine" id="9f5f-d769-7900-c8a1" hidden="false" import="true" type="model">
@@ -3130,7 +3132,7 @@ When declaring Battle Formations, MINISTORUM PRIEST Leader models in this unit g
         </entryLink>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="245"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="260"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Seraphim Squad" id="bee9-172b-7db7-f748" hidden="false" import="true" type="unit">
@@ -3509,7 +3511,7 @@ When declaring Battle Formations, MINISTORUM PRIEST Leader models in this unit g
     </selectionEntry>
     <selectionEntry name="Repentia Squad" id="7d63-7b55-a632-6a10" hidden="false" import="true" type="unit">
       <modifiers>
-        <modifier field="51b2-306e-1021-d207" type="set" value="140">
+        <modifier field="51b2-306e-1021-d207" type="set" value="150">
           <conditions>
             <condition childId="model" field="selections" includeChildSelections="true" scope="7d63-7b55-a632-6a10" shared="true" type="atLeast" value="6"/>
           </conditions>
@@ -3792,7 +3794,7 @@ When declaring Battle Formations, MINISTORUM PRIEST Leader models in this unit g
         <entryLink name="Enhancements" id="faeb-ff62-3f4b-44ce" hidden="false" import="true" targetId="0389-fe44-bc76-b183" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="40"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="30"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Dogmata" id="76b1-f4d1-b2f0-6949" hidden="false" import="true" type="model">
@@ -3892,7 +3894,7 @@ When declaring Battle Formations, MINISTORUM PRIEST Leader models in this unit g
         <entryLink name="Enhancements" id="9a40-9898-039a-e0d3" hidden="false" import="true" targetId="0389-fe44-bc76-b183" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="45"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="35"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Immolator" id="1001-80ff-c9a8-5d9b" hidden="false" import="true" type="model">
@@ -4068,7 +4070,7 @@ When declaring Battle Formations, MINISTORUM PRIEST Leader models in this unit g
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="100"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="110"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Hospitaller" id="938e-1c24-4e63-4cf3" hidden="false" import="true" type="model">
@@ -4221,6 +4223,7 @@ Each time this model destroys an enemy unit, you gain 1 Miracle die.</characteri
       </profiles>
       <infoLinks>
         <infoLink name="Acts of Faith" id="0ab1-d7a5-b461-a96a" hidden="false" targetId="fd17-e5fe-9e2b-1163" type="rule"/>
+        <infoLink name="Strategic Commander" id="375a-3434-9580-6b28" hidden="false" targetId="98ab-3e91-6d48-d277" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Epic Hero" id="4bce-be7d-6404-426b" hidden="false" primary="true" targetId="4f3a-f0f7-6647-348d"/>
@@ -4275,7 +4278,7 @@ Each time this model destroys an enemy unit, you gain 1 Miracle die.</characteri
         <entryLink name="Warlord" id="aa1d-b4f3-2194-1e7b" hidden="false" import="true" targetId="66c6-be4b-a1dc-10d0" type="selectionEntry"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="215"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="245"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Retributor Squad" id="c49d-f150-4b3-c118" hidden="false" import="true" type="unit">
@@ -5347,7 +5350,7 @@ This unit's Heroic Intervention ability has no limit on its number of uses, and 
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="65"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="75"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Paragon Warsuits" id="e75d-a7ac-7fcc-d302" hidden="false" import="true" type="unit">
@@ -5481,7 +5484,7 @@ This unit's Heroic Intervention ability has no limit on its number of uses, and 
                             <constraint id="3227-b543-3690-950b" field="selections" scope="parent" shared="true" type="max" value="1"/>
                           </constraints>
                           <costs>
-                            <cost name="pts" typeId="51b2-306e-1021-d207" value="10"/>
+                            <cost name="pts" typeId="51b2-306e-1021-d207" value="5"/>
                           </costs>
                         </entryLink>
                       </entryLinks>
@@ -5669,7 +5672,7 @@ This unit's Heroic Intervention ability has no limit on its number of uses, and 
                             <constraint id="51a4-74ae-4d1d-bab9" field="selections" scope="parent" shared="true" type="max" value="1"/>
                           </constraints>
                           <costs>
-                            <cost name="pts" typeId="51b2-306e-1021-d207" value="10"/>
+                            <cost name="pts" typeId="51b2-306e-1021-d207" value="5"/>
                           </costs>
                         </entryLink>
                       </entryLinks>
@@ -5768,7 +5771,7 @@ This unit's Heroic Intervention ability has no limit on its number of uses, and 
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="165"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="185"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Castigator" id="820-1e76-78cc-931a" hidden="false" import="true" type="model">
@@ -5960,7 +5963,7 @@ This unit's Heroic Intervention ability has no limit on its number of uses, and 
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="165"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="175"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Exorcist" id="684e-4dd3-340a-23ee" hidden="false" import="true" type="model">
@@ -6122,7 +6125,7 @@ This unit's Heroic Intervention ability has no limit on its number of uses, and 
         <entryLink name="Enhancements" id="ae76-cee5-84ed-50ff" hidden="false" import="true" targetId="0389-fe44-bc76-b183" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="175"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="180"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Penitent Engines" id="327d-a6df-26b-bb9b" hidden="false" import="true" type="unit">
@@ -6336,14 +6339,6 @@ This unit's Heroic Intervention ability has no limit on its number of uses, and 
             <characteristic name="Base" typeId="nr-base-size">50mm</characteristic>
           </characteristics>
         </profile>
-        <profile name="Fiery Conviction" id="0363-119b-7cc7-2cbd" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
-          <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">At the start of your Command phase, you can use this ability, while this model is on the battlefield, until the end of the phase:
-  Choose one of the following:
-    - Spend 1 Miracle die; you gain 1 CP.
-    - This model must take a Leadership test; if the triggering leadership roll succeeded, you gain 1 CP.</characteristic>
-          </characteristics>
-        </profile>
         <profile name="Leader" id="352f-33e2-c3d2-2f8d" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">This unit gains the Leader ability.</characteristic>
@@ -6360,9 +6355,15 @@ Against melee attacks, subtract 1 from the attacking unit's Hit rolls.</characte
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">When this model is destroyed, after the units embarked within it have made their emergency disembark moves, roll one D6: on a 6+, for each unit: while this unit is within 6" of this model, that unit suffers a number of mortal wounds equal to its rating.</characteristic>
           </characteristics>
         </profile>
+        <profile name="Tactical Leader (Once per battle round, per army)" id="951f-08d2-9762-15c2" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Each time you target this unit with a Stratagem, you can use this ability, once per battle round per army, reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.</characteristic>
+          </characteristics>
+        </profile>
       </profiles>
       <infoLinks>
         <infoLink name="Acts of Faith" id="9599-773d-1b46-75da" hidden="false" targetId="fd17-e5fe-9e2b-1163" type="rule"/>
+        <infoLink name="Strategic Commander" id="259d-9b5d-bec1-e6f7" hidden="false" targetId="98ab-3e91-6d48-d277" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Epic Hero" id="4267-f602-1cba-a8ef" hidden="false" primary="true" targetId="4f3a-f0f7-6647-348d"/>
@@ -7352,7 +7353,7 @@ When declaring Battle Formations, while this model is attached to a SISTERS NOVI
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="90"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="100"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Saint Celestine" id="21f1-8ed6-52c6-54c7" hidden="false" import="true" type="unit">
@@ -7529,7 +7530,7 @@ When declaring Battle Formations, while this model is attached to a SISTERS NOVI
         </entryLink>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="135"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="125"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Battle Sisters Squad" id="f26d-450d-1c55-caeb" hidden="false" import="true" type="unit">
@@ -8090,14 +8091,15 @@ When declaring Battle Formations, while this model is attached to a SISTERS NOVI
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">At the start of each phase, you can use this ability, once per battle per unit, until the end of the phase, this model has a 2+ invulnerable save.</characteristic>
           </characteristics>
         </profile>
-        <profile name="Sacred Command" id="93eb-39d1-2d3b-aa7e" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
+        <profile name="Tactical Leader (Once per battle round, per army)" id="4e67-baf3-481a-b232" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">When this model's unit is targeted with a Stratagem, you can use this ability, once per battle round per army, while this unit has the Sacred Command ability, reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Each time you target this unit with a Stratagem, you can use this ability, once per battle round per army, reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.</characteristic>
           </characteristics>
         </profile>
       </profiles>
       <infoLinks>
         <infoLink name="Acts of Faith" id="046e-2552-e42a-78f5" hidden="false" targetId="fd17-e5fe-9e2b-1163" type="rule"/>
+        <infoLink name="Strategic Commander" id="b0c6-34af-6900-93c6" hidden="false" targetId="98ab-3e91-6d48-d277" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Character" id="b1a2-7857-b907-bfd4" hidden="false" primary="true" targetId="9cfd-1c32-585f-7d5c"/>
@@ -8864,6 +8866,7 @@ When declaring Battle Formations, while this model is attached to a SISTERS NOVI
       </profiles>
       <infoLinks>
         <infoLink name="Acts of Faith" id="3412-50c2-8c31-1d19" hidden="false" targetId="fd17-e5fe-9e2b-1163" type="rule"/>
+        <infoLink name="Strategic Commander" id="32e7-f159-6205-ef8c" hidden="false" targetId="98ab-3e91-6d48-d277" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Epic Hero" id="504b-5fe5-b6c3-142b" hidden="false" primary="true" targetId="4f3a-f0f7-6647-348d"/>
@@ -8937,7 +8940,7 @@ When declaring Battle Formations, while this model is attached to a SISTERS NOVI
         </entryLink>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="135"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="155"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Anointed halberd" id="25da-fe35-7573-e0b1" hidden="false" import="true" type="upgrade">
@@ -12227,7 +12230,7 @@ Applies to: EXORCIST units.</characteristic>
             </profile>
           </profiles>
           <costs>
-            <cost name="pts" typeId="51b2-306e-1021-d207" value="10"/>
+            <cost name="pts" typeId="51b2-306e-1021-d207" value="15"/>
             <cost name="Enhancements" typeId="f759-1bc4-cb3a-f0d2" value="1"/>
           </costs>
         </selectionEntry>
@@ -12351,6 +12354,9 @@ Applies to: ADEPTA SORORITAS CHARACTER units (excluding PENITENT units).</charac
   <sharedRules>
     <rule name="Acts of Faith" id="fd17-e5fe-9e2b-1163" hidden="false">
       <description>Until the end of the phase, discard a die from your Miracle dice and use its value in place of a Hit, Wound, saving throw, Advance, Charge, Desperate Escape, Hazard or Leadership roll.</description>
+    </rule>
+    <rule name="Strategic Commander" id="98ab-3e91-6d48-d277" hidden="false">
+      <description>At the start of the battle round, while this model has the Strategic Commander ability and this model is the Warlord, you gain 1 CP.</description>
     </rule>
   </sharedRules>
   <catalogueLinks>

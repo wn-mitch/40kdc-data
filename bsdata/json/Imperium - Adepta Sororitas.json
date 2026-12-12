@@ -3175,6 +3175,13 @@
         "hidden": false,
         "targetId": "fd17-e5fe-9e2b-1163",
         "type": "rule"
+      },
+      {
+        "name": "Strategic Commander",
+        "id": "165e-fa8e-6805-7f95",
+        "hidden": false,
+        "targetId": "98ab-3e91-6d48-d277",
+        "type": "rule"
       }
     ],
     "sharedRules": [
@@ -3182,6 +3189,12 @@
         "name": "Acts of Faith",
         "id": "fd17-e5fe-9e2b-1163",
         "description": "Until the end of the phase, discard a die from your Miracle dice and use its value in place of a Hit, Wound, saving throw, Advance, Charge, Desperate Escape, Hazard or Leadership roll.",
+        "hidden": false
+      },
+      {
+        "name": "Strategic Commander",
+        "id": "98ab-3e91-6d48-d277",
+        "description": "At the start of the battle round, while this model has the Strategic Commander ability and this model is the Warlord, you gain 1 CP.",
         "hidden": false
       }
     ],
@@ -4501,7 +4514,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 130,
+            "value": 140,
             "conditions": [
               {
                 "childId": "model",
@@ -5506,6 +5519,13 @@
             "hidden": false,
             "targetId": "fd17-e5fe-9e2b-1163",
             "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "e2dd-b4b3-fefa-c36f",
+            "hidden": false,
+            "targetId": "98ab-3e91-6d48-d277",
+            "type": "rule"
           }
         ],
         "modifiers": [
@@ -5620,15 +5640,15 @@
             ]
           },
           {
-            "name": "Sacred Command",
-            "id": "ed1d-be49-1e90-cd07",
+            "name": "Tactical Leader (Once per battle round, per army)",
+            "id": "1f47-a1a5-9b6e-c24d",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "When this model's unit is targeted with a Stratagem, you can use this ability, once per battle round per army, while this unit has the Sacred Command ability, reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.",
+                "$text": "Each time you target this unit with a Stratagem, you can use this ability, once per battle round per army, reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -9762,6 +9782,57 @@
         ],
         "modifiers": [
           {
+            "field": "51b2-306e-1021-d207",
+            "type": "set",
+            "value": 125,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "localConditionGroups": [
+                  {
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "repeats": 1,
+                    "scope": "parent",
+                    "type": "atLeast",
+                    "value": 2,
+                    "conditions": [
+                      {
+                        "childId": "any",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "type": "before",
+                        "value": 1
+                      },
+                      {
+                        "childId": "e286-849d-8f74-75e6",
+                        "childName": "Celestian Insidiants",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "conditions": [
+              {
+                "childId": "model",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "e286-849d-8f74-75e6",
+                "shared": true,
+                "type": "atLeast",
+                "value": 10
+              }
+            ]
+          },
+          {
             "field": "8fb3-42b1-50c2-cd9e",
             "type": "set",
             "value": 2,
@@ -10882,7 +10953,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 55
+            "value": 45
           }
         ],
         "entryLinks": [
@@ -11294,7 +11365,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 245
+            "value": 260
           }
         ],
         "entryLinks": [
@@ -13150,7 +13221,109 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 140,
+            "value": 150,
+            "conditions": [
+              {
+                "childId": "model",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "7d63-7b55-a632-6a10",
+                "shared": true,
+                "type": "atLeast",
+                "value": 6
+              }
+            ]
+          },
+          {
+            "field": "51b2-306e-1021-d207",
+            "type": "set",
+            "value": 80,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "localConditionGroups": [
+                  {
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "repeats": 1,
+                    "scope": "parent",
+                    "type": "atLeast",
+                    "value": 2,
+                    "conditions": [
+                      {
+                        "childId": "any",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "type": "before",
+                        "value": 1
+                      },
+                      {
+                        "childId": "7d63-7b55-a632-6a10",
+                        "childName": "Repentia Squad",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "conditions": [
+              {
+                "childId": "model",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "7d63-7b55-a632-6a10",
+                "shared": true,
+                "type": "atLeast",
+                "value": 5
+              }
+            ]
+          },
+          {
+            "field": "51b2-306e-1021-d207",
+            "type": "set",
+            "value": 160,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "localConditionGroups": [
+                  {
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "repeats": 1,
+                    "scope": "parent",
+                    "type": "atLeast",
+                    "value": 2,
+                    "conditions": [
+                      {
+                        "childId": "any",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "type": "before",
+                        "value": 1
+                      },
+                      {
+                        "childId": "7d63-7b55-a632-6a10",
+                        "childName": "Repentia Squad",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
             "conditions": [
               {
                 "childId": "model",
@@ -13859,7 +14032,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 40
+            "value": 30
           }
         ],
         "entryLinks": [
@@ -14271,7 +14444,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 45
+            "value": 35
           }
         ],
         "entryLinks": [
@@ -14624,7 +14797,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 100
+            "value": 110
           }
         ],
         "infoLinks": [
@@ -14640,7 +14813,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 115,
+            "value": 125,
             "conditionGroups": [
               {
                 "type": "and",
@@ -15764,7 +15937,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 215
+            "value": 245
           }
         ],
         "entryLinks": [
@@ -15783,6 +15956,13 @@
             "id": "0ab1-d7a5-b461-a96a",
             "hidden": false,
             "targetId": "fd17-e5fe-9e2b-1163",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "375a-3434-9580-6b28",
+            "hidden": false,
+            "targetId": "98ab-3e91-6d48-d277",
             "type": "rule"
           }
         ],
@@ -19640,7 +19820,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 65
+            "value": 75
           }
         ],
         "infoLinks": [
@@ -19656,7 +19836,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 75,
+            "value": 85,
             "conditionGroups": [
               {
                 "type": "and",
@@ -20099,7 +20279,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 165
+            "value": 185
           }
         ],
         "infoLinks": [
@@ -20115,7 +20295,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 175,
+            "value": 195,
             "conditionGroups": [
               {
                 "type": "and",
@@ -20579,7 +20759,7 @@
                               {
                                 "name": "pts",
                                 "typeId": "51b2-306e-1021-d207",
-                                "value": 10
+                                "value": 5
                               }
                             ]
                           }
@@ -21219,7 +21399,7 @@
                               {
                                 "name": "pts",
                                 "typeId": "51b2-306e-1021-d207",
-                                "value": 10
+                                "value": 5
                               }
                             ]
                           }
@@ -21572,7 +21752,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 165
+            "value": 175
           }
         ],
         "infoLinks": [
@@ -21588,7 +21768,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 185,
+            "value": 195,
             "conditionGroups": [
               {
                 "type": "and",
@@ -22265,7 +22445,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 175
+            "value": 180
           }
         ],
         "entryLinks": [
@@ -22291,7 +22471,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 215,
+            "value": 220,
             "conditionGroups": [
               {
                 "type": "and",
@@ -23634,6 +23814,13 @@
             "hidden": false,
             "targetId": "fd17-e5fe-9e2b-1163",
             "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "259d-9b5d-bec1-e6f7",
+            "hidden": false,
+            "targetId": "98ab-3e91-6d48-d277",
+            "type": "rule"
           }
         ],
         "profiles": [
@@ -23687,20 +23874,6 @@
             ]
           },
           {
-            "name": "Fiery Conviction",
-            "id": "0363-119b-7cc7-2cbd",
-            "hidden": false,
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities",
-            "characteristics": [
-              {
-                "name": "Description",
-                "$text": "At the start of your Command phase, you can use this ability, while this model is on the battlefield, until the end of the phase:\n  Choose one of the following:\n    - Spend 1 Miracle die; you gain 1 CP.\n    - This model must take a Leadership test; if the triggering leadership roll succeeded, you gain 1 CP.",
-                "typeId": "9b8f-694b-e5e-b573"
-              }
-            ]
-          },
-          {
             "name": "Leader",
             "id": "352f-33e2-c3d2-2f8d",
             "hidden": false,
@@ -23738,6 +23911,20 @@
               {
                 "name": "Description",
                 "$text": "When this model is destroyed, after the units embarked within it have made their emergency disembark moves, roll one D6: on a 6+, for each unit: while this unit is within 6\" of this model, that unit suffers a number of mortal wounds equal to its rating.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "Tactical Leader (Once per battle round, per army)",
+            "id": "951f-08d2-9762-15c2",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "Each time you target this unit with a Stratagem, you can use this ability, once per battle round per army, reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -25437,7 +25624,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 90
+            "value": 100
           }
         ],
         "infoLinks": [
@@ -25453,7 +25640,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 100,
+            "value": 110,
             "conditionGroups": [
               {
                 "type": "and",
@@ -27523,7 +27710,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 135
+            "value": 125
           }
         ],
         "entryLinks": [
@@ -30183,6 +30370,13 @@
             "hidden": false,
             "targetId": "fd17-e5fe-9e2b-1163",
             "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "b0c6-34af-6900-93c6",
+            "hidden": false,
+            "targetId": "98ab-3e91-6d48-d277",
+            "type": "rule"
           }
         ],
         "modifiers": [
@@ -30283,15 +30477,15 @@
             ]
           },
           {
-            "name": "Sacred Command",
-            "id": "93eb-39d1-2d3b-aa7e",
+            "name": "Tactical Leader (Once per battle round, per army)",
+            "id": "4e67-baf3-481a-b232",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "When this model's unit is targeted with a Stratagem, you can use this ability, once per battle round per army, while this unit has the Sacred Command ability, reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.",
+                "$text": "Each time you target this unit with a Stratagem, you can use this ability, once per battle round per army, reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -33076,7 +33270,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 135
+            "value": 155
           }
         ],
         "entryLinks": [
@@ -33114,6 +33308,13 @@
             "id": "3412-50c2-8c31-1d19",
             "hidden": false,
             "targetId": "fd17-e5fe-9e2b-1163",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "32e7-f159-6205-ef8c",
+            "hidden": false,
+            "targetId": "98ab-3e91-6d48-d277",
             "type": "rule"
           }
         ],
@@ -44063,7 +44264,7 @@
               {
                 "name": "pts",
                 "typeId": "51b2-306e-1021-d207",
-                "value": 10
+                "value": 15
               },
               {
                 "name": "Enhancements",

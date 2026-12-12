@@ -1,5 +1,5 @@
 {
-  "version": 42,
+  "version": 43,
   "kinds": {
     "faction": [
       "adepta-sororitas",
@@ -5573,7 +5573,10 @@
       "shoota-ardmob-boyz",
       "slugga-ardmob-boyz",
       "slugga-ardmob-boyz-2",
-      "webber-inquisitors-hand-vigilant-squad"
+      "webber-inquisitors-hand-vigilant-squad",
+      "combi-weapon-battle-sisters-squad",
+      "combi-weapon-dominion-squad",
+      "combi-weapon-retributor-squad"
     ],
     "enhancement": [
       "a-chink-in-their-armour",
