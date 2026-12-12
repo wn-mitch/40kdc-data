@@ -2252,7 +2252,7 @@
     "category": "detachment",
     "type": "strategic-ploy",
     "detachment_id": "devoted-of-ynnead",
-    "cp_cost": 2,
+    "cp_cost": 1,
     "phases": [
       "fight"
     ],

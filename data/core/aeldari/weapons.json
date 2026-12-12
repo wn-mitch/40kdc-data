@@ -2313,7 +2313,7 @@
         "range": "Melee",
         "stats": {
           "A": 3,
-          "S": 4,
+          "S": 5,
           "AP": -2,
           "D": 2,
           "WS": 3
@@ -2346,12 +2346,24 @@
     "type": "melee",
     "profiles": [
       {
-        "name": "Dual blades",
+        "name": "single blade",
+        "range": "Melee",
+        "stats": {
+          "A": 4,
+          "S": 5,
+          "AP": -2,
+          "D": 2,
+          "WS": 3
+        },
+        "keywords": []
+      },
+      {
+        "name": "dual blades",
         "range": "Melee",
         "stats": {
           "A": 6,
           "S": 4,
-          "AP": -1,
+          "AP": -2,
           "D": 1,
           "WS": 3
         },
@@ -2360,18 +2372,6 @@
             "keyword_id": "twin-linked"
           }
         ]
-      },
-      {
-        "name": "Single blade",
-        "range": "Melee",
-        "stats": {
-          "A": 3,
-          "S": 4,
-          "AP": -2,
-          "D": 2,
-          "WS": 3
-        },
-        "keywords": []
       }
     ],
     "game_version": {
@@ -3925,7 +3925,7 @@
         "name": "Suncannon",
         "range": 48,
         "stats": {
-          "A": "D6+4",
+          "A": 8,
           "S": 10,
           "AP": -3,
           "D": 3,
@@ -3933,7 +3933,10 @@
         },
         "keywords": [
           {
-            "keyword_id": "blast"
+            "keyword_id": "blast",
+            "parameters": {
+              "value": 2
+            }
           }
         ]
       }
@@ -3962,10 +3965,10 @@
         "name": "Heavy wraithcannon",
         "range": 36,
         "stats": {
-          "A": "D3",
+          "A": 2,
           "S": 20,
           "AP": -4,
-          "D": "2D6",
+          "D": "D6+4",
           "BS": 3
         },
         "keywords": [
@@ -5508,28 +5511,26 @@
     "type": "melee",
     "profiles": [
       {
-        "name": "Sweep",
+        "name": "Titanic ghostglaive",
         "range": "Melee",
         "stats": {
-          "A": 15,
-          "S": 8,
-          "AP": -2,
-          "D": 2,
-          "WS": 3
-        },
-        "keywords": []
-      },
-      {
-        "name": "Strike",
-        "range": "Melee",
-        "stats": {
-          "A": 5,
-          "S": 16,
+          "A": 8,
+          "S": 14,
           "AP": -3,
-          "D": 6,
+          "D": 5,
           "WS": 3
         },
-        "keywords": []
+        "keywords": [
+          {
+            "keyword_id": "cleave",
+            "parameters": {
+              "value": 2
+            }
+          },
+          {
+            "keyword_id": "devastating-wounds"
+          }
+        ]
       }
     ],
     "game_version": {

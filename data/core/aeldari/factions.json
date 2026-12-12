@@ -25,7 +25,8 @@
     ],
     "faction_rule_ids": [
       "battle-focus-aeldari",
-      "disparate-paths-aeldari"
+      "disparate-paths-aeldari",
+      "strategic-commander-aeldari"
     ],
     "keyword_limits": [
       {

@@ -437,65 +437,6 @@
     "faction_id": "aeldari"
   },
   {
-    "ability_id": "diviner-of-futures-aeldari",
-    "name": "Diviner of Futures",
-    "authored_by": "40kdc-community",
-    "game_version": {
-      "edition": "11th",
-      "dataslate": "2026-10-14"
-    },
-    "source_digest": "c854a368d449138189de6f6b20d2837404d478196ecd791f1bba0844dcabf804",
-    "version": "2025-q3",
-    "effect": {
-      "type": "conditional",
-      "condition": {
-        "type": "matches",
-        "parameters": {
-          "subject": "this-model",
-          "filter": {
-            "state": "on-battlefield"
-          }
-        }
-      },
-      "effect": {
-        "type": "cp-gain",
-        "target": "this-model",
-        "modifier": {
-          "amount": 1
-        }
-      }
-    },
-    "scope": {
-      "duration": "permanent"
-    },
-    "unit_ids": [
-      "eldrad-ulthran"
-    ],
-    "ability_type": "unit",
-    "behavior": "reactive",
-    "faction_id": "aeldari",
-    "trigger": {
-      "event": "phase-started",
-      "condition": {
-        "operator": "and",
-        "operands": [
-          {
-            "type": "phase-is",
-            "parameters": {
-              "phase": "command"
-            }
-          },
-          {
-            "type": "player-turn-is",
-            "parameters": {
-              "turn": "your-turn"
-            }
-          }
-        ]
-      }
-    }
-  },
-  {
     "ability_id": "doom-aeldari",
     "name": "Doom (Psychic)",
     "authored_by": "40kdc-community",
@@ -872,7 +813,7 @@
       "edition": "11th",
       "dataslate": "2026-10-14"
     },
-    "source_digest": "27b3bc744001d6fa267915561c9275c3ac2948bb6809c5bcfeacf91fb6dfd157",
+    "source_digest": "0109127f81888052952573776e59aac413eb3cab4e4ddec2dce5827fc747bf26",
     "version": "2025-q3",
     "effect": {
       "type": "designate-target",
@@ -901,18 +842,37 @@
       "applies": {
         "to": "attackers-of-target",
         "effect": {
-          "type": "re-roll",
-          "target": {
-            "owner": "friendly",
-            "all_of": [
-              "AELDARI"
-            ],
-            "level": "model"
-          },
-          "modifier": {
-            "roll": "wound",
-            "subset": "ones"
-          }
+          "type": "sequence",
+          "steps": [
+            {
+              "type": "re-roll",
+              "target": {
+                "owner": "friendly",
+                "all_of": [
+                  "AELDARI"
+                ],
+                "level": "model"
+              },
+              "modifier": {
+                "roll": "hit",
+                "subset": "ones"
+              }
+            },
+            {
+              "type": "re-roll",
+              "target": {
+                "owner": "friendly",
+                "all_of": [
+                  "AELDARI"
+                ],
+                "level": "model"
+              },
+              "modifier": {
+                "roll": "wound",
+                "subset": "ones"
+              }
+            }
+          ]
         }
       },
       "duration": "phase"
@@ -1284,49 +1244,6 @@
     "community_notes": "community-authored from 10e source (provisional 11e); see #21",
     "faction_id": "aeldari",
     "optional": true
-  },
-  {
-    "ability_id": "path-of-command-aeldari",
-    "name": "Path of Command",
-    "authored_by": "40kdc-community",
-    "game_version": {
-      "edition": "11th",
-      "dataslate": "2026-10-14"
-    },
-    "source_digest": "7ed55043db0e9460b7ca1371bf15ebee27852bc3d13b4871e6ce64f208babe68",
-    "version": "2025-q3",
-    "effect": {
-      "type": "cost-modifier",
-      "target": "this-unit",
-      "modifier": {
-        "of": "stratagem",
-        "operation": "decrease",
-        "amount": 1,
-        "applies_to": "the-triggering-use"
-      }
-    },
-    "scope": {
-      "duration": "permanent"
-    },
-    "unit_ids": [
-      "autarch",
-      "autarch-wayleaper"
-    ],
-    "ability_type": "unit",
-    "behavior": "reactive",
-    "faction_id": "aeldari",
-    "trigger": {
-      "event": "used",
-      "filter": {
-        "kind": "stratagem"
-      },
-      "object": "this-unit",
-      "optional": true
-    },
-    "usage": {
-      "frequency": "once-per-battle-round",
-      "per": "army"
-    }
   },
   {
     "ability_id": "aspect-training-aeldari",
@@ -2665,7 +2582,7 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "5f5ac8c492ff3f80df135be0c9fbe809c9dc5360914040f679cb772363985533",
+    "source_digest": "4ead23c622e664a5788018754af46e8b4b0ae604b59781f8f8e0e72ff2fbed12",
     "version": "2025-q3",
     "effect": {
       "type": "conditional",
@@ -4090,123 +4007,6 @@
     "faction_id": "aeldari"
   },
   {
-    "ability_id": "point-blank-devastation-aeldari",
-    "name": "Point‐blank Devastation",
-    "authored_by": "40kdc-community",
-    "game_version": {
-      "edition": "11th",
-      "dataslate": "pre-launch-provisional"
-    },
-    "source_digest": "ec7ad41292e7204ec8b4673a3c4d78c9d85b90489f8f13580098170a4317ae22",
-    "version": "2025-q3",
-    "effect": {
-      "type": "conditional",
-      "condition": {
-        "operator": "and",
-        "operands": [
-          {
-            "type": "phase-is",
-            "parameters": {
-              "phase": "shooting"
-            }
-          },
-          {
-            "operator": "or",
-            "operands": [
-              {
-                "operator": "and",
-                "operands": [
-                  {
-                    "type": "attack-is",
-                    "parameters": {
-                      "weapons": {
-                        "name": "Heavy wraithcannon"
-                      }
-                    }
-                  },
-                  {
-                    "type": "matches",
-                    "parameters": {
-                      "filter": {
-                        "within": {
-                          "range": "half-weapon",
-                          "of": "attacker"
-                        }
-                      },
-                      "subject": "defender"
-                    }
-                  }
-                ]
-              },
-              {
-                "operator": "and",
-                "operands": [
-                  {
-                    "type": "attack-is",
-                    "parameters": {
-                      "weapons": {
-                        "name": "Suncannon"
-                      }
-                    }
-                  },
-                  {
-                    "type": "matches",
-                    "parameters": {
-                      "filter": {
-                        "within": {
-                          "range": "half-weapon",
-                          "of": "attacker"
-                        }
-                      },
-                      "subject": "defender"
-                    }
-                  }
-                ]
-              }
-            ]
-          }
-        ]
-      },
-      "effect": {
-        "type": "sequence",
-        "steps": [
-          {
-            "type": "re-roll",
-            "target": "this-model",
-            "modifier": {
-              "roll": "attacks",
-              "subset": "all-failures",
-              "weapons": {
-                "name": "heavy wraithcannon"
-              }
-            }
-          },
-          {
-            "type": "re-roll",
-            "target": "this-model",
-            "modifier": {
-              "roll": "attacks",
-              "subset": "all-failures",
-              "weapons": {
-                "name": "suncannon"
-              }
-            }
-          }
-        ]
-      }
-    },
-    "scope": {
-      "duration": "permanent"
-    },
-    "unit_ids": [
-      "wraithknight"
-    ],
-    "ability_type": "unit",
-    "behavior": "passive",
-    "community_notes": "[APPROX] The 'within half range' gate is approximated as within-weapon-range (opponent-unit-within-range on the heavy wraithcannon / suncannon); the re-roll of the random Attacks characteristic uses subset all-failures per the codebase re-roll convention. Full rule in raw-text store.",
-    "faction_id": "aeldari"
-  },
-  {
     "ability_id": "scattershield-aeldari",
     "name": "Scattershield",
     "authored_by": "40kdc-community",
@@ -5471,7 +5271,8 @@
     "ability_type": "unit",
     "behavior": "passive",
     "community_notes": "community-authored from 10e source (provisional 11e); see #21",
-    "faction_id": "aeldari"
+    "faction_id": "aeldari",
+    "source_digest": "f14533132e850cc453f36b4719f1da88ebdeec282c78f3ea88fb5e5cf7792dfa"
   },
   {
     "ability_id": "polychromatic-camouflage-aeldari",
@@ -5619,7 +5420,7 @@
       "edition": "11th",
       "dataslate": "2026-10-14"
     },
-    "source_digest": "aacbaa2be50e4f7d261a8597d35ea7dfacdcee942563cd2de14b52c3ec5262b4",
+    "source_digest": "ee2512f9495315ddcff2fbc858e64c57a00e1054f5c91d55c6a99a5a7e72e348",
     "version": "2025-q3",
     "effect": {
       "type": "conditional",
@@ -5638,7 +5439,7 @@
         "modifier": {
           "roll": "charge",
           "operation": "subtract",
-          "value": 2
+          "value": 1
         }
       }
     },
@@ -6884,7 +6685,7 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "1b3a9082e1c68cf51bdabc07d20eca37904058a76c0ba337a59776995be089a2",
+    "source_digest": "8e61bea5350ee78992a61f9cb9c069fe2893588c5d38049231fb9f86c1392bfe",
     "version": "2025-q3",
     "effect": {
       "type": "sequence",
@@ -7001,48 +6802,6 @@
     "ability_type": "unit",
     "behavior": "passive",
     "faction_id": "aeldari"
-  },
-  {
-    "ability_id": "reborn-mastermind-aeldari",
-    "name": "Reborn Mastermind",
-    "authored_by": "40kdc-community",
-    "game_version": {
-      "edition": "11th",
-      "dataslate": "2026-10-14"
-    },
-    "source_digest": "7ed55043db0e9460b7ca1371bf15ebee27852bc3d13b4871e6ce64f208babe68",
-    "version": "2025-q3",
-    "effect": {
-      "type": "cost-modifier",
-      "target": "this-unit",
-      "modifier": {
-        "of": "stratagem",
-        "operation": "decrease",
-        "amount": 1,
-        "applies_to": "the-triggering-use"
-      }
-    },
-    "scope": {
-      "duration": "permanent"
-    },
-    "unit_ids": [
-      "ynnari-archon"
-    ],
-    "ability_type": "unit",
-    "behavior": "reactive",
-    "faction_id": "aeldari",
-    "trigger": {
-      "event": "used",
-      "filter": {
-        "kind": "stratagem"
-      },
-      "object": "this-unit",
-      "optional": true
-    },
-    "usage": {
-      "frequency": "once-per-battle-round",
-      "per": "army"
-    }
   },
   {
     "ability_id": "shadow-field-aeldari",
@@ -7424,7 +7183,7 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "7c177ebfa6e9dbc55372689f6fc5271ffa3b686847fe4ba3ce749036073aa680",
+    "source_digest": "07b27131500917d90f8e7213160799c7a926b076213f39d1a8501b3edad6d02b",
     "version": "2025-q3",
     "effect": {
       "type": "select-units",
@@ -7512,7 +7271,7 @@
       "edition": "11th",
       "dataslate": "2026-10-14"
     },
-    "source_digest": "99a152cef59cafa0808943f8baa492b9ab08863d4d915a3a6f279cc232bfcf6b",
+    "source_digest": "7abdfdb04108d06f8d03fa382f55015dda7b71ecb0b73f9eda0d95b95d868614",
     "version": "2025-q3",
     "effect": {
       "type": "conditional",
@@ -7534,57 +7293,37 @@
         ]
       },
       "effect": {
-        "type": "select-units",
-        "selector": {
-          "filter": {
-            "owner": "enemy"
-          },
-          "count": {
-            "min": 1,
-            "max": 1
-          },
-          "eligibility": {
-            "type": "happened",
-            "parameters": {
-              "event": "after-roll",
-              "subject": "event-subject",
-              "object": "this-unit",
-              "filter": {
-                "roll": "hit",
-                "result": "success"
-              },
-              "window": "event"
+        "type": "conditional",
+        "condition": {
+          "operator": "not",
+          "operands": [
+            {
+              "type": "matches",
+              "parameters": {
+                "filter": {
+                  "state": "engaged"
+                }
+              }
             }
-          }
+          ]
         },
         "effect": {
           "type": "sequence",
           "steps": [
             {
-              "type": "designate",
-              "target": "selected-unit",
+              "type": "move",
+              "target": "this-unit",
               "modifier": {
-                "tag": "suppressed"
+                "move_type": "normal",
+                "distance": "D6"
               }
             },
             {
-              "type": "conditional",
-              "condition": {
-                "type": "matches",
-                "parameters": {
-                  "filter": {
-                    "designated": "suppressed"
-                  }
-                }
-              },
-              "effect": {
-                "type": "roll-modifier",
-                "target": "selected-unit",
-                "modifier": {
-                  "roll": "hit",
-                  "operation": "subtract",
-                  "value": 1
-                }
+              "type": "permission",
+              "target": "this-unit",
+              "modifier": {
+                "activity": "declare-charge",
+                "allow": false
               }
             }
           ]
@@ -7592,7 +7331,7 @@
       }
     },
     "scope": {
-      "duration": "until-start-next-turn"
+      "duration": "turn"
     },
     "unit_ids": [
       "vyper"
@@ -7604,7 +7343,8 @@
       "event": "attacks-resolved",
       "filter": {
         "kind": "shoot"
-      }
+      },
+      "optional": true
     }
   },
   {
@@ -8039,7 +7779,7 @@
       "edition": "11th",
       "dataslate": "2026-10-14"
     },
-    "source_digest": "72071947bbf929ee3db7b71691a44d8a04e0b742e9aa86e9b4196f409ec60557",
+    "source_digest": "2ae67284caf201e253ae24eb6ab190d13189471806f944fc56d4cbd2557bab66",
     "version": "2025-q3",
     "effect": {
       "type": "sequence",
@@ -8838,7 +8578,7 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "4c55b23e3163a12c2f4d7257b45c0849c80a88ec9c7a0e362f2ca1306ea4b78c",
+    "source_digest": "b66ef303b49433b5b9d94f9abfc6d4c7ff75255f152e2214e5f17e8950043894",
     "version": "2025-q3",
     "supersedes": null,
     "unit_ids": [],
@@ -9395,7 +9135,7 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "512ba0dbc9e17dd3cc49baa5901746e03082fa6cff06cb3d08ab8142b6700133",
+    "source_digest": "a699564315bf71fb50b98008509994c01f0873a28da898f99398fd15e9d9b6f5",
     "version": "2025-q3",
     "supersedes": null,
     "unit_ids": [],
@@ -9722,7 +9462,7 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "d5c8aa218dfd966df35ee0e01db86a02654991419bdf50ff8ba6efe27f8aeb73",
+    "source_digest": "210d25e58e6fe7c702e7c36efc9e21749c7858247b8304388692233f777b417b",
     "version": "2025-q3",
     "supersedes": null,
     "unit_ids": [],
@@ -10298,7 +10038,7 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "8168f457646dc1ddcb01a89523f70859b3b4d799225298d590ce570c6687f640",
+    "source_digest": "3eecf6765dfd2763dbff2bfaae8061025dabb7f40b6f16bcb98597cc8fccf4f0",
     "version": "2025-q3",
     "supersedes": null,
     "unit_ids": [],
@@ -11792,7 +11532,7 @@
       }
     ],
     "behavior": "reactive",
-    "source_digest": "72071947bbf929ee3db7b71691a44d8a04e0b742e9aa86e9b4196f409ec60557"
+    "source_digest": "2067c7117285828bf58f1e65948781e11c006d52f8ae6d7450cd31e0a844c78e"
   },
   {
     "ability_id": "blades-from-beyond-spirit-conclave-aeldari",
@@ -19133,5 +18873,165 @@
       "object": "this-unit"
     },
     "source_digest": "bceca420155025199a8666b6415dfbc7d7d9b69880c685aad8803b5052bdb02f"
+  },
+  {
+    "ability_id": "acrobatic-escape-aeldari",
+    "name": "Acrobatic Escape",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "stub": true,
+    "unit_ids": [
+      "starweaver"
+    ],
+    "faction_id": "aeldari",
+    "detachment_id": null,
+    "ability_type": "unit",
+    "effect": {
+      "type": "no-effect"
+    },
+    "scope": {
+      "duration": "permanent"
+    }
+  },
+  {
+    "ability_id": "relentless-fusillade-aeldari",
+    "name": "Relentless Fusillade",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "unit_ids": [
+      "wraithknight"
+    ],
+    "faction_id": "aeldari",
+    "detachment_id": null,
+    "ability_type": "unit",
+    "effect": {
+      "type": "permission",
+      "target": "this-unit",
+      "modifier": {
+        "activity": "shoot",
+        "allow": true,
+        "despite": [
+          "fell-back"
+        ]
+      }
+    },
+    "scope": {
+      "duration": "permanent"
+    },
+    "behavior": "passive",
+    "source_digest": "306af51c5cd4e64b1186afb8ffdc5163445fc4ec8c38459a3f8d88bef37c10c4"
+  },
+  {
+    "ability_id": "strategic-commander-aeldari",
+    "name": "Strategic Commander",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "unit_ids": [
+      "autarch",
+      "autarch-wayleaper",
+      "eldrad-ulthran",
+      "prince-yriel"
+    ],
+    "faction_id": "aeldari",
+    "detachment_id": null,
+    "ability_type": "faction",
+    "effect": {
+      "type": "conditional",
+      "condition": {
+        "operator": "and",
+        "operands": [
+          {
+            "type": "matches",
+            "parameters": {
+              "subject": "this-model",
+              "filter": {
+                "has_ability": [
+                  "strategic-commander-aeldari"
+                ]
+              }
+            }
+          },
+          {
+            "type": "matches",
+            "parameters": {
+              "subject": "this-model",
+              "filter": {
+                "designated": "warlord"
+              }
+            }
+          }
+        ]
+      },
+      "effect": {
+        "type": "cp-gain",
+        "target": "this-model",
+        "modifier": {
+          "amount": 1
+        }
+      }
+    },
+    "scope": {
+      "duration": "permanent"
+    },
+    "behavior": "reactive",
+    "trigger": {
+      "event": "round-started"
+    },
+    "source_digest": "81478b3fd3fffd4e3f8908ce41012074c69c27743954b785ff7b85680bdcb3e6"
+  },
+  {
+    "ability_id": "tactical-leader-aeldari",
+    "name": "Tactical Leader (Once per battle round, per army)",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "unit_ids": [
+      "autarch",
+      "autarch-wayleaper",
+      "eldrad-ulthran",
+      "ynnari-archon"
+    ],
+    "faction_id": "aeldari",
+    "detachment_id": null,
+    "ability_type": "unit",
+    "effect": {
+      "type": "cost-modifier",
+      "target": "this-unit",
+      "modifier": {
+        "of": "stratagem",
+        "operation": "decrease",
+        "amount": 1,
+        "applies_to": "the-triggering-use"
+      }
+    },
+    "scope": {
+      "duration": "permanent"
+    },
+    "behavior": "reactive",
+    "trigger": {
+      "event": "used",
+      "filter": {
+        "kind": "stratagem"
+      },
+      "object": "this-unit",
+      "optional": true
+    },
+    "usage": {
+      "frequency": "once-per-battle-round",
+      "per": "army"
+    },
+    "community_notes": "Core Stratagems only. The Stratagem event filter has no core/detachment discriminator, so the DSL matches any Stratagem.",
+    "source_digest": "ea20ef42ffe4845948aefa640fcc6180376f4dd966ac8e92105987eb50d222fe"
   }
 ]
