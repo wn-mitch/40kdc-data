@@ -2268,6 +2268,13 @@
         "hidden": false,
         "targetId": "6df8-0ebc-1351-d78f",
         "type": "rule"
+      },
+      {
+        "name": "Strategic Commander",
+        "id": "c8c3-e497-5b7a-7a3d",
+        "hidden": false,
+        "targetId": "bbe0-096e-c50c-4db9",
+        "type": "rule"
       }
     ]
   }

@@ -753,6 +753,7 @@
   <infoLinks>
     <infoLink name="The Shadow of Chaos" id="a97e-33a0-9e05-03e1" hidden="false" targetId="1d05-942b-7d36-e2af" type="rule"/>
     <infoLink name="Daemonic Pact" id="cb27-656a-4267-3414" hidden="false" targetId="6df8-0ebc-1351-d78f" type="rule"/>
+    <infoLink name="Strategic Commander" id="c8c3-e497-5b7a-7a3d" hidden="false" targetId="bbe0-096e-c50c-4db9" type="rule"/>
   </infoLinks>
   <catalogueLinks>
     <catalogueLink name="Chaos - Chaos Daemons Library" id="3edf-4d61-3e0c-454d" importRootEntries="false" targetId="76cc-c059-558a-3e02" type="catalogue"/>
