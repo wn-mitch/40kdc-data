@@ -897,6 +897,7 @@
   <infoLinks>
     <infoLink name="Dark Pacts" id="c104-1b55-0517-6292" hidden="false" targetId="ae8f-a598-b4d3-c749" type="rule"/>
     <infoLink name="Cults of the Dark Gods" id="c791-289c-f237-4cb2" hidden="false" targetId="9efe-45a1-aa81-2355" type="rule"/>
+    <infoLink name="Strategic Commander" id="9651-9e12-f5a4-2146" hidden="false" targetId="e0b3-b8ab-d2c7-575c" type="rule"/>
   </infoLinks>
   <catalogueLinks>
     <catalogueLink name="Chaos - Chaos Space Marines Library" id="d1ef-86fe-5fd8-e357" importRootEntries="false" targetId="eb4a-ef06-cb2f-4c32" type="catalogue"/>

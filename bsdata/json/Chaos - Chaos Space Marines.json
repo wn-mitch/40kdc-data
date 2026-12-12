@@ -4599,6 +4599,13 @@
         "hidden": false,
         "targetId": "9efe-45a1-aa81-2355",
         "type": "rule"
+      },
+      {
+        "name": "Strategic Commander",
+        "id": "9651-9e12-f5a4-2146",
+        "hidden": false,
+        "targetId": "e0b3-b8ab-d2c7-575c",
+        "type": "rule"
       }
     ]
   }
