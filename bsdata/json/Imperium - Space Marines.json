@@ -184040,7 +184040,7 @@
               },
               {
                 "name": "D",
-                "$text": "D3+3",
+                "$text": "D3+2",
                 "typeId": "a354-c1c8-a745-f9e3"
               },
               {
@@ -186763,7 +186763,7 @@
         ],
         "profiles": [
           {
-            "name": "Twin heavy bolter",
+            "name": "Twin Heavy Bolter",
             "id": "668b-4d58-fca6-8016",
             "hidden": false,
             "typeId": "f77d-b953-8fa4-b762",
@@ -186801,7 +186801,7 @@
               },
               {
                 "name": "Keywords",
-                "$text": "Sustained Hits 1, Twin-linked",
+                "$text": "Sustained Hits 1, Twin-linked, Rapid Fire 2",
                 "typeId": "7f1b-8591-2fcf-d01c"
               }
             ]
@@ -187205,7 +187205,7 @@
               },
               {
                 "name": "Keywords",
-                "$text": "Hazardous",
+                "$text": "Hazardous, Close-quarters",
                 "typeId": "7f1b-8591-2fcf-d01c"
               }
             ]
@@ -188491,7 +188491,7 @@
               },
               {
                 "name": "Keywords",
-                "$text": "Assault, Close-quarters",
+                "$text": "Assault, Close-quarters, Hazardous",
                 "typeId": "7f1b-8591-2fcf-d01c"
               }
             ]
@@ -194131,7 +194131,7 @@
               },
               {
                 "name": "Keywords",
-                "$text": "",
+                "$text": "Melta 2",
                 "typeId": "7f1b-8591-2fcf-d01c"
               }
             ]
@@ -194219,7 +194219,7 @@
               },
               {
                 "name": "Keywords",
-                "$text": "Melta 2",
+                "$text": "",
                 "typeId": "7f1b-8591-2fcf-d01c"
               }
             ]
@@ -196626,7 +196626,7 @@
               },
               {
                 "name": "S",
-                "$text": "9",
+                "$text": "7",
                 "typeId": "2229-f494-25db-c5d3"
               },
               {
@@ -196670,7 +196670,7 @@
               },
               {
                 "name": "S",
-                "$text": "10",
+                "$text": "8",
                 "typeId": "2229-f494-25db-c5d3"
               },
               {
@@ -199613,7 +199613,7 @@
         ],
         "profiles": [
           {
-            "name": "Onslaught gatling cannon",
+            "name": "Onslaught Gatling Cannon",
             "id": "7281-97aa-e5fd-db5a",
             "hidden": false,
             "typeId": "f77d-b953-8fa4-b762",
@@ -199641,7 +199641,7 @@
               },
               {
                 "name": "AP",
-                "$text": "0",
+                "$text": "-1",
                 "typeId": "9ead-8a10-520-de15"
               },
               {
@@ -199651,7 +199651,7 @@
               },
               {
                 "name": "Keywords",
-                "$text": "Devastating Wounds",
+                "$text": "Devastating Wounds: non-Monster/Vehicle",
                 "typeId": "7f1b-8591-2fcf-d01c"
               }
             ]
@@ -206191,7 +206191,7 @@
               },
               {
                 "name": "BS",
-                "$text": "2+",
+                "$text": "3+",
                 "typeId": "94d-8a98-cf90-183e"
               },
               {
@@ -209909,7 +209909,7 @@
               },
               {
                 "name": "Keywords",
-                "$text": "Close-quarters, Twin-linked",
+                "$text": "Twin-linked",
                 "typeId": "7f1b-8591-2fcf-d01c"
               }
             ]
@@ -210717,7 +210717,7 @@
               },
               {
                 "name": "Keywords",
-                "$text": "Rapid Fire 2, Twin-linked",
+                "$text": "Rapid Fire 2, Twin-linked, Assault",
                 "typeId": "7f1b-8591-2fcf-d01c"
               }
             ]
@@ -213705,7 +213705,7 @@
         ],
         "profiles": [
           {
-            "name": "Master-crafted bolt carbine",
+            "name": "Master-crafted Bolt Carbine",
             "id": "e0c3-288a-f0a5-a5d8",
             "hidden": false,
             "typeId": "f77d-b953-8fa4-b762",
@@ -213728,12 +213728,12 @@
               },
               {
                 "name": "S",
-                "$text": "4",
+                "$text": "5",
                 "typeId": "2229-f494-25db-c5d3"
               },
               {
                 "name": "AP",
-                "$text": "0",
+                "$text": "-1",
                 "typeId": "9ead-8a10-520-de15"
               },
               {
@@ -213743,7 +213743,7 @@
               },
               {
                 "name": "Keywords",
-                "$text": "",
+                "$text": "Assault, Rapid Fire 1",
                 "typeId": "7f1b-8591-2fcf-d01c"
               }
             ]
@@ -218394,7 +218394,7 @@
               },
               {
                 "name": "S",
-                "$text": "4",
+                "$text": "5",
                 "typeId": "ab33-d393-96ce-ccba"
               },
               {
@@ -219945,7 +219945,7 @@
               },
               {
                 "name": "BS",
-                "$text": "2+",
+                "$text": "3+",
                 "typeId": "94d-8a98-cf90-183e"
               },
               {
@@ -220368,7 +220368,7 @@
               },
               {
                 "name": "S",
-                "$text": "5",
+                "$text": "6",
                 "typeId": "2229-f494-25db-c5d3"
               },
               {
@@ -220433,17 +220433,17 @@
               },
               {
                 "name": "AP",
-                "$text": "-4",
+                "$text": "-3",
                 "typeId": "9ead-8a10-520-de15"
               },
               {
                 "name": "D",
-                "$text": "D6",
+                "$text": "D3+2",
                 "typeId": "a354-c1c8-a745-f9e3"
               },
               {
                 "name": "Keywords",
-                "$text": "Melta 2",
+                "$text": "Ignores Cover, Melta 2",
                 "typeId": "7f1b-8591-2fcf-d01c"
               }
             ]

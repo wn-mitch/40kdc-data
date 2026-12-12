@@ -54531,7 +54531,7 @@ This unit gains Tactical Doctrine (Combat Doctrines).</characteristic>
             <characteristic name="BS" typeId="94d-8a98-cf90-183e">3+</characteristic>
             <characteristic name="S" typeId="2229-f494-25db-c5d3">10</characteristic>
             <characteristic name="AP" typeId="9ead-8a10-520-de15">-3</characteristic>
-            <characteristic name="D" typeId="a354-c1c8-a745-f9e3">D3+3</characteristic>
+            <characteristic name="D" typeId="a354-c1c8-a745-f9e3">D3+2</characteristic>
             <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Melta 3</characteristic>
           </characteristics>
         </profile>
@@ -55354,7 +55354,7 @@ This unit gains Tactical Doctrine (Combat Doctrines).</characteristic>
     </selectionEntry>
     <selectionEntry name="Twin heavy bolter" id="ae33-59f2-7043-e8c1" hidden="false" import="true" type="upgrade">
       <profiles>
-        <profile name="Twin heavy bolter" id="668b-4d58-fca6-8016" hidden="false" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons">
+        <profile name="Twin Heavy Bolter" id="668b-4d58-fca6-8016" hidden="false" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons">
           <characteristics>
             <characteristic name="Range" typeId="9896-9419-16a1-92fc">36"</characteristic>
             <characteristic name="A" typeId="3bb-c35f-f54-fb08">3</characteristic>
@@ -55362,7 +55362,7 @@ This unit gains Tactical Doctrine (Combat Doctrines).</characteristic>
             <characteristic name="S" typeId="2229-f494-25db-c5d3">5</characteristic>
             <characteristic name="AP" typeId="9ead-8a10-520-de15">-1</characteristic>
             <characteristic name="D" typeId="a354-c1c8-a745-f9e3">2</characteristic>
-            <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Sustained Hits 1, Twin-linked</characteristic>
+            <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Sustained Hits 1, Twin-linked, Rapid Fire 2</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -55481,7 +55481,7 @@ This unit gains Tactical Doctrine (Combat Doctrines).</characteristic>
             <characteristic name="S" typeId="2229-f494-25db-c5d3">8</characteristic>
             <characteristic name="AP" typeId="9ead-8a10-520-de15">-3</characteristic>
             <characteristic name="D" typeId="a354-c1c8-a745-f9e3">2</characteristic>
-            <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Hazardous</characteristic>
+            <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Hazardous, Close-quarters</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -55861,7 +55861,7 @@ This unit gains Tactical Doctrine (Combat Doctrines).</characteristic>
             <characteristic name="S" typeId="2229-f494-25db-c5d3">8</characteristic>
             <characteristic name="AP" typeId="9ead-8a10-520-de15">-3</characteristic>
             <characteristic name="D" typeId="a354-c1c8-a745-f9e3">2</characteristic>
-            <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Assault, Close-quarters</characteristic>
+            <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Assault, Close-quarters, Hazardous</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -57526,7 +57526,7 @@ This unit gains Tactical Doctrine (Combat Doctrines).</characteristic>
             <characteristic name="S" typeId="2229-f494-25db-c5d3">9</characteristic>
             <characteristic name="AP" typeId="9ead-8a10-520-de15">-3</characteristic>
             <characteristic name="D" typeId="a354-c1c8-a745-f9e3">D3+2</characteristic>
-            <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c"></characteristic>
+            <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Melta 2</characteristic>
           </characteristics>
         </profile>
         <profile name="➤ Combi-weapon - Infernus" id="e539-c99f-3d85-f028" hidden="false" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons">
@@ -57548,7 +57548,7 @@ This unit gains Tactical Doctrine (Combat Doctrines).</characteristic>
             <characteristic name="S" typeId="2229-f494-25db-c5d3">7</characteristic>
             <characteristic name="AP" typeId="9ead-8a10-520-de15">-2</characteristic>
             <characteristic name="D" typeId="a354-c1c8-a745-f9e3">2</characteristic>
-            <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Melta 2</characteristic>
+            <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c"></characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -58263,7 +58263,7 @@ This unit gains Tactical Doctrine (Combat Doctrines).</characteristic>
             <characteristic name="Range" typeId="9896-9419-16a1-92fc">36"</characteristic>
             <characteristic name="A" typeId="3bb-c35f-f54-fb08">3</characteristic>
             <characteristic name="BS" typeId="94d-8a98-cf90-183e">3+</characteristic>
-            <characteristic name="S" typeId="2229-f494-25db-c5d3">9</characteristic>
+            <characteristic name="S" typeId="2229-f494-25db-c5d3">7</characteristic>
             <characteristic name="AP" typeId="9ead-8a10-520-de15">-2</characteristic>
             <characteristic name="D" typeId="a354-c1c8-a745-f9e3">2</characteristic>
             <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Blast 1</characteristic>
@@ -58274,7 +58274,7 @@ This unit gains Tactical Doctrine (Combat Doctrines).</characteristic>
             <characteristic name="Range" typeId="9896-9419-16a1-92fc">36"</characteristic>
             <characteristic name="A" typeId="3bb-c35f-f54-fb08">3</characteristic>
             <characteristic name="BS" typeId="94d-8a98-cf90-183e">3+</characteristic>
-            <characteristic name="S" typeId="2229-f494-25db-c5d3">10</characteristic>
+            <characteristic name="S" typeId="2229-f494-25db-c5d3">8</characteristic>
             <characteristic name="AP" typeId="9ead-8a10-520-de15">-3</characteristic>
             <characteristic name="D" typeId="a354-c1c8-a745-f9e3">3</characteristic>
             <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Blast 1, Hazardous</characteristic>
@@ -59153,15 +59153,15 @@ This unit gains Tactical Doctrine (Combat Doctrines).</characteristic>
     </selectionEntry>
     <selectionEntry name="Onslaught gatling cannon" id="144c-8689-b391-344b" hidden="false" import="true" type="upgrade">
       <profiles>
-        <profile name="Onslaught gatling cannon" id="7281-97aa-e5fd-db5a" hidden="false" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons">
+        <profile name="Onslaught Gatling Cannon" id="7281-97aa-e5fd-db5a" hidden="false" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons">
           <characteristics>
             <characteristic name="Range" typeId="9896-9419-16a1-92fc">24"</characteristic>
             <characteristic name="A" typeId="3bb-c35f-f54-fb08">8</characteristic>
             <characteristic name="BS" typeId="94d-8a98-cf90-183e">2+</characteristic>
             <characteristic name="S" typeId="2229-f494-25db-c5d3">5</characteristic>
-            <characteristic name="AP" typeId="9ead-8a10-520-de15">0</characteristic>
+            <characteristic name="AP" typeId="9ead-8a10-520-de15">-1</characteristic>
             <characteristic name="D" typeId="a354-c1c8-a745-f9e3">1</characteristic>
-            <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Devastating Wounds</characteristic>
+            <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Devastating Wounds: non-Monster/Vehicle</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -61118,7 +61118,7 @@ When this unit is selected to fight, you can use this ability, once per battle p
           <characteristics>
             <characteristic name="Range" typeId="9896-9419-16a1-92fc">24"</characteristic>
             <characteristic name="A" typeId="3bb-c35f-f54-fb08">2</characteristic>
-            <characteristic name="BS" typeId="94d-8a98-cf90-183e">2+</characteristic>
+            <characteristic name="BS" typeId="94d-8a98-cf90-183e">3+</characteristic>
             <characteristic name="S" typeId="2229-f494-25db-c5d3">5</characteristic>
             <characteristic name="AP" typeId="9ead-8a10-520-de15">-1</characteristic>
             <characteristic name="D" typeId="a354-c1c8-a745-f9e3">1</characteristic>
@@ -62219,7 +62219,7 @@ When this unit is selected to fight, you can use this ability, once per battle p
             <characteristic name="S" typeId="2229-f494-25db-c5d3">5</characteristic>
             <characteristic name="AP" typeId="9ead-8a10-520-de15">-1</characteristic>
             <characteristic name="D" typeId="a354-c1c8-a745-f9e3">1</characteristic>
-            <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Close-quarters, Twin-linked</characteristic>
+            <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Twin-linked</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -62457,7 +62457,7 @@ When this unit is selected to fight, you can use this ability, once per battle p
             <characteristic name="S" typeId="2229-f494-25db-c5d3">5</characteristic>
             <characteristic name="AP" typeId="9ead-8a10-520-de15">-1</characteristic>
             <characteristic name="D" typeId="a354-c1c8-a745-f9e3">1</characteristic>
-            <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Rapid Fire 2, Twin-linked</characteristic>
+            <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Rapid Fire 2, Twin-linked, Assault</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -63351,15 +63351,15 @@ When this unit is selected to fight, you can use this ability, once per battle p
     </selectionEntry>
     <selectionEntry name="Master-crafted bolt carbine" id="47b7-618d-0240-1ecd" hidden="false" import="true" type="upgrade">
       <profiles>
-        <profile name="Master-crafted bolt carbine" id="e0c3-288a-f0a5-a5d8" hidden="false" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons">
+        <profile name="Master-crafted Bolt Carbine" id="e0c3-288a-f0a5-a5d8" hidden="false" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons">
           <characteristics>
             <characteristic name="Range" typeId="9896-9419-16a1-92fc">24"</characteristic>
             <characteristic name="A" typeId="3bb-c35f-f54-fb08">2</characteristic>
             <characteristic name="BS" typeId="94d-8a98-cf90-183e">2+</characteristic>
-            <characteristic name="S" typeId="2229-f494-25db-c5d3">4</characteristic>
-            <characteristic name="AP" typeId="9ead-8a10-520-de15">0</characteristic>
+            <characteristic name="S" typeId="2229-f494-25db-c5d3">5</characteristic>
+            <characteristic name="AP" typeId="9ead-8a10-520-de15">-1</characteristic>
             <characteristic name="D" typeId="a354-c1c8-a745-f9e3">2</characteristic>
-            <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c"></characteristic>
+            <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Assault, Rapid Fire 1</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -64748,7 +64748,7 @@ When this unit is selected to fight, you can use this ability, once per battle p
             <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
             <characteristic name="A" typeId="2337-daa1-6682-b110">4</characteristic>
             <characteristic name="WS" typeId="95d1-95f-45b4-11d6">3+</characteristic>
-            <characteristic name="S" typeId="ab33-d393-96ce-ccba">4</characteristic>
+            <characteristic name="S" typeId="ab33-d393-96ce-ccba">5</characteristic>
             <characteristic name="AP" typeId="41a0-1301-112a-e2f2">-1</characteristic>
             <characteristic name="D" typeId="3254-9fe6-d824-513e">1</characteristic>
             <characteristic name="Keywords" typeId="893f-9000-ccf7-648e"></characteristic>
@@ -65205,7 +65205,7 @@ When this unit is selected to fight, you can use this ability, once per battle p
           <characteristics>
             <characteristic name="Range" typeId="9896-9419-16a1-92fc">24"</characteristic>
             <characteristic name="A" typeId="3bb-c35f-f54-fb08">2</characteristic>
-            <characteristic name="BS" typeId="94d-8a98-cf90-183e">2+</characteristic>
+            <characteristic name="BS" typeId="94d-8a98-cf90-183e">3+</characteristic>
             <characteristic name="S" typeId="2229-f494-25db-c5d3">5</characteristic>
             <characteristic name="AP" typeId="9ead-8a10-520-de15">-1</characteristic>
             <characteristic name="D" typeId="a354-c1c8-a745-f9e3">1</characteristic>
@@ -65330,7 +65330,7 @@ When this unit is selected to fight, you can use this ability, once per battle p
             <characteristic name="Range" typeId="9896-9419-16a1-92fc">12"</characteristic>
             <characteristic name="A" typeId="3bb-c35f-f54-fb08">D6</characteristic>
             <characteristic name="BS" typeId="94d-8a98-cf90-183e">N/A</characteristic>
-            <characteristic name="S" typeId="2229-f494-25db-c5d3">5</characteristic>
+            <characteristic name="S" typeId="2229-f494-25db-c5d3">6</characteristic>
             <characteristic name="AP" typeId="9ead-8a10-520-de15">-1</characteristic>
             <characteristic name="D" typeId="a354-c1c8-a745-f9e3">1</characteristic>
             <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Ignores Cover, Torrent</characteristic>
@@ -65349,9 +65349,9 @@ When this unit is selected to fight, you can use this ability, once per battle p
             <characteristic name="A" typeId="3bb-c35f-f54-fb08">1</characteristic>
             <characteristic name="BS" typeId="94d-8a98-cf90-183e">3+</characteristic>
             <characteristic name="S" typeId="2229-f494-25db-c5d3">9</characteristic>
-            <characteristic name="AP" typeId="9ead-8a10-520-de15">-4</characteristic>
-            <characteristic name="D" typeId="a354-c1c8-a745-f9e3">D6</characteristic>
-            <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Melta 2</characteristic>
+            <characteristic name="AP" typeId="9ead-8a10-520-de15">-3</characteristic>
+            <characteristic name="D" typeId="a354-c1c8-a745-f9e3">D3+2</characteristic>
+            <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Ignores Cover, Melta 2</characteristic>
           </characteristics>
         </profile>
       </profiles>

@@ -62,15 +62,15 @@
       }
     },
     "weapon": {
-      "entities": 3693,
-      "with_external_refs": 3614,
+      "entities": 3699,
+      "with_external_refs": 3620,
       "covered_entities_by_namespace": {
-        "bsdata": 2917,
-        "mfm": 3597
+        "bsdata": 2922,
+        "mfm": 3603
       },
       "references_by_namespace": {
-        "bsdata": 3767,
-        "mfm": 5290
+        "bsdata": 3785,
+        "mfm": 5337
       }
     },
     "wargear": {
@@ -233,6 +233,11 @@
         },
         {
           "entity_type": "weapon",
+          "id": "bolt-pistol-damned-legionnaires",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
           "id": "bolt-pistol-emperors-champion-vedrenn",
           "faction_id": "adeptus-astartes"
         },
@@ -311,6 +316,11 @@
         {
           "entity_type": "weapon",
           "id": "bolt-pistol-assault-force-librarian",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "bolt-pistol-damned-legionnaires",
           "faction_id": "adeptus-astartes"
         },
         {
@@ -778,6 +788,11 @@
         {
           "entity_type": "weapon",
           "id": "plasma-pistol-chief-librarian-mephiston",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "plasma-pistol-damned-legionnaires",
           "faction_id": "adeptus-astartes"
         },
         {
@@ -1562,6 +1577,11 @@
         },
         {
           "entity_type": "weapon",
+          "id": "bolt-pistol-damned-legionnaires",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
           "id": "bolt-pistol-emperors-champion-vedrenn",
           "faction_id": "adeptus-astartes"
         },
@@ -1719,6 +1739,11 @@
         {
           "entity_type": "weapon",
           "id": "bolt-pistol-assault-force-librarian",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "bolt-pistol-damned-legionnaires",
           "faction_id": "adeptus-astartes"
         },
         {
@@ -2327,6 +2352,11 @@
         },
         {
           "entity_type": "weapon",
+          "id": "plasma-pistol-damned-legionnaires",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
           "id": "plasma-pistol-death-company-captain-with-jump-pack",
           "faction_id": "adeptus-astartes"
         },
@@ -2465,6 +2495,22 @@
     },
     {
       "namespace": "bsdata",
+      "id": "4d-5d79-b348-19ee",
+      "targets": [
+        {
+          "entity_type": "weapon",
+          "id": "boltgun",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "boltgun-damned-legionnaires",
+          "faction_id": "adeptus-astartes"
+        }
+      ]
+    },
+    {
+      "namespace": "bsdata",
       "id": "4e85-9167-68ce-8738",
       "targets": [
         {
@@ -2497,6 +2543,22 @@
           "entity_type": "weapon",
           "id": "power-weapon-sanctuary-guardians-battle-sisters-squad",
           "faction_id": "adepta-sororitas"
+        }
+      ]
+    },
+    {
+      "namespace": "bsdata",
+      "id": "4f0e-770d-bae4-bfc3",
+      "targets": [
+        {
+          "entity_type": "weapon",
+          "id": "plasma-gun",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "plasma-gun-damned-legionnaires",
+          "faction_id": "adeptus-astartes"
         }
       ]
     },
@@ -2638,6 +2700,11 @@
         {
           "entity_type": "weapon",
           "id": "heavy-flamer-bjorn-the-fell-handed",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "heavy-flamer-damned-legionnaires",
           "faction_id": "adeptus-astartes"
         },
         {
@@ -3797,6 +3864,11 @@
         {
           "entity_type": "weapon",
           "id": "plasma-pistol-chief-librarian-mephiston",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "plasma-pistol-damned-legionnaires",
           "faction_id": "adeptus-astartes"
         },
         {
@@ -5182,6 +5254,11 @@
         },
         {
           "entity_type": "weapon",
+          "id": "plasma-pistol-damned-legionnaires",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
           "id": "plasma-pistol-death-company-captain-with-jump-pack",
           "faction_id": "adeptus-astartes"
         },
@@ -5659,6 +5736,11 @@
         },
         {
           "entity_type": "weapon",
+          "id": "bolt-pistol-damned-legionnaires",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
           "id": "bolt-pistol-emperors-champion-vedrenn",
           "faction_id": "adeptus-astartes"
         },
@@ -6031,6 +6113,11 @@
         {
           "entity_type": "weapon",
           "id": "heavy-flamer-bjorn-the-fell-handed",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "heavy-flamer-damned-legionnaires",
           "faction_id": "adeptus-astartes"
         },
         {
@@ -6435,6 +6522,22 @@
           "entity_type": "weapon",
           "id": "flechette-blaster-purge-corps-pteraxii-sterylizors",
           "faction_id": "adeptus-mechanicus"
+        }
+      ]
+    },
+    {
+      "namespace": "bsdata",
+      "id": "beac-9df8-7247-c8ab",
+      "targets": [
+        {
+          "entity_type": "weapon",
+          "id": "boltgun",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "boltgun-damned-legionnaires",
+          "faction_id": "adeptus-astartes"
         }
       ]
     },
@@ -7089,6 +7192,11 @@
         },
         {
           "entity_type": "weapon",
+          "id": "bolt-pistol-damned-legionnaires",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
           "id": "bolt-pistol-emperors-champion-vedrenn",
           "faction_id": "adeptus-astartes"
         },
@@ -7257,6 +7365,11 @@
         {
           "entity_type": "weapon",
           "id": "plasma-pistol-chief-librarian-mephiston",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "plasma-pistol-damned-legionnaires",
           "faction_id": "adeptus-astartes"
         },
         {
@@ -8176,6 +8289,11 @@
         },
         {
           "entity_type": "weapon",
+          "id": "heavy-flamer-damned-legionnaires",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
           "id": "heavy-flamer-deathwatch-terminator-squad",
           "faction_id": "adeptus-astartes"
         },
@@ -8409,6 +8527,11 @@
         {
           "entity_type": "weapon",
           "id": "bolt-pistol-assault-force-librarian",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "bolt-pistol-damned-legionnaires",
           "faction_id": "adeptus-astartes"
         },
         {
@@ -9158,6 +9281,11 @@
         },
         {
           "entity_type": "weapon",
+          "id": "plasma-pistol-damned-legionnaires",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
           "id": "plasma-pistol-death-company-captain-with-jump-pack",
           "faction_id": "adeptus-astartes"
         },
@@ -9530,6 +9658,11 @@
         {
           "entity_type": "weapon",
           "id": "bolt-pistol-assault-force-librarian",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "bolt-pistol-damned-legionnaires",
           "faction_id": "adeptus-astartes"
         },
         {
@@ -10247,6 +10380,11 @@
         },
         {
           "entity_type": "weapon",
+          "id": "bolt-pistol-damned-legionnaires",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
           "id": "bolt-pistol-dark-apostle",
           "faction_id": "chaos-space-marines"
         },
@@ -10480,6 +10618,11 @@
         {
           "entity_type": "weapon",
           "id": "bolt-pistol-assault-force-librarian",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "bolt-pistol-damned-legionnaires",
           "faction_id": "adeptus-astartes"
         },
         {
@@ -11931,6 +12074,11 @@
         },
         {
           "entity_type": "weapon",
+          "id": "plasma-gun-damned-legionnaires",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
           "id": "plasma-gun-kasrkin",
           "faction_id": "astra-militarum"
         },
@@ -12501,6 +12649,11 @@
         },
         {
           "entity_type": "weapon",
+          "id": "bolt-pistol-damned-legionnaires",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
           "id": "bolt-pistol-emperors-champion-vedrenn",
           "faction_id": "adeptus-astartes"
         },
@@ -12761,6 +12914,22 @@
         {
           "entity_type": "weapon",
           "id": "armoured-impact-invader-atvs",
+          "faction_id": "adeptus-astartes"
+        }
+      ]
+    },
+    {
+      "namespace": "mfm",
+      "id": "2bf1e7fa-29a3-4a68-bff5-3025648fb3a3",
+      "targets": [
+        {
+          "entity_type": "weapon",
+          "id": "boltgun",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "boltgun-damned-legionnaires",
           "faction_id": "adeptus-astartes"
         }
       ]
@@ -13239,6 +13408,11 @@
         {
           "entity_type": "weapon",
           "id": "plasma-pistol-assault-force-vanguard-veteran-squad-with-jump-packs",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "plasma-pistol-damned-legionnaires",
           "faction_id": "adeptus-astartes"
         },
         {
@@ -13905,6 +14079,11 @@
         },
         {
           "entity_type": "weapon",
+          "id": "chainsword-damned-legionnaires",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
           "id": "chainsword-sanguinary-spearhead-assault-intercessor-squad",
           "faction_id": "adeptus-astartes"
         },
@@ -14436,6 +14615,11 @@
         },
         {
           "entity_type": "weapon",
+          "id": "heavy-flamer-damned-legionnaires",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
           "id": "heavy-flamer-deathwatch-terminator-squad",
           "faction_id": "adeptus-astartes"
         },
@@ -14786,6 +14970,11 @@
         },
         {
           "entity_type": "weapon",
+          "id": "bolt-pistol-damned-legionnaires",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
           "id": "bolt-pistol-emperors-champion-vedrenn",
           "faction_id": "adeptus-astartes"
         },
@@ -14844,6 +15033,11 @@
         {
           "entity_type": "weapon",
           "id": "bolt-pistol-assault-force-librarian",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "bolt-pistol-damned-legionnaires",
           "faction_id": "adeptus-astartes"
         },
         {
@@ -15287,6 +15481,11 @@
         },
         {
           "entity_type": "weapon",
+          "id": "bolt-pistol-damned-legionnaires",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
           "id": "bolt-pistol-emperors-champion-vedrenn",
           "faction_id": "adeptus-astartes"
         },
@@ -15444,6 +15643,11 @@
         },
         {
           "entity_type": "weapon",
+          "id": "bolt-pistol-damned-legionnaires",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
           "id": "bolt-pistol-emperors-champion-vedrenn",
           "faction_id": "adeptus-astartes"
         },
@@ -15481,6 +15685,11 @@
         {
           "entity_type": "weapon",
           "id": "plasma-pistol-assault-force-vanguard-veteran-squad-with-jump-packs",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "plasma-pistol-damned-legionnaires",
           "faction_id": "adeptus-astartes"
         },
         {
@@ -15961,6 +16170,11 @@
         },
         {
           "entity_type": "weapon",
+          "id": "chainsword-damned-legionnaires",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
           "id": "chainsword-sanguinary-spearhead-assault-intercessor-squad",
           "faction_id": "adeptus-astartes"
         },
@@ -16112,6 +16326,11 @@
         {
           "entity_type": "weapon",
           "id": "chainsword-castellan",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "chainsword-damned-legionnaires",
           "faction_id": "adeptus-astartes"
         },
         {
@@ -16379,6 +16598,11 @@
         {
           "entity_type": "weapon",
           "id": "plasma-pistol-assault-force-vanguard-veteran-squad-with-jump-packs",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "plasma-pistol-damned-legionnaires",
           "faction_id": "adeptus-astartes"
         },
         {
@@ -17448,6 +17672,11 @@
         },
         {
           "entity_type": "weapon",
+          "id": "chainsword-damned-legionnaires",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
           "id": "chainsword-sanguinary-spearhead-assault-intercessor-squad",
           "faction_id": "adeptus-astartes"
         },
@@ -18030,6 +18259,11 @@
         },
         {
           "entity_type": "weapon",
+          "id": "plasma-pistol-damned-legionnaires",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
           "id": "plasma-pistol-death-company-captain-with-jump-pack",
           "faction_id": "adeptus-astartes"
         },
@@ -18179,6 +18413,11 @@
         },
         {
           "entity_type": "weapon",
+          "id": "chainsword-damned-legionnaires",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
           "id": "chainsword-death-company-captain-with-jump-pack",
           "faction_id": "adeptus-astartes"
         },
@@ -18284,6 +18523,11 @@
           "entity_type": "weapon",
           "id": "boltgun-chosen",
           "faction_id": "chaos-space-marines"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "boltgun-damned-legionnaires",
+          "faction_id": "adeptus-astartes"
         },
         {
           "entity_type": "weapon",
@@ -18641,6 +18885,11 @@
         },
         {
           "entity_type": "weapon",
+          "id": "bolt-pistol-damned-legionnaires",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
           "id": "bolt-pistol-emperors-champion-vedrenn",
           "faction_id": "adeptus-astartes"
         },
@@ -18777,6 +19026,11 @@
         },
         {
           "entity_type": "weapon",
+          "id": "heavy-flamer-damned-legionnaires",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
           "id": "heavy-flamer-deathwatch-terminator-squad",
           "faction_id": "adeptus-astartes"
         },
@@ -18876,6 +19130,11 @@
         },
         {
           "entity_type": "weapon",
+          "id": "bolt-pistol-damned-legionnaires",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
           "id": "bolt-pistol-emperors-champion-vedrenn",
           "faction_id": "adeptus-astartes"
         },
@@ -18966,6 +19225,11 @@
         {
           "entity_type": "weapon",
           "id": "bolt-pistol-assault-force-librarian",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "bolt-pistol-damned-legionnaires",
           "faction_id": "adeptus-astartes"
         },
         {
@@ -19461,6 +19725,11 @@
         {
           "entity_type": "weapon",
           "id": "chainsword-assault-force-intercessor-squad",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "chainsword-damned-legionnaires",
           "faction_id": "adeptus-astartes"
         },
         {
@@ -20769,6 +21038,11 @@
         {
           "entity_type": "weapon",
           "id": "bolt-pistol-assault-force-librarian",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "bolt-pistol-damned-legionnaires",
           "faction_id": "adeptus-astartes"
         },
         {
@@ -22251,6 +22525,11 @@
         },
         {
           "entity_type": "weapon",
+          "id": "bolt-pistol-damned-legionnaires",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
           "id": "bolt-pistol-emperors-champion-vedrenn",
           "faction_id": "adeptus-astartes"
         },
@@ -22551,6 +22830,11 @@
         {
           "entity_type": "weapon",
           "id": "chainsword-assault-force-intercessor-squad",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "chainsword-damned-legionnaires",
           "faction_id": "adeptus-astartes"
         },
         {
@@ -22981,6 +23265,11 @@
         {
           "entity_type": "weapon",
           "id": "chainsword-assault-force-intercessor-squad",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "chainsword-damned-legionnaires",
           "faction_id": "adeptus-astartes"
         },
         {
@@ -23443,6 +23732,22 @@
     },
     {
       "namespace": "mfm",
+      "id": "ceb137c0-c48d-4337-a49f-a527337bbfa2",
+      "targets": [
+        {
+          "entity_type": "weapon",
+          "id": "boltgun",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "boltgun-damned-legionnaires",
+          "faction_id": "adeptus-astartes"
+        }
+      ]
+    },
+    {
+      "namespace": "mfm",
       "id": "cee9cf4d-c1ae-4cd1-9811-947426c293fd",
       "targets": [
         {
@@ -23735,6 +24040,22 @@
           "entity_type": "weapon",
           "id": "coruscating-pink-flames",
           "faction_id": "thousand-sons"
+        }
+      ]
+    },
+    {
+      "namespace": "mfm",
+      "id": "d3479aa4-87f3-480c-9138-83f20f4ed558",
+      "targets": [
+        {
+          "entity_type": "weapon",
+          "id": "plasma-gun",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "plasma-gun-damned-legionnaires",
+          "faction_id": "adeptus-astartes"
         }
       ]
     },
@@ -24352,6 +24673,11 @@
         },
         {
           "entity_type": "weapon",
+          "id": "bolt-pistol-damned-legionnaires",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
           "id": "bolt-pistol-emperors-champion-vedrenn",
           "faction_id": "adeptus-astartes"
         },
@@ -24834,6 +25160,11 @@
         },
         {
           "entity_type": "weapon",
+          "id": "chainsword-damned-legionnaires",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
           "id": "chainsword-sanguinary-spearhead-assault-intercessor-squad",
           "faction_id": "adeptus-astartes"
         },
@@ -24960,6 +25291,11 @@
         {
           "entity_type": "weapon",
           "id": "bolt-pistol-assault-force-librarian",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "bolt-pistol-damned-legionnaires",
           "faction_id": "adeptus-astartes"
         },
         {
@@ -25117,6 +25453,11 @@
         {
           "entity_type": "weapon",
           "id": "chainsword-assault-force-intercessor-squad",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "chainsword-damned-legionnaires",
           "faction_id": "adeptus-astartes"
         },
         {
@@ -25641,6 +25982,11 @@
         {
           "entity_type": "weapon",
           "id": "bolt-pistol-assault-force-librarian",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "bolt-pistol-damned-legionnaires",
           "faction_id": "adeptus-astartes"
         },
         {

@@ -1,5 +1,5 @@
 {
-  "version": 43,
+  "version": 44,
   "kinds": {
     "faction": [
       "adepta-sororitas",
@@ -5577,7 +5577,13 @@
       "webber-inquisitors-hand-vigilant-squad",
       "blazing-blade",
       "legionnaire-banner",
-      "spectral-weapon"
+      "spectral-weapon",
+      "bolt-pistol-damned-legionnaires",
+      "boltgun-damned-legionnaires",
+      "chainsword-damned-legionnaires",
+      "heavy-flamer-damned-legionnaires",
+      "plasma-gun-damned-legionnaires",
+      "plasma-pistol-damned-legionnaires"
     ],
     "enhancement": [
       "a-chink-in-their-armour",
