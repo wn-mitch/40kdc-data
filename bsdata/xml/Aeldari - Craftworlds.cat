@@ -503,6 +503,7 @@
   <infoLinks>
     <infoLink name="Battle Focus" id="b3b9-a82f-4bfd-2631" hidden="false" targetId="e77d-3530-f961-26ce" type="rule"/>
     <infoLink name="Disparate Paths" id="c283-0809-3b56-322c" hidden="false" targetId="1112-c1f8-0b8c-f88e" type="rule"/>
+    <infoLink name="Strategic Commander" id="b363-1d14-4573-c463" hidden="false" targetId="5c35-fa89-f9c0-5d26" type="rule"/>
   </infoLinks>
   <sharedSelectionEntries>
     <selectionEntry name="Revenant Titan" id="ca40-4a0d-567-852" hidden="false" import="true" type="model">
@@ -770,7 +771,7 @@
     </selectionEntry>
     <selectionEntry name="Striking Scorpions" id="c90f-a8e5-6afa-eb91" hidden="false" import="true" type="unit">
       <modifiers>
-        <modifier field="51b2-306e-1021-d207" type="set" value="145">
+        <modifier field="51b2-306e-1021-d207" type="set" value="130">
           <conditions>
             <condition childId="model" field="selections" includeChildSelections="true" scope="c90f-a8e5-6afa-eb91" shared="true" type="atLeast" value="6"/>
           </conditions>
@@ -1051,7 +1052,7 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="75"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="70"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Eldrad Ulthran" id="f48e-276e-a997-c90e" hidden="false" import="true" type="model">
@@ -1071,11 +1072,6 @@
             <characteristic name="Base" typeId="nr-base-size">32mm</characteristic>
           </characteristics>
         </profile>
-        <profile name="Diviner of Futures" id="a750-82d3-fcf2-b2cc" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
-          <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">At the start of your Command phase, while this model is on the battlefield, you gain 1 CP.</characteristic>
-          </characteristics>
-        </profile>
         <profile name="Doom (Psychic)" id="cb61-00dd-ffbb-fcc5" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">At the end of your Movement phase:
@@ -1087,9 +1083,15 @@
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">This unit gains the Leader ability.</characteristic>
           </characteristics>
         </profile>
+        <profile name="Tactical Leader (Once per battle round, per army)" id="ab39-8933-215c-0853" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Each time you target this unit with a Stratagem, you can use this ability, once per battle round per army, reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.</characteristic>
+          </characteristics>
+        </profile>
       </profiles>
       <infoLinks>
         <infoLink name="Battle Focus" id="6b8a-d6ab-f6ed-ee19" hidden="false" targetId="e77d-3530-f961-26ce" type="rule"/>
+        <infoLink name="Strategic Commander" id="94cb-e0a3-54ca-4714" hidden="false" targetId="5c35-fa89-f9c0-5d26" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Epic Hero" id="dc8f-b051-db51-e5cd" hidden="false" primary="true" targetId="4f3a-f0f7-6647-348d"/>
@@ -1152,7 +1154,7 @@
         </entryLink>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="120"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="110"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Wraithlord" id="b9e9-397e-d83a-f77a" hidden="false" import="true" type="model">
@@ -1637,7 +1639,9 @@
         <profile name="Herald of Ynnead" id="6dc5-1cb5-31c9-0545" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">At the start of the Fight phase, you can use this ability:
-  - Select one enemy unit that is within Engagement Range of this model (your Herald of Ynnead Target). Until the end of the phase, each time a friendly unit makes an attack against it, you can re-roll Wound rolls of 1 for attacks made by friendly AELDARI models.</characteristic>
+  - Select one enemy unit that is within Engagement Range of this model (your Herald of Ynnead Target). Until the end of the phase, each time a friendly unit makes an attack against it:
+    - You can re-roll Hit rolls of 1 for attacks made by friendly AELDARI models.
+    - You can re-roll Wound rolls of 1 for attacks made by friendly AELDARI models.</characteristic>
           </characteristics>
         </profile>
         <profile name="Leader" id="ef2e-3388-d4f1-7bce" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
@@ -1742,22 +1746,22 @@ If your army includes an EPIC HERO unit (excluding YNNARI units), your army cann
     </selectionEntry>
     <selectionEntry name="Corsair Voidscarred" id="cbb7-6669-a014-36fe" hidden="false" import="true" type="unit">
       <modifiers>
-        <modifier field="51b2-306e-1021-d207" type="set" value="140">
+        <modifier field="51b2-306e-1021-d207" type="set" value="125">
           <conditions>
             <condition childId="model" field="selections" includeChildSelections="true" scope="cbb7-6669-a014-36fe" shared="true" type="atLeast" value="6"/>
           </conditions>
         </modifier>
-        <modifier field="51b2-306e-1021-d207" type="set" value="140">
+        <modifier field="51b2-306e-1021-d207" type="set" value="125">
           <conditions>
             <condition childId="model" field="selections" includeChildSelections="true" scope="cbb7-6669-a014-36fe" shared="true" type="atLeast" value="6"/>
           </conditions>
         </modifier>
-        <modifier field="51b2-306e-1021-d207" type="set" value="140">
+        <modifier field="51b2-306e-1021-d207" type="set" value="125">
           <conditions>
             <condition childId="model" field="selections" includeChildSelections="true" scope="cbb7-6669-a014-36fe" shared="true" type="atLeast" value="7"/>
           </conditions>
         </modifier>
-        <modifier field="51b2-306e-1021-d207" type="set" value="140">
+        <modifier field="51b2-306e-1021-d207" type="set" value="125">
           <conditions>
             <condition childId="model" field="selections" includeChildSelections="true" scope="cbb7-6669-a014-36fe" shared="true" type="atLeast" value="8"/>
           </conditions>
@@ -2791,7 +2795,7 @@ If your army includes an EPIC HERO unit (excluding YNNARI units), your army cann
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="150"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="140"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Autarch" id="df57-7a59-75eb-ce63" hidden="false" import="true" type="model">
@@ -2832,11 +2836,6 @@ If your army includes an EPIC HERO unit (excluding YNNARI units), your army cann
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">This unit gains the Leader ability.</characteristic>
           </characteristics>
         </profile>
-        <profile name="Path of Command" id="2c01-3374-729e-4ac0" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
-          <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Each time you target this unit with a Stratagem, you can use this ability, once per battle round per army, reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.</characteristic>
-          </characteristics>
-        </profile>
         <profile name="Superlative Strategist" id="640c-0b5e-afea-8785" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">While this model is leading a unit:
@@ -2844,9 +2843,15 @@ If your army includes an EPIC HERO unit (excluding YNNARI units), your army cann
   - While this unit is performing an Agile Manoeuvre, you can re-roll the Agile Manoeuvre roll.</characteristic>
           </characteristics>
         </profile>
+        <profile name="Tactical Leader (Once per battle round, per army)" id="2e73-b7f4-9fa1-2acd" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Each time you target this unit with a Stratagem, you can use this ability, once per battle round per army, reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.</characteristic>
+          </characteristics>
+        </profile>
       </profiles>
       <infoLinks>
         <infoLink name="Battle Focus" id="efb2-9bdb-6e6e-ed9a" hidden="false" targetId="e77d-3530-f961-26ce" type="rule"/>
+        <infoLink name="Strategic Commander" id="d6c0-9629-45fe-e687" hidden="false" targetId="5c35-fa89-f9c0-5d26" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Character" id="3efa-b603-5abf-36a8" hidden="false" primary="true" targetId="9cfd-1c32-585f-7d5c"/>
@@ -3611,7 +3616,7 @@ If your army includes an EPIC HERO unit (excluding YNNARI units), your army cann
         </entryLink>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="135"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="125"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Storm Guardians" id="5452-c4a7-59fb-f05c" hidden="false" import="true" type="unit">
@@ -4397,7 +4402,7 @@ If your army includes an EPIC HERO unit (excluding YNNARI units), your army cann
         </entryLink>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="65"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="60"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Prince Yriel" id="54dc-aa1f-817a-a5c5" hidden="false" import="true" type="model">
@@ -4447,6 +4452,7 @@ If your army includes an EPIC HERO unit (excluding YNNARI units), your army cann
       </profiles>
       <infoLinks>
         <infoLink name="Battle Focus" id="b037-5680-31a6-3378" hidden="false" targetId="e77d-3530-f961-26ce" type="rule"/>
+        <infoLink name="Strategic Commander" id="1a87-243d-d62c-521f" hidden="false" targetId="5c35-fa89-f9c0-5d26" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Epic Hero" id="40f4-bd0a-8e02-5b7d" hidden="false" primary="true" targetId="4f3a-f0f7-6647-348d"/>
@@ -4913,7 +4919,7 @@ If your army includes an EPIC HERO unit (excluding YNNARI units), your army cann
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="105"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="95"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Maugan Ra" id="6f18-95b7-2662-8925" hidden="false" import="true" type="model">
@@ -5007,7 +5013,7 @@ If your army includes an EPIC HERO unit (excluding YNNARI units), your army cann
         </entryLink>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="100"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="90"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Corsair Skyreavers" id="662e-14c3-c894-e830" hidden="false" import="true" type="unit">
@@ -5532,7 +5538,7 @@ If your army includes an EPIC HERO unit (excluding YNNARI units), your army cann
         </entryLink>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="75"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="70"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Guardian Defenders" id="e78a-4442-4ed2-66bf" hidden="false" import="true" type="unit">
@@ -7229,7 +7235,7 @@ This model is eligible to declare a charge in a turn in which it Fell Back.</cha
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="155"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="140"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Wraithknight" id="bfd-df5a-b358-4cf9" hidden="false" import="true" type="model">
@@ -7261,13 +7267,6 @@ This model is eligible to declare a charge in a turn in which it Fell Back.</cha
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">When this model is destroyed, after the units embarked within it have made their emergency disembark moves, roll one D6: on a 6+, for each unit: while this unit is within 6" of this model, that unit suffers a number of mortal wounds equal to its rating.</characteristic>
           </characteristics>
         </profile>
-        <profile name="Point-blank Devastation" id="bcf4-626c-6c1a-69d7" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
-          <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">During the Shooting phase, while making attacks made with Heavy wraithcannon, while the target is within half the attacking weapon's range or while making attacks made with Suncannon, while the target is within half the attacking weapon's range:
-  - You can re-roll a failed Attacks roll for this model with heavy wraithcannon weapons.
-  - You can re-roll a failed Attacks roll for this model with suncannon weapons.</characteristic>
-          </characteristics>
-        </profile>
         <profile name="Titanic Strides" id="6b44-4de0-ec53-4b48" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">When this unit ends a Normal, Advance or Fall Back move:
@@ -7289,6 +7288,11 @@ When this unit moves through terrain over 4" tall:
         <profile name="Damaged Objective Control" id="0c19-6ee0-99f0-74c3" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">While the model is Damaged, subtract its rating from this model's Objective Control characteristic.</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Relentless Fusillade" id="4d60-c2e4-78ff-8506" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">This unit is eligible to shoot even if it Fell Back this turn.</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -8538,7 +8542,7 @@ When this unit moves through terrain over 4" tall:
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="95"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="90"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Wraithguard" id="5aa4-107-d7ee-f0f3" hidden="false" import="true" type="unit">
@@ -10434,7 +10438,7 @@ While the target is within range of an objective marker, you can re-roll Hit rol
     </selectionEntry>
     <selectionEntry name="Warp Spiders" id="57ec-47a8-a59a-6a46" hidden="false" import="true" type="unit">
       <modifiers>
-        <modifier field="51b2-306e-1021-d207" type="set" value="200">
+        <modifier field="51b2-306e-1021-d207" type="set" value="190">
           <conditions>
             <condition childId="model" field="selections" includeChildSelections="true" scope="57ec-47a8-a59a-6a46" shared="true" type="atLeast" value="6"/>
           </conditions>
@@ -10745,7 +10749,7 @@ While the target is within range of an objective marker, you can re-roll Hit rol
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="105"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="100"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Dark Reapers" id="6863-bf42-238a-fd0b" hidden="false" import="true" type="unit">
@@ -11510,7 +11514,7 @@ While the target is within range of an objective marker, you can re-roll Hit rol
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="115"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="105"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Shroud Runners" id="c1ff-dc11-9853-e3e3" hidden="false" import="true" type="unit">
@@ -11663,7 +11667,7 @@ While the target is within range of an objective marker, you can re-roll Hit rol
         <entryLink name="Enhancements" id="5ee3-c847-7511-bfa0" hidden="false" import="true" targetId="b9ab-94b8-171e-aa63" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="90"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="85"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Warlock" id="291f-2885-4512-f0cd" hidden="false" import="true" type="model">
@@ -11692,7 +11696,7 @@ While the target is within range of an objective marker, you can re-roll Hit rol
         </profile>
         <profile name="Runes of Fortune (Psychic)" id="86cc-d8fa-447a-504a" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">After an enemy unit selects targets for its charge but before it makes a Charge move, if the triggering unit has selected this unit as a target, subtract 2 from the triggering unit's Charge rolls.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">After an enemy unit selects targets for its charge but before it makes a Charge move, if the triggering unit has selected this unit as a target, subtract 1 from the triggering unit's Charge rolls.</characteristic>
           </characteristics>
         </profile>
         <profile name="Psychic Communion" id="5a8a-5527-01f4-be5d" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
@@ -12654,7 +12658,7 @@ While the target is within range of an objective marker, you can re-roll Hit rol
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="165"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="155"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Autarch Wayleaper" id="497a-263e-966a-5a15" hidden="false" import="true" type="model">
@@ -12697,7 +12701,7 @@ While the target is within range of an objective marker, you can re-roll Hit rol
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">When this unit ends an Ingress move, while this unit has the Deep Strike ability, the triggering unit can be set up on the battlefield more than 8" away from all enemy models.</characteristic>
           </characteristics>
         </profile>
-        <profile name="Path of Command" id="c402-acc6-ac0c-0625" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
+        <profile name="Tactical Leader (Once per battle round, per army)" id="90e2-62fd-1597-7068" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Each time you target this unit with a Stratagem, you can use this ability, once per battle round per army, reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.</characteristic>
           </characteristics>
@@ -12705,6 +12709,7 @@ While the target is within range of an objective marker, you can re-roll Hit rol
       </profiles>
       <infoLinks>
         <infoLink name="Battle Focus" id="ed39-b17f-8846-8d45" hidden="false" targetId="e77d-3530-f961-26ce" type="rule"/>
+        <infoLink name="Strategic Commander" id="9de6-3ac8-6600-a96c" hidden="false" targetId="5c35-fa89-f9c0-5d26" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Character" id="f9a4-35d1-f8ba-0ff7" hidden="false" primary="true" targetId="9cfd-1c32-585f-7d5c"/>
@@ -14714,7 +14719,7 @@ This unit is eligible to declare a charge in a turn in which it Fell Back.</char
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="160"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="145"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Ynnari Raider" id="8e15-3c74-d36f-7669" hidden="false" import="true" type="model">
@@ -15011,7 +15016,7 @@ This unit is eligible to declare a charge in a turn in which it Fell Back.</char
     </selectionEntry>
     <selectionEntry name="Skyweavers" id="9270-4b93-ca59-f3ed" hidden="false" import="true" type="unit">
       <modifiers>
-        <modifier field="51b2-306e-1021-d207" type="set" value="180">
+        <modifier field="51b2-306e-1021-d207" type="set" value="160">
           <conditions>
             <condition childId="model" field="selections" includeChildSelections="true" scope="9270-4b93-ca59-f3ed" shared="true" type="atLeast" value="3"/>
           </conditions>
@@ -15210,7 +15215,7 @@ Against melee attacks, subtract 1 from the attacking unit's Hit rolls.</characte
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="90"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="80"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Ynnari Archon" id="5f10-27fc-f1e4-af90" hidden="false" import="true" type="model">
@@ -15249,7 +15254,7 @@ Against melee attacks, subtract 1 from the attacking unit's Hit rolls.</characte
   - While this model is below its Starting Strength, you can re-roll Wound rolls.</characteristic>
           </characteristics>
         </profile>
-        <profile name="Reborn Mastermind" id="ee87-c9a1-43d1-30e9" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
+        <profile name="Tactical Leader (Once per battle round, per army)" id="e276-3be6-70b6-9f1b" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Each time you target this unit with a Stratagem, you can use this ability, once per battle round per army, reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.</characteristic>
           </characteristics>
@@ -15630,17 +15635,17 @@ When this model is set up, if this model is using Deep Strike, you can use this 
     </selectionEntry>
     <selectionEntry name="Troupe" id="dac1-6a7f-a06a-82cf" hidden="false" import="true" type="unit">
       <modifiers>
-        <modifier field="51b2-306e-1021-d207" type="set" value="100">
+        <modifier field="51b2-306e-1021-d207" type="set" value="90">
           <conditions>
             <condition childId="model" field="selections" includeChildSelections="true" scope="dac1-6a7f-a06a-82cf" shared="true" type="atLeast" value="6"/>
           </conditions>
         </modifier>
-        <modifier field="51b2-306e-1021-d207" type="set" value="190">
+        <modifier field="51b2-306e-1021-d207" type="set" value="175">
           <conditions>
             <condition childId="model" field="selections" includeChildSelections="true" scope="dac1-6a7f-a06a-82cf" shared="true" type="atLeast" value="7"/>
           </conditions>
         </modifier>
-        <modifier field="51b2-306e-1021-d207" type="set" value="205">
+        <modifier field="51b2-306e-1021-d207" type="set" value="180">
           <conditions>
             <condition childId="model" field="selections" includeChildSelections="true" scope="dac1-6a7f-a06a-82cf" shared="true" type="atLeast" value="12"/>
           </conditions>
@@ -16271,7 +16276,7 @@ When this model is set up, if this model is using Deep Strike, you can use this 
         </entryLink>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="85"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="75"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Ynnari Venom" id="5443-6671-baeb-77a3" hidden="false" import="true" type="model">
@@ -16422,10 +16427,9 @@ When this model is set up, if this model is using Deep Strike, you can use this 
       <profiles>
         <profile name="Harassment Fire" id="b38d-6bd9-1c5d-ae2d" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">After this unit resolves its attacks, during your Shooting phase, until the start of your next turn:
-  - Select one enemy unit that was hit by an attack made by the triggering unit during that shooting sequence:
-    - That unit is Suppressed.
-    - While this unit is Suppressed, subtract 1 from that unit's Hit rolls.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">After this unit resolves its attacks, you can use this ability, during your Shooting phase, while this unit is unengaged, until the end of the turn:
+  - This unit can make a Normal move of up to D6".
+  - This unit cannot declare a charge.</characteristic>
           </characteristics>
         </profile>
         <profile name="Deadly Demise" id="4a02-4270-ea8c-b4ec" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
@@ -16780,6 +16784,11 @@ When this model is set up, if this model is using Deep Strike, you can use this 
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">This unit gains the Firing Deck X ability, X being its rating.</characteristic>
           </characteristics>
         </profile>
+        <profile name="Acrobatic Escape" id="d881-422c-7702-c0ba" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Nothing happens.</characteristic>
+          </characteristics>
+        </profile>
       </profiles>
       <infoLinks>
         <infoLink name="Battle Focus" id="18dc-9292-a3eb-4d73" hidden="false" targetId="e77d-3530-f961-26ce" type="rule"/>
@@ -16853,7 +16862,7 @@ When this model is set up, if this model is using Deep Strike, you can use this 
             <characteristic name="LD" typeId="58d2-b879-49c7-43bc">6+</characteristic>
             <characteristic name="OC" typeId="bef7-942a-1a23-59f8">2</characteristic>
             <characteristic name="InSv" typeId="55a7-5b54-c60d-11dc"></characteristic>
-            <characteristic name="Base" typeId="nr-base-size"></characteristic>
+            <characteristic name="Base" typeId="nr-base-size">42x75mm</characteristic>
           </characteristics>
         </profile>
         <profile name="Leader" id="245c-c372-6e83-257f" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
@@ -17034,7 +17043,7 @@ When this model is set up, if this model is using Deep Strike, you can use this 
                     <characteristic name="LD" typeId="58d2-b879-49c7-43bc">7+</characteristic>
                     <characteristic name="OC" typeId="bef7-942a-1a23-59f8">2</characteristic>
                     <characteristic name="InSv" typeId="55a7-5b54-c60d-11dc"></characteristic>
-                    <characteristic name="Base" typeId="nr-base-size"></characteristic>
+                    <characteristic name="Base" typeId="nr-base-size">42x75mm</characteristic>
                   </characteristics>
                 </profile>
               </profiles>
@@ -17095,7 +17104,7 @@ When this model is set up, if this model is using Deep Strike, you can use this 
                     <characteristic name="LD" typeId="58d2-b879-49c7-43bc">7+</characteristic>
                     <characteristic name="OC" typeId="bef7-942a-1a23-59f8">2</characteristic>
                     <characteristic name="InSv" typeId="55a7-5b54-c60d-11dc"></characteristic>
-                    <characteristic name="Base" typeId="nr-base-size"></characteristic>
+                    <characteristic name="Base" typeId="nr-base-size">42x75mm</characteristic>
                   </characteristics>
                 </profile>
               </profiles>
@@ -17209,7 +17218,7 @@ When this model is set up, if this model is using Deep Strike, you can use this 
             <characteristic name="LD" typeId="58d2-b879-49c7-43bc">7+</characteristic>
             <characteristic name="OC" typeId="bef7-942a-1a23-59f8">2</characteristic>
             <characteristic name="InSv" typeId="55a7-5b54-c60d-11dc"></characteristic>
-            <characteristic name="Base" typeId="nr-base-size"></characteristic>
+            <characteristic name="Base" typeId="nr-base-size">42x75mm</characteristic>
           </characteristics>
         </profile>
         <profile name="Lone Operative" id="27f8-dd40-bf7a-e8cc" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
@@ -17327,7 +17336,7 @@ When this model is set up, if this model is using Deep Strike, you can use this 
             <characteristic name="LD" typeId="58d2-b879-49c7-43bc">7+</characteristic>
             <characteristic name="OC" typeId="bef7-942a-1a23-59f8">2</characteristic>
             <characteristic name="InSv" typeId="55a7-5b54-c60d-11dc"></characteristic>
-            <characteristic name="Base" typeId="nr-base-size"></characteristic>
+            <characteristic name="Base" typeId="nr-base-size">42x75mm</characteristic>
           </characteristics>
         </profile>
         <profile name="Elemental Ensnarement" id="afa1-c060-2819-51e5" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
@@ -18565,26 +18574,26 @@ When this model is set up, if this model is using Deep Strike, you can use this 
     </selectionEntry>
     <selectionEntry name="Demiklaives" id="694a-1b90-4195-2d3f" hidden="false" import="true" type="upgrade">
       <profiles>
-        <profile name="➤ Demiklaives - Dual blades" id="1ade-4fd2-e8f0-6cd0" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
+        <profile name="➤ Demiklaives - single blade" id="1ade-4fd2-e8f0-6cd0" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
+          <characteristics>
+            <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
+            <characteristic name="A" typeId="2337-daa1-6682-b110">4</characteristic>
+            <characteristic name="WS" typeId="95d1-95f-45b4-11d6">3+</characteristic>
+            <characteristic name="S" typeId="ab33-d393-96ce-ccba">5</characteristic>
+            <characteristic name="AP" typeId="41a0-1301-112a-e2f2">-2</characteristic>
+            <characteristic name="D" typeId="3254-9fe6-d824-513e">2</characteristic>
+            <characteristic name="Keywords" typeId="893f-9000-ccf7-648e"></characteristic>
+          </characteristics>
+        </profile>
+        <profile name="➤ Demiklaives - dual blades" id="8242-687b-44c2-8fe6" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
           <characteristics>
             <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
             <characteristic name="A" typeId="2337-daa1-6682-b110">6</characteristic>
             <characteristic name="WS" typeId="95d1-95f-45b4-11d6">3+</characteristic>
             <characteristic name="S" typeId="ab33-d393-96ce-ccba">4</characteristic>
-            <characteristic name="AP" typeId="41a0-1301-112a-e2f2">-1</characteristic>
+            <characteristic name="AP" typeId="41a0-1301-112a-e2f2">-2</characteristic>
             <characteristic name="D" typeId="3254-9fe6-d824-513e">1</characteristic>
             <characteristic name="Keywords" typeId="893f-9000-ccf7-648e">Twin-linked</characteristic>
-          </characteristics>
-        </profile>
-        <profile name="➤ Demiklaives - Single blade" id="8242-687b-44c2-8fe6" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
-          <characteristics>
-            <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
-            <characteristic name="A" typeId="2337-daa1-6682-b110">3</characteristic>
-            <characteristic name="WS" typeId="95d1-95f-45b4-11d6">3+</characteristic>
-            <characteristic name="S" typeId="ab33-d393-96ce-ccba">4</characteristic>
-            <characteristic name="AP" typeId="41a0-1301-112a-e2f2">-2</characteristic>
-            <characteristic name="D" typeId="3254-9fe6-d824-513e">2</characteristic>
-            <characteristic name="Keywords" typeId="893f-9000-ccf7-648e"></characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -18599,7 +18608,7 @@ When this model is set up, if this model is using Deep Strike, you can use this 
             <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
             <characteristic name="A" typeId="2337-daa1-6682-b110">3</characteristic>
             <characteristic name="WS" typeId="95d1-95f-45b4-11d6">3+</characteristic>
-            <characteristic name="S" typeId="ab33-d393-96ce-ccba">4</characteristic>
+            <characteristic name="S" typeId="ab33-d393-96ce-ccba">5</characteristic>
             <characteristic name="AP" typeId="41a0-1301-112a-e2f2">-2</characteristic>
             <characteristic name="D" typeId="3254-9fe6-d824-513e">2</characteristic>
             <characteristic name="Keywords" typeId="893f-9000-ccf7-648e"></characteristic>
@@ -19728,11 +19737,11 @@ When this model is set up, if this model is using Deep Strike, you can use this 
         <profile name="Heavy wraithcannon" id="2111-98d9-9593-e613" hidden="false" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons">
           <characteristics>
             <characteristic name="Range" typeId="9896-9419-16a1-92fc">36"</characteristic>
-            <characteristic name="A" typeId="3bb-c35f-f54-fb08">D3</characteristic>
+            <characteristic name="A" typeId="3bb-c35f-f54-fb08">2</characteristic>
             <characteristic name="BS" typeId="94d-8a98-cf90-183e">3+</characteristic>
             <characteristic name="S" typeId="2229-f494-25db-c5d3">20</characteristic>
             <characteristic name="AP" typeId="9ead-8a10-520-de15">-4</characteristic>
-            <characteristic name="D" typeId="a354-c1c8-a745-f9e3">2D6</characteristic>
+            <characteristic name="D" typeId="a354-c1c8-a745-f9e3">D6+4</characteristic>
             <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Devastating Wounds</characteristic>
           </characteristics>
         </profile>
@@ -19759,12 +19768,12 @@ Subtract 1 from the Damage characteristic of the attacking unit's attacks.</char
         <profile name="Suncannon" id="ea8d-1a2c-9985-83da" hidden="false" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons">
           <characteristics>
             <characteristic name="Range" typeId="9896-9419-16a1-92fc">48"</characteristic>
-            <characteristic name="A" typeId="3bb-c35f-f54-fb08">D6+4</characteristic>
+            <characteristic name="A" typeId="3bb-c35f-f54-fb08">8</characteristic>
             <characteristic name="BS" typeId="94d-8a98-cf90-183e">3+</characteristic>
             <characteristic name="S" typeId="2229-f494-25db-c5d3">10</characteristic>
             <characteristic name="AP" typeId="9ead-8a10-520-de15">-3</characteristic>
             <characteristic name="D" typeId="a354-c1c8-a745-f9e3">3</characteristic>
-            <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Blast</characteristic>
+            <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Blast 2</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -20936,26 +20945,15 @@ Subtract 1 from the Damage characteristic of the attacking unit's attacks.</char
     </selectionEntry>
     <selectionEntry name="Titanic ghostglaive" id="2d05-efec-bda2-f059" hidden="false" import="true" type="upgrade">
       <profiles>
-        <profile name="➤ Titanic ghostglaive - Sweep" id="1ba6-f08e-28bd-0bd8" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
+        <profile name="Titanic ghostglaive" id="1ba6-f08e-28bd-0bd8" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
           <characteristics>
             <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
-            <characteristic name="A" typeId="2337-daa1-6682-b110">15</characteristic>
+            <characteristic name="A" typeId="2337-daa1-6682-b110">8</characteristic>
             <characteristic name="WS" typeId="95d1-95f-45b4-11d6">3+</characteristic>
-            <characteristic name="S" typeId="ab33-d393-96ce-ccba">8</characteristic>
-            <characteristic name="AP" typeId="41a0-1301-112a-e2f2">-2</characteristic>
-            <characteristic name="D" typeId="3254-9fe6-d824-513e">2</characteristic>
-            <characteristic name="Keywords" typeId="893f-9000-ccf7-648e"></characteristic>
-          </characteristics>
-        </profile>
-        <profile name="➤ Titanic ghostglaive - Strike" id="1d58-6845-822e-5a49" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
-          <characteristics>
-            <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
-            <characteristic name="A" typeId="2337-daa1-6682-b110">5</characteristic>
-            <characteristic name="WS" typeId="95d1-95f-45b4-11d6">3+</characteristic>
-            <characteristic name="S" typeId="ab33-d393-96ce-ccba">16</characteristic>
+            <characteristic name="S" typeId="ab33-d393-96ce-ccba">14</characteristic>
             <characteristic name="AP" typeId="41a0-1301-112a-e2f2">-3</characteristic>
-            <characteristic name="D" typeId="3254-9fe6-d824-513e">6</characteristic>
-            <characteristic name="Keywords" typeId="893f-9000-ccf7-648e"></characteristic>
+            <characteristic name="D" typeId="3254-9fe6-d824-513e">5</characteristic>
+            <characteristic name="Keywords" typeId="893f-9000-ccf7-648e">Cleave 2, Devastating Wounds</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -24557,6 +24555,9 @@ If your Army Faction is AELDARI:
       <description>Unless this unit has the ASURYANI keyword, your army can include HARLEQUINS units.
 You cannot select Harlequins as your Army Faction.
 You cannot select Ynnari as your Army Faction.</description>
+    </rule>
+    <rule name="Strategic Commander" id="5c35-fa89-f9c0-5d26" hidden="false">
+      <description>At the start of the battle round, while this model has the Strategic Commander ability and this model is the Warlord, you gain 1 CP.</description>
     </rule>
   </sharedRules>
   <catalogueLinks>
