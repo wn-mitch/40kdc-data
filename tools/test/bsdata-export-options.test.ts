@@ -55,12 +55,6 @@ describe("exported named options", () => {
     }
   });
 
-  it("lists a stance's options even when one of them makes a choice of its own", () => {
-    // Yarrick's Decisive Command picks one of three inside its stance option.
-    const after = profilesAfter("Commissar Yarrick", "Hero of Hades Hive").slice(0, 3).map((p) => p.name);
-    expect(after).toEqual(["Counterstrategist", "Decisive Command", "Inspiring Hero"]);
-  });
-
   it("lists each named stance option after its ability", () => {
     const after = profilesAfter("Be'lakor", "Shadow Form Abilities").map((p) => p.name);
     expect(after).toEqual(expect.arrayContaining(["Wreathed in Shadows", "Pall of Despair", "Shadow Lord"]));

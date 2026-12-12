@@ -24,7 +24,8 @@
       }
     ],
     "faction_rule_ids": [
-      "voice-of-command-astra-militarum"
+      "voice-of-command-astra-militarum",
+      "strategic-commander-astra-militarum"
     ],
     "keyword_limits": [
       {

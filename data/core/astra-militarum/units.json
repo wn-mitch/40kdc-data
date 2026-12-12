@@ -69,7 +69,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -145,11 +145,12 @@
       "leader",
       "orders-cadian-castellan-astra-militarum",
       "senior-officer-astra-militarum",
-      "voice-of-command-astra-militarum"
+      "voice-of-command-astra-militarum",
+      "strategic-commander-astra-militarum"
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -245,7 +246,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -323,7 +324,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -362,11 +363,11 @@
     "points": [
       {
         "models": 10,
-        "cost": 70
+        "cost": 65
       },
       {
         "models": 20,
-        "cost": 145
+        "cost": 130
       }
     ],
     "keywords": [
@@ -410,7 +411,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -472,13 +473,13 @@
     "points": [
       {
         "models": 5,
-        "cost": 85,
+        "cost": 90,
         "unit_count_min": 1,
         "unit_count_max": 2
       },
       {
         "models": 5,
-        "cost": 95,
+        "cost": 110,
         "unit_count_min": 3,
         "unit_count_max": null
       }
@@ -542,7 +543,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -671,13 +672,14 @@
       "leader",
       "supreme-commander-astra-militarum",
       "the-collegiate-astrolex-astra-militarum",
-      "the-lord-solar-astra-militarum",
       "orders-lord-solar-leontus-astra-militarum",
-      "voice-of-command-astra-militarum"
+      "voice-of-command-astra-militarum",
+      "strategic-commander-astra-militarum",
+      "tactical-leader-astra-militarum"
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -760,7 +762,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -859,7 +861,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -947,7 +949,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1043,7 +1045,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1147,7 +1149,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1243,7 +1245,7 @@
     },
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1316,7 +1318,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1398,7 +1400,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1437,13 +1439,13 @@
     "points": [
       {
         "models": 1,
-        "cost": 290,
+        "cost": 275,
         "unit_count_min": 1,
         "unit_count_max": 1
       },
       {
         "models": 1,
-        "cost": 305,
+        "cost": 290,
         "unit_count_min": 2,
         "unit_count_max": null
       }
@@ -1492,11 +1494,12 @@
         "value": 6
       },
       "orders-leman-russ-commander-astra-militarum",
-      "voice-of-command-astra-militarum"
+      "voice-of-command-astra-militarum",
+      "strategic-commander-astra-militarum"
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1588,7 +1591,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1705,7 +1708,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1777,7 +1780,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1851,7 +1854,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1928,7 +1931,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2022,7 +2025,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2096,7 +2099,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2181,7 +2184,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2256,7 +2259,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2345,7 +2348,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2431,7 +2434,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2504,7 +2507,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2596,7 +2599,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2648,29 +2651,12 @@
     "points": [
       {
         "models": 5,
-        "cost": 75,
-        "unit_count_min": 1,
-        "unit_count_max": 2
+        "cost": 70
       },
       {
         "models": 6,
         "models_max": 10,
-        "cost": 150,
-        "unit_count_min": 1,
-        "unit_count_max": 2
-      },
-      {
-        "models": 5,
-        "cost": 85,
-        "unit_count_min": 3,
-        "unit_count_max": null
-      },
-      {
-        "models": 6,
-        "models_max": 10,
-        "cost": 160,
-        "unit_count_min": 3,
-        "unit_count_max": null
+        "cost": 150
       }
     ],
     "keywords": [
@@ -2717,7 +2703,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2838,7 +2824,7 @@
     },
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2932,7 +2918,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -3031,7 +3017,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -3174,7 +3160,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -3290,7 +3276,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -3413,7 +3399,7 @@
     },
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -3457,13 +3443,13 @@
     "points": [
       {
         "models": 1,
-        "cost": 260,
+        "cost": 245,
         "unit_count_min": 1,
         "unit_count_max": 1
       },
       {
         "models": 1,
-        "cost": 275,
+        "cost": 260,
         "unit_count_min": 2,
         "unit_count_max": null
       }
@@ -3511,7 +3497,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -3583,7 +3569,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -3623,11 +3609,11 @@
     "points": [
       {
         "models": 10,
-        "cost": 70
+        "cost": 65
       },
       {
         "models": 20,
-        "cost": 135
+        "cost": 130
       }
     ],
     "keywords": [
@@ -3678,7 +3664,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -3783,7 +3769,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -3877,7 +3863,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -3972,7 +3958,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -4019,13 +4005,13 @@
     "points": [
       {
         "models": 1,
-        "cost": 115,
+        "cost": 105,
         "unit_count_min": 1,
         "unit_count_max": 2
       },
       {
         "models": 1,
-        "cost": 125,
+        "cost": 115,
         "unit_count_min": 3,
         "unit_count_max": null
       }
@@ -4071,7 +4057,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -4163,7 +4149,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -4291,7 +4277,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -4368,7 +4354,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -4460,7 +4446,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -4560,7 +4546,7 @@
     },
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -4636,7 +4622,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -4713,11 +4699,12 @@
         "value": 6
       },
       "orders-lord-marshal-dreir-astra-militarum",
-      "voice-of-command-astra-militarum"
+      "voice-of-command-astra-militarum",
+      "strategic-commander-astra-militarum"
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -4790,7 +4777,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -4890,7 +4877,7 @@
     },
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -4935,11 +4922,11 @@
     "points": [
       {
         "models": 10,
-        "cost": 70
+        "cost": 65
       },
       {
         "models": 20,
-        "cost": 135
+        "cost": 120
       }
     ],
     "keywords": [
@@ -4981,7 +4968,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -5020,13 +5007,13 @@
     "points": [
       {
         "models": 1,
-        "cost": 195,
+        "cost": 180,
         "unit_count_min": 1,
         "unit_count_max": 2
       },
       {
         "models": 1,
-        "cost": 210,
+        "cost": 195,
         "unit_count_min": 3,
         "unit_count_max": null
       }
@@ -5081,11 +5068,12 @@
       },
       "orders-leman-russ-commander-astra-militarum",
       "vox-net-astra-militarum",
-      "voice-of-command-astra-militarum"
+      "voice-of-command-astra-militarum",
+      "strategic-commander-astra-militarum"
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -5196,7 +5184,7 @@
     },
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -5235,7 +5223,7 @@
     "points": [
       {
         "models": 1,
-        "cost": 85
+        "cost": 70
       }
     ],
     "keywords": [
@@ -5264,13 +5252,14 @@
     "ability_ids": [
       "leader",
       "lord-castellan-astra-militarum",
-      "tactical-genius-astra-militarum",
       "orders-lord-marshal-dreir-astra-militarum",
-      "voice-of-command-astra-militarum"
+      "voice-of-command-astra-militarum",
+      "strategic-commander-astra-militarum",
+      "tactical-leader-astra-militarum"
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -5362,7 +5351,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -5456,7 +5445,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -5552,7 +5541,7 @@
     },
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -5631,7 +5620,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -5723,7 +5712,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -5825,7 +5814,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -5919,7 +5908,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -6042,7 +6031,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -6137,7 +6126,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -6229,7 +6218,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -6301,7 +6290,7 @@
     },
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -6416,7 +6405,7 @@
     },
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -6481,7 +6470,8 @@
       "Imperium",
       "Officer",
       "Commissar Graves",
-      "Frame"
+      "Frame",
+      "Commissar"
     ],
     "faction_keywords": [
       "Astra Militarum"
@@ -6492,7 +6482,7 @@
     },
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -6529,7 +6519,9 @@
       },
       "mechanised-spearhead-astra-militarum",
       "orders-commissar-graves-astra-militarum",
-      "voice-of-command-astra-militarum"
+      "voice-of-command-astra-militarum",
+      "rush-them-astra-militarum",
+      "vox-net-commissar-graves-astra-militarum"
     ]
   },
   {
@@ -6561,7 +6553,8 @@
       "Epic Hero",
       "Imperium",
       "Commissar Graves on Foot",
-      "Officer"
+      "Officer",
+      "Commissar"
     ],
     "faction_keywords": [
       "Astra Militarum"
@@ -6572,7 +6565,7 @@
     },
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -6605,7 +6598,8 @@
       "leader",
       "orders-commissar-graves-on-foot-astra-militarum",
       "using-commissar-graves-astra-militarum",
-      "voice-of-command-astra-militarum"
+      "voice-of-command-astra-militarum",
+      "rush-them-astra-militarum"
     ]
   },
   {
@@ -6628,7 +6622,7 @@
     "points": [
       {
         "models": 1,
-        "cost": 110
+        "cost": 130
       }
     ],
     "keywords": [
@@ -6637,7 +6631,8 @@
       "Epic Hero",
       "Imperium",
       "Officer",
-      "Commissar Yarrick"
+      "Commissar Yarrick",
+      "Commissar"
     ],
     "faction_keywords": [
       "Astra Militarum"
@@ -6648,7 +6643,7 @@
     },
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -6679,11 +6674,14 @@
       }
     ],
     "ability_ids": [
-      "hero-of-hades-hive-astra-militarum",
       "leader",
       "orders-commissar-yarrick-astra-militarum",
       "will-of-iron-astra-militarum",
-      "voice-of-command-astra-militarum"
+      "voice-of-command-astra-militarum",
+      "counterstrategist-astra-militarum",
+      "decisive-command-astra-militarum",
+      "inspiring-hero-astra-militarum",
+      "strategic-commander-astra-militarum"
     ]
   },
   {
@@ -6709,7 +6707,7 @@
       },
       {
         "models": 2,
-        "cost": 140
+        "cost": 130
       }
     ],
     "keywords": [
@@ -6729,7 +6727,7 @@
     },
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,

@@ -818,65 +818,6 @@
     }
   },
   {
-    "ability_id": "the-lord-solar-astra-militarum",
-    "name": "The Lord Solar",
-    "authored_by": "40kdc-community",
-    "game_version": {
-      "edition": "11th",
-      "dataslate": "2026-10-14"
-    },
-    "source_digest": "c854a368d449138189de6f6b20d2837404d478196ecd791f1bba0844dcabf804",
-    "version": "2025-q3",
-    "effect": {
-      "type": "conditional",
-      "condition": {
-        "type": "matches",
-        "parameters": {
-          "subject": "this-model",
-          "filter": {
-            "state": "on-battlefield"
-          }
-        }
-      },
-      "effect": {
-        "type": "cp-gain",
-        "target": "this-model",
-        "modifier": {
-          "amount": 1
-        }
-      }
-    },
-    "scope": {
-      "duration": "permanent"
-    },
-    "unit_ids": [
-      "lord-solar-leontus"
-    ],
-    "ability_type": "unit",
-    "behavior": "reactive",
-    "faction_id": "astra-militarum",
-    "trigger": {
-      "event": "phase-started",
-      "condition": {
-        "operator": "and",
-        "operands": [
-          {
-            "type": "phase-is",
-            "parameters": {
-              "phase": "command"
-            }
-          },
-          {
-            "type": "player-turn-is",
-            "parameters": {
-              "turn": "your-turn"
-            }
-          }
-        ]
-      }
-    }
-  },
-  {
     "ability_id": "the-collegiate-astrolex-astra-militarum",
     "name": "The Collegiate Astrolex",
     "authored_by": "40kdc-community",
@@ -5536,7 +5477,7 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "053725c01af7de99eb51b8dae52576e31cc445b9becc299b94ad302f498dfb54",
+    "source_digest": "5f344b98b0e39e534e0811933dc4ec9e68dc59bee0c2f8f18055302622e8861d",
     "version": "2025-q3",
     "effect": {
       "type": "dice-gated",
@@ -5690,59 +5631,6 @@
     "behavior": "passive",
     "community_notes": "community-authored from 10e source (provisional 11e); see #21",
     "faction_id": "astra-militarum"
-  },
-  {
-    "ability_id": "tactical-genius-astra-militarum",
-    "name": "Tactical Genius",
-    "authored_by": "40kdc-community",
-    "game_version": {
-      "edition": "11th",
-      "dataslate": "2026-10-14"
-    },
-    "source_digest": "fec57386c54e7486ceedd3f2470dbbb52fede609aac56af234f93cce7129e6e7",
-    "version": "2025-q3",
-    "effect": {
-      "type": "cost-modifier",
-      "target": "this-unit",
-      "modifier": {
-        "of": "stratagem",
-        "operation": "decrease",
-        "amount": 1,
-        "applies_to": "the-triggering-use"
-      }
-    },
-    "scope": {
-      "duration": "permanent"
-    },
-    "unit_ids": [
-      "ursula-creed"
-    ],
-    "ability_type": "unit",
-    "behavior": "reactive",
-    "faction_id": "astra-militarum",
-    "trigger": {
-      "event": "used",
-      "filter": {
-        "kind": "stratagem"
-      },
-      "object": {
-        "owner": "friendly",
-        "all_of": [
-          "REGIMENT"
-        ],
-        "within": {
-          "of": "this-model",
-          "range": {
-            "inches": 12
-          }
-        }
-      },
-      "optional": true
-    },
-    "usage": {
-      "frequency": "once-per-battle-round",
-      "per": "army"
-    }
   },
   {
     "ability_id": "titan-killer-astra-militarum",
@@ -6186,7 +6074,7 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "12cbc7037fcbadd014029fea5a941ffa48465c583a17e4ca50b7670637c55e70",
+    "source_digest": "f54081ab9357b1b76c439795b837f1d08b59bcf99babdc063a153e6f3b239d06",
     "version": "2025-q3",
     "effect": {
       "type": "conditional",
@@ -6637,7 +6525,7 @@
       "edition": "11th",
       "dataslate": "2026-10-14"
     },
-    "source_digest": "7866cf458400e027821662180e913b08bfa7c4008e6989fa00656dc58018bf4a",
+    "source_digest": "005892709d944aa9d0eb6afcb8fdcfddb1b22ad29ca127f7d787f2361ac4a3ef",
     "version": "2025-q3",
     "effect": {
       "type": "conditional",
@@ -6958,7 +6846,7 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "b1a88f75a2313763af73979134cdec9e602e93042eed20e1498dc4d7bf04540a",
+    "source_digest": "fcaa12c7760d7c68bd2d2347d2d10825de4f30f8f275dbe6ce4d1c629b31647c",
     "version": "2025-q3",
     "supersedes": null,
     "unit_ids": [],
@@ -7258,7 +7146,7 @@
       "edition": "11th",
       "dataslate": "2026-10-14"
     },
-    "source_digest": "9f07760ed286fd55d6adfda36bce9624a6cf9f66ccee27612009ecc5021ae519",
+    "source_digest": "64fc9d1dc42533069b7c579ed11c1dafc3e88265f2fb13849390d105fb342131",
     "version": "2025-q3",
     "supersedes": null,
     "unit_ids": [],
@@ -7779,7 +7667,7 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "26b34373a3b448feda1daeb198c440d58d5e029cb2d39efd3cbb1904ef0c8877",
+    "source_digest": "c2a64a0c05c67873d06061e1af3536d2c69cd9d3172523bc537690c72856276e",
     "version": "2025-q3",
     "supersedes": null,
     "unit_ids": [],
@@ -8369,7 +8257,7 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "6c7d01779bb867f39e35c01042cd041ed9617e3ad24bd587ee79b3d8e52d5cc2",
+    "source_digest": "8ad5222f097ba04dee1268a2059ebe79dc1b054507362db033a9aa0c3e0c4bfc",
     "version": "2025-q3",
     "supersedes": null,
     "unit_ids": [],
@@ -8511,7 +8399,7 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "67d0cf0ef113413d3cca446a373ee71fc7904179e9ea0e4c7299926b2007a07a",
+    "source_digest": "d6b1b9286d8b33fb3464142546921108bf7453ad214bdfdfb7583f37328bd681",
     "version": "2025-q3",
     "supersedes": null,
     "unit_ids": [],
@@ -9105,7 +8993,7 @@
       "edition": "11th",
       "dataslate": "2026-10-14"
     },
-    "source_digest": "bad110cfb3a3f88420b5cf504ad6951d1926c970a5f1b796d1fa3735e3aceddd",
+    "source_digest": "39aa6a0babaab323639ec85fe95400267766097e20f9a73c34e5be0b1ab0ab13",
     "version": "2025-q3",
     "supersedes": null,
     "unit_ids": [],
@@ -9734,7 +9622,7 @@
       "edition": "11th",
       "dataslate": "2026-10-14"
     },
-    "source_digest": "041c7a00164c1bcc6c330ab85b9f25036dbbd303d854e829ad01885ad1be94ee",
+    "source_digest": "1072a0b47c1bad3ae9de5cac3d9d3932e747600f956c69a0f30a545523095d62",
     "version": "2025-q3",
     "supersedes": null,
     "unit_ids": [],
@@ -10365,7 +10253,7 @@
       "edition": "11th",
       "dataslate": "2026-10-14"
     },
-    "source_digest": "17087948d82da13be92766fb0dca5ca5120f1d7985d04c4686006de5c9a08e17",
+    "source_digest": "6b1412f47bace562793e70e18be4a974b50332f592075be83f3a7fdc64339f61",
     "version": "2025-q3",
     "effect": {
       "type": "conditional",
@@ -10407,7 +10295,7 @@
     ],
     "ability_type": "unit",
     "behavior": "reactive",
-    "community_notes": "[APPROX] Triggers when a friendly ASTRA MILITARUM REGIMENT unit disembarks from a Transport within 6\" of this model, letting it issue 1 Order to that unit regardless of Orders already issued; the disembark trigger and order bypass are collapsed into an opaque grant. Full rule in raw-text store.",
+    "community_notes": "[APPROX] Triggers when a friendly ASTRA MILITARUM REGIMENT unit disembarks from a Transport within 12\" of this model, letting it issue 1 Order to that unit regardless of Orders already issued; the disembark trigger and order bypass are collapsed into an opaque grant. Full rule in raw-text store.",
     "faction_id": "astra-militarum",
     "trigger": {
       "event": "disembarked",
@@ -10424,7 +10312,7 @@
           "within": {
             "of": "this-model",
             "range": {
-              "inches": 6
+              "inches": 12
             }
           }
         }
@@ -10652,287 +10540,6 @@
       "frequency": "first-this-battle",
       "per": "model"
     }
-  },
-  {
-    "ability_id": "hero-of-hades-hive-astra-militarum",
-    "name": "Hero of Hades Hive",
-    "authored_by": "40kdc-community",
-    "game_version": {
-      "edition": "11th",
-      "dataslate": "pre-launch-provisional"
-    },
-    "source_digest": "20f2a460280703e6154de5102acf10ba271a8bb749f98710f5da58475c59e6db",
-    "version": "2025-q3",
-    "effect": {
-      "type": "conditional",
-      "condition": {
-        "type": "phase-is",
-        "parameters": {
-          "phase": "command"
-        }
-      },
-      "effect": {
-        "type": "conditional",
-        "condition": {
-          "type": "phase-is",
-          "parameters": {
-            "phase": "command"
-          }
-        },
-        "effect": {
-          "type": "stance-select",
-          "mode": "re-selectable",
-          "min_choices": 0,
-          "options": [
-            {
-              "name": "Counterstrategist",
-              "effect": {
-                "type": "sequence",
-                "steps": [
-                  {
-                    "type": "select-units",
-                    "selector": {
-                      "filter": {
-                        "owner": "enemy",
-                        "within": {
-                          "range": {
-                            "inches": 8
-                          },
-                          "of": "this-model"
-                        }
-                      },
-                      "count": {
-                        "min": 0,
-                        "max": 1
-                      },
-                      "eligibility": {
-                        "operator": "or",
-                        "operands": [
-                          {
-                            "type": "happened",
-                            "parameters": {
-                              "event": "set-up",
-                              "window": "phase"
-                            }
-                          },
-                          {
-                            "type": "happened",
-                            "parameters": {
-                              "event": "move-ended",
-                              "window": "phase"
-                            }
-                          }
-                        ]
-                      }
-                    },
-                    "effect": {
-                      "type": "designate",
-                      "target": "this-unit",
-                      "modifier": {
-                        "subject": "selected-unit",
-                        "tag": "counterstrategist-target",
-                        "clears_on": "phase"
-                      }
-                    }
-                  },
-                  {
-                    "type": "select-units",
-                    "selector": {
-                      "filter": {
-                        "owner": "friendly",
-                        "all_of": [
-                          "REGIMENT"
-                        ],
-                        "within": {
-                          "range": {
-                            "inches": 6
-                          },
-                          "of": "this-model"
-                        },
-                        "visible": {
-                          "to": "this-model"
-                        }
-                      },
-                      "count": {
-                        "min": 0,
-                        "max": 1
-                      },
-                      "eligibility": {
-                        "operator": "and",
-                        "operands": [
-                          {
-                            "operator": "not",
-                            "operands": [
-                              {
-                                "type": "happened",
-                                "parameters": {
-                                  "event": "move-ended",
-                                  "filter": {
-                                    "move_types": [
-                                      "normal"
-                                    ]
-                                  },
-                                  "window": "phase"
-                                }
-                              }
-                            ]
-                          },
-                          {
-                            "operator": "not",
-                            "operands": [
-                              {
-                                "type": "happened",
-                                "parameters": {
-                                  "event": "used",
-                                  "filter": {
-                                    "kind": "stratagem",
-                                    "id": "fire-overwatch"
-                                  },
-                                  "window": "phase"
-                                }
-                              }
-                            ]
-                          }
-                        ]
-                      }
-                    },
-                    "effect": {
-                      "type": "choice",
-                      "options": [
-                        {
-                          "type": "move",
-                          "target": "selected-unit",
-                          "modifier": {
-                            "move_type": "normal",
-                            "distance": "D6"
-                          }
-                        },
-                        {
-                          "type": "sequence",
-                          "steps": [
-                            {
-                              "type": "permission",
-                              "target": "selected-unit",
-                              "modifier": {
-                                "activity": "shoot",
-                                "allow": true
-                              }
-                            },
-                            {
-                              "type": "targeting",
-                              "target": "selected-unit",
-                              "modifier": {
-                                "may": "must-target",
-                                "target": {
-                                  "designated": "counterstrategist-target"
-                                },
-                                "kind": "shoot"
-                              }
-                            },
-                            {
-                              "type": "roll-result",
-                              "target": "selected-unit",
-                              "modifier": {
-                                "roll": "hit",
-                                "succeeds_on": 6,
-                                "weapons": {
-                                  "type": "ranged"
-                                }
-                              }
-                            }
-                          ]
-                        },
-                        {
-                          "type": "permission",
-                          "target": "selected-unit",
-                          "modifier": {
-                            "activity": "declare-charge",
-                            "allow": true
-                          }
-                        }
-                      ]
-                    }
-                  }
-                ]
-              },
-              "id": "counterstrategist"
-            },
-            {
-              "name": "Decisive Command",
-              "effect": {
-                "type": "ability-modifier",
-                "target": "this-model",
-                "modifier": {
-                  "ability": "voice-of-command-astra-militarum",
-                  "aspect": "range",
-                  "operation": "set",
-                  "value": 12
-                }
-              },
-              "id": "decisive-command"
-            },
-            {
-              "name": "Inspiring Hero",
-              "effect": {
-                "type": "sequence",
-                "steps": [
-                  {
-                    "type": "re-roll",
-                    "target": {
-                      "owner": "friendly",
-                      "all_of": [
-                        "ASTRA MILITARUM"
-                      ],
-                      "within": {
-                        "range": {
-                          "inches": 6
-                        },
-                        "of": "this-model"
-                      }
-                    },
-                    "modifier": {
-                      "roll": "battle-shock",
-                      "result_scope": "any-result"
-                    }
-                  },
-                  {
-                    "type": "re-roll",
-                    "target": {
-                      "owner": "friendly",
-                      "all_of": [
-                        "ASTRA MILITARUM"
-                      ],
-                      "within": {
-                        "range": {
-                          "inches": 6
-                        },
-                        "of": "this-model"
-                      }
-                    },
-                    "modifier": {
-                      "roll": "leadership",
-                      "result_scope": "any-result"
-                    }
-                  }
-                ]
-              },
-              "id": "inspiring-hero"
-            }
-          ],
-          "max_choices": 1
-        }
-      }
-    },
-    "scope": {
-      "duration": "until-next-command-phase"
-    },
-    "unit_ids": [
-      "commissar-yarrick"
-    ],
-    "ability_type": "unit",
-    "behavior": "activated",
-    "community_notes": "community-authored from 10e source (provisional 11e); see #21",
-    "faction_id": "astra-militarum"
   },
   {
     "ability_id": "convoy-escort-vehicle-astra-militarum",
@@ -11224,7 +10831,8 @@
     ],
     "ability_type": "unit",
     "behavior": "activated",
-    "faction_id": "astra-militarum"
+    "faction_id": "astra-militarum",
+    "source_digest": "27dcb5b3b8293e574dbd85fbee8ca49eebb54254d47baba7955a8e26ce5767b6"
   },
   {
     "ability_id": "melta-mine-draydens-lance-kasrkin-astra-militarum",
@@ -11436,7 +11044,8 @@
     ],
     "ability_type": "unit",
     "behavior": "reactive",
-    "faction_id": "astra-militarum"
+    "faction_id": "astra-militarum",
+    "source_digest": "6519112f53041111a5044166eca5756086cc1161daa738ab11d66ec4d3c5154c"
   },
   {
     "ability_id": "over-there-astra-militarum",
@@ -12596,52 +12205,33 @@
     "detachment_id": "combined-arms",
     "ability_type": "enhancement",
     "effect": {
-      "type": "conditional",
-      "condition": {
-        "operator": "and",
-        "operands": [
-          {
-            "type": "attachment",
-            "parameters": {
-              "subject": "this-model",
-              "role": "leading"
-            }
-          },
-          {
-            "type": "attack-is",
-            "parameters": {
-              "attack_type": "ranged"
-            }
-          },
-          {
-            "type": "happened",
-            "parameters": {
-              "subject": "this-model",
-              "event": "move-ended",
-              "filter": {
-                "move_types": [
-                  "remain-stationary"
-                ]
-              },
-              "window": "turn"
-            }
-          }
-        ]
-      },
-      "effect": {
-        "type": "roll-result",
-        "target": "this-unit",
-        "modifier": {
-          "roll": "hit",
-          "critical_on": 5
+      "type": "ability-modifier",
+      "target": "this-model",
+      "modifier": {
+        "ability": "voice-of-command-astra-militarum",
+        "aspect": "uses",
+        "operation": "add",
+        "value": 1,
+        "recipients": {
+          "owner": "friendly",
+          "any_of": [
+            "REGIMENT",
+            "SQUADRON",
+            "TITANIC"
+          ]
         }
       }
     },
     "scope": {
-      "duration": "permanent"
+      "duration": "battle"
     },
     "behavior": "passive",
-    "source_digest": "12072ef7caa9ab43a42028c0d2c319518fe1497ce007f44e739e69254514aaf1"
+    "source_digest": "fe99eaee105d3da4aa00d5c96faa4f41aecf3548e88d22436712d762c16e9cf8",
+    "applies_to": {
+      "all_of": [
+        "OFFICER"
+      ]
+    }
   },
   {
     "ability_id": "eager-advance-siege-regiment-astra-militarum",
@@ -15735,5 +15325,224 @@
     },
     "behavior": "activated",
     "source_digest": "e521272cbc7b349f25aeef3fe0f8b620c9afa72389045a33f0dd8fc7754e94ff"
+  },
+  {
+    "ability_id": "counterstrategist-astra-militarum",
+    "name": "Counterstrategist",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "stub": true,
+    "unit_ids": [
+      "commissar-yarrick"
+    ],
+    "faction_id": "astra-militarum",
+    "detachment_id": null,
+    "ability_type": "unit",
+    "effect": {
+      "type": "no-effect"
+    },
+    "scope": {
+      "duration": "permanent"
+    }
+  },
+  {
+    "ability_id": "decisive-command-astra-militarum",
+    "name": "Decisive Command (Once per battle round, per army)",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "stub": true,
+    "unit_ids": [
+      "commissar-yarrick"
+    ],
+    "faction_id": "astra-militarum",
+    "detachment_id": null,
+    "ability_type": "unit",
+    "effect": {
+      "type": "no-effect"
+    },
+    "scope": {
+      "duration": "permanent"
+    }
+  },
+  {
+    "ability_id": "inspiring-hero-astra-militarum",
+    "name": "Inspiring Hero (Aura)",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "stub": true,
+    "unit_ids": [
+      "commissar-yarrick"
+    ],
+    "faction_id": "astra-militarum",
+    "detachment_id": null,
+    "ability_type": "unit",
+    "effect": {
+      "type": "no-effect"
+    },
+    "scope": {
+      "duration": "permanent"
+    }
+  },
+  {
+    "ability_id": "rush-them-astra-militarum",
+    "name": "Rush Them!",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "stub": true,
+    "unit_ids": [
+      "commissar-graves",
+      "commissar-graves-on-foot"
+    ],
+    "faction_id": "astra-militarum",
+    "detachment_id": null,
+    "ability_type": "unit",
+    "effect": {
+      "type": "no-effect"
+    },
+    "scope": {
+      "duration": "permanent"
+    }
+  },
+  {
+    "ability_id": "strategic-commander-astra-militarum",
+    "name": "Strategic Commander",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "unit_ids": [
+      "cadian-castellan",
+      "commissar-yarrick",
+      "leman-russ-commander",
+      "lord-marshal-dreir",
+      "lord-solar-leontus",
+      "rogal-dorn-commander",
+      "ursula-creed"
+    ],
+    "faction_id": "astra-militarum",
+    "detachment_id": null,
+    "ability_type": "faction",
+    "effect": {
+      "type": "conditional",
+      "condition": {
+        "operator": "and",
+        "operands": [
+          {
+            "type": "matches",
+            "parameters": {
+              "subject": "this-model",
+              "filter": {
+                "has_ability": [
+                  "strategic-commander-astra-militarum"
+                ]
+              }
+            }
+          },
+          {
+            "type": "matches",
+            "parameters": {
+              "subject": "this-model",
+              "filter": {
+                "designated": "warlord"
+              }
+            }
+          }
+        ]
+      },
+      "effect": {
+        "type": "cp-gain",
+        "target": "this-model",
+        "modifier": {
+          "amount": 1
+        }
+      }
+    },
+    "scope": {
+      "duration": "permanent"
+    },
+    "behavior": "reactive",
+    "trigger": {
+      "event": "round-started"
+    },
+    "source_digest": "81478b3fd3fffd4e3f8908ce41012074c69c27743954b785ff7b85680bdcb3e6"
+  },
+  {
+    "ability_id": "tactical-leader-astra-militarum",
+    "name": "Tactical Leader (Once per battle round, per army)",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "unit_ids": [
+      "lord-solar-leontus",
+      "ursula-creed"
+    ],
+    "faction_id": "astra-militarum",
+    "detachment_id": null,
+    "ability_type": "unit",
+    "effect": {
+      "type": "cost-modifier",
+      "target": "this-unit",
+      "modifier": {
+        "of": "stratagem",
+        "operation": "decrease",
+        "amount": 1,
+        "applies_to": "the-triggering-use"
+      }
+    },
+    "scope": {
+      "duration": "permanent"
+    },
+    "behavior": "reactive",
+    "trigger": {
+      "event": "used",
+      "filter": {
+        "kind": "stratagem"
+      },
+      "object": "this-unit",
+      "optional": true
+    },
+    "usage": {
+      "frequency": "once-per-battle-round",
+      "per": "army"
+    },
+    "community_notes": "Core Stratagems only. The Stratagem event filter has no core/detachment discriminator, so the DSL matches any Stratagem.",
+    "source_digest": "ea20ef42ffe4845948aefa640fcc6180376f4dd966ac8e92105987eb50d222fe"
+  },
+  {
+    "ability_id": "vox-net-commissar-graves-astra-militarum",
+    "name": "Vox-net",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "stub": true,
+    "unit_ids": [
+      "commissar-graves"
+    ],
+    "faction_id": "astra-militarum",
+    "detachment_id": null,
+    "ability_type": "unit",
+    "effect": {
+      "type": "no-effect"
+    },
+    "scope": {
+      "duration": "permanent"
+    }
   }
 ]

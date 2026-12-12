@@ -21812,14 +21812,14 @@
           "within": {
             "of": "this-model",
             "range": {
-              "inches": 6
+              "inches": 12
             }
           }
         }
       }
     },
     "expected": {
-      "text": "When a friendly ASTRA MILITARUM REGIMENT unit disembarks from a Transport within 6\" of this model, after it has been set up, during your Movement phase:\n  - This model can issue up to 1 Order from Voice of Command to the triggering unit (if it is one of the eligible friendly REGIMENT units), not counting toward the Orders it can issue this turn."
+      "text": "When a friendly ASTRA MILITARUM REGIMENT unit disembarks from a Transport within 12\" of this model, after it has been set up, during your Movement phase:\n  - This model can issue up to 1 Order from Voice of Command to the triggering unit (if it is one of the eligible friendly REGIMENT units), not counting toward the Orders it can issue this turn."
     }
   },
   {
