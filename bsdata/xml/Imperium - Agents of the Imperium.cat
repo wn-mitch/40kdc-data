@@ -190,6 +190,7 @@
   </entryLinks>
   <infoLinks>
     <infoLink name="Assigned Agents" id="3336-7ae7-2a1b-4df5" hidden="false" targetId="c2e2-7f4e-5a59-5be3" type="rule"/>
+    <infoLink name="Strategic Commander" id="2b4f-673c-e48b-0627" hidden="false" targetId="8c87-9d4b-7682-b1cf" type="rule"/>
   </infoLinks>
   <catalogueLinks>
     <catalogueLink name="Imperium - Agents of the Imperium Library" id="019d-8ae5-150e-cf1b" importRootEntries="false" targetId="f3d4-14d4-99b2-bd9e" type="catalogue"/>

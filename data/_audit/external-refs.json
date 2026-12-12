@@ -70,7 +70,7 @@
       },
       "references_by_namespace": {
         "bsdata": 3767,
-        "mfm": 5287
+        "mfm": 5288
       }
     },
     "wargear": {
@@ -20854,6 +20854,22 @@
           "entity_type": "weapon",
           "id": "close-combat-weapon-wraithguard",
           "faction_id": "aeldari"
+        }
+      ]
+    },
+    {
+      "namespace": "mfm",
+      "id": "a99b90d9-3ad5-4071-a720-03b9a9c38040",
+      "targets": [
+        {
+          "entity_type": "weapon",
+          "id": "hurricane-bolter",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "hurricane-bolter",
+          "faction_id": "agents-of-the-imperium"
         }
       ]
     },

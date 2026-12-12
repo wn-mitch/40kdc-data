@@ -183,6 +183,7 @@
   </categoryEntries>
   <infoLinks>
     <infoLink name="Assigned Agents" id="3336-7ae7-2a1b-4df5" hidden="false" targetId="c2e2-7f4e-5a59-5be3" type="rule"/>
+    <infoLink name="Strategic Commander" id="2b4f-673c-e48b-0627" hidden="false" targetId="8c87-9d4b-7682-b1cf" type="rule"/>
   </infoLinks>
   <sharedSelectionEntries>
     <selectionEntry name="Sanctifiers" id="4e74-3710-7a66-9d6c" hidden="false" import="true" type="unit">
@@ -1142,6 +1143,9 @@ When declaring Battle Formations, Leader models in this unit gain the following 
           </characteristics>
         </profile>
       </profiles>
+      <infoLinks>
+        <infoLink name="Strategic Commander" id="083d-9fac-cea7-00c1" hidden="false" targetId="8c87-9d4b-7682-b1cf" type="rule"/>
+      </infoLinks>
       <categoryLinks>
         <categoryLink name="Epic Hero" id="e485-bb24-d1a8-4b71" hidden="false" primary="true" targetId="4f3a-f0f7-6647-348d"/>
         <categoryLink name="Faction: Agents of the Imperium" id="e32c-3a29-b57b-9b2c" hidden="false" primary="false" targetId="5128-90b-e4a5-dcbd"/>
@@ -1758,7 +1762,7 @@ When declaring Battle Formations, Leader models in this unit gain the following 
             </conditionGroup>
           </conditionGroups>
         </modifier>
-        <modifier field="51b2-306e-1021-d207" type="set" value="115">
+        <modifier field="51b2-306e-1021-d207" type="set" value="105">
           <conditions>
             <condition childId="e203-73dc-18d9-f390" field="selections" includeChildSelections="true" scope="force" shared="true" type="atLeast" value="1"/>
           </conditions>
@@ -1863,7 +1867,7 @@ Your army can include only one OFFICIO ASSASSINORUM unit.</characteristic>
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="100"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="90"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Inquisitor Greyfax" id="6e0e-b9a2-f53d-ad0e" hidden="false" import="true" type="model">
@@ -1935,6 +1939,7 @@ Your army can include only one OFFICIO ASSASSINORUM unit.</characteristic>
       </profiles>
       <infoLinks>
         <infoLink name="Assigned Agents" id="a372-895c-ee22-13cf" hidden="false" targetId="c2e2-7f4e-5a59-5be3" type="rule"/>
+        <infoLink name="Strategic Commander" id="7072-587d-50e6-4474" hidden="false" targetId="8c87-9d4b-7682-b1cf" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Epic Hero" id="b62b-7d09-e5fc-f015" hidden="false" primary="true" targetId="4f3a-f0f7-6647-348d"/>
@@ -2036,7 +2041,7 @@ Your army can include only one OFFICIO ASSASSINORUM unit.</characteristic>
     </selectionEntry>
     <selectionEntry name="Sisters of Battle Immolator" id="a5c9-2cb7-d874-8169" hidden="false" import="true" type="model">
       <modifiers>
-        <modifier field="51b2-306e-1021-d207" type="set" value="105">
+        <modifier field="51b2-306e-1021-d207" type="set" value="115">
           <conditionGroups>
             <conditionGroup type="or">
               <conditions>
@@ -2234,7 +2239,7 @@ Your army can include only one OFFICIO ASSASSINORUM unit.</characteristic>
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="90"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="100"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Inquisitorial Agents" id="4469-7239-717e-9abd" hidden="false" import="true" type="unit">
@@ -2805,19 +2810,20 @@ Your army can include only one OFFICIO ASSASSINORUM unit.</characteristic>
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">This unit gains the Leader ability.</characteristic>
           </characteristics>
         </profile>
-        <profile name="Power of the Rosette" id="bb8b-4458-e0d2-41a8" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
-          <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Each time you target this unit with a Stratagem, roll one D6: on a 3+, you gain 1 CP.</characteristic>
-          </characteristics>
-        </profile>
         <profile name="Authority of the Inquisition" id="c340-c154-6b90-3597" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">While this model is leading a unit, this unit is eligible to embark.</characteristic>
           </characteristics>
         </profile>
+        <profile name="Tactical Leader (Once per battle round, per army)" id="c957-77fa-5260-00f6" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Each time you target this unit with a Stratagem, you can use this ability, once per battle round per army, reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.</characteristic>
+          </characteristics>
+        </profile>
       </profiles>
       <infoLinks>
         <infoLink name="Assigned Agents" id="fc43-2233-acfb-458a" hidden="false" targetId="c2e2-7f4e-5a59-5be3" type="rule"/>
+        <infoLink name="Strategic Commander" id="17af-073c-aee1-2361" hidden="false" targetId="8c87-9d4b-7682-b1cf" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Character" id="9641-2556-32ea-7207" hidden="false" primary="true" targetId="9cfd-1c32-585f-7d5c"/>
@@ -4477,7 +4483,7 @@ Your army can include only one OFFICIO ASSASSINORUM unit.</characteristic>
             </conditionGroup>
           </conditionGroups>
         </modifier>
-        <modifier field="51b2-306e-1021-d207" type="set" value="115">
+        <modifier field="51b2-306e-1021-d207" type="set" value="105">
           <conditions>
             <condition childId="e203-73dc-18d9-f390" field="selections" includeChildSelections="true" scope="force" shared="true" type="atLeast" value="1"/>
           </conditions>
@@ -4580,7 +4586,7 @@ Your army can include only one OFFICIO ASSASSINORUM unit.</characteristic>
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="100"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="90"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Imperial Rhino" id="cbbd-8e0a-fd90-fa0d" hidden="false" import="true" type="model">
@@ -5437,7 +5443,7 @@ Your army can include only one OFFICIO ASSASSINORUM unit.</characteristic>
             </conditionGroup>
           </conditionGroups>
         </modifier>
-        <modifier field="51b2-306e-1021-d207" type="set" value="130">
+        <modifier field="51b2-306e-1021-d207" type="set" value="120">
           <conditions>
             <condition childId="e203-73dc-18d9-f390" field="selections" includeChildSelections="true" scope="force" shared="true" type="atLeast" value="1"/>
           </conditions>
@@ -5461,7 +5467,7 @@ Your army can include only one OFFICIO ASSASSINORUM unit.</characteristic>
         </profile>
         <profile name="Dead-shot" id="8149-4f82-4fad-c5d4" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">While making ranged attacks, until the end of the phase, this model loses the Lone Operative ability.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">While making ranged attacks, until the end of the phase, enemy units lose the Lone Operative ability.</characteristic>
           </characteristics>
         </profile>
         <profile name="Shieldbreaker" id="dbae-f369-d8ad-7094" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
@@ -5543,7 +5549,7 @@ Your army can include only one OFFICIO ASSASSINORUM unit.</characteristic>
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="110"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="100"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Exaction Squad" id="ec63-524d-55a-3065" hidden="false" import="true" type="unit">
@@ -6118,7 +6124,7 @@ Your army can include only one OFFICIO ASSASSINORUM unit.</characteristic>
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="90"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="80"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Imperial Navy Breachers" id="24d5-9987-4d2-b42b" hidden="false" import="true" type="unit">
@@ -7717,7 +7723,7 @@ While the target is within range of an objective marker, you can re-roll Wound r
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="90"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="80"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Culexus Assassin" id="5e5e-d6b2-6a1c-aa69" hidden="false" import="true" type="model">
@@ -7749,7 +7755,7 @@ While the target is within range of an objective marker, you can re-roll Wound r
             </conditionGroup>
           </conditionGroups>
         </modifier>
-        <modifier field="51b2-306e-1021-d207" type="set" value="95">
+        <modifier field="51b2-306e-1021-d207" type="set" value="85">
           <conditions>
             <condition childId="e203-73dc-18d9-f390" field="selections" includeChildSelections="true" scope="force" shared="true" type="atLeast" value="1"/>
           </conditions>
@@ -7860,7 +7866,7 @@ Your army can include only one OFFICIO ASSASSINORUM unit.</characteristic>
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="85"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="75"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Vigilant Squad" id="d44c-5cde-cb79-3ec3" hidden="false" import="true" type="unit">
@@ -8363,7 +8369,7 @@ Your army can include only one OFFICIO ASSASSINORUM unit.</characteristic>
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="85"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="75"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Subductor Squad" id="6db9-cede-3810-f1f0" hidden="false" import="true" type="unit">
@@ -8931,6 +8937,7 @@ Your army can include only one OFFICIO ASSASSINORUM unit.</characteristic>
       </profiles>
       <infoLinks>
         <infoLink name="Assigned Agents" id="cd10-4efa-5351-2d32" hidden="false" targetId="c2e2-7f4e-5a59-5be3" type="rule"/>
+        <infoLink name="Strategic Commander" id="353d-5476-6ade-8926" hidden="false" targetId="8c87-9d4b-7682-b1cf" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Epic Hero" id="c5ae-9e48-4c71-6f13" hidden="false" primary="true" targetId="4f3a-f0f7-6647-348d"/>
@@ -9105,6 +9112,9 @@ Your army can include only one OFFICIO ASSASSINORUM unit.</characteristic>
           </characteristics>
         </profile>
       </profiles>
+      <infoLinks>
+        <infoLink name="Strategic Commander" id="a5bc-4799-0e52-6f3c" hidden="false" targetId="8c87-9d4b-7682-b1cf" type="rule"/>
+      </infoLinks>
       <categoryLinks>
         <categoryLink name="Character" id="dc80-a562-520d-b6de" hidden="false" primary="true" targetId="9cfd-1c32-585f-7d5c"/>
         <categoryLink name="Faction: Agents of the Imperium" id="624c-4f37-f23b-c4d6" hidden="false" primary="false" targetId="5128-90b-e4a5-dcbd"/>
@@ -9113,6 +9123,7 @@ Your army can include only one OFFICIO ASSASSINORUM unit.</characteristic>
         <categoryLink name="Ordo Xenos" id="3c5b-9528-fe91-7d91" hidden="false" primary="false" targetId="ab1c-1334-d1cc-08df"/>
         <categoryLink name="Watch Master" id="c20e-f1f7-79d0-4b22" hidden="false" primary="false" targetId="428f-8c3b-d212-3eab"/>
         <categoryLink name="Explosives" id="e348-5117-dc30-df40" hidden="false" primary="false" targetId="e9d4-2743-868a-a219"/>
+        <categoryLink name="Captain" id="1731-7177-a62e-41b0" hidden="false" primary="false" targetId="86bd-edf1-9316-2983"/>
         <categoryLink name="Leader" id="d5fa-4c23-f1cf-968c" hidden="false" primary="false" targetId="1556-9b56-fba6-4370"/>
       </categoryLinks>
       <selectionEntryGroups>
@@ -9274,19 +9285,20 @@ Your army can include only one OFFICIO ASSASSINORUM unit.</characteristic>
   - Against psychic attacks or if the attacking unit has the DAEMON keyword, this unit has a 4+ invulnerable save.</characteristic>
           </characteristics>
         </profile>
-        <profile name="Spy Network" id="7110-7bc4-8dff-19f0" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
-          <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">You gain 1 CP.</characteristic>
-          </characteristics>
-        </profile>
         <profile name="Authority of the Inquisition" id="ea0f-2e89-58d5-ac79" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">While this model is leading a unit, this unit is eligible to embark.</characteristic>
           </characteristics>
         </profile>
+        <profile name="Tactical Leader (Once per battle round, per army)" id="b17c-ad3a-8236-ea8b" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Each time you target this unit with a Stratagem, you can use this ability, once per battle round per army, reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.</characteristic>
+          </characteristics>
+        </profile>
       </profiles>
       <infoLinks>
         <infoLink name="Assigned Agents" id="390e-edc9-e160-147d" hidden="false" targetId="c2e2-7f4e-5a59-5be3" type="rule"/>
+        <infoLink name="Strategic Commander" id="ea9a-eb40-2631-9652" hidden="false" targetId="8c87-9d4b-7682-b1cf" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Epic Hero" id="6ed8-f4cd-c88b-8363" hidden="false" primary="true" targetId="4f3a-f0f7-6647-348d"/>
@@ -9957,7 +9969,7 @@ Your army can include only one OFFICIO ASSASSINORUM unit.</characteristic>
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="100"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="90"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Corvus Blackstar" id="8b98-0ac7-a0ba-dedf" hidden="false" import="true" type="model">
@@ -10050,27 +10062,29 @@ Your army can include only one OFFICIO ASSASSINORUM unit.</characteristic>
         <categoryLink name="Smoke" id="6a70-98db-914d-cbd5" hidden="false" primary="false" targetId="4454-437b-7cec-33e6"/>
       </categoryLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Wargear 1" id="3470-2072-78fa-ad39" hidden="false" defaultSelectionEntryId="250a-a5e7-bea6-77bb">
+        <selectionEntryGroup name="Wargear 1" id="3470-2072-78fa-ad39" hidden="false" defaultSelectionEntryId="7ca0-37ea-01b7-538a">
           <constraints>
             <constraint id="0add-0652-35f4-3f37" field="selections" scope="parent" shared="true" type="min" value="1"/>
             <constraint id="6e8b-1404-0307-cbf6" field="selections" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Armoured hull, Auspex Array" id="250a-a5e7-bea6-77bb" hidden="false" collective="true" import="true" type="upgrade">
+            <selectionEntry name="None" id="7ca0-37ea-01b7-538a" hidden="false" collective="true" import="true" type="upgrade">
               <constraints>
-                <constraint id="c4d3-3bbf-dd23-d400" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                <constraint id="d924-e568-5110-da5c" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <costs>
+                <cost name="pts" typeId="51b2-306e-1021-d207" value="0"/>
+              </costs>
+            </selectionEntry>
+            <selectionEntry name="Hurricane bolter" id="7270-3755-1e9e-c02e" hidden="false" collective="true" import="true" type="upgrade">
+              <constraints>
+                <constraint id="dc66-f2fe-d6c1-4f8c" field="selections" scope="parent" shared="true" type="max" value="1"/>
               </constraints>
               <entryLinks>
-                <entryLink name="Armoured hull" id="0bad-f795-2060-3485" collective="true" hidden="false" import="true" targetId="e56f-45e7-fc59-0814" type="selectionEntry">
+                <entryLink name="Hurricane bolter" id="c1ba-7235-5878-83ab" collective="true" hidden="false" import="true" targetId="b638-8b43-0d40-58e7" type="selectionEntry">
                   <constraints>
-                    <constraint id="ef45-77c6-5fa3-fc9b" field="selections" scope="parent" shared="true" type="min" value="1"/>
-                    <constraint id="b475-344c-b4ef-431a" field="selections" scope="parent" shared="true" type="max" value="1"/>
-                  </constraints>
-                </entryLink>
-                <entryLink name="Auspex Array" id="ebf6-4c66-9bfc-55ae" collective="true" hidden="false" import="true" targetId="278b-57c3-ad6c-b8db" type="selectionEntry">
-                  <constraints>
-                    <constraint id="f74a-9238-2e36-2fc4" field="selections" scope="parent" shared="true" type="min" value="1"/>
-                    <constraint id="a46d-4494-a93f-a925" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                    <constraint id="16d4-f1ae-f244-0cf0" field="selections" scope="parent" shared="true" type="min" value="1"/>
+                    <constraint id="e4de-f82e-1fc2-0e15" field="selections" scope="parent" shared="true" type="max" value="1"/>
                   </constraints>
                 </entryLink>
               </entryLinks>
@@ -10080,37 +10094,27 @@ Your army can include only one OFFICIO ASSASSINORUM unit.</characteristic>
             </selectionEntry>
           </selectionEntries>
         </selectionEntryGroup>
-        <selectionEntryGroup name="Wargear 2" id="4c24-886e-5e39-3f86" hidden="false" defaultSelectionEntryId="144b-d2bc-4c91-22eb">
+        <selectionEntryGroup name="Wargear 2" id="4c24-886e-5e39-3f86" hidden="false" defaultSelectionEntryId="bd80-fe47-123c-6d10">
           <constraints>
             <constraint id="a327-3a4d-289c-7c6c" field="selections" scope="parent" shared="true" type="min" value="1"/>
             <constraint id="6000-bf1b-9120-b660" field="selections" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
           <selectionEntries>
-            <selectionEntry name="2x Blackstar rocket launcher" id="144b-d2bc-4c91-22eb" hidden="false" collective="true" import="true" type="upgrade">
+            <selectionEntry name="Armoured hull, Auspex Array" id="bd80-fe47-123c-6d10" hidden="false" collective="true" import="true" type="upgrade">
               <constraints>
-                <constraint id="6350-4877-b58c-3cec" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                <constraint id="50fa-9546-b8f2-f8d5" field="selections" scope="parent" shared="true" type="max" value="1"/>
               </constraints>
               <entryLinks>
-                <entryLink name="Blackstar rocket launcher" id="ebaa-b790-e91c-c760" collective="true" hidden="false" import="true" targetId="764e-bb7a-1590-2168" type="selectionEntry">
+                <entryLink name="Armoured hull" id="8dac-9deb-d0bf-a4d5" collective="true" hidden="false" import="true" targetId="e56f-45e7-fc59-0814" type="selectionEntry">
                   <constraints>
-                    <constraint id="1fe3-86ae-b393-7b6d" field="selections" scope="parent" shared="true" type="min" value="2"/>
-                    <constraint id="623e-0e14-a9d2-543b" field="selections" scope="parent" shared="true" type="max" value="2"/>
+                    <constraint id="59d8-4764-d050-57fb" field="selections" scope="parent" shared="true" type="min" value="1"/>
+                    <constraint id="75dd-79d5-3638-a83d" field="selections" scope="parent" shared="true" type="max" value="1"/>
                   </constraints>
                 </entryLink>
-              </entryLinks>
-              <costs>
-                <cost name="pts" typeId="51b2-306e-1021-d207" value="0"/>
-              </costs>
-            </selectionEntry>
-            <selectionEntry name="2x Stormstrike missile launcher" id="1899-bdd7-cda1-c352" hidden="false" collective="true" import="true" type="upgrade">
-              <constraints>
-                <constraint id="d6b2-c83b-a53a-ce4d" field="selections" scope="parent" shared="true" type="max" value="1"/>
-              </constraints>
-              <entryLinks>
-                <entryLink name="Stormstrike missile launcher" id="fa67-82ef-96d8-b0c9" collective="true" hidden="false" import="true" targetId="5b9e-365b-10dd-a51e" type="selectionEntry">
+                <entryLink name="Auspex Array" id="9acb-d6f3-1bb5-ec8d" collective="true" hidden="false" import="true" targetId="278b-57c3-ad6c-b8db" type="selectionEntry">
                   <constraints>
-                    <constraint id="79f6-cfc4-3e41-b4ed" field="selections" scope="parent" shared="true" type="min" value="2"/>
-                    <constraint id="bcf2-ef76-e5c3-6b84" field="selections" scope="parent" shared="true" type="max" value="2"/>
+                    <constraint id="7804-859e-7451-827a" field="selections" scope="parent" shared="true" type="min" value="1"/>
+                    <constraint id="ed41-be28-2e39-3d37" field="selections" scope="parent" shared="true" type="max" value="1"/>
                   </constraints>
                 </entryLink>
               </entryLinks>
@@ -10120,21 +10124,21 @@ Your army can include only one OFFICIO ASSASSINORUM unit.</characteristic>
             </selectionEntry>
           </selectionEntries>
         </selectionEntryGroup>
-        <selectionEntryGroup name="Wargear 3" id="8574-d9d0-627f-a6ac" hidden="false" defaultSelectionEntryId="06ee-d9a8-acf2-50db">
+        <selectionEntryGroup name="Wargear 3" id="8574-d9d0-627f-a6ac" hidden="false" defaultSelectionEntryId="0788-55d6-68d2-1b27">
           <constraints>
             <constraint id="df16-9ac7-c8ed-53dc" field="selections" scope="parent" shared="true" type="min" value="1"/>
             <constraint id="62da-2927-bed3-6bbb" field="selections" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Twin assault cannon" id="06ee-d9a8-acf2-50db" hidden="false" collective="true" import="true" type="upgrade">
+            <selectionEntry name="2x Blackstar rocket launcher" id="0788-55d6-68d2-1b27" hidden="false" collective="true" import="true" type="upgrade">
               <constraints>
-                <constraint id="2d3f-014a-8b82-7f35" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                <constraint id="c54b-fa19-1497-c132" field="selections" scope="parent" shared="true" type="max" value="1"/>
               </constraints>
               <entryLinks>
-                <entryLink name="Twin assault cannon" id="cf41-5f02-614b-2574" collective="true" hidden="false" import="true" targetId="dbfb-a0f3-e4b6-0dfd" type="selectionEntry">
+                <entryLink name="Blackstar rocket launcher" id="d7b7-3872-d50e-b52b" collective="true" hidden="false" import="true" targetId="764e-bb7a-1590-2168" type="selectionEntry">
                   <constraints>
-                    <constraint id="868a-1551-bd48-f099" field="selections" scope="parent" shared="true" type="min" value="1"/>
-                    <constraint id="97f1-1c6e-4b41-539a" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                    <constraint id="48b0-1571-c4a1-16ae" field="selections" scope="parent" shared="true" type="min" value="2"/>
+                    <constraint id="891c-e05b-5486-b8bc" field="selections" scope="parent" shared="true" type="max" value="2"/>
                   </constraints>
                 </entryLink>
               </entryLinks>
@@ -10142,15 +10146,55 @@ Your army can include only one OFFICIO ASSASSINORUM unit.</characteristic>
                 <cost name="pts" typeId="51b2-306e-1021-d207" value="0"/>
               </costs>
             </selectionEntry>
-            <selectionEntry name="Twin lascannon" id="6a18-5161-310e-446a" hidden="false" collective="true" import="true" type="upgrade">
+            <selectionEntry name="2x Stormstrike missile launcher" id="34ae-d286-0995-1c6e" hidden="false" collective="true" import="true" type="upgrade">
               <constraints>
-                <constraint id="655c-6d42-ea1f-cb42" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                <constraint id="5673-5d55-2216-4223" field="selections" scope="parent" shared="true" type="max" value="1"/>
               </constraints>
               <entryLinks>
-                <entryLink name="Twin lascannon" id="022f-bd06-2f93-55f8" collective="true" hidden="false" import="true" targetId="e3bd-7e14-38c8-ff49" type="selectionEntry">
+                <entryLink name="Stormstrike missile launcher" id="b589-7f39-b3f9-f7b6" collective="true" hidden="false" import="true" targetId="5b9e-365b-10dd-a51e" type="selectionEntry">
                   <constraints>
-                    <constraint id="1726-50b8-4443-bce2" field="selections" scope="parent" shared="true" type="min" value="1"/>
-                    <constraint id="4059-037b-8640-3fa9" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                    <constraint id="e772-62cc-e6a0-a75c" field="selections" scope="parent" shared="true" type="min" value="2"/>
+                    <constraint id="3ab2-e970-0282-e4cc" field="selections" scope="parent" shared="true" type="max" value="2"/>
+                  </constraints>
+                </entryLink>
+              </entryLinks>
+              <costs>
+                <cost name="pts" typeId="51b2-306e-1021-d207" value="0"/>
+              </costs>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+        <selectionEntryGroup name="Wargear 4" id="5389-ee42-3f89-43f0" hidden="false" defaultSelectionEntryId="694e-cfdc-4522-582a">
+          <constraints>
+            <constraint id="d77c-f081-756c-e99d" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="fd0b-cea3-2a0a-678e" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <selectionEntries>
+            <selectionEntry name="Twin assault cannon" id="694e-cfdc-4522-582a" hidden="false" collective="true" import="true" type="upgrade">
+              <constraints>
+                <constraint id="5218-8655-76d7-1da2" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <entryLinks>
+                <entryLink name="Twin assault cannon" id="9b15-9d96-4d57-3b87" collective="true" hidden="false" import="true" targetId="dbfb-a0f3-e4b6-0dfd" type="selectionEntry">
+                  <constraints>
+                    <constraint id="e717-d720-f390-2b77" field="selections" scope="parent" shared="true" type="min" value="1"/>
+                    <constraint id="6abc-d7b9-d39b-8624" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                  </constraints>
+                </entryLink>
+              </entryLinks>
+              <costs>
+                <cost name="pts" typeId="51b2-306e-1021-d207" value="0"/>
+              </costs>
+            </selectionEntry>
+            <selectionEntry name="Twin lascannon" id="7cb8-15a8-9ee0-d129" hidden="false" collective="true" import="true" type="upgrade">
+              <constraints>
+                <constraint id="c0aa-8e2b-754d-162f" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <entryLinks>
+                <entryLink name="Twin lascannon" id="a238-d04b-666e-b1cd" collective="true" hidden="false" import="true" targetId="e3bd-7e14-38c8-ff49" type="selectionEntry">
+                  <constraints>
+                    <constraint id="d2dd-1771-337c-1a51" field="selections" scope="parent" shared="true" type="min" value="1"/>
+                    <constraint id="8645-6582-5f8b-992b" field="selections" scope="parent" shared="true" type="max" value="1"/>
                   </constraints>
                 </entryLink>
               </entryLinks>
@@ -10864,6 +10908,7 @@ Your army can include only one OFFICIO ASSASSINORUM unit.</characteristic>
       </profiles>
       <infoLinks>
         <infoLink name="Assigned Agents" id="5c69-76ab-60e3-9660" hidden="false" targetId="c2e2-7f4e-5a59-5be3" type="rule"/>
+        <infoLink name="Strategic Commander" id="620d-bdb8-551d-48a7" hidden="false" targetId="8c87-9d4b-7682-b1cf" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Epic Hero" id="820c-26cd-f35b-0d13" hidden="false" primary="true" targetId="4f3a-f0f7-6647-348d"/>
@@ -13344,8 +13389,8 @@ Your army can include only one OFFICIO ASSASSINORUM unit.</characteristic>
             <characteristic name="Range" typeId="9896-9419-16a1-92fc">24"</characteristic>
             <characteristic name="A" typeId="3bb-c35f-f54-fb08">1</characteristic>
             <characteristic name="BS" typeId="94d-8a98-cf90-183e">4+</characteristic>
-            <characteristic name="S" typeId="2229-f494-25db-c5d3">4</characteristic>
-            <characteristic name="AP" typeId="9ead-8a10-520-de15">0</characteristic>
+            <characteristic name="S" typeId="2229-f494-25db-c5d3">5</characteristic>
+            <characteristic name="AP" typeId="9ead-8a10-520-de15">-1</characteristic>
             <characteristic name="D" typeId="a354-c1c8-a745-f9e3">1</characteristic>
             <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Anti-Infantry 4+, Devastating Wounds, Rapid Fire 1</characteristic>
           </characteristics>
@@ -13503,6 +13548,24 @@ Your army can include only one OFFICIO ASSASSINORUM unit.</characteristic>
             <characteristic name="AP" typeId="9ead-8a10-520-de15">-1</characteristic>
             <characteristic name="D" typeId="a354-c1c8-a745-f9e3">1</characteristic>
             <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Ignores Cover, Torrent</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <costs>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="Hurricane bolter" id="b638-8b43-0d40-58e7" hidden="false" import="true" type="upgrade">
+      <profiles>
+        <profile name="Hurricane Bolter" id="f780-eea4-2b07-4560" hidden="false" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons">
+          <characteristics>
+            <characteristic name="Range" typeId="9896-9419-16a1-92fc">24"</characteristic>
+            <characteristic name="A" typeId="3bb-c35f-f54-fb08">6</characteristic>
+            <characteristic name="BS" typeId="94d-8a98-cf90-183e">3+</characteristic>
+            <characteristic name="S" typeId="2229-f494-25db-c5d3">5</characteristic>
+            <characteristic name="AP" typeId="9ead-8a10-520-de15">-1</characteristic>
+            <characteristic name="D" typeId="a354-c1c8-a745-f9e3">1</characteristic>
+            <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Rapid Fire 6, Twin-linked</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -14629,6 +14692,9 @@ While an enemy DAEMON unit is within 9" of this model, subtract 1 from that unit
   <sharedRules>
     <rule name="Assigned Agents" id="c2e2-7f4e-5a59-5be3" hidden="false">
       <description>Your army can include AGENTS OF THE IMPERIUM units.</description>
+    </rule>
+    <rule name="Strategic Commander" id="8c87-9d4b-7682-b1cf" hidden="false">
+      <description>At the start of the battle round, while this model has the Strategic Commander ability and this model is the Warlord, you gain 1 CP.</description>
     </rule>
   </sharedRules>
 </catalogue>
