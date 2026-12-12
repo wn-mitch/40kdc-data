@@ -4524,20 +4524,20 @@
     },
     "is_free": true,
     "replaces": [
-      "boltgun"
+      "boltgun-damned-legionnaires"
     ],
     "replacement_choice": [
       [
         "meltagun"
       ],
       [
-        "plasma-gun"
+        "plasma-gun-damned-legionnaires"
       ],
       [
-        "heavy-flamer"
+        "heavy-flamer-damned-legionnaires"
       ],
       [
-        "boltgun",
+        "boltgun-damned-legionnaires",
         "legionnaire-banner"
       ]
     ],
@@ -4556,10 +4556,10 @@
     },
     "is_free": true,
     "replaces": [
-      "bolt-pistol"
+      "bolt-pistol-damned-legionnaires"
     ],
     "replacement": [
-      "plasma-pistol"
+      "plasma-pistol-damned-legionnaires"
     ],
     "model_constraint": {
       "model_name": "Legionnaire Sergeant",
@@ -4576,7 +4576,7 @@
     },
     "is_free": true,
     "replaces": [
-      "chainsword"
+      "chainsword-damned-legionnaires"
     ],
     "replacement": [
       "blazing-blade"

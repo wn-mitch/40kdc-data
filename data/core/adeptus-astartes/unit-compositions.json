@@ -36199,8 +36199,8 @@
           "diameter": 32
         },
         "default_weapon_ids": [
-          "bolt-pistol",
-          "chainsword"
+          "bolt-pistol-damned-legionnaires",
+          "chainsword-damned-legionnaires"
         ],
         "excluded_from_enhancements": true,
         "profile_name": "Legionnaire"
@@ -36216,8 +36216,8 @@
         },
         "excluded_from_enhancements": true,
         "default_weapon_ids": [
-          "boltgun",
-          "bolt-pistol",
+          "boltgun-damned-legionnaires",
+          "bolt-pistol-damned-legionnaires",
           "spectral-weapon"
         ]
       }

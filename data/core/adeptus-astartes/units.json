@@ -16351,21 +16351,21 @@
       {
         "items": [
           "meltagun",
-          "plasma-gun"
+          "plasma-gun-damned-legionnaires"
         ],
         "count": 1,
         "per_models": 0
       }
     ],
     "weapon_ids": [
-      "bolt-pistol",
-      "chainsword",
-      "boltgun",
+      "bolt-pistol-damned-legionnaires",
+      "chainsword-damned-legionnaires",
+      "boltgun-damned-legionnaires",
       "spectral-weapon",
       "meltagun",
-      "plasma-gun",
-      "heavy-flamer",
-      "plasma-pistol",
+      "plasma-gun-damned-legionnaires",
+      "heavy-flamer-damned-legionnaires",
+      "plasma-pistol-damned-legionnaires",
       "blazing-blade"
     ]
   },
