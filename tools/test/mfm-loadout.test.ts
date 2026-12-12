@@ -204,16 +204,18 @@ describe("the app's default unit", () => {
     expect(bareModels(rulesOf("chaos-space-marines", "havocs"), "Havoc")).toBe(0);
   });
 
-  it("lets one Noise Marine go bare, as the default's four-of-each on five models does, but not two", () => {
+  it("arms every Noise Marine by default and lets none go bare", () => {
+    // MFM 1008 stocks five of each on five models; the 1005 dump stocked four, leaving one bare.
     const rules = rulesOf("emperors-children", "noise-marines");
     const ccw = "close-combat-weapon-noise-marines";
     expect(legal(rules, unit(rules, {}))).toBe(true);
-    expect(legal(rules, unit(rules, {}, [[null, "sonic-blaster", 1], [null, ccw, 1]]))).toBe(true);
+    expect(legal(rules, unit(rules, {}, [[null, "sonic-blaster", 1], [null, ccw, 1]]))).toBe(false);
     expect(legal(rules, unit(rules, {}, [["sonic-blaster", "blastmaster", 2]]))).toBe(true);
     expect(legal(rules, unit(rules, {}, [["sonic-blaster", "blastmaster", 3]]))).toBe(false);
-    // Two bare Noise Marines.
     const { models } = defaultMfmLoadout(rules);
-    expect(checkMfmLoadout(rules, models, new Map([["sonic-blaster", 4], [ccw, 4]])).map((v) => v.code)).toEqual(["no-assignment"]);
+    expect(checkMfmLoadout(rules, models, new Map([["sonic-blaster", 6], [ccw, 6]]))).toEqual([]);
+    // One bare Noise Marine.
+    expect(checkMfmLoadout(rules, models, new Map([["sonic-blaster", 5], [ccw, 5]])).map((v) => v.code)).toEqual(["no-assignment"]);
     // A model with a sonic blaster but no close combat weapon is not bare.
     expect(legal(rules, unit(rules, {}, [[null, "sonic-blaster", 1]]))).toBe(false);
   });

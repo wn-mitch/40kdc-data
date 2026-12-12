@@ -102,10 +102,11 @@ describe("mfmBaseLoadout", () => {
     expect(base.counts.get("voidsman-rotor-cannon")).toBe(1);
   });
 
-  it("reports the Noise Marines' default, one model bare, as legal", () => {
+  it("reports the Noise Marines' default, every model armed, as legal", () => {
+    // MFM 1008 stocks all five Noise Marines (it stocked four of five before).
     const base = mfmUnitBaseLoadout(compositionOf("emperors-children", "noise-marines"), 6)!;
     expect(base.legal).toBe(true);
-    expect(base.counts.get("sonic-blaster")).toBe(5);
+    expect(base.counts.get("sonic-blaster")).toBe(6);
   });
 });
 

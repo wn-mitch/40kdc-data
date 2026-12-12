@@ -1325,11 +1325,11 @@
           "items": [
             {
               "id": "close-combat-weapon-noise-marines",
-              "count": 4
+              "count": 5
             },
             {
               "id": "sonic-blaster",
-              "count": 4
+              "count": 5
             }
           ]
         }
@@ -1490,13 +1490,13 @@
           "model": "Noise Marine",
           "id": "close-combat-weapon-noise-marines",
           "input": "stepper",
-          "default": 4
+          "default": 5
         },
         {
           "model": "Noise Marine",
           "id": "sonic-blaster",
           "input": "stepper",
-          "default": 4
+          "default": 5
         }
       ],
       "uniform": []

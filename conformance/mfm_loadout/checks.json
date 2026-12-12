@@ -49038,8 +49038,8 @@
         "Noise Marine": 5
       },
       "counts": {
-        "close-combat-weapon-noise-marines": 5,
-        "sonic-blaster": 5
+        "close-combat-weapon-noise-marines": 6,
+        "sonic-blaster": 6
       }
     },
     "expected": []
@@ -49054,8 +49054,8 @@
         "Noise Marine": 5
       },
       "counts": {
-        "close-combat-weapon-noise-marines": 6,
-        "sonic-blaster": 5
+        "close-combat-weapon-noise-marines": 7,
+        "sonic-blaster": 6
       }
     },
     "expected": [
@@ -49075,8 +49075,8 @@
         "Noise Marine": 5
       },
       "counts": {
-        "close-combat-weapon-noise-marines": 4,
-        "sonic-blaster": 5
+        "close-combat-weapon-noise-marines": 5,
+        "sonic-blaster": 6
       }
     },
     "expected": [
@@ -49097,8 +49097,8 @@
       },
       "counts": {
         "blastmaster": 1,
-        "close-combat-weapon-noise-marines": 4,
-        "sonic-blaster": 5
+        "close-combat-weapon-noise-marines": 5,
+        "sonic-blaster": 6
       }
     },
     "expected": [
@@ -77195,8 +77195,8 @@
       },
       "counts": {
         "blastmaster": 2,
-        "close-combat-weapon-noise-marines": 5,
-        "sonic-blaster": 3
+        "close-combat-weapon-noise-marines": 6,
+        "sonic-blaster": 4
       }
     },
     "expected": []
@@ -77211,11 +77211,16 @@
         "Noise Marine": 5
       },
       "counts": {
-        "close-combat-weapon-noise-marines": 6,
-        "sonic-blaster": 6
+        "close-combat-weapon-noise-marines": 7,
+        "sonic-blaster": 7
       }
     },
-    "expected": []
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts within the unit's limits"
+      }
+    ]
   },
   {
     "name": "noise marines two bare models",
@@ -77227,8 +77232,8 @@
         "Noise Marine": 5
       },
       "counts": {
-        "close-combat-weapon-noise-marines": 4,
-        "sonic-blaster": 4
+        "close-combat-weapon-noise-marines": 5,
+        "sonic-blaster": 5
       }
     },
     "expected": [
@@ -77248,8 +77253,8 @@
         "Noise Marine": 5
       },
       "counts": {
-        "close-combat-weapon-noise-marines": 5,
-        "sonic-blaster": 6
+        "close-combat-weapon-noise-marines": 6,
+        "sonic-blaster": 7
       }
     },
     "expected": [

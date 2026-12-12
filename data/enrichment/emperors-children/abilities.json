@@ -1527,101 +1527,78 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "1432360a67f83b68878067cca831d55ada222f513635b64e9d8ab7d2add03f86",
+    "source_digest": "4555186b6f87e911b59fdf66f834cc4f531dfebc08b963848cffe251fa985ee8",
     "version": "2025-q3",
     "effect": {
-      "type": "ability-part",
-      "trigger": {
-        "event": "phase-started",
-        "condition": {
-          "operator": "and",
-          "operands": [
-            {
-              "type": "phase-is",
-              "parameters": {
-                "phase": "command"
-              }
+      "type": "stance-select",
+      "mode": "re-selectable",
+      "options": [
+        {
+          "name": "Beguiling Form",
+          "effect": {
+            "type": "roll-modifier",
+            "target": "this-model",
+            "modifier": {
+              "roll": "hit",
+              "operation": "subtract",
+              "value": 1,
+              "incoming": true
+            }
+          },
+          "id": "beguiling-form"
+        },
+        {
+          "name": "Daemonic Speed",
+          "effect": {
+            "type": "ability-grant",
+            "target": "this-model",
+            "modifier": {
+              "ability": "fights-first"
+            }
+          },
+          "id": "daemonic-speed"
+        },
+        {
+          "name": "Enthralling Hypnosis",
+          "effect": {
+            "type": "dice-gated",
+            "dice": "2D6",
+            "threshold": "leadership",
+            "comparison": "gte",
+            "test": {
+              "kind": "leadership",
+              "subject": "event-subject"
             },
-            {
-              "type": "player-turn-is",
-              "parameters": {
-                "turn": "opponent-turn"
+            "on_fail": {
+              "type": "permission",
+              "target": {
+                "owner": "enemy",
+                "within": {
+                  "range": {
+                    "inches": 6
+                  },
+                  "of": "this-model"
+                }
+              },
+              "modifier": {
+                "activity": "fall-back",
+                "allow": false
               }
             }
-          ]
+          },
+          "id": "enthralling-hypnosis"
         }
-      },
-      "effect": {
-        "type": "stance-select",
-        "mode": "re-selectable",
-        "options": [
-          {
-            "name": "Beguiling Form",
-            "effect": {
-              "type": "roll-modifier",
-              "target": "this-model",
-              "modifier": {
-                "roll": "hit",
-                "operation": "subtract",
-                "value": 1,
-                "incoming": true
-              }
-            },
-            "id": "beguiling-form"
-          },
-          {
-            "name": "Daemonic Speed",
-            "effect": {
-              "type": "ability-grant",
-              "target": "this-model",
-              "modifier": {
-                "ability": "fights-first"
-              }
-            },
-            "id": "daemonic-speed"
-          },
-          {
-            "name": "Enthralling Hypnosis",
-            "effect": {
-              "type": "dice-gated",
-              "dice": "2D6",
-              "threshold": "leadership",
-              "comparison": "gte",
-              "test": {
-                "kind": "leadership",
-                "subject": "event-subject"
-              },
-              "on_fail": {
-                "type": "permission",
-                "target": {
-                  "owner": "enemy",
-                  "within": {
-                    "range": {
-                      "inches": 6
-                    },
-                    "of": "this-model"
-                  }
-                },
-                "modifier": {
-                  "activity": "fall-back",
-                  "allow": false
-                }
-              }
-            },
-            "id": "enthralling-hypnosis"
-          }
-        ]
-      }
+      ]
     },
     "scope": {
-      "duration": "battle-round"
+      "duration": "permanent"
     },
     "unit_ids": [
       "fulgrim"
     ],
     "ability_type": "unit",
     "behavior": "reactive",
-    "community_notes": "community-authored from 10e source (provisional 11e); see #21",
+    "community_notes": "Re-selected at the start of each of your opponent's Command phases; the chosen ability lasts until the next selection.",
     "trigger": {
       "event": "phase-started",
       "condition": {
@@ -4607,7 +4584,7 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "decdbd9a24b5da5d324934280823350964224e894af26e6f534f290351a29bdf",
+    "source_digest": "51ba74dec8066d467a82ad9f49a525ef2079fbe63a334d62a1ff99028cd5ac8b",
     "version": "2025-q3",
     "supersedes": null,
     "unit_ids": [],
@@ -6132,7 +6109,7 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "168568255f02fc6544dd7ee6bdd1b587657be6de70bc0e1cac618926a878f3e8",
+    "source_digest": "4442b990b34e773e8013a5d0f478c6f223b26540d54392549e948b9a87005b49",
     "version": "2025-q3",
     "supersedes": null,
     "unit_ids": [],
@@ -9388,7 +9365,7 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "77dd4303c100f79ad3bd8293749c0b80e6bd432d1b35b61449bc180c67e761a4",
+    "source_digest": "dc21964e5cafab462397daeba97e461e1c2fd2e5a6039b431561de63c4dff7e3",
     "version": "2025-q3",
     "unit_ids": [
       "lord-kaphrael-of-the-callous-blades"
@@ -10343,5 +10320,67 @@
     "behavior": "passive",
     "source_digest": "32a08652638a00f20a4d6cea9cb82c5965d4a494b68f291239a10076efc4759a",
     "faction_id": "emperors-children"
+  },
+  {
+    "ability_id": "strategic-commander-emperors-children",
+    "name": "Strategic Commander",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "unit_ids": [
+      "daemon-prince-of-slaanesh",
+      "daemon-prince-of-slaanesh-with-wings",
+      "fulgrim",
+      "lord-exultant",
+      "lucius-the-eternal"
+    ],
+    "faction_id": "emperors-children",
+    "detachment_id": null,
+    "ability_type": "faction",
+    "effect": {
+      "type": "conditional",
+      "condition": {
+        "operator": "and",
+        "operands": [
+          {
+            "type": "matches",
+            "parameters": {
+              "subject": "this-model",
+              "filter": {
+                "has_ability": [
+                  "strategic-commander-emperors-children"
+                ]
+              }
+            }
+          },
+          {
+            "type": "matches",
+            "parameters": {
+              "subject": "this-model",
+              "filter": {
+                "designated": "warlord"
+              }
+            }
+          }
+        ]
+      },
+      "effect": {
+        "type": "cp-gain",
+        "target": "this-model",
+        "modifier": {
+          "amount": 1
+        }
+      }
+    },
+    "scope": {
+      "duration": "permanent"
+    },
+    "behavior": "reactive",
+    "trigger": {
+      "event": "round-started"
+    },
+    "source_digest": "81478b3fd3fffd4e3f8908ce41012074c69c27743954b785ff7b85680bdcb3e6"
   }
 ]

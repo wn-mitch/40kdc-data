@@ -74,7 +74,7 @@
     },
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -151,7 +151,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -257,7 +257,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -342,11 +342,12 @@
       "leader",
       "lord-of-the-host-emperors-children",
       "perfectionists-emperors-children",
-      "thrill-seekers-emperors-children"
+      "thrill-seekers-emperors-children",
+      "strategic-commander-emperors-children"
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -421,7 +422,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -493,7 +494,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -579,11 +580,12 @@
       "ecstatic-death-emperors-children",
       "excessive-vigour-emperors-children",
       "lord-of-excess-emperors-children",
-      "thrill-seekers-emperors-children"
+      "thrill-seekers-emperors-children",
+      "strategic-commander-emperors-children"
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -621,13 +623,13 @@
     "points": [
       {
         "models": 6,
-        "cost": 160,
+        "cost": 150,
         "unit_count_min": 1,
         "unit_count_max": 2
       },
       {
         "models": 6,
-        "cost": 175,
+        "cost": 165,
         "unit_count_min": 3,
         "unit_count_max": null
       }
@@ -662,7 +664,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -758,7 +760,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -806,13 +808,13 @@
     "points": [
       {
         "models": 1,
-        "cost": 70,
+        "cost": 75,
         "unit_count_min": 1,
         "unit_count_max": 3
       },
       {
         "models": 1,
-        "cost": 80,
+        "cost": 85,
         "unit_count_min": 4,
         "unit_count_max": null
       }
@@ -861,7 +863,7 @@
     },
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -900,13 +902,13 @@
     "points": [
       {
         "models": 1,
-        "cost": 205,
+        "cost": 190,
         "unit_count_min": 1,
         "unit_count_max": 1
       },
       {
         "models": 1,
-        "cost": 225,
+        "cost": 210,
         "unit_count_min": 2,
         "unit_count_max": null
       }
@@ -944,11 +946,12 @@
         "id": "deadly-demise",
         "value": "D3"
       },
-      "thrill-seekers-emperors-children"
+      "thrill-seekers-emperors-children",
+      "strategic-commander-emperors-children"
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -987,7 +990,7 @@
     "points": [
       {
         "models": 1,
-        "cost": 340
+        "cost": 315
       }
     ],
     "keywords": [
@@ -1031,11 +1034,12 @@
         "id": "damaged",
         "value": 6
       },
-      "thrill-seekers-emperors-children"
+      "thrill-seekers-emperors-children",
+      "strategic-commander-emperors-children"
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1109,11 +1113,12 @@
         "id": "feel-no-pain",
         "value": 5
       },
-      "thrill-seekers-emperors-children"
+      "thrill-seekers-emperors-children",
+      "strategic-commander-emperors-children"
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1152,7 +1157,7 @@
     "points": [
       {
         "models": 1,
-        "cost": 175
+        "cost": 155
       }
     ],
     "keywords": [
@@ -1195,7 +1200,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1234,7 +1239,7 @@
     "points": [
       {
         "models": 5,
-        "cost": 95
+        "cost": 90
       },
       {
         "models": 6,
@@ -1282,7 +1287,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1370,7 +1375,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1444,7 +1449,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1693,7 +1698,7 @@
     "points": [
       {
         "models": 10,
-        "cost": 100
+        "cost": 90
       }
     ],
     "keywords": [
@@ -1714,7 +1719,7 @@
     },
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1786,7 +1791,7 @@
       {
         "models": 4,
         "models_max": 6,
-        "cost": 190
+        "cost": 180
       }
     ],
     "keywords": [
@@ -1806,7 +1811,7 @@
     },
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1880,7 +1885,7 @@
     },
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1970,7 +1975,7 @@
     },
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2066,7 +2071,7 @@
     },
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2148,7 +2153,7 @@
     },
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2184,7 +2189,7 @@
     "wargear_costs": [
       {
         "item_id": "hades-lascannon",
-        "cost": 15
+        "cost": 10
       },
       {
         "item_id": "heavy-reaper-autocannon",
