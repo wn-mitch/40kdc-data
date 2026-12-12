@@ -733,7 +733,7 @@
       "edition": "11th",
       "dataslate": "2026-10-14"
     },
-    "source_digest": "62137ad918e3821cf5b07c573c7b8e59ae9af42a160c449129ea0b4c80c856e3",
+    "source_digest": "4e0691c86c23d01740cbe94b06941c43c78e3f7b52a3e62df35fe23d2334d783",
     "version": "2025-q3",
     "effect": {
       "type": "conditional",
@@ -1604,7 +1604,7 @@
       "edition": "11th",
       "dataslate": "2026-10-14"
     },
-    "source_digest": "f8af84daabb2f82b02d0061b430af8e7f4be79695ac72acab0680ed816775693",
+    "source_digest": "6dcda09bf749f227c4269b9933206423dbc7536ac4118ee8badb0203a42aeb4d",
     "version": "2025-q3",
     "effect": {
       "type": "aura",
@@ -1614,10 +1614,10 @@
           "inches": 6
         },
         "effect": {
-          "type": "ability-grant",
+          "type": "feel-no-pain",
           "target": "recipient",
           "modifier": {
-            "ability": "benefit-of-cover"
+            "threshold": 6
           }
         },
         "eligible": {
@@ -1636,13 +1636,7 @@
     ],
     "ability_type": "unit",
     "behavior": "aura",
-    "faction_id": "chaos-knights",
-    "trigger": {
-      "event": "targets-selected",
-      "filter": {
-        "kind": "attack"
-      }
-    }
+    "faction_id": "chaos-knights"
   },
   {
     "ability_id": "bastion-of-corruption-chaos-knights",
@@ -2187,7 +2181,7 @@
       "edition": "11th",
       "dataslate": "2026-10-14"
     },
-    "source_digest": "28dde22bf70512289e7ff49dbba791c54676b490495ffcdead747e5ad639fb57",
+    "source_digest": "46208f7cead8eb8c461bc049f3613730f4156654d615c20f55a2e20f196206ce",
     "version": "2025-q3",
     "supersedes": null,
     "unit_ids": [],
@@ -2198,12 +2192,10 @@
     "effect": {
       "type": "conditional",
       "condition": {
-        "type": "matches",
+        "type": "strength",
         "parameters": {
           "subject": "defender",
-          "filter": {
-            "state": "battle-shocked"
-          }
+          "below": "starting"
         }
       },
       "effect": {
@@ -2229,7 +2221,7 @@
         "KNIGHT TYRANT"
       ]
     },
-    "community_notes": "Friendly KNIGHT TYRANT units' attacks that target a battle-shocked unit have +1 to the Hit roll."
+    "community_notes": "Friendly KNIGHT TYRANT units' attacks that target a unit below its Starting Strength have +1 to the Hit roll."
   },
   {
     "ability_id": "pterrorshade-rookery-bastions-of-tyranny-chaos-knights",
@@ -2501,85 +2493,93 @@
       "edition": "11th",
       "dataslate": "2026-10-14"
     },
-    "source_digest": "011ee4c6c92b3256d084b15b9ca4e8bc1efe092e1fd8e2be8e5eafd32c4ab50f",
+    "source_digest": "69a1847fe929a863906a924dbdd0f3bb4024d47aa00abae6dc819fd6fc53aa11",
     "version": "2025-q3",
     "supersedes": null,
     "unit_ids": [],
     "faction_id": "chaos-knights",
     "detachment_id": "hunting-warpack",
     "ability_type": "detachment",
-    "behavior": "activated",
+    "behavior": "passive",
     "effect": {
       "type": "sequence",
       "steps": [
         {
-          "type": "ability-part",
-          "usage": {
-            "frequency": "once-per-battle-round",
-            "per": "army"
+          "type": "ability-grant",
+          "target": {
+            "owner": "friendly",
+            "all_of": [
+              "WAR DOG"
+            ]
           },
-          "duration": "phase",
-          "effect": {
-            "type": "conditional",
-            "condition": {
-              "operator": "and",
-              "operands": [
-                {
-                  "type": "phase-is",
-                  "parameters": {
-                    "phase": "shooting"
-                  }
-                },
-                {
-                  "type": "player-turn-is",
-                  "parameters": {
-                    "turn": "your-turn"
-                  }
-                }
-              ]
+          "modifier": {
+            "ability": {
+              "ability_id": "scenting-fear-chaos-knights",
+              "definition_id": "scenting-fear"
             },
-            "effect": {
-              "type": "select-units",
-              "selector": {
-                "filter": {
-                  "owner": "enemy",
-                  "visible": {
-                    "to": "this-model"
-                  }
+            "definition": {
+              "type": "ability-part",
+              "name": "Scenting Fear",
+              "effect": {
+                "type": "conditional",
+                "condition": {
+                  "operator": "and",
+                  "operands": [
+                    {
+                      "type": "phase-is",
+                      "parameters": {
+                        "phase": "shooting"
+                      }
+                    },
+                    {
+                      "type": "player-turn-is",
+                      "parameters": {
+                        "turn": "your-turn"
+                      }
+                    }
+                  ]
                 },
-                "count": {
-                  "min": 1,
-                  "max": 1
-                },
-                "eligibility": {
-                  "type": "matches",
-                  "parameters": {
-                    "subject": "selected-unit",
+                "effect": {
+                  "type": "select-units",
+                  "selector": {
                     "filter": {
-                      "within": {
-                        "of": {
-                          "owner": "friendly",
-                          "all_of": [
-                            "WAR DOG"
-                          ]
-                        },
-                        "range": {
-                          "inches": 12
+                      "owner": "enemy",
+                      "visible": {
+                        "to": "this-model"
+                      }
+                    },
+                    "count": {
+                      "min": 1,
+                      "max": 1
+                    },
+                    "eligibility": {
+                      "type": "matches",
+                      "parameters": {
+                        "subject": "selected-unit",
+                        "filter": {
+                          "within": {
+                            "of": "this-unit",
+                            "range": {
+                              "inches": 24
+                            }
+                          }
                         }
                       }
+                    }
+                  },
+                  "effect": {
+                    "type": "stat-modifier",
+                    "target": "selected-unit",
+                    "modifier": {
+                      "stat": "detection-range",
+                      "operation": "add",
+                      "value": 3
                     }
                   }
                 }
               },
-              "effect": {
-                "type": "stat-modifier",
-                "target": "selected-unit",
-                "modifier": {
-                  "stat": "detection-range",
-                  "operation": "add",
-                  "value": 6
-                }
-              }
+              "optional": true,
+              "duration": "phase"
             }
           }
         },
@@ -2596,7 +2596,7 @@
     "scope": {
       "duration": "permanent"
     },
-    "community_notes": "Once per battle round, per army. In your Shooting phase, one visible enemy unit within 12\" of a friendly WAR DOG gains +6\" detection range. WAR DOGS detachment."
+    "community_notes": "WAR DOGS detachment. Each friendly WAR DOG unit can mark one visible enemy unit within 24\" in your Shooting phase: that unit is scented and has +3\" detection range."
   },
   {
     "ability_id": "soul-spoor-auspicator-upgrade-hunting-warpack-chaos-knights",
@@ -3229,7 +3229,7 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "20832ec605ef28f13973a2d964bf91372732851c2bddee10d901348a27012d73",
+    "source_digest": "a090845bbfce1ee263c913b38bb17109de6a962085815de162ad6b64c3d8332f",
     "version": "2025-q3",
     "supersedes": null,
     "unit_ids": [],
@@ -3268,7 +3268,7 @@
     "scope": {
       "duration": "permanent"
     },
-    "community_notes": "If a Titanic Chaos Knights unit has an Aura ability affecting friendly War Dog units, while two or more friendly War Dog models are within range of that aura, the Titanic unit is also affected by that aura."
+    "community_notes": "If a Titanic Chaos Knights unit has an Aura ability affecting friendly War Dog units, while one or more friendly War Dog models are within range of that aura, the Titanic unit is also affected by that aura."
   },
   {
     "ability_id": "hunters-helm-helhunt-lance-chaos-knights",
@@ -3496,28 +3496,40 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "416214754212757a3f5343146aeb3ff14e894fe5f17da42e4879c41cf9cbe04a",
+    "source_digest": "5ebcf296e75dc16b321275959caec44767a05fe2d5ca2af95cab6d97377b001e",
     "version": "2025-q3",
     "supersedes": null,
     "unit_ids": [],
     "faction_id": "chaos-knights",
     "detachment_id": "helhunt-lance",
     "ability_type": "enhancement",
-    "behavior": "activated",
+    "behavior": "aura",
     "effect": {
-      "type": "ability-modifier",
-      "target": "this-model",
+      "type": "aura",
+      "target": "friendly-within-aura",
       "modifier": {
-        "ability": "harbingers-of-dread-chaos-knights",
-        "aspect": "selections",
-        "operation": "add",
-        "value": 1
+        "range": {
+          "inches": 9
+        },
+        "effect": {
+          "type": "re-roll",
+          "target": "recipient",
+          "modifier": {
+            "roll": "wound",
+            "subset": "ones"
+          }
+        },
+        "eligible": {
+          "owner": "friendly",
+          "all_of": [
+            "WAR DOG"
+          ]
+        }
       }
     },
     "scope": {
-      "duration": "until-next-command-phase"
-    },
-    "community_notes": "Chaos Knights model only. At the start of your Command phase, one Dread ability is active for the bearer until your next Command phase, in addition to your army's active Dread abilities."
+      "duration": "permanent"
+    }
   },
   {
     "ability_id": "feral-arrogance-helhunt-lance-chaos-knights",
@@ -3809,7 +3821,7 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "73f4b1e3720e256bd56f6daca302f5b358961df1138ccfddcc3d08babde74fcb",
+    "source_digest": "d9a0618cff3f398e17c70f3e7d25e447fcdaf399160babf05276238e0819e99a",
     "version": "2025-q3",
     "supersedes": null,
     "unit_ids": [],
@@ -5107,7 +5119,7 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "640233923c10ec1224d5600083b671025edf2caa5bc10adafac739077d07cb29",
+    "source_digest": "44464d88ae3368ac6e70cfee3ddaa30ee76d51f918c95d42da7a6aabf89aef33",
     "version": "2025-q3",
     "supersedes": null,
     "unit_ids": [],
@@ -5128,7 +5140,6 @@
     "scope": {
       "duration": "permanent"
     },
-    "community_notes": "30pts (Faction Pack v1.0). Once per battle round, the bearer's unit can be targeted with the Command Re-roll Stratagem for 0CP, even if another unit was already targeted by it this phase. In addition, once per battle, just after the opponent uses a Stratagem, the CP cost they must pay to use that Stratagem again is increased by 1CP.",
     "trigger": {
       "event": "targets-selected",
       "subject": {
@@ -6941,7 +6952,7 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "e4d3df0905d9dbefe6a7bb8b5fdd13b95415831818d5a73309b053d393c836a6",
+    "source_digest": "642f7e7726f62acaf37df2d8a758dda6a95482f3476b8374edb0da6e8a4e79f9",
     "version": "2025-q3",
     "supersedes": null,
     "unit_ids": [],
@@ -7139,39 +7150,38 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "fa60efc867a824aa52d8e0a565fcf068493f27ecf5804358e3eea56cc182e4c9",
+    "source_digest": "d57dc5e356b0c6a7d6d333543463bba618a31875713fcd06f9567674fd8bbd27",
     "version": "2025-q3",
     "supersedes": null,
     "unit_ids": [],
     "faction_id": "chaos-knights",
     "detachment_id": "traitoris-lance",
     "ability_type": "enhancement",
-    "behavior": "passive",
+    "behavior": "aura",
     "effect": {
-      "type": "conditional",
-      "condition": {
-        "type": "matches",
-        "parameters": {
-          "filter": {
-            "state": "on-battlefield"
-          },
-          "subject": "this-model"
-        }
-      },
-      "effect": {
-        "type": "re-roll",
-        "target": "this-model",
-        "modifier": {
-          "roll": "any",
-          "result_scope": "any-result",
-          "pool": "harbingers-of-dread"
+      "type": "aura",
+      "target": "enemy-within-aura",
+      "modifier": {
+        "range": {
+          "inches": 9
+        },
+        "effect": {
+          "type": "stat-modifier",
+          "target": "recipient",
+          "modifier": {
+            "stat": "Ld",
+            "operation": "worsen",
+            "value": 1
+          }
+        },
+        "eligible": {
+          "owner": "enemy"
         }
       }
     },
     "scope": {
       "duration": "permanent"
-    },
-    "community_notes": "30pts. When you roll to randomly select active Dread abilities, you can re-roll one or both results."
+    }
   },
   {
     "ability_id": "veil-of-medrengard-traitoris-lance-chaos-knights",
@@ -7218,5 +7228,99 @@
       "duration": "permanent"
     },
     "community_notes": "35pts. The bearer has a 4+ invulnerable save against ranged attacks and a 5+ invulnerable save against melee attacks."
+  },
+  {
+    "ability_id": "a-class-of-their-own-chaos-knights",
+    "name": "A Class of Their Own",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "stub": true,
+    "unit_ids": [
+      "chaos-acastus-knight-asterius",
+      "chaos-acastus-knight-porphyrion"
+    ],
+    "faction_id": "chaos-knights",
+    "detachment_id": null,
+    "ability_type": "unit",
+    "effect": {
+      "type": "no-effect"
+    },
+    "scope": {
+      "duration": "permanent"
+    }
+  },
+  {
+    "ability_id": "strategic-commander-chaos-knights",
+    "name": "Strategic Commander",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "unit_ids": [
+      "chaos-acastus-knight-asterius",
+      "chaos-acastus-knight-porphyrion",
+      "chaos-cerastus-knight-acheron",
+      "chaos-cerastus-knight-atrapos",
+      "chaos-cerastus-knight-castigator",
+      "chaos-cerastus-knight-lancer",
+      "chaos-questoris-knight-magaera",
+      "chaos-questoris-knight-styrix",
+      "knight-abominant",
+      "knight-desecrator",
+      "knight-despoiler",
+      "knight-rampager",
+      "knight-ruinator",
+      "knight-tyrant"
+    ],
+    "faction_id": "chaos-knights",
+    "detachment_id": null,
+    "ability_type": "faction",
+    "effect": {
+      "type": "conditional",
+      "condition": {
+        "operator": "and",
+        "operands": [
+          {
+            "type": "matches",
+            "parameters": {
+              "subject": "this-model",
+              "filter": {
+                "has_ability": [
+                  "strategic-commander-chaos-knights"
+                ]
+              }
+            }
+          },
+          {
+            "type": "matches",
+            "parameters": {
+              "subject": "this-model",
+              "filter": {
+                "designated": "warlord"
+              }
+            }
+          }
+        ]
+      },
+      "effect": {
+        "type": "cp-gain",
+        "target": "this-model",
+        "modifier": {
+          "amount": 1
+        }
+      }
+    },
+    "scope": {
+      "duration": "permanent"
+    },
+    "behavior": "reactive",
+    "trigger": {
+      "event": "round-started"
+    },
+    "source_digest": "81478b3fd3fffd4e3f8908ce41012074c69c27743954b785ff7b85680bdcb3e6"
   }
 ]
