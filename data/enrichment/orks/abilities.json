@@ -6101,7 +6101,7 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "6ce1dbc0dda22db5e016a682c712f0b9be926be2ff6564c5454f7a09720a7498",
+    "source_digest": "872db70fe8c2185f6b6f8645edad5a34ea6951a3a7113badb69b21510fc84c79",
     "version": "2025-q3",
     "effect": {
       "type": "sequence",
@@ -7124,7 +7124,7 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "68e9fc11ccc193725d6d5d6681995343350b52ef34d390f7018711c04099988f",
+    "source_digest": "c33dfa2b894840a23dc47d0395873bbad91b8b3f004c33f28494ec9fbb954b35",
     "version": "2025-q3",
     "effect": {
       "type": "conditional",
@@ -8302,7 +8302,7 @@
       "edition": "11th",
       "dataslate": "2026-10-14"
     },
-    "source_digest": "5b1b32e7d29028c048a9c78a2d32727ac48622afbf890827b3f813ffd4892eb5",
+    "source_digest": "4cb6302558ff3180362d0afed16a3f200c668e980ad51abb2dae83570db25d7e",
     "version": "2025-q3",
     "effect": {
       "type": "sequence",
@@ -8373,7 +8373,7 @@
       "edition": "11th",
       "dataslate": "2026-10-14"
     },
-    "source_digest": "c82a1f67142e1ee66af383898ea1ac7ba5c1c4f7c53a5e52075e71650e4d65a5",
+    "source_digest": "2b4449b2a256a33fb65f7e0dd044e8ff9ee36360696de4a8ad0eb92f589bc130",
     "version": "2025-q3",
     "effect": {
       "type": "ability-part",
@@ -10643,97 +10643,51 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "c76d6d9cc0952c05ca847ecaaa337e081d6a4e543195907978b181e4a8bc9ae5",
+    "source_digest": "937d2242bbb1932ed7d4f5f39c0a97473ce38628a4782c4393158e8fb761c3a5",
     "version": "2025-q3",
     "effect": {
-      "type": "conditional",
-      "condition": {
-        "operator": "and",
-        "operands": [
-          {
-            "type": "matches",
-            "parameters": {
-              "filter": {
-                "all_of": [
-                  "ORKS"
-                ]
-              },
-              "subject": "defender"
-            }
-          },
-          {
-            "type": "matches",
-            "parameters": {
-              "filter": {
-                "all_of": [
-                  "INFANTRY"
-                ]
-              },
-              "subject": "defender"
-            }
-          },
-          {
-            "operator": "not",
-            "operands": [
+      "type": "sequence",
+      "steps": [
+        {
+          "type": "weapon-ability-grant",
+          "target": "this-model",
+          "modifier": {
+            "weapons": {
+              "type": "ranged"
+            },
+            "keywords": [
               {
-                "type": "matches",
+                "keyword_id": "anti",
                 "parameters": {
-                  "filter": {
-                    "all_of": [
-                      "VEHICLE"
-                    ]
-                  },
-                  "subject": "recipient"
+                  "target_keyword": "INFANTRY",
+                  "threshold": 4
                 }
+              },
+              {
+                "keyword_id": "devastating-wounds"
+              },
+              {
+                "keyword_id": "supa-hazardous"
               }
             ]
           }
-        ]
-      },
-      "effect": {
-        "type": "sequence",
-        "steps": [
-          {
-            "type": "weapon-ability-grant",
-            "target": "this-model",
-            "modifier": {
-              "weapons": {
-                "type": "ranged"
-              },
-              "keywords": [
-                {
-                  "keyword_id": "anti",
-                  "parameters": {
-                    "target_keyword": "INFANTRY",
-                    "threshold": 4
-                  }
-                },
-                {
-                  "keyword_id": "devastating-wounds"
-                },
-                {
-                  "keyword_id": "supa-hazardous"
-                }
-              ]
-            }
+        },
+        {
+          "type": "ability-part",
+          "trigger": {
+            "event": "attacks-resolved"
           },
-          {
-            "type": "ability-part",
-            "trigger": {
-              "event": "attacks-resolved"
-            },
-            "effect": {
-              "type": "test",
-              "target": "this-unit",
-              "modifier": {
-                "test": "hazard",
-                "count": 2,
-                "per": "selected-supa-hazardous-weapon"
-              }
+          "effect": {
+            "type": "test",
+            "target": "this-unit",
+            "modifier": {
+              "test": "hazard",
+              "count": 2,
+              "per": "selected-supa-hazardous-weapon"
             }
           }
-        ]
-      }
+        }
+      ]
     },
     "scope": {
       "duration": "battle"
@@ -10743,7 +10697,16 @@
     "behavior": "passive",
     "detachment_id": "shoota-boyz",
     "community_notes": "community-authored from 11e source",
-    "faction_id": "orks"
+    "faction_id": "orks",
+    "applies_to": {
+      "all_of": [
+        "ORKS",
+        "INFANTRY"
+      ],
+      "none_of": [
+        "WEIRDBOY"
+      ]
+    }
   },
   {
     "ability_id": "supa-snazz-dakka-upgrade-wreckas-orks",
@@ -11810,7 +11773,7 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "a4b2ae18eb0f6e18271aa4d16a81d6f4e334b52c181ff23efd847cbd4201c54d",
+    "source_digest": "743178ea18763c9d497dacf58e295b01b2e279af49ec8c7162a1e1de90133c65",
     "version": "2025-q3",
     "effect": {
       "type": "sequence",
@@ -12559,7 +12522,7 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "2dd4e2d919d202f057eb4a7837614bc1798f59403ee36f95c6e927cef5b49f02",
+    "source_digest": "48e82264948f8a7d13988049dee581b8a5640523c824afae7c06d69e85bd548b",
     "version": "2025-q3",
     "effect": {
       "type": "sequence",
@@ -12605,7 +12568,7 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "9a496ed14d8d7d44537d438be68639e143c2a8c3f2adfb1e7bdd724ab1eac27e",
+    "source_digest": "2e12597a581417c87226182809beeaf607b0e1a4cc39670df4a605a4bcc9f05f",
     "version": "2025-q3",
     "effect": {
       "type": "conditional",
@@ -12647,7 +12610,7 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "0dbd6e8851daafb22525572e8a1b2bf78fff1cb12d53304b84e853ec8d32e7d5",
+    "source_digest": "bd4708e9a330bef11d8b6f157b76d5ae07e68f5db7aa37c66154a332006545e4",
     "version": "2025-q3",
     "effect": {
       "type": "sequence",
