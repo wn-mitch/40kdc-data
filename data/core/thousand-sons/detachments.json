@@ -96,10 +96,9 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "detachment_points": 3,
+    "detachment_points": 2,
     "force_dispositions": [
-      "take-and-hold",
-      "reconnaissance"
+      "take-and-hold"
     ],
     "external_refs": [
       {
@@ -137,7 +136,7 @@
     "detachment_points": 3,
     "force_dispositions": [
       "priority-assets",
-      "disruption"
+      "purge-the-foe"
     ],
     "external_refs": [
       {
@@ -176,9 +175,7 @@
     "force_dispositions": [
       "purge-the-foe"
     ],
-    "tags": [
-      "mutant"
-    ],
+    "tags": [],
     "external_refs": [
       {
         "namespace": "mfm",
@@ -212,9 +209,8 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "detachment_points": 3,
+    "detachment_points": 2,
     "force_dispositions": [
-      "priority-assets",
       "take-and-hold"
     ],
     "external_refs": [
@@ -225,6 +221,9 @@
     ],
     "detachment_rule_ids": [
       "all-is-dust-thousand-sons"
+    ],
+    "tags": [
+      "rubricae"
     ]
   },
   {
@@ -247,7 +246,7 @@
     },
     "detachment_points": 1,
     "force_dispositions": [
-      "take-and-hold"
+      "priority-assets"
     ],
     "external_refs": [
       {
@@ -257,6 +256,9 @@
     ],
     "detachment_rule_ids": [
       "sorcerous-invigoration-thousand-sons"
+    ],
+    "tags": [
+      "rubricae"
     ]
   },
   {
@@ -314,9 +316,7 @@
     "force_dispositions": [
       "reconnaissance"
     ],
-    "tags": [
-      "mutant"
-    ],
+    "tags": [],
     "granted_keywords": [
       {
         "keyword": "Battleline",

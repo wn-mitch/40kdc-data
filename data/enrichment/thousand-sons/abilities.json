@@ -1479,7 +1479,7 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "1c41619c4e83d9c1357d1bcfe4a329e7ca55d157afd5b3deb19b07cf87646819",
+    "source_digest": "fc79741455ff03eb07fd1b760b721988e826259b55893db053ea962c84f9b580",
     "version": "2025-q3",
     "effect": {
       "type": "stance-select",
@@ -1877,45 +1877,17 @@
       "edition": "11th",
       "dataslate": "2026-10-14"
     },
-    "source_digest": "5d47c99e7260e0f1081782263169754dbf0c5fe21256ac2022631c497d03a5eb",
+    "source_digest": "52e491d77991eaa8fd648e7ed1aee76313c37590749c47bfa9f427754fbaf0d9",
     "version": "2025-q3",
     "effect": {
-      "type": "sequence",
-      "steps": [
-        {
-          "type": "permission",
-          "target": "this-unit",
-          "modifier": {
-            "activity": "use-stratagem",
-            "allow": true,
-            "despite": [
-              "stratagem-used-this-phase"
-            ],
-            "stratagem": "counteroffensive"
-          }
-        },
-        {
-          "type": "cost-modifier",
-          "target": "this-unit",
-          "modifier": {
-            "of": "stratagem",
-            "operation": "decrease",
-            "amount": 1,
-            "applies_to": "the-triggering-use"
-          }
-        },
-        {
-          "type": "ability-modifier",
-          "target": "this-unit",
-          "modifier": {
-            "ability": "counteroffensive",
-            "aspect": "uses",
-            "operation": "lift-limit",
-            "value": 1,
-            "consumes_shared_use": false
-          }
-        }
-      ]
+      "type": "cost-modifier",
+      "target": "this-unit",
+      "modifier": {
+        "of": "stratagem",
+        "operation": "decrease",
+        "amount": 1,
+        "applies_to": "the-triggering-use"
+      }
     },
     "scope": {
       "duration": "permanent"
@@ -1924,9 +1896,26 @@
       "defiler"
     ],
     "ability_type": "unit",
-    "behavior": "activated",
+    "behavior": "reactive",
     "faction_id": "thousand-sons",
-    "optional": true
+    "trigger": [
+      {
+        "event": "used",
+        "filter": {
+          "kind": "stratagem",
+          "id": "fire-overwatch"
+        },
+        "object": "this-unit"
+      },
+      {
+        "event": "used",
+        "filter": {
+          "kind": "stratagem",
+          "id": "counteroffensive"
+        },
+        "object": "this-unit"
+      }
+    ]
   },
   {
     "ability_id": "hunter-of-souls-thousand-sons",
@@ -5099,7 +5088,7 @@
       "edition": "11th",
       "dataslate": "2026-10-14"
     },
-    "source_digest": "02c32074d19620d35ed80eb81e4787fc06decc56e6a09d35573cdcf8d87abb7a",
+    "source_digest": "0161dbb1b225c1bf53e609dfb6b725b80d9dadda5af668ce34033d2035dd94d9",
     "version": "2025-q3",
     "supersedes": null,
     "unit_ids": [],
@@ -5357,7 +5346,7 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "20f2ae14a40ab496947f0d1f92efcf271fcb8d227bacb622d35477319a85dbbd",
+    "source_digest": "3d923471d8f19b694f2e518d0eba2c5d568574cb98c70aff5569577edbb5d096",
     "version": "2025-q3",
     "effect": {
       "type": "conditional",
@@ -6032,32 +6021,16 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "e92550df29472dc78f56c8498713ba08b7f801dc2fdbef9e85bdd18f5405fbb8",
+    "source_digest": "a1e21c1859ff71e3d1c2b8936ad942dd5c8f57b17dd5a395ea74f2f282e00955",
     "version": "2025-q3",
     "effect": {
       "type": "sequence",
       "steps": [
         {
-          "type": "conditional",
-          "condition": {
-            "type": "in-region",
-            "parameters": {
-              "subject": "this-unit",
-              "region": {
-                "rule_region": {
-                  "region_id": "flow-of-magic",
-                  "owner_faction": "thousand-sons"
-                }
-              },
-              "wholly": true
-            }
-          },
-          "effect": {
-            "type": "ability-grant",
-            "target": "this-unit",
-            "modifier": {
-              "ability": "stealth"
-            }
+          "type": "ability-grant",
+          "target": "this-unit",
+          "modifier": {
+            "ability": "stealth"
           }
         },
         {
@@ -6094,7 +6067,6 @@
     "ability_type": "stratagem",
     "behavior": "reactive",
     "detachment_id": "hexwarp-thrallband",
-    "community_notes": "community-authored from 10e source (provisional 11e); see #21",
     "faction_id": "thousand-sons",
     "trigger": {
       "event": "targets-selected",
@@ -6105,6 +6077,12 @@
         "owner": "enemy"
       },
       "object": "this-unit"
+    },
+    "applies_to": {
+      "all_of": [
+        "THOUSAND SONS",
+        "PSYKER"
+      ]
     }
   },
   {
@@ -8816,7 +8794,7 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "7bd7aa1d3b3e71756aa600eefa07e4d98bd5f6f0c2610d864f11cec9c8158112",
+    "source_digest": "b4c4bbb4aa2e473287dc4b11a669ddbc09dc367e4a7bbec3248e6d8dded3b897",
     "version": "2025-q3",
     "supersedes": null,
     "unit_ids": [],
@@ -9731,7 +9709,7 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "881c40d235fbdd082fc452ab12517bbe580e89bffa2c9c44c0b4230cfd37db10",
+    "source_digest": "8fd11bb38a9e30f5abd50542da0ca140c21aea30c2fbaee5183b4249a3e2b756",
     "version": "2025-q3",
     "supersedes": null,
     "unit_ids": [],
@@ -11120,7 +11098,7 @@
       "frequency": "once-per-turn",
       "per": "model"
     },
-    "source_digest": "21a5e5e50201fab8d9bf7727fab9ac1ef11a5e4ec5c4bd7fb320477ed7fd1581"
+    "source_digest": "1bcbc3cf8cb17b9df486babbf4e6e7e5c15a09946695cbd33f034ee480730d13"
   },
   {
     "ability_id": "committed-to-the-ritual-thousand-sons",
@@ -12369,5 +12347,68 @@
     },
     "behavior": "aura",
     "source_digest": "49d22d508b4b1a698b79cb645d3afec84666c819c48bd5b8beac78dae2b23b67"
+  },
+  {
+    "ability_id": "strategic-commander-thousand-sons",
+    "name": "Strategic Commander",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "unit_ids": [
+      "ahriman",
+      "daemon-prince-of-tzeentch",
+      "daemon-prince-of-tzeentch-with-wings",
+      "exalted-sorcerer",
+      "exalted-sorcerer-on-disc-of-tzeentch",
+      "magnus-the-red"
+    ],
+    "faction_id": "thousand-sons",
+    "detachment_id": null,
+    "ability_type": "faction",
+    "effect": {
+      "type": "conditional",
+      "condition": {
+        "operator": "and",
+        "operands": [
+          {
+            "type": "matches",
+            "parameters": {
+              "subject": "this-model",
+              "filter": {
+                "has_ability": [
+                  "strategic-commander-thousand-sons"
+                ]
+              }
+            }
+          },
+          {
+            "type": "matches",
+            "parameters": {
+              "subject": "this-model",
+              "filter": {
+                "designated": "warlord"
+              }
+            }
+          }
+        ]
+      },
+      "effect": {
+        "type": "cp-gain",
+        "target": "this-model",
+        "modifier": {
+          "amount": 1
+        }
+      }
+    },
+    "scope": {
+      "duration": "permanent"
+    },
+    "behavior": "reactive",
+    "trigger": {
+      "event": "round-started"
+    },
+    "source_digest": "81478b3fd3fffd4e3f8908ce41012074c69c27743954b785ff7b85680bdcb3e6"
   }
 ]

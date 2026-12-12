@@ -18,7 +18,7 @@
     "points": [
       {
         "models": 1,
-        "cost": 110
+        "cost": 100
       }
     ],
     "keywords": [
@@ -63,7 +63,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -154,7 +154,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -247,7 +247,7 @@
     },
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -323,7 +323,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -395,7 +395,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -442,13 +442,13 @@
     "points": [
       {
         "models": 1,
-        "cost": 100,
+        "cost": 95,
         "unit_count_min": 1,
         "unit_count_max": 2
       },
       {
         "models": 1,
-        "cost": 110,
+        "cost": 105,
         "unit_count_min": 3,
         "unit_count_max": null
       }
@@ -487,7 +487,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -526,13 +526,13 @@
     "points": [
       {
         "models": 1,
-        "cost": 185,
+        "cost": 175,
         "unit_count_min": 1,
         "unit_count_max": 2
       },
       {
         "models": 1,
-        "cost": 195,
+        "cost": 185,
         "unit_count_min": 3,
         "unit_count_max": null
       }
@@ -576,7 +576,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -669,7 +669,7 @@
     },
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -708,7 +708,7 @@
     "points": [
       {
         "models": 1,
-        "cost": 105
+        "cost": 95
       }
     ],
     "keywords": [
@@ -742,11 +742,12 @@
       "arch-sorcerer-of-tzeentch-thousand-sons",
       "leader",
       "scryer-of-fates-thousand-sons",
-      "cabal-of-sorcerers-thousand-sons"
+      "cabal-of-sorcerers-thousand-sons",
+      "strategic-commander-thousand-sons"
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -796,27 +797,27 @@
     "points": [
       {
         "models": 5,
-        "cost": 115,
+        "cost": 105,
         "unit_count_min": 1,
         "unit_count_max": 3
       },
       {
         "models": 6,
         "models_max": 10,
-        "cost": 210,
+        "cost": 190,
         "unit_count_min": 1,
         "unit_count_max": 3
       },
       {
         "models": 5,
-        "cost": 125,
+        "cost": 115,
         "unit_count_min": 4,
         "unit_count_max": null
       },
       {
         "models": 6,
         "models_max": 10,
-        "cost": 220,
+        "cost": 200,
         "unit_count_min": 4,
         "unit_count_max": null
       }
@@ -861,7 +862,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -916,7 +917,7 @@
     "points": [
       {
         "models": 1,
-        "cost": 105
+        "cost": 100
       }
     ],
     "keywords": [
@@ -952,7 +953,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1028,7 +1029,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1103,7 +1104,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1151,7 +1152,7 @@
     "points": [
       {
         "models": 5,
-        "cost": 200,
+        "cost": 190,
         "unit_count_min": 1,
         "unit_count_max": 2
       },
@@ -1164,7 +1165,7 @@
       },
       {
         "models": 5,
-        "cost": 240,
+        "cost": 230,
         "unit_count_min": 3,
         "unit_count_max": null
       },
@@ -1213,7 +1214,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1262,7 +1263,7 @@
     "points": [
       {
         "models": 1,
-        "cost": 455
+        "cost": 440
       }
     ],
     "keywords": [
@@ -1306,11 +1307,12 @@
         "id": "damaged",
         "value": 6
       },
-      "cabal-of-sorcerers-thousand-sons"
+      "cabal-of-sorcerers-thousand-sons",
+      "strategic-commander-thousand-sons"
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1400,7 +1402,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1494,14 +1496,14 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
     "wargear_costs": [
       {
         "item_id": "hades-lascannon",
-        "cost": 15
+        "cost": 10
       },
       {
         "item_id": "heavy-reaper-autocannon",
@@ -1543,14 +1545,14 @@
     "points": [
       {
         "models": 1,
-        "cost": 170,
+        "cost": 160,
         "unit_count_min": 1,
-        "unit_count_max": 1
+        "unit_count_max": 2
       },
       {
         "models": 1,
         "cost": 180,
-        "unit_count_min": 2,
+        "unit_count_min": 3,
         "unit_count_max": null
       }
     ],
@@ -1589,11 +1591,12 @@
         "id": "deadly-demise",
         "value": "D3"
       },
-      "cabal-of-sorcerers-thousand-sons"
+      "cabal-of-sorcerers-thousand-sons",
+      "strategic-commander-thousand-sons"
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1679,7 +1682,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1801,7 +1804,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1840,7 +1843,7 @@
     "points": [
       {
         "models": 1,
-        "cost": 95
+        "cost": 85
       }
     ],
     "keywords": [
@@ -1876,11 +1879,12 @@
       "binding-tendrils-thousand-sons",
       "illusions-of-tzeentch-thousand-sons",
       "leader",
-      "cabal-of-sorcerers-thousand-sons"
+      "cabal-of-sorcerers-thousand-sons",
+      "strategic-commander-thousand-sons"
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1968,7 +1972,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2040,11 +2044,12 @@
       "arcane-shield-thousand-sons",
       "leader",
       "rebind-rubricae-thousand-sons",
-      "cabal-of-sorcerers-thousand-sons"
+      "cabal-of-sorcerers-thousand-sons",
+      "strategic-commander-thousand-sons"
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2131,7 +2136,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2222,7 +2227,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2311,7 +2316,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2355,7 +2360,7 @@
     "points": [
       {
         "models": 1,
-        "cost": 175
+        "cost": 160
       }
     ],
     "keywords": [
@@ -2396,7 +2401,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2435,7 +2440,7 @@
     "points": [
       {
         "models": 1,
-        "cost": 170
+        "cost": 185
       }
     ],
     "keywords": [
@@ -2472,11 +2477,12 @@
         "id": "deadly-demise",
         "value": "D3"
       },
-      "cabal-of-sorcerers-thousand-sons"
+      "cabal-of-sorcerers-thousand-sons",
+      "strategic-commander-thousand-sons"
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2860,7 +2866,7 @@
     },
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2932,7 +2938,7 @@
     },
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2976,7 +2982,7 @@
     "points": [
       {
         "models": 1,
-        "cost": 305
+        "cost": 285
       }
     ],
     "keywords": [
@@ -3000,7 +3006,7 @@
     },
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -3053,13 +3059,13 @@
     "points": [
       {
         "models": 1,
-        "cost": 320,
+        "cost": 310,
         "unit_count_min": 1,
         "unit_count_max": 2
       },
       {
         "models": 1,
-        "cost": 340,
+        "cost": 330,
         "unit_count_min": 3,
         "unit_count_max": null
       }
@@ -3084,7 +3090,7 @@
     },
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -3155,7 +3161,7 @@
     "points": [
       {
         "models": 10,
-        "cost": 115
+        "cost": 105
       }
     ],
     "keywords": [
@@ -3180,7 +3186,7 @@
     },
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -3274,7 +3280,7 @@
     },
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
