@@ -758,14 +758,22 @@
       }
     },
     "scope": {
-      "duration": "one-use"
+      "duration": "permanent"
     },
     "unit_ids": [
       "inquisitorial-agents"
     ],
     "ability_type": "unit",
-    "behavior": "activated",
-    "faction_id": "agents-of-the-imperium"
+    "behavior": "reactive",
+    "faction_id": "agents-of-the-imperium",
+    "trigger": {
+      "event": "phase-started",
+      "optional": true
+    },
+    "usage": {
+      "frequency": "n-per-battle",
+      "count": 1
+    }
   },
   {
     "ability_id": "inquisitorial-henchmen-agents-of-the-imperium",

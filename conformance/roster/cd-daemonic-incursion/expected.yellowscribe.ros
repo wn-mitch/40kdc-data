@@ -42,8 +42,7 @@
             </profile>
             <profile name="Virulent Blessing (Psychic)" typeName="Abilities">
               <characteristics>
-                <characteristic name="Description">During the Fight phase, until the end of the phase:
-  - Select up to one enemy unit within 24" of this model visible to this model. If the target unit is the same unit as the selected unit, add 1 to friendly NURGLE LEGIONES DAEMONICA units' Damage characteristic.</characteristic>
+                <characteristic name="Description">At the start of the Fight phase, you can use this ability, until the end of the phase, select up to one enemy unit within 24" of this model visible to this model. If the target unit is the same unit as the selected unit, add 1 to friendly NURGLE LEGIONES DAEMONICA units' Damage characteristic.</characteristic>
               </characteristics>
             </profile>
             <profile name="Deep Strike" typeName="Abilities">
