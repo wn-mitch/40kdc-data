@@ -36,7 +36,7 @@
       },
       {
         "unitId": "daemon-prince-of-khorne",
-        "nextCopyCost": 200,
+        "nextCopyCost": 180,
         "affordable": true
       }
     ]
@@ -106,7 +106,7 @@
       },
       {
         "unitId": "daemon-prince-of-khorne",
-        "nextCopyCost": 200,
+        "nextCopyCost": 180,
         "affordable": false
       }
     ]
@@ -139,7 +139,7 @@
       {
         "unitId": "goremongers",
         "nextCopyCost": 70,
-        "affordable": false
+        "affordable": true
       },
       {
         "unitId": "chaos-spawn",
@@ -185,7 +185,7 @@
       },
       {
         "unitId": "daemon-prince-of-khorne",
-        "nextCopyCost": 200,
+        "nextCopyCost": 180,
         "affordable": true
       }
     ]
@@ -236,12 +236,12 @@
     "expected": [
       {
         "unitId": "exaction-squad",
-        "nextCopyCost": 90,
+        "nextCopyCost": 80,
         "affordable": true
       },
       {
         "unitId": "vindicare-assassin",
-        "nextCopyCost": 110,
+        "nextCopyCost": 100,
         "affordable": true
       }
     ]

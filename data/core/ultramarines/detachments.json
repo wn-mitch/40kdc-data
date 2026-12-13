@@ -24,8 +24,7 @@
     },
     "detachment_points": 3,
     "force_dispositions": [
-      "priority-assets",
-      "take-and-hold"
+      "priority-assets"
     ],
     "restrictions": {
       "required_keywords": [
@@ -67,8 +66,7 @@
     },
     "detachment_points": 3,
     "force_dispositions": [
-      "priority-assets",
-      "take-and-hold"
+      "priority-assets"
     ],
     "external_refs": [
       {

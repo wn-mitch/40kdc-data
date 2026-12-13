@@ -4,7 +4,7 @@
     "name": "kustom force field",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -44,7 +44,7 @@
     "name": "blastajet force field",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -152,7 +152,7 @@
     "name": "Paired Krumpas",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     }
   },
   {
@@ -166,7 +166,7 @@
     "name": "Pulsa Rokkit (Once per battle, per unit)",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     }
   }
 ]

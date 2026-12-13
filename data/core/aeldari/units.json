@@ -67,7 +67,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -138,7 +138,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -186,12 +186,12 @@
     "points": [
       {
         "models": 5,
-        "cost": 75
+        "cost": 70
       },
       {
         "models": 6,
         "models_max": 10,
-        "cost": 145
+        "cost": 130
       }
     ],
     "keywords": [
@@ -234,7 +234,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -282,7 +282,7 @@
     "points": [
       {
         "models": 1,
-        "cost": 120
+        "cost": 110
       }
     ],
     "keywords": [
@@ -311,14 +311,15 @@
       "the-staff-of-ulthamar-and-witchblade"
     ],
     "ability_ids": [
-      "diviner-of-futures-aeldari",
       "doom-aeldari",
       "leader",
-      "battle-focus-aeldari"
+      "battle-focus-aeldari",
+      "strategic-commander-aeldari",
+      "tactical-leader-aeldari"
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -399,7 +400,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -502,7 +503,7 @@
     },
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -578,7 +579,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -622,19 +623,19 @@
       {
         "models": 6,
         "models_max": 13,
-        "cost": 140
+        "cost": 125
       },
       {
         "models": 6,
-        "cost": 140
+        "cost": 125
       },
       {
         "models": 7,
-        "cost": 140
+        "cost": 125
       },
       {
         "models": 8,
-        "cost": 140
+        "cost": 125
       }
     ],
     "keywords": [
@@ -694,7 +695,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -758,7 +759,15 @@
     "points": [
       {
         "models": 1,
-        "cost": 150
+        "cost": 140,
+        "unit_count_min": 1,
+        "unit_count_max": 2
+      },
+      {
+        "models": 1,
+        "cost": 150,
+        "unit_count_min": 3,
+        "unit_count_max": null
       }
     ],
     "keywords": [
@@ -802,7 +811,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -875,13 +884,14 @@
     "ability_ids": [
       "aspect-training-aeldari",
       "leader",
-      "path-of-command-aeldari",
       "superlative-strategist-aeldari",
-      "battle-focus-aeldari"
+      "battle-focus-aeldari",
+      "strategic-commander-aeldari",
+      "tactical-leader-aeldari"
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -983,7 +993,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1093,7 +1103,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1141,7 +1151,7 @@
     "points": [
       {
         "models": 1,
-        "cost": 135
+        "cost": 125
       }
     ],
     "keywords": [
@@ -1177,7 +1187,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1267,7 +1277,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1369,7 +1379,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1451,7 +1461,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1530,7 +1540,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1570,7 +1580,7 @@
     "points": [
       {
         "models": 1,
-        "cost": 65
+        "cost": 60
       }
     ],
     "keywords": [
@@ -1608,7 +1618,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1682,11 +1692,12 @@
         "id": "scouts",
         "value": 7
       },
-      "battle-focus-aeldari"
+      "battle-focus-aeldari",
+      "strategic-commander-aeldari"
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1768,7 +1779,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1846,7 +1857,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1886,7 +1897,7 @@
     "points": [
       {
         "models": 1,
-        "cost": 105
+        "cost": 95
       }
     ],
     "keywords": [
@@ -1926,7 +1937,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1965,7 +1976,7 @@
     "points": [
       {
         "models": 1,
-        "cost": 100
+        "cost": 90
       }
     ],
     "keywords": [
@@ -1999,7 +2010,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2038,7 +2049,7 @@
     "points": [
       {
         "models": 5,
-        "cost": 75
+        "cost": 70
       },
       {
         "models": 6,
@@ -2088,7 +2099,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2188,7 +2199,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2277,7 +2288,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2356,7 +2367,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2436,7 +2447,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2514,7 +2525,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2553,7 +2564,7 @@
     "points": [
       {
         "models": 1,
-        "cost": 155
+        "cost": 140
       }
     ],
     "keywords": [
@@ -2590,7 +2601,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2673,7 +2684,6 @@
         "id": "deadly-demise",
         "value": "D6"
       },
-      "point-blank-devastation-aeldari",
       {
         "id": "scattershield-aeldari",
         "wargear": "scattershield"
@@ -2687,11 +2697,12 @@
         "id": "damaged-objective-control",
         "value": 5
       },
-      "battle-focus-aeldari"
+      "battle-focus-aeldari",
+      "relentless-fusillade-aeldari"
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2785,7 +2796,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2851,7 +2862,7 @@
     "points": [
       {
         "models": 5,
-        "cost": 95,
+        "cost": 90,
         "unit_count_min": 1,
         "unit_count_max": 2
       },
@@ -2864,7 +2875,7 @@
       },
       {
         "models": 5,
-        "cost": 110,
+        "cost": 105,
         "unit_count_min": 3,
         "unit_count_max": null
       },
@@ -2916,7 +2927,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2994,7 +3005,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -3079,7 +3090,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -3154,7 +3165,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -3249,7 +3260,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -3322,7 +3333,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -3414,7 +3425,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -3503,7 +3514,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -3584,7 +3595,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -3660,7 +3671,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -3709,27 +3720,27 @@
     "points": [
       {
         "models": 5,
-        "cost": 105,
+        "cost": 100,
         "unit_count_min": 1,
         "unit_count_max": 2
       },
       {
         "models": 6,
         "models_max": 10,
-        "cost": 200,
+        "cost": 190,
         "unit_count_min": 1,
         "unit_count_max": 2
       },
       {
         "models": 5,
-        "cost": 125,
+        "cost": 120,
         "unit_count_min": 3,
         "unit_count_max": null
       },
       {
         "models": 6,
         "models_max": 10,
-        "cost": 220,
+        "cost": 210,
         "unit_count_min": 3,
         "unit_count_max": null
       }
@@ -3773,7 +3784,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -3872,7 +3883,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -3963,7 +3974,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -4031,7 +4042,7 @@
     "points": [
       {
         "models": 1,
-        "cost": 115
+        "cost": 105
       }
     ],
     "keywords": [
@@ -4073,7 +4084,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -4112,7 +4123,7 @@
     "points": [
       {
         "models": 3,
-        "cost": 90
+        "cost": 85
       },
       {
         "models": 4,
@@ -4157,7 +4168,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -4231,7 +4242,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -4331,7 +4342,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -4404,7 +4415,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -4483,7 +4494,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -4558,7 +4569,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -4597,13 +4608,13 @@
     "points": [
       {
         "models": 1,
-        "cost": 165,
+        "cost": 155,
         "unit_count_min": 1,
         "unit_count_max": 2
       },
       {
         "models": 1,
-        "cost": 195,
+        "cost": 185,
         "unit_count_min": 3,
         "unit_count_max": null
       }
@@ -4649,7 +4660,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -4725,12 +4736,13 @@
       "indomitable-strength-of-will-aeldari",
       "leader",
       "deep-strike",
-      "path-of-command-aeldari",
-      "battle-focus-aeldari"
+      "battle-focus-aeldari",
+      "strategic-commander-aeldari",
+      "tactical-leader-aeldari"
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -4826,7 +4838,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -4926,7 +4938,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -5029,7 +5041,7 @@
     },
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -5105,7 +5117,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -5192,7 +5204,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -5269,7 +5281,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -5307,7 +5319,7 @@
     "points": [
       {
         "models": 1,
-        "cost": 160
+        "cost": 145
       }
     ],
     "keywords": [
@@ -5345,7 +5357,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -5443,7 +5455,7 @@
     },
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -5529,7 +5541,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -5567,12 +5579,12 @@
     "points": [
       {
         "models": 2,
-        "cost": 90
+        "cost": 80
       },
       {
         "models": 3,
         "models_max": 4,
-        "cost": 180
+        "cost": 160
       }
     ],
     "keywords": [
@@ -5610,7 +5622,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -5678,17 +5690,17 @@
     "ability_ids": [
       "leader",
       "overlord-aeldari",
-      "reborn-mastermind-aeldari",
       {
         "id": "shadow-field-aeldari",
         "wargear": "shadow-field"
       },
       "battle-focus-aeldari",
-      "disparate-paths-aeldari"
+      "disparate-paths-aeldari",
+      "tactical-leader-aeldari"
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -5767,7 +5779,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -5840,7 +5852,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -5884,20 +5896,20 @@
     "points": [
       {
         "models": 5,
-        "cost": 85
+        "cost": 75
       },
       {
         "models": 6,
-        "cost": 100
+        "cost": 90
       },
       {
         "models": 7,
         "models_max": 11,
-        "cost": 190
+        "cost": 175
       },
       {
         "models": 12,
-        "cost": 205
+        "cost": 180
       }
     ],
     "keywords": [
@@ -5936,7 +5948,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -6061,7 +6073,7 @@
     },
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -6143,7 +6155,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -6216,7 +6228,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -6305,14 +6317,15 @@
         "value": 6
       },
       "battle-focus-aeldari",
-      "disparate-paths-aeldari"
+      "disparate-paths-aeldari",
+      "acrobatic-escape-aeldari"
     ],
     "transport_capacity": {
       "capacity": 6
     },
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -6390,7 +6403,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "game_modes": [
       "combat-patrol"
@@ -6473,7 +6486,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "game_modes": [
       "combat-patrol"
@@ -6538,7 +6551,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "game_modes": [
       "combat-patrol"
@@ -6607,7 +6620,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "game_modes": [
       "combat-patrol"
@@ -6659,6 +6672,11 @@
     "faction_keywords": [
       "Asuryani"
     ],
+    "base_size_mm": {
+      "shape": "oval",
+      "width": 75,
+      "length": 42
+    },
     "model_count": {
       "min": 1,
       "max": 1
@@ -6676,7 +6694,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -6760,6 +6778,11 @@
     "faction_keywords": [
       "Asuryani"
     ],
+    "base_size_mm": {
+      "shape": "oval",
+      "width": 75,
+      "length": 42
+    },
     "model_count": {
       "min": 3,
       "max": 6
@@ -6780,7 +6803,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -6842,6 +6865,11 @@
     "faction_keywords": [
       "Asuryani"
     ],
+    "base_size_mm": {
+      "shape": "oval",
+      "width": 75,
+      "length": 42
+    },
     "model_count": {
       "min": 1,
       "max": 1
@@ -6867,7 +6895,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -6921,6 +6949,11 @@
     "faction_keywords": [
       "Asuryani"
     ],
+    "base_size_mm": {
+      "shape": "oval",
+      "width": 75,
+      "length": 42
+    },
     "model_count": {
       "min": 1,
       "max": 1
@@ -6939,7 +6972,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,

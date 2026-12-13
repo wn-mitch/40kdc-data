@@ -1140,6 +1140,22 @@
     }
   },
   {
+    "name": "adeptus-astartes/blood-angels-chaplain-with-jump-pack",
+    "args": {
+      "unitId": "blood-angels-chaplain-with-jump-pack",
+      "factionId": "adeptus-astartes"
+    },
+    "expected": {
+      "models": {
+        "Blood Angels Chaplain with Jump Pack": 1
+      },
+      "counts": {
+        "crozius-arcanum-blood-angels-chaplain-with-jump-pack": 1,
+        "inferno-pistol": 1
+      }
+    }
+  },
+  {
     "name": "adeptus-astartes/blood-claws",
     "args": {
       "unitId": "blood-claws",
@@ -1558,10 +1574,29 @@
       "counts": {
         "bolt-pistol": 9,
         "bolt-rifle": 5,
-        "close-combat-weapon": 5,
         "heavy-bolt-pistol": 1,
+        "knives-and-fists": 5,
         "master-crafted-power-weapon-crusader-squad": 1,
         "neophyte-chainsword": 4
+      }
+    }
+  },
+  {
+    "name": "adeptus-astartes/damned-legionnaires",
+    "args": {
+      "unitId": "damned-legionnaires",
+      "factionId": "adeptus-astartes"
+    },
+    "expected": {
+      "models": {
+        "Legionnaire": 9,
+        "Legionnaire Sergeant": 1
+      },
+      "counts": {
+        "bolt-pistol-damned-legionnaires": 10,
+        "boltgun-damned-legionnaires": 9,
+        "chainsword-damned-legionnaires": 1,
+        "spectral-weapon": 9
       }
     }
   },
@@ -3296,15 +3331,15 @@
     },
     "expected": {
       "models": {
-        "Kill Team Heavy Intercessor with Jump Pack": 4,
-        "Kill Team Intercessor with Jump Pack": 5,
+        "Kill Team Heavy Intercessor with Jump Pack": 5,
+        "Kill Team Intercessor with Jump Pack": 4,
         "Kill Team Sergeant with Jump Pack": 1
       },
       "counts": {
-        "assault-bolters": 4,
-        "ceramite-fists": 4,
-        "chainsword": 6,
-        "heavy-bolt-pistol": 6
+        "assault-bolters": 5,
+        "ceramite-fists": 5,
+        "chainsword": 5,
+        "heavy-bolt-pistol": 5
       }
     }
   },
@@ -3935,7 +3970,9 @@
       "models": {
         "Shield-Captain": 1
       },
-      "counts": {}
+      "counts": {
+        "eternity-pattern-paragon-blade": 1
+      }
     }
   },
   {
@@ -12215,8 +12252,8 @@
         "Noise Marine": 5
       },
       "counts": {
-        "close-combat-weapon-noise-marines": 5,
-        "sonic-blaster": 5
+        "close-combat-weapon-noise-marines": 6,
+        "sonic-blaster": 6
       }
     }
   },
@@ -17761,7 +17798,7 @@
       "counts": {
         "scything-wings": 1,
         "stinger-salvoes": 1,
-        "twin-stranglethorn-cannon": 1
+        "stranglethorn-cannon-harpy": 1
       }
     }
   },

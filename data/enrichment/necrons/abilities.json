@@ -68,7 +68,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "b7b9215712f306bfac5281a264b13a03809c40d716cc2cf8ea5f83148a4a2162",
     "version": "2025-q3",
@@ -133,7 +133,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "bc7c71242fceef1a0da5a7d8bcd4e48ae9ed81bcbf185c7e32a3965ed4ed7563",
     "version": "2025-q3",
@@ -177,7 +177,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "24969c5b3bd1352a47e03a60a29a3594266105ac21eb3c9fb06702f8153450d7",
     "version": "2025-q3",
@@ -216,7 +216,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "43ce488041d88b991f5a72ab4c86163ac7e363328f74857e345f18d9db8bb1d1",
     "version": "2025-q3",
@@ -262,7 +262,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "0b2075a9a2a48e728898d89eeb343ebeae36289d8c1891dfcf72cc757b078596",
     "version": "2025-q3",
@@ -314,7 +314,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "c4916c0016954bb6112fb853ed3588c8150b3ed52105bb1ff239c3da65601a9e",
     "version": "2025-q3",
@@ -374,7 +374,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "e4b360f0b9ab91d0441f948615317740b876b78471a5bfe72251beb31916b320",
     "version": "2025-q3",
@@ -411,7 +411,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "9eeb89c7ac70613467662aa899f39d1a9d4beca0c318bc3b0daa253d9d21620a",
     "version": "2025-q3",
@@ -493,7 +493,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "effbc645b4ac5198419a7d7da7c40d21c0ca805fc1e4b7c2d9df1ef82be85009",
     "version": "2025-q3",
@@ -524,7 +524,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "503674315e8ad216a985be19499eb064439784f12e05865af14eb05f9c221fd9",
     "version": "2025-q3",
@@ -626,72 +626,12 @@
     }
   },
   {
-    "ability_id": "my-will-be-done-necrons",
-    "name": "My Will Be Done",
-    "authored_by": "40kdc-community",
-    "game_version": {
-      "edition": "11th",
-      "dataslate": "2026-10-14"
-    },
-    "source_digest": "98fc5d0ec136db92dbaf4239c7ea51df203850797714bd06c55387dada576772",
-    "version": "2025-q3",
-    "effect": {
-      "type": "conditional",
-      "condition": {
-        "type": "matches",
-        "parameters": {
-          "subject": "this-unit",
-          "filter": {
-            "has_ability": [
-              "my-will-be-done-necrons"
-            ]
-          }
-        }
-      },
-      "effect": {
-        "type": "cost-modifier",
-        "target": "this-unit",
-        "modifier": {
-          "of": "stratagem",
-          "operation": "decrease",
-          "amount": 1,
-          "applies_to": "the-triggering-use"
-        }
-      }
-    },
-    "scope": {
-      "duration": "permanent"
-    },
-    "unit_ids": [
-      "overlord",
-      "overlord-with-translocation-shroud"
-    ],
-    "ability_type": "unit",
-    "behavior": "reactive",
-    "faction_id": "necrons",
-    "trigger": {
-      "event": "targets-selected",
-      "subject": {
-        "owner": "friendly"
-      },
-      "filter": {
-        "kind": "stratagem"
-      },
-      "object": "this-unit",
-      "optional": true
-    },
-    "usage": {
-      "frequency": "once-per-battle-round",
-      "per": "army"
-    }
-  },
-  {
     "ability_id": "implacable-resilience-necrons",
     "name": "Implacable Resilience",
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "8345cb8d1ba9fb3d1a909a511f4f84c0fd5b2026060b5f8f36a7ac8eb243da18",
     "version": "2025-q3",
@@ -759,7 +699,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "c64a6f4206c33c6a344be4c1ada4fc0709482d3edcdededf9d0f02fb0ef4018c",
     "version": "2025-q3",
@@ -806,7 +746,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "1df09188b583a891860a98acca2b5ad559a47dd608e31a2d60032526f3b51a7b",
     "version": "2025-q3",
@@ -892,7 +832,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "78318589ec8dfbfb9faaa19678ec777d3da21bc880d26d21b5d00e2ea3a705e8",
     "version": "2025-q3",
@@ -928,7 +868,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "2327d45739acd10eed065fd86b1db647ef2a40f030a8d1d3d92cf26128643d4a",
     "version": "2025-q3",
@@ -1008,7 +948,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "d457641b3506d959aaafe54d4380a1930848ae43182b41d313cd003fbdb04f88",
     "version": "2025-q3",
@@ -1054,7 +994,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "0193b859391243a8b5824f0ad948624523d1b24400d10aa076ef498e5dbd01ca",
     "version": "2025-q3",
@@ -1155,7 +1095,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "1545c90cfb63f65ec730baa49e7e86ca1de6ce9418992b2786c27ed57fa43a81",
     "version": "2025-q3",
@@ -1316,7 +1256,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "3802be282f8a7d0c41d4f7083446a02363003fe334692e8049d6af004b006303",
     "version": "2025-q3",
@@ -1384,7 +1324,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "b21d7a9f273e80b3faa66d4517e014803f239f8078fe784ffe225e3fc9d5ee3a",
     "version": "2025-q3",
@@ -1427,7 +1367,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "071d01584806666355bbae334684b453f7f226d22fde041d6ea9634ef576073b",
     "version": "2025-q3",
@@ -1461,7 +1401,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "44952704aa874fc3cf4d82564f2cab6b351dcf7851d13989b385480a11fcf9b9",
     "version": "2025-q3",
@@ -1489,7 +1429,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "9ab9ca64e01adf297238cd87223c2c815cd96ecb3931692026669bddd30b937e",
     "version": "2025-q3",
@@ -1560,7 +1500,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "1262681205ba570c0276d80c6e47feee4730036a10ca6acac91b7811915941a2",
     "version": "2025-q3",
@@ -1620,7 +1560,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "188485e867a728dc6fc208d46e1ae38fa9db5c0320ec987babef3e6b5e53b7e2",
     "version": "2025-q3",
@@ -1717,7 +1657,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "d68a9d6a42aecda5bdb9cce63d54aad20442f9a56a28a969236f78ba057a23a4",
     "version": "2025-q3",
@@ -1838,7 +1778,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "657aa7db2a0e921f19d0ade90710357a7b3e97e1324221c43d82a46144a6518a",
     "version": "2025-q3",
@@ -1882,7 +1822,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "c2a52923e2c59a15ddaf1012389f7a1314a5714bce46fc613340bd5f8169890a",
     "version": "2025-q3",
@@ -2006,7 +1946,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "ab5b3f884390193d31259d607c0d00ef7de50bdb8a7c52651757257fb30bd35b",
     "version": "2025-q3",
@@ -2050,7 +1990,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "7529d88651ce9476d91f5bea9dcceac37007bf2a5c42e91551f9618702f26ce5",
     "version": "2025-q3",
@@ -2140,7 +2080,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "4ec021f1592892caf4a2fd860d4e96b9d22654788d8c8819dd23535433fb98eb",
     "version": "2025-q3",
@@ -2267,7 +2207,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "7bea022924b2f05b9989670ef25363f66eddc58f9f7d7b15ced4897967c8b785",
     "version": "2025-q3",
@@ -2342,71 +2282,12 @@
     }
   },
   {
-    "ability_id": "grand-strategist-necrons",
-    "name": "Grand Strategist",
-    "authored_by": "40kdc-community",
-    "game_version": {
-      "edition": "11th",
-      "dataslate": "2026-10-14"
-    },
-    "source_digest": "c854a368d449138189de6f6b20d2837404d478196ecd791f1bba0844dcabf804",
-    "version": "2025-q3",
-    "effect": {
-      "type": "conditional",
-      "condition": {
-        "type": "matches",
-        "parameters": {
-          "subject": "this-model",
-          "filter": {
-            "state": "on-battlefield"
-          }
-        }
-      },
-      "effect": {
-        "type": "cp-gain",
-        "target": "this-model",
-        "modifier": {
-          "amount": 1
-        }
-      }
-    },
-    "scope": {
-      "duration": "permanent"
-    },
-    "unit_ids": [
-      "imotekh-the-stormlord"
-    ],
-    "ability_type": "unit",
-    "behavior": "reactive",
-    "faction_id": "necrons",
-    "trigger": {
-      "event": "phase-started",
-      "condition": {
-        "operator": "and",
-        "operands": [
-          {
-            "type": "phase-is",
-            "parameters": {
-              "phase": "command"
-            }
-          },
-          {
-            "type": "player-turn-is",
-            "parameters": {
-              "turn": "your-turn"
-            }
-          }
-        ]
-      }
-    }
-  },
-  {
     "ability_id": "lord-of-the-storm-necrons",
     "name": "Lord of the Storm",
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "44bae740feb416cd23f9038776aec447588b957b22f0a8df4ca569ef328c4ccc",
     "version": "2025-q3",
@@ -2507,7 +2388,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "46d29e0e48a3546ebc70e467f27392e0781964e5a29adc9538a058ece080377d",
     "version": "2025-q3",
@@ -2671,7 +2552,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "8345cb8d1ba9fb3d1a909a511f4f84c0fd5b2026060b5f8f36a7ac8eb243da18",
     "version": "2025-q3",
@@ -2704,7 +2585,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "0f089cc0cdb724d8b82b054367e001437da3a4a27dab7491429b69e763da6aba",
     "version": "2025-q3",
@@ -2752,7 +2633,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "72ecc68d759353289e7244ebead6190b225295cec316d18739e0fc7fe4816488",
     "version": "2025-q3",
@@ -2796,7 +2677,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "cd1d0780dd16f5f805fbd3a0318a2e0b481a67f94090b9e8a1ea7d41260f1974",
     "version": "2025-q3",
@@ -2842,7 +2723,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "84b2a9927a58502ace9cb416e50b285151079542666844469af11ce893cd6ad2",
     "version": "2025-q3",
@@ -2948,7 +2829,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "8eb8da895c368c8d57e54c25cb6012f96aa5a0134c9950533cbf40c1229c1984",
     "version": "2025-q3",
@@ -3010,7 +2891,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "1932a9069a89679fec8c06bb0995adab086eddeb56e983cbdfab4519f04a5538",
     "version": "2025-q3",
@@ -3119,7 +3000,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "9c4a622f0fb7a7b0d45d02a12ba5fb0f0a0434e06c79db71aa1fdb7e3fe5be52",
     "version": "2025-q3",
@@ -3306,7 +3187,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "58e7830f70870f21395379faa1cc1d654bec2dfa2468842c2af1bf70678f3906",
     "version": "2025-q3",
@@ -3387,7 +3268,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "2532e89cdf72e6624268b7b1afa2e43e69044b0ccf057389c6d46aee1dc0756b",
     "version": "2025-q3",
@@ -3448,7 +3329,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "c39cdb32ca0b3ddee2a075917f57e010105100e9b3e0407be6bd9ae1e183ef74",
     "version": "2025-q3",
@@ -3608,7 +3489,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "f5a64622e6cd403ef5f35acc0401d5c896b9c1765b97aab8006029006160d017",
     "version": "2025-q3",
@@ -3657,7 +3538,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "957eb6f3ba00c6abb48191bec1bf0e05a1690a4b314b30bd38d88c22fbfa9dcb",
     "version": "2025-q3",
@@ -3709,7 +3590,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "dd76de5a07e0bf67ffaccdaa734506bc65653bd31c14ee668f5e21a1b6c280f9",
     "version": "2025-q3",
@@ -3785,7 +3666,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "pre-launch-provisional"
     },
     "source_digest": "a656846895ab39c3c384afb5f1b4c5fcf7645d87a033330779db861c241d11ca",
     "version": "2025-q3",
@@ -3914,7 +3795,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "19644ebb736de2c0ed5a26b909179b37e29264b16184edda2763a7a2d087dec2",
     "version": "2025-q3",
@@ -3964,7 +3845,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "da8c199b7897c8b10b0bd73611408a42bf21404cd04e7c2cb92a347f040de32e",
     "version": "2025-q3",
@@ -4029,7 +3910,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "74be20d332e231f86d0e8d05671fc0425420bec2253f9d382f34e2212eeaf682",
     "version": "2025-q3",
@@ -4087,7 +3968,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "b162f2494d93b2d5af00476245104f0c92b48a92332cfd71e6381d47de092ec5",
     "version": "2025-q3",
@@ -4137,7 +4018,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "6f41300632ae4fa7baad61f48d628e025072fad9c862bd4df2672afeb365c650",
     "version": "2025-q3",
@@ -4226,7 +4107,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "9f84ff75c18ebf9fd524895ef2d5eb5ed9dba6e6830ac076a7345e79de9bdb58",
     "version": "2025-q3",
@@ -4291,7 +4172,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "a6b836b66e9b8cac189ca3cadc8440671f90e8cef493eb944d4bc4f978341af0",
     "version": "2025-q3",
@@ -4334,7 +4215,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "ab683ed852af26fc103d5a036fef3371f781970cd54a571a4dd27228e322aec4",
     "version": "2025-q3",
@@ -4437,7 +4318,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "ed4911de6e9df5d27565163228e394f890e7fa851386591d050ed76b4b2d9275",
     "version": "2025-q3",
@@ -4493,7 +4374,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "f5a64622e6cd403ef5f35acc0401d5c896b9c1765b97aab8006029006160d017",
     "version": "2025-q3",
@@ -4542,7 +4423,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "fe0be1f6366ad162d1f9774232297d1a71e21bce689ccc34dca375bc1f90e6cd",
     "version": "2025-q3",
@@ -4683,7 +4564,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "1e948bded83bfbc3be17b5208299161450bc73784e9591c40264e64b4dc8a6dc",
     "version": "2025-q3",
@@ -4755,7 +4636,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "c50681b07211e08a7b09c54c22f8649d36bed803736735cf02d862e6bd0e38da",
     "version": "2025-q3",
@@ -4970,7 +4851,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "a8f1526d6d70d137521f79b1d8882e1e3e6a897199b2c2d48e481f746aed2d71",
     "version": "2025-q3",
@@ -5108,7 +4989,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "197043df8c1fb6247decf9420837a5e6f531397660cc9dc052ef62a5ba55bb15",
     "version": "2025-q3",
@@ -5167,7 +5048,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "fb8fd06161f1bcb20df204432c6f34c8a22a8367c144778613ac2c8ed3443e53",
     "version": "2025-q3",
@@ -5214,7 +5095,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "777754b3c34123e0211578ef6c03f41f5f639ea9043332c24884190da9c8852a",
     "version": "2025-q3",
@@ -5366,7 +5247,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "269a731a6aabd50772ed74658d42c6ccef7b42c63fa8aaa1db22ac3ca254f641",
     "version": "2025-q3",
@@ -5411,7 +5292,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "57fa1518d542da7d18301ae891cc4b0a4d54c588ce970b2867178cef108edade",
     "version": "2025-q3",
@@ -5449,7 +5330,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "46a3006ddf578ed500675908e9539d2bbf1adac1a9f59dc220578480075ddd2c",
     "version": "2025-q3",
@@ -5488,7 +5369,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "8e61bea5350ee78992a61f9cb9c069fe2893588c5d38049231fb9f86c1392bfe",
     "version": "2025-q3",
@@ -5538,7 +5419,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "c484b25da66b45eb564f05fa27b6401a20d8f04b2a08aae0cb6ee70bd4700bc5",
     "version": "2025-q3",
@@ -5684,7 +5565,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "41c093d5843568548eead5f923125a1f14adee95063998a6f93bded32d45d28a",
     "version": "2025-q3",
@@ -5727,7 +5608,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "a6b836b66e9b8cac189ca3cadc8440671f90e8cef493eb944d4bc4f978341af0",
     "version": "2025-q3",
@@ -5770,7 +5651,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "pre-launch-provisional"
     },
     "source_digest": "e6aa1c66abf819af5ec9fc5713117e3b5ca4ac0611420f4a2f326073e19c0f02",
     "version": "2025-q3",
@@ -5925,7 +5806,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "2518a3b4d50740fcdecf865046ada315ab0d34192e855d2f9b45e3a96d60cbc2",
     "version": "2025-q3",
@@ -5983,7 +5864,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "9f7cf4be1984a2bf62747bb6de7d49db48cb03d4d99bd2ea2cf624b0fdd4f956",
     "version": "2025-q3",
@@ -6014,7 +5895,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "d25098be14a7aa444b5245e71ef5deab69dabadb63e7c0ec22c3ed7b17d3a724",
     "version": "2025-q3",
@@ -6102,7 +5983,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "abfa251a8252ab61f89eaeffa65fcd864d9ac5a1fe0a0227e2c73f003b13e579",
     "version": "2025-q3",
@@ -6266,7 +6147,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "c577bce95fce66d478bc1bb8b2308ce1fb665e186edc697e4f31cfad42a1462d",
     "version": "2025-q3",
@@ -6294,7 +6175,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "60f6d0939cd9a666d5aa697b92173a0d0c30d31eba99dc67924a4a70c4c24b88",
     "version": "2025-q3",
@@ -6375,7 +6256,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "0b1850685c3574210374a84f2c34bff8a3bc32898acdddc6e67c497bc9f64703",
     "version": "2025-q3",
@@ -6454,7 +6335,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "ea142e0ec6a593cd6e4889123672e3761ee5bc09e3627df3eef4469aea78d75e",
     "version": "2025-q3",
@@ -6510,7 +6391,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "5f2bbdcb578761c7694a2a959d8f793ae4c123f2b5ebdb2c1f160a6009eccdd6",
     "version": "2025-q3",
@@ -6540,7 +6421,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "a3b047bf61b50feb0aeb2bfc0cea1525a45cddc35e1b3548d3fecb93fb5cd6d7",
     "version": "2025-q3",
@@ -6602,7 +6483,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "4fca3e973604298dbd1e0893936256519583a043b62989a7a74af289f8145209",
     "version": "2025-q3",
@@ -6671,7 +6552,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "35157016cc89064eee2f1358222ead56bfa9e1d3ecd4036e7df45eb1ccb16ace",
     "version": "2025-q3",
@@ -6700,7 +6581,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "c7a3c293d070c029cd4c52febc514a14ea5049b465862624c6ebd55dc4858555",
     "version": "2025-q3",
@@ -6738,7 +6619,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "fe898456a4cfd7f12c0aa62e2f2ff4a14783778abd45101d0d5d78189c5b1a5e",
     "version": "2025-q3",
@@ -6783,7 +6664,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "c052b041c7d6d41ad5763f50818888f0eb3a3f677df9b17632929cf57fbace05",
     "version": "2025-q3",
@@ -6918,7 +6799,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "c95e8dacff190860387b9c5b4d556162b6491a7123a38d1779c866746a215714",
     "version": "2025-q3",
@@ -6957,7 +6838,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "2f0b8e2baa3e1e0eaea2f33bbc81b51cdb62806318f517c28f7c796a0b17a45b",
     "version": "2025-q3",
@@ -7039,7 +6920,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "6b1cd4300c76b458d62697ea80baa35184a613d8cca9882e96517f7ff9e57f83",
     "version": "2025-q3",
@@ -7118,7 +6999,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "deed942f3eb82f1c59dc5025c257be711d9df5d294e92631e7ff66f9ee3ae19a",
     "version": "2025-q3",
@@ -7165,7 +7046,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "9179aea59303121b4ef10a88bd18b1292fa325d5bf004ff8314a7341b7a16744",
     "version": "2025-q3",
@@ -7262,7 +7143,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "a5b816ad8be7f3939d92908688ee0b997bd49de1a8c5910a5621e20fad723434",
     "version": "2025-q3",
@@ -7325,7 +7206,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "5640906c5e14d830db67a4ad7636fbdad714f801eaebba42c1ccaa331b7fc183",
     "version": "2025-q3",
@@ -7495,7 +7376,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "ccd44e6752d2a01ba4c524665e00106526bf897d5cc88bd1594af24bf013a8f6",
     "version": "2025-q3",
@@ -7583,7 +7464,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "pre-launch-provisional"
     },
     "source_digest": "bf9e594b2112b433969fc1bddb4b9a2d10ddfaa48959c89335761706a9b1b672",
     "version": "2025-q3",
@@ -7686,7 +7567,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "pre-launch-provisional"
     },
     "source_digest": "6d3053ec0533ef0c21d97d8391ec8d0f8a4e3a284d3f9c194c528b9cc2c3fe10",
     "version": "2025-q3",
@@ -7797,7 +7678,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "df4c13f072d888ef4a6125eb2e6cc84c55d7eecda24c7672abb7651dfe8f3492",
     "version": "2025-q3",
@@ -7915,7 +7796,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "85b9290849a5e4b45497a3e877007953a5003b0ed6ac1b48b36d8552bf58934d",
     "version": "2025-q3",
@@ -7992,7 +7873,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "1cfea78402a545f07f27b5b5c86c87b24f9e54c8184b09efaad8f3af093bf345",
     "version": "2025-q3",
@@ -8150,7 +8031,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "55e3e1cf2ee02c2c56850022eedbba3fe846c0194dc5b6e0408fb761baf55ffd",
     "version": "2025-q3",
@@ -8195,7 +8076,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "pre-launch-provisional"
     },
     "unit_ids": [
       "amonhotekhs-guard-skorpekh-destroyers"
@@ -8232,7 +8113,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [
       "amonhotekhs-guard-canoptek-scarab-swarms"
@@ -8274,7 +8155,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [
       "overlord-amonhotekh"
@@ -8347,7 +8228,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "necrons",
@@ -8411,7 +8292,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "necrons",
@@ -8475,7 +8356,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "necrons",
@@ -8583,7 +8464,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "necrons",
@@ -8667,7 +8548,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "necrons",
@@ -8709,7 +8590,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "necrons",
@@ -8794,7 +8675,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "necrons",
@@ -8882,7 +8763,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "necrons",
@@ -9017,7 +8898,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "necrons",
@@ -9050,7 +8931,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "necrons",
@@ -9091,7 +8972,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "necrons",
@@ -9153,7 +9034,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "necrons",
@@ -9267,7 +9148,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "necrons",
@@ -9335,7 +9216,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "necrons",
@@ -9403,7 +9284,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [
       "the-silent-king"
@@ -9455,7 +9336,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [
       "tesseract-vault"
@@ -9529,7 +9410,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "necrons",
@@ -9614,7 +9495,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "necrons",
@@ -9667,7 +9548,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "necrons",
@@ -9693,7 +9574,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "necrons",
@@ -9747,7 +9628,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "necrons",
@@ -9772,7 +9653,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "necrons",
@@ -9815,7 +9696,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "necrons",
@@ -9872,7 +9753,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "necrons",
@@ -9930,7 +9811,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "necrons",
@@ -9982,7 +9863,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "necrons",
@@ -10025,7 +9906,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "necrons",
@@ -10050,7 +9931,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "necrons",
@@ -10095,7 +9976,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "necrons",
@@ -10121,7 +10002,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "necrons",
@@ -10172,7 +10053,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "necrons",
@@ -10211,7 +10092,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "necrons",
@@ -10254,7 +10135,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "necrons",
@@ -10318,7 +10199,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "necrons",
@@ -10348,7 +10229,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "necrons",
@@ -10388,7 +10269,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "necrons",
@@ -10552,7 +10433,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "necrons",
@@ -10607,7 +10488,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "necrons",
@@ -10653,7 +10534,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "necrons",
@@ -10686,7 +10567,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "necrons",
@@ -10723,7 +10604,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "necrons",
@@ -10760,7 +10641,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "necrons",
@@ -10810,7 +10691,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "necrons",
@@ -10837,7 +10718,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "necrons",
@@ -10874,7 +10755,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "necrons",
@@ -10927,7 +10808,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "necrons",
@@ -10971,7 +10852,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "necrons",
@@ -11001,7 +10882,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "necrons",
@@ -11073,7 +10954,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "necrons",
@@ -11105,7 +10986,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "necrons",
@@ -11178,7 +11059,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "necrons",
@@ -11210,7 +11091,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "necrons",
@@ -11299,7 +11180,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "necrons",
@@ -11366,7 +11247,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "necrons",
@@ -11407,7 +11288,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "necrons",
@@ -11448,7 +11329,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "necrons",
@@ -11492,7 +11373,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "necrons",
@@ -11533,7 +11414,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "necrons",
@@ -11568,7 +11449,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "necrons",
@@ -11593,7 +11474,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "necrons",
@@ -11638,7 +11519,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "necrons",
@@ -11741,7 +11622,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "necrons",
@@ -11770,7 +11651,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "necrons",
@@ -11820,7 +11701,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "necrons",
@@ -11909,7 +11790,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "necrons",
@@ -11976,7 +11857,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "necrons",
@@ -12046,7 +11927,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "necrons",
@@ -12114,7 +11995,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "necrons",
@@ -12201,7 +12082,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "necrons",
@@ -12273,7 +12154,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "necrons",
@@ -12371,7 +12252,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "necrons",
@@ -12406,7 +12287,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "necrons",
@@ -12435,7 +12316,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "necrons",
@@ -12470,7 +12351,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "necrons",
@@ -12509,7 +12390,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "necrons",
@@ -12546,7 +12427,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [
       "amonhotekhs-guard-canoptek-scarab-swarms",
@@ -12646,7 +12527,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "necrons",
@@ -12749,7 +12630,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "necrons",
@@ -12815,7 +12696,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "necrons",
@@ -12866,7 +12747,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "necrons",
@@ -12962,7 +12843,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "necrons",
@@ -13032,7 +12913,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "necrons",
@@ -13079,7 +12960,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "necrons",
@@ -13113,7 +12994,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "necrons",
@@ -13145,7 +13026,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "necrons",
@@ -13233,7 +13114,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "necrons",
@@ -13331,7 +13212,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "necrons",
@@ -13403,7 +13284,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "necrons",
@@ -13464,7 +13345,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [
       "amonhotekhs-guard-necron-warriors"
@@ -13502,7 +13383,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "necrons",
@@ -13548,7 +13429,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "necrons",
@@ -13587,7 +13468,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "necrons",
@@ -13663,7 +13544,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "necrons",
@@ -13698,7 +13579,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "necrons",
@@ -13752,7 +13633,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "necrons",
@@ -13822,7 +13703,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "necrons",
@@ -13858,7 +13739,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [
       "amonhotekhs-guard-skorpekh-destroyers"
@@ -13920,7 +13801,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "necrons",
@@ -13981,5 +13862,92 @@
       "object": "model-in-this-unit"
     },
     "source_digest": "fe8f8aac55dd957482416f47bdf78f82043692783d70ac6bff5d02a1624e7234"
+  },
+  {
+    "ability_id": "strategic-commander-necrons",
+    "name": "Strategic Commander",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "unit_ids": [
+      "catacomb-command-barge",
+      "imotekh-the-stormlord",
+      "overlord",
+      "overlord-with-translocation-shroud",
+      "the-silent-king",
+      "trazyn-the-infinite"
+    ],
+    "faction_id": "necrons",
+    "detachment_id": null,
+    "ability_type": "faction",
+    "effect": {
+      "type": "conditional",
+      "condition": {
+        "operator": "and",
+        "operands": [
+          {
+            "type": "matches",
+            "parameters": {
+              "subject": "this-model",
+              "filter": {
+                "has_ability": [
+                  "strategic-commander-necrons"
+                ]
+              }
+            }
+          },
+          {
+            "type": "matches",
+            "parameters": {
+              "subject": "this-model",
+              "filter": {
+                "designated": "warlord"
+              }
+            }
+          }
+        ]
+      },
+      "effect": {
+        "type": "cp-gain",
+        "target": "this-model",
+        "modifier": {
+          "amount": 1
+        }
+      }
+    },
+    "scope": {
+      "duration": "permanent"
+    },
+    "behavior": "reactive",
+    "trigger": {
+      "event": "round-started"
+    },
+    "source_digest": "81478b3fd3fffd4e3f8908ce41012074c69c27743954b785ff7b85680bdcb3e6"
+  },
+  {
+    "ability_id": "tactical-leader-necrons",
+    "name": "Tactical Leader (Once per battle round, per army)",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "stub": true,
+    "unit_ids": [
+      "imotekh-the-stormlord",
+      "overlord",
+      "overlord-with-translocation-shroud"
+    ],
+    "faction_id": "necrons",
+    "detachment_id": null,
+    "ability_type": "unit",
+    "effect": {
+      "type": "no-effect"
+    },
+    "scope": {
+      "duration": "permanent"
+    }
   }
 ]

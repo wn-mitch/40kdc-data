@@ -4,9 +4,9 @@
     "id": "f3d4-14d4-99b2-bd9e",
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-352e-adc2-7639-d610",
-    "gameSystemRevision": 10505,
+    "gameSystemRevision": 10600,
     "library": true,
-    "revision": 10505,
+    "revision": 10600,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "categoryEntries": [
@@ -699,6 +699,13 @@
         "hidden": false,
         "targetId": "c2e2-7f4e-5a59-5be3",
         "type": "rule"
+      },
+      {
+        "name": "Strategic Commander",
+        "id": "2b4f-673c-e48b-0627",
+        "hidden": false,
+        "targetId": "8c87-9d4b-7682-b1cf",
+        "type": "rule"
       }
     ],
     "sharedRules": [
@@ -706,6 +713,12 @@
         "name": "Assigned Agents",
         "id": "c2e2-7f4e-5a59-5be3",
         "description": "Your army can include AGENTS OF THE IMPERIUM units.",
+        "hidden": false
+      },
+      {
+        "name": "Strategic Commander",
+        "id": "8c87-9d4b-7682-b1cf",
+        "description": "At the start of the battle round, while this model has the Strategic Commander ability and this model is the Warlord, you gain 1 CP.",
         "hidden": false
       }
     ],
@@ -4358,6 +4371,15 @@
             ]
           }
         ],
+        "infoLinks": [
+          {
+            "name": "Strategic Commander",
+            "id": "083d-9fac-cea7-00c1",
+            "hidden": false,
+            "targetId": "8c87-9d4b-7682-b1cf",
+            "type": "rule"
+          }
+        ],
         "modifiers": [
           {
             "field": "51b2-306e-1021-d207",
@@ -6969,7 +6991,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 100
+            "value": 90
           }
         ],
         "infoLinks": [
@@ -7149,7 +7171,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 115,
+            "value": 105,
             "conditions": [
               {
                 "childId": "e203-73dc-18d9-f390",
@@ -7843,6 +7865,13 @@
             "hidden": false,
             "targetId": "c2e2-7f4e-5a59-5be3",
             "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "7072-587d-50e6-4474",
+            "hidden": false,
+            "targetId": "8c87-9d4b-7682-b1cf",
+            "type": "rule"
           }
         ],
         "modifiers": [
@@ -8345,7 +8374,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 90
+            "value": 100
           }
         ],
         "infoLinks": [
@@ -8361,7 +8390,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 100,
+            "value": 110,
             "conditionGroups": [
               {
                 "type": "and",
@@ -8401,7 +8430,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 105,
+            "value": 115,
             "conditionGroups": [
               {
                 "type": "or",
@@ -8565,7 +8594,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 115,
+            "value": 125,
             "conditionGroups": [
               {
                 "type": "or",
@@ -11957,6 +11986,13 @@
             "hidden": false,
             "targetId": "c2e2-7f4e-5a59-5be3",
             "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "17af-073c-aee1-2361",
+            "hidden": false,
+            "targetId": "8c87-9d4b-7682-b1cf",
+            "type": "rule"
           }
         ],
         "modifiers": [
@@ -12207,20 +12243,6 @@
             ]
           },
           {
-            "name": "Power of the Rosette",
-            "id": "bb8b-4458-e0d2-41a8",
-            "hidden": false,
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities",
-            "characteristics": [
-              {
-                "name": "Description",
-                "$text": "Each time you target this unit with a Stratagem, roll one D6: on a 3+, you gain 1 CP.",
-                "typeId": "9b8f-694b-e5e-b573"
-              }
-            ]
-          },
-          {
             "name": "Authority of the Inquisition",
             "id": "c340-c154-6b90-3597",
             "hidden": false,
@@ -12230,6 +12252,20 @@
               {
                 "name": "Description",
                 "$text": "While this model is leading a unit, this unit is eligible to embark.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "Tactical Leader (Once per battle round, per army)",
+            "id": "c957-77fa-5260-00f6",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "Nothing happens.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -18307,7 +18343,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 100
+            "value": 90
           }
         ],
         "infoLinks": [
@@ -18487,7 +18523,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 115,
+            "value": 105,
             "conditions": [
               {
                 "childId": "e203-73dc-18d9-f390",
@@ -22503,7 +22539,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 110
+            "value": 100
           }
         ],
         "infoLinks": [
@@ -22683,7 +22719,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 130,
+            "value": 120,
             "conditions": [
               {
                 "childId": "e203-73dc-18d9-f390",
@@ -23065,7 +23101,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 90
+            "value": 80
           }
         ],
         "infoLinks": [
@@ -25265,7 +25301,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 90
+            "value": 80
           }
         ],
         "infoLinks": [
@@ -31062,7 +31098,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 85
+            "value": 75
           }
         ],
         "infoLinks": [
@@ -31242,7 +31278,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 95,
+            "value": 85,
             "conditions": [
               {
                 "childId": "e203-73dc-18d9-f390",
@@ -31617,7 +31653,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 85
+            "value": 75
           }
         ],
         "infoLinks": [
@@ -35868,6 +35904,13 @@
             "hidden": false,
             "targetId": "c2e2-7f4e-5a59-5be3",
             "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "353d-5476-6ade-8926",
+            "hidden": false,
+            "targetId": "8c87-9d4b-7682-b1cf",
+            "type": "rule"
           }
         ],
         "modifiers": [
@@ -36380,6 +36423,13 @@
             "targetId": "e9d4-2743-868a-a219"
           },
           {
+            "name": "Captain",
+            "id": "1731-7177-a62e-41b0",
+            "hidden": false,
+            "primary": false,
+            "targetId": "86bd-edf1-9316-2983"
+          },
+          {
             "name": "Leader",
             "id": "d5fa-4c23-f1cf-968c",
             "hidden": false,
@@ -36759,6 +36809,15 @@
                 ]
               }
             ]
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Strategic Commander",
+            "id": "a5bc-4799-0e52-6f3c",
+            "hidden": false,
+            "targetId": "8c87-9d4b-7682-b1cf",
+            "type": "rule"
           }
         ],
         "modifiers": [
@@ -37538,6 +37597,13 @@
             "hidden": false,
             "targetId": "c2e2-7f4e-5a59-5be3",
             "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "ea9a-eb40-2631-9652",
+            "hidden": false,
+            "targetId": "8c87-9d4b-7682-b1cf",
+            "type": "rule"
           }
         ],
         "modifiers": [
@@ -37785,20 +37851,6 @@
             ]
           },
           {
-            "name": "Spy Network",
-            "id": "7110-7bc4-8dff-19f0",
-            "hidden": false,
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities",
-            "characteristics": [
-              {
-                "name": "Description",
-                "$text": "You gain 1 CP.",
-                "typeId": "9b8f-694b-e5e-b573"
-              }
-            ]
-          },
-          {
             "name": "Authority of the Inquisition",
             "id": "ea0f-2e89-58d5-ac79",
             "hidden": false,
@@ -37808,6 +37860,20 @@
               {
                 "name": "Description",
                 "$text": "While this model is leading a unit, this unit is eligible to embark.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "Tactical Leader (Once per battle round, per army)",
+            "id": "b17c-ad3a-8236-ea8b",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "Nothing happens.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -38074,7 +38140,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 100
+            "value": 90
           }
         ],
         "infoLinks": [
@@ -40524,7 +40590,7 @@
           {
             "name": "Wargear 1",
             "id": "3470-2072-78fa-ad39",
-            "defaultSelectionEntryId": "250a-a5e7-bea6-77bb",
+            "defaultSelectionEntryId": "7ca0-37ea-01b7-538a",
             "hidden": false,
             "constraints": [
               {
@@ -40546,8 +40612,8 @@
             ],
             "selectionEntries": [
               {
-                "name": "Armoured hull, Auspex Array",
-                "id": "250a-a5e7-bea6-77bb",
+                "name": "None",
+                "id": "7ca0-37ea-01b7-538a",
                 "collective": true,
                 "defaultAmount": 1,
                 "hidden": false,
@@ -40555,7 +40621,32 @@
                 "type": "upgrade",
                 "constraints": [
                   {
-                    "id": "c4d3-3bbf-dd23-d400",
+                    "id": "d924-e568-5110-da5c",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "pts",
+                    "typeId": "51b2-306e-1021-d207",
+                    "value": 0
+                  }
+                ]
+              },
+              {
+                "name": "Hurricane bolter",
+                "id": "7270-3755-1e9e-c02e",
+                "collective": true,
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
+                  {
+                    "id": "dc66-f2fe-d6c1-4f8c",
                     "field": "selections",
                     "scope": "parent",
                     "shared": true,
@@ -40572,17 +40663,17 @@
                 ],
                 "entryLinks": [
                   {
-                    "name": "Armoured hull",
-                    "id": "0bad-f795-2060-3485",
+                    "name": "Hurricane bolter",
+                    "id": "c1ba-7235-5878-83ab",
                     "collective": true,
                     "defaultAmount": 1,
                     "hidden": false,
                     "import": true,
-                    "targetId": "e56f-45e7-fc59-0814",
+                    "targetId": "b638-8b43-0d40-58e7",
                     "type": "selectionEntry",
                     "constraints": [
                       {
-                        "id": "ef45-77c6-5fa3-fc9b",
+                        "id": "16d4-f1ae-f244-0cf0",
                         "field": "selections",
                         "scope": "parent",
                         "shared": true,
@@ -40590,35 +40681,7 @@
                         "value": 1
                       },
                       {
-                        "id": "b475-344c-b4ef-431a",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ]
-                  },
-                  {
-                    "name": "Auspex Array",
-                    "id": "ebf6-4c66-9bfc-55ae",
-                    "collective": true,
-                    "defaultAmount": 1,
-                    "hidden": false,
-                    "import": true,
-                    "targetId": "278b-57c3-ad6c-b8db",
-                    "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "f74a-9238-2e36-2fc4",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "min",
-                        "value": 1
-                      },
-                      {
-                        "id": "a46d-4494-a93f-a925",
+                        "id": "e4de-f82e-1fc2-0e15",
                         "field": "selections",
                         "scope": "parent",
                         "shared": true,
@@ -40634,7 +40697,7 @@
           {
             "name": "Wargear 2",
             "id": "4c24-886e-5e39-3f86",
-            "defaultSelectionEntryId": "144b-d2bc-4c91-22eb",
+            "defaultSelectionEntryId": "bd80-fe47-123c-6d10",
             "hidden": false,
             "constraints": [
               {
@@ -40656,8 +40719,8 @@
             ],
             "selectionEntries": [
               {
-                "name": "2x Blackstar rocket launcher",
-                "id": "144b-d2bc-4c91-22eb",
+                "name": "Armoured hull, Auspex Array",
+                "id": "bd80-fe47-123c-6d10",
                 "collective": true,
                 "defaultAmount": 1,
                 "hidden": false,
@@ -40665,7 +40728,7 @@
                 "type": "upgrade",
                 "constraints": [
                   {
-                    "id": "6350-4877-b58c-3cec",
+                    "id": "50fa-9546-b8f2-f8d5",
                     "field": "selections",
                     "scope": "parent",
                     "shared": true,
@@ -40682,85 +40745,58 @@
                 ],
                 "entryLinks": [
                   {
-                    "name": "Blackstar rocket launcher",
-                    "id": "ebaa-b790-e91c-c760",
+                    "name": "Armoured hull",
+                    "id": "8dac-9deb-d0bf-a4d5",
                     "collective": true,
-                    "defaultAmount": 2,
+                    "defaultAmount": 1,
                     "hidden": false,
                     "import": true,
-                    "targetId": "764e-bb7a-1590-2168",
+                    "targetId": "e56f-45e7-fc59-0814",
                     "type": "selectionEntry",
                     "constraints": [
                       {
-                        "id": "1fe3-86ae-b393-7b6d",
+                        "id": "59d8-4764-d050-57fb",
                         "field": "selections",
                         "scope": "parent",
                         "shared": true,
                         "type": "min",
-                        "value": 2
+                        "value": 1
                       },
                       {
-                        "id": "623e-0e14-a9d2-543b",
+                        "id": "75dd-79d5-3638-a83d",
                         "field": "selections",
                         "scope": "parent",
                         "shared": true,
                         "type": "max",
-                        "value": 2
+                        "value": 1
                       }
                     ]
-                  }
-                ]
-              },
-              {
-                "name": "2x Stormstrike missile launcher",
-                "id": "1899-bdd7-cda1-c352",
-                "collective": true,
-                "hidden": false,
-                "import": true,
-                "type": "upgrade",
-                "constraints": [
+                  },
                   {
-                    "id": "d6b2-c83b-a53a-ce4d",
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "type": "max",
-                    "value": 1
-                  }
-                ],
-                "costs": [
-                  {
-                    "name": "pts",
-                    "typeId": "51b2-306e-1021-d207",
-                    "value": 0
-                  }
-                ],
-                "entryLinks": [
-                  {
-                    "name": "Stormstrike missile launcher",
-                    "id": "fa67-82ef-96d8-b0c9",
+                    "name": "Auspex Array",
+                    "id": "9acb-d6f3-1bb5-ec8d",
                     "collective": true,
-                    "defaultAmount": 2,
+                    "defaultAmount": 1,
                     "hidden": false,
                     "import": true,
-                    "targetId": "5b9e-365b-10dd-a51e",
+                    "targetId": "278b-57c3-ad6c-b8db",
                     "type": "selectionEntry",
                     "constraints": [
                       {
-                        "id": "79f6-cfc4-3e41-b4ed",
+                        "id": "7804-859e-7451-827a",
                         "field": "selections",
                         "scope": "parent",
                         "shared": true,
                         "type": "min",
-                        "value": 2
+                        "value": 1
                       },
                       {
-                        "id": "bcf2-ef76-e5c3-6b84",
+                        "id": "ed41-be28-2e39-3d37",
                         "field": "selections",
                         "scope": "parent",
                         "shared": true,
                         "type": "max",
-                        "value": 2
+                        "value": 1
                       }
                     ]
                   }
@@ -40771,7 +40807,7 @@
           {
             "name": "Wargear 3",
             "id": "8574-d9d0-627f-a6ac",
-            "defaultSelectionEntryId": "06ee-d9a8-acf2-50db",
+            "defaultSelectionEntryId": "0788-55d6-68d2-1b27",
             "hidden": false,
             "constraints": [
               {
@@ -40793,8 +40829,8 @@
             ],
             "selectionEntries": [
               {
-                "name": "Twin assault cannon",
-                "id": "06ee-d9a8-acf2-50db",
+                "name": "2x Blackstar rocket launcher",
+                "id": "0788-55d6-68d2-1b27",
                 "collective": true,
                 "defaultAmount": 1,
                 "hidden": false,
@@ -40802,7 +40838,144 @@
                 "type": "upgrade",
                 "constraints": [
                   {
-                    "id": "2d3f-014a-8b82-7f35",
+                    "id": "c54b-fa19-1497-c132",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "pts",
+                    "typeId": "51b2-306e-1021-d207",
+                    "value": 0
+                  }
+                ],
+                "entryLinks": [
+                  {
+                    "name": "Blackstar rocket launcher",
+                    "id": "d7b7-3872-d50e-b52b",
+                    "collective": true,
+                    "defaultAmount": 2,
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "764e-bb7a-1590-2168",
+                    "type": "selectionEntry",
+                    "constraints": [
+                      {
+                        "id": "48b0-1571-c4a1-16ae",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "min",
+                        "value": 2
+                      },
+                      {
+                        "id": "891c-e05b-5486-b8bc",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "max",
+                        "value": 2
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "2x Stormstrike missile launcher",
+                "id": "34ae-d286-0995-1c6e",
+                "collective": true,
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
+                  {
+                    "id": "5673-5d55-2216-4223",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "pts",
+                    "typeId": "51b2-306e-1021-d207",
+                    "value": 0
+                  }
+                ],
+                "entryLinks": [
+                  {
+                    "name": "Stormstrike missile launcher",
+                    "id": "b589-7f39-b3f9-f7b6",
+                    "collective": true,
+                    "defaultAmount": 2,
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "5b9e-365b-10dd-a51e",
+                    "type": "selectionEntry",
+                    "constraints": [
+                      {
+                        "id": "e772-62cc-e6a0-a75c",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "min",
+                        "value": 2
+                      },
+                      {
+                        "id": "3ab2-e970-0282-e4cc",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "max",
+                        "value": 2
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Wargear 4",
+            "id": "5389-ee42-3f89-43f0",
+            "defaultSelectionEntryId": "694e-cfdc-4522-582a",
+            "hidden": false,
+            "constraints": [
+              {
+                "id": "d77c-f081-756c-e99d",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "fd0b-cea3-2a0a-678e",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "selectionEntries": [
+              {
+                "name": "Twin assault cannon",
+                "id": "694e-cfdc-4522-582a",
+                "collective": true,
+                "defaultAmount": 1,
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
+                  {
+                    "id": "5218-8655-76d7-1da2",
                     "field": "selections",
                     "scope": "parent",
                     "shared": true,
@@ -40820,7 +40993,7 @@
                 "entryLinks": [
                   {
                     "name": "Twin assault cannon",
-                    "id": "cf41-5f02-614b-2574",
+                    "id": "9b15-9d96-4d57-3b87",
                     "collective": true,
                     "defaultAmount": 1,
                     "hidden": false,
@@ -40829,7 +41002,7 @@
                     "type": "selectionEntry",
                     "constraints": [
                       {
-                        "id": "868a-1551-bd48-f099",
+                        "id": "e717-d720-f390-2b77",
                         "field": "selections",
                         "scope": "parent",
                         "shared": true,
@@ -40837,7 +41010,7 @@
                         "value": 1
                       },
                       {
-                        "id": "97f1-1c6e-4b41-539a",
+                        "id": "6abc-d7b9-d39b-8624",
                         "field": "selections",
                         "scope": "parent",
                         "shared": true,
@@ -40850,14 +41023,14 @@
               },
               {
                 "name": "Twin lascannon",
-                "id": "6a18-5161-310e-446a",
+                "id": "7cb8-15a8-9ee0-d129",
                 "collective": true,
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
                 "constraints": [
                   {
-                    "id": "655c-6d42-ea1f-cb42",
+                    "id": "c0aa-8e2b-754d-162f",
                     "field": "selections",
                     "scope": "parent",
                     "shared": true,
@@ -40875,7 +41048,7 @@
                 "entryLinks": [
                   {
                     "name": "Twin lascannon",
-                    "id": "022f-bd06-2f93-55f8",
+                    "id": "a238-d04b-666e-b1cd",
                     "collective": true,
                     "defaultAmount": 1,
                     "hidden": false,
@@ -40884,7 +41057,7 @@
                     "type": "selectionEntry",
                     "constraints": [
                       {
-                        "id": "1726-50b8-4443-bce2",
+                        "id": "d2dd-1771-337c-1a51",
                         "field": "selections",
                         "scope": "parent",
                         "shared": true,
@@ -40892,7 +41065,7 @@
                         "value": 1
                       },
                       {
-                        "id": "4059-037b-8640-3fa9",
+                        "id": "8645-6582-5f8b-992b",
                         "field": "selections",
                         "scope": "parent",
                         "shared": true,
@@ -43967,6 +44140,13 @@
             "id": "5c69-76ab-60e3-9660",
             "hidden": false,
             "targetId": "c2e2-7f4e-5a59-5be3",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "620d-bdb8-551d-48a7",
+            "hidden": false,
+            "targetId": "8c87-9d4b-7682-b1cf",
             "type": "rule"
           }
         ],
@@ -52312,12 +52492,12 @@
               },
               {
                 "name": "S",
-                "$text": "4",
+                "$text": "5",
                 "typeId": "2229-f494-25db-c5d3"
               },
               {
                 "name": "AP",
-                "$text": "0",
+                "$text": "-1",
                 "typeId": "9ead-8a10-520-de15"
               },
               {
@@ -52852,6 +53032,66 @@
               {
                 "name": "Keywords",
                 "$text": "Ignores Cover, Torrent",
+                "typeId": "7f1b-8591-2fcf-d01c"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Hurricane bolter",
+        "id": "b638-8b43-0d40-58e7",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [
+          {
+            "name": "pts",
+            "typeId": "51b2-306e-1021-d207",
+            "value": 0
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Hurricane Bolter",
+            "id": "f780-eea4-2b07-4560",
+            "hidden": false,
+            "typeId": "f77d-b953-8fa4-b762",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {
+                "name": "Range",
+                "$text": "24\"",
+                "typeId": "9896-9419-16a1-92fc"
+              },
+              {
+                "name": "A",
+                "$text": "6",
+                "typeId": "3bb-c35f-f54-fb08"
+              },
+              {
+                "name": "BS",
+                "$text": "3+",
+                "typeId": "94d-8a98-cf90-183e"
+              },
+              {
+                "name": "S",
+                "$text": "5",
+                "typeId": "2229-f494-25db-c5d3"
+              },
+              {
+                "name": "AP",
+                "$text": "-1",
+                "typeId": "9ead-8a10-520-de15"
+              },
+              {
+                "name": "D",
+                "$text": "1",
+                "typeId": "a354-c1c8-a745-f9e3"
+              },
+              {
+                "name": "Keywords",
+                "$text": "Rapid Fire 6, Twin-linked",
                 "typeId": "7f1b-8591-2fcf-d01c"
               }
             ]

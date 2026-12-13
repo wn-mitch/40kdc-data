@@ -25,7 +25,8 @@
       }
     ],
     "faction_rule_ids": [
-      "gate-of-infinity-grey-knights"
+      "gate-of-infinity-grey-knights",
+      "strategic-commander-grey-knights"
     ]
   }
 ]

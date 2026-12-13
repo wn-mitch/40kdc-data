@@ -140,63 +140,63 @@
       "candidate_pointer": "/id",
       "reason": "Primary key of 1173 keywords; the catalog keys on keyword names.",
       "classification": "id",
-      "spread": "1173 rows, 1173 values (0 null/absent): string, 1173 distinct"
+      "spread": "1177 rows, 1177 values (0 null/absent): string, 1177 distinct"
     },
     {
       "source": "data.keyword.allyRestrictingFactionKeywordId",
       "candidate_pointer": null,
       "reason": "allies-limits.ts reads it into allied-rule battleline_ratio_keywords: the faction keyword of the pool whose ratio the keyword joins.",
       "classification": "consumed-elsewhere",
-      "spread": "1173 rows, 1173 values (1172 null/absent): string, 1 distinct"
+      "spread": "1177 rows, 1177 values (1173 null/absent): string, 1 distinct"
     },
     {
       "source": "data.keyword.allyRestrictingKeywordId",
       "candidate_pointer": null,
       "reason": "allies-limits.ts reads it into allied-rule battleline_ratio_keywords: the keyword the ratio counts against (Battleline).",
       "classification": "consumed-elsewhere",
-      "spread": "1173 rows, 1173 values (1172 null/absent): string, 1 distinct"
+      "spread": "1177 rows, 1177 values (1173 null/absent): string, 1 distinct"
     },
     {
       "source": "data.miniature_keyword.id",
       "candidate_pointer": null,
       "reason": "Primary key of the miniature-to-keyword link row.",
       "classification": "id",
-      "spread": "8568 rows, 8568 values (0 null/absent): string, 8568 distinct"
+      "spread": "8628 rows, 8628 values (0 null/absent): string, 8628 distinct"
     },
     {
       "source": "data.miniature_keyword.displayOrder",
       "candidate_pointer": null,
       "reason": "seed-units.ts and added-models.ts order a model's keywords by it; the catalog has no order.",
       "classification": "consumed-elsewhere",
-      "spread": "8568 rows, 8568 values (0 null/absent): number, 43 distinct, 0..42"
+      "spread": "8628 rows, 8628 values (0 null/absent): number, 43 distinct, 0..42"
     },
     {
       "source": "data.datasheet_faction_keyword.id",
       "candidate_pointer": null,
       "reason": "Primary key of the datasheet-to-faction-keyword link row.",
       "classification": "id",
-      "spread": "1283 rows, 1283 values (0 null/absent): string, 1283 distinct"
+      "spread": "1291 rows, 1291 values (0 null/absent): string, 1291 distinct"
     },
     {
       "source": "data.datasheet_faction_keyword.datasheetId",
       "candidate_pointer": null,
       "reason": "seed-units.ts (buildFactionKeywords) joins it to give a datasheet its faction keywords.",
       "classification": "consumed-elsewhere",
-      "spread": "1283 rows, 1283 values (0 null/absent): string, 1173 distinct"
+      "spread": "1291 rows, 1291 values (0 null/absent): string, 1180 distinct"
     },
     {
       "source": "data.datasheet_faction_keyword.factionKeywordId",
       "candidate_pointer": null,
       "reason": "seed-units.ts (buildFactionKeywords) resolves the 43 faction keywords a datasheet carries.",
       "classification": "consumed-elsewhere",
-      "spread": "1283 rows, 1283 values (0 null/absent): string, 43 distinct"
+      "spread": "1291 rows, 1291 values (0 null/absent): string, 43 distinct"
     },
     {
       "source": "data.datasheet_faction_keyword.displayOrder",
       "candidate_pointer": null,
       "reason": "Order of a datasheet's faction keywords (1 or 2).",
       "classification": "presentation",
-      "spread": "1283 rows, 1283 values (0 null/absent): number 1×1170, 2×113"
+      "spread": "1291 rows, 1291 values (0 null/absent): number 1×1177, 2×114"
     },
     {
       "source": "data.faction_keyword.localisations.*.name",

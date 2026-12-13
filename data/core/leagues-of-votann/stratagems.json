@@ -35,7 +35,7 @@
     "ability_id": "adaptable-avarice-persecution-prospect-leagues-of-votann",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -99,7 +99,7 @@
     "ability_id": "ancestral-sentence-needgaard-oathband-leagues-of-votann",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -164,7 +164,7 @@
     "ability_id": "augmented-assault-delve-assault-shift-leagues-of-votann",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -255,7 +255,7 @@
     "ability_id": "auxiliary-contract-mercenary-oathband-leagues-of-votann",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -319,7 +319,7 @@
     "ability_id": "bastion-running-brandfast-oathband-leagues-of-votann",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -379,7 +379,7 @@
     "ability_id": "brekkeknots-hearthband-leagues-of-votann",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -415,7 +415,7 @@
     "ability_id": "brekkeknots-hearthguard-covenant-leagues-of-votann",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -450,7 +450,7 @@
     "ability_id": "built-to-last-armoured-trailblazers-leagues-of-votann",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -486,7 +486,7 @@
     "ability_id": "claimed-for-the-kindred-bane-slayers-bulwark-leagues-of-votann",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -551,7 +551,7 @@
     "ability_id": "claimstaker-reflex-persecution-prospect-leagues-of-votann",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -595,7 +595,7 @@
     "ability_id": "cogitated-need-hearthfyre-arsenal-leagues-of-votann",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -631,7 +631,7 @@
     "ability_id": "coordinated-crossfire-armoured-trailblazers-leagues-of-votann",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -696,7 +696,7 @@
     "ability_id": "cyberstimm-infusion-delve-assault-shift-leagues-of-votann",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -729,7 +729,7 @@
     "ability_id": "delayed-fire-rounds-hearthfyre-arsenal-leagues-of-votann",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -790,7 +790,7 @@
     "ability_id": "dispersed-formation-persecution-prospect-leagues-of-votann",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "pre-launch-provisional"
     },
     "external_refs": [
       {
@@ -917,7 +917,7 @@
     "ability_id": "exposed-flaws-persecution-prospect-leagues-of-votann",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -955,7 +955,7 @@
     "ability_id": "first-concern-hearthfyre-arsenal-leagues-of-votann",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "pre-launch-provisional"
     },
     "external_refs": [
       {
@@ -1019,7 +1019,7 @@
     "ability_id": "frontier-momentum-persecution-prospect-leagues-of-votann",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1083,7 +1083,7 @@
     "ability_id": "fury-of-the-hearth-hearthband-leagues-of-votann",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1147,7 +1147,7 @@
     "ability_id": "grand-artifice-mercenary-oathband-leagues-of-votann",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1243,7 +1243,7 @@
     "ability_id": "hidden-accessways-delve-assault-shift-leagues-of-votann",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1307,7 +1307,7 @@
     "ability_id": "honour-of-the-hold-needgaard-oathband-leagues-of-votann",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1371,7 +1371,7 @@
     "ability_id": "huntrs-mark-needgaard-oathband-leagues-of-votann",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1408,7 +1408,7 @@
     "ability_id": "illuminated-priority-brandfast-oathband-leagues-of-votann",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1452,7 +1452,7 @@
     "ability_id": "inexorable-efficiency-brandfast-oathband-leagues-of-votann",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1520,7 +1520,7 @@
     "ability_id": "materialisation-matrices-hearthband-leagues-of-votann",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1555,7 +1555,7 @@
     "ability_id": "materialisation-matrices-hearthguard-covenant-leagues-of-votann",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1662,7 +1662,7 @@
     "ability_id": "mobile-exploitation-mercenary-oathband-leagues-of-votann",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1765,7 +1765,7 @@
     "ability_id": "new-horizons-mercenary-oathband-leagues-of-votann",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1800,7 +1800,7 @@
     "ability_id": "no-shot-wasted-farseekers-leagues-of-votann",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1846,7 +1846,7 @@
     "ability_id": "opportune-advance-bane-slayers-bulwark-leagues-of-votann",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1898,7 +1898,7 @@
     "ability_id": "opportunistic-escalation-brandfast-oathband-leagues-of-votann",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1963,7 +1963,7 @@
     "ability_id": "optimal-expenditure-mercenary-oathband-leagues-of-votann",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1999,7 +1999,7 @@
     "ability_id": "ordered-retreat-needgaard-oathband-leagues-of-votann",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -2043,7 +2043,7 @@
     "ability_id": "outflanking-armour-armoured-trailblazers-leagues-of-votann",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -2078,7 +2078,7 @@
     "ability_id": "point-blank-fusillade-bane-slayers-bulwark-leagues-of-votann",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -2149,7 +2149,7 @@
     "ability_id": "preventative-purge-hearthfyre-arsenal-leagues-of-votann",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -2214,7 +2214,7 @@
     "ability_id": "privateer-arsenal-mercenary-oathband-leagues-of-votann",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -2278,7 +2278,7 @@
     "ability_id": "ranger-tactics-persecution-prospect-leagues-of-votann",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -2323,7 +2323,7 @@
     "ability_id": "reactive-reprisal-needgaard-oathband-leagues-of-votann",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -2358,7 +2358,7 @@
     "ability_id": "scornful-analysis-farseekers-leagues-of-votann",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -2471,7 +2471,7 @@
     "ability_id": "superior-craftsmanship-hearthband-leagues-of-votann",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -2535,7 +2535,7 @@
     "ability_id": "sure-of-purpose-hearthband-leagues-of-votann",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -2572,7 +2572,7 @@
     "ability_id": "tectonic-fracture-delve-assault-shift-leagues-of-votann",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -2636,7 +2636,7 @@
     "ability_id": "unstoppable-force-delve-assault-shift-leagues-of-votann",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -2655,7 +2655,7 @@
     "category": "detachment",
     "type": "battle-tactic",
     "detachment_id": "hearthfyre-arsenal",
-    "cp_cost": 2,
+    "cp_cost": 1,
     "phases": [
       "shooting"
     ],
@@ -2701,7 +2701,7 @@
     "ability_id": "unwavering-accuracy-hearthfyre-arsenal-leagues-of-votann",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "pre-launch-provisional"
     },
     "external_refs": [
       {
@@ -2738,7 +2738,7 @@
     "ability_id": "unyielding-aggression-hearthband-leagues-of-votann",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -2813,7 +2813,7 @@
     "ability_id": "void-hardened-needgaard-oathband-leagues-of-votann",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -2849,7 +2849,7 @@
     "ability_id": "wall-of-steel-hearthfyre-arsenal-leagues-of-votann",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -2895,7 +2895,7 @@
     "ability_id": "weavewerke-buttress-delve-assault-shift-leagues-of-votann",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {

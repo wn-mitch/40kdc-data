@@ -30,11 +30,6 @@
                 <characteristic name="Description">This unit gains the Leader ability.</characteristic>
               </characteristics>
             </profile>
-            <profile name="My Will Be Done" typeName="Abilities">
-              <characteristics>
-                <characteristic name="Description">When this model's unit is targeted with a Stratagem, you can use this ability, once per battle round per army, while this unit has the My Will Be Done ability, reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.</characteristic>
-              </characteristics>
-            </profile>
             <profile name="Resurrection Orb" typeName="Abilities">
               <characteristics>
                 <characteristic name="Description">While this model is leading a unit, this unit regains up to D6 lost wounds.</characteristic>
@@ -46,6 +41,16 @@
   - At the end of your Command phase:
     For each friendly unit with the Reanimation Protocols ability: While this unit is on the battlefield, that unit resolves the Reanimation Protocols ability now.
   - When you use Reanimation Protocols, this unit regains up to D3 lost wounds.</characteristic>
+              </characteristics>
+            </profile>
+            <profile name="Strategic Commander" typeName="Abilities">
+              <characteristics>
+                <characteristic name="Description">At the start of the battle round, while this model has the Strategic Commander ability and this model is the Warlord, you gain 1 CP.</characteristic>
+              </characteristics>
+            </profile>
+            <profile name="Tactical Leader (Once per battle round, per army)" typeName="Abilities">
+              <characteristics>
+                <characteristic name="Description">Nothing happens.</characteristic>
               </characteristics>
             </profile>
           </profiles>

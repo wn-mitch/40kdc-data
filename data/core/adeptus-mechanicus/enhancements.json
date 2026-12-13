@@ -11,7 +11,7 @@
     "is_unique": true,
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "points_provisional": false,
     "upgrade_tag": false,
@@ -39,7 +39,7 @@
     "is_unique": true,
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "points_provisional": false,
     "upgrade_tag": false,
@@ -67,7 +67,7 @@
     "is_unique": true,
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "points_provisional": false,
     "upgrade_tag": false,
@@ -95,7 +95,7 @@
     "is_unique": true,
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "points_provisional": false,
     "upgrade_tag": false,
@@ -123,7 +123,7 @@
     "is_unique": true,
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "points_provisional": false,
     "upgrade_tag": false,
@@ -151,7 +151,7 @@
     "is_unique": true,
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "points_provisional": false,
     "upgrade_tag": false,
@@ -179,7 +179,7 @@
     "is_unique": true,
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "points_provisional": false,
     "upgrade_tag": false,
@@ -207,7 +207,7 @@
     "is_unique": true,
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "points_provisional": false,
     "upgrade_tag": false,
@@ -235,7 +235,7 @@
     "is_unique": true,
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "points_provisional": false,
     "upgrade_tag": false,
@@ -263,7 +263,7 @@
     "is_unique": true,
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "points_provisional": false,
     "upgrade_tag": false,
@@ -291,7 +291,7 @@
     "is_unique": true,
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "points_provisional": false,
     "upgrade_tag": false,
@@ -319,7 +319,7 @@
     "is_unique": true,
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "points_provisional": false,
     "upgrade_tag": false,
@@ -347,7 +347,7 @@
     "is_unique": true,
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "points_provisional": false,
     "upgrade_tag": false,
@@ -375,7 +375,7 @@
     "is_unique": true,
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "points_provisional": false,
     "upgrade_tag": false,
@@ -403,7 +403,7 @@
     "is_unique": true,
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "points_provisional": false,
     "upgrade_tag": false,
@@ -431,7 +431,7 @@
     "is_unique": true,
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "points_provisional": false,
     "upgrade_tag": false,
@@ -451,7 +451,7 @@
     "id": "necromechanic-cohort-cybernetica-adeptus-mechanicus",
     "name": "Necromechanic",
     "detachment_id": "cohort-cybernetica",
-    "cost": 20,
+    "cost": 40,
     "keyword_restrictions": [
       "Tech-Priest"
     ],
@@ -459,7 +459,7 @@
     "is_unique": true,
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "points_provisional": false,
     "upgrade_tag": false,
@@ -487,7 +487,7 @@
     "is_unique": true,
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "points_provisional": false,
     "upgrade_tag": false,
@@ -515,7 +515,7 @@
     "is_unique": true,
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "points_provisional": false,
     "upgrade_tag": false,
@@ -543,7 +543,7 @@
     "is_unique": true,
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "points_provisional": false,
     "upgrade_tag": false,
@@ -571,7 +571,7 @@
     "is_unique": true,
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "points_provisional": false,
     "upgrade_tag": false,
@@ -599,7 +599,7 @@
     "is_unique": true,
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "points_provisional": false,
     "upgrade_tag": false,
@@ -630,7 +630,7 @@
     "is_unique": true,
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "points_provisional": false,
     "upgrade_tag": false,
@@ -655,7 +655,7 @@
     "is_unique": true,
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "points_provisional": false,
     "upgrade_tag": false,
@@ -688,7 +688,7 @@
     "is_unique": true,
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "points_provisional": false,
     "upgrade_tag": false,
@@ -721,7 +721,7 @@
     "is_unique": true,
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "points_provisional": false,
     "upgrade_tag": true,
@@ -755,7 +755,7 @@
     "is_unique": true,
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "points_provisional": false,
     "upgrade_tag": false,
@@ -792,7 +792,7 @@
     "is_unique": true,
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "points_provisional": false,
     "upgrade_tag": false,
@@ -821,7 +821,7 @@
     "is_unique": true,
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "points_provisional": false,
     "upgrade_tag": false,
@@ -850,7 +850,7 @@
     "is_unique": true,
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "points_provisional": false,
     "upgrade_tag": false,
@@ -879,7 +879,7 @@
     "is_unique": true,
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "points_provisional": false,
     "upgrade_tag": false,
@@ -907,7 +907,7 @@
     "is_unique": true,
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "points_provisional": false,
     "upgrade_tag": false,
@@ -935,7 +935,7 @@
     "is_unique": true,
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "points_provisional": false,
     "upgrade_tag": false,
@@ -964,7 +964,7 @@
     "is_unique": true,
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "points_provisional": false,
     "upgrade_tag": false,
@@ -988,7 +988,7 @@
     "is_unique": true,
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "game_modes": [
       "combat-patrol"
@@ -1016,7 +1016,7 @@
     "is_unique": true,
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "game_modes": [
       "combat-patrol"

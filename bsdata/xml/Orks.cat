@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" name="Xenos - Orks" id="a55f-b7b3-6c65-a05f" battleScribeVersion="2.03" gameSystemId="sys-352e-adc2-7639-d610" gameSystemRevision="10505" library="false" revision="10505">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" name="Xenos - Orks" id="a55f-b7b3-6c65-a05f" battleScribeVersion="2.03" gameSystemId="sys-352e-adc2-7639-d610" gameSystemRevision="10600" library="false" revision="10600">
   <categoryEntries>
     <categoryEntry name="Aircraft" id="3b39-0b54-c074-59b5" hidden="false"/>
     <categoryEntry name="Bannernob" id="25e0-82e0-8ebb-b19f" hidden="false"/>
@@ -934,7 +934,7 @@ This unit ignores any modifiers to its Hit rolls.</characteristic>
     </selectionEntry>
     <selectionEntry name="Killa Kans" id="8c36-c946-2e0f-f648" hidden="false" import="true" type="unit">
       <modifiers>
-        <modifier field="51b2-306e-1021-d207" type="set" value="275">
+        <modifier field="51b2-306e-1021-d207" type="set" value="285">
           <conditions>
             <condition childId="model" field="selections" includeChildSelections="true" scope="8c36-c946-2e0f-f648" shared="true" type="atLeast" value="4"/>
           </conditions>
@@ -1220,7 +1220,7 @@ While this unit is riled up, ranged weapons equipped by models in this unit gain
     </selectionEntry>
     <selectionEntry name="Squighog Boyz" id="6a83-8e1f-63ef-50c3" hidden="false" import="true" type="unit">
       <modifiers>
-        <modifier field="51b2-306e-1021-d207" type="set" value="260">
+        <modifier field="51b2-306e-1021-d207" type="set" value="240">
           <conditions>
             <condition childId="model" field="selections" includeChildSelections="true" scope="6a83-8e1f-63ef-50c3" shared="true" type="atLeast" value="8"/>
           </conditions>
@@ -1427,7 +1427,7 @@ While this unit is riled up, ranged weapons equipped by models in this unit gain
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="130"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="120"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Warboss in Mega Armour" id="494b-11ce-5af-5b50" hidden="false" import="true" type="model">
@@ -1911,7 +1911,7 @@ While this unit is riled up, ranged weapons equipped by models in this unit gain
         <entryLink name="Enhancements" id="7e6c-468c-0fb0-672f" hidden="false" import="true" targetId="cc72-3b54-e6ee-b5e9" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="160"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="170"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Boss Snikrot" id="e651-5901-35e5-dc35" hidden="false" import="true" type="model">
@@ -2138,7 +2138,7 @@ While this unit is riled up, ranged weapons equipped by models in this unit gain
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="345"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="325"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Ghazghkull Thraka" id="4ea0-6b70-c17c-bc00" hidden="false" import="true" type="model">
@@ -2467,7 +2467,7 @@ While this unit is riled up, ranged weapons equipped by models in this unit gain
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="120"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="110"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Stompa" id="6c08-9131-14a3-a3b4" hidden="false" import="true" type="model">
@@ -3004,7 +3004,7 @@ While this unit is riled up, ranged weapons equipped by models in this unit gain
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="160"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="170"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Kommandos" id="303-267f-e45c-6aa9" hidden="false" import="true" type="unit">
@@ -3324,7 +3324,7 @@ While this unit is riled up, ranged weapons equipped by models in this unit gain
         <entryLink name="Enhancements" id="6aab-7352-06ad-67b9" hidden="false" import="true" targetId="cc72-3b54-e6ee-b5e9" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="125"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="115"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Boyz" id="e3b1-1240-2476-cd86" hidden="false" import="true" type="unit">
@@ -3925,7 +3925,7 @@ While this unit is riled up, ranged weapons equipped by models in this unit gain
         <entryLink name="Enhancements" id="d278-efc2-e8d9-efc1" hidden="false" import="true" targetId="cc72-3b54-e6ee-b5e9" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="60"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="70"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Painboss" id="a74a-107a-e2ac-7e4c" hidden="false" import="true" type="model">
@@ -4146,7 +4146,7 @@ While this unit is riled up, ranged weapons equipped by models in this unit gain
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="325"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="305"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Mek Gunz" id="b37a-8686-db2c-8cbd" hidden="false" import="true" type="unit">
@@ -4360,7 +4360,7 @@ While this unit is riled up, ranged weapons equipped by models in this unit gain
     </selectionEntry>
     <selectionEntry name="Stormboyz" id="4adf-8249-c6b2-dd4f" hidden="false" import="true" type="unit">
       <modifiers>
-        <modifier field="51b2-306e-1021-d207" type="set" value="140">
+        <modifier field="51b2-306e-1021-d207" type="set" value="130">
           <conditions>
             <condition childId="model" field="selections" includeChildSelections="true" scope="4adf-8249-c6b2-dd4f" shared="true" type="atLeast" value="6"/>
           </conditions>
@@ -4633,7 +4633,7 @@ While this unit is riled up, ranged weapons equipped by models in this unit gain
         <entryLink name="Enhancements" id="b025-457a-b34f-db2a" hidden="false" import="true" targetId="cc72-3b54-e6ee-b5e9" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="70"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="65"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Flash Gitz" id="1de9-b138-28a1-9c4b" hidden="false" import="true" type="unit">
@@ -6049,7 +6049,7 @@ While this unit is riled up, ranged weapons equipped by models in this unit gain
         <entryLink name="Enhancements" id="1271-0a2a-e6b0-5e26" hidden="false" import="true" targetId="cc72-3b54-e6ee-b5e9" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="55"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="65"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Mozrog Skragbad" id="b42b-ea0-38f1-6300" hidden="false" import="true" type="model">
@@ -6247,7 +6247,7 @@ Improve the Strength characteristic of melee scavenged shivs weapons equipped by
     </selectionEntry>
     <selectionEntry name="Gretchin" id="de8f-24f9-c543-92b7" hidden="false" import="true" type="unit">
       <modifiers>
-        <modifier field="51b2-306e-1021-d207" type="set" value="80">
+        <modifier field="51b2-306e-1021-d207" type="set" value="90">
           <conditions>
             <condition childId="model" field="selections" includeChildSelections="true" scope="de8f-24f9-c543-92b7" shared="true" type="atLeast" value="20"/>
           </conditions>
@@ -6681,12 +6681,12 @@ While this unit is riled up, ranged weapons equipped by models in this unit gain
         <entryLink name="Enhancements" id="d8ed-b918-ef7d-e1ff" hidden="false" import="true" targetId="cc72-3b54-e6ee-b5e9" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="175"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="185"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Nobz" id="b16a-7132-3f8a-abe5" hidden="false" import="true" type="unit">
       <modifiers>
-        <modifier field="51b2-306e-1021-d207" type="set" value="230">
+        <modifier field="51b2-306e-1021-d207" type="set" value="220">
           <conditions>
             <condition childId="model" field="selections" includeChildSelections="true" scope="b16a-7132-3f8a-abe5" shared="true" type="atLeast" value="6"/>
           </conditions>
@@ -6954,7 +6954,7 @@ While this unit is riled up, ranged weapons equipped by models in this unit gain
         <entryLink name="Enhancements" id="b4da-c39f-2e05-6933" hidden="false" import="true" targetId="cc72-3b54-e6ee-b5e9" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="115"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="110"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Beastboss on Squigosaur" id="a8b7-351-d911-a4d6" hidden="false" import="true" type="model">
@@ -7868,7 +7868,7 @@ While this unit is riled up, ranged weapons equipped by models in this unit gain
         <entryLink name="Enhancements" id="600e-38f3-3807-1276" hidden="false" import="true" targetId="cc72-3b54-e6ee-b5e9" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="30"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="25"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Big Mek Dakkarig" id="78a7-cf35-aa8d-c420" hidden="false" import="true" type="model">
@@ -7973,7 +7973,7 @@ While this unit is riled up, ranged weapons equipped by models in this unit gain
         <entryLink name="Enhancements" id="156d-761e-b32d-975a" hidden="false" import="true" targetId="cc72-3b54-e6ee-b5e9" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="160"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="165"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Bigboss" id="181e-be55-d9c6-2b69" hidden="false" import="true" type="model">
@@ -8594,7 +8594,7 @@ Ranged weapons equipped by models in this unit gain [IGNORES COVER].</characteri
         </entryLink>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="165"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="175"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Rukkatrukk Squigbuggies" id="a856-30b7-e56d-57db" hidden="false" import="true" type="unit">
@@ -13219,7 +13219,6 @@ When a friendly BOYZ, KOMMANDOS or STORMBOYZ unit is selected to make a Fall Bac
               </rules>
               <categoryLinks>
                 <categoryLink name="Take and Hold" id="e2f6-262e-fb58-15a3" hidden="false" primary="false" targetId="1cc1-f11a-4e8f-1bcc"/>
-                <categoryLink name="Purge the Foe" id="2623-d92a-db49-bdac" hidden="false" primary="false" targetId="6fe0-3dbe-f7e0-10bb"/>
               </categoryLinks>
               <costs>
                 <cost name="pts" typeId="51b2-306e-1021-d207" value="0"/>
@@ -13349,7 +13348,7 @@ While a friendly WARBOSS model with the Keep Huntin ability embarked within this
             </profile>
           </profiles>
           <costs>
-            <cost name="pts" typeId="51b2-306e-1021-d207" value="25"/>
+            <cost name="pts" typeId="51b2-306e-1021-d207" value="35"/>
             <cost name="Enhancements" typeId="f759-1bc4-cb3a-f0d2" value="1"/>
           </costs>
         </selectionEntry>
@@ -14525,7 +14524,7 @@ Applies to: BIG MEK WITH SHOKK ATTACK GUN units.</characteristic>
             </profile>
           </profiles>
           <costs>
-            <cost name="pts" typeId="51b2-306e-1021-d207" value="25"/>
+            <cost name="pts" typeId="51b2-306e-1021-d207" value="35"/>
             <cost name="Enhancements" typeId="f759-1bc4-cb3a-f0d2" value="1"/>
           </costs>
         </selectionEntry>

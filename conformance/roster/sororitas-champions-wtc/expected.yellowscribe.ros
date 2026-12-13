@@ -238,6 +238,11 @@ Each time this model destroys an enemy unit, you gain 1 Miracle die.</characteri
                 <characteristic name="Description">Until the end of the phase, discard a die from your Miracle dice and use its value in place of a Hit, Wound, saving throw, Advance, Charge, Desperate Escape, Hazard or Leadership roll.</characteristic>
               </characteristics>
             </profile>
+            <profile name="Strategic Commander" typeName="Abilities">
+              <characteristics>
+                <characteristic name="Description">At the start of the battle round, while this model has the Strategic Commander ability and this model is the Warlord, you gain 1 CP.</characteristic>
+              </characteristics>
+            </profile>
           </profiles>
           <categories>
             <category name="Faction: Adepta Sororitas"/>

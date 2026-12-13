@@ -5,7 +5,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "de2840d2d407e9ce989550b59e61938e93f7ca813aaab12d054a0b3958bb0b44",
     "version": "2025-q3",
@@ -84,7 +84,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "pre-launch-provisional"
     },
     "source_digest": "366e36491dee4900ac413d56653dc02c5441f5c62c8ff3fe4c0161df9c1429c6",
     "version": "2025-q3",
@@ -218,7 +218,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "c7d332be52b44c9d13b10adc359b59dfa80f6ea6f4f6d9aeb7210ad59730b1a2",
     "version": "2025-q3",
@@ -264,7 +264,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "2247562d639fc3601dfae3702e39cf3e316c30f5e978252d59a24fafebfeda25",
     "version": "2025-q3",
@@ -325,7 +325,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "fade7da1d16c5025f14b80a4ba6a3a48b36582be82aaea6595e8d7aefe5d911a",
     "version": "2025-q3",
@@ -353,7 +353,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "e6c1ad10b997f6bf42947c8d1f6573ad3944a37224b599e22ba1deadbb83301b",
     "version": "2025-q3",
@@ -380,7 +380,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "b8da9e684be07f1dbde06717e8361ee5d25191e2523fc06aa0e5db556c6d96ec",
     "version": "2025-q3",
@@ -435,7 +435,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "a4315fcf64e92638c3cc6c38668388b60e6951fac170ee41c1d1ade880a085c2",
     "version": "2025-q3",
@@ -492,7 +492,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "440d25a15440bad157e681ad38ddd79e50190d40236ac7150410bc350999ebeb",
     "version": "2025-q3",
@@ -548,7 +548,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "1251eeb08a7107de3c6401e9df1ba31fd05e97590ec3f1d61058007f00d0430f",
     "version": "2025-q3",
@@ -681,7 +681,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "5a79bd88a59dd02e7d336d4dc1d7a4c451017529ae4e5242548d236b15427fc4",
     "version": "2025-q3",
@@ -712,7 +712,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "e6ab2d18d563409b43d5f39343bd9dee01cc241cbbc2db3ed11df3da085c505f",
     "version": "2025-q3",
@@ -774,7 +774,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "d0a92c1e8a7514e1eb8be359e8060a8ca42e8e4198daef26e26b7e553da5aa25",
     "version": "2025-q3",
@@ -817,7 +817,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "9ab7ef7dc2bd903dfb42ac6c25532c9d6bd30a6fafe90e0b16c5f9b755e5f84e",
     "version": "2025-q3",
@@ -865,7 +865,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "f3f28d5b663ed0762f7a5c5ae8f6219f97c28e5542909dcf69f16ce829bdf652",
     "version": "2025-q3",
@@ -1012,7 +1012,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "dab0e18af2b03a15c6432181c0fc7c48d8c19f486c8f035ff4ccf23beb91158c",
     "version": "2025-q3",
@@ -1114,7 +1114,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "c65498f16da950fe91fcbdcd407017bcf2372cc2f34f6ab1db1d171513c2da3d",
     "version": "2025-q3",
@@ -1144,7 +1144,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "22af5e21fbaf93c5184750b184a411ae962667b6b63639589adf847263395383",
     "version": "2025-q3",
@@ -1209,7 +1209,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "pre-launch-provisional"
     },
     "source_digest": "50abfa531feeebeda388d39ecae4272c43a09d5c2477e04197a91458b9522d04",
     "version": "2025-q3",
@@ -1268,7 +1268,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "ae1fef8de4fcf9fd99e1c32348c6a50318f0c66bd65bfdcf120c65313a2db955",
     "version": "2025-q3",
@@ -1297,7 +1297,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "pre-launch-provisional"
     },
     "source_digest": "ec06f9b2d45fdd537389927adf43d62c49d50b3b4931e10671ac9069b00a426c",
     "version": "2025-q3",
@@ -1328,7 +1328,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "pre-launch-provisional"
     },
     "source_digest": "86427f81eb260ea5ec6e02181fbe366e6c6d069bd84360c810326f8e40ee144f",
     "version": "2025-q3",
@@ -1406,7 +1406,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "pre-launch-provisional"
     },
     "source_digest": "3b36bad66d73297902b3763ae9763f08a60788e44787a1a7d62369b991cdd34d",
     "version": "2025-q3",
@@ -1476,7 +1476,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "ae4fdbe02eb73fd368afc713841575ad044c0777b58cb01248ca440c4279d496",
     "version": "2025-q3",
@@ -1538,7 +1538,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "97c8d725b41609be4159eb0b4ee85599bc9fa74e4cbf7b86d713422f366737c8",
     "version": "2025-q3",
@@ -1617,7 +1617,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "9bf7004e85358de24728a97ca794bb35be52d318522f71580c48d82d2885f931",
     "version": "2025-q3",
@@ -1686,7 +1686,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "5711561f4fd252f07747458925956fe2c001e1f92a85ef3d3a55d67010d07ea0",
     "version": "2025-q3",
@@ -1786,7 +1786,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "2d186079fad341ff62806f441d4f768469559e10585bdb309fa0c7b6671b4b66",
     "version": "2025-q3",
@@ -1901,7 +1901,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "75e0fdeb426d4e51fcf60c53ed679423582219e5a14fb0c63e78b8729797d801",
     "version": "2025-q3",
@@ -1930,7 +1930,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "8356059ccc12c0fa4f58bf4a32c0b5e3715c2aae39a962ff79c32feb00c9193b",
     "version": "2025-q3",
@@ -2006,7 +2006,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "db5f2bae245a8eb3cca1df9d81a364c92d2b3958c0471ebd7f0f15e2bd8a0f90",
     "version": "2025-q3",
@@ -2045,7 +2045,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "5f83ad2684258579762bf3839f793a727cdc4fb02a2eaf8e8fce5910ccbf0e11",
     "version": "2025-q3",
@@ -2187,7 +2187,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "4c3389342a90649d897d290d56b2dec8ab5464520072570c19ed46c3159dbffa",
     "version": "2025-q3",
@@ -2261,7 +2261,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "11ca11804c98937584f31cd0eb73d414a71a67d94e734808bed268e3a3055dd7",
     "version": "2025-q3",
@@ -2358,7 +2358,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "02b2026bb0a9d90c649b8e7632c3205fa979cf2b67581f44474c7d1d69f3b349",
     "version": "2025-q3",
@@ -2405,7 +2405,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "35ba2ba0300ab3921266d1e2d8f316518fab6efc8e46958869f63b8d1f2ea22a",
     "version": "2025-q3",
@@ -2501,7 +2501,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "9a772f71fbb01847394e267f39168eba6d9c861e4a219cc3232621da41cca0a6",
     "version": "2025-q3",
@@ -2615,7 +2615,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "pre-launch-provisional"
     },
     "source_digest": "01a8891fc41eeb5dada73e0ae32355dbb21192639f2be4a55a468906b0fec7ea",
     "version": "2025-q3",
@@ -2674,7 +2674,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "b7906e2e4940d7e5e2a17452fbe0146dce5fc67f65c1c27ed0ef82b2dcd72e23",
     "version": "2025-q3",
@@ -2771,7 +2771,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "4d4701d84f9d885beae74988f50a30a2ea50cce571c377e8ac73fb1fcd656472",
     "version": "2025-q3",
@@ -2843,7 +2843,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "c23f7e2e898b843201fc20bee4d78eca1e917bb09c0b5d80c483a868060d7529",
     "version": "2025-q3",
@@ -2871,7 +2871,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "7f5248e9daaaa6a719fcf18323885fc3ccd6c9a738a68207e5b700056ab72df5",
     "version": "2025-q3",
@@ -2974,7 +2974,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "71adeee5b1a5174c0de1f1e79a8cfad3a424531d68f78a28e66b2da4eeae451f",
     "version": "2025-q3",
@@ -3042,7 +3042,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "a8eb3d293a5e5cef7bde5919cca8ac343a71aa9ba2e23c34abe63271d98608fe",
     "version": "2025-q3",
@@ -3091,7 +3091,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "pre-launch-provisional"
     },
     "source_digest": "8c941c3b46543697c6eab0f79117c0ea5a72287a91d19de05966bec468f4b0cb",
     "version": "2025-q3",
@@ -3191,7 +3191,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "be30824c64d8fe0a0ae66d2f469934c8b66baf52467d09de599587932c2d09ad",
     "version": "2025-q3",
@@ -3251,7 +3251,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "35ba2ba0300ab3921266d1e2d8f316518fab6efc8e46958869f63b8d1f2ea22a",
     "version": "2025-q3",
@@ -3297,7 +3297,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "adfade18b2e3199aa72d53f083bbe8a77d3ac36f3e5a64b59e20defed5dfef5c",
     "version": "2025-q3",
@@ -3334,7 +3334,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "pre-launch-provisional"
     },
     "source_digest": "9562d97718db1df69340ae2b7a247bb7f88b2d0806c16a203efcd17816bb2e3a",
     "version": "2025-q3",
@@ -3420,7 +3420,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "pre-launch-provisional"
     },
     "source_digest": "e8ba65cc579fff0ee29c2d7e6574cee3d50f0ae6c54a9324e5d1c4d7427d4075",
     "version": "2025-q3",
@@ -3549,7 +3549,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "312cb542808f1c8647324b65a0ea705e6a8535e776a8ea1e37bf9ee48944fc78",
     "version": "2025-q3",
@@ -3626,7 +3626,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "537ba53ea97c7d240bb56849b569f0577dca0d92b490b32d672a1c20717d334b",
     "version": "2025-q3",
@@ -3868,7 +3868,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "25208aa74aac14364e18a1cab079d343bf48a65fc97bcb616b2433b1ee5bedc8",
     "version": "2025-q3",
@@ -3917,7 +3917,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "cf1b0de8ff070afd8c161233aa04b396de649235acac8c0bb65af238b6f32d61",
     "version": "2025-q3",
@@ -3993,7 +3993,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "975339109b675bbb79dcae9b91d23049aa05057224b15eadb90c75a0307f3871",
     "version": "2025-q3",
@@ -4076,7 +4076,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "f3d3deee6017e961b477272f1004a4e694a1d749af941616413bc7a2e0db3739",
     "version": "2025-q3",
@@ -4189,7 +4189,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "eebbb1ec6a7e12cca15496177027ef5c6568594cb138f378bec53847ffa5a554",
     "version": "2025-q3",
@@ -4270,7 +4270,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "61b018fbf66c01219689a6fcf4119b90245e1829e521aad347ee4a3caf896982",
     "version": "2025-q3",
@@ -4366,7 +4366,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "d7d9765e0b8f62c80475b9d93ea013838374fc52c98c48d24a67970957143407",
     "version": "2025-q3",
@@ -4420,7 +4420,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "d8e01babf6874d6ad0550f2a07a569f1c2c50b548e66a99d4ce2a81364423a75",
     "version": "2025-q3",
@@ -4461,7 +4461,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "a6a8df31e532d250e76cb7bbdcc455f419fe8e074d1136b7d445b2284a50af3a",
     "version": "2025-q3",
@@ -4525,7 +4525,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "29b8966926717e5eb3be6a625fb74f5e40ae4dc5232bed2bb9129ad816f2dd29",
     "version": "2025-q3",
@@ -4591,7 +4591,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "fa6567422145afa45c6456574780fc24b1cce5d2df98fa14907a7eeaa0965e84",
     "version": "2025-q3",
@@ -4641,7 +4641,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "pre-launch-provisional"
     },
     "source_digest": "c4d82e947a604140129cf1cd1bfac39afe64989d02c816929b16abfa06eb2770",
     "version": "2025-q3",
@@ -4703,7 +4703,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "51806c57b00f6f4f71efad14e9a2547b91c6a2f058ac75a3e4d2cad1d239dd04",
     "version": "2025-q3",
@@ -4896,7 +4896,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "87b2dc101efd4a88eea60bb61318be3f83573fd6459887c814540f69ae5535af",
     "version": "2025-q3",
@@ -4964,7 +4964,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "99c83a0f3d9db1fee792968e48f8da2c0d77678b3c2788f122e321761d25d21f",
     "version": "2025-q3",
@@ -4996,7 +4996,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "a327d3bb0132f7089eae05acc9f6d704797086cbcff153f563af9d18a420ca2f",
     "version": "2025-q3",
@@ -5072,7 +5072,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "a9251ff5c99245420e0e5f89cc39a4e1b8144a64491dd2e9cb71a67da47673fd",
     "version": "2025-q3",
@@ -5131,7 +5131,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "cd505ee4977cbcb19a0dea0a2b51f039256619a04e55c3b51a31c8403dca1d3f",
     "version": "2025-q3",
@@ -5288,7 +5288,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "15289896ddec643d3361301d3f944dcf10a8ea4911e41d76fe61e0894b190d8e",
     "version": "2025-q3",
@@ -5392,7 +5392,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "2acf1cf06dfadf312843484cfc45e932639538de8345a8c71c22a9058ed69595",
     "version": "2025-q3",
@@ -5514,7 +5514,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "4e1ff7a32afefbaebe6e201377775abe8655d78becc65fd59dde32eed4b921c1",
     "version": "2025-q3",
@@ -5552,7 +5552,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "1081a5e52f325020ebf63fd11fede24d43fe27533321ee7fe7128e23bd62d421",
     "version": "2025-q3",
@@ -5621,7 +5621,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "e50e2730f176aefb964ad968e3a10dfa11ab0121dc92444a03a9c70fd06110b0",
     "version": "2025-q3",
@@ -5831,7 +5831,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "7e272c2e66b0346c48bdc98b4a8731e95ead1b00841bcee15177a4e0603a1f8d",
     "version": "2025-q3",
@@ -6000,7 +6000,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "679696a9b71a31f0abeadb51f3d68e2d0d8e583f8a0e9314bebd9941257aa8cf",
     "version": "2025-q3",
@@ -6053,7 +6053,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "5b507a77f8282232ede50a56590f5b5b4596e885fe27e6fb472276bb530ad775",
     "version": "2025-q3",
@@ -6109,7 +6109,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "pre-launch-provisional"
     },
     "source_digest": "4db176dace57cfede9c85b87fbbfb3bbdb389da7e6c42f0456cd0e9f405c2d8c",
     "version": "2025-q3",
@@ -6184,7 +6184,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "adeptus-astartes",
@@ -6226,7 +6226,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "adeptus-astartes",
@@ -6268,7 +6268,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "adeptus-astartes",
@@ -6304,7 +6304,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "adeptus-astartes",
@@ -6357,7 +6357,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [
       "adrax-agatone",
@@ -6586,7 +6586,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "adeptus-astartes",
@@ -6630,7 +6630,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "pre-launch-provisional"
     },
     "unit_ids": [
       "captain"
@@ -6697,7 +6697,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [
       "korsarro-khan"
@@ -6750,7 +6750,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [
       "vulkan-hestan"
@@ -6860,7 +6860,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [
       "infiltrator-squad"
@@ -6907,7 +6907,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [
       "cato-sicarius"
@@ -6945,7 +6945,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "adeptus-astartes",
@@ -6977,7 +6977,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [
       "apothecary"
@@ -7024,7 +7024,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [
       "librarian",
@@ -7054,7 +7054,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "adeptus-astartes",
@@ -7095,7 +7095,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [
       "assault-force-captain"
@@ -7124,7 +7124,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [
       "vulkan-hestan"
@@ -7212,7 +7212,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [
       "lieutenant"
@@ -7239,7 +7239,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [
       "terminator-assault-squad"
@@ -7268,7 +7268,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [
       "astraeus"
@@ -7375,7 +7375,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [
       "assault-intercessor-squad"
@@ -7439,7 +7439,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "adeptus-astartes",
@@ -7500,7 +7500,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [
       "korsarro-khan"
@@ -7555,7 +7555,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "ac77cb887488ab0d95c7c38a328aedd3b58837c741eecde1557b2f16c565007f",
     "version": "2025-q3",
@@ -7599,7 +7599,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "081df13d10f1cbdecbe87176a1f20b8c392ffefc8a7f313c3f9c50448c49d36c",
     "version": "2025-q3",
@@ -7692,7 +7692,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "adeptus-astartes",
@@ -7736,7 +7736,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "adeptus-astartes",
@@ -7787,7 +7787,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [
       "invader-atvs"
@@ -7878,7 +7878,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "adeptus-astartes",
@@ -7919,7 +7919,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "adeptus-astartes",
@@ -7960,7 +7960,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "adeptus-astartes",
@@ -8002,7 +8002,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "adeptus-astartes",
@@ -8044,7 +8044,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "adeptus-astartes",
@@ -8125,7 +8125,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "adeptus-astartes",
@@ -8157,7 +8157,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [
       "techmarine"
@@ -8261,7 +8261,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [
       "intercessor-squad"
@@ -8348,7 +8348,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [
       "cato-sicarius"
@@ -8403,7 +8403,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [
       "eliminator-squad"
@@ -8432,7 +8432,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [
       "chief-librarian-tigurius"
@@ -8694,7 +8694,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [
       "aggressor-squad"
@@ -8740,7 +8740,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [
       "marneus-calgar",
@@ -8802,7 +8802,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "adeptus-astartes",
@@ -8835,7 +8835,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [
       "repulsor"
@@ -8958,7 +8958,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [
       "vanguard-veteran-squad-with-jump-packs"
@@ -8985,7 +8985,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "adeptus-astartes",
@@ -9118,7 +9118,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "adeptus-astartes",
@@ -9151,7 +9151,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [
       "bladeguard-ancient"
@@ -9199,7 +9199,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "pre-launch-provisional"
     },
     "unit_ids": [
       "lieutenant",
@@ -9245,7 +9245,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "adeptus-astartes",
@@ -9277,7 +9277,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "pre-launch-provisional"
     },
     "unit_ids": [
       "incursor-squad"
@@ -9404,7 +9404,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "adeptus-astartes",
@@ -9492,7 +9492,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [
       "infernus-squad"
@@ -9589,7 +9589,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "adeptus-astartes",
@@ -9727,7 +9727,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "adeptus-astartes",
@@ -9774,7 +9774,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "adeptus-astartes",
@@ -9806,7 +9806,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [
       "scout-squad"
@@ -9848,7 +9848,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "adeptus-astartes",
@@ -9875,7 +9875,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [
       "invictor-tactical-warsuit"
@@ -9964,7 +9964,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [
       "outrider-squad"
@@ -10064,7 +10064,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [
       "land-raider-crusader"
@@ -10126,7 +10126,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "adeptus-astartes",
@@ -10230,7 +10230,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [
       "reiver-squad"
@@ -10291,7 +10291,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [
       "reiver-squad"
@@ -10318,7 +10318,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "adeptus-astartes",
@@ -10363,7 +10363,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [
       "victrix-honour-guard"
@@ -10392,7 +10392,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [
       "ancient"
@@ -10421,7 +10421,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "adeptus-astartes",
@@ -10496,7 +10496,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "adeptus-astartes",
@@ -10561,7 +10561,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [
       "roboute-guilliman"
@@ -10610,7 +10610,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [
       "librarian"
@@ -10834,7 +10834,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [
       "librarian-in-phobos-armour"
@@ -11084,7 +11084,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [
       "librarian-in-terminator-armour"
@@ -11315,7 +11315,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [
       "chief-librarian-tigurius",
@@ -11359,7 +11359,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "adeptus-astartes",
@@ -11395,7 +11395,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [
       "marneus-calgar"
@@ -11479,7 +11479,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "adeptus-astartes",
@@ -11565,7 +11565,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "adeptus-astartes",
@@ -11616,7 +11616,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "adeptus-astartes",
@@ -11735,7 +11735,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [
       "ancient-in-terminator-armour"
@@ -11799,7 +11799,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [
       "eradicator-squad-with-heavy-bolters"
@@ -11876,7 +11876,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [
       "inceptor-squad"
@@ -11940,7 +11940,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "adeptus-astartes",
@@ -12006,7 +12006,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [
       "roboute-guilliman"
@@ -12063,7 +12063,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "pre-launch-provisional"
     },
     "unit_ids": [
       "lieutenant-with-combi-weapon"
@@ -12146,7 +12146,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "adeptus-astartes",
@@ -12234,7 +12234,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [
       "ancient",
@@ -12300,7 +12300,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [
       "impulsor"
@@ -12359,7 +12359,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "adeptus-astartes",
@@ -12449,7 +12449,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "pre-launch-provisional"
     },
     "unit_ids": [
       "captain-titus"
@@ -12538,7 +12538,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [
       "hellblaster-squad"
@@ -12587,7 +12587,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [
       "storm-speeder-thunderstrike"
@@ -12686,7 +12686,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [
       "eliminator-squad"
@@ -12794,7 +12794,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "pre-launch-provisional"
     },
     "unit_ids": [],
     "faction_id": "adeptus-astartes",
@@ -12958,7 +12958,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "adeptus-astartes",
@@ -13017,7 +13017,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "adeptus-astartes",
@@ -13081,7 +13081,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [
       "captain",
@@ -13138,7 +13138,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "adeptus-astartes",
@@ -13194,7 +13194,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "adeptus-astartes",
@@ -13257,7 +13257,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "adeptus-astartes",
@@ -13300,7 +13300,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "pre-launch-provisional"
     },
     "unit_ids": [
       "captain-in-phobos-armour"
@@ -13422,7 +13422,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "adeptus-astartes",
@@ -13463,7 +13463,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [
       "intercessor-squad"
@@ -13520,7 +13520,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "adeptus-astartes",
@@ -13552,7 +13552,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "adeptus-astartes",
@@ -13597,7 +13597,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [
       "marneus-calgar"
@@ -13645,7 +13645,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [
       "eradicator-squad-with-melta-rifles"
@@ -13682,7 +13682,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "adeptus-astartes",
@@ -13764,7 +13764,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [
       "adrax-agatone",
@@ -13842,7 +13842,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "adeptus-astartes",
@@ -13887,7 +13887,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "adeptus-astartes",
@@ -13938,7 +13938,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "adeptus-astartes",
@@ -13991,7 +13991,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "adeptus-astartes",
@@ -14054,7 +14054,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "pre-launch-provisional"
     },
     "unit_ids": [
       "rhino"
@@ -14113,7 +14113,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [
       "sternguard-veteran-squad"
@@ -14144,7 +14144,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [
       "apothecary-biologis"
@@ -14194,7 +14194,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "adeptus-astartes",
@@ -14285,7 +14285,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "adeptus-astartes",
@@ -14316,7 +14316,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [
       "land-raider-redeemer"
@@ -14407,7 +14407,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [
       "chaplain-in-terminator-armour"
@@ -14435,7 +14435,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "adeptus-astartes",
@@ -14460,7 +14460,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "adeptus-astartes",
@@ -14552,7 +14552,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "adeptus-astartes",
@@ -14584,7 +14584,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "adeptus-astartes",
@@ -14641,7 +14641,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "adeptus-astartes",
@@ -14699,7 +14699,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "adeptus-astartes",
@@ -14795,7 +14795,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "adeptus-astartes",
@@ -14870,7 +14870,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "adeptus-astartes",
@@ -14927,7 +14927,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "adeptus-astartes",
@@ -14954,7 +14954,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "adeptus-astartes",
@@ -14979,7 +14979,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "adeptus-astartes",
@@ -15023,7 +15023,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "adeptus-astartes",
@@ -15116,7 +15116,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "adeptus-astartes",
@@ -15190,7 +15190,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "adeptus-astartes",
@@ -15241,7 +15241,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "adeptus-astartes",
@@ -15329,7 +15329,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "adeptus-astartes",
@@ -15374,7 +15374,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "adeptus-astartes",
@@ -15400,7 +15400,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "adeptus-astartes",
@@ -15427,7 +15427,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "adeptus-astartes",
@@ -15453,7 +15453,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "adeptus-astartes",
@@ -15535,7 +15535,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "adeptus-astartes",
@@ -15561,7 +15561,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "adeptus-astartes",
@@ -15591,7 +15591,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "adeptus-astartes",
@@ -15632,7 +15632,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "adeptus-astartes",
@@ -15712,7 +15712,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "adeptus-astartes",
@@ -15792,7 +15792,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "adeptus-astartes",
@@ -15838,7 +15838,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [
       "kaius-konorius"
@@ -15894,7 +15894,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [
       "captain-on-bike"
@@ -15946,7 +15946,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [
       "kaius-konorius"
@@ -15991,7 +15991,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "adeptus-astartes",
@@ -16064,7 +16064,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "adeptus-astartes",
@@ -16149,7 +16149,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "adeptus-astartes",
@@ -16204,7 +16204,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "adeptus-astartes",
@@ -16281,7 +16281,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "adeptus-astartes",
@@ -16325,7 +16325,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "adeptus-astartes",
@@ -16370,7 +16370,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "adeptus-astartes",
@@ -16431,7 +16431,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "adeptus-astartes",
@@ -16475,7 +16475,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "pre-launch-provisional"
     },
     "unit_ids": [],
     "faction_id": "adeptus-astartes",
@@ -16513,5 +16513,142 @@
       }
     },
     "source_digest": "b2cde3f8f732840b294c3d0d97daf88871f5ed308540e328bcb6ea0fd85f00c0"
+  },
+  {
+    "ability_id": "aid-unlooked-for-adeptus-astartes",
+    "name": "Aid Unlooked For",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "stub": true,
+    "unit_ids": [
+      "damned-legionnaires"
+    ],
+    "faction_id": "adeptus-astartes",
+    "detachment_id": null,
+    "ability_type": "unit",
+    "effect": {
+      "type": "no-effect"
+    },
+    "scope": {
+      "duration": "permanent"
+    }
+  },
+  {
+    "ability_id": "combat-squads-adeptus-astartes",
+    "name": "Combat Squads",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "unit_ids": [
+      "damned-legionnaires"
+    ],
+    "faction_id": "adeptus-astartes",
+    "detachment_id": null,
+    "ability_type": "unit",
+    "effect": {
+      "type": "split-unit",
+      "target": "this-unit",
+      "modifier": {
+        "equal_units": 2
+      }
+    },
+    "scope": {
+      "duration": "permanent"
+    },
+    "behavior": "reactive",
+    "trigger": {
+      "event": "battle-formations-declared",
+      "optional": true
+    },
+    "source_digest": "57115f4fee019fa6f9e7a9a2860d2203c1865960274b40c6474690626a4a336f"
+  },
+  {
+    "ability_id": "legionnaire-banner-adeptus-astartes",
+    "name": "Legionnaire Banner",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "unit_ids": [
+      "damned-legionnaires"
+    ],
+    "faction_id": "adeptus-astartes",
+    "detachment_id": null,
+    "ability_type": "unit",
+    "effect": {
+      "type": "conditional",
+      "condition": {
+        "type": "matches",
+        "parameters": {
+          "filter": {
+            "within": {
+              "of": {
+                "objective": {
+                  "controlled_by": "friendly"
+                }
+              },
+              "range": "objective-control"
+            }
+          }
+        }
+      },
+      "effect": {
+        "type": "objective-sticky",
+        "target": "this-unit"
+      }
+    },
+    "scope": {
+      "duration": "permanent"
+    },
+    "behavior": "reactive",
+    "trigger": {
+      "event": "phase-ended",
+      "condition": {
+        "operator": "and",
+        "operands": [
+          {
+            "type": "phase-is",
+            "parameters": {
+              "phase": "movement"
+            }
+          },
+          {
+            "type": "player-turn-is",
+            "parameters": {
+              "turn": "your-turn"
+            }
+          }
+        ]
+      }
+    },
+    "source_digest": "6dd39e54922d8b3b920afdf9505006c13a643cc855653adb2135873666dffc9a"
+  },
+  {
+    "ability_id": "vengeful-spectres-adeptus-astartes",
+    "name": "Vengeful Spectres",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "stub": true,
+    "unit_ids": [
+      "damned-legionnaires"
+    ],
+    "faction_id": "adeptus-astartes",
+    "detachment_id": null,
+    "ability_type": "unit",
+    "effect": {
+      "type": "no-effect"
+    },
+    "scope": {
+      "duration": "permanent"
+    }
   }
 ]

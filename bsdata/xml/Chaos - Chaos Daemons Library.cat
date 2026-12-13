@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" name="Chaos - Chaos Daemons Library" id="76cc-c059-558a-3e02" battleScribeVersion="2.03" gameSystemId="sys-352e-adc2-7639-d610" gameSystemRevision="10505" library="true" revision="10505">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" name="Chaos - Chaos Daemons Library" id="76cc-c059-558a-3e02" battleScribeVersion="2.03" gameSystemId="sys-352e-adc2-7639-d610" gameSystemRevision="10600" library="true" revision="10600">
   <categoryEntries>
     <categoryEntry name="Beasts of Nurgle" id="4708-6634-c709-219a" hidden="false"/>
     <categoryEntry name="Be'lakor" id="5eaf-985e-dca5-d63a" hidden="false"/>
@@ -192,6 +192,7 @@
   <infoLinks>
     <infoLink name="The Shadow of Chaos" id="a97e-33a0-9e05-03e1" hidden="false" targetId="1d05-942b-7d36-e2af" type="rule"/>
     <infoLink name="Daemonic Pact" id="cb27-656a-4267-3414" hidden="false" targetId="6df8-0ebc-1351-d78f" type="rule"/>
+    <infoLink name="Strategic Commander" id="c8c3-e497-5b7a-7a3d" hidden="false" targetId="bbe0-096e-c50c-4db9" type="rule"/>
   </infoLinks>
   <sharedSelectionEntries>
     <selectionEntry name="Soul Grinder" id="e16b-0203-c5dc-9d07" hidden="false" import="true" type="model">
@@ -594,7 +595,7 @@
         </entryLink>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="190"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="175"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Daemon Prince of Chaos" id="497d-e065-f5a5-5e80" hidden="false" import="true" type="model">
@@ -739,7 +740,7 @@
         </entryLink>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="165"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="190"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Rotigus" id="cff8-7388-a2c9-946c" hidden="false" import="true" type="model">
@@ -818,6 +819,7 @@
       </profiles>
       <infoLinks>
         <infoLink name="The Shadow of Chaos" id="e46c-e4cf-7399-7550" hidden="false" targetId="1d05-942b-7d36-e2af" type="rule"/>
+        <infoLink name="Strategic Commander" id="8ec5-b8a9-d58c-4578" hidden="false" targetId="bbe0-096e-c50c-4db9" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Epic Hero" id="6b49-a453-8bc9-7f6f" hidden="false" primary="true" targetId="4f3a-f0f7-6647-348d"/>
@@ -888,7 +890,7 @@
         </entryLink>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="280"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="270"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="The Masque of Slaanesh" id="1567-b99b-bd8f-d485" hidden="false" import="true" type="model">
@@ -1024,7 +1026,7 @@ This model is eligible to declare a charge in a turn in which it Fell Back.</cha
         </entryLink>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="95"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="85"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Daemonettes" id="41c2-d2e6-ae43-3beb" hidden="false" import="true" type="unit">
@@ -1245,7 +1247,7 @@ This model is eligible to declare a charge in a turn in which it Fell Back.</cha
         </entryLink>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="100"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="90"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Nurglings" id="e403-3a9-279e-41b7" hidden="false" import="true" type="unit">
@@ -1394,7 +1396,7 @@ This model is eligible to declare a charge in a turn in which it Fell Back.</cha
         </entryLink>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="45"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="40"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Bloodmaster" id="ccae-b5f1-8787-4c7d" hidden="false" import="true" type="model">
@@ -1534,7 +1536,7 @@ This model is eligible to declare a charge in a turn in which it Fell Back.</cha
         </entryLink>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="65"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="55"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Tranceweaver" id="dba-34e3-46f2-56e0" hidden="false" import="true" type="model">
@@ -1790,7 +1792,7 @@ While the target is within range of an objective marker, you can re-roll Hit rol
         </entryLink>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="115"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="105"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Pink Horrors" id="e7b8-aa40-6da7-778e" hidden="false" import="true" type="unit">
@@ -2350,7 +2352,7 @@ While the target is within range of an objective marker, you can re-roll Hit rol
         </entryLink>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="115"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="105"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Keeper of Secrets" id="a903-dd97-339d-6899" hidden="false" import="true" type="model">
@@ -2423,6 +2425,7 @@ While the target is within range of an objective marker, you can re-roll Hit rol
       </profiles>
       <infoLinks>
         <infoLink name="The Shadow of Chaos" id="e55c-5239-1726-69ca" hidden="false" targetId="1d05-942b-7d36-e2af" type="rule"/>
+        <infoLink name="Strategic Commander" id="b4ca-fafd-b716-ca98" hidden="false" targetId="bbe0-096e-c50c-4db9" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Character" id="25ef-2066-5cca-cfc4" hidden="false" primary="true" targetId="9cfd-1c32-585f-7d5c"/>
@@ -2651,6 +2654,7 @@ You can re-roll the Advance roll.</characteristic>
       </profiles>
       <infoLinks>
         <infoLink name="The Shadow of Chaos" id="b409-faaf-8054-cc4d" hidden="false" targetId="1d05-942b-7d36-e2af" type="rule"/>
+        <infoLink name="Strategic Commander" id="8b66-2294-24ef-94d2" hidden="false" targetId="bbe0-096e-c50c-4db9" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Epic Hero" id="87f1-7bac-29d6-f9f4" hidden="false" primary="true" targetId="4f3a-f0f7-6647-348d"/>
@@ -3486,7 +3490,7 @@ You can re-roll the Advance roll.</characteristic>
         </entryLink>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="110"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="100"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Lord of Change" id="3600-9f92-933-bf54" hidden="false" import="true" type="model">
@@ -3563,6 +3567,7 @@ You can re-roll the Advance roll.</characteristic>
       </profiles>
       <infoLinks>
         <infoLink name="The Shadow of Chaos" id="b1ad-c4d7-618c-cdb0" hidden="false" targetId="1d05-942b-7d36-e2af" type="rule"/>
+        <infoLink name="Strategic Commander" id="5cbe-c142-a55e-6ea8" hidden="false" targetId="bbe0-096e-c50c-4db9" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Character" id="337a-e126-2b9e-340f" hidden="false" primary="true" targetId="9cfd-1c32-585f-7d5c"/>
@@ -3695,7 +3700,7 @@ You can re-roll the Advance roll.</characteristic>
         </entryLink>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="320"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="310"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Changecaster" id="8b7c-d709-90d4-298e" hidden="false" import="true" type="model">
@@ -4000,6 +4005,7 @@ You can re-roll the Advance roll.</characteristic>
       </profiles>
       <infoLinks>
         <infoLink name="The Shadow of Chaos" id="937e-2ed1-df45-064f" hidden="false" targetId="1d05-942b-7d36-e2af" type="rule"/>
+        <infoLink name="Strategic Commander" id="2ff0-4b60-a1d3-20f9" hidden="false" targetId="bbe0-096e-c50c-4db9" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Character" id="d055-9e35-f3f8-51bb" hidden="false" primary="true" targetId="9cfd-1c32-585f-7d5c"/>
@@ -4157,7 +4163,7 @@ You can re-roll the Advance roll.</characteristic>
         </entryLink>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="265"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="255"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Bloodcrushers" id="2f31-9132-b703-5fd8" hidden="false" import="true" type="unit">
@@ -4423,7 +4429,7 @@ You can re-roll the Advance roll.</characteristic>
     </selectionEntry>
     <selectionEntry name="Fiends" id="d1ee-8d05-4fae-1727" hidden="false" import="true" type="unit">
       <modifiers>
-        <modifier field="51b2-306e-1021-d207" type="set" value="190">
+        <modifier field="51b2-306e-1021-d207" type="set" value="180">
           <conditions>
             <condition childId="model" field="selections" includeChildSelections="true" scope="d1ee-8d05-4fae-1727" shared="true" type="atLeast" value="4"/>
           </conditions>
@@ -4674,6 +4680,7 @@ You can re-roll the Advance roll.</characteristic>
       </profiles>
       <infoLinks>
         <infoLink name="The Shadow of Chaos" id="8c0c-0f2a-0a36-fbfe" hidden="false" targetId="1d05-942b-7d36-e2af" type="rule"/>
+        <infoLink name="Strategic Commander" id="fd9b-9f33-a051-372b" hidden="false" targetId="bbe0-096e-c50c-4db9" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Epic Hero" id="6fdf-a610-e1f9-3897" hidden="false" primary="true" targetId="4f3a-f0f7-6647-348d"/>
@@ -4841,6 +4848,7 @@ You can re-roll the Advance roll.</characteristic>
       </profiles>
       <infoLinks>
         <infoLink name="The Shadow of Chaos" id="7e17-642f-8207-6afd" hidden="false" targetId="1d05-942b-7d36-e2af" type="rule"/>
+        <infoLink name="Strategic Commander" id="39e9-216b-c4dd-db44" hidden="false" targetId="bbe0-096e-c50c-4db9" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Epic Hero" id="d094-9586-573e-077b" hidden="false" primary="true" targetId="4f3a-f0f7-6647-348d"/>
@@ -5200,7 +5208,7 @@ Once per battle per unit:
         </entryLink>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="115"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="100"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Poxbringer" id="7b06-189d-b11e-c189" hidden="false" import="true" type="model">
@@ -5659,7 +5667,7 @@ Once per battle per unit:
     </selectionEntry>
     <selectionEntry name="Plague Drones" id="d620-146a-41cd-f28f" hidden="false" import="true" type="unit">
       <modifiers>
-        <modifier field="51b2-306e-1021-d207" type="set" value="220">
+        <modifier field="51b2-306e-1021-d207" type="set" value="200">
           <conditions>
             <condition childId="model" field="selections" includeChildSelections="true" scope="d620-146a-41cd-f28f" shared="true" type="atLeast" value="4"/>
           </conditions>
@@ -5929,7 +5937,7 @@ Once per battle per unit:
         </entryLink>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="110"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="100"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Bloodthirster" id="a018-ca33-afd0-be83" hidden="false" import="true" type="model">
@@ -6002,6 +6010,7 @@ Once per battle per unit:
       </profiles>
       <infoLinks>
         <infoLink name="The Shadow of Chaos" id="df20-1af8-9c24-eb0d" hidden="false" targetId="1d05-942b-7d36-e2af" type="rule"/>
+        <infoLink name="Strategic Commander" id="19e8-05c0-c9bd-5e1f" hidden="false" targetId="bbe0-096e-c50c-4db9" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Character" id="338b-ea6f-8797-665e" hidden="false" primary="true" targetId="9cfd-1c32-585f-7d5c"/>
@@ -6147,7 +6156,7 @@ Once per battle per unit:
         </entryLink>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="320"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="310"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Exalted Flamer" id="de54-5b38-8ca1-c39c" hidden="false" import="true" type="model">
@@ -7526,13 +7535,6 @@ After a friendly KHORNE LEGIONES DAEMONICA unit takes a Battle-shock test within
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">When an enemy unit within 12" of this model is targeted with a Stratagem, you can use this ability, once per turn per model, increase the CP cost of that use of the Stratagem by 1 CP.</characteristic>
           </characteristics>
         </profile>
-        <profile name="One Head Looks Forward" id="c30f-4467-efd8-5af7" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
-          <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">At the end of your Command phase, while this model is on the battlefield:
-  - This model must take a Leadership test.
-  - If the triggering leadership roll succeeded, you gain 1 CP.</characteristic>
-          </characteristics>
-        </profile>
         <profile name="Deep Strike" id="abe1-ce9a-5e11-402a" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">When this unit ends an Ingress move, while this unit has the Deep Strike ability, the triggering unit can be set up on the battlefield more than 8" away from all enemy models.</characteristic>
@@ -7553,9 +7555,15 @@ After a friendly KHORNE LEGIONES DAEMONICA unit takes a Battle-shock test within
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">While the model has X or fewer wounds remaining, X being its rating, subtract 1 from this model's Hit rolls.</characteristic>
           </characteristics>
         </profile>
+        <profile name="Tactical Leader (Once per battle round, per army)" id="a2ac-51ff-8a4d-89a6" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Nothing happens.</characteristic>
+          </characteristics>
+        </profile>
       </profiles>
       <infoLinks>
         <infoLink name="The Shadow of Chaos" id="777d-91cf-ff65-5df4" hidden="false" targetId="1d05-942b-7d36-e2af" type="rule"/>
+        <infoLink name="Strategic Commander" id="6d2b-15b3-dd5b-8de4" hidden="false" targetId="bbe0-096e-c50c-4db9" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Epic Hero" id="e305-931e-4927-f956" hidden="false" primary="true" targetId="4f3a-f0f7-6647-348d"/>
@@ -7627,7 +7635,7 @@ After a friendly KHORNE LEGIONES DAEMONICA unit takes a Battle-shock test within
         </entryLink>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="305"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="285"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Blue Horrors" id="b795-b936-ad61-e407" hidden="false" import="true" type="unit">
@@ -7770,7 +7778,7 @@ After a friendly KHORNE LEGIONES DAEMONICA unit takes a Battle-shock test within
         </entryLink>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="125"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="115"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="The Blue Scribes" id="caf1-8818-9e65-7154" hidden="false" import="true" type="model">
@@ -8048,7 +8056,7 @@ After a friendly KHORNE LEGIONES DAEMONICA unit takes a Battle-shock test within
         </entryLink>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="105"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="95"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Fluxmaster" id="eba5-8a7a-fc5b-d7ec" hidden="false" import="true" type="model">
@@ -10900,7 +10908,6 @@ Against melee attacks, subtract 1 from the attacking unit's Hit rolls.</characte
               </rules>
               <categoryLinks>
                 <categoryLink name="Take and Hold" id="2884-819e-cdd9-043e" hidden="false" primary="false" targetId="1cc1-f11a-4e8f-1bcc"/>
-                <categoryLink name="Disruption" id="5404-89c0-8e47-168a" hidden="false" primary="false" targetId="ecf8-cf72-7d5b-1b5b"/>
               </categoryLinks>
               <costs>
                 <cost name="pts" typeId="51b2-306e-1021-d207" value="0"/>
@@ -12163,6 +12170,9 @@ When an enemy unit takes a Battle-shock test, if your Army Faction is CHAOS DAEM
       <description>Your army can include LEGIONES DAEMONICA units.
 Friendly LEGIONES DAEMONICA units cannot be your Warlord.
 Friendly LEGIONES DAEMONICA units cannot be given Enhancements.</description>
+    </rule>
+    <rule name="Strategic Commander" id="bbe0-096e-c50c-4db9" hidden="false">
+      <description>At the start of the battle round, while this model has the Strategic Commander ability and this model is the Warlord, you gain 1 CP.</description>
     </rule>
   </sharedRules>
 </catalogue>

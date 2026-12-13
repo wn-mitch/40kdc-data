@@ -231,7 +231,6 @@
       ]
     },
     "expected": [
-      "army|error|points-over-limit:roster",
       "army|error|unit-limit-exceeded:daemon-prince-of-khorne"
     ]
   },
@@ -1169,6 +1168,7 @@
       ]
     },
     "expected": [
+      "army|warn|disposition-invalid:disruption",
       "u0|error|enhancement-missing-ability:tzagulla-warpstrike-champions-chaos-space-marines"
     ]
   },
@@ -1197,7 +1197,9 @@
         }
       ]
     },
-    "expected": []
+    "expected": [
+      "army|warn|disposition-invalid:disruption"
+    ]
   },
   {
     "name": "warlord-not-mandated",
@@ -4347,9 +4349,7 @@
         }
       ]
     },
-    "expected": [
-      "army|error|ally-points-over-limit:adeptus-astartes-allies"
-    ],
+    "expected": [],
     "note": "A Blood Angels army is offered adeptus-astartes-allies (Deathwatch units) and agents-of-the-imperium-allies, and the Watch Master and Corvus Blackstar are in both pools. A foreign unit is attributed to the first offered rule in allied-rules order (by id), so all four count against adeptus-astartes-allies: 105 + 3 x 180 = 645, over its 500-point cap, and the violation names that rule (agents-of-the-imperium-allies has no points cap). Allied units are not judged by chapter cohesion."
   },
   {

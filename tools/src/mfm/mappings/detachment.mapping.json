@@ -1311,35 +1311,35 @@
       "candidate_pointer": null,
       "reason": "Detachment banner artwork URL, distinct per detachment; artwork is never published.",
       "classification": "presentation",
-      "spread": "282 rows, 282 values (0 null/absent): string, 282 distinct"
+      "spread": "283 rows, 283 values (0 null/absent): string, 283 distinct"
     },
     {
       "source": "data.detachment.rowImage",
       "candidate_pointer": null,
       "reason": "Detachment list-row artwork URL, distinct per detachment; artwork is never published.",
       "classification": "presentation",
-      "spread": "282 rows, 282 values (0 null/absent): string, 282 distinct"
+      "spread": "283 rows, 283 values (0 null/absent): string, 283 distinct"
     },
     {
       "source": "data.detachment.displayOrder",
       "candidate_pointer": null,
       "reason": "App sort position of a detachment within its faction (0..15).",
       "classification": "presentation",
-      "spread": "282 rows, 282 values (0 null/absent): number, 16 distinct, 0..15"
+      "spread": "283 rows, 283 values (0 null/absent): number, 16 distinct, 0..15"
     },
     {
       "source": "data.detachment.isFreeFromEntitlements",
       "candidate_pointer": null,
       "reason": "App purchase entitlement (90 free detachments); it gates app access, not list legality.",
       "classification": "presentation",
-      "spread": "282 rows, 282 values (0 null/absent): boolean false×192, true×90"
+      "spread": "283 rows, 283 values (0 null/absent): boolean false×193, true×90"
     },
     {
       "source": "data.detachment.pointsCost",
       "candidate_pointer": "/detachment_points",
       "reason": "Null on every row; detachmentPointsCost carries detachment_points.",
       "classification": "constant",
-      "spread": "282 rows, 282 values (282 null/absent)"
+      "spread": "283 rows, 283 values (283 null/absent)"
     },
     {
       "source": "data.detachment_detail.localisations.*.title",

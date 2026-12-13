@@ -219,9 +219,8 @@ describe.skipIf(!fs.existsSync(DEFAULT_DUMP_PATH))("runSeedUnits over the real d
     const created = r.dirs.reduce((a, d) => a + d.created.length, 0);
     const cpExcluded = r.dirs.reduce((a, d) => a + d.cpExcluded.length, 0);
     const skipped = r.dirs.reduce((a, d) => a + d.skipped.length, 0);
-    // Every Combat-Patrol datasheet now has a repo entity, so none is held back;
-    // a re-run over the committed repo is a pure no-op.
-    expect({ created, cpExcluded, skipped }).toEqual({ created: 0, cpExcluded: 0, skipped: 0 });
+    // Combat Patrol: Assault Brood (added in data_version 1008) has 4 CP-only datasheets held back by default.
+    expect({ created, cpExcluded, skipped }).toEqual({ created: 0, cpExcluded: 4, skipped: 0 });
   });
 
   it("files each daemon cult-legion datasheet as its host faction's own view", () => {

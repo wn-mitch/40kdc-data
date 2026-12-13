@@ -39,7 +39,8 @@
       "Imperium",
       "Knight Asterius",
       "Frame",
-      "Acastus Knight Asterius"
+      "Acastus Knight Asterius",
+      "Character"
     ],
     "faction_keywords": [
       "Imperial Knights"
@@ -72,11 +73,13 @@
         "value": 5
       },
       "code-chivalric-imperial-knights",
-      "super-heavy-walker-imperial-knights"
+      "super-heavy-walker-imperial-knights",
+      "a-class-of-their-own-imperial-knights",
+      "strategic-commander-imperial-knights"
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -172,11 +175,12 @@
         "value": 5
       },
       "code-chivalric-imperial-knights",
-      "super-heavy-walker-imperial-knights"
+      "super-heavy-walker-imperial-knights",
+      "strategic-commander-imperial-knights"
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -271,11 +275,12 @@
         "value": 5
       },
       "code-chivalric-imperial-knights",
-      "super-heavy-walker-imperial-knights"
+      "super-heavy-walker-imperial-knights",
+      "strategic-commander-imperial-knights"
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -334,7 +339,8 @@
       "Acastus",
       "Knight Porphyrion",
       "Frame",
-      "Acastus Knight Porphyrion"
+      "Acastus Knight Porphyrion",
+      "Character"
     ],
     "faction_keywords": [
       "Imperial Knights"
@@ -369,11 +375,13 @@
         "value": 5
       },
       "code-chivalric-imperial-knights",
-      "super-heavy-walker-imperial-knights"
+      "super-heavy-walker-imperial-knights",
+      "a-class-of-their-own-imperial-knights",
+      "strategic-commander-imperial-knights"
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -467,11 +475,12 @@
         "value": 5
       },
       "code-chivalric-imperial-knights",
-      "super-heavy-walker-imperial-knights"
+      "super-heavy-walker-imperial-knights",
+      "strategic-commander-imperial-knights"
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -570,11 +579,12 @@
         "value": 5
       },
       "code-chivalric-imperial-knights",
-      "super-heavy-walker-imperial-knights"
+      "super-heavy-walker-imperial-knights",
+      "strategic-commander-imperial-knights"
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -673,11 +683,12 @@
         "value": 5
       },
       "code-chivalric-imperial-knights",
-      "super-heavy-walker-imperial-knights"
+      "super-heavy-walker-imperial-knights",
+      "strategic-commander-imperial-knights"
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -778,11 +789,12 @@
         "value": 5
       },
       "code-chivalric-imperial-knights",
-      "super-heavy-walker-imperial-knights"
+      "super-heavy-walker-imperial-knights",
+      "strategic-commander-imperial-knights"
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -888,11 +900,12 @@
         "value": 5
       },
       "code-chivalric-imperial-knights",
-      "super-heavy-walker-imperial-knights"
+      "super-heavy-walker-imperial-knights",
+      "strategic-commander-imperial-knights"
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -992,11 +1005,12 @@
         "value": 5
       },
       "code-chivalric-imperial-knights",
-      "super-heavy-walker-imperial-knights"
+      "super-heavy-walker-imperial-knights",
+      "strategic-commander-imperial-knights"
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1088,11 +1102,12 @@
         "value": 5
       },
       "code-chivalric-imperial-knights",
-      "super-heavy-walker-imperial-knights"
+      "super-heavy-walker-imperial-knights",
+      "strategic-commander-imperial-knights"
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1188,7 +1203,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1292,11 +1307,12 @@
         "value": 5
       },
       "code-chivalric-imperial-knights",
-      "super-heavy-walker-imperial-knights"
+      "super-heavy-walker-imperial-knights",
+      "strategic-commander-imperial-knights"
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1380,7 +1396,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1426,13 +1442,13 @@
     "points": [
       {
         "models": 1,
-        "cost": 390,
+        "cost": 400,
         "unit_count_min": 1,
         "unit_count_max": 2
       },
       {
         "models": 1,
-        "cost": 405,
+        "cost": 415,
         "unit_count_min": 3,
         "unit_count_max": null
       }
@@ -1483,11 +1499,12 @@
         "value": 5
       },
       "code-chivalric-imperial-knights",
-      "super-heavy-walker-imperial-knights"
+      "super-heavy-walker-imperial-knights",
+      "strategic-commander-imperial-knights"
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1548,7 +1565,7 @@
     ],
     "ability_ids": [
       "lone-operative",
-      "using-sir-hekhtur-imperial-knights"
+      "using-sir-hekhtur-sir-hekhtur-imperial-knights"
     ],
     "game_version": {
       "edition": "11th",
@@ -1625,7 +1642,6 @@
     ],
     "ability_ids": [
       "chainbreaker-imperial-knights",
-      "legendary-freeblade-imperial-knights",
       {
         "id": "deadly-demise",
         "value": "D6"
@@ -1640,11 +1656,13 @@
         "value": 5
       },
       "code-chivalric-imperial-knights",
-      "super-heavy-walker-imperial-knights"
+      "super-heavy-walker-imperial-knights",
+      "strategic-commander-imperial-knights",
+      "tactical-leader-imperial-knights"
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1688,13 +1706,13 @@
     "points": [
       {
         "models": 1,
-        "cost": 425,
+        "cost": 435,
         "unit_count_min": 1,
         "unit_count_max": 1
       },
       {
         "models": 1,
-        "cost": 450,
+        "cost": 460,
         "unit_count_min": 2,
         "unit_count_max": null
       }
@@ -1745,11 +1763,12 @@
         "value": 5
       },
       "code-chivalric-imperial-knights",
-      "super-heavy-walker-imperial-knights"
+      "super-heavy-walker-imperial-knights",
+      "strategic-commander-imperial-knights"
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1834,7 +1853,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1936,11 +1955,12 @@
         "value": 5
       },
       "code-chivalric-imperial-knights",
-      "super-heavy-walker-imperial-knights"
+      "super-heavy-walker-imperial-knights",
+      "strategic-commander-imperial-knights"
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2036,11 +2056,12 @@
         "value": 5
       },
       "code-chivalric-imperial-knights",
-      "super-heavy-walker-imperial-knights"
+      "super-heavy-walker-imperial-knights",
+      "strategic-commander-imperial-knights"
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2133,11 +2154,12 @@
         "value": 5
       },
       "code-chivalric-imperial-knights",
-      "super-heavy-walker-imperial-knights"
+      "super-heavy-walker-imperial-knights",
+      "strategic-commander-imperial-knights"
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2239,7 +2261,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,

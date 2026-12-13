@@ -4,9 +4,9 @@
     "id": "34a5-8c7e-f468-82d1",
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-352e-adc2-7639-d610",
-    "gameSystemRevision": 10505,
+    "gameSystemRevision": 10600,
     "library": false,
-    "revision": 10505,
+    "revision": 10600,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -1925,6 +1925,13 @@
         "hidden": false,
         "targetId": "1112-c1f8-0b8c-f88e",
         "type": "rule"
+      },
+      {
+        "name": "Strategic Commander",
+        "id": "b363-1d14-4573-c463",
+        "hidden": false,
+        "targetId": "5c35-fa89-f9c0-5d26",
+        "type": "rule"
       }
     ],
     "sharedRules": [
@@ -1938,6 +1945,12 @@
         "name": "Disparate Paths",
         "id": "1112-c1f8-0b8c-f88e",
         "description": "Unless this unit has the ASURYANI keyword, your army can include HARLEQUINS units.\nYou cannot select Harlequins as your Army Faction.\nYou cannot select Ynnari as your Army Faction.",
+        "hidden": false
+      },
+      {
+        "name": "Strategic Commander",
+        "id": "5c35-fa89-f9c0-5d26",
+        "description": "At the start of the battle round, while this model has the Strategic Commander ability and this model is the Warlord, you gain 1 CP.",
         "hidden": false
       }
     ],
@@ -2916,7 +2929,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 75
+            "value": 70
           }
         ],
         "infoLinks": [
@@ -2932,7 +2945,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 145,
+            "value": 130,
             "conditions": [
               {
                 "childId": "model",
@@ -3983,7 +3996,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 120
+            "value": 110
           }
         ],
         "entryLinks": [
@@ -4021,6 +4034,13 @@
             "id": "6b8a-d6ab-f6ed-ee19",
             "hidden": false,
             "targetId": "e77d-3530-f961-26ce",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "94cb-e0a3-54ca-4714",
+            "hidden": false,
+            "targetId": "5c35-fa89-f9c0-5d26",
             "type": "rule"
           }
         ],
@@ -4075,20 +4095,6 @@
             ]
           },
           {
-            "name": "Diviner of Futures",
-            "id": "a750-82d3-fcf2-b2cc",
-            "hidden": false,
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities",
-            "characteristics": [
-              {
-                "name": "Description",
-                "$text": "At the start of your Command phase, while this model is on the battlefield, you gain 1 CP.",
-                "typeId": "9b8f-694b-e5e-b573"
-              }
-            ]
-          },
-          {
             "name": "Doom (Psychic)",
             "id": "cb61-00dd-ffbb-fcc5",
             "hidden": false,
@@ -4112,6 +4118,20 @@
               {
                 "name": "Description",
                 "$text": "This unit gains the Leader ability.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "Tactical Leader (Once per battle round, per army)",
+            "id": "ab39-8933-215c-0853",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "Nothing happens.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -6481,7 +6501,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 140,
+            "value": 125,
             "conditions": [
               {
                 "childId": "model",
@@ -6497,7 +6517,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 140,
+            "value": 125,
             "conditions": [
               {
                 "childId": "model",
@@ -6513,7 +6533,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 140,
+            "value": 125,
             "conditions": [
               {
                 "childId": "model",
@@ -6529,7 +6549,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 140,
+            "value": 125,
             "conditions": [
               {
                 "childId": "model",
@@ -10123,7 +10143,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 150
+            "value": 140
           }
         ],
         "infoLinks": [
@@ -10136,6 +10156,46 @@
           }
         ],
         "modifiers": [
+          {
+            "field": "51b2-306e-1021-d207",
+            "type": "set",
+            "value": 150,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "localConditionGroups": [
+                  {
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "repeats": 1,
+                    "scope": "parent",
+                    "type": "atLeast",
+                    "value": 2,
+                    "conditions": [
+                      {
+                        "childId": "any",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "type": "before",
+                        "value": 1
+                      },
+                      {
+                        "childId": "9940-a69b-682e-ccf4",
+                        "childName": "Fire Prism",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
           {
             "field": "3f76-36a3-0116-cf12",
             "type": "set",
@@ -10700,6 +10760,13 @@
             "hidden": false,
             "targetId": "e77d-3530-f961-26ce",
             "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "d6c0-9629-45fe-e687",
+            "hidden": false,
+            "targetId": "5c35-fa89-f9c0-5d26",
+            "type": "rule"
           }
         ],
         "modifiers": [
@@ -10800,20 +10867,6 @@
             ]
           },
           {
-            "name": "Path of Command",
-            "id": "2c01-3374-729e-4ac0",
-            "hidden": false,
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities",
-            "characteristics": [
-              {
-                "name": "Description",
-                "$text": "Each time you target this unit with a Stratagem, you can use this ability, once per battle round per army, reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.",
-                "typeId": "9b8f-694b-e5e-b573"
-              }
-            ]
-          },
-          {
             "name": "Superlative Strategist",
             "id": "640c-0b5e-afea-8785",
             "hidden": false,
@@ -10823,6 +10876,20 @@
               {
                 "name": "Description",
                 "$text": "While this model is leading a unit:\n  - You can re-roll the Advance roll.\n  - While this unit is performing an Agile Manoeuvre, you can re-roll the Agile Manoeuvre roll.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "Tactical Leader (Once per battle round, per army)",
+            "id": "2e73-b7f4-9fa1-2acd",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "Nothing happens.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -13381,7 +13448,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 135
+            "value": 125
           }
         ],
         "entryLinks": [
@@ -16038,7 +16105,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 65
+            "value": 60
           }
         ],
         "entryLinks": [
@@ -16673,6 +16740,13 @@
             "id": "b037-5680-31a6-3378",
             "hidden": false,
             "targetId": "e77d-3530-f961-26ce",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "1a87-243d-d62c-521f",
+            "hidden": false,
+            "targetId": "5c35-fa89-f9c0-5d26",
             "type": "rule"
           }
         ],
@@ -17971,7 +18045,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 105
+            "value": 95
           }
         ],
         "infoLinks": [
@@ -18355,7 +18429,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 100
+            "value": 90
           }
         ],
         "entryLinks": [
@@ -18653,7 +18727,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 75
+            "value": 70
           }
         ],
         "entryLinks": [
@@ -26497,7 +26571,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 155
+            "value": 140
           }
         ],
         "modifiers": [
@@ -26926,20 +27000,6 @@
             ]
           },
           {
-            "name": "Point-blank Devastation",
-            "id": "bcf4-626c-6c1a-69d7",
-            "hidden": false,
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities",
-            "characteristics": [
-              {
-                "name": "Description",
-                "$text": "During the Shooting phase, while making attacks made with Heavy wraithcannon, while the target is within half the attacking weapon's range or while making attacks made with Suncannon, while the target is within half the attacking weapon's range:\n  - You can re-roll a failed Attacks roll for this model with heavy wraithcannon weapons.\n  - You can re-roll a failed Attacks roll for this model with suncannon weapons.",
-                "typeId": "9b8f-694b-e5e-b573"
-              }
-            ]
-          },
-          {
             "name": "Titanic Strides",
             "id": "6b44-4de0-ec53-4b48",
             "hidden": false,
@@ -26977,6 +27037,20 @@
               {
                 "name": "Description",
                 "$text": "While the model is Damaged, subtract its rating from this model's Objective Control characteristic.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "Relentless Fusillade",
+            "id": "4d60-c2e4-78ff-8506",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "When this unit is selected to make a Fall Back move, this unit is eligible to shoot even if it Fell Back this turn.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -30307,7 +30381,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 95
+            "value": 90
           }
         ],
         "infoLinks": [
@@ -30339,7 +30413,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 110,
+            "value": 105,
             "conditionGroups": [
               {
                 "type": "and",
@@ -38232,7 +38306,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 105
+            "value": 100
           }
         ],
         "infoLinks": [
@@ -38248,7 +38322,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 200,
+            "value": 190,
             "conditions": [
               {
                 "childId": "model",
@@ -38264,7 +38338,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 125,
+            "value": 120,
             "conditionGroups": [
               {
                 "type": "and",
@@ -38315,7 +38389,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 220,
+            "value": 210,
             "conditionGroups": [
               {
                 "type": "and",
@@ -41732,7 +41806,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 115
+            "value": 105
           }
         ],
         "infoLinks": [
@@ -42171,7 +42245,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 90
+            "value": 85
           }
         ],
         "entryLinks": [
@@ -45783,7 +45857,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 165
+            "value": 155
           }
         ],
         "infoLinks": [
@@ -45799,7 +45873,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 195,
+            "value": 185,
             "conditionGroups": [
               {
                 "type": "and",
@@ -46369,6 +46443,13 @@
             "hidden": false,
             "targetId": "e77d-3530-f961-26ce",
             "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "9de6-3ac8-6600-a96c",
+            "hidden": false,
+            "targetId": "5c35-fa89-f9c0-5d26",
+            "type": "rule"
           }
         ],
         "modifiers": [
@@ -46483,15 +46564,15 @@
             ]
           },
           {
-            "name": "Path of Command",
-            "id": "c402-acc6-ac0c-0625",
+            "name": "Tactical Leader (Once per battle round, per army)",
+            "id": "90e2-62fd-1597-7068",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Each time you target this unit with a Stratagem, you can use this ability, once per battle round per army, reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.",
+                "$text": "Nothing happens.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -53134,7 +53215,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 160
+            "value": 145
           }
         ],
         "modifiers": [
@@ -54576,7 +54657,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 90
+            "value": 80
           }
         ],
         "infoLinks": [
@@ -54599,7 +54680,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 180,
+            "value": 160,
             "conditions": [
               {
                 "childId": "model",
@@ -55478,15 +55559,15 @@
             ]
           },
           {
-            "name": "Reborn Mastermind",
-            "id": "ee87-c9a1-43d1-30e9",
+            "name": "Tactical Leader (Once per battle round, per army)",
+            "id": "e276-3be6-70b6-9f1b",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Each time you target this unit with a Stratagem, you can use this ability, once per battle round per army, reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.",
+                "$text": "Nothing happens.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -56703,7 +56784,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 85
+            "value": 75
           }
         ],
         "entryLinks": [
@@ -56758,7 +56839,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 100,
+            "value": 90,
             "conditions": [
               {
                 "childId": "model",
@@ -56774,7 +56855,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 190,
+            "value": 175,
             "conditions": [
               {
                 "childId": "model",
@@ -56790,7 +56871,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 205,
+            "value": 180,
             "conditions": [
               {
                 "childId": "model",
@@ -59401,7 +59482,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "After this unit resolves its attacks, during your Shooting phase, until the start of your next turn:\n  - Select one enemy unit that was hit by an attack made by the triggering unit during that shooting sequence:\n    - That unit is Suppressed.\n    - While this unit is Suppressed, subtract 1 from that unit's Hit rolls.",
+                "$text": "After this unit resolves its attacks, you can use this ability, during your Shooting phase, while this unit is unengaged, until the end of the turn:\n  - This unit can make a Normal move of up to D6\".\n  - This unit cannot declare a charge.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -60626,6 +60707,20 @@
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
+          },
+          {
+            "name": "Acrobatic Escape",
+            "id": "d881-422c-7702-c0ba",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "Nothing happens.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
           }
         ],
         "selectionEntryGroups": [
@@ -60963,7 +61058,7 @@
               },
               {
                 "name": "Base",
-                "$text": "",
+                "$text": "42x75mm",
                 "typeId": "nr-base-size"
               }
             ]
@@ -61634,7 +61729,7 @@
                       },
                       {
                         "name": "Base",
-                        "$text": "",
+                        "$text": "42x75mm",
                         "typeId": "nr-base-size"
                       }
                     ]
@@ -61857,7 +61952,7 @@
                       },
                       {
                         "name": "Base",
-                        "$text": "",
+                        "$text": "42x75mm",
                         "typeId": "nr-base-size"
                       }
                     ]
@@ -62327,7 +62422,7 @@
               },
               {
                 "name": "Base",
-                "$text": "",
+                "$text": "42x75mm",
                 "typeId": "nr-base-size"
               }
             ]
@@ -62787,7 +62882,7 @@
               },
               {
                 "name": "Base",
-                "$text": "",
+                "$text": "42x75mm",
                 "typeId": "nr-base-size"
               }
             ]
@@ -66837,8 +66932,52 @@
         ],
         "profiles": [
           {
-            "name": "➤ Demiklaives - Dual blades",
+            "name": "➤ Demiklaives - single blade",
             "id": "1ade-4fd2-e8f0-6cd0",
+            "hidden": false,
+            "typeId": "8a40-4aaa-c780-9046",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {
+                "name": "Range",
+                "$text": "Melee",
+                "typeId": "914c-b413-91e3-a132"
+              },
+              {
+                "name": "A",
+                "$text": "4",
+                "typeId": "2337-daa1-6682-b110"
+              },
+              {
+                "name": "WS",
+                "$text": "3+",
+                "typeId": "95d1-95f-45b4-11d6"
+              },
+              {
+                "name": "S",
+                "$text": "5",
+                "typeId": "ab33-d393-96ce-ccba"
+              },
+              {
+                "name": "AP",
+                "$text": "-2",
+                "typeId": "41a0-1301-112a-e2f2"
+              },
+              {
+                "name": "D",
+                "$text": "2",
+                "typeId": "3254-9fe6-d824-513e"
+              },
+              {
+                "name": "Keywords",
+                "$text": "",
+                "typeId": "893f-9000-ccf7-648e"
+              }
+            ]
+          },
+          {
+            "name": "➤ Demiklaives - dual blades",
+            "id": "8242-687b-44c2-8fe6",
             "hidden": false,
             "typeId": "8a40-4aaa-c780-9046",
             "typeName": "Melee Weapons",
@@ -66865,7 +67004,7 @@
               },
               {
                 "name": "AP",
-                "$text": "-1",
+                "$text": "-2",
                 "typeId": "41a0-1301-112a-e2f2"
               },
               {
@@ -66876,50 +67015,6 @@
               {
                 "name": "Keywords",
                 "$text": "Twin-linked",
-                "typeId": "893f-9000-ccf7-648e"
-              }
-            ]
-          },
-          {
-            "name": "➤ Demiklaives - Single blade",
-            "id": "8242-687b-44c2-8fe6",
-            "hidden": false,
-            "typeId": "8a40-4aaa-c780-9046",
-            "typeName": "Melee Weapons",
-            "characteristics": [
-              {
-                "name": "Range",
-                "$text": "Melee",
-                "typeId": "914c-b413-91e3-a132"
-              },
-              {
-                "name": "A",
-                "$text": "3",
-                "typeId": "2337-daa1-6682-b110"
-              },
-              {
-                "name": "WS",
-                "$text": "3+",
-                "typeId": "95d1-95f-45b4-11d6"
-              },
-              {
-                "name": "S",
-                "$text": "4",
-                "typeId": "ab33-d393-96ce-ccba"
-              },
-              {
-                "name": "AP",
-                "$text": "-2",
-                "typeId": "41a0-1301-112a-e2f2"
-              },
-              {
-                "name": "D",
-                "$text": "2",
-                "typeId": "3254-9fe6-d824-513e"
-              },
-              {
-                "name": "Keywords",
-                "$text": "",
                 "typeId": "893f-9000-ccf7-648e"
               }
             ]
@@ -66964,7 +67059,7 @@
               },
               {
                 "name": "S",
-                "$text": "4",
+                "$text": "5",
                 "typeId": "ab33-d393-96ce-ccba"
               },
               {
@@ -70770,7 +70865,7 @@
               },
               {
                 "name": "A",
-                "$text": "D3",
+                "$text": "2",
                 "typeId": "3bb-c35f-f54-fb08"
               },
               {
@@ -70790,7 +70885,7 @@
               },
               {
                 "name": "D",
-                "$text": "2D6",
+                "$text": "D6+4",
                 "typeId": "a354-c1c8-a745-f9e3"
               },
               {
@@ -70860,7 +70955,7 @@
               },
               {
                 "name": "A",
-                "$text": "D6+4",
+                "$text": "8",
                 "typeId": "3bb-c35f-f54-fb08"
               },
               {
@@ -70885,7 +70980,7 @@
               },
               {
                 "name": "Keywords",
-                "$text": "Blast",
+                "$text": "Blast 2",
                 "typeId": "7f1b-8591-2fcf-d01c"
               }
             ]
@@ -74799,7 +74894,7 @@
         ],
         "profiles": [
           {
-            "name": "➤ Titanic ghostglaive - Sweep",
+            "name": "Titanic ghostglaive",
             "id": "1ba6-f08e-28bd-0bd8",
             "hidden": false,
             "typeId": "8a40-4aaa-c780-9046",
@@ -74812,51 +74907,7 @@
               },
               {
                 "name": "A",
-                "$text": "15",
-                "typeId": "2337-daa1-6682-b110"
-              },
-              {
-                "name": "WS",
-                "$text": "3+",
-                "typeId": "95d1-95f-45b4-11d6"
-              },
-              {
-                "name": "S",
                 "$text": "8",
-                "typeId": "ab33-d393-96ce-ccba"
-              },
-              {
-                "name": "AP",
-                "$text": "-2",
-                "typeId": "41a0-1301-112a-e2f2"
-              },
-              {
-                "name": "D",
-                "$text": "2",
-                "typeId": "3254-9fe6-d824-513e"
-              },
-              {
-                "name": "Keywords",
-                "$text": "",
-                "typeId": "893f-9000-ccf7-648e"
-              }
-            ]
-          },
-          {
-            "name": "➤ Titanic ghostglaive - Strike",
-            "id": "1d58-6845-822e-5a49",
-            "hidden": false,
-            "typeId": "8a40-4aaa-c780-9046",
-            "typeName": "Melee Weapons",
-            "characteristics": [
-              {
-                "name": "Range",
-                "$text": "Melee",
-                "typeId": "914c-b413-91e3-a132"
-              },
-              {
-                "name": "A",
-                "$text": "5",
                 "typeId": "2337-daa1-6682-b110"
               },
               {
@@ -74866,7 +74917,7 @@
               },
               {
                 "name": "S",
-                "$text": "16",
+                "$text": "14",
                 "typeId": "ab33-d393-96ce-ccba"
               },
               {
@@ -74876,12 +74927,12 @@
               },
               {
                 "name": "D",
-                "$text": "6",
+                "$text": "5",
                 "typeId": "3254-9fe6-d824-513e"
               },
               {
                 "name": "Keywords",
-                "$text": "",
+                "$text": "Cleave 2, Devastating Wounds",
                 "typeId": "893f-9000-ccf7-648e"
               }
             ]
@@ -80393,13 +80444,6 @@
                     "hidden": false,
                     "primary": false,
                     "targetId": "0936-9767-1cc7-52ae"
-                  },
-                  {
-                    "name": "Reconnaissance",
-                    "id": "c56c-8053-aa60-3bec",
-                    "hidden": false,
-                    "primary": false,
-                    "targetId": "b4a7-5083-fe94-4d24"
                   }
                 ],
                 "constraints": [

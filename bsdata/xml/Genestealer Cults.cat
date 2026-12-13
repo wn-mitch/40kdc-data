@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" name="Xenos - Genestealer Cults" id="3bdf-a114-5035-c6ac" battleScribeVersion="2.03" gameSystemId="sys-352e-adc2-7639-d610" gameSystemRevision="10505" library="false" revision="10505">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" name="Xenos - Genestealer Cults" id="3bdf-a114-5035-c6ac" battleScribeVersion="2.03" gameSystemId="sys-352e-adc2-7639-d610" gameSystemRevision="10600" library="false" revision="10600">
   <categoryEntries>
     <categoryEntry name="Aberrants" id="e919-694c-97ac-c174" hidden="false"/>
     <categoryEntry name="Abominant" id="7cc8-a037-cc71-6377" hidden="false"/>
@@ -1401,6 +1401,7 @@
   </entryLinks>
   <infoLinks>
     <infoLink name="Cult Ambush" id="3b7d-5959-5fc5-7c7f" hidden="false" targetId="3db3-80e4-899c-debf" type="rule"/>
+    <infoLink name="Strategic Commander" id="4e41-1f15-df73-fe45" hidden="false" targetId="e42c-5d83-837b-f370" type="rule"/>
   </infoLinks>
   <sharedSelectionEntries>
     <selectionEntry name="Atalan Jackals" id="3a81-2b84-bf4c-4f85" hidden="false" import="true" type="unit">
@@ -2778,6 +2779,9 @@ While this model is friendly, this unit must be your Warlord.</characteristic>
           </characteristics>
         </profile>
       </profiles>
+      <infoLinks>
+        <infoLink name="Strategic Commander" id="1a3b-8d85-4ecb-1464" hidden="false" targetId="e42c-5d83-837b-f370" type="rule"/>
+      </infoLinks>
       <categoryLinks>
         <categoryLink name="Character" id="3473-58fb-9193-7833" hidden="false" primary="true" targetId="9cfd-1c32-585f-7d5c"/>
         <categoryLink name="Faction: Genestealer Cults" id="4681-6c2e-23aa-ea2c" hidden="false" primary="false" targetId="226b-cf1e-353a-ae7f"/>
@@ -2819,7 +2823,7 @@ While this model is friendly, this unit must be your Warlord.</characteristic>
         <entryLink name="Enhancements" id="e82a-6666-1618-3c0a" hidden="false" import="true" targetId="87ed-a789-11e4-2068" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="80"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="85"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Goliath Truck" id="1d1-f0d2-b810-12fe" hidden="false" import="true" type="model">
@@ -3419,7 +3423,7 @@ While this model is friendly, this unit must be your Warlord.</characteristic>
         </profile>
         <profile name="Cult Demagogue" id="6b8d-1695-4f5a-0fe4" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">While this model is leading a unit, add 1 to this unit's Hit rolls.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">While this model is leading a unit, you can re-roll Hit rolls.</characteristic>
           </characteristics>
         </profile>
         <profile name="Decoys and Misdirection" id="5942-7de3-725c-0733" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
@@ -3443,6 +3447,9 @@ While this model is friendly, this unit must be your Warlord.</characteristic>
           </characteristics>
         </profile>
       </profiles>
+      <infoLinks>
+        <infoLink name="Strategic Commander" id="ddd8-9bf0-eb8f-f620" hidden="false" targetId="e42c-5d83-837b-f370" type="rule"/>
+      </infoLinks>
       <categoryLinks>
         <categoryLink name="Character" id="2f94-2256-0ec9-4ac6" hidden="false" primary="true" targetId="9cfd-1c32-585f-7d5c"/>
         <categoryLink name="Faction: Genestealer Cults" id="757d-efff-c021-87f9" hidden="false" primary="false" targetId="226b-cf1e-353a-ae7f"/>
@@ -3502,7 +3509,7 @@ While this model is friendly, this unit must be your Warlord.</characteristic>
         <entryLink name="Enhancements" id="4390-93ed-66e6-757a" hidden="false" import="true" targetId="87ed-a789-11e4-2068" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="60"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="75"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Abominant" id="97b1-4873-9fcb-5cb8" hidden="false" import="true" type="model">
@@ -3602,7 +3609,7 @@ While this model is friendly, this unit must be your Warlord.</characteristic>
         <entryLink name="Enhancements" id="29af-5407-4b0c-64cf" hidden="false" import="true" targetId="87ed-a789-11e4-2068" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="85"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="95"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Nexos" id="55c7-90e0-419-44f9" hidden="false" import="true" type="model">
@@ -3629,11 +3636,6 @@ While this model is friendly, this unit must be your Warlord.</characteristic>
             <characteristic name="Base" typeId="nr-base-size">40mm</characteristic>
           </characteristics>
         </profile>
-        <profile name="Battlefield Analysis" id="5c84-8ad7-8d76-fec5" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
-          <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Each time you target this unit with a Stratagem, you can use this ability, once per battle round per army, reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.</characteristic>
-          </characteristics>
-        </profile>
         <profile name="Cult Infiltration" id="888e-d190-dc56-f557" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">At the start of the Command phase, you can use this ability, while this model is on the battlefield, move the cult ambush marker that has not been moved this turn up to 6".</characteristic>
@@ -3645,6 +3647,11 @@ While this model is friendly, this unit must be your Warlord.</characteristic>
           </characteristics>
         </profile>
         <profile name="Support" id="e36c-8116-875d-e716" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Nothing happens.</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Tactical Leader (Once per battle round, per army)" id="f78d-2cef-b0b2-8404" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Nothing happens.</characteristic>
           </characteristics>
@@ -3956,7 +3963,7 @@ While this model is friendly, this unit must be your Warlord.</characteristic>
     </selectionEntry>
     <selectionEntry name="Aberrants" id="f51d-bc51-f301-9dee" hidden="false" import="true" type="unit">
       <modifiers>
-        <modifier field="51b2-306e-1021-d207" type="set" value="280">
+        <modifier field="51b2-306e-1021-d207" type="set" value="300">
           <conditions>
             <condition childId="model" field="selections" includeChildSelections="true" scope="f51d-bc51-f301-9dee" shared="true" type="atLeast" value="6"/>
           </conditions>
@@ -4135,7 +4142,7 @@ While this model is friendly, this unit must be your Warlord.</characteristic>
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="140"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="150"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Acolyte Hybrids with Autopistols" id="04cc-6196-1755-ad58" hidden="false" import="true" type="unit">
@@ -5225,11 +5232,6 @@ While the target is within range of an objective marker, you can re-roll Wound r
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">While this model is leading a unit, ranged weapons equipped by models in this unit gain [LETHAL HITS].</characteristic>
           </characteristics>
         </profile>
-        <profile name="Leader" id="2f6a-3d2d-2b76-4375" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
-          <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">This unit gains the Leader ability.</characteristic>
-          </characteristics>
-        </profile>
         <profile name="Psionic Shield (Psychic)" id="9bdb-5fa4-2d0d-b537" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">At the start of each phase, you can use this ability, once per battle per unit, until the end of the phase, this model has a 4+ invulnerable save.</characteristic>
@@ -5240,6 +5242,11 @@ While the target is within range of an objective marker, you can re-roll Wound r
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">When this unit ends an Ingress move, while this unit has the Deep Strike ability, the triggering unit can be set up on the battlefield more than 8" away from all enemy models.</characteristic>
           </characteristics>
         </profile>
+        <profile name="Support" id="36fc-f4b0-d73e-8f24" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Nothing happens.</characteristic>
+          </characteristics>
+        </profile>
       </profiles>
       <categoryLinks>
         <categoryLink name="Character" id="7c95-5185-d084-b084" hidden="false" primary="true" targetId="9cfd-1c32-585f-7d5c"/>
@@ -5248,7 +5255,7 @@ While the target is within range of an objective marker, you can re-roll Wound r
         <categoryLink name="Psyker" id="3c5c-510d-8287-e1ec" hidden="false" primary="false" targetId="1831-4c03-356f-19a2"/>
         <categoryLink name="Great Devourer" id="a1b1-355c-49fc-92ff" hidden="false" primary="false" targetId="d9fa-5ca3-a286-f509"/>
         <categoryLink name="Benefictus" id="36e9-7883-09e2-7567" hidden="false" primary="false" targetId="2c56-6d8a-3aca-5441"/>
-        <categoryLink name="Leader" id="0920-3b3b-a9fc-ab30" hidden="false" primary="false" targetId="1556-9b56-fba6-4370"/>
+        <categoryLink name="Support" id="945d-600d-d4e1-4d91" hidden="false" primary="false" targetId="7dcd-7f61-69a7-0294"/>
       </categoryLinks>
       <selectionEntryGroups>
         <selectionEntryGroup name="Wargear 1" id="fd46-0c9a-380e-6ab9" hidden="false" defaultSelectionEntryId="0601-0759-2d24-2b9d">
@@ -5300,7 +5307,7 @@ While the target is within range of an objective marker, you can re-roll Wound r
     </selectionEntry>
     <selectionEntry name="Purestrain Genestealers" id="965b-496a-3a1b-22a8" hidden="false" import="true" type="unit">
       <modifiers>
-        <modifier field="51b2-306e-1021-d207" type="set" value="140">
+        <modifier field="51b2-306e-1021-d207" type="set" value="150">
           <conditions>
             <condition childId="model" field="selections" includeChildSelections="true" scope="965b-496a-3a1b-22a8" shared="true" type="atLeast" value="6"/>
           </conditions>
@@ -5428,7 +5435,7 @@ While the target is within range of an objective marker, you can re-roll Wound r
         <entryLink name="Enhancements" id="e3b2-d66b-1d7a-cbf6" hidden="false" import="true" targetId="87ed-a789-11e4-2068" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="75"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="80"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Magus" id="4f4-2157-2cb5-8bb" hidden="false" import="true" type="model">
@@ -6045,7 +6052,7 @@ While the target is within range of an objective marker, you can re-roll Wound r
             <characteristic name="WS" typeId="95d1-95f-45b4-11d6">2+</characteristic>
             <characteristic name="S" typeId="ab33-d393-96ce-ccba">6</characteristic>
             <characteristic name="AP" typeId="41a0-1301-112a-e2f2">-2</characteristic>
-            <characteristic name="D" typeId="3254-9fe6-d824-513e">2</characteristic>
+            <characteristic name="D" typeId="3254-9fe6-d824-513e">3</characteristic>
             <characteristic name="Keywords" typeId="893f-9000-ccf7-648e">Devastating Wounds, Twin-linked</characteristic>
           </characteristics>
         </profile>
@@ -6419,8 +6426,8 @@ The Smokescreen Stratagem that targets this unit costs 0 CP.</characteristic>
             <characteristic name="WS" typeId="95d1-95f-45b4-11d6">3+</characteristic>
             <characteristic name="S" typeId="ab33-d393-96ce-ccba">12</characteristic>
             <characteristic name="AP" typeId="41a0-1301-112a-e2f2">-2</characteristic>
-            <characteristic name="D" typeId="3254-9fe6-d824-513e">D6+1</characteristic>
-            <characteristic name="Keywords" typeId="893f-9000-ccf7-648e"></characteristic>
+            <characteristic name="D" typeId="3254-9fe6-d824-513e">D3+3</characteristic>
+            <characteristic name="Keywords" typeId="893f-9000-ccf7-648e">Lance</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -6577,12 +6584,12 @@ The Smokescreen Stratagem that targets this unit costs 0 CP.</characteristic>
         <profile name="Aberrant weapons" id="e5db-1dd2-f409-f301" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
           <characteristics>
             <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
-            <characteristic name="A" typeId="2337-daa1-6682-b110">3</characteristic>
+            <characteristic name="A" typeId="2337-daa1-6682-b110">4</characteristic>
             <characteristic name="WS" typeId="95d1-95f-45b4-11d6">3+</characteristic>
             <characteristic name="S" typeId="ab33-d393-96ce-ccba">7</characteristic>
             <characteristic name="AP" typeId="41a0-1301-112a-e2f2">-2</characteristic>
             <characteristic name="D" typeId="3254-9fe6-d824-513e">2</characteristic>
-            <characteristic name="Keywords" typeId="893f-9000-ccf7-648e"></characteristic>
+            <characteristic name="Keywords" typeId="893f-9000-ccf7-648e">Lance</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -6643,12 +6650,12 @@ The Smokescreen Stratagem that targets this unit costs 0 CP.</characteristic>
         <profile name="Heavy mining tool" id="7635-7c1a-c199-bdb2" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
           <characteristics>
             <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
-            <characteristic name="A" typeId="2337-daa1-6682-b110">2</characteristic>
+            <characteristic name="A" typeId="2337-daa1-6682-b110">3</characteristic>
             <characteristic name="WS" typeId="95d1-95f-45b4-11d6">3+</characteristic>
             <characteristic name="S" typeId="ab33-d393-96ce-ccba">5</characteristic>
             <characteristic name="AP" typeId="41a0-1301-112a-e2f2">-2</characteristic>
             <characteristic name="D" typeId="3254-9fe6-d824-513e">3</characteristic>
-            <characteristic name="Keywords" typeId="893f-9000-ccf7-648e">Anti-Vehicle 4+</characteristic>
+            <characteristic name="Keywords" typeId="893f-9000-ccf7-648e">Anti-Monster 4+, Anti-Vehicle 4+</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -6883,7 +6890,7 @@ The Smokescreen Stratagem that targets this unit costs 0 CP.</characteristic>
             <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
             <characteristic name="A" typeId="2337-daa1-6682-b110">4</characteristic>
             <characteristic name="WS" typeId="95d1-95f-45b4-11d6">2+</characteristic>
-            <characteristic name="S" typeId="ab33-d393-96ce-ccba">4</characteristic>
+            <characteristic name="S" typeId="ab33-d393-96ce-ccba">6</characteristic>
             <characteristic name="AP" typeId="41a0-1301-112a-e2f2">-2</characteristic>
             <characteristic name="D" typeId="3254-9fe6-d824-513e">1</characteristic>
             <characteristic name="Keywords" typeId="893f-9000-ccf7-648e"></characteristic>
@@ -7075,7 +7082,6 @@ Friendly TYRANIDS units gain the Catalyst ability:
               </rules>
               <categoryLinks>
                 <categoryLink name="Take and Hold" id="ef10-9ef4-ddb0-8474" hidden="false" primary="false" targetId="1cc1-f11a-4e8f-1bcc"/>
-                <categoryLink name="Reconnaissance" id="62f8-e611-608e-e882" hidden="false" primary="false" targetId="b4a7-5083-fe94-4d24"/>
                 <categoryLink name="Detachment Tag: hosts" id="ad13-eaeb-ef5a-c01b" hidden="false" primary="false" targetId="d98e-36f2-ae09-0a88"/>
               </categoryLinks>
               <costs>
@@ -8186,7 +8192,8 @@ Improve the Strength characteristic of melee weapons equipped by models in this 
           <profiles>
             <profile name="Talons of the Sire" id="351e-8847-8290-25de" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
               <characteristics>
-                <characteristic name="Description" typeId="9b8f-694b-e5e-b573">You can re-roll Wound rolls of 1.</characteristic>
+                <characteristic name="Description" typeId="9b8f-694b-e5e-b573">You can re-roll Hit rolls of 1.
+You can re-roll Wound rolls of 1.</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -8271,6 +8278,9 @@ If your Army Faction is GENESTEALER CULTS:
   - Friendly units that are in Cult Ambush are not destroyed for still being in Strategic Reserves at the end of the third battle round.
 Each time an enemy model (excluding AIRCRAFT models) ends a move, if your Army Faction is GENESTEALER CULTS, while the triggering model is within 8" of a cult ambush marker, remove that cult ambush marker from the battlefield.
 At the end of your opponent's Movement phase, you can use this ability: if your Army Faction is GENESTEALER CULTS, select any number of friendly units that are in Cult Ambush (at most the number of your cult ambush markers on the battlefield); those units can make an Ingress move; those units can be set up on the battlefield using a Cult Ambush marker, wholly within 3" of that marker, even in the first battle round.</description>
+    </rule>
+    <rule name="Strategic Commander" id="e42c-5d83-837b-f370" hidden="false">
+      <description>At the start of the battle round, while this model has the Strategic Commander ability and this model is the Warlord, you gain 1 CP.</description>
     </rule>
   </sharedRules>
   <catalogueLinks>

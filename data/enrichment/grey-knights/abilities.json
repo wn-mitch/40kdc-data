@@ -5,7 +5,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "a6aac7dae3c1f1ea6d27fceef0ffb8662a177efd6901e830cd90b53fda042049",
     "version": "2025-q3",
@@ -63,7 +63,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "0bcdb0e60113942352575c1b792e55af7c2b88c03c76c07551446743b5dd8e26",
     "version": "2025-q3",
@@ -134,54 +134,12 @@
     "optional": true
   },
   {
-    "ability_id": "warrior-strategist-grey-knights",
-    "name": "Warrior Strategist",
-    "authored_by": "40kdc-community",
-    "game_version": {
-      "edition": "11th",
-      "dataslate": "2026-10-14"
-    },
-    "source_digest": "09136a2ba1d01fd21bd6e339bd1d32f13fccfab2235cf0d0627601420c8e4f9d",
-    "version": "2025-q3",
-    "effect": {
-      "type": "cost-modifier",
-      "target": "this-unit",
-      "modifier": {
-        "of": "stratagem",
-        "operation": "decrease",
-        "amount": 1,
-        "applies_to": "the-triggering-use"
-      }
-    },
-    "scope": {
-      "duration": "permanent"
-    },
-    "unit_ids": [
-      "grand-master"
-    ],
-    "ability_type": "unit",
-    "behavior": "reactive",
-    "trigger": {
-      "event": "used",
-      "filter": {
-        "kind": "stratagem"
-      },
-      "object": "this-unit",
-      "optional": true
-    },
-    "usage": {
-      "frequency": "once-per-battle-round",
-      "per": "army"
-    },
-    "faction_id": "grey-knights"
-  },
-  {
     "ability_id": "might-of-titan-grey-knights",
     "name": "Might of Titan (Psychic)",
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "41d0ee0cc811b34721b705eeb6fedbce9b9620d84c4bb118162a512a4532aa07",
     "version": "2025-q3",
@@ -245,7 +203,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "8ac4882ca764d009cfaff924cdc40d8c9faccadcaf430950ee877d36819c0350",
     "version": "2025-q3",
@@ -354,7 +312,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "e4caa9ae3e70feea49687aad1e24fd0391760613d336ede14728a88d104e55e0",
     "version": "2025-q3",
@@ -434,7 +392,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "854f99df70015146ee094357e42e56848e1cdcf263cb5c1c35b3115512ee919a",
     "version": "2025-q3",
@@ -506,7 +464,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "0e736eb0c793d75eca7baab5a4402fee02397edaa769bab99c862fa8d2f58b1f",
     "version": "2025-q3",
@@ -565,7 +523,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "fbab09ec8ae72acacc24fd818c253e2ff2a3f2ea8c407378206a6faa35861a74",
     "version": "2025-q3",
@@ -625,7 +583,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "94b7ca262bbe2fbf7590fb42f8ff3a2c51d44c8fb6482e388c98aecbe8156f72",
     "version": "2025-q3",
@@ -670,7 +628,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "ab5b3f884390193d31259d607c0d00ef7de50bdb8a7c52651757257fb30bd35b",
     "version": "2025-q3",
@@ -714,7 +672,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "2d130d90c1b5347ef2fdcb8988afefd021adafe663381bc298283122374fa919",
     "version": "2025-q3",
@@ -742,7 +700,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "ef4598aba86a562d79e1a5cb8245c6712ee2769bfcf1aad393ca823a430fe3de",
     "version": "2025-q3",
@@ -836,7 +794,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "0df670431bf5506839be6fe574fc589066a9e4b048e363722afbd02dd9fd5492",
     "version": "2025-q3",
@@ -940,7 +898,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "b62d5c340cd072f828323aa32c110941fd63b58bfccc2f7fc1665405ce668bbd",
     "version": "2025-q3",
@@ -983,7 +941,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "ef0a4de75f17fb338b5880d892c53e429b164468fabe53781b3e1dd512248e4f",
     "version": "2025-q3",
@@ -1025,7 +983,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "b7839c91742ce711a4223df21826be04e6f781c4b938441d5e232b1abcecd9b2",
     "version": "2025-q3",
@@ -1087,7 +1045,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "9ba33555e80465130dad39cd2ee98ae12fb4fb3dd1c8d40f005017afa661ed85",
     "version": "2025-q3",
@@ -1137,7 +1095,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "2108cbd2c91ad184010b5fc4aba43448d841b82a9bf4fa6240f705de1e1f2e2d",
     "version": "2025-q3",
@@ -1234,7 +1192,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "13432f3cea59b3bc6d76979a216b18a5ffaa26e2137ecd492cf3c2d0829b3b28",
     "version": "2025-q3",
@@ -1341,7 +1299,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "ccee1e0b4d18b1358a9e666380b8960d3462683328db373f872871fd2b608439",
     "version": "2025-q3",
@@ -1379,7 +1337,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "64d98c730c7f288976a1df5e3d2b572bede57f77dbeb050d3f68e75a92160d06",
     "version": "2025-q3",
@@ -1441,7 +1399,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "a72f95578471fa6c2b6bdd93e84a197320634ee5aea9f8f37fe44846bdd02f55",
     "version": "2025-q3",
@@ -1482,7 +1440,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "c8e72c7e855e20f4747736bc6f8eaf25dbd55aee5ee13fae348de61476818d49",
     "version": "2025-q3",
@@ -1547,7 +1505,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "2aeb13fc253b5053507491dfa093aefa60422715a5b0e1c3279febf45ca259d3",
     "version": "2025-q3",
@@ -1714,7 +1672,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "88b4c346494e86f75960d5ed916150df17265de4ab9e7aee76762e6e205b0a28",
     "version": "2025-q3",
@@ -1773,7 +1731,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "4e6b91fa9bffa56d7736965165768a085de34a64384beaaff8d2812366df3346",
     "version": "2025-q3",
@@ -1860,7 +1818,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "d849d40a55add854a695b44ef1b760daccb3c35f431f61f17773c249a69bb750",
     "version": "2025-q3",
@@ -1898,7 +1856,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "827a5e722b741ff293a0e2dcb42a4f0cd6def76599ffa46678bdd07ad49defdf",
     "version": "2025-q3",
@@ -1978,7 +1936,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "04a5712be5d4b522dbf0e7843444c766c6630ad4bcfe2e3f6dbe7bca71227adb",
     "version": "2025-q3",
@@ -2024,7 +1982,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "a7d4c2bbd8e5185e332daa898624a7cdcc12207a3361b4c5a8e4f6b5b27ce394",
     "version": "2025-q3",
@@ -2093,7 +2051,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "9fc01dd5dc6bd521d08b0a50d89a768af85473ed3eabf92daa92de6a42cd53cb",
     "version": "2025-q3",
@@ -2123,7 +2081,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "8e61bea5350ee78992a61f9cb9c069fe2893588c5d38049231fb9f86c1392bfe",
     "version": "2025-q3",
@@ -2173,7 +2131,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "b18d9578f8b809490376e9baa529efd1534caabaf27011ffe05457d91c203405",
     "version": "2025-q3",
@@ -2273,7 +2231,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "882fcc94f2f36a0b0bff02035167dd0a844fa54133600c3306c667c70d12721d",
     "version": "2025-q3",
@@ -2328,7 +2286,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "36049ce61a9d40c2936dc47122d01f6f8ad4fe3c43d5d0b45efec40d7a87c6b1",
     "version": "2025-q3",
@@ -2382,7 +2340,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "8345cb8d1ba9fb3d1a909a511f4f84c0fd5b2026060b5f8f36a7ac8eb243da18",
     "version": "2025-q3",
@@ -2411,7 +2369,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "b547f7c676511b540ef04b64ca0af4d2623df3c9d407e779840d650bc151443e",
     "version": "2025-q3",
@@ -2740,7 +2698,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "b38fe64780a3318a7c020f0af71ddb2d59beeb03a61c7ffb3f62b89a334be077",
     "version": "2025-q3",
@@ -2957,7 +2915,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "46671640df89bb852386e10b3d6964b9de3820347452af3e7dccd3617a8394fe",
     "version": "2025-q3",
@@ -3016,7 +2974,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "895fd4de0cad115f754761c8da549b5dfd2d8af7bf394d6c01e860a7d02f414f",
     "version": "2025-q3",
@@ -3076,7 +3034,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "7685f544e252d491d0fc9353fbd53e56c08ac6b7d20d3998280cbc362d2007c8",
     "version": "2025-q3",
@@ -3146,7 +3104,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "d79b6687085f859c64424a2b3ba343557bde7d66de08fd2cb8b326bf21eb5329",
     "version": "2025-q3",
@@ -3204,7 +3162,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "9ba6a10c31c97643a678148e77bf075dc19e553522108eb7663dc2566316fe5c",
     "version": "2025-q3",
@@ -3248,7 +3206,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "0948500bcda97b8750528b92ca53c1bab8d89432903772578f85ea0a84c0e4a1",
     "version": "2025-q3",
@@ -3324,7 +3282,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "grey-knights",
@@ -3368,7 +3326,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "grey-knights",
@@ -3410,7 +3368,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "grey-knights",
@@ -3461,7 +3419,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "grey-knights",
@@ -3487,7 +3445,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "grey-knights",
@@ -3513,7 +3471,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "grey-knights",
@@ -3567,7 +3525,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "grey-knights",
@@ -3593,7 +3551,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "grey-knights",
@@ -3618,7 +3576,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "grey-knights",
@@ -3665,7 +3623,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "grey-knights",
@@ -3752,7 +3710,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "grey-knights",
@@ -3811,7 +3769,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "grey-knights",
@@ -3858,7 +3816,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "grey-knights",
@@ -3888,7 +3846,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "grey-knights",
@@ -3929,7 +3887,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "grey-knights",
@@ -3958,7 +3916,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "grey-knights",
@@ -3994,7 +3952,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "grey-knights",
@@ -4051,7 +4009,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "grey-knights",
@@ -4092,7 +4050,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [
       "crowes-sanctifiers-strike-squad"
@@ -4126,7 +4084,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "grey-knights",
@@ -4203,7 +4161,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "grey-knights",
@@ -4241,7 +4199,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "grey-knights",
@@ -4310,7 +4268,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "grey-knights",
@@ -4386,7 +4344,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "grey-knights",
@@ -4427,7 +4385,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "grey-knights",
@@ -4487,7 +4445,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "grey-knights",
@@ -4544,7 +4502,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "grey-knights",
@@ -4693,7 +4651,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "grey-knights",
@@ -4794,7 +4752,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "grey-knights",
@@ -4863,7 +4821,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [
       "sanctifiers-castellan-crowe"
@@ -4905,7 +4863,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [
       "crowes-sanctifiers-brotherhood-terminator-squad"
@@ -4960,7 +4918,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "grey-knights",
@@ -4998,7 +4956,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "grey-knights",
@@ -5158,7 +5116,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "grey-knights",
@@ -5188,7 +5146,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "grey-knights",
@@ -5233,7 +5191,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "grey-knights",
@@ -5315,7 +5273,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "grey-knights",
@@ -5352,7 +5310,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "grey-knights",
@@ -5419,7 +5377,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "grey-knights",
@@ -5504,7 +5462,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "grey-knights",
@@ -5547,7 +5505,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "grey-knights",
@@ -5592,7 +5550,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "grey-knights",
@@ -5660,7 +5618,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "grey-knights",
@@ -5694,7 +5652,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "grey-knights",
@@ -5742,7 +5700,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "grey-knights",
@@ -5826,7 +5784,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "grey-knights",
@@ -5851,7 +5809,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "grey-knights",
@@ -5887,7 +5845,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "grey-knights",
@@ -5922,7 +5880,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "grey-knights",
@@ -5961,7 +5919,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "grey-knights",
@@ -6018,7 +5976,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "grey-knights",
@@ -6063,7 +6021,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "grey-knights",
@@ -6090,7 +6048,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "grey-knights",
@@ -6122,7 +6080,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "grey-knights",
@@ -6182,7 +6140,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "grey-knights",
@@ -6223,7 +6181,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "grey-knights",
@@ -6311,7 +6269,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "grey-knights",
@@ -6360,7 +6318,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "grey-knights",
@@ -6442,7 +6400,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "grey-knights",
@@ -6501,7 +6459,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "grey-knights",
@@ -6561,7 +6519,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "grey-knights",
@@ -6632,7 +6590,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "grey-knights",
@@ -6754,7 +6712,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "grey-knights",
@@ -6827,7 +6785,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "grey-knights",
@@ -6857,7 +6815,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "grey-knights",
@@ -6893,7 +6851,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "grey-knights",
@@ -6963,7 +6921,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [
       "crowes-sanctifiers-strike-squad"
@@ -7025,7 +6983,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "grey-knights",
@@ -7090,7 +7048,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "grey-knights",
@@ -7126,7 +7084,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "grey-knights",
@@ -7180,7 +7138,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "grey-knights",
@@ -7235,7 +7193,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "grey-knights",
@@ -7281,7 +7239,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "grey-knights",
@@ -7328,7 +7286,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "grey-knights",
@@ -7369,7 +7327,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "grey-knights",
@@ -7432,7 +7390,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "grey-knights",
@@ -7496,7 +7454,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "grey-knights",
@@ -7611,7 +7569,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "grey-knights",
@@ -7666,7 +7624,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "grey-knights",
@@ -7701,7 +7659,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "grey-knights",
@@ -7735,7 +7693,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "grey-knights",
@@ -7772,7 +7730,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "grey-knights",
@@ -7858,7 +7816,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "grey-knights",
@@ -7927,7 +7885,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "grey-knights",
@@ -7958,27 +7916,55 @@
     "source_digest": "ed14390f85a377aba64937cee1ae2c614ef60e477477df795957fa71859015ce"
   },
   {
-    "ability_id": "warrior-strategist-grand-master-in-nemesis-dreadknight-grey-knights",
-    "name": "Warrior Strategist",
+    "ability_id": "strategic-commander-grey-knights",
+    "name": "Strategic Commander",
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [
-      "grand-master-in-nemesis-dreadknight"
+      "castellan-crowe",
+      "grand-master",
+      "grand-master-in-nemesis-dreadknight",
+      "grand-master-voldus"
     ],
     "faction_id": "grey-knights",
     "detachment_id": null,
-    "ability_type": "unit",
+    "ability_type": "faction",
     "effect": {
-      "type": "cost-modifier",
-      "target": "this-unit",
-      "modifier": {
-        "of": "stratagem",
-        "operation": "decrease",
-        "amount": 1,
-        "applies_to": "the-triggering-use"
+      "type": "conditional",
+      "condition": {
+        "operator": "and",
+        "operands": [
+          {
+            "type": "matches",
+            "parameters": {
+              "subject": "this-model",
+              "filter": {
+                "has_ability": [
+                  "strategic-commander-grey-knights"
+                ]
+              }
+            }
+          },
+          {
+            "type": "matches",
+            "parameters": {
+              "subject": "this-model",
+              "filter": {
+                "designated": "warlord"
+              }
+            }
+          }
+        ]
+      },
+      "effect": {
+        "type": "cp-gain",
+        "target": "this-model",
+        "modifier": {
+          "amount": 1
+        }
       }
     },
     "scope": {
@@ -7986,17 +7972,31 @@
     },
     "behavior": "reactive",
     "trigger": {
-      "event": "used",
-      "filter": {
-        "kind": "stratagem"
-      },
-      "object": "this-unit",
-      "optional": true
+      "event": "round-started"
     },
-    "usage": {
-      "frequency": "once-per-battle-round",
-      "per": "army"
+    "source_digest": "81478b3fd3fffd4e3f8908ce41012074c69c27743954b785ff7b85680bdcb3e6"
+  },
+  {
+    "ability_id": "tactical-leader-grey-knights",
+    "name": "Tactical Leader (Once per battle round, per army)",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
     },
-    "source_digest": "09136a2ba1d01fd21bd6e339bd1d32f13fccfab2235cf0d0627601420c8e4f9d"
+    "stub": true,
+    "unit_ids": [
+      "grand-master",
+      "grand-master-in-nemesis-dreadknight"
+    ],
+    "faction_id": "grey-knights",
+    "detachment_id": null,
+    "ability_type": "unit",
+    "effect": {
+      "type": "no-effect"
+    },
+    "scope": {
+      "duration": "permanent"
+    }
   }
 ]

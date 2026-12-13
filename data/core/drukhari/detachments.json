@@ -20,7 +20,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "detachment_points": 2,
     "force_dispositions": [
@@ -96,7 +96,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "detachment_points": 2,
     "force_dispositions": [
@@ -133,11 +133,10 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "pre-launch-provisional"
+      "dataslate": "2026-12-09"
     },
-    "detachment_points": 3,
+    "detachment_points": 2,
     "force_dispositions": [
-      "purge-the-foe",
       "priority-assets"
     ],
     "external_refs": [
@@ -208,7 +207,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "detachment_points": 2,
     "force_dispositions": [
@@ -231,17 +230,17 @@
     "faction_id": "drukhari",
     "detachment_rule_id": "exacting-cruelty-drukhari",
     "enhancement_ids": [
-      "periapt-of-torments-exhibition-of-slaughter-drukhari",
+      "prelude-performer-exhibition-of-slaughter-drukhari",
       "hyperstimm-trafficker-exhibition-of-slaughter-drukhari"
     ],
     "stratagem_ids": [
       "planned-strikes-exhibition-of-slaughter-drukhari",
-      "acrobatic-display-exhibition-of-slaughter-drukhari",
+      "archdisruptor-darts-exhibition-of-slaughter-drukhari",
       "sculpting-the-stage-exhibition-of-slaughter-drukhari"
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "pre-launch-provisional"
     },
     "detachment_points": 1,
     "force_dispositions": [
@@ -274,7 +273,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "pre-launch-provisional"
     },
     "detachment_points": 1,
     "force_dispositions": [
@@ -302,12 +301,12 @@
     ],
     "stratagem_ids": [
       "urgent-metamorphosis-tools-of-torment-drukhari",
-      "salting-the-wound-tools-of-torment-drukhari",
+      "sacrificial-sloughskin-tools-of-torment-drukhari",
       "dividends-of-agony-tools-of-torment-drukhari"
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "pre-launch-provisional"
     },
     "detachment_points": 1,
     "force_dispositions": [
@@ -352,7 +351,7 @@
     "detachment_rule_ids": [
       "pain-enlivens-drukhari",
       "corsairs-and-travelling-players-drukhari",
-      "power-from-pain-drukhari"
+      "power-from-pain-coven-of-agonies-drukhari"
     ],
     "stratagem_ids": [
       "hardened-physiology-coven-of-agonies-drukhari",

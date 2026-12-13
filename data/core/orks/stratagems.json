@@ -29,7 +29,7 @@
     "ability_id": "armed-to-da-teef-bully-boyz-orks",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     }
   },
   {
@@ -59,7 +59,7 @@
     "ability_id": "breakin-heads-war-horde-orks",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -139,7 +139,7 @@
     "ability_id": "crazed-rampage-dread-mob-orks",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     }
   },
   {
@@ -170,7 +170,7 @@
     "ability_id": "dakkastorm-kult-of-speed-orks",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     }
   },
   {
@@ -195,7 +195,7 @@
     "ability_id": "delicious-eating-squigs-kult-of-speed-orks",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -237,7 +237,7 @@
     "ability_id": "dread-power-dread-mob-orks",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     }
   },
   {
@@ -263,7 +263,7 @@
     "ability_id": "drive-by-bustin-wreckas-orks",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -307,7 +307,7 @@
     "ability_id": "dubious-restraint-taktikal-brigade-orks",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -343,7 +343,7 @@
     "ability_id": "ere-we-go-green-tide-orks",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -382,7 +382,7 @@
     "ability_id": "flyin-headbutt-flyboyz-orks",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -428,7 +428,7 @@
     "ability_id": "fungus-fuel-injection-war-horde-orks",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -479,7 +479,7 @@
     "ability_id": "get-stuck-in-ardmob-orks",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "game_modes": [
       "combat-patrol"
@@ -514,7 +514,7 @@
     "ability_id": "glowin-dakka-shoota-boyz-orks",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     }
   },
   {
@@ -571,7 +571,7 @@
     "ability_id": "goaded-into-action-da-big-hunt-orks",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     }
   },
   {
@@ -593,7 +593,7 @@
     "ability_id": "grab-it-wreckas-orks",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "pre-launch-provisional"
     },
     "external_refs": [
       {
@@ -641,7 +641,7 @@
     "ability_id": "grot-shields-runt-swarm-orks",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "pre-launch-provisional"
     },
     "external_refs": [
       {
@@ -702,7 +702,7 @@
     "ability_id": "gun-crazy-show-offs-wreckas-orks",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -737,7 +737,7 @@
     "ability_id": "hit-em-harder-war-horde-orks",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -779,7 +779,7 @@
     "ability_id": "hulking-brutes-bully-boyz-orks",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "secondary_effect_extra_cp": 1
   },
@@ -811,7 +811,7 @@
     "ability_id": "impending-krunch-blitz-brigade-orks",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     }
   },
   {
@@ -902,7 +902,7 @@
     "ability_id": "instinctive-hunters-da-big-hunt-orks",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     }
   },
   {
@@ -998,7 +998,7 @@
     "ability_id": "keep-it-runnin-blitz-brigade-orks",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     }
   },
   {
@@ -1029,7 +1029,7 @@
     "ability_id": "krump-em-ardmob-orks",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "game_modes": [
       "combat-patrol"
@@ -1064,7 +1064,7 @@
     "ability_id": "kustom-dakka-shoota-boyz-orks",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     }
   },
   {
@@ -1086,7 +1086,7 @@
     "ability_id": "long-uncontrolled-bursts-flyboyz-orks",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1127,7 +1127,7 @@
     "ability_id": "medi-squigs-ardmob-orks",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "game_modes": [
       "combat-patrol"
@@ -1157,7 +1157,7 @@
     "ability_id": "mind-mostly-on-the-mission-taktikal-brigade-orks",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1200,7 +1200,7 @@
     "ability_id": "mob-mentality-green-tide-orks",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1236,7 +1236,7 @@
     "ability_id": "mow-em-down-war-horde-orks",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1272,7 +1272,7 @@
     "ability_id": "never-enough-dakka-shoota-boyz-orks",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1323,7 +1323,7 @@
     "ability_id": "orks-is-never-beaten-war-horde-orks",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     }
   },
   {
@@ -1354,7 +1354,7 @@
     "ability_id": "readied-brawlers-blitz-brigade-orks",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     }
   },
   {
@@ -1407,7 +1407,7 @@
     "ability_id": "scarper-runt-swarm-orks",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1448,7 +1448,7 @@
     "ability_id": "speediest-freeks-kult-of-speed-orks",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     }
   },
   {
@@ -1481,7 +1481,7 @@
     "ability_id": "stomping-juggernaut-dread-mob-orks",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     }
   },
   {
@@ -1513,7 +1513,7 @@
     "ability_id": "too-arrogant-to-die-bully-boyz-orks",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     }
   },
   {
@@ -1538,7 +1538,7 @@
     "ability_id": "unbridled-carnage-green-tide-orks",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1573,7 +1573,7 @@
     "ability_id": "vindictive-artillerists-madcap-meks-orks",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1663,7 +1663,7 @@
     "ability_id": "while-their-backs-are-turned-taktikal-brigade-orks",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1726,7 +1726,7 @@
     "ability_id": "whirligig-evasion-flyboyz-orks",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {

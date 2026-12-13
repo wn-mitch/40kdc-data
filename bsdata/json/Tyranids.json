@@ -4,9 +4,9 @@
     "id": "b984-7317-81cc-20f",
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-352e-adc2-7639-d610",
-    "gameSystemRevision": 10505,
+    "gameSystemRevision": 10600,
     "library": false,
-    "revision": 10505,
+    "revision": 10600,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -822,6 +822,13 @@
         "hidden": false,
         "targetId": "8fb3-9af4-72df-3a00",
         "type": "rule"
+      },
+      {
+        "name": "Strategic Commander",
+        "id": "8e34-4faf-6427-c618",
+        "hidden": false,
+        "targetId": "6a30-bbe8-79a3-96ed",
+        "type": "rule"
       }
     ],
     "sharedRules": [
@@ -835,6 +842,12 @@
         "name": "Shadow in the Warp",
         "id": "8fb3-9af4-72df-3a00",
         "description": "Enemy units within 6\" must take a Battle-shock test.",
+        "hidden": false
+      },
+      {
+        "name": "Strategic Commander",
+        "id": "6a30-bbe8-79a3-96ed",
+        "description": "At the start of the battle round, while this model has the Strategic Commander ability and this model is the Warlord, you gain 1 CP.",
         "hidden": false
       }
     ],
@@ -3396,6 +3409,13 @@
             "hidden": false,
             "targetId": "e0e2-8974-2ab6-6227",
             "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "a87b-7766-9c27-9701",
+            "hidden": false,
+            "targetId": "6a30-bbe8-79a3-96ed",
+            "type": "rule"
           }
         ],
         "modifiers": [
@@ -3496,20 +3516,6 @@
             ]
           },
           {
-            "name": "Will of the Hive Mind",
-            "id": "3cba-f260-74c0-635e",
-            "hidden": false,
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities",
-            "characteristics": [
-              {
-                "name": "Description",
-                "$text": "Each time you target a friendly TYRANIDS unit within 12\" of this model with a Stratagem, you can use this ability, once per battle round per army, reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.",
-                "typeId": "9b8f-694b-e5e-b573"
-              }
-            ]
-          },
-          {
             "name": "Deep Strike",
             "id": "c29e-92e9-8055-a022",
             "hidden": false,
@@ -3519,6 +3525,20 @@
               {
                 "name": "Description",
                 "$text": "When this unit ends an Ingress move, while this unit has the Deep Strike ability, the triggering unit can be set up on the battlefield more than 8\" away from all enemy models.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "Tactical Leader (Once per battle round, per army)",
+            "id": "972d-a2a0-92ee-4ece",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "Nothing happens.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -4317,7 +4337,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 270,
+            "value": 280,
             "conditionGroups": [
               {
                 "type": "and",
@@ -6097,6 +6117,13 @@
             "hidden": false,
             "targetId": "e0e2-8974-2ab6-6227",
             "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "18ff-77ea-5973-db7f",
+            "hidden": false,
+            "targetId": "6a30-bbe8-79a3-96ed",
+            "type": "rule"
           }
         ],
         "profiles": [
@@ -6164,20 +6191,6 @@
             ]
           },
           {
-            "name": "Hive Commander",
-            "id": "7f46-532a-ca34-98e0",
-            "hidden": false,
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities",
-            "characteristics": [
-              {
-                "name": "Description",
-                "$text": "At the start of your Command phase, while this model is on the battlefield, you gain 1 CP.",
-                "typeId": "9b8f-694b-e5e-b573"
-              }
-            ]
-          },
-          {
             "name": "Leader",
             "id": "30dd-d938-653b-bda1",
             "hidden": false,
@@ -6215,6 +6228,20 @@
               {
                 "name": "Description",
                 "$text": "When this model is destroyed, after the units embarked within it have made their emergency disembark moves, roll one D6: on a 6+, for each unit: while this unit is within 6\" of this model, that unit suffers a number of mortal wounds equal to its rating.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "Tactical Leader (Once per battle round, per army)",
+            "id": "5b94-ee74-76ce-28a4",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "Nothing happens.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -6384,7 +6411,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 135
+            "value": 145
           }
         ],
         "infoLinks": [
@@ -6400,7 +6427,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 145,
+            "value": 155,
             "conditionGroups": [
               {
                 "type": "and",
@@ -6719,7 +6746,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 55
+            "value": 85
           }
         ],
         "infoLinks": [
@@ -6735,7 +6762,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 110,
+            "value": 140,
             "conditions": [
               {
                 "childId": "model",
@@ -10849,7 +10876,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 270,
+            "value": 290,
             "conditionGroups": [
               {
                 "type": "and",
@@ -13460,7 +13487,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 80
+            "value": 85
           }
         ],
         "entryLinks": [
@@ -13799,7 +13826,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 185
+            "value": 175
           }
         ],
         "infoLinks": [
@@ -13927,7 +13954,7 @@
           {
             "name": "Wargear 1",
             "id": "6ef6-5033-3764-eec1",
-            "defaultSelectionEntryId": "3f8b-82ca-620d-d1b7",
+            "defaultSelectionEntryId": "c85b-728e-08ea-9e8c",
             "hidden": false,
             "constraints": [
               {
@@ -13949,16 +13976,15 @@
             ],
             "selectionEntries": [
               {
-                "name": "Scything wings, Stinger salvoes",
-                "id": "3f8b-82ca-620d-d1b7",
+                "name": "Heavy venom cannon",
+                "id": "2310-215c-aebf-7d75",
                 "collective": true,
-                "defaultAmount": 1,
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
                 "constraints": [
                   {
-                    "id": "26a6-0014-01da-2a6d",
+                    "id": "761d-a501-8be3-0964",
                     "field": "selections",
                     "scope": "parent",
                     "shared": true,
@@ -13975,17 +14001,17 @@
                 ],
                 "entryLinks": [
                   {
-                    "name": "Scything wings",
-                    "id": "b4a0-0adf-7742-c210",
+                    "name": "Heavy venom cannon",
+                    "id": "4d7b-ed93-087f-5953",
                     "collective": true,
                     "defaultAmount": 1,
                     "hidden": false,
                     "import": true,
-                    "targetId": "c705-2c24-41a3-ef5b",
+                    "targetId": "67ff-22ec-85d4-29ef",
                     "type": "selectionEntry",
                     "constraints": [
                       {
-                        "id": "e571-162e-fc4c-7ae7",
+                        "id": "87a8-0201-c182-9723",
                         "field": "selections",
                         "scope": "parent",
                         "shared": true,
@@ -13993,7 +14019,7 @@
                         "value": 1
                       },
                       {
-                        "id": "5918-836a-c147-fdef",
+                        "id": "ab87-3829-4506-d4f0",
                         "field": "selections",
                         "scope": "parent",
                         "shared": true,
@@ -14001,19 +14027,47 @@
                         "value": 1
                       }
                     ]
-                  },
+                  }
+                ]
+              },
+              {
+                "name": "Stranglethorn cannon",
+                "id": "c85b-728e-08ea-9e8c",
+                "collective": true,
+                "defaultAmount": 1,
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
                   {
-                    "name": "Stinger salvoes",
-                    "id": "9a57-81bc-8373-71c1",
+                    "id": "c648-1d75-fb6d-4294",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "pts",
+                    "typeId": "51b2-306e-1021-d207",
+                    "value": 0
+                  }
+                ],
+                "entryLinks": [
+                  {
+                    "name": "Stranglethorn cannon",
+                    "id": "ab28-edf7-5dc4-5ba0",
                     "collective": true,
                     "defaultAmount": 1,
                     "hidden": false,
                     "import": true,
-                    "targetId": "5e02-c4ce-b7e6-d59",
+                    "targetId": "3b34-3b1a-ddb8-f99c",
                     "type": "selectionEntry",
                     "constraints": [
                       {
-                        "id": "6120-6237-ed5d-39ae",
+                        "id": "1faa-e69d-6c13-7350",
                         "field": "selections",
                         "scope": "parent",
                         "shared": true,
@@ -14021,7 +14075,7 @@
                         "value": 1
                       },
                       {
-                        "id": "ac9b-f920-4812-7bd0",
+                        "id": "0acd-5f73-b7ea-b74f",
                         "field": "selections",
                         "scope": "parent",
                         "shared": true,
@@ -14037,7 +14091,7 @@
           {
             "name": "Wargear 2",
             "id": "962f-ccb2-887c-ea2d",
-            "defaultSelectionEntryId": "ef57-72f5-f644-2b45",
+            "defaultSelectionEntryId": "15aa-d7f6-869a-cf5f",
             "hidden": false,
             "constraints": [
               {
@@ -14059,63 +14113,8 @@
             ],
             "selectionEntries": [
               {
-                "name": "Twin heavy venom cannon",
-                "id": "f2d0-6ea1-6981-ed11",
-                "collective": true,
-                "hidden": false,
-                "import": true,
-                "type": "upgrade",
-                "constraints": [
-                  {
-                    "id": "a7cd-2477-6095-f16b",
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "type": "max",
-                    "value": 1
-                  }
-                ],
-                "costs": [
-                  {
-                    "name": "pts",
-                    "typeId": "51b2-306e-1021-d207",
-                    "value": 0
-                  }
-                ],
-                "entryLinks": [
-                  {
-                    "name": "Twin heavy venom cannon",
-                    "id": "8acf-8271-6bfb-34c7",
-                    "collective": true,
-                    "defaultAmount": 1,
-                    "hidden": false,
-                    "import": true,
-                    "targetId": "1b79-a02e-5101-25f9",
-                    "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "0b76-ac6e-0b72-e27c",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "min",
-                        "value": 1
-                      },
-                      {
-                        "id": "91b3-5293-1abc-6398",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Twin stranglethorn cannon",
-                "id": "ef57-72f5-f644-2b45",
+                "name": "Scything wings, Stinger salvoes",
+                "id": "15aa-d7f6-869a-cf5f",
                 "collective": true,
                 "defaultAmount": 1,
                 "hidden": false,
@@ -14123,7 +14122,7 @@
                 "type": "upgrade",
                 "constraints": [
                   {
-                    "id": "c9e7-6d51-e0df-b34e",
+                    "id": "e914-fe18-06fe-c7ee",
                     "field": "selections",
                     "scope": "parent",
                     "shared": true,
@@ -14140,17 +14139,17 @@
                 ],
                 "entryLinks": [
                   {
-                    "name": "Twin stranglethorn cannon",
-                    "id": "ec89-dc85-a23a-91eb",
+                    "name": "Scything wings",
+                    "id": "fcdd-db8b-ea14-ddb6",
                     "collective": true,
                     "defaultAmount": 1,
                     "hidden": false,
                     "import": true,
-                    "targetId": "109b-84f8-daf5-a67f",
+                    "targetId": "c705-2c24-41a3-ef5b",
                     "type": "selectionEntry",
                     "constraints": [
                       {
-                        "id": "8664-4882-6ae1-6819",
+                        "id": "e983-adf9-c5dd-c88a",
                         "field": "selections",
                         "scope": "parent",
                         "shared": true,
@@ -14158,7 +14157,35 @@
                         "value": 1
                       },
                       {
-                        "id": "d3ec-1e16-4201-2d7f",
+                        "id": "9503-7888-97f3-be49",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "max",
+                        "value": 1
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Stinger salvoes",
+                    "id": "47b9-40cd-9ae3-b406",
+                    "collective": true,
+                    "defaultAmount": 1,
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "5e02-c4ce-b7e6-d59",
+                    "type": "selectionEntry",
+                    "constraints": [
+                      {
+                        "id": "dd33-a7da-4b69-acc1",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "min",
+                        "value": 1
+                      },
+                      {
+                        "id": "e7be-b084-b16c-740a",
                         "field": "selections",
                         "scope": "parent",
                         "shared": true,
@@ -16263,7 +16290,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 75
+            "value": 80
           }
         ],
         "infoLinks": [
@@ -16279,7 +16306,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 140,
+            "value": 150,
             "conditions": [
               {
                 "childId": "model",
@@ -16295,7 +16322,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 85,
+            "value": 90,
             "conditionGroups": [
               {
                 "type": "and",
@@ -16346,7 +16373,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 150,
+            "value": 160,
             "conditionGroups": [
               {
                 "type": "and",
@@ -17776,6 +17803,13 @@
             "id": "c219-c044-5591-9882",
             "hidden": false,
             "targetId": "e0e2-8974-2ab6-6227",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "73b1-64b7-9530-6fc8",
+            "hidden": false,
+            "targetId": "6a30-bbe8-79a3-96ed",
             "type": "rule"
           }
         ],
@@ -21518,6 +21552,13 @@
             "hidden": false,
             "targetId": "e0e2-8974-2ab6-6227",
             "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "63eb-56d1-a36b-c794",
+            "hidden": false,
+            "targetId": "6a30-bbe8-79a3-96ed",
+            "type": "rule"
           }
         ],
         "modifiers": [
@@ -21971,7 +22012,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 130
+            "value": 140
           }
         ],
         "entryLinks": [
@@ -22615,6 +22656,16 @@
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
             "value": 90
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Enhancements",
+            "id": "3b4b-c93c-b52c-200f",
+            "hidden": false,
+            "import": true,
+            "targetId": "647f-7033-b823-c9b8",
+            "type": "selectionEntryGroup"
           }
         ],
         "infoLinks": [
@@ -23686,6 +23737,13 @@
                                 "type": "max",
                                 "value": 1
                               }
+                            ],
+                            "costs": [
+                              {
+                                "name": "pts",
+                                "typeId": "51b2-306e-1021-d207",
+                                "value": 5
+                              }
                             ]
                           }
                         ]
@@ -24323,6 +24381,13 @@
                                 "type": "max",
                                 "value": 1
                               }
+                            ],
+                            "costs": [
+                              {
+                                "name": "pts",
+                                "typeId": "51b2-306e-1021-d207",
+                                "value": 5
+                              }
                             ]
                           }
                         ]
@@ -24572,6 +24637,13 @@
                                 "type": "max",
                                 "value": 1
                               }
+                            ],
+                            "costs": [
+                              {
+                                "name": "pts",
+                                "typeId": "51b2-306e-1021-d207",
+                                "value": 5
+                              }
                             ]
                           }
                         ]
@@ -24792,6 +24864,13 @@
                                 "shared": true,
                                 "type": "max",
                                 "value": 1
+                              }
+                            ],
+                            "costs": [
+                              {
+                                "name": "pts",
+                                "typeId": "51b2-306e-1021-d207",
+                                "value": 5
                               }
                             ]
                           }
@@ -25188,6 +25267,13 @@
             "hidden": false,
             "targetId": "e0e2-8974-2ab6-6227",
             "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "4b9c-07d1-ee28-c2d6",
+            "hidden": false,
+            "targetId": "6a30-bbe8-79a3-96ed",
+            "type": "rule"
           }
         ],
         "modifiers": [
@@ -25302,15 +25388,15 @@
             ]
           },
           {
-            "name": "Will of the Hive Mind",
-            "id": "d511-5c21-634c-8909",
+            "name": "Tactical Leader (Once per battle round, per army)",
+            "id": "4afc-53c1-4e32-77fc",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Each time you target a friendly TYRANIDS unit within 12\" of this model with a Stratagem, you can use this ability, once per battle round per army, reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.",
+                "$text": "Nothing happens.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -25391,6 +25477,13 @@
                         "shared": true,
                         "type": "max",
                         "value": 1
+                      }
+                    ],
+                    "costs": [
+                      {
+                        "name": "pts",
+                        "typeId": "51b2-306e-1021-d207",
+                        "value": 10
                       }
                     ]
                   },
@@ -25474,6 +25567,13 @@
                         "shared": true,
                         "type": "max",
                         "value": 1
+                      }
+                    ],
+                    "costs": [
+                      {
+                        "name": "pts",
+                        "typeId": "51b2-306e-1021-d207",
+                        "value": 10
                       }
                     ]
                   },
@@ -28331,7 +28431,7 @@
               },
               {
                 "name": "A",
-                "$text": "D3",
+                "$text": "2",
                 "typeId": "3bb-c35f-f54-fb08"
               },
               {
@@ -28341,22 +28441,22 @@
               },
               {
                 "name": "S",
-                "$text": "9",
+                "$text": "12",
                 "typeId": "2229-f494-25db-c5d3"
               },
               {
                 "name": "AP",
-                "$text": "-2",
+                "$text": "-3",
                 "typeId": "9ead-8a10-520-de15"
               },
               {
                 "name": "D",
-                "$text": "3",
+                "$text": "D3+3",
                 "typeId": "a354-c1c8-a745-f9e3"
               },
               {
                 "name": "Keywords",
-                "$text": "Blast",
+                "$text": "",
                 "typeId": "7f1b-8591-2fcf-d01c"
               }
             ]
@@ -28511,7 +28611,7 @@
               },
               {
                 "name": "A",
-                "$text": "D6+1",
+                "$text": "4",
                 "typeId": "3bb-c35f-f54-fb08"
               },
               {
@@ -28521,12 +28621,12 @@
               },
               {
                 "name": "S",
-                "$text": "7",
+                "$text": "8",
                 "typeId": "2229-f494-25db-c5d3"
               },
               {
                 "name": "AP",
-                "$text": "-1",
+                "$text": "-2",
                 "typeId": "9ead-8a10-520-de15"
               },
               {
@@ -28536,7 +28636,7 @@
               },
               {
                 "name": "Keywords",
-                "$text": "Blast",
+                "$text": "Blast 2",
                 "typeId": "7f1b-8591-2fcf-d01c"
               }
             ]
@@ -29449,7 +29549,7 @@
               },
               {
                 "name": "S",
-                "$text": "9",
+                "$text": "10",
                 "typeId": "2229-f494-25db-c5d3"
               },
               {
@@ -31167,13 +31267,133 @@
               },
               {
                 "name": "D",
-                "$text": "2",
+                "$text": "3",
                 "typeId": "3254-9fe6-d824-513e"
               },
               {
                 "name": "Keywords",
                 "$text": "Devastating Wounds, Twin-linked",
                 "typeId": "893f-9000-ccf7-648e"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Heavy venom cannon",
+        "id": "67ff-22ec-85d4-29ef",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [
+          {
+            "name": "pts",
+            "typeId": "51b2-306e-1021-d207",
+            "value": 0
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Heavy venom cannon",
+            "id": "e1ff-2f04-6044-bde7",
+            "hidden": false,
+            "typeId": "f77d-b953-8fa4-b762",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {
+                "name": "Range",
+                "$text": "36\"",
+                "typeId": "9896-9419-16a1-92fc"
+              },
+              {
+                "name": "A",
+                "$text": "2",
+                "typeId": "3bb-c35f-f54-fb08"
+              },
+              {
+                "name": "BS",
+                "$text": "4+",
+                "typeId": "94d-8a98-cf90-183e"
+              },
+              {
+                "name": "S",
+                "$text": "12",
+                "typeId": "2229-f494-25db-c5d3"
+              },
+              {
+                "name": "AP",
+                "$text": "-3",
+                "typeId": "9ead-8a10-520-de15"
+              },
+              {
+                "name": "D",
+                "$text": "D3+3",
+                "typeId": "a354-c1c8-a745-f9e3"
+              },
+              {
+                "name": "Keywords",
+                "$text": "Twin-linked",
+                "typeId": "7f1b-8591-2fcf-d01c"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Stranglethorn cannon",
+        "id": "3b34-3b1a-ddb8-f99c",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [
+          {
+            "name": "pts",
+            "typeId": "51b2-306e-1021-d207",
+            "value": 0
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Stranglethorn cannon",
+            "id": "abf6-d305-55b0-a75d",
+            "hidden": false,
+            "typeId": "f77d-b953-8fa4-b762",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {
+                "name": "Range",
+                "$text": "36\"",
+                "typeId": "9896-9419-16a1-92fc"
+              },
+              {
+                "name": "A",
+                "$text": "4",
+                "typeId": "3bb-c35f-f54-fb08"
+              },
+              {
+                "name": "BS",
+                "$text": "4+",
+                "typeId": "94d-8a98-cf90-183e"
+              },
+              {
+                "name": "S",
+                "$text": "8",
+                "typeId": "2229-f494-25db-c5d3"
+              },
+              {
+                "name": "AP",
+                "$text": "-2",
+                "typeId": "9ead-8a10-520-de15"
+              },
+              {
+                "name": "D",
+                "$text": "2",
+                "typeId": "a354-c1c8-a745-f9e3"
+              },
+              {
+                "name": "Keywords",
+                "$text": "Blast 2, Twin-linked",
+                "typeId": "7f1b-8591-2fcf-d01c"
               }
             ]
           }
@@ -31234,126 +31454,6 @@
                 "name": "Keywords",
                 "$text": "",
                 "typeId": "893f-9000-ccf7-648e"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "name": "Twin heavy venom cannon",
-        "id": "1b79-a02e-5101-25f9",
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "costs": [
-          {
-            "name": "pts",
-            "typeId": "51b2-306e-1021-d207",
-            "value": 0
-          }
-        ],
-        "profiles": [
-          {
-            "name": "Twin heavy venom cannon",
-            "id": "f0a1-71a9-68d6-6392",
-            "hidden": false,
-            "typeId": "f77d-b953-8fa4-b762",
-            "typeName": "Ranged Weapons",
-            "characteristics": [
-              {
-                "name": "Range",
-                "$text": "36\"",
-                "typeId": "9896-9419-16a1-92fc"
-              },
-              {
-                "name": "A",
-                "$text": "D3",
-                "typeId": "3bb-c35f-f54-fb08"
-              },
-              {
-                "name": "BS",
-                "$text": "3+",
-                "typeId": "94d-8a98-cf90-183e"
-              },
-              {
-                "name": "S",
-                "$text": "9",
-                "typeId": "2229-f494-25db-c5d3"
-              },
-              {
-                "name": "AP",
-                "$text": "-2",
-                "typeId": "9ead-8a10-520-de15"
-              },
-              {
-                "name": "D",
-                "$text": "3",
-                "typeId": "a354-c1c8-a745-f9e3"
-              },
-              {
-                "name": "Keywords",
-                "$text": "Blast, Twin-linked",
-                "typeId": "7f1b-8591-2fcf-d01c"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "name": "Twin stranglethorn cannon",
-        "id": "109b-84f8-daf5-a67f",
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "costs": [
-          {
-            "name": "pts",
-            "typeId": "51b2-306e-1021-d207",
-            "value": 0
-          }
-        ],
-        "profiles": [
-          {
-            "name": "Twin stranglethorn cannon",
-            "id": "0df8-865e-039d-0004",
-            "hidden": false,
-            "typeId": "f77d-b953-8fa4-b762",
-            "typeName": "Ranged Weapons",
-            "characteristics": [
-              {
-                "name": "Range",
-                "$text": "36\"",
-                "typeId": "9896-9419-16a1-92fc"
-              },
-              {
-                "name": "A",
-                "$text": "D6+1",
-                "typeId": "3bb-c35f-f54-fb08"
-              },
-              {
-                "name": "BS",
-                "$text": "2+",
-                "typeId": "94d-8a98-cf90-183e"
-              },
-              {
-                "name": "S",
-                "$text": "7",
-                "typeId": "2229-f494-25db-c5d3"
-              },
-              {
-                "name": "AP",
-                "$text": "-1",
-                "typeId": "9ead-8a10-520-de15"
-              },
-              {
-                "name": "D",
-                "$text": "2",
-                "typeId": "a354-c1c8-a745-f9e3"
-              },
-              {
-                "name": "Keywords",
-                "$text": "Blast, Twin-linked",
-                "typeId": "7f1b-8591-2fcf-d01c"
               }
             ]
           }
@@ -31877,7 +31977,7 @@
               },
               {
                 "name": "S",
-                "$text": "4",
+                "$text": "6",
                 "typeId": "ab33-d393-96ce-ccba"
               },
               {
@@ -33502,8 +33602,52 @@
         ],
         "profiles": [
           {
-            "name": "➤ Old One Eye's claws and talons - Sweep",
+            "name": "➤ Old One Eye's claws and talons - strike",
             "id": "9926-6b3a-87b5-e32a",
+            "hidden": false,
+            "typeId": "8a40-4aaa-c780-9046",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {
+                "name": "Range",
+                "$text": "Melee",
+                "typeId": "914c-b413-91e3-a132"
+              },
+              {
+                "name": "A",
+                "$text": "6",
+                "typeId": "2337-daa1-6682-b110"
+              },
+              {
+                "name": "WS",
+                "$text": "2+",
+                "typeId": "95d1-95f-45b4-11d6"
+              },
+              {
+                "name": "S",
+                "$text": "14",
+                "typeId": "ab33-d393-96ce-ccba"
+              },
+              {
+                "name": "AP",
+                "$text": "-3",
+                "typeId": "41a0-1301-112a-e2f2"
+              },
+              {
+                "name": "D",
+                "$text": "D6+1",
+                "typeId": "3254-9fe6-d824-513e"
+              },
+              {
+                "name": "Keywords",
+                "$text": "",
+                "typeId": "893f-9000-ccf7-648e"
+              }
+            ]
+          },
+          {
+            "name": "➤ Old One Eye's claws and talons - sweep",
+            "id": "936e-3bcf-6f6d-a7d2",
             "hidden": false,
             "typeId": "8a40-4aaa-c780-9046",
             "typeName": "Melee Weapons",
@@ -33520,7 +33664,7 @@
               },
               {
                 "name": "WS",
-                "$text": "3+",
+                "$text": "2+",
                 "typeId": "95d1-95f-45b4-11d6"
               },
               {
@@ -33535,51 +33679,7 @@
               },
               {
                 "name": "D",
-                "$text": "1",
-                "typeId": "3254-9fe6-d824-513e"
-              },
-              {
-                "name": "Keywords",
-                "$text": "",
-                "typeId": "893f-9000-ccf7-648e"
-              }
-            ]
-          },
-          {
-            "name": "➤ Old One Eye's claws and talons - Strike",
-            "id": "936e-3bcf-6f6d-a7d2",
-            "hidden": false,
-            "typeId": "8a40-4aaa-c780-9046",
-            "typeName": "Melee Weapons",
-            "characteristics": [
-              {
-                "name": "Range",
-                "$text": "Melee",
-                "typeId": "914c-b413-91e3-a132"
-              },
-              {
-                "name": "A",
-                "$text": "6",
-                "typeId": "2337-daa1-6682-b110"
-              },
-              {
-                "name": "WS",
-                "$text": "3+",
-                "typeId": "95d1-95f-45b4-11d6"
-              },
-              {
-                "name": "S",
-                "$text": "14",
-                "typeId": "ab33-d393-96ce-ccba"
-              },
-              {
-                "name": "AP",
-                "$text": "-3",
-                "typeId": "41a0-1301-112a-e2f2"
-              },
-              {
-                "name": "D",
-                "$text": "D6+1",
+                "$text": "2",
                 "typeId": "3254-9fe6-d824-513e"
               },
               {
@@ -33908,7 +34008,7 @@
               },
               {
                 "name": "WS",
-                "$text": "4+",
+                "$text": "3+",
                 "typeId": "95d1-95f-45b4-11d6"
               },
               {
@@ -33968,7 +34068,7 @@
               },
               {
                 "name": "WS",
-                "$text": "4+",
+                "$text": "3+",
                 "typeId": "95d1-95f-45b4-11d6"
               },
               {
@@ -34028,7 +34128,7 @@
               },
               {
                 "name": "WS",
-                "$text": "4+",
+                "$text": "3+",
                 "typeId": "95d1-95f-45b4-11d6"
               },
               {
@@ -34203,7 +34303,7 @@
               },
               {
                 "name": "A",
-                "$text": "D3",
+                "$text": "2",
                 "typeId": "3bb-c35f-f54-fb08"
               },
               {
@@ -34213,22 +34313,22 @@
               },
               {
                 "name": "S",
-                "$text": "9",
+                "$text": "12",
                 "typeId": "2229-f494-25db-c5d3"
               },
               {
                 "name": "AP",
-                "$text": "-2",
+                "$text": "-3",
                 "typeId": "9ead-8a10-520-de15"
               },
               {
                 "name": "D",
-                "$text": "3",
+                "$text": "D3+3",
                 "typeId": "a354-c1c8-a745-f9e3"
               },
               {
                 "name": "Keywords",
-                "$text": "Blast",
+                "$text": "",
                 "typeId": "7f1b-8591-2fcf-d01c"
               }
             ]
@@ -34263,7 +34363,7 @@
               },
               {
                 "name": "A",
-                "$text": "D6+1",
+                "$text": "4",
                 "typeId": "3bb-c35f-f54-fb08"
               },
               {
@@ -34273,12 +34373,12 @@
               },
               {
                 "name": "S",
-                "$text": "7",
+                "$text": "8",
                 "typeId": "2229-f494-25db-c5d3"
               },
               {
                 "name": "AP",
-                "$text": "-1",
+                "$text": "-2",
                 "typeId": "9ead-8a10-520-de15"
               },
               {
@@ -34288,7 +34388,7 @@
               },
               {
                 "name": "Keywords",
-                "$text": "Blast",
+                "$text": "Blast 2",
                 "typeId": "7f1b-8591-2fcf-d01c"
               }
             ]
@@ -34928,13 +35028,6 @@
                     "hidden": false,
                     "primary": false,
                     "targetId": "b4a7-5083-fe94-4d24"
-                  },
-                  {
-                    "name": "Disruption",
-                    "id": "d816-6772-c0ce-a5fb",
-                    "hidden": false,
-                    "primary": false,
-                    "targetId": "ecf8-cf72-7d5b-1b5b"
                   }
                 ],
                 "constraints": [
@@ -35098,7 +35191,7 @@
                   {
                     "name": "Detachment Points",
                     "typeId": "82ae-1066-5107-6ae0",
-                    "value": 2
+                    "value": 1
                   }
                 ],
                 "rules": [
@@ -35176,13 +35269,6 @@
                     "hidden": false,
                     "primary": false,
                     "targetId": "0936-9767-1cc7-52ae"
-                  },
-                  {
-                    "name": "Take and Hold",
-                    "id": "8a97-9c00-36ac-95c9",
-                    "hidden": false,
-                    "primary": false,
-                    "targetId": "1cc1-f11a-4e8f-1bcc"
                   }
                 ],
                 "constraints": [
@@ -36833,20 +36919,20 @@
           },
           {
             "name": "Null Nodules",
-            "id": "a871-eedb-51f1-d830",
+            "id": "3c8a-d39c-a607-59c2",
             "hidden": false,
             "import": true,
             "type": "upgrade",
             "constraints": [
               {
-                "id": "12ac-cafd-4c4f-1d48",
+                "id": "9073-286d-1f2f-d152",
                 "field": "selections",
                 "includeChildForces": true,
                 "includeChildSelections": true,
                 "scope": "roster",
                 "shared": true,
                 "type": "max",
-                "value": 1
+                "value": 3
               }
             ],
             "costs": [
@@ -36883,43 +36969,14 @@
                 "field": "hidden",
                 "type": "set",
                 "value": true,
-                "conditionGroups": [
+                "conditions": [
                   {
-                    "type": "and",
-                    "conditions": [
-                      {
-                        "childId": "fa68-fcb9-38c-cd0f",
-                        "field": "selections",
-                        "scope": "ancestor",
-                        "shared": true,
-                        "type": "notInstanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "1ae1-ed96-5100-eda5",
-                        "field": "selections",
-                        "scope": "ancestor",
-                        "shared": true,
-                        "type": "notInstanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "cd6d-87b3-125a-f372",
-                        "field": "selections",
-                        "scope": "ancestor",
-                        "shared": true,
-                        "type": "notInstanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "3e96-8098-3401-77af",
-                        "field": "selections",
-                        "scope": "ancestor",
-                        "shared": true,
-                        "type": "notInstanceOf",
-                        "value": 1
-                      }
-                    ]
+                    "childId": "9efd-5564-f0f5-21ea",
+                    "field": "selections",
+                    "scope": "ancestor",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
                   }
                 ]
               }
@@ -36927,7 +36984,7 @@
             "profiles": [
               {
                 "name": "Null Nodules",
-                "id": "75ff-6832-7fce-12cb",
+                "id": "536f-c633-a30d-f1b4",
                 "hidden": false,
                 "typeId": "9cc3-6d83-4dd3-9b64",
                 "typeName": "Abilities",

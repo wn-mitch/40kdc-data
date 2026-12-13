@@ -39,9 +39,9 @@ describe("points-value durability", () => {
   });
 
   it("prices a unit with the wargear costs of its out-of-the-box loadout", () => {
-    // A Shield-Captain's default loadout carries a 25-point item on top of the datasheet's cost.
+    // A Shield-Captain's default loadout carries a 35-point item on top of the datasheet's cost.
     const captain = ds.units.getAny("shield-captain")!.raw;
-    expect(pointsWithWargear(ds, captain, 1)).toBe(firstCopyPoints(captain, 1)! + 25);
+    expect(pointsWithWargear(ds, captain, 1)).toBe(firstCopyPoints(captain, 1)! + 35);
     const intercessors = ds.units.getAny("intercessor-squad")!.raw;
     expect(pointsWithWargear(ds, intercessors, 5)).toBe(firstCopyPoints(intercessors, 5));
   });

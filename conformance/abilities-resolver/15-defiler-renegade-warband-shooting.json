@@ -8,7 +8,8 @@
   "phase": "shooting",
   "expected": {
     "army": [
-      "cults-of-the-dark-gods-chaos-space-marines"
+      "cults-of-the-dark-gods-chaos-space-marines",
+      "strategic-commander-chaos-space-marines"
     ],
     "detachment": [
       "slaves-to-none-chaos-space-marines"

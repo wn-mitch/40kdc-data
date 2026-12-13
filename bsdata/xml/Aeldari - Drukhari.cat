@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" name="Xenos - Drukhari" id="38de-521f-1ce0-44a0" battleScribeVersion="2.03" gameSystemId="sys-352e-adc2-7639-d610" gameSystemRevision="10505" library="false" revision="10505">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" name="Xenos - Drukhari" id="38de-521f-1ce0-44a0" battleScribeVersion="2.03" gameSystemId="sys-352e-adc2-7639-d610" gameSystemRevision="10600" library="false" revision="10600">
   <categoryEntries>
     <categoryEntry name="Aeldari" id="0653-d5e4-8c42-9523" hidden="false"/>
     <categoryEntry name="Aircraft" id="bde9-6d0f-8333-01e8" hidden="false"/>
@@ -543,6 +543,7 @@
   <infoLinks>
     <infoLink name="Power From Pain" id="696b-a0aa-f7a8-83d4" hidden="false" targetId="cddc-0fe0-af5e-48e9" type="rule"/>
     <infoLink name="Corsairs and Travelling Players" id="d9a6-40ba-08e8-ca13" hidden="false" targetId="96a9-9b00-974d-4f41" type="rule"/>
+    <infoLink name="Strategic Commander" id="66d7-7697-e8b1-3d15" hidden="false" targetId="b7e5-1e64-e0b3-3cba" type="rule"/>
   </infoLinks>
   <sharedSelectionEntries>
     <selectionEntry name="Reavers" id="2c3a-9752-2516-69ab" hidden="false" import="true" type="unit">
@@ -2352,7 +2353,7 @@ Each time this unit destroys a CHARACTER model, you gain 1 CP.</characteristic>
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="75"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="70"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Kabalite Warriors" id="d20b-783-ccf6-b29d" hidden="false" import="true" type="unit">
@@ -2718,7 +2719,7 @@ Each time this unit destroys a CHARACTER model, you gain 1 CP.</characteristic>
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="110"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="100"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Raider" id="635b-21f4-f801-453" hidden="false" import="true" type="model">
@@ -3171,7 +3172,7 @@ Each time this unit destroys a CHARACTER model, you gain 1 CP.</characteristic>
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="170"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="155"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Scourges with Heavy Weapons" id="7c93-baac-e65f-58bd" hidden="false" import="true" type="unit">
@@ -4931,11 +4932,6 @@ At the start of the Battle Shock step in your opponent's turn, while an enemy un
             <characteristic name="Base" typeId="nr-base-size">32mm</characteristic>
           </characteristics>
         </profile>
-        <profile name="Devious Mastermind" id="6bbd-abd1-6777-81ae" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
-          <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Each time you target this unit with a Stratagem, you can use this ability, once per battle round per army, reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.</characteristic>
-          </characteristics>
-        </profile>
         <profile name="Hatred Eternal" id="fd1b-849a-10c5-1735" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">When this unit is selected to shoot or fight, you can use this ability, during your Shooting phase or during the Fight phase, until the end of the phase:
@@ -4954,9 +4950,15 @@ At the start of the Battle Shock step in your opponent's turn, while an enemy un
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">At the start of each phase, you can use this ability, once per battle per unit, select one friendly DRUKHARI unit that is Battle-shocked and within 12" of this model. That unit is no longer Battle-shocked.</characteristic>
           </characteristics>
         </profile>
+        <profile name="Tactical Leader (Once per battle round, per army)" id="aa86-d06f-21f6-198b" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Nothing happens.</characteristic>
+          </characteristics>
+        </profile>
       </profiles>
       <infoLinks>
         <infoLink name="Power From Pain" id="42b3-c733-88eb-7639" hidden="false" targetId="cddc-0fe0-af5e-48e9" type="rule"/>
+        <infoLink name="Strategic Commander" id="26d6-2b22-d3c5-fd73" hidden="false" targetId="b7e5-1e64-e0b3-3cba" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Character" id="2cf7-d8f7-ac39-0add" hidden="false" primary="true" targetId="9cfd-1c32-585f-7d5c"/>
@@ -5175,6 +5177,10 @@ At the start of the Battle Shock step in your opponent's turn, while an enemy un
           </characteristics>
         </profile>
       </profiles>
+      <infoLinks>
+        <infoLink name="Power From Pain" id="3cbc-b443-f7b1-227b" hidden="false" targetId="cddc-0fe0-af5e-48e9" type="rule"/>
+        <infoLink name="Strategic Commander" id="ced2-03f6-4353-3d8f" hidden="false" targetId="b7e5-1e64-e0b3-3cba" type="rule"/>
+      </infoLinks>
       <categoryLinks>
         <categoryLink name="Epic Hero" id="3a4d-d7e1-7254-d089" hidden="false" primary="true" targetId="4f3a-f0f7-6647-348d"/>
         <categoryLink name="Faction: Drukhari" id="e60b-8307-465a-15e1" hidden="false" primary="false" targetId="1015-db48-a2fa-c7da"/>
@@ -6139,7 +6145,7 @@ At the start of the Battle Shock step in your opponent's turn, while an enemy un
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="115"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="110"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Voidraven Bomber" id="71e1-7d54-4856-4ce1" hidden="false" import="true" type="model">
@@ -6310,7 +6316,7 @@ At the start of the Battle Shock step in your opponent's turn, while an enemy un
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="245"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="225"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Drazhar" id="a30b-b966-d264-e935" hidden="false" import="true" type="model">
@@ -6407,7 +6413,7 @@ At the start of the Battle Shock step in your opponent's turn, while an enemy un
         </entryLink>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="85"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="80"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Incubi" id="1529-793d-481b-82bf" hidden="false" import="true" type="unit">
@@ -6661,7 +6667,7 @@ While making melee attacks, while the target is Battle-shocked, add 1 to this un
     </selectionEntry>
     <selectionEntry name="Mandrakes" id="6a3a-7973-b509-532e" hidden="false" import="true" type="unit">
       <modifiers>
-        <modifier field="51b2-306e-1021-d207" type="set" value="160">
+        <modifier field="51b2-306e-1021-d207" type="set" value="150">
           <conditions>
             <condition childId="model" field="selections" includeChildSelections="true" scope="6a3a-7973-b509-532e" shared="true" type="atLeast" value="6"/>
           </conditions>
@@ -6866,7 +6872,7 @@ While making melee attacks, while the target is Battle-shocked, add 1 to this un
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="80"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="75"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Cluster caltrops" id="78c9-b8e5-513e-3794" hidden="false" import="true" type="upgrade">
@@ -8558,12 +8564,11 @@ While the attacking unit is designated as Losing the Wager, you can re-roll Woun
                 </rule>
               </rules>
               <categoryLinks>
-                <categoryLink name="Purge the Foe" id="148e-b240-6ade-3394" hidden="false" primary="false" targetId="6fe0-3dbe-f7e0-10bb"/>
                 <categoryLink name="Priority Assets" id="f16f-1a76-c747-81b2" hidden="false" primary="false" targetId="0936-9767-1cc7-52ae"/>
               </categoryLinks>
               <costs>
                 <cost name="pts" typeId="51b2-306e-1021-d207" value="0"/>
-                <cost name="Detachment Points" typeId="82ae-1066-5107-6ae0" value="3"/>
+                <cost name="Detachment Points" typeId="82ae-1066-5107-6ae0" value="2"/>
               </costs>
             </selectionEntry>
             <selectionEntry name="Realspace Raiders" id="e299-e560-ccec-eeb3" hidden="false" import="true" type="upgrade">
@@ -9406,7 +9411,7 @@ When a friendly DRUKHARI unit fails a Battle-shock test within 9" of this model 
             <cost name="Enhancements" typeId="f759-1bc4-cb3a-f0d2" value="1"/>
           </costs>
         </selectionEntry>
-        <selectionEntry name="Periapt of Torments" id="cb0f-3755-98ca-0a48" import="true" type="upgrade" hidden="false">
+        <selectionEntry name="Periapt of Torments" id="c4ef-97e4-9513-4229" import="true" type="upgrade" hidden="false">
           <modifiers>
             <modifier field="hidden" type="set" value="true">
               <conditions>
@@ -9420,12 +9425,12 @@ When a friendly DRUKHARI unit fails a Battle-shock test within 9" of this model 
             </modifier>
           </modifiers>
           <constraints>
-            <constraint id="a8c8-0dfb-a3b6-e53c" field="selections" includeChildForces="true" includeChildSelections="true" scope="roster" shared="true" type="max" value="1"/>
+            <constraint id="7c83-1cd3-92a3-c7a5" field="selections" includeChildForces="true" includeChildSelections="true" scope="roster" shared="true" type="max" value="1"/>
           </constraints>
           <profiles>
-            <profile name="Periapt of Torments" id="4b8a-5149-596e-50fc" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
+            <profile name="Periapt of Torments" id="5525-b03b-9843-fdc8" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
               <characteristics>
-                <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Your opponent cannot target this unit with Overwatch.</characteristic>
+                <characteristic name="Description" typeId="9b8f-694b-e5e-b573">This unit gains the Scouts 8" ability.</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -9596,6 +9601,9 @@ If your Army Faction is DRUKHARI:
       <description>Your army can include at most 500 units with the HARLEQUINS or ANHRATHE keyword.
 Friendly units cannot be your Warlord.
 Friendly units cannot be given Enhancements.</description>
+    </rule>
+    <rule name="Strategic Commander" id="b7e5-1e64-e0b3-3cba" hidden="false">
+      <description>At the start of the battle round, while this model has the Strategic Commander ability and this model is the Warlord, you gain 1 CP.</description>
     </rule>
   </sharedRules>
   <catalogueLinks>

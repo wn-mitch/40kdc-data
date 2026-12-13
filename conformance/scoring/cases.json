@@ -698,8 +698,7 @@
       "approach": "fixed",
       "asserted": [
         {
-          "index": 0,
-          "count": 2
+          "index": 0
         },
         {
           "index": 1,
@@ -713,10 +712,10 @@
       "roundCap": 15
     },
     "expected": {
-      "turn": 16,
+      "turn": 14,
       "cap": null,
-      "banked": 16,
-      "primaryBanked": 15
+      "banked": 14,
+      "primaryBanked": 14
     }
   },
   {
@@ -727,8 +726,7 @@
       "approach": "tactical",
       "asserted": [
         {
-          "index": 0,
-          "count": 2
+          "index": 0
         },
         {
           "index": 1,
@@ -742,10 +740,10 @@
       "roundCap": 15
     },
     "expected": {
-      "turn": 16,
+      "turn": 14,
       "cap": 5,
       "banked": 5,
-      "primaryBanked": 15
+      "primaryBanked": 14
     }
   },
   {

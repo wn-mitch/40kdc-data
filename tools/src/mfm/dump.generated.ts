@@ -175,6 +175,8 @@ export interface MfmTableMap {
   primary_mission_objective_scorable_period: PrimaryMissionObjectiveScorablePeriodRow[];
   primary_mission_objective_scoring: PrimaryMissionObjectiveScoringRow[];
   publication: PublicationRow[];
+  publication_art: PublicationArtRow[];
+  publication_lore: PublicationLoreRow[];
   restriction_group_detachment_limit: RestrictionGroupDetachmentLimitRow[];
   rule_container: RuleContainerRow[];
   rule_container_component: RuleContainerComponentRow[];
@@ -3168,6 +3170,104 @@ export interface PublicationLocalisation {
   name: string;
 }
 /**
+ * Defines an artwork gallery entry associated with a publication.
+ *
+ * This interface was referenced by `MfmDumpPayload`'s JSON-Schema
+ * via the `definition` "PublicationArtRow".
+ */
+export interface PublicationArtRow {
+  /**
+   * Orders artwork entries within a publication.
+   */
+  displayOrder: number;
+  /**
+   * Identifies the publication artwork entry.
+   */
+  id: string;
+  /**
+   * Maps locale identifiers to artwork entry display payloads.
+   */
+  localisations: {
+    [k: string]: PublicationArtLocalisation;
+  };
+  /**
+   * References the publication that owns the artwork entry.
+   */
+  publicationId: string;
+  /**
+   * Records the publication date string for the artwork entry.
+   */
+  publishDate: string;
+}
+/**
+ * Contains the artwork entry display payload for one locale.
+ *
+ * This interface was referenced by `undefined`'s JSON-Schema definition
+ * via the `patternProperty` "^[a-z]{2}(?:-[A-Z]{2})?$".
+ *
+ * This interface was referenced by `MfmDumpPayload`'s JSON-Schema
+ * via the `definition` "PublicationArtLocalisation".
+ */
+export interface PublicationArtLocalisation {
+  /**
+   * Carries optional localized introductory prose for the artwork entry.
+   */
+  introduction: null;
+  /**
+   * Provides the localized artwork entry title.
+   */
+  title: string;
+}
+/**
+ * Defines a lore section entry associated with a publication.
+ *
+ * This interface was referenced by `MfmDumpPayload`'s JSON-Schema
+ * via the `definition` "PublicationLoreRow".
+ */
+export interface PublicationLoreRow {
+  /**
+   * References banner artwork for the lore entry.
+   */
+  bannerImage: string;
+  /**
+   * Orders lore entries within a publication.
+   */
+  displayOrder: number;
+  /**
+   * Identifies the publication lore entry.
+   */
+  id: string;
+  /**
+   * Maps locale identifiers to lore entry display payloads.
+   */
+  localisations: {
+    [k: string]: PublicationLoreLocalisation;
+  };
+  /**
+   * References the publication that owns the lore entry.
+   */
+  publicationId: string;
+  /**
+   * Records the publication date string for the lore entry.
+   */
+  publishDate: string;
+}
+/**
+ * Contains the lore entry display payload for one locale.
+ *
+ * This interface was referenced by `undefined`'s JSON-Schema definition
+ * via the `patternProperty` "^[a-z]{2}(?:-[A-Z]{2})?$".
+ *
+ * This interface was referenced by `MfmDumpPayload`'s JSON-Schema
+ * via the `definition` "PublicationLoreLocalisation".
+ */
+export interface PublicationLoreLocalisation {
+  /**
+   * Provides the localized lore entry title.
+   */
+  title: string;
+}
+/**
  * Applies a keyword restriction group to a detachment with optional roster bounds.
  *
  * This interface was referenced by `MfmDumpPayload`'s JSON-Schema
@@ -3297,6 +3397,14 @@ export interface RuleContainerComponentRow {
    * Reserves an optional reference to an objective represented by the component.
    */
   objectiveId: null;
+  /**
+   * References the optional publication artwork entry represented by the component.
+   */
+  publicationArtId: null | string;
+  /**
+   * References the optional publication lore entry represented by the component.
+   */
+  publicationLoreId: null | string;
   /**
    * References the optional rule container that owns the component placement.
    */
@@ -4159,7 +4267,7 @@ export interface WargearRuleLocalisation {
 
 export type MfmTableName = keyof MfmTableMap;
 export type MfmRow<N extends MfmTableName> = MfmTableMap[N][number];
-export type MfmIdTableName = "all_model_wargear_choice" | "all_model_wargear_choice_set" | "all_model_wargear_choice_wargear_item" | "allegiance_ability" | "allegiance_ability_group" | "allied_faction" | "allied_faction_keyword" | "allied_faction_keyword_slotless_keyword_group" | "army_rule" | "army_rule_behaviour_type" | "base_miniature_loadout" | "base_miniature_loadout_wargear_option" | "battle_size" | "behaviour_type" | "bullet_point" | "conditional_keyword" | "datasheet" | "datasheet_ability" | "datasheet_bodyguard_group" | "datasheet_damage" | "datasheet_datasheet_ability" | "datasheet_faction_keyword" | "datasheet_points_step" | "datasheet_rule" | "datasheet_sub_ability" | "detachment" | "detachment_detail" | "detachment_detail_bullet_point" | "detachment_rule" | "enhancement" | "enhancement_bodyguard_group" | "enhancement_required_keyword_group" | "faction_keyword" | "faq" | "faq_config" | "force_disposition" | "force_disposition_mission" | "invulnerable_save" | "keyword" | "keyword_restriction_group" | "limited_wargear_choice" | "limited_wargear_choice_set" | "limited_wargear_choice_wargear_item" | "loadout_choice" | "loadout_choice_set" | "loadout_choice_wargear_item" | "miniature" | "miniature_keyword" | "mission_deployment" | "mission_layout" | "mission_pack" | "mission_preset" | "mission_twist" | "primary_mission" | "primary_mission_action" | "primary_mission_objective" | "primary_mission_objective_scoring" | "publication" | "restriction_group_detachment_limit" | "rule_container" | "rule_container_component" | "rule_section" | "secondary_mission" | "secondary_mission_action" | "secondary_mission_objective" | "secondary_mission_objective_scoring" | "stratagem" | "unit_composition" | "unit_composition_miniature" | "wargear_ability" | "wargear_item" | "wargear_item_profile" | "wargear_item_profile_wargear_ability" | "wargear_limit" | "wargear_option" | "wargear_option_group" | "wargear_rule";
+export type MfmIdTableName = "all_model_wargear_choice" | "all_model_wargear_choice_set" | "all_model_wargear_choice_wargear_item" | "allegiance_ability" | "allegiance_ability_group" | "allied_faction" | "allied_faction_keyword" | "allied_faction_keyword_slotless_keyword_group" | "army_rule" | "army_rule_behaviour_type" | "base_miniature_loadout" | "base_miniature_loadout_wargear_option" | "battle_size" | "behaviour_type" | "bullet_point" | "conditional_keyword" | "datasheet" | "datasheet_ability" | "datasheet_bodyguard_group" | "datasheet_damage" | "datasheet_datasheet_ability" | "datasheet_faction_keyword" | "datasheet_points_step" | "datasheet_rule" | "datasheet_sub_ability" | "detachment" | "detachment_detail" | "detachment_detail_bullet_point" | "detachment_rule" | "enhancement" | "enhancement_bodyguard_group" | "enhancement_required_keyword_group" | "faction_keyword" | "faq" | "faq_config" | "force_disposition" | "force_disposition_mission" | "invulnerable_save" | "keyword" | "keyword_restriction_group" | "limited_wargear_choice" | "limited_wargear_choice_set" | "limited_wargear_choice_wargear_item" | "loadout_choice" | "loadout_choice_set" | "loadout_choice_wargear_item" | "miniature" | "miniature_keyword" | "mission_deployment" | "mission_layout" | "mission_pack" | "mission_preset" | "mission_twist" | "primary_mission" | "primary_mission_action" | "primary_mission_objective" | "primary_mission_objective_scoring" | "publication" | "publication_art" | "publication_lore" | "restriction_group_detachment_limit" | "rule_container" | "rule_container_component" | "rule_section" | "secondary_mission" | "secondary_mission_action" | "secondary_mission_objective" | "secondary_mission_objective_scoring" | "stratagem" | "unit_composition" | "unit_composition_miniature" | "wargear_ability" | "wargear_item" | "wargear_item_profile" | "wargear_item_profile_wargear_ability" | "wargear_limit" | "wargear_option" | "wargear_option_group" | "wargear_rule";
 export type MfmStringKey<N extends MfmTableName> = {
   [K in keyof MfmRow<N>]-?: Exclude<MfmRow<N>[K], null | undefined> extends string ? K : never;
 }[keyof MfmRow<N>] & string;
@@ -5596,6 +5704,24 @@ export const MFM_RELATIONS = {
     "nullable": false,
     "meaning": "general"
   },
+  "publication_art.publicationId": {
+    "sourceTable": "publication_art",
+    "sourceField": "publicationId",
+    "targetTable": "publication",
+    "targetField": "id",
+    "cardinality": "many-to-one",
+    "nullable": false,
+    "meaning": "ownership"
+  },
+  "publication_lore.publicationId": {
+    "sourceTable": "publication_lore",
+    "sourceField": "publicationId",
+    "targetTable": "publication",
+    "targetField": "id",
+    "cardinality": "many-to-one",
+    "nullable": false,
+    "meaning": "ownership"
+  },
   "publication.factionKeywordId": {
     "sourceTable": "publication",
     "sourceField": "factionKeywordId",
@@ -5636,6 +5762,24 @@ export const MFM_RELATIONS = {
     "sourceTable": "rule_container_component",
     "sourceField": "detachmentRuleId",
     "targetTable": "detachment_rule",
+    "targetField": "id",
+    "cardinality": "many-to-one",
+    "nullable": true,
+    "meaning": "ownership"
+  },
+  "rule_container_component.publicationArtId": {
+    "sourceTable": "rule_container_component",
+    "sourceField": "publicationArtId",
+    "targetTable": "publication_art",
+    "targetField": "id",
+    "cardinality": "many-to-one",
+    "nullable": true,
+    "meaning": "ownership"
+  },
+  "rule_container_component.publicationLoreId": {
+    "sourceTable": "rule_container_component",
+    "sourceField": "publicationLoreId",
+    "targetTable": "publication_lore",
     "targetField": "id",
     "cardinality": "many-to-one",
     "nullable": true,

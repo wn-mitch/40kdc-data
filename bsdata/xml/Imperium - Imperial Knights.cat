@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" name="Imperium - Imperial Knights" id="25dd-7aa0-6bf4-f2d5" battleScribeVersion="2.03" gameSystemId="sys-352e-adc2-7639-d610" gameSystemRevision="10505" library="false" revision="10505">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" name="Imperium - Imperial Knights" id="25dd-7aa0-6bf4-f2d5" battleScribeVersion="2.03" gameSystemId="sys-352e-adc2-7639-d610" gameSystemRevision="10600" library="false" revision="10600">
   <entryLinks>
     <entryLink name="Acastus Knight Asterius" id="b3d6-2848-dc97-9400" hidden="false" import="true" targetId="f8d0-fdf2-2e5e-3b74" type="selectionEntry"/>
     <entryLink name="Knight Defender" id="559c-bf44-e97e-720d" hidden="false" import="true" targetId="f12b-ca2a-9c87-79bb" type="selectionEntry"/>
@@ -334,6 +334,7 @@
     <infoLink name="Bondsman" id="6f67-3700-08bb-51d5" hidden="false" targetId="5a02-96fa-cd86-e47a" type="rule"/>
     <infoLink name="Super-heavy Walker" id="1da9-02a7-0af5-e4da" hidden="false" targetId="8789-fe15-fdef-1305" type="rule"/>
     <infoLink name="Freeblades" id="35b4-6c11-fd85-9845" hidden="false" targetId="23c7-ce00-8ab2-6f48" type="rule"/>
+    <infoLink name="Strategic Commander" id="7a5b-5532-1f1b-f683" hidden="false" targetId="7aa4-fee4-9c2b-3c16" type="rule"/>
   </infoLinks>
   <catalogueLinks>
     <catalogueLink name="Imperium - Imperial Knights - Library" id="60c2-bbd9-6000-3547" importRootEntries="false" targetId="1b6d-dc06-5db9-c7d1" type="catalogue"/>

@@ -1005,49 +1005,49 @@
       "candidate_pointer": null,
       "reason": "App sort position of a stratagem within its detachment (0..72).",
       "classification": "presentation",
-      "spread": "1292 rows, 1292 values (0 null/absent): number, 73 distinct, 0..72"
+      "spread": "1294 rows, 1294 values (0 null/absent): number, 73 distinct, 0..72"
     },
     {
       "source": "data.stratagem.localisations",
       "candidate_pointer": null,
       "reason": "Locale map container; only the localized fields inside carry values.",
       "classification": "structural",
-      "spread": "1292 rows, 1292 values (0 null/absent): object"
+      "spread": "1294 rows, 1294 values (0 null/absent): object"
     },
     {
       "source": "data.stratagem.localisations.*",
       "candidate_pointer": null,
       "reason": "Per-locale payload object; only its fields carry values.",
       "classification": "structural",
-      "spread": "1292 rows, 4659 values (0 null/absent): object"
+      "spread": "1294 rows, 4682 values (0 null/absent): object"
     },
     {
       "source": "data.stratagem.localisations.*.effectRules",
       "candidate_pointer": "/ability_id",
       "reason": "Stratagem effect text; record-prose.ts reads it from the dump on demand.",
       "classification": "prose",
-      "spread": "1292 rows, 4659 values (0 null/absent): string, 3216 distinct"
+      "spread": "1294 rows, 4682 values (0 null/absent): string, 3228 distinct"
     },
     {
       "source": "data.stratagem.localisations.*.lore",
       "candidate_pointer": null,
       "reason": "Stratagem flavour text, GW prose kept in the dump.",
       "classification": "prose",
-      "spread": "1292 rows, 4659 values (0 null/absent): string, 4540 distinct"
+      "spread": "1294 rows, 4682 values (0 null/absent): string, 4564 distinct"
     },
     {
       "source": "data.stratagem.localisations.*.secondaryEffect",
       "candidate_pointer": null,
       "reason": "Alternate-effect text on 24 localized rows (2 stratagems); record-prose.ts can read it from the dump.",
       "classification": "prose",
-      "spread": "1292 rows, 4659 values (4635 null/absent): string, 24 distinct"
+      "spread": "1294 rows, 4682 values (4666 null/absent): string, 16 distinct"
     },
     {
       "source": "data.stratagem.secondaryEffectIsMutuallyExclusive",
       "candidate_pointer": null,
       "reason": "False on every stratagem.",
       "classification": "constant",
-      "spread": "1292 rows, 1292 values (0 null/absent): boolean false×1292"
+      "spread": "1294 rows, 1294 values (0 null/absent): boolean false×1294"
     }
   ]
 }

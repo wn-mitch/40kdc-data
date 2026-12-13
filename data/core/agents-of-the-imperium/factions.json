@@ -26,7 +26,8 @@
       }
     ],
     "faction_rule_ids": [
-      "assigned-agents-agents-of-the-imperium"
+      "assigned-agents-agents-of-the-imperium",
+      "strategic-commander-agents-of-the-imperium"
     ]
   }
 ]

@@ -570,8 +570,8 @@ Commander in Enforcer Battlesuit (90 points)
 
   expect(roster.faction_id).toBe("tau-empire");
   expect(roster.detachments.map((detachment) => detachment.ref.id)).toEqual(["montka"]);
-  // Mont'ka grants two force dispositions, so the import cannot pick one.
-  expect(roster.force_disposition).toBeNull();
+  // Mont'ka grants a single force disposition in MFM 1008, so the import picks it.
+  expect(roster.force_disposition).toBe("priority-assets");
   expect(roster.units[0]?.is_warlord).toBe(true);
 });
 

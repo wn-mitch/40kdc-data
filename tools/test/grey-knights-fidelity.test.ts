@@ -39,7 +39,6 @@ describe("Grey Knights canonical fidelity", () => {
     "force-edge-grey-knights",
     "champion-of-the-order-of-purifiers-grey-knights",
     "might-of-titan-grey-knights",
-    "warrior-strategist-grey-knights",
     "surge-of-wrath-grey-knights",
     "sanctuary-grey-knights",
     "hammer-aflame-grey-knights",
@@ -142,9 +141,6 @@ describe("Grey Knights canonical fidelity", () => {
     expect(e.effect.steps.every((s: Json) => s.target === "selected-unit")).toBe(true);
   });
   it("cost reductions and both repeated-use directions are explicit permissions", () => {
-    const a = ability("warrior-strategist-grey-knights");
-    expect(a.usage).toEqual({ frequency: "once-per-battle-round", per: "army" });
-    expect(modifiers("warrior-strategist-grey-knights", "cost-modifier")).toEqual([{ of: "stratagem", operation: "decrease", amount: 1, applies_to: "the-triggering-use" }]);
     expect(modifiers("guardians-of-the-machine-grey-knights", "cost-modifier")).toEqual([{ of: "stratagem", operation: "decrease", amount: 1, applies_to: "the-triggering-use" }]);
     // Both directions: this unit may be targeted again despite earlier uses, and this use spends none
     // of the shared limit, so other units can still be targeted.
@@ -155,13 +151,12 @@ describe("Grey Knights canonical fidelity", () => {
       { ability: "heroic-intervention", aspect: "uses", operation: "lift-limit", value: 1, consumes_shared_use: false },
     ]);
     expect(JSON.stringify(ability("guardians-of-the-machine-grey-knights"))).not.toContain("overwatch");
-    expect(JSON.stringify([a, ability("guardians-of-the-machine-grey-knights")])).not.toMatch(/cp-refund|stratagem-cost-modifier/);
+    expect(JSON.stringify(ability("guardians-of-the-machine-grey-knights"))).not.toMatch(/cp-refund|stratagem-cost-modifier/);
   });
-  it("Grand Master and Dreadknight each reference the Warrior Strategist their datasheet prints", () => {
-    // The two datasheets print different Warrior Strategist text, so each has its own record (D10).
-    for (const [id, rule] of [["grand-master", "warrior-strategist-grey-knights"], ["grand-master-in-nemesis-dreadknight", "warrior-strategist-grand-master-in-nemesis-dreadknight-grey-knights"]]) {
-      expect(units.find((u) => u.id === id).ability_ids).toContain(rule);
-      expect(ability(rule).unit_ids).toContain(id);
+  it("Grand Master and Dreadknight each reference Tactical Leader", () => {
+    for (const id of ["grand-master", "grand-master-in-nemesis-dreadknight"]) {
+      expect(units.find((u) => u.id === id).ability_ids).toContain("tactical-leader-grey-knights");
+      expect(ability("tactical-leader-grey-knights").unit_ids).toContain(id);
     }
     for (const d of detachments.filter((d) => d.detachment_rule_id)) {
       expect(abilities.some((a) => a.ability_id === d.detachment_rule_id)).toBe(true);
@@ -291,7 +286,7 @@ describe("new fidelity grammar rejects misleading alternatives", () => {
     invalid("channelled-force-grey-knights", (a) => { a.effect.threshold = 6; });
     invalid("channelled-force-grey-knights", (a) => { a.effect.comparison = "lte"; });
   });
-  it("rejects reduction without an amount", () => invalid("warrior-strategist-grey-knights", (a) => { delete nodes(a.effect).find((n) => n.type === "cost-modifier").modifier.amount; }));
+  it("rejects reduction without an amount", () => invalid("guardians-of-the-machine-grey-knights", (a) => { delete nodes(a.effect).find((n) => n.type === "cost-modifier").modifier.amount; }));
   it("rejects a generic repeated-Stratagem permission without its named restriction", () => invalid("guardians-of-the-machine-grey-knights", (a) => { delete nodes(a.effect).find((n) => n.type === "permission").modifier.stratagem; }));
   it("rejects an unbound source-ability selection event", () => invalid("searing-soulflame-grey-knights", (a) => { delete a.trigger.source_ability; }));
   it("rejects a source-ability filter on an unrelated event", () => invalid("searing-soulflame-grey-knights", (a) => { a.trigger.event = "selected"; a.trigger.filter = { to: "fight" }; }));

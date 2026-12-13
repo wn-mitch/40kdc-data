@@ -4,9 +4,9 @@
     "id": "38de-521f-1ce0-44a0",
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-352e-adc2-7639-d610",
-    "gameSystemRevision": 10505,
+    "gameSystemRevision": 10600,
     "library": false,
-    "revision": 10505,
+    "revision": 10600,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -2277,6 +2277,13 @@
         "hidden": false,
         "targetId": "96a9-9b00-974d-4f41",
         "type": "rule"
+      },
+      {
+        "name": "Strategic Commander",
+        "id": "66d7-7697-e8b1-3d15",
+        "hidden": false,
+        "targetId": "b7e5-1e64-e0b3-3cba",
+        "type": "rule"
       }
     ],
     "sharedRules": [
@@ -2290,6 +2297,12 @@
         "name": "Corsairs and Travelling Players",
         "id": "96a9-9b00-974d-4f41",
         "description": "Your army can include at most 500 units with the HARLEQUINS or ANHRATHE keyword.\nFriendly units cannot be your Warlord.\nFriendly units cannot be given Enhancements.",
+        "hidden": false
+      },
+      {
+        "name": "Strategic Commander",
+        "id": "b7e5-1e64-e0b3-3cba",
+        "description": "At the start of the battle round, while this model has the Strategic Commander ability and this model is the Warlord, you gain 1 CP.",
         "hidden": false
       }
     ],
@@ -7761,7 +7774,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 75
+            "value": 70
           }
         ],
         "infoLinks": [
@@ -7777,7 +7790,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 85,
+            "value": 80,
             "conditionGroups": [
               {
                 "type": "and",
@@ -8890,7 +8903,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 110
+            "value": 100
           }
         ],
         "infoLinks": [
@@ -11076,7 +11089,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 170
+            "value": 155
           }
         ],
         "infoLinks": [
@@ -18046,6 +18059,13 @@
             "hidden": false,
             "targetId": "cddc-0fe0-af5e-48e9",
             "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "26d6-2b22-d3c5-fd73",
+            "hidden": false,
+            "targetId": "b7e5-1e64-e0b3-3cba",
+            "type": "rule"
           }
         ],
         "modifiers": [
@@ -18118,20 +18138,6 @@
             ]
           },
           {
-            "name": "Devious Mastermind",
-            "id": "6bbd-abd1-6777-81ae",
-            "hidden": false,
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities",
-            "characteristics": [
-              {
-                "name": "Description",
-                "$text": "Each time you target this unit with a Stratagem, you can use this ability, once per battle round per army, reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.",
-                "typeId": "9b8f-694b-e5e-b573"
-              }
-            ]
-          },
-          {
             "name": "Hatred Eternal",
             "id": "fd1b-849a-10c5-1735",
             "hidden": false,
@@ -18169,6 +18175,20 @@
               {
                 "name": "Description",
                 "$text": "At the start of each phase, you can use this ability, once per battle per unit, select one friendly DRUKHARI unit that is Battle-shocked and within 12\" of this model. That unit is no longer Battle-shocked.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "Tactical Leader (Once per battle round, per army)",
+            "id": "aa86-d06f-21f6-198b",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "Nothing happens.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -18808,6 +18828,22 @@
                 ]
               }
             ]
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Power From Pain",
+            "id": "3cbc-b443-f7b1-227b",
+            "hidden": false,
+            "targetId": "cddc-0fe0-af5e-48e9",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "ced2-03f6-4353-3d8f",
+            "hidden": false,
+            "targetId": "b7e5-1e64-e0b3-3cba",
+            "type": "rule"
           }
         ],
         "profiles": [
@@ -20363,7 +20399,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 115
+            "value": 110
           }
         ],
         "infoLinks": [
@@ -22225,7 +22261,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 245
+            "value": 225
           }
         ],
         "infoLinks": [
@@ -22816,7 +22852,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 85
+            "value": 80
           }
         ],
         "entryLinks": [
@@ -24051,7 +24087,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 80
+            "value": 75
           }
         ],
         "infoLinks": [
@@ -24067,7 +24103,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 160,
+            "value": 150,
             "conditions": [
               {
                 "childId": "model",
@@ -24083,7 +24119,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 90,
+            "value": 85,
             "conditionGroups": [
               {
                 "type": "and",
@@ -24134,7 +24170,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 170,
+            "value": 160,
             "conditionGroups": [
               {
                 "type": "and",
@@ -30220,13 +30256,6 @@
                 "type": "upgrade",
                 "categoryLinks": [
                   {
-                    "name": "Purge the Foe",
-                    "id": "148e-b240-6ade-3394",
-                    "hidden": false,
-                    "primary": false,
-                    "targetId": "6fe0-3dbe-f7e0-10bb"
-                  },
-                  {
                     "name": "Priority Assets",
                     "id": "f16f-1a76-c747-81b2",
                     "hidden": false,
@@ -30254,7 +30283,7 @@
                   {
                     "name": "Detachment Points",
                     "typeId": "82ae-1066-5107-6ae0",
-                    "value": 3
+                    "value": 2
                   }
                 ],
                 "rules": [
@@ -32621,13 +32650,13 @@
           },
           {
             "name": "Periapt of Torments",
-            "id": "cb0f-3755-98ca-0a48",
+            "id": "c4ef-97e4-9513-4229",
             "hidden": false,
             "import": true,
             "type": "upgrade",
             "constraints": [
               {
-                "id": "a8c8-0dfb-a3b6-e53c",
+                "id": "7c83-1cd3-92a3-c7a5",
                 "field": "selections",
                 "includeChildForces": true,
                 "includeChildSelections": true,
@@ -32686,14 +32715,14 @@
             "profiles": [
               {
                 "name": "Periapt of Torments",
-                "id": "4b8a-5149-596e-50fc",
+                "id": "5525-b03b-9843-fdc8",
                 "hidden": false,
                 "typeId": "9cc3-6d83-4dd3-9b64",
                 "typeName": "Abilities",
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Your opponent cannot target this unit with Overwatch.",
+                    "$text": "This unit gains the Scouts 8\" ability.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]

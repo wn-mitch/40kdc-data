@@ -126,14 +126,14 @@
       "candidate_pointer": null,
       "reason": "This edge endpoint identifies the detachment destination and is consumed by buildCanon when reconciling detachment force_dispositions, not by the force-disposition entity schema.",
       "classification": "consumed-elsewhere",
-      "spread": "316 rows, 316 values (0 null/absent): string, 282 distinct"
+      "spread": "309 rows, 309 values (0 null/absent): string, 282 distinct"
     },
     {
       "source": "data.detachment_force_disposition.forceDispositionId",
       "candidate_pointer": "/id",
       "reason": "This edge endpoint is the dump UUID used to reach a disposition; it is translated through dispositionIdMap rather than emitted as the repository force-disposition id.",
       "classification": "id",
-      "spread": "316 rows, 316 values (0 null/absent): string, 5 distinct"
+      "spread": "309 rows, 309 values (0 null/absent): string, 5 distinct"
     }
   ]
 }

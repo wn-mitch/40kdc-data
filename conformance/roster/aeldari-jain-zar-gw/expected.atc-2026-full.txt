@@ -2,7 +2,7 @@
 + PLAYER NAME: —
 + TEAM NAME: —
 + FACTIONS USED: Aeldari
-+ DISPOSITION: —
++ DISPOSITION: Priority Assets
 + DETACHMENT: Aspect Host
 + ARMY POINTS: 105pts
 +

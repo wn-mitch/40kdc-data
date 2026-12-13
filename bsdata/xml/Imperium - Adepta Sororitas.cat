@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" name="Imperium - Adepta Sororitas" id="b39e-4401-8f3e-fdf7" battleScribeVersion="2.03" gameSystemId="sys-352e-adc2-7639-d610" gameSystemRevision="10505" library="false" revision="10505">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" name="Imperium - Adepta Sororitas" id="b39e-4401-8f3e-fdf7" battleScribeVersion="2.03" gameSystemId="sys-352e-adc2-7639-d610" gameSystemRevision="10600" library="false" revision="10600">
   <categoryEntries>
     <categoryEntry name="Aestred Thurga" id="38d7-60ba-457e-6c57" hidden="false"/>
     <categoryEntry name="Aestred Thurga and Agathae Dolan" id="c8ba-2b2d-e47f-d7a6" hidden="false"/>
@@ -792,6 +792,7 @@
   </entryLinks>
   <infoLinks>
     <infoLink name="Acts of Faith" id="def2-9427-3194-6b45" hidden="false" targetId="fd17-e5fe-9e2b-1163" type="rule"/>
+    <infoLink name="Strategic Commander" id="165e-fa8e-6805-7f95" hidden="false" targetId="98ab-3e91-6d48-d277" type="rule"/>
   </infoLinks>
   <sharedSelectionEntries>
     <selectionEntry name="Celestian Sacresants" id="f1af-4984-1a52-c5" hidden="false" import="true" type="unit">
@@ -1119,7 +1120,7 @@
     </selectionEntry>
     <selectionEntry name="Mortifiers" id="3c3f-f02d-c05c-492a" hidden="false" import="true" type="unit">
       <modifiers>
-        <modifier field="51b2-306e-1021-d207" type="set" value="130">
+        <modifier field="51b2-306e-1021-d207" type="set" value="140">
           <conditions>
             <condition childId="model" field="selections" includeChildSelections="true" scope="3c3f-f02d-c05c-492a" shared="true" type="atLeast" value="2"/>
           </conditions>
@@ -1424,14 +1425,15 @@
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">This unit gains the Leader ability.</characteristic>
           </characteristics>
         </profile>
-        <profile name="Sacred Command" id="ed1d-be49-1e90-cd07" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
+        <profile name="Tactical Leader (Once per battle round, per army)" id="1f47-a1a5-9b6e-c24d" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">When this model's unit is targeted with a Stratagem, you can use this ability, once per battle round per army, while this unit has the Sacred Command ability, reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Nothing happens.</characteristic>
           </characteristics>
         </profile>
       </profiles>
       <infoLinks>
         <infoLink name="Acts of Faith" id="c2b6-d35f-da88-9313" hidden="false" targetId="fd17-e5fe-9e2b-1163" type="rule"/>
+        <infoLink name="Strategic Commander" id="e2dd-b4b3-fefa-c36f" hidden="false" targetId="98ab-3e91-6d48-d277" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Character" id="8f31-6f62-6dc0-e095" hidden="false" primary="true" targetId="9cfd-1c32-585f-7d5c"/>
@@ -2983,7 +2985,7 @@ When declaring Battle Formations, MINISTORUM PRIEST Leader models in this unit g
         <entryLink name="Enhancements" id="574d-5ee2-fee1-0dd5" hidden="false" import="true" targetId="0389-fe44-bc76-b183" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="55"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="45"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Triumph of Saint Katherine" id="9f5f-d769-7900-c8a1" hidden="false" import="true" type="model">
@@ -3130,7 +3132,7 @@ When declaring Battle Formations, MINISTORUM PRIEST Leader models in this unit g
         </entryLink>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="245"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="260"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Seraphim Squad" id="bee9-172b-7db7-f748" hidden="false" import="true" type="unit">
@@ -3509,7 +3511,7 @@ When declaring Battle Formations, MINISTORUM PRIEST Leader models in this unit g
     </selectionEntry>
     <selectionEntry name="Repentia Squad" id="7d63-7b55-a632-6a10" hidden="false" import="true" type="unit">
       <modifiers>
-        <modifier field="51b2-306e-1021-d207" type="set" value="140">
+        <modifier field="51b2-306e-1021-d207" type="set" value="150">
           <conditions>
             <condition childId="model" field="selections" includeChildSelections="true" scope="7d63-7b55-a632-6a10" shared="true" type="atLeast" value="6"/>
           </conditions>
@@ -3792,7 +3794,7 @@ When declaring Battle Formations, MINISTORUM PRIEST Leader models in this unit g
         <entryLink name="Enhancements" id="faeb-ff62-3f4b-44ce" hidden="false" import="true" targetId="0389-fe44-bc76-b183" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="40"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="30"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Dogmata" id="76b1-f4d1-b2f0-6949" hidden="false" import="true" type="model">
@@ -3892,7 +3894,7 @@ When declaring Battle Formations, MINISTORUM PRIEST Leader models in this unit g
         <entryLink name="Enhancements" id="9a40-9898-039a-e0d3" hidden="false" import="true" targetId="0389-fe44-bc76-b183" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="45"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="35"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Immolator" id="1001-80ff-c9a8-5d9b" hidden="false" import="true" type="model">
@@ -4068,7 +4070,7 @@ When declaring Battle Formations, MINISTORUM PRIEST Leader models in this unit g
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="100"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="110"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Hospitaller" id="938e-1c24-4e63-4cf3" hidden="false" import="true" type="model">
@@ -4221,6 +4223,7 @@ Each time this model destroys an enemy unit, you gain 1 Miracle die.</characteri
       </profiles>
       <infoLinks>
         <infoLink name="Acts of Faith" id="0ab1-d7a5-b461-a96a" hidden="false" targetId="fd17-e5fe-9e2b-1163" type="rule"/>
+        <infoLink name="Strategic Commander" id="375a-3434-9580-6b28" hidden="false" targetId="98ab-3e91-6d48-d277" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Epic Hero" id="4bce-be7d-6404-426b" hidden="false" primary="true" targetId="4f3a-f0f7-6647-348d"/>
@@ -4275,7 +4278,7 @@ Each time this model destroys an enemy unit, you gain 1 Miracle die.</characteri
         <entryLink name="Warlord" id="aa1d-b4f3-2194-1e7b" hidden="false" import="true" targetId="66c6-be4b-a1dc-10d0" type="selectionEntry"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="215"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="245"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Retributor Squad" id="c49d-f150-4b3-c118" hidden="false" import="true" type="unit">
@@ -4424,27 +4427,27 @@ Each time this model destroys an enemy unit, you gain 1 Miracle die.</characteri
                         <cost name="pts" typeId="51b2-306e-1021-d207" value="0"/>
                       </costs>
                     </selectionEntry>
-                    <selectionEntry name="Bolt pistol, Close combat weapon, Combi-weapon" id="3912-bf74-5f44-8257" hidden="false" collective="true" import="true" type="upgrade">
+                    <selectionEntry name="Bolt pistol, Close combat weapon, Combi-weapon" id="718d-6cea-ed1a-9b12" hidden="false" collective="true" import="true" type="upgrade">
                       <constraints>
-                        <constraint id="9951-e0ca-acc9-70f6" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                        <constraint id="d858-75df-0c66-9a63" field="selections" scope="parent" shared="true" type="max" value="1"/>
                       </constraints>
                       <entryLinks>
-                        <entryLink name="Bolt pistol" id="d478-9da6-e244-9c2e" collective="true" hidden="false" import="true" targetId="e39a-8e06-3ffc-147e" type="selectionEntry">
+                        <entryLink name="Bolt pistol" id="a022-f995-fbdb-d47c" collective="true" hidden="false" import="true" targetId="e39a-8e06-3ffc-147e" type="selectionEntry">
                           <constraints>
-                            <constraint id="649a-2d6d-7a62-0cda" field="selections" scope="parent" shared="true" type="min" value="1"/>
-                            <constraint id="427b-4e62-7499-1701" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                            <constraint id="b0f8-6165-947b-b829" field="selections" scope="parent" shared="true" type="min" value="1"/>
+                            <constraint id="1ea7-a346-8eb7-3485" field="selections" scope="parent" shared="true" type="max" value="1"/>
                           </constraints>
                         </entryLink>
-                        <entryLink name="Close combat weapon" id="d0f0-23b0-c667-2c56" collective="true" hidden="false" import="true" targetId="dce3-cb12-a89a-2c1d" type="selectionEntry">
+                        <entryLink name="Close combat weapon" id="8101-6ff1-edf8-5636" collective="true" hidden="false" import="true" targetId="dce3-cb12-a89a-2c1d" type="selectionEntry">
                           <constraints>
-                            <constraint id="c603-0cbf-7926-9f57" field="selections" scope="parent" shared="true" type="min" value="1"/>
-                            <constraint id="86c1-ddf0-bdea-f1f7" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                            <constraint id="5c2b-c6fd-45c3-7f57" field="selections" scope="parent" shared="true" type="min" value="1"/>
+                            <constraint id="4293-5794-7f2e-f616" field="selections" scope="parent" shared="true" type="max" value="1"/>
                           </constraints>
                         </entryLink>
-                        <entryLink name="Combi-weapon" id="17d9-6b3d-20a0-60e6" collective="true" hidden="false" import="true" targetId="40f1-67e5-1c41-661" type="selectionEntry">
+                        <entryLink name="Combi-weapon" id="eeae-0889-471d-a247" collective="true" hidden="false" import="true" targetId="35fc-2952-0ea8-f519" type="selectionEntry">
                           <constraints>
-                            <constraint id="7f2d-e5ea-eef7-2e56" field="selections" scope="parent" shared="true" type="min" value="1"/>
-                            <constraint id="4e42-2fbc-5f7a-5fc3" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                            <constraint id="59ce-6b01-4e82-faf1" field="selections" scope="parent" shared="true" type="min" value="1"/>
+                            <constraint id="13e2-e039-89db-ab36" field="selections" scope="parent" shared="true" type="max" value="1"/>
                           </constraints>
                         </entryLink>
                       </entryLinks>
@@ -5347,7 +5350,7 @@ This unit's Heroic Intervention ability has no limit on its number of uses, and 
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="65"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="75"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Paragon Warsuits" id="e75d-a7ac-7fcc-d302" hidden="false" import="true" type="unit">
@@ -5481,7 +5484,7 @@ This unit's Heroic Intervention ability has no limit on its number of uses, and 
                             <constraint id="3227-b543-3690-950b" field="selections" scope="parent" shared="true" type="max" value="1"/>
                           </constraints>
                           <costs>
-                            <cost name="pts" typeId="51b2-306e-1021-d207" value="10"/>
+                            <cost name="pts" typeId="51b2-306e-1021-d207" value="5"/>
                           </costs>
                         </entryLink>
                       </entryLinks>
@@ -5669,7 +5672,7 @@ This unit's Heroic Intervention ability has no limit on its number of uses, and 
                             <constraint id="51a4-74ae-4d1d-bab9" field="selections" scope="parent" shared="true" type="max" value="1"/>
                           </constraints>
                           <costs>
-                            <cost name="pts" typeId="51b2-306e-1021-d207" value="10"/>
+                            <cost name="pts" typeId="51b2-306e-1021-d207" value="5"/>
                           </costs>
                         </entryLink>
                       </entryLinks>
@@ -5768,7 +5771,7 @@ This unit's Heroic Intervention ability has no limit on its number of uses, and 
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="165"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="185"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Castigator" id="820-1e76-78cc-931a" hidden="false" import="true" type="model">
@@ -5960,7 +5963,7 @@ This unit's Heroic Intervention ability has no limit on its number of uses, and 
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="165"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="175"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Exorcist" id="684e-4dd3-340a-23ee" hidden="false" import="true" type="model">
@@ -6122,7 +6125,7 @@ This unit's Heroic Intervention ability has no limit on its number of uses, and 
         <entryLink name="Enhancements" id="ae76-cee5-84ed-50ff" hidden="false" import="true" targetId="0389-fe44-bc76-b183" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="175"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="180"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Penitent Engines" id="327d-a6df-26b-bb9b" hidden="false" import="true" type="unit">
@@ -6336,14 +6339,6 @@ This unit's Heroic Intervention ability has no limit on its number of uses, and 
             <characteristic name="Base" typeId="nr-base-size">50mm</characteristic>
           </characteristics>
         </profile>
-        <profile name="Fiery Conviction" id="0363-119b-7cc7-2cbd" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
-          <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">At the start of your Command phase, you can use this ability, while this model is on the battlefield, until the end of the phase:
-  Choose one of the following:
-    - Spend 1 Miracle die; you gain 1 CP.
-    - This model must take a Leadership test; if the triggering leadership roll succeeded, you gain 1 CP.</characteristic>
-          </characteristics>
-        </profile>
         <profile name="Leader" id="352f-33e2-c3d2-2f8d" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">This unit gains the Leader ability.</characteristic>
@@ -6360,9 +6355,15 @@ Against melee attacks, subtract 1 from the attacking unit's Hit rolls.</characte
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">When this model is destroyed, after the units embarked within it have made their emergency disembark moves, roll one D6: on a 6+, for each unit: while this unit is within 6" of this model, that unit suffers a number of mortal wounds equal to its rating.</characteristic>
           </characteristics>
         </profile>
+        <profile name="Tactical Leader (Once per battle round, per army)" id="951f-08d2-9762-15c2" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Nothing happens.</characteristic>
+          </characteristics>
+        </profile>
       </profiles>
       <infoLinks>
         <infoLink name="Acts of Faith" id="9599-773d-1b46-75da" hidden="false" targetId="fd17-e5fe-9e2b-1163" type="rule"/>
+        <infoLink name="Strategic Commander" id="259d-9b5d-bec1-e6f7" hidden="false" targetId="98ab-3e91-6d48-d277" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Epic Hero" id="4267-f602-1cba-a8ef" hidden="false" primary="true" targetId="4f3a-f0f7-6647-348d"/>
@@ -6962,27 +6963,27 @@ When declaring Battle Formations, while this model is attached to a SISTERS NOVI
                         <cost name="pts" typeId="51b2-306e-1021-d207" value="0"/>
                       </costs>
                     </selectionEntry>
-                    <selectionEntry name="Bolt pistol, Close combat weapon, Combi-weapon" id="d8f0-1ac8-e326-605a" hidden="false" collective="true" import="true" type="upgrade">
+                    <selectionEntry name="Bolt pistol, Close combat weapon, Combi-weapon" id="f65e-ea03-ec6c-9fdd" hidden="false" collective="true" import="true" type="upgrade">
                       <constraints>
-                        <constraint id="2d5d-0b66-41aa-1793" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                        <constraint id="224c-908b-7d5d-1973" field="selections" scope="parent" shared="true" type="max" value="1"/>
                       </constraints>
                       <entryLinks>
-                        <entryLink name="Bolt pistol" id="4de2-f1f0-cd09-6c36" collective="true" hidden="false" import="true" targetId="e39a-8e06-3ffc-147e" type="selectionEntry">
+                        <entryLink name="Bolt pistol" id="9605-bd66-5802-1bdf" collective="true" hidden="false" import="true" targetId="e39a-8e06-3ffc-147e" type="selectionEntry">
                           <constraints>
-                            <constraint id="d768-d9a6-d2a2-5d84" field="selections" scope="parent" shared="true" type="min" value="1"/>
-                            <constraint id="683d-2aae-a45f-b7c2" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                            <constraint id="1d14-8f95-0105-5d99" field="selections" scope="parent" shared="true" type="min" value="1"/>
+                            <constraint id="73b0-13aa-bc9a-22f4" field="selections" scope="parent" shared="true" type="max" value="1"/>
                           </constraints>
                         </entryLink>
-                        <entryLink name="Close combat weapon" id="e408-3aa7-b7c1-8bc7" collective="true" hidden="false" import="true" targetId="92a6-ffa1-0b28-6165" type="selectionEntry">
+                        <entryLink name="Close combat weapon" id="a6b6-5912-ffb0-3e07" collective="true" hidden="false" import="true" targetId="92a6-ffa1-0b28-6165" type="selectionEntry">
                           <constraints>
-                            <constraint id="04a3-352d-64a4-943e" field="selections" scope="parent" shared="true" type="min" value="1"/>
-                            <constraint id="0b45-813e-7a4d-e917" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                            <constraint id="dc00-fc7d-aa97-04fb" field="selections" scope="parent" shared="true" type="min" value="1"/>
+                            <constraint id="a259-72cb-6618-2090" field="selections" scope="parent" shared="true" type="max" value="1"/>
                           </constraints>
                         </entryLink>
-                        <entryLink name="Combi-weapon" id="fc3c-cf37-a6cb-4937" collective="true" hidden="false" import="true" targetId="40f1-67e5-1c41-661" type="selectionEntry">
+                        <entryLink name="Combi-weapon" id="ef40-31bd-4330-e838" collective="true" hidden="false" import="true" targetId="3183-cd7b-424c-e6c8" type="selectionEntry">
                           <constraints>
-                            <constraint id="bb58-ad4f-31b1-c501" field="selections" scope="parent" shared="true" type="min" value="1"/>
-                            <constraint id="0bec-ac31-2539-b930" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                            <constraint id="0e62-866f-a61f-cfae" field="selections" scope="parent" shared="true" type="min" value="1"/>
+                            <constraint id="e856-b1bb-dd8b-f0b4" field="selections" scope="parent" shared="true" type="max" value="1"/>
                           </constraints>
                         </entryLink>
                       </entryLinks>
@@ -7352,7 +7353,7 @@ When declaring Battle Formations, while this model is attached to a SISTERS NOVI
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="90"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="100"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Saint Celestine" id="21f1-8ed6-52c6-54c7" hidden="false" import="true" type="unit">
@@ -7529,7 +7530,7 @@ When declaring Battle Formations, while this model is attached to a SISTERS NOVI
         </entryLink>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="135"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="125"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Battle Sisters Squad" id="f26d-450d-1c55-caeb" hidden="false" import="true" type="unit">
@@ -7675,27 +7676,27 @@ When declaring Battle Formations, while this model is attached to a SISTERS NOVI
                         <cost name="pts" typeId="51b2-306e-1021-d207" value="0"/>
                       </costs>
                     </selectionEntry>
-                    <selectionEntry name="Bolt pistol, Close combat weapon, Combi-weapon" id="6090-20fc-1fa6-9b3b" hidden="false" collective="true" import="true" type="upgrade">
+                    <selectionEntry name="Bolt pistol, Close combat weapon, Combi-weapon" id="0fd0-b323-cc52-5f01" hidden="false" collective="true" import="true" type="upgrade">
                       <constraints>
-                        <constraint id="3ccb-296b-6e3f-563a" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                        <constraint id="0308-7586-e1d0-516d" field="selections" scope="parent" shared="true" type="max" value="1"/>
                       </constraints>
                       <entryLinks>
-                        <entryLink name="Bolt pistol" id="de4f-abe4-beec-babb" collective="true" hidden="false" import="true" targetId="e39a-8e06-3ffc-147e" type="selectionEntry">
+                        <entryLink name="Bolt pistol" id="25c1-1435-636a-9a6c" collective="true" hidden="false" import="true" targetId="e39a-8e06-3ffc-147e" type="selectionEntry">
                           <constraints>
-                            <constraint id="6c0d-43f7-cfe7-6e25" field="selections" scope="parent" shared="true" type="min" value="1"/>
-                            <constraint id="409f-4f5d-c613-0bd7" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                            <constraint id="83af-a299-45ab-c08e" field="selections" scope="parent" shared="true" type="min" value="1"/>
+                            <constraint id="87ca-c94f-5cb1-8ad8" field="selections" scope="parent" shared="true" type="max" value="1"/>
                           </constraints>
                         </entryLink>
-                        <entryLink name="Close combat weapon" id="b51a-4433-b64e-59e6" collective="true" hidden="false" import="true" targetId="491d-ab6f-afdd-a159" type="selectionEntry">
+                        <entryLink name="Close combat weapon" id="6651-af38-5e56-2903" collective="true" hidden="false" import="true" targetId="491d-ab6f-afdd-a159" type="selectionEntry">
                           <constraints>
-                            <constraint id="a243-87ce-8e19-f296" field="selections" scope="parent" shared="true" type="min" value="1"/>
-                            <constraint id="db8b-c0d9-3b06-4018" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                            <constraint id="be07-a514-8049-132e" field="selections" scope="parent" shared="true" type="min" value="1"/>
+                            <constraint id="552d-d322-a678-2aaf" field="selections" scope="parent" shared="true" type="max" value="1"/>
                           </constraints>
                         </entryLink>
-                        <entryLink name="Combi-weapon" id="7561-4637-2582-420c" collective="true" hidden="false" import="true" targetId="40f1-67e5-1c41-661" type="selectionEntry">
+                        <entryLink name="Combi-weapon" id="6ca5-4ce7-9088-2227" collective="true" hidden="false" import="true" targetId="6ef8-0f4d-a3ee-1f68" type="selectionEntry">
                           <constraints>
-                            <constraint id="bb6a-107e-e5dd-1709" field="selections" scope="parent" shared="true" type="min" value="1"/>
-                            <constraint id="946f-23e6-f7ee-089a" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                            <constraint id="2a8b-4493-8225-2125" field="selections" scope="parent" shared="true" type="min" value="1"/>
+                            <constraint id="f2d6-b08e-52ac-c190" field="selections" scope="parent" shared="true" type="max" value="1"/>
                           </constraints>
                         </entryLink>
                       </entryLinks>
@@ -8090,14 +8091,15 @@ When declaring Battle Formations, while this model is attached to a SISTERS NOVI
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">At the start of each phase, you can use this ability, once per battle per unit, until the end of the phase, this model has a 2+ invulnerable save.</characteristic>
           </characteristics>
         </profile>
-        <profile name="Sacred Command" id="93eb-39d1-2d3b-aa7e" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
+        <profile name="Tactical Leader (Once per battle round, per army)" id="4e67-baf3-481a-b232" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">When this model's unit is targeted with a Stratagem, you can use this ability, once per battle round per army, while this unit has the Sacred Command ability, reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Nothing happens.</characteristic>
           </characteristics>
         </profile>
       </profiles>
       <infoLinks>
         <infoLink name="Acts of Faith" id="046e-2552-e42a-78f5" hidden="false" targetId="fd17-e5fe-9e2b-1163" type="rule"/>
+        <infoLink name="Strategic Commander" id="b0c6-34af-6900-93c6" hidden="false" targetId="98ab-3e91-6d48-d277" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Character" id="b1a2-7857-b907-bfd4" hidden="false" primary="true" targetId="9cfd-1c32-585f-7d5c"/>
@@ -8864,6 +8866,7 @@ When declaring Battle Formations, while this model is attached to a SISTERS NOVI
       </profiles>
       <infoLinks>
         <infoLink name="Acts of Faith" id="3412-50c2-8c31-1d19" hidden="false" targetId="fd17-e5fe-9e2b-1163" type="rule"/>
+        <infoLink name="Strategic Commander" id="32e7-f159-6205-ef8c" hidden="false" targetId="98ab-3e91-6d48-d277" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Epic Hero" id="504b-5fe5-b6c3-142b" hidden="false" primary="true" targetId="4f3a-f0f7-6647-348d"/>
@@ -8937,7 +8940,7 @@ When declaring Battle Formations, while this model is attached to a SISTERS NOVI
         </entryLink>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="135"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="155"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Anointed halberd" id="25da-fe35-7573-e0b1" hidden="false" import="true" type="upgrade">
@@ -10018,15 +10021,15 @@ Set this model's Save characteristic to 3+.</characteristic>
         <cost name="pts" typeId="51b2-306e-1021-d207" value="0"/>
       </costs>
     </selectionEntry>
-    <selectionEntry name="Combi-weapon" id="40f1-67e5-1c41-661" hidden="false" import="true" type="upgrade">
+    <selectionEntry name="Combi-weapon" id="35fc-2952-0ea8-f519" hidden="false" import="true" type="upgrade">
       <profiles>
-        <profile name="Combi-weapon" id="7e26-60fd-41bc-7741" hidden="false" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons">
+        <profile name="Combi-weapon" id="4a49-3bca-7f47-0c66" hidden="false" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons">
           <characteristics>
             <characteristic name="Range" typeId="9896-9419-16a1-92fc">24"</characteristic>
             <characteristic name="A" typeId="3bb-c35f-f54-fb08">1</characteristic>
             <characteristic name="BS" typeId="94d-8a98-cf90-183e">4+</characteristic>
-            <characteristic name="S" typeId="2229-f494-25db-c5d3">4</characteristic>
-            <characteristic name="AP" typeId="9ead-8a10-520-de15">0</characteristic>
+            <characteristic name="S" typeId="2229-f494-25db-c5d3">5</characteristic>
+            <characteristic name="AP" typeId="9ead-8a10-520-de15">-1</characteristic>
             <characteristic name="D" typeId="a354-c1c8-a745-f9e3">1</characteristic>
             <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Anti-Infantry 4+, Devastating Wounds, Rapid Fire 1</characteristic>
           </characteristics>
@@ -10709,6 +10712,24 @@ Set this model's Save characteristic to 3+.</characteristic>
         <cost name="pts" typeId="51b2-306e-1021-d207" value="0"/>
       </costs>
     </selectionEntry>
+    <selectionEntry name="Combi-weapon" id="3183-cd7b-424c-e6c8" hidden="false" import="true" type="upgrade">
+      <profiles>
+        <profile name="Combi-weapon" id="535a-823e-99b4-24c3" hidden="false" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons">
+          <characteristics>
+            <characteristic name="Range" typeId="9896-9419-16a1-92fc">24"</characteristic>
+            <characteristic name="A" typeId="3bb-c35f-f54-fb08">1</characteristic>
+            <characteristic name="BS" typeId="94d-8a98-cf90-183e">4+</characteristic>
+            <characteristic name="S" typeId="2229-f494-25db-c5d3">5</characteristic>
+            <characteristic name="AP" typeId="9ead-8a10-520-de15">-1</characteristic>
+            <characteristic name="D" typeId="a354-c1c8-a745-f9e3">1</characteristic>
+            <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Anti-Infantry 4+, Devastating Wounds, Rapid Fire 1</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <costs>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="0"/>
+      </costs>
+    </selectionEntry>
     <selectionEntry name="Artificer-crafted storm bolter" id="3ef3-5f25-c32b-6555" hidden="false" import="true" type="upgrade">
       <profiles>
         <profile name="Artificer-crafted storm bolter" id="9b3a-3479-4ddc-7c28" hidden="false" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons">
@@ -10857,6 +10878,24 @@ Set this model's Save characteristic to 3+.</characteristic>
             <characteristic name="AP" typeId="41a0-1301-112a-e2f2">0</characteristic>
             <characteristic name="D" typeId="3254-9fe6-d824-513e">1</characteristic>
             <characteristic name="Keywords" typeId="893f-9000-ccf7-648e"></characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <costs>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="Combi-weapon" id="6ef8-0f4d-a3ee-1f68" hidden="false" import="true" type="upgrade">
+      <profiles>
+        <profile name="Combi-weapon" id="0ae7-e338-fce0-4c62" hidden="false" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons">
+          <characteristics>
+            <characteristic name="Range" typeId="9896-9419-16a1-92fc">24"</characteristic>
+            <characteristic name="A" typeId="3bb-c35f-f54-fb08">1</characteristic>
+            <characteristic name="BS" typeId="94d-8a98-cf90-183e">4+</characteristic>
+            <characteristic name="S" typeId="2229-f494-25db-c5d3">5</characteristic>
+            <characteristic name="AP" typeId="9ead-8a10-520-de15">-1</characteristic>
+            <characteristic name="D" typeId="a354-c1c8-a745-f9e3">1</characteristic>
+            <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Anti-Infantry 4+, Devastating Wounds, Rapid Fire 1</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -11245,7 +11284,6 @@ While the triggering unit is Below Half-strength, add 1 to friendly ADEPTA SOROR
               </rules>
               <categoryLinks>
                 <categoryLink name="Take and Hold" id="19a6-61c4-db32-81ed" hidden="false" primary="false" targetId="1cc1-f11a-4e8f-1bcc"/>
-                <categoryLink name="Priority Assets" id="febc-cb5f-82c4-8919" hidden="false" primary="false" targetId="0936-9767-1cc7-52ae"/>
               </categoryLinks>
               <costs>
                 <cost name="pts" typeId="51b2-306e-1021-d207" value="0"/>
@@ -12227,7 +12265,7 @@ Applies to: EXORCIST units.</characteristic>
             </profile>
           </profiles>
           <costs>
-            <cost name="pts" typeId="51b2-306e-1021-d207" value="10"/>
+            <cost name="pts" typeId="51b2-306e-1021-d207" value="15"/>
             <cost name="Enhancements" typeId="f759-1bc4-cb3a-f0d2" value="1"/>
           </costs>
         </selectionEntry>
@@ -12351,6 +12389,9 @@ Applies to: ADEPTA SORORITAS CHARACTER units (excluding PENITENT units).</charac
   <sharedRules>
     <rule name="Acts of Faith" id="fd17-e5fe-9e2b-1163" hidden="false">
       <description>Until the end of the phase, discard a die from your Miracle dice and use its value in place of a Hit, Wound, saving throw, Advance, Charge, Desperate Escape, Hazard or Leadership roll.</description>
+    </rule>
+    <rule name="Strategic Commander" id="98ab-3e91-6d48-d277" hidden="false">
+      <description>At the start of the battle round, while this model has the Strategic Commander ability and this model is the Warlord, you gain 1 CP.</description>
     </rule>
   </sharedRules>
   <catalogueLinks>

@@ -4,9 +4,9 @@
     "id": "4d13-39bb-3d9b-fd5e",
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-352e-adc2-7639-d610",
-    "gameSystemRevision": 10505,
+    "gameSystemRevision": 10600,
     "library": true,
-    "revision": 10505,
+    "revision": 10600,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "categoryEntries": [
@@ -565,6 +565,13 @@
         "hidden": false,
         "targetId": "4f9f-100a-111e-c163",
         "type": "rule"
+      },
+      {
+        "name": "Strategic Commander",
+        "id": "0710-f87f-bbc2-05d4",
+        "hidden": false,
+        "targetId": "b027-48d5-deae-9090",
+        "type": "rule"
       }
     ],
     "sharedRules": [
@@ -584,6 +591,12 @@
         "name": "Dreadblades",
         "id": "4f9f-100a-111e-c163",
         "description": "If every model in your army has the CHAOS keyword, you can use this ability:\n  Choose one of the following:\n    - Your army can include at most 1 models from TITANIC CHAOS KNIGHTS units.\n    - Your army can include at most 3 models from WAR DOG units.\n  - Friendly TITANIC CHAOS KNIGHTS or WAR DOG units cannot be your Warlord.\n  - Friendly TITANIC CHAOS KNIGHTS or WAR DOG units cannot be given Enhancements.",
+        "hidden": false
+      },
+      {
+        "name": "Strategic Commander",
+        "id": "b027-48d5-deae-9090",
+        "description": "At the start of the battle round, while this model has the Strategic Commander ability and this model is the Warlord, you gain 1 CP.",
         "hidden": false
       }
     ],
@@ -4814,6 +4827,13 @@
             "hidden": false,
             "targetId": "3431-b503-f58f-5cf2",
             "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "db0a-389e-2909-5365",
+            "hidden": false,
+            "targetId": "b027-48d5-deae-9090",
+            "type": "rule"
           }
         ],
         "modifiers": [
@@ -6359,6 +6379,13 @@
             "hidden": false,
             "targetId": "3431-b503-f58f-5cf2",
             "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "17c5-ec19-05d0-6534",
+            "hidden": false,
+            "targetId": "b027-48d5-deae-9090",
+            "type": "rule"
           }
         ],
         "modifiers": [
@@ -6964,6 +6991,13 @@
             "id": "0f29-c31b-16b6-e7ac",
             "hidden": false,
             "targetId": "3431-b503-f58f-5cf2",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "b353-df40-77d5-6454",
+            "hidden": false,
+            "targetId": "b027-48d5-deae-9090",
             "type": "rule"
           }
         ],
@@ -7571,6 +7605,13 @@
             "hidden": false,
             "targetId": "3431-b503-f58f-5cf2",
             "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "7487-afe0-f860-27f0",
+            "hidden": false,
+            "targetId": "b027-48d5-deae-9090",
+            "type": "rule"
           }
         ],
         "modifiers": [
@@ -8011,11 +8052,11 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Vehicle",
-            "id": "ecf7-59c7-f110-9c31",
+            "name": "Character",
+            "id": "6a25-fb50-101b-f827",
             "hidden": false,
             "primary": true,
-            "targetId": "dbd4-63-af05-998"
+            "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
             "name": "Faction: Chaos Knights",
@@ -8023,6 +8064,13 @@
             "hidden": false,
             "primary": false,
             "targetId": "bb67-f191-6562-acc7"
+          },
+          {
+            "name": "Vehicle",
+            "id": "ecf7-59c7-f110-9c31",
+            "hidden": false,
+            "primary": false,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Walker",
@@ -8099,6 +8147,108 @@
             "value": 725
           }
         ],
+        "entryLinks": [
+          {
+            "name": "Warlord",
+            "id": "9437-3bdc-9f46-9720",
+            "hidden": false,
+            "import": true,
+            "targetId": "e26f-ca97-339f-9152",
+            "type": "selectionEntry",
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditionGroups": [
+                  {
+                    "type": "and",
+                    "conditionGroups": [
+                      {
+                        "type": "or",
+                        "conditions": [
+                          {
+                            "childId": "03fe-a162-4c02-f07b",
+                            "field": "selections",
+                            "scope": "primary-catalogue",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          },
+                          {
+                            "childId": "1069-10ff-3ba9-873b",
+                            "field": "selections",
+                            "scope": "primary-catalogue",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          },
+                          {
+                            "childId": "5108-f98-63c2-53cb",
+                            "field": "selections",
+                            "scope": "primary-catalogue",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          },
+                          {
+                            "childId": "880c-c7e-4a43-a0c1",
+                            "field": "selections",
+                            "scope": "primary-catalogue",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          },
+                          {
+                            "childId": "c8da-e875-58f7-f6d6",
+                            "field": "selections",
+                            "scope": "primary-catalogue",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          },
+                          {
+                            "childId": "d265-877b-e03d-30ca",
+                            "field": "selections",
+                            "scope": "primary-catalogue",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          },
+                          {
+                            "childId": "df9a-59b2-f464-59ad",
+                            "field": "selections",
+                            "scope": "primary-catalogue",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "75fe-c657-43c6-7c09",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ],
         "infoLinks": [
           {
             "name": "Harbingers of Dread",
@@ -8112,6 +8262,13 @@
             "id": "d189-2d05-a1bb-f022",
             "hidden": false,
             "targetId": "3431-b503-f58f-5cf2",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "6940-acee-50a6-f465",
+            "hidden": false,
+            "targetId": "b027-48d5-deae-9090",
             "type": "rule"
           }
         ],
@@ -8276,6 +8433,20 @@
               {
                 "name": "Description",
                 "$text": "While the model is Damaged, subtract its rating from this model's Objective Control characteristic.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "A Class of Their Own",
+            "id": "110f-6f97-99af-0c4a",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "Nothing happens.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -9041,6 +9212,13 @@
             "hidden": false,
             "targetId": "3431-b503-f58f-5cf2",
             "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "fabb-c852-4253-3798",
+            "hidden": false,
+            "targetId": "b027-48d5-deae-9090",
+            "type": "rule"
           }
         ],
         "modifiers": [
@@ -9344,11 +9522,11 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Vehicle",
-            "id": "8b35-c3a8-3c1f-cb2a",
+            "name": "Character",
+            "id": "2eb8-e912-e97c-e86a",
             "hidden": false,
             "primary": true,
-            "targetId": "dbd4-63-af05-998"
+            "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
             "name": "Faction: Chaos Knights",
@@ -9356,6 +9534,13 @@
             "hidden": false,
             "primary": false,
             "targetId": "bb67-f191-6562-acc7"
+          },
+          {
+            "name": "Vehicle",
+            "id": "8b35-c3a8-3c1f-cb2a",
+            "hidden": false,
+            "primary": false,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Walker",
@@ -9432,6 +9617,108 @@
             "value": 785
           }
         ],
+        "entryLinks": [
+          {
+            "name": "Warlord",
+            "id": "0a53-119f-0cf2-cc16",
+            "hidden": false,
+            "import": true,
+            "targetId": "e26f-ca97-339f-9152",
+            "type": "selectionEntry",
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditionGroups": [
+                  {
+                    "type": "and",
+                    "conditionGroups": [
+                      {
+                        "type": "or",
+                        "conditions": [
+                          {
+                            "childId": "03fe-a162-4c02-f07b",
+                            "field": "selections",
+                            "scope": "primary-catalogue",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          },
+                          {
+                            "childId": "1069-10ff-3ba9-873b",
+                            "field": "selections",
+                            "scope": "primary-catalogue",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          },
+                          {
+                            "childId": "5108-f98-63c2-53cb",
+                            "field": "selections",
+                            "scope": "primary-catalogue",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          },
+                          {
+                            "childId": "880c-c7e-4a43-a0c1",
+                            "field": "selections",
+                            "scope": "primary-catalogue",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          },
+                          {
+                            "childId": "c8da-e875-58f7-f6d6",
+                            "field": "selections",
+                            "scope": "primary-catalogue",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          },
+                          {
+                            "childId": "d265-877b-e03d-30ca",
+                            "field": "selections",
+                            "scope": "primary-catalogue",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          },
+                          {
+                            "childId": "df9a-59b2-f464-59ad",
+                            "field": "selections",
+                            "scope": "primary-catalogue",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "75fe-c657-43c6-7c09",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ],
         "infoLinks": [
           {
             "name": "Harbingers of Dread",
@@ -9445,6 +9732,13 @@
             "id": "2a53-c216-d4de-a2e5",
             "hidden": false,
             "targetId": "3431-b503-f58f-5cf2",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "cab2-eff6-ac65-98c0",
+            "hidden": false,
+            "targetId": "b027-48d5-deae-9090",
             "type": "rule"
           }
         ],
@@ -9609,6 +9903,20 @@
               {
                 "name": "Description",
                 "$text": "While the model is Damaged, subtract its rating from this model's Objective Control characteristic.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "A Class of Their Own",
+            "id": "6665-5b2c-1af6-79c9",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "Nothing happens.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -10072,6 +10380,13 @@
             "id": "5887-56b0-922b-422b",
             "hidden": false,
             "targetId": "3431-b503-f58f-5cf2",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "99ad-4e04-92ee-6e45",
+            "hidden": false,
+            "targetId": "b027-48d5-deae-9090",
             "type": "rule"
           }
         ],
@@ -10658,6 +10973,13 @@
             "hidden": false,
             "targetId": "3431-b503-f58f-5cf2",
             "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "aca5-c53d-2c6e-8321",
+            "hidden": false,
+            "targetId": "b027-48d5-deae-9090",
+            "type": "rule"
           }
         ],
         "modifiers": [
@@ -11207,6 +11529,13 @@
             "id": "7108-97b3-b859-653d",
             "hidden": false,
             "targetId": "3431-b503-f58f-5cf2",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "86b1-f701-a20f-1d67",
+            "hidden": false,
+            "targetId": "b027-48d5-deae-9090",
             "type": "rule"
           }
         ],
@@ -11821,6 +12150,13 @@
             "hidden": false,
             "targetId": "3431-b503-f58f-5cf2",
             "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "c9da-48c2-9015-e731",
+            "hidden": false,
+            "targetId": "b027-48d5-deae-9090",
+            "type": "rule"
           }
         ],
         "modifiers": [
@@ -12360,7 +12696,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 390
+            "value": 400
           }
         ],
         "entryLinks": [
@@ -12557,13 +12893,20 @@
             "hidden": false,
             "targetId": "3431-b503-f58f-5cf2",
             "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "ee2c-edcf-4042-e8ae",
+            "hidden": false,
+            "targetId": "b027-48d5-deae-9090",
+            "type": "rule"
           }
         ],
         "modifiers": [
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 410,
+            "value": 420,
             "conditionGroups": [
               {
                 "type": "and",
@@ -13528,6 +13871,13 @@
             "hidden": false,
             "targetId": "3431-b503-f58f-5cf2",
             "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "9ebc-55f4-cb1b-7305",
+            "hidden": false,
+            "targetId": "b027-48d5-deae-9090",
+            "type": "rule"
           }
         ],
         "modifiers": [
@@ -14168,6 +14518,13 @@
             "id": "c345-7cf5-9812-c90f",
             "hidden": false,
             "targetId": "3431-b503-f58f-5cf2",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "c333-87af-e323-a831",
+            "hidden": false,
+            "targetId": "b027-48d5-deae-9090",
             "type": "rule"
           }
         ],
@@ -16128,7 +16485,7 @@
         ],
         "profiles": [
           {
-            "name": "➤ Reaper chainsword - Sweep",
+            "name": "➤ Reaper chainsword - strike",
             "id": "4aaf-e327-64df-959d",
             "hidden": false,
             "typeId": "8a40-4aaa-c780-9046",
@@ -16141,51 +16498,7 @@
               },
               {
                 "name": "A",
-                "$text": "12",
-                "typeId": "2337-daa1-6682-b110"
-              },
-              {
-                "name": "WS",
-                "$text": "3+",
-                "typeId": "95d1-95f-45b4-11d6"
-              },
-              {
-                "name": "S",
-                "$text": "9",
-                "typeId": "ab33-d393-96ce-ccba"
-              },
-              {
-                "name": "AP",
-                "$text": "-3",
-                "typeId": "41a0-1301-112a-e2f2"
-              },
-              {
-                "name": "D",
-                "$text": "2",
-                "typeId": "3254-9fe6-d824-513e"
-              },
-              {
-                "name": "Keywords",
-                "$text": "",
-                "typeId": "893f-9000-ccf7-648e"
-              }
-            ]
-          },
-          {
-            "name": "➤ Reaper chainsword - Strike",
-            "id": "1a66-d120-76d2-8256",
-            "hidden": false,
-            "typeId": "8a40-4aaa-c780-9046",
-            "typeName": "Melee Weapons",
-            "characteristics": [
-              {
-                "name": "Range",
-                "$text": "Melee",
-                "typeId": "914c-b413-91e3-a132"
-              },
-              {
-                "name": "A",
-                "$text": "4",
+                "$text": "5",
                 "typeId": "2337-daa1-6682-b110"
               },
               {
@@ -16214,6 +16527,50 @@
                 "typeId": "893f-9000-ccf7-648e"
               }
             ]
+          },
+          {
+            "name": "➤ Reaper chainsword - sweep",
+            "id": "1a66-d120-76d2-8256",
+            "hidden": false,
+            "typeId": "8a40-4aaa-c780-9046",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {
+                "name": "Range",
+                "$text": "Melee",
+                "typeId": "914c-b413-91e3-a132"
+              },
+              {
+                "name": "A",
+                "$text": "15",
+                "typeId": "2337-daa1-6682-b110"
+              },
+              {
+                "name": "WS",
+                "$text": "3+",
+                "typeId": "95d1-95f-45b4-11d6"
+              },
+              {
+                "name": "S",
+                "$text": "9",
+                "typeId": "ab33-d393-96ce-ccba"
+              },
+              {
+                "name": "AP",
+                "$text": "-3",
+                "typeId": "41a0-1301-112a-e2f2"
+              },
+              {
+                "name": "D",
+                "$text": "2",
+                "typeId": "3254-9fe6-d824-513e"
+              },
+              {
+                "name": "Keywords",
+                "$text": "",
+                "typeId": "893f-9000-ccf7-648e"
+              }
+            ]
           }
         ]
       },
@@ -16232,7 +16589,7 @@
         ],
         "profiles": [
           {
-            "name": "➤ Warpstrike claw - Sweep",
+            "name": "➤ Warpstrike claw - strike",
             "id": "d685-7c82-985c-4e42",
             "hidden": false,
             "typeId": "8a40-4aaa-c780-9046",
@@ -16245,51 +16602,7 @@
               },
               {
                 "name": "A",
-                "$text": "8",
-                "typeId": "2337-daa1-6682-b110"
-              },
-              {
-                "name": "WS",
-                "$text": "3+",
-                "typeId": "95d1-95f-45b4-11d6"
-              },
-              {
-                "name": "S",
-                "$text": "10",
-                "typeId": "ab33-d393-96ce-ccba"
-              },
-              {
-                "name": "AP",
-                "$text": "-2",
-                "typeId": "41a0-1301-112a-e2f2"
-              },
-              {
-                "name": "D",
-                "$text": "3",
-                "typeId": "3254-9fe6-d824-513e"
-              },
-              {
-                "name": "Keywords",
-                "$text": "",
-                "typeId": "893f-9000-ccf7-648e"
-              }
-            ]
-          },
-          {
-            "name": "➤ Warpstrike claw - Strike",
-            "id": "07c1-a4f2-728c-8646",
-            "hidden": false,
-            "typeId": "8a40-4aaa-c780-9046",
-            "typeName": "Melee Weapons",
-            "characteristics": [
-              {
-                "name": "Range",
-                "$text": "Melee",
-                "typeId": "914c-b413-91e3-a132"
-              },
-              {
-                "name": "A",
-                "$text": "4",
+                "$text": "5",
                 "typeId": "2337-daa1-6682-b110"
               },
               {
@@ -16310,6 +16623,50 @@
               {
                 "name": "D",
                 "$text": "8",
+                "typeId": "3254-9fe6-d824-513e"
+              },
+              {
+                "name": "Keywords",
+                "$text": "",
+                "typeId": "893f-9000-ccf7-648e"
+              }
+            ]
+          },
+          {
+            "name": "➤ Warpstrike claw - sweep",
+            "id": "07c1-a4f2-728c-8646",
+            "hidden": false,
+            "typeId": "8a40-4aaa-c780-9046",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {
+                "name": "Range",
+                "$text": "Melee",
+                "typeId": "914c-b413-91e3-a132"
+              },
+              {
+                "name": "A",
+                "$text": "10",
+                "typeId": "2337-daa1-6682-b110"
+              },
+              {
+                "name": "WS",
+                "$text": "3+",
+                "typeId": "95d1-95f-45b4-11d6"
+              },
+              {
+                "name": "S",
+                "$text": "10",
+                "typeId": "ab33-d393-96ce-ccba"
+              },
+              {
+                "name": "AP",
+                "$text": "-2",
+                "typeId": "41a0-1301-112a-e2f2"
+              },
+              {
+                "name": "D",
+                "$text": "3",
                 "typeId": "3254-9fe6-d824-513e"
               },
               {
@@ -16409,7 +16766,7 @@
               },
               {
                 "name": "A",
-                "$text": "2D6",
+                "$text": "D6+6",
                 "typeId": "3bb-c35f-f54-fb08"
               },
               {
@@ -16419,12 +16776,12 @@
               },
               {
                 "name": "S",
-                "$text": "8",
+                "$text": "10",
                 "typeId": "2229-f494-25db-c5d3"
               },
               {
                 "name": "AP",
-                "$text": "-1",
+                "$text": "-2",
                 "typeId": "9ead-8a10-520-de15"
               },
               {
@@ -16434,7 +16791,7 @@
               },
               {
                 "name": "Keywords",
-                "$text": "Ignores Cover, Torrent",
+                "$text": "Torrent",
                 "typeId": "7f1b-8591-2fcf-d01c"
               }
             ]
@@ -16456,7 +16813,7 @@
         ],
         "profiles": [
           {
-            "name": "➤ Reaper chainfist - Sweep",
+            "name": "➤ Reaper chainfist - strike",
             "id": "c7b3-a676-688d-172a",
             "hidden": false,
             "typeId": "8a40-4aaa-c780-9046",
@@ -16469,51 +16826,7 @@
               },
               {
                 "name": "A",
-                "$text": "12",
-                "typeId": "2337-daa1-6682-b110"
-              },
-              {
-                "name": "WS",
-                "$text": "3+",
-                "typeId": "95d1-95f-45b4-11d6"
-              },
-              {
-                "name": "S",
-                "$text": "9",
-                "typeId": "ab33-d393-96ce-ccba"
-              },
-              {
-                "name": "AP",
-                "$text": "-3",
-                "typeId": "41a0-1301-112a-e2f2"
-              },
-              {
-                "name": "D",
-                "$text": "2",
-                "typeId": "3254-9fe6-d824-513e"
-              },
-              {
-                "name": "Keywords",
-                "$text": "",
-                "typeId": "893f-9000-ccf7-648e"
-              }
-            ]
-          },
-          {
-            "name": "➤ Reaper chainfist - Strike",
-            "id": "3ac2-ef2a-e47a-3aec",
-            "hidden": false,
-            "typeId": "8a40-4aaa-c780-9046",
-            "typeName": "Melee Weapons",
-            "characteristics": [
-              {
-                "name": "Range",
-                "$text": "Melee",
-                "typeId": "914c-b413-91e3-a132"
-              },
-              {
-                "name": "A",
-                "$text": "4",
+                "$text": "5",
                 "typeId": "2337-daa1-6682-b110"
               },
               {
@@ -16534,6 +16847,50 @@
               {
                 "name": "D",
                 "$text": "6",
+                "typeId": "3254-9fe6-d824-513e"
+              },
+              {
+                "name": "Keywords",
+                "$text": "",
+                "typeId": "893f-9000-ccf7-648e"
+              }
+            ]
+          },
+          {
+            "name": "➤ Reaper chainfist - sweep",
+            "id": "3ac2-ef2a-e47a-3aec",
+            "hidden": false,
+            "typeId": "8a40-4aaa-c780-9046",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {
+                "name": "Range",
+                "$text": "Melee",
+                "typeId": "914c-b413-91e3-a132"
+              },
+              {
+                "name": "A",
+                "$text": "15",
+                "typeId": "2337-daa1-6682-b110"
+              },
+              {
+                "name": "WS",
+                "$text": "3+",
+                "typeId": "95d1-95f-45b4-11d6"
+              },
+              {
+                "name": "S",
+                "$text": "9",
+                "typeId": "ab33-d393-96ce-ccba"
+              },
+              {
+                "name": "AP",
+                "$text": "-3",
+                "typeId": "41a0-1301-112a-e2f2"
+              },
+              {
+                "name": "D",
+                "$text": "2",
                 "typeId": "3254-9fe6-d824-513e"
               },
               {
@@ -16648,7 +17005,7 @@
               },
               {
                 "name": "AP",
-                "$text": "-1",
+                "$text": "-2",
                 "typeId": "9ead-8a10-520-de15"
               },
               {
@@ -16658,7 +17015,7 @@
               },
               {
                 "name": "Keywords",
-                "$text": "Torrent, Ignores Cover",
+                "$text": "Torrent",
                 "typeId": "7f1b-8591-2fcf-d01c"
               }
             ]
@@ -16680,7 +17037,7 @@
         ],
         "profiles": [
           {
-            "name": "➤ Fellbore - Sweep",
+            "name": "➤ Fellbore - strike",
             "id": "43f2-82e9-b3a6-45d7",
             "hidden": false,
             "typeId": "8a40-4aaa-c780-9046",
@@ -16693,51 +17050,7 @@
               },
               {
                 "name": "A",
-                "$text": "10",
-                "typeId": "2337-daa1-6682-b110"
-              },
-              {
-                "name": "WS",
-                "$text": "3+",
-                "typeId": "95d1-95f-45b4-11d6"
-              },
-              {
-                "name": "S",
-                "$text": "9",
-                "typeId": "ab33-d393-96ce-ccba"
-              },
-              {
-                "name": "AP",
-                "$text": "-2",
-                "typeId": "41a0-1301-112a-e2f2"
-              },
-              {
-                "name": "D",
-                "$text": "2",
-                "typeId": "3254-9fe6-d824-513e"
-              },
-              {
-                "name": "Keywords",
-                "$text": "",
-                "typeId": "893f-9000-ccf7-648e"
-              }
-            ]
-          },
-          {
-            "name": "➤ Fellbore - Strike",
-            "id": "3d55-c374-4a65-d388",
-            "hidden": false,
-            "typeId": "8a40-4aaa-c780-9046",
-            "typeName": "Melee Weapons",
-            "characteristics": [
-              {
-                "name": "Range",
-                "$text": "Melee",
-                "typeId": "914c-b413-91e3-a132"
-              },
-              {
-                "name": "A",
-                "$text": "4",
+                "$text": "5",
                 "typeId": "2337-daa1-6682-b110"
               },
               {
@@ -16763,6 +17076,50 @@
               {
                 "name": "Keywords",
                 "$text": "Anti-Monster 2+, Anti-Vehicle 2+",
+                "typeId": "893f-9000-ccf7-648e"
+              }
+            ]
+          },
+          {
+            "name": "➤ Fellbore - sweep",
+            "id": "3d55-c374-4a65-d388",
+            "hidden": false,
+            "typeId": "8a40-4aaa-c780-9046",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {
+                "name": "Range",
+                "$text": "Melee",
+                "typeId": "914c-b413-91e3-a132"
+              },
+              {
+                "name": "A",
+                "$text": "10",
+                "typeId": "2337-daa1-6682-b110"
+              },
+              {
+                "name": "WS",
+                "$text": "3+",
+                "typeId": "95d1-95f-45b4-11d6"
+              },
+              {
+                "name": "S",
+                "$text": "10",
+                "typeId": "ab33-d393-96ce-ccba"
+              },
+              {
+                "name": "AP",
+                "$text": "-2",
+                "typeId": "41a0-1301-112a-e2f2"
+              },
+              {
+                "name": "D",
+                "$text": "2",
+                "typeId": "3254-9fe6-d824-513e"
+              },
+              {
+                "name": "Keywords",
+                "$text": "",
                 "typeId": "893f-9000-ccf7-648e"
               }
             ]
@@ -16792,7 +17149,7 @@
             "characteristics": [
               {
                 "name": "Range",
-                "$text": "36\"",
+                "$text": "18\"",
                 "typeId": "9896-9419-16a1-92fc"
               },
               {
@@ -16807,7 +17164,7 @@
               },
               {
                 "name": "S",
-                "$text": "8",
+                "$text": "10",
                 "typeId": "2229-f494-25db-c5d3"
               },
               {
@@ -17898,7 +18255,7 @@
               },
               {
                 "name": "Keywords",
-                "$text": "Twin-linked",
+                "$text": "Ignores Cover, Twin-linked",
                 "typeId": "7f1b-8591-2fcf-d01c"
               }
             ]
@@ -17920,7 +18277,7 @@
         ],
         "profiles": [
           {
-            "name": "➤ Tempest warblade - Sweep",
+            "name": "➤ Tempest warblade - strike",
             "id": "9508-9c26-0288-6653",
             "hidden": false,
             "typeId": "8a40-4aaa-c780-9046",
@@ -17933,51 +18290,7 @@
               },
               {
                 "name": "A",
-                "$text": "12",
-                "typeId": "2337-daa1-6682-b110"
-              },
-              {
-                "name": "WS",
-                "$text": "3+",
-                "typeId": "95d1-95f-45b4-11d6"
-              },
-              {
-                "name": "S",
-                "$text": "9",
-                "typeId": "ab33-d393-96ce-ccba"
-              },
-              {
-                "name": "AP",
-                "$text": "-3",
-                "typeId": "41a0-1301-112a-e2f2"
-              },
-              {
-                "name": "D",
-                "$text": "2",
-                "typeId": "3254-9fe6-d824-513e"
-              },
-              {
-                "name": "Keywords",
-                "$text": "",
-                "typeId": "893f-9000-ccf7-648e"
-              }
-            ]
-          },
-          {
-            "name": "➤ Tempest warblade - Strike",
-            "id": "4bd4-426a-b645-fc33",
-            "hidden": false,
-            "typeId": "8a40-4aaa-c780-9046",
-            "typeName": "Melee Weapons",
-            "characteristics": [
-              {
-                "name": "Range",
-                "$text": "Melee",
-                "typeId": "914c-b413-91e3-a132"
-              },
-              {
-                "name": "A",
-                "$text": "4",
+                "$text": "5",
                 "typeId": "2337-daa1-6682-b110"
               },
               {
@@ -17998,6 +18311,50 @@
               {
                 "name": "D",
                 "$text": "6",
+                "typeId": "3254-9fe6-d824-513e"
+              },
+              {
+                "name": "Keywords",
+                "$text": "",
+                "typeId": "893f-9000-ccf7-648e"
+              }
+            ]
+          },
+          {
+            "name": "➤ Tempest warblade - sweep",
+            "id": "4bd4-426a-b645-fc33",
+            "hidden": false,
+            "typeId": "8a40-4aaa-c780-9046",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {
+                "name": "Range",
+                "$text": "Melee",
+                "typeId": "914c-b413-91e3-a132"
+              },
+              {
+                "name": "A",
+                "$text": "15",
+                "typeId": "2337-daa1-6682-b110"
+              },
+              {
+                "name": "WS",
+                "$text": "3+",
+                "typeId": "95d1-95f-45b4-11d6"
+              },
+              {
+                "name": "S",
+                "$text": "9",
+                "typeId": "ab33-d393-96ce-ccba"
+              },
+              {
+                "name": "AP",
+                "$text": "-3",
+                "typeId": "41a0-1301-112a-e2f2"
+              },
+              {
+                "name": "D",
+                "$text": "2",
                 "typeId": "3254-9fe6-d824-513e"
               },
               {
@@ -18724,7 +19081,7 @@
         ],
         "profiles": [
           {
-            "name": "➤ Ectoplasma decimator - Standard",
+            "name": "➤ Ectoplasma decimator - standard",
             "id": "ca68-f792-3c74-703b",
             "hidden": false,
             "typeId": "f77d-b953-8fa4-b762",
@@ -18747,7 +19104,7 @@
               },
               {
                 "name": "S",
-                "$text": "8",
+                "$text": "9",
                 "typeId": "2229-f494-25db-c5d3"
               },
               {
@@ -18768,7 +19125,7 @@
             ]
           },
           {
-            "name": "➤ Ectoplasma decimator - Supercharge",
+            "name": "➤ Ectoplasma decimator - supercharge",
             "id": "6b4a-1c24-37da-5eaf",
             "hidden": false,
             "typeId": "f77d-b953-8fa4-b762",
@@ -18791,7 +19148,7 @@
               },
               {
                 "name": "S",
-                "$text": "9",
+                "$text": "10",
                 "typeId": "2229-f494-25db-c5d3"
               },
               {
@@ -18841,7 +19198,7 @@
               },
               {
                 "name": "A",
-                "$text": "3D6",
+                "$text": "D6+6",
                 "typeId": "3bb-c35f-f54-fb08"
               },
               {
@@ -18851,12 +19208,12 @@
               },
               {
                 "name": "S",
-                "$text": "8",
+                "$text": "10",
                 "typeId": "2229-f494-25db-c5d3"
               },
               {
                 "name": "AP",
-                "$text": "-1",
+                "$text": "-2",
                 "typeId": "9ead-8a10-520-de15"
               },
               {
@@ -18866,7 +19223,7 @@
               },
               {
                 "name": "Keywords",
-                "$text": "Ignores Cover, Torrent",
+                "$text": "Torrent",
                 "typeId": "7f1b-8591-2fcf-d01c"
               }
             ]
@@ -19613,13 +19970,6 @@
                     "hidden": false,
                     "primary": false,
                     "targetId": "6fe0-3dbe-f7e0-10bb"
-                  },
-                  {
-                    "name": "Priority Assets",
-                    "id": "d2d7-24b3-6a03-eb04",
-                    "hidden": false,
-                    "primary": false,
-                    "targetId": "0936-9767-1cc7-52ae"
                   }
                 ],
                 "constraints": [
@@ -20454,7 +20804,7 @@
               {
                 "name": "pts",
                 "typeId": "51b2-306e-1021-d207",
-                "value": 35
+                "value": 25
               },
               {
                 "name": "Enhancements",
@@ -21150,7 +21500,7 @@
               {
                 "name": "pts",
                 "typeId": "51b2-306e-1021-d207",
-                "value": 20
+                "value": 30
               },
               {
                 "name": "Enhancements",
@@ -21498,7 +21848,7 @@
               {
                 "name": "pts",
                 "typeId": "51b2-306e-1021-d207",
-                "value": 35
+                "value": 25
               },
               {
                 "name": "Enhancements",
@@ -22632,7 +22982,7 @@
               {
                 "name": "pts",
                 "typeId": "51b2-306e-1021-d207",
-                "value": 30
+                "value": 20
               },
               {
                 "name": "Enhancements",

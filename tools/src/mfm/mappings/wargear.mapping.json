@@ -2,12 +2,16 @@
   "$schema": "../mfm-source-map.schema.json",
   "entity_schema": "schemas/core/wargear.schema.json",
   "mapping_version": 1,
-  "root_tables": ["wargear_item"],
+  "root_tables": [
+    "wargear_item"
+  ],
   "fields": {
     "/category": {
       "provenance": "unresolved-candidate",
       "coverage": "not-applicable",
-      "sources": ["data.wargear_item.wargearType"],
+      "sources": [
+        "data.wargear_item.wargearType"
+      ],
       "joins": [],
       "transforms": [],
       "filters": [],
@@ -18,7 +22,9 @@
     "/external_refs": {
       "provenance": "derived",
       "coverage": "implemented",
-      "sources": ["data.wargear_item.id"],
+      "sources": [
+        "data.wargear_item.id"
+      ],
       "joins": [],
       "transforms": [
         {
@@ -41,7 +47,9 @@
     "/external_refs/*": {
       "provenance": "derived",
       "coverage": "implemented",
-      "sources": ["data.wargear_item.id"],
+      "sources": [
+        "data.wargear_item.id"
+      ],
       "joins": [],
       "transforms": [
         {
@@ -49,8 +57,12 @@
           "operation": "Create one unique namespace/id pair."
         }
       ],
-      "filters": ["Only exact datasheet-owned wargear matches."],
-      "precedence": ["Additive; exact duplicate pairs are ignored."],
+      "filters": [
+        "Only exact datasheet-owned wargear matches."
+      ],
+      "precedence": [
+        "Additive; exact duplicate pairs are ignored."
+      ],
       "consumers": [
         "tools/src/mfm/external-refs.ts#runMfmExternalRefs",
         "tools/src/mfm/gear-projection.ts#mintWargear"
@@ -60,10 +72,14 @@
     "/external_refs/*/id": {
       "provenance": "direct",
       "coverage": "implemented",
-      "sources": ["data.wargear_item.id"],
+      "sources": [
+        "data.wargear_item.id"
+      ],
       "joins": [],
       "transforms": [],
-      "filters": ["Only exact datasheet-owned wargear matches."],
+      "filters": [
+        "Only exact datasheet-owned wargear matches."
+      ],
       "precedence": [],
       "consumers": [
         "tools/src/mfm/external-refs.ts#runMfmExternalRefs",
@@ -74,7 +90,9 @@
     "/external_refs/*/namespace": {
       "provenance": "derived",
       "coverage": "implemented",
-      "sources": ["data.wargear_item.id"],
+      "sources": [
+        "data.wargear_item.id"
+      ],
       "joins": [],
       "transforms": [
         {
@@ -131,7 +149,9 @@
     "/id": {
       "provenance": "derived",
       "coverage": "implemented",
-      "sources": ["data.wargear_item.localisations.*.name"],
+      "sources": [
+        "data.wargear_item.localisations.*.name"
+      ],
       "joins": [],
       "transforms": [
         {
@@ -155,7 +175,9 @@
     "/name": {
       "provenance": "direct",
       "coverage": "implemented",
-      "sources": ["data.wargear_item.localisations.*.name"],
+      "sources": [
+        "data.wargear_item.localisations.*.name"
+      ],
       "joins": [],
       "transforms": [],
       "filters": [
@@ -178,21 +200,21 @@
       "candidate_pointer": "/id",
       "reason": "Primary key of 4150 items; project-loadout.ts mints repo ids from resolved names instead.",
       "classification": "id",
-      "spread": "4150 rows, 4150 values (0 null/absent): string, 4150 distinct"
+      "spread": "4174 rows, 4174 values (0 null/absent): string, 4174 distinct"
     },
     {
       "source": "data.wargear_item.localisations.*.ruleText",
       "candidate_pointer": null,
       "reason": "Equipment rules text on 348 distinct localized rows, kept in the dump.",
       "classification": "prose",
-      "spread": "4150 rows, 16259 values (15698 null/absent): string, 348 distinct"
+      "spread": "4174 rows, 16430 values (15861 null/absent): string, 356 distinct"
     },
     {
       "source": "data.wargear_item.noMultiProfileIcon",
       "candidate_pointer": null,
       "reason": "Hides the multi-profile icon on 3 items in the app.",
       "classification": "presentation",
-      "spread": "4150 rows, 4150 values (0 null/absent): boolean false×4147, true×3"
+      "spread": "4174 rows, 4174 values (0 null/absent): boolean false×4171, true×3"
     }
   ]
 }

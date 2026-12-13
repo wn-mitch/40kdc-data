@@ -4,9 +4,9 @@
     "id": "4ef9-15ce-e3e6-36de",
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-352e-adc2-7639-d610",
-    "gameSystemRevision": 10505,
+    "gameSystemRevision": 10600,
     "library": false,
-    "revision": 10505,
+    "revision": 10600,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -1379,6 +1379,14 @@
         "hidden": false,
         "import": true,
         "targetId": "4743-6dc9-fda7-0a8c",
+        "type": "selectionEntry"
+      },
+      {
+        "name": "Blood Angels Chaplain with Jump Pack",
+        "id": "e0b4-c02b-acce-265d",
+        "hidden": false,
+        "import": true,
+        "targetId": "ffc6-fda1-207e-900c",
         "type": "selectionEntry"
       },
       {

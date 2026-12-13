@@ -1286,7 +1286,7 @@
       "candidate_pointer": "/warlord_datasheet_ids",
       "reason": "Null on every row; allies.ts and conditional-keywords.ts guard it for a future dump.",
       "classification": "constant",
-      "spread": "54 rows, 54 values (54 null/absent)"
+      "spread": "60 rows, 60 values (60 null/absent)"
     },
     {
       "source": "data.allied_faction_parent_faction_keyword.factionKeywordId",

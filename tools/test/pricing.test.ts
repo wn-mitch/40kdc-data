@@ -82,9 +82,9 @@ const vhg = dataset.units.getInFaction("victrix-honour-guard", "adeptus-astartes
 
 describe("wargearPoints — per-item MFM surcharge over a loadout", () => {
   it("charges each priced item per copy in the final loadout", () => {
-    expect(tas.wargear_costs).toContainEqual({ item_id: "storm-shield", cost: 5 });
-    expect(wargearPoints(tas, new Map([["storm-shield", 5]]))).toBe(25); // 5 shields × 5
-    expect(wargearPoints(tas, new Map([["storm-shield", 2]]))).toBe(10);
+    expect(tas.wargear_costs).toContainEqual({ item_id: "storm-shield", cost: 10 });
+    expect(wargearPoints(tas, new Map([["storm-shield", 5]]))).toBe(50); // 5 shields × 10
+    expect(wargearPoints(tas, new Map([["storm-shield", 2]]))).toBe(20);
   });
 
   it("charges a non-weapon wargear default (Banner of Macragge)", () => {
@@ -119,13 +119,13 @@ describe("hostUnitPoints — allied (host-army) pricing", () => {
   it("prices natively in the unit's own army, regardless of matching entries", () => {
     // agents-of-the-imperium itself owns the Imperium keyword — the own-faction
     // guard must win over the keyword match.
-    expect(hostUnitPoints(vind, 1, 1, agents)).toBe(110);
+    expect(hostUnitPoints(vind, 1, 1, agents)).toBe(100);
   });
 
   it("falls back to native with no matching host, and with no army context", () => {
-    expect(hostUnitPoints(vind, 1, 1, tyranids)).toBe(110);
-    expect(hostUnitPoints(vind, 1, 1)).toBe(110);
-    expect(hostUnitPoints(vind, 1, 1, null)).toBe(110);
+    expect(hostUnitPoints(vind, 1, 1, tyranids)).toBe(100);
+    expect(hostUnitPoints(vind, 1, 1)).toBe(100);
+    expect(hostUnitPoints(vind, 1, 1, null)).toBe(100);
   });
 
   it("prefers an exact faction-id entry over a keyword entry", () => {

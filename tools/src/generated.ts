@@ -250,11 +250,7 @@ export type BattleSize = "incursion" | "strike-force";
  * via the `definition` "force-disposition-id".
  */
 export type ForceDispositionId =
-  | "take-and-hold"
-  | "disruption"
-  | "purge-the-foe"
-  | "priority-assets"
-  | "reconnaissance";
+  "take-and-hold" | "disruption" | "purge-the-foe" | "priority-assets" | "reconnaissance";
 /**
  * The game mode an army-construction entity is legal or authored for, parallel to the game_version edition axis. 'matched-play' is the competitive default: when an entity omits `game_modes`, treat it as matched-play only. 'combat-patrol', 'boarding-actions', and 'crusade' are non-competitive modes; of these only combat-patrol currently has an ingest source and coverage measurement (the others are schema-homed for hand-authoring).
  *
@@ -1711,11 +1707,7 @@ export interface ObjectiveFilter {
    * The objective is not in this territory ("not in your opponent's deployment zone").
    */
   outside_territory?:
-    | "your-territory"
-    | "enemy-territory"
-    | "no-mans-land"
-    | "your-deployment-zone"
-    | "enemy-deployment-zone";
+    "your-territory" | "enemy-territory" | "no-mans-land" | "your-deployment-zone" | "enemy-deployment-zone";
   controlled_by?: Owner;
   designated?: DesignationId;
   /**
@@ -7132,11 +7124,7 @@ export interface ObjectiveFilter1 {
    * The objective is not in this territory ("not in your opponent's deployment zone").
    */
   outside_territory?:
-    | "your-territory"
-    | "enemy-territory"
-    | "no-mans-land"
-    | "your-deployment-zone"
-    | "enemy-deployment-zone";
+    "your-territory" | "enemy-territory" | "no-mans-land" | "your-deployment-zone" | "enemy-deployment-zone";
   controlled_by?: Owner;
   designated?: DesignationId;
   /**
@@ -7236,11 +7224,7 @@ export interface RegionExtendEffect {
     area:
       | {
           territory:
-            | "no-mans-land"
-            | "enemy-deployment-zone"
-            | "your-deployment-zone"
-            | "enemy-territory"
-            | "your-territory";
+            "no-mans-land" | "enemy-deployment-zone" | "your-deployment-zone" | "enemy-territory" | "your-territory";
         }
       | {
           /**
@@ -7250,11 +7234,7 @@ export interface RegionExtendEffect {
             "no-mans-land" | "enemy-deployment-zone" | "your-deployment-zone" | "enemy-territory" | "your-territory",
             "no-mans-land" | "enemy-deployment-zone" | "your-deployment-zone" | "enemy-territory" | "your-territory",
             ...(
-              | "no-mans-land"
-              | "enemy-deployment-zone"
-              | "your-deployment-zone"
-              | "enemy-territory"
-              | "your-territory"
+              "no-mans-land" | "enemy-deployment-zone" | "your-deployment-zone" | "enemy-territory" | "your-territory"
             )[]
           ];
         }

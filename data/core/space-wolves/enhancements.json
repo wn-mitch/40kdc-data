@@ -3,15 +3,16 @@
     "id": "wolf-touched-saga-of-the-beastslayer-space-wolves",
     "name": "Wolf-Touched",
     "detachment_id": "saga-of-the-beastslayer",
-    "cost": 15,
+    "cost": 25,
     "keyword_restrictions": [
-      "Adeptus Astartes"
+      "Adeptus Astartes",
+      "Infantry"
     ],
     "ability_id": "wolf-touched-saga-of-the-beastslayer-space-wolves",
     "is_unique": true,
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "points_provisional": false,
     "upgrade_tag": false,
@@ -43,7 +44,7 @@
     "is_unique": true,
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "points_provisional": false,
     "upgrade_tag": false,
@@ -72,7 +73,7 @@
     "is_unique": true,
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "points_provisional": false,
     "upgrade_tag": false,
@@ -101,7 +102,7 @@
     "is_unique": true,
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "points_provisional": false,
     "upgrade_tag": false,
@@ -126,7 +127,7 @@
     "is_unique": true,
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "points_provisional": false,
     "upgrade_tag": false,
@@ -164,7 +165,7 @@
     "is_unique": true,
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "points_provisional": false,
     "upgrade_tag": false,
@@ -197,7 +198,7 @@
     "is_unique": true,
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "points_provisional": false,
     "upgrade_tag": false,
@@ -222,7 +223,7 @@
     "is_unique": true,
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "points_provisional": false,
     "upgrade_tag": false,
@@ -259,7 +260,7 @@
     "is_unique": true,
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "points_provisional": false,
     "upgrade_tag": false,
@@ -287,7 +288,7 @@
     "is_unique": true,
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "points_provisional": false,
     "upgrade_tag": false,
@@ -316,7 +317,7 @@
     "is_unique": true,
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "game_modes": [
       "combat-patrol"
@@ -344,7 +345,7 @@
     "is_unique": true,
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "game_modes": [
       "combat-patrol"

@@ -20,7 +20,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "detachment_points": 2,
     "force_dispositions": [
@@ -126,7 +126,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "detachment_points": 2,
     "force_dispositions": [
@@ -168,10 +168,9 @@
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
     },
-    "detachment_points": 3,
+    "detachment_points": 2,
     "force_dispositions": [
-      "take-and-hold",
-      "reconnaissance"
+      "take-and-hold"
     ],
     "detachment_rule_ids": [
       "heroes-of-legend-imperial-knights",
@@ -200,7 +199,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "detachment_points": 1,
     "force_dispositions": [
@@ -272,12 +271,11 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "pre-launch-provisional"
+      "dataslate": "2026-12-09"
     },
     "detachment_points": 3,
     "force_dispositions": [
-      "priority-assets",
-      "purge-the-foe"
+      "priority-assets"
     ],
     "external_refs": [
       {

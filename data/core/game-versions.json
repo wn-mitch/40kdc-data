@@ -33,5 +33,12 @@
     "effective_date": "2026-10-14",
     "label": "Munitorum Field Manual data_version 995 (Codex: Adeptus Custodes; errata to 14 October 2026)",
     "supersedes": "2026-09-30"
+  },
+  {
+    "edition": "11th",
+    "dataslate": "2026-12-09",
+    "effective_date": "2026-12-09",
+    "label": "Munitorum Field Manual data_version 1008 (Balance Dataslate; errata to 9 December 2026)",
+    "supersedes": "2026-10-14"
   }
 ]

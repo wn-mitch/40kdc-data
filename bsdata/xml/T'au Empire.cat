@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" name="Xenos - T'au Empire" id="d81a-61dd-6d27-a3ce" battleScribeVersion="2.03" gameSystemId="sys-352e-adc2-7639-d610" gameSystemRevision="10505" library="false" revision="10505">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" name="Xenos - T'au Empire" id="d81a-61dd-6d27-a3ce" battleScribeVersion="2.03" gameSystemId="sys-352e-adc2-7639-d610" gameSystemRevision="10600" library="false" revision="10600">
   <categoryEntries>
     <categoryEntry name="AX-1-0 Tiger Shark" id="b258-865a-15d7-27dd" hidden="false"/>
     <categoryEntry name="Aircraft" id="7308-3c06-e85b-bc32" hidden="false"/>
@@ -216,6 +216,7 @@
   <infoLinks>
     <infoLink name="Drones" id="3a9c-b92f-8ba8-1b88" hidden="false" targetId="6d69-6933-9c64-a172" type="rule"/>
     <infoLink name="For the Greater Good" id="733c-5d54-3471-bf32" hidden="false" targetId="f67c-fe00-db17-281c" type="rule"/>
+    <infoLink name="Strategic Commander" id="ad47-a1bc-eaf1-3d7d" hidden="false" targetId="c2a2-d7dd-73ce-52c4" type="rule"/>
   </infoLinks>
   <sharedSelectionEntries>
     <selectionEntry name="Krootox Rampagers" id="7f73-6728-df6f-1446" hidden="false" import="true" type="unit">
@@ -3251,7 +3252,7 @@ This unit gains the Infiltrators ability.</characteristic>
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="70"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="65"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="The Twin Lance" id="6623-c2cb-6705-580b" hidden="false" import="true" type="unit">
@@ -3459,7 +3460,7 @@ This unit gains the Infiltrators ability.</characteristic>
         </entryLink>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="240"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="250"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Crisis Starscythe Battlesuits" id="fb32-c683-b38f-d339" hidden="false" import="true" type="unit">
@@ -4719,7 +4720,7 @@ This unit gains the Infiltrators ability.</characteristic>
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="375"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="360"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Tidewall Gunrig" id="e412-ea81-6767-9974" hidden="false" import="true" type="model">
@@ -5125,7 +5126,7 @@ This unit gains the Infiltrators ability.</characteristic>
         <entryLink name="Enhancements" id="fff8-6ff8-9448-9400" hidden="false" import="true" targetId="eff4-3585-69a3-52bc" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="50"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="40"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Riptide Battlesuit" id="5d8f-5530-263d-651b" hidden="false" import="true" type="model">
@@ -5350,7 +5351,7 @@ This unit gains the Infiltrators ability.</characteristic>
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="190"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="180"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Commander Farsight" id="a67c-e2aa-41d7-e91e" hidden="false" import="true" type="model">
@@ -5381,11 +5382,6 @@ If your army includes an ETHEREAL unit, your army cannot include friendly COMMAN
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">This unit gains the Leader ability.</characteristic>
           </characteristics>
         </profile>
-        <profile name="Puretide's Teachings" id="7bcd-6940-1d7d-9621" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
-          <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">When this model's unit is targeted with a Stratagem, you can use this ability, once per battle round per army, while this unit has the My Will Be Done ability, reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.</characteristic>
-          </characteristics>
-        </profile>
         <profile name="Way of the Short Blade" id="73dd-c4e8-f86e-3012" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">While this model is leading a unit and the target is within 9" of the attacking unit, add 1 to this unit's Wound rolls.</characteristic>
@@ -5396,9 +5392,15 @@ If your army includes an ETHEREAL unit, your army cannot include friendly COMMAN
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">When this unit ends an Ingress move, while this unit has the Deep Strike ability, the triggering unit can be set up on the battlefield more than 8" away from all enemy models.</characteristic>
           </characteristics>
         </profile>
+        <profile name="Tactical Leader (Once per battle round, per army)" id="f88a-cda7-10f7-cbcb" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Nothing happens.</characteristic>
+          </characteristics>
+        </profile>
       </profiles>
       <infoLinks>
         <infoLink name="For the Greater Good" id="6bec-aa19-f49b-b014" hidden="false" targetId="f67c-fe00-db17-281c" type="rule"/>
+        <infoLink name="Strategic Commander" id="9389-d20e-21e7-1773" hidden="false" targetId="c2a2-d7dd-73ce-52c4" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Epic Hero" id="d696-b6d5-8bc8-7030" hidden="false" primary="true" targetId="4f3a-f0f7-6647-348d"/>
@@ -5684,6 +5686,7 @@ If your army includes an ETHEREAL unit, your army cannot include friendly COMMAN
       </profiles>
       <infoLinks>
         <infoLink name="For the Greater Good" id="f793-daad-0983-d8fd" hidden="false" targetId="f67c-fe00-db17-281c" type="rule"/>
+        <infoLink name="Strategic Commander" id="892e-58ae-32ec-89e6" hidden="false" targetId="c2a2-d7dd-73ce-52c4" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Epic Hero" id="ad78-78a1-2c46-54c1" hidden="false" primary="true" targetId="4f3a-f0f7-6647-348d"/>
@@ -6678,6 +6681,7 @@ If your army includes an ETHEREAL unit, your army cannot include friendly COMMAN
       </profiles>
       <infoLinks>
         <infoLink name="For the Greater Good" id="5a9f-d323-d662-d8a8" hidden="false" targetId="f67c-fe00-db17-281c" type="rule"/>
+        <infoLink name="Strategic Commander" id="d83f-3f45-be10-5c2f" hidden="false" targetId="c2a2-d7dd-73ce-52c4" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Character" id="c443-d4f5-f341-2613" hidden="false" primary="true" targetId="9cfd-1c32-585f-7d5c"/>
@@ -8501,6 +8505,7 @@ Select up to one friendly KROOT unit other than this unit:
       </profiles>
       <infoLinks>
         <infoLink name="For the Greater Good" id="cc3b-7c95-d8ad-ac3e" hidden="false" targetId="f67c-fe00-db17-281c" type="rule"/>
+        <infoLink name="Strategic Commander" id="9258-6964-5ade-f3e8" hidden="false" targetId="c2a2-d7dd-73ce-52c4" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Character" id="0799-ac15-8f58-aa38" hidden="false" primary="true" targetId="9cfd-1c32-585f-7d5c"/>
@@ -9378,7 +9383,7 @@ Select up to one friendly KROOT unit other than this unit:
         <entryLink name="Enhancements" id="07eb-cb72-bd2b-29a2" hidden="false" import="true" targetId="eff4-3585-69a3-52bc" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="50"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="40"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Razorshark Strike Fighter" id="cac0-2569-67c8-f492" hidden="false" import="true" type="model">
@@ -10913,11 +10918,6 @@ Select up to one friendly KROOT unit other than this unit:
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">At the start of each phase, you can use this ability, once per battle per unit, select one friendly KROOT unit that is Battle-shocked and within 12" of this model. That unit is no longer Battle-shocked.</characteristic>
           </characteristics>
         </profile>
-        <profile name="War Leader" id="602a-90ec-c03b-5797" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
-          <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">When this model's unit is targeted with a Stratagem, you can use this ability, once per battle round per army, while this unit has the War Leader ability, reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.</characteristic>
-          </characteristics>
-        </profile>
         <profile name="Stealth" id="0b2f-d6d4-75a4-1a35" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">While this unit has the Stealth ability, while making ranged attacks, this unit has the Benefit of Cover.</characteristic>
@@ -10931,6 +10931,11 @@ Select up to one friendly KROOT unit other than this unit:
         <profile name="Scouts" id="bc87-8b3e-9865-2a71" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">This unit gains the Scouts X" ability, X being its rating.</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Tactical Leader (Once per battle round, per army)" id="9f83-be3f-c08f-f50c" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Nothing happens.</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -14191,7 +14196,7 @@ This model loses the SMOKE keyword.</characteristic>
             <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
             <characteristic name="A" typeId="2337-daa1-6682-b110">3</characteristic>
             <characteristic name="WS" typeId="95d1-95f-45b4-11d6">3+</characteristic>
-            <characteristic name="S" typeId="ab33-d393-96ce-ccba">4</characteristic>
+            <characteristic name="S" typeId="ab33-d393-96ce-ccba">5</characteristic>
             <characteristic name="AP" typeId="41a0-1301-112a-e2f2">0</characteristic>
             <characteristic name="D" typeId="3254-9fe6-d824-513e">1</characteristic>
             <characteristic name="Keywords" typeId="893f-9000-ccf7-648e"></characteristic>
@@ -14330,7 +14335,6 @@ This model loses the SMOKE keyword.</characteristic>
               </rules>
               <categoryLinks>
                 <categoryLink name="Purge the Foe" id="084d-20e8-c71f-3bac" hidden="false" primary="false" targetId="6fe0-3dbe-f7e0-10bb"/>
-                <categoryLink name="Reconnaissance" id="2927-5b13-47e1-7a44" hidden="false" primary="false" targetId="b4a7-5083-fe94-4d24"/>
                 <categoryLink name="Detachment Tag: battlesuit" id="d1ad-230b-0b39-139b" hidden="false" primary="false" targetId="e380-a2d5-a1c0-eed2"/>
               </categoryLinks>
               <costs>
@@ -14351,7 +14355,6 @@ This model loses the SMOKE keyword.</characteristic>
               </rules>
               <categoryLinks>
                 <categoryLink name="Priority Assets" id="94d5-06a4-e796-cf94" hidden="false" primary="false" targetId="0936-9767-1cc7-52ae"/>
-                <categoryLink name="Take and Hold" id="c5bb-6aaa-4aaa-cb2c" hidden="false" primary="false" targetId="1cc1-f11a-4e8f-1bcc"/>
               </categoryLinks>
               <costs>
                 <cost name="pts" typeId="51b2-306e-1021-d207" value="0"/>
@@ -15333,6 +15336,9 @@ If this unit has the Shield Drone wargear, add 1 to this model's Wounds characte
       <description>At the start of your Shooting phase, you can use this ability, if your Army Faction is TAU EMPIRE:
   - Select one or more friendly units with the For the Greater Good ability. Those units are an Observer.
   - Until the end of the phase, during your Shooting phase, for each friendly unit that is Observers: select one enemy unit that is not Spotted and visible to this unit; unless this unit has been selected to shoot this phase, if this unit is eligible to shoot (excluding Fortification units), while this unit is not Battle-shocked, that unit is Spotted by that unit until the end of the phase; if the attacking unit is Guided, while the target is Spotted, improve friendly models' Ballistic Skill characteristic by 1; if the attacking unit is Guided, while the target is Spotted and the target is Spotted by a friendly MARKERLIGHT unit that is an Observer, friendly models' weapons gain [IGNORES COVER].</description>
+    </rule>
+    <rule name="Strategic Commander" id="c2a2-d7dd-73ce-52c4" hidden="false">
+      <description>At the start of the battle round, while this model has the Strategic Commander ability and this model is the Warlord, you gain 1 CP.</description>
     </rule>
   </sharedRules>
   <catalogueLinks>

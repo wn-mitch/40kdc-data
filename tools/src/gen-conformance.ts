@@ -3875,6 +3875,45 @@ function genEffectTranslation(): void {
       trigger: { event: "selected", filter: { to: "shoot" }, subject: { owner: "friendly", all_of: ["WITCHSEEKERS"] } },
       applies_to: { all_of: ["WITCHSEEKERS"] },
     },
+    // Replaced by Tactical Leader at MFM data version 1008.
+    "grey-knights/warrior-strategist-grey-knights": {
+      effect: {
+        type: "cost-modifier",
+        target: "this-unit",
+        modifier: { of: "stratagem", operation: "decrease", amount: 1, applies_to: "the-triggering-use" },
+      },
+      scope: { duration: "permanent" },
+      trigger: { event: "used", filter: { kind: "stratagem" }, object: "this-unit", optional: true },
+      usage: { frequency: "once-per-battle-round", per: "army" },
+    },
+    // Replaced by Tactical Leader / Strategic Commander at MFM data version 1008.
+    "adepta-sororitas/sacred-command-adepta-sororitas": {
+      effect: {
+        type: "conditional",
+        condition: { type: "matches", parameters: { subject: "this-unit", filter: { has_ability: ["sacred-command-adepta-sororitas"] } } },
+        effect: { type: "cost-modifier", target: "this-unit", modifier: { of: "stratagem", operation: "decrease", amount: 1, applies_to: "the-triggering-use" } },
+      },
+      scope: { duration: "permanent" },
+      trigger: { event: "targets-selected", subject: { owner: "friendly" }, filter: { kind: "stratagem" }, object: "this-unit", optional: true },
+      usage: { frequency: "once-per-battle-round", per: "army" },
+    },
+    "adepta-sororitas/fiery-conviction-adepta-sororitas": {
+      effect: {
+        type: "conditional",
+        condition: { type: "matches", parameters: { subject: "this-model", filter: { state: "on-battlefield" } } },
+        effect: {
+          type: "choice",
+          options: [
+            { type: "sequence", steps: [{ type: "resource-spend", target: "this-model", modifier: { pool: "miracle-dice-pool", amount: 1 } }, { type: "cp-gain", target: "this-model", modifier: { amount: 1 } }] },
+            { type: "sequence", steps: [{ type: "test", target: "this-model", modifier: { test: "leadership" } }, { type: "conditional", condition: { type: "roll-result", parameters: { roll: "leadership", result: "success" } }, effect: { type: "cp-gain", target: "this-model", modifier: { amount: 1 } } }] },
+          ],
+          min_choices: 1,
+          max_choices: 1,
+        },
+      },
+      scope: { duration: "phase" },
+      trigger: { event: "phase-started", condition: { operator: "and", operands: [{ type: "phase-is", parameters: { phase: "command" } }, { type: "player-turn-is", parameters: { turn: "your-turn" } }] }, optional: true },
+    },
   };
   for (const [faction, ids] of fidelityWorklists) {
     const abilities = JSON.parse(readFileSync(join(REPO_ROOT, `data/enrichment/${faction}/abilities.json`), "utf8")) as Array<Record<string, unknown>>;

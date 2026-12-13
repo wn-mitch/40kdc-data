@@ -18,13 +18,13 @@
     "points": [
       {
         "models": 1,
-        "cost": 140,
+        "cost": 150,
         "unit_count_min": 1,
         "unit_count_max": 2
       },
       {
         "models": 1,
-        "cost": 155,
+        "cost": 165,
         "unit_count_min": 3,
         "unit_count_max": null
       }
@@ -70,7 +70,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -151,7 +151,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -224,7 +224,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -267,12 +267,12 @@
     "points": [
       {
         "models": 10,
-        "cost": 170
+        "cost": 180
       },
       {
         "models": 11,
         "models_max": 20,
-        "cost": 330
+        "cost": 340
       }
     ],
     "keywords": [
@@ -312,7 +312,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -401,7 +401,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -446,7 +446,7 @@
     "points": [
       {
         "models": 1,
-        "cost": 95
+        "cost": 105
       }
     ],
     "keywords": [
@@ -477,11 +477,12 @@
       "aggressive-advance-world-eaters",
       "crush-all-who-stand-before-us-world-eaters",
       "leader",
-      "blessings-of-khorne-world-eaters"
+      "blessings-of-khorne-world-eaters",
+      "strategic-commander-world-eaters"
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -557,11 +558,12 @@
       },
       "deep-strike",
       "swooping-predator-world-eaters",
-      "blessings-of-khorne-world-eaters"
+      "blessings-of-khorne-world-eaters",
+      "strategic-commander-world-eaters"
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -655,7 +657,7 @@
     },
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -744,7 +746,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -839,14 +841,14 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
     "wargear_costs": [
       {
         "item_id": "hades-lascannon",
-        "cost": 15
+        "cost": 10
       },
       {
         "item_id": "heavy-reaper-autocannon",
@@ -887,7 +889,7 @@
     "points": [
       {
         "models": 1,
-        "cost": 175
+        "cost": 155
       }
     ],
     "keywords": [
@@ -930,7 +932,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -969,7 +971,7 @@
     "points": [
       {
         "models": 1,
-        "cost": 200
+        "cost": 180
       }
     ],
     "keywords": [
@@ -1002,13 +1004,14 @@
         "value": "D3"
       },
       "devastating-assault-world-eaters",
-      "direct-the-slaughter-world-eaters",
       "lord-of-murder-world-eaters",
-      "blessings-of-khorne-world-eaters"
+      "blessings-of-khorne-world-eaters",
+      "strategic-commander-world-eaters",
+      "tactical-leader-world-eaters"
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1103,7 +1106,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1185,7 +1188,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1224,27 +1227,27 @@
     "points": [
       {
         "models": 3,
-        "cost": 130,
+        "cost": 135,
         "unit_count_min": 1,
         "unit_count_max": 2
       },
       {
         "models": 4,
         "models_max": 6,
-        "cost": 260,
+        "cost": 270,
         "unit_count_min": 1,
         "unit_count_max": 2
       },
       {
         "models": 3,
-        "cost": 145,
+        "cost": 150,
         "unit_count_min": 3,
         "unit_count_max": null
       },
       {
         "models": 4,
         "models_max": 6,
-        "cost": 275,
+        "cost": 285,
         "unit_count_min": 3,
         "unit_count_max": null
       }
@@ -1278,7 +1281,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1358,11 +1361,12 @@
         "id": "scouts",
         "value": 6
       },
-      "blessings-of-khorne-world-eaters"
+      "blessings-of-khorne-world-eaters",
+      "strategic-commander-world-eaters"
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1402,13 +1406,13 @@
     "points": [
       {
         "models": 1,
-        "cost": 75,
+        "cost": 80,
         "unit_count_min": 1,
         "unit_count_max": 3
       },
       {
         "models": 1,
-        "cost": 85,
+        "cost": 90,
         "unit_count_min": 4,
         "unit_count_max": null
       }
@@ -1457,7 +1461,7 @@
     },
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1541,7 +1545,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1632,7 +1636,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1671,7 +1675,7 @@
     "points": [
       {
         "models": 1,
-        "cost": 330
+        "cost": 350
       }
     ],
     "keywords": [
@@ -1712,11 +1716,12 @@
         "id": "damaged",
         "value": 6
       },
-      "blessings-of-khorne-world-eaters"
+      "blessings-of-khorne-world-eaters",
+      "strategic-commander-world-eaters"
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1807,7 +1812,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1906,7 +1911,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2034,7 +2039,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2110,7 +2115,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2186,7 +2191,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2265,7 +2270,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "game_modes": [
       "combat-patrol"
@@ -2331,7 +2336,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "game_modes": [
       "combat-patrol"
@@ -2397,7 +2402,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "game_modes": [
       "combat-patrol"
@@ -2462,13 +2467,13 @@
     ],
     "ability_ids": [
       "devastating-assault-vorrakh-lord-of-the-frenzied-reavers-world-eaters",
-      "direct-the-slaughter-vorrakh-lord-of-the-frenzied-reavers-world-eaters",
+      "direct-the-slaughter-world-eaters",
       "lord-of-murder-vorrakh-lord-of-the-frenzied-reavers-world-eaters",
       "blessings-of-khorne-frenzied-reavers-world-eaters"
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "game_modes": [
       "combat-patrol"
@@ -2553,7 +2558,7 @@
     },
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2643,7 +2648,7 @@
     },
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2710,13 +2715,13 @@
     "points": [
       {
         "models": 1,
-        "cost": 320,
+        "cost": 310,
         "unit_count_min": 1,
         "unit_count_max": 2
       },
       {
         "models": 1,
-        "cost": 335,
+        "cost": 325,
         "unit_count_min": 3,
         "unit_count_max": null
       }
@@ -2740,7 +2745,7 @@
     },
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2827,7 +2832,7 @@
     },
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2898,7 +2903,7 @@
     },
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,

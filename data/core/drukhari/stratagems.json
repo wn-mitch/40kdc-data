@@ -50,7 +50,7 @@
     "ability_id": "a-challenge-met-spectacle-of-spite-drukhari",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -64,7 +64,7 @@
     ]
   },
   {
-    "id": "acrobatic-display-exhibition-of-slaughter-drukhari",
+    "id": "archdisruptor-darts-exhibition-of-slaughter-drukhari",
     "name": "Acrobatic Display",
     "category": "detachment",
     "detachment_id": "exhibition-of-slaughter",
@@ -82,7 +82,7 @@
       "selects": "unit",
       "bound_to": "attacked-unit"
     },
-    "ability_id": "acrobatic-display-exhibition-of-slaughter-drukhari",
+    "ability_id": "archdisruptor-darts-exhibition-of-slaughter-drukhari",
     "game_version": {
       "edition": "11th",
       "dataslate": "pre-launch-provisional"
@@ -130,7 +130,7 @@
     "ability_id": "acrobatic-display-spectacle-of-spite-drukhari",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -166,7 +166,7 @@
     "ability_id": "agonising-onslaught-coven-of-agonies-drukhari",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -210,7 +210,7 @@
     "ability_id": "berserk-fugue-spectacle-of-spite-drukhari",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -256,7 +256,7 @@
     "ability_id": "connoisseurs-of-pain-covenite-coterie-drukhari",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -329,7 +329,7 @@
     "ability_id": "dance-macabre-reapers-wager-drukhari",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -396,7 +396,7 @@
     "ability_id": "dark-harvest-realspace-raiders-drukhari",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -472,7 +472,7 @@
     "ability_id": "deadly-debut-spectacle-of-spite-drukhari",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -530,7 +530,7 @@
     "ability_id": "deadly-deceivers-kabalite-cartel-drukhari",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -594,7 +594,7 @@
     "ability_id": "distillers-of-fear-covenite-coterie-drukhari",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -768,7 +768,7 @@
     "ability_id": "eager-for-the-kill-realspace-raiders-drukhari",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -842,7 +842,7 @@
     "ability_id": "enfolding-nightmare-covenite-coterie-drukhari",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -900,7 +900,7 @@
     "ability_id": "fateful-role-reapers-wager-drukhari",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -936,7 +936,7 @@
     "ability_id": "feigned-weakness-spectacle-of-spite-drukhari",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -985,7 +985,7 @@
     "ability_id": "fighting-shadows-realspace-raiders-drukhari",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1022,7 +1022,7 @@
     "ability_id": "hardened-physiology-coven-of-agonies-drukhari",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1067,7 +1067,7 @@
     "ability_id": "insensible-to-pain-realspace-raiders-drukhari",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1132,7 +1132,7 @@
     "ability_id": "killers-from-the-dark-spires-kabalite-agonysts-drukhari",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1204,7 +1204,7 @@
     "ability_id": "making-a-point-kabalite-cartel-drukhari",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1292,7 +1292,7 @@
     "ability_id": "malicious-frenzy-reapers-wager-drukhari",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1350,7 +1350,7 @@
     "ability_id": "murderers-circus-reapers-wager-drukhari",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1396,7 +1396,7 @@
     "ability_id": "night-shield-skysplinter-assault-drukhari",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1431,7 +1431,7 @@
     "ability_id": "planned-strikes-exhibition-of-slaughter-drukhari",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1467,7 +1467,7 @@
     "ability_id": "poisoners-art-covenite-coterie-drukhari",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1515,7 +1515,7 @@
     "ability_id": "postmortality-covenite-coterie-drukhari",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1551,7 +1551,7 @@
     "ability_id": "pounce-on-the-prey-skysplinter-assault-drukhari",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1587,7 +1587,7 @@
     "ability_id": "powerful-creations-coven-of-agonies-drukhari",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1631,7 +1631,7 @@
     "ability_id": "preternatural-agility-spectacle-of-spite-drukhari",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1775,7 +1775,7 @@
     "ability_id": "raid-and-fade-realspace-raiders-drukhari",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1789,7 +1789,7 @@
     ]
   },
   {
-    "id": "salting-the-wound-tools-of-torment-drukhari",
+    "id": "sacrificial-sloughskin-tools-of-torment-drukhari",
     "name": "Salting the Wound",
     "category": "detachment",
     "detachment_id": "tools-of-torment",
@@ -1808,10 +1808,10 @@
       "selects": "unit",
       "bound_to": "triggering-unit"
     },
-    "ability_id": "salting-the-wound-tools-of-torment-drukhari",
+    "ability_id": "sacrificial-sloughskin-tools-of-torment-drukhari",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "pre-launch-provisional"
     },
     "external_refs": [
       {
@@ -1845,7 +1845,7 @@
     "ability_id": "scintillating-tempo-reapers-wager-drukhari",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1880,7 +1880,7 @@
     "ability_id": "sculpting-the-stage-exhibition-of-slaughter-drukhari",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1912,7 +1912,7 @@
     "ability_id": "shadows-reach-kabalite-agonysts-drukhari",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1945,7 +1945,7 @@
     "ability_id": "shorten-the-odds-reapers-wager-drukhari",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -2016,7 +2016,7 @@
     "ability_id": "skyborne-annihilation-skysplinter-assault-drukhari",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -2079,7 +2079,7 @@
     "ability_id": "swooping-mockery-skysplinter-assault-drukhari",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -2115,7 +2115,7 @@
     "ability_id": "symphony-of-suffering-covenite-coterie-drukhari",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -2203,7 +2203,7 @@
     "ability_id": "tailored-toxins-kabalite-cartel-drukhari",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -2267,7 +2267,7 @@
     "ability_id": "taken-alive-kabalite-cartel-drukhari",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {

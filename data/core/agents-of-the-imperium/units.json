@@ -110,7 +110,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -191,11 +191,12 @@
       },
       "leader",
       "tactical-instinct-agents-of-the-imperium",
-      "unstoppable-champion-agents-of-the-imperium"
+      "unstoppable-champion-agents-of-the-imperium",
+      "strategic-commander-agents-of-the-imperium"
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -299,7 +300,7 @@
     },
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -354,7 +355,7 @@
     "points": [
       {
         "models": 1,
-        "cost": 100
+        "cost": 90
       }
     ],
     "keywords": [
@@ -392,7 +393,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -420,7 +421,7 @@
     "detachment_pricing": [
       {
         "models": 1,
-        "cost": 115,
+        "cost": 105,
         "detachment_id": "veiled-blade-elimination-force"
       }
     ]
@@ -481,11 +482,12 @@
       "leader",
       "no-mercy-agents-of-the-imperium",
       "psyoculum-agents-of-the-imperium",
-      "assigned-agents-agents-of-the-imperium"
+      "assigned-agents-agents-of-the-imperium",
+      "strategic-commander-agents-of-the-imperium"
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -532,13 +534,13 @@
     "points": [
       {
         "models": 1,
-        "cost": 90,
+        "cost": 100,
         "unit_count_min": 1,
         "unit_count_max": 3
       },
       {
         "models": 1,
-        "cost": 100,
+        "cost": 110,
         "unit_count_min": 4,
         "unit_count_max": null
       }
@@ -584,21 +586,21 @@
     },
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
     "allied_points": [
       {
         "models": 1,
-        "cost": 105,
+        "cost": 115,
         "unit_count_min": 1,
         "unit_count_max": 3,
         "host_faction": "imperium"
       },
       {
         "models": 1,
-        "cost": 115,
+        "cost": 125,
         "unit_count_min": 4,
         "unit_count_max": null,
         "host_faction": "imperium"
@@ -695,7 +697,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -795,17 +797,18 @@
         "wargear": "blessed-wardings"
       },
       "leader",
-      "power-of-the-rosette-agents-of-the-imperium",
       {
         "id": "psychic-gifts-agents-of-the-imperium",
         "wargear": "psychic-gifts"
       },
       "authority-of-the-inquisition-agents-of-the-imperium",
-      "assigned-agents-agents-of-the-imperium"
+      "assigned-agents-agents-of-the-imperium",
+      "strategic-commander-agents-of-the-imperium",
+      "tactical-leader-agents-of-the-imperium"
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -898,7 +901,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -997,7 +1000,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1103,7 +1106,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1177,7 +1180,7 @@
     "points": [
       {
         "models": 1,
-        "cost": 100
+        "cost": 90
       }
     ],
     "keywords": [
@@ -1221,7 +1224,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1249,7 +1252,7 @@
     "detachment_pricing": [
       {
         "models": 1,
-        "cost": 115,
+        "cost": 105,
         "detachment_id": "veiled-blade-elimination-force"
       }
     ]
@@ -1326,7 +1329,7 @@
     },
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1447,7 +1450,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1498,7 +1501,7 @@
     "points": [
       {
         "models": 1,
-        "cost": 110
+        "cost": 100
       }
     ],
     "keywords": [
@@ -1537,7 +1540,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1565,7 +1568,7 @@
     "detachment_pricing": [
       {
         "models": 1,
-        "cost": 130,
+        "cost": 120,
         "detachment_id": "veiled-blade-elimination-force"
       }
     ]
@@ -1589,7 +1592,7 @@
     "points": [
       {
         "models": 11,
-        "cost": 90
+        "cost": 80
       }
     ],
     "keywords": [
@@ -1640,7 +1643,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1719,7 +1722,7 @@
     "points": [
       {
         "models": 10,
-        "cost": 90
+        "cost": 80
       }
     ],
     "keywords": [
@@ -1769,7 +1772,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1815,7 +1818,7 @@
     "points": [
       {
         "models": 1,
-        "cost": 85
+        "cost": 75
       }
     ],
     "keywords": [
@@ -1854,7 +1857,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1882,7 +1885,7 @@
     "detachment_pricing": [
       {
         "models": 1,
-        "cost": 95,
+        "cost": 85,
         "detachment_id": "veiled-blade-elimination-force"
       }
     ]
@@ -1907,7 +1910,7 @@
     "points": [
       {
         "models": 11,
-        "cost": 85
+        "cost": 75
       }
     ],
     "keywords": [
@@ -1950,7 +1953,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2044,7 +2047,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2124,7 +2127,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2207,11 +2210,12 @@
       "psychic-veil-agents-of-the-imperium",
       "xenos-hunter-agents-of-the-imperium",
       "authority-of-the-inquisition-agents-of-the-imperium",
-      "assigned-agents-agents-of-the-imperium"
+      "assigned-agents-agents-of-the-imperium",
+      "strategic-commander-agents-of-the-imperium"
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2267,7 +2271,8 @@
       "Imperium",
       "Ordo Xenos",
       "Watch Master",
-      "Explosives"
+      "Explosives",
+      "Captain"
     ],
     "faction_keywords": [
       "Agents of the Imperium"
@@ -2287,11 +2292,12 @@
       "leader",
       "strategic-acumen-agents-of-the-imperium",
       "watch-master-agents-of-the-imperium",
-      "purgatus-quarry-agents-of-the-imperium"
+      "purgatus-quarry-agents-of-the-imperium",
+      "strategic-commander-agents-of-the-imperium"
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2375,13 +2381,14 @@
       },
       "leader",
       "malefic-wardings-agents-of-the-imperium",
-      "spy-network-agents-of-the-imperium",
       "authority-of-the-inquisition-agents-of-the-imperium",
-      "assigned-agents-agents-of-the-imperium"
+      "assigned-agents-agents-of-the-imperium",
+      "strategic-commander-agents-of-the-imperium",
+      "tactical-leader-agents-of-the-imperium"
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2427,7 +2434,7 @@
     "points": [
       {
         "models": 10,
-        "cost": 100
+        "cost": 90
       }
     ],
     "keywords": [
@@ -2478,7 +2485,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2574,7 +2581,8 @@
       "blackstar-rocket-launcher",
       "stormstrike-missile-launcher",
       "twin-assault-cannon",
-      "twin-lascannon"
+      "twin-lascannon",
+      "hurricane-bolter"
     ],
     "ability_ids": [
       {
@@ -2598,7 +2606,7 @@
     },
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2677,7 +2685,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2777,7 +2785,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2854,7 +2862,7 @@
     },
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2890,7 +2898,8 @@
         "value": 6
       },
       "tox-cycler-agents-of-the-imperium",
-      "assigned-agents-agents-of-the-imperium"
+      "assigned-agents-agents-of-the-imperium",
+      "strategic-commander-agents-of-the-imperium"
     ]
   },
   {
@@ -2944,7 +2953,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "game_modes": [
       "combat-patrol"
@@ -3013,7 +3022,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "game_modes": [
       "combat-patrol"
@@ -3082,7 +3091,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "game_modes": [
       "combat-patrol"
@@ -3146,7 +3155,7 @@
     "attachment_role": "support",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "game_modes": [
       "combat-patrol"

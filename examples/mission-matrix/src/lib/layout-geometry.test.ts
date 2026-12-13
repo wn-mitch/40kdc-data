@@ -64,8 +64,10 @@ describe("formatKeystoneDistance", () => {
     expect(formatKeystoneDistance(17.38, -90)).toBe("17.5″");
   });
 
-  it("keeps two decimal places of precision for rotated pieces", () => {
-    expect(formatKeystoneDistance(15.92, 37)).toBe("15.92″");
+  it("rounds rotated pieces to the nearest quarter inch for tape-measure readability", () => {
+    expect(formatKeystoneDistance(15.92, 37)).toBe("16″");
+    expect(formatKeystoneDistance(16.22, 153.01)).toBe("16.25″");
+    expect(formatKeystoneDistance(21.33, 153.01)).toBe("21.25″");
   });
 });
 
@@ -112,5 +114,50 @@ describe("resolved terrain piece render keys", () => {
     expect(rawIds.every((id) => id !== null)).toBe(true);
     expect(new Set(rawIds).size).toBe(rawIds.length);
     expect(new Set(keys).size).toBe(keys.length);
+  });
+});
+
+describe("diagramModel readability invariants across all Battlemaster layouts", () => {
+  const ds = Dataset.embedded();
+  const bmLayouts = ds.terrainLayouts.all.filter((l) => l.source === "battlemaster-11e");
+
+  it("populates dense/light categories for composed features", () => {
+    const layout = ds.terrainLayouts.get("bm-disrupt-vs-assets-01")!;
+    const { pieces, pieceCategories } = diagramModel(ds, layout);
+    const features = pieces.filter((p) => p.piece_type === "feature");
+    expect(features.length).toBeGreaterThan(0);
+    for (const f of features) {
+      expect(["dense", "light"]).toContain(pieceCategories.get(f.id ?? ""));
+    }
+  });
+
+  it("clamps all keystone labels inside the 44×60 display frame with zero overlaps", () => {
+    for (const layout of bmLayouts) {
+      const { guides } = diagramModel(ds, layout, { playerFacing: true });
+      for (const g of guides) {
+        expect(g.labelAt.x, `${layout.id} ${g.text}`).toBeGreaterThan(0);
+        expect(g.labelAt.x, `${layout.id} ${g.text}`).toBeLessThan(44);
+        expect(g.labelAt.y, `${layout.id} ${g.text}`).toBeGreaterThan(0);
+        expect(g.labelAt.y, `${layout.id} ${g.text}`).toBeLessThan(60);
+      }
+      let overlaps = 0;
+      for (let i = 0; i < guides.length; i += 1) {
+        for (let j = i + 1; j < guides.length; j += 1) {
+          const a = guides[i]!;
+          const b = guides[j]!;
+          const aw = Math.abs(a.facingAngle) === 90 ? 1.8 : a.text.length * 0.95;
+          const ah = Math.abs(a.facingAngle) === 90 ? a.text.length * 0.95 : 1.8;
+          const bw = Math.abs(b.facingAngle) === 90 ? 1.8 : b.text.length * 0.95;
+          const bh = Math.abs(b.facingAngle) === 90 ? b.text.length * 0.95 : 1.8;
+          if (
+            Math.abs(a.labelAt.x - b.labelAt.x) < (aw + bw) / 2 &&
+            Math.abs(a.labelAt.y - b.labelAt.y) < (ah + bh) / 2
+          ) {
+            overlaps += 1;
+          }
+        }
+      }
+      expect(overlaps, `${layout.id} has overlapping keystone labels`).toBe(0);
+    }
   });
 });

@@ -1,5 +1,5 @@
 {
-  "version": 42,
+  "version": 44,
   "kinds": {
     "faction": [
       "adepta-sororitas",
@@ -1640,7 +1640,8 @@
       "repulsor-black-templars",
       "repulsor-executioner-black-templars",
       "ardmob-boyz-2",
-      "coven-of-agonies-wracks-2"
+      "coven-of-agonies-wracks-2",
+      "blood-angels-chaplain-with-jump-pack"
     ],
     "wargear": [
       "a-bolt-rifle-can-be-equipped-with-1-astartes-grenade-launcher",
@@ -5573,7 +5574,22 @@
       "shoota-ardmob-boyz",
       "slugga-ardmob-boyz",
       "slugga-ardmob-boyz-2",
-      "webber-inquisitors-hand-vigilant-squad"
+      "webber-inquisitors-hand-vigilant-squad",
+      "blazing-blade",
+      "bolt-pistol-damned-legionnaires",
+      "boltgun-damned-legionnaires",
+      "chainsword-damned-legionnaires",
+      "combi-weapon-battle-sisters-squad",
+      "combi-weapon-dominion-squad",
+      "combi-weapon-retributor-squad",
+      "crozius-arcanum-blood-angels-chaplain-with-jump-pack",
+      "heavy-flamer-damned-legionnaires",
+      "heavy-venom-cannon-harpy",
+      "legionnaire-banner",
+      "plasma-gun-damned-legionnaires",
+      "plasma-pistol-damned-legionnaires",
+      "spectral-weapon",
+      "stranglethorn-cannon-harpy"
     ],
     "enhancement": [
       "a-chink-in-their-armour",
@@ -8593,7 +8609,9 @@
       "sally-forth-solar-watch-adeptus-custodes",
       "shroud-of-the-hidden-blade-auric-champions-adeptus-custodes",
       "superior-creation-auric-champions-adeptus-custodes",
-      "unstoppable-destroyer-shadowkeepers-adeptus-custodes"
+      "unstoppable-destroyer-shadowkeepers-adeptus-custodes",
+      "enhanced-senses-upgrade-crusher-stampede-tyranids",
+      "prelude-performer-exhibition-of-slaughter-drukhari"
     ],
     "ally_rule": [
       "brood-brothers",
@@ -8623,7 +8641,8 @@
       "adeptus-astartes-allies",
       "adeptus-custodes-allies",
       "adeptus-titanicus-allies",
-      "titanicus-traitoris-allies"
+      "titanicus-traitoris-allies",
+      "adeptus-astartes-allies-deathwatch-support"
     ],
     "disposition": [
       "disruption",
@@ -10997,6 +11016,7 @@
     "adept-of-the-omnissiah-ironstorm-spearhead",
     "adept-of-the-omnissiah-ironstorm-spearhead-adeptus-astartes",
     "adept-of-the-omnissiah-medusas-wrath-iron-hands",
+    "adeptus-astartes-allies",
     "admired-leader-auxiliary-cadre",
     "admonimortis-lions-of-the-emperor",
     "admonimortis-lions-of-the-emperor-adeptus-custodes",
@@ -12325,6 +12345,7 @@
     "nomadic-hunter-kroot-hunting-pack",
     "nose-drill",
     "null-nodules-crusher-stampede",
+    "null-nodules-crusher-stampede-tyranids",
     "nurglings-claws-and-teeth",
     "oath-of-macragge-blade-of-ultramar",
     "oathbound-examplar-companions-of-vehemence",
@@ -12403,6 +12424,7 @@
     "perfectly-adapted-invasion-fleet",
     "perfervid-haste-sacred-champions",
     "periapt-of-torments-exhibition-of-slaughter",
+    "periapt-of-torments-exhibition-of-slaughter-drukhari",
     "periapt-of-torments-spectacle-of-spite",
     "perplexing-cloak-warpforged-cabal",
     "petition-of-stability-upgrade-dark-age-arsenal",

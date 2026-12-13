@@ -32,8 +32,8 @@
     "awards": [
       {
         "trigger": { "timing": "end-of-turn", "player_turn": "your-turn" },
-        "vp_per": 2,
-        "per": "objective-newly-controlled-this-turn"
+        "when": { "type": "controls", "parameters": { "objective": { "role": "non-home" }, "count": { "min": 1 } } },
+        "vp": 2
       },
       {
         "trigger": { "timing": "end-of-phase", "phase": "command", "player_turn": "your-turn", "battle_round": { "min": 2 }, "final_round_timing": "end-of-turn" },

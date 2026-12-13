@@ -4,9 +4,9 @@
     "id": "b39e-4401-8f3e-fdf7",
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-352e-adc2-7639-d610",
-    "gameSystemRevision": 10505,
+    "gameSystemRevision": 10600,
     "library": false,
-    "revision": 10505,
+    "revision": 10600,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -3175,6 +3175,13 @@
         "hidden": false,
         "targetId": "fd17-e5fe-9e2b-1163",
         "type": "rule"
+      },
+      {
+        "name": "Strategic Commander",
+        "id": "165e-fa8e-6805-7f95",
+        "hidden": false,
+        "targetId": "98ab-3e91-6d48-d277",
+        "type": "rule"
       }
     ],
     "sharedRules": [
@@ -3182,6 +3189,12 @@
         "name": "Acts of Faith",
         "id": "fd17-e5fe-9e2b-1163",
         "description": "Until the end of the phase, discard a die from your Miracle dice and use its value in place of a Hit, Wound, saving throw, Advance, Charge, Desperate Escape, Hazard or Leadership roll.",
+        "hidden": false
+      },
+      {
+        "name": "Strategic Commander",
+        "id": "98ab-3e91-6d48-d277",
+        "description": "At the start of the battle round, while this model has the Strategic Commander ability and this model is the Warlord, you gain 1 CP.",
         "hidden": false
       }
     ],
@@ -4501,7 +4514,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 130,
+            "value": 140,
             "conditions": [
               {
                 "childId": "model",
@@ -5506,6 +5519,13 @@
             "hidden": false,
             "targetId": "fd17-e5fe-9e2b-1163",
             "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "e2dd-b4b3-fefa-c36f",
+            "hidden": false,
+            "targetId": "98ab-3e91-6d48-d277",
+            "type": "rule"
           }
         ],
         "modifiers": [
@@ -5620,15 +5640,15 @@
             ]
           },
           {
-            "name": "Sacred Command",
-            "id": "ed1d-be49-1e90-cd07",
+            "name": "Tactical Leader (Once per battle round, per army)",
+            "id": "1f47-a1a5-9b6e-c24d",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "When this model's unit is targeted with a Stratagem, you can use this ability, once per battle round per army, while this unit has the Sacred Command ability, reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.",
+                "$text": "Nothing happens.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -9762,6 +9782,57 @@
         ],
         "modifiers": [
           {
+            "field": "51b2-306e-1021-d207",
+            "type": "set",
+            "value": 125,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "localConditionGroups": [
+                  {
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "repeats": 1,
+                    "scope": "parent",
+                    "type": "atLeast",
+                    "value": 2,
+                    "conditions": [
+                      {
+                        "childId": "any",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "type": "before",
+                        "value": 1
+                      },
+                      {
+                        "childId": "e286-849d-8f74-75e6",
+                        "childName": "Celestian Insidiants",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "conditions": [
+              {
+                "childId": "model",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "e286-849d-8f74-75e6",
+                "shared": true,
+                "type": "atLeast",
+                "value": 10
+              }
+            ]
+          },
+          {
             "field": "8fb3-42b1-50c2-cd9e",
             "type": "set",
             "value": 2,
@@ -10882,7 +10953,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 55
+            "value": 45
           }
         ],
         "entryLinks": [
@@ -11294,7 +11365,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 245
+            "value": 260
           }
         ],
         "entryLinks": [
@@ -13150,7 +13221,109 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 140,
+            "value": 150,
+            "conditions": [
+              {
+                "childId": "model",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "7d63-7b55-a632-6a10",
+                "shared": true,
+                "type": "atLeast",
+                "value": 6
+              }
+            ]
+          },
+          {
+            "field": "51b2-306e-1021-d207",
+            "type": "set",
+            "value": 80,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "localConditionGroups": [
+                  {
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "repeats": 1,
+                    "scope": "parent",
+                    "type": "atLeast",
+                    "value": 2,
+                    "conditions": [
+                      {
+                        "childId": "any",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "type": "before",
+                        "value": 1
+                      },
+                      {
+                        "childId": "7d63-7b55-a632-6a10",
+                        "childName": "Repentia Squad",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "conditions": [
+              {
+                "childId": "model",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "7d63-7b55-a632-6a10",
+                "shared": true,
+                "type": "atLeast",
+                "value": 5
+              }
+            ]
+          },
+          {
+            "field": "51b2-306e-1021-d207",
+            "type": "set",
+            "value": 160,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "localConditionGroups": [
+                  {
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "repeats": 1,
+                    "scope": "parent",
+                    "type": "atLeast",
+                    "value": 2,
+                    "conditions": [
+                      {
+                        "childId": "any",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "type": "before",
+                        "value": 1
+                      },
+                      {
+                        "childId": "7d63-7b55-a632-6a10",
+                        "childName": "Repentia Squad",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
             "conditions": [
               {
                 "childId": "model",
@@ -13859,7 +14032,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 40
+            "value": 30
           }
         ],
         "entryLinks": [
@@ -14271,7 +14444,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 45
+            "value": 35
           }
         ],
         "entryLinks": [
@@ -14624,7 +14797,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 100
+            "value": 110
           }
         ],
         "infoLinks": [
@@ -14640,7 +14813,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 115,
+            "value": 125,
             "conditionGroups": [
               {
                 "type": "and",
@@ -15764,7 +15937,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 215
+            "value": 245
           }
         ],
         "entryLinks": [
@@ -15783,6 +15956,13 @@
             "id": "0ab1-d7a5-b461-a96a",
             "hidden": false,
             "targetId": "fd17-e5fe-9e2b-1163",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "375a-3434-9580-6b28",
+            "hidden": false,
+            "targetId": "98ab-3e91-6d48-d277",
             "type": "rule"
           }
         ],
@@ -16647,14 +16827,14 @@
                       },
                       {
                         "name": "Bolt pistol, Close combat weapon, Combi-weapon",
-                        "id": "3912-bf74-5f44-8257",
+                        "id": "718d-6cea-ed1a-9b12",
                         "collective": true,
                         "hidden": false,
                         "import": true,
                         "type": "upgrade",
                         "constraints": [
                           {
-                            "id": "9951-e0ca-acc9-70f6",
+                            "id": "d858-75df-0c66-9a63",
                             "field": "selections",
                             "scope": "parent",
                             "shared": true,
@@ -16672,7 +16852,7 @@
                         "entryLinks": [
                           {
                             "name": "Bolt pistol",
-                            "id": "d478-9da6-e244-9c2e",
+                            "id": "a022-f995-fbdb-d47c",
                             "collective": true,
                             "defaultAmount": 1,
                             "hidden": false,
@@ -16681,7 +16861,7 @@
                             "type": "selectionEntry",
                             "constraints": [
                               {
-                                "id": "649a-2d6d-7a62-0cda",
+                                "id": "b0f8-6165-947b-b829",
                                 "field": "selections",
                                 "scope": "parent",
                                 "shared": true,
@@ -16689,7 +16869,7 @@
                                 "value": 1
                               },
                               {
-                                "id": "427b-4e62-7499-1701",
+                                "id": "1ea7-a346-8eb7-3485",
                                 "field": "selections",
                                 "scope": "parent",
                                 "shared": true,
@@ -16700,7 +16880,7 @@
                           },
                           {
                             "name": "Close combat weapon",
-                            "id": "d0f0-23b0-c667-2c56",
+                            "id": "8101-6ff1-edf8-5636",
                             "collective": true,
                             "defaultAmount": 1,
                             "hidden": false,
@@ -16709,7 +16889,7 @@
                             "type": "selectionEntry",
                             "constraints": [
                               {
-                                "id": "c603-0cbf-7926-9f57",
+                                "id": "5c2b-c6fd-45c3-7f57",
                                 "field": "selections",
                                 "scope": "parent",
                                 "shared": true,
@@ -16717,7 +16897,7 @@
                                 "value": 1
                               },
                               {
-                                "id": "86c1-ddf0-bdea-f1f7",
+                                "id": "4293-5794-7f2e-f616",
                                 "field": "selections",
                                 "scope": "parent",
                                 "shared": true,
@@ -16728,16 +16908,16 @@
                           },
                           {
                             "name": "Combi-weapon",
-                            "id": "17d9-6b3d-20a0-60e6",
+                            "id": "eeae-0889-471d-a247",
                             "collective": true,
                             "defaultAmount": 1,
                             "hidden": false,
                             "import": true,
-                            "targetId": "40f1-67e5-1c41-661",
+                            "targetId": "35fc-2952-0ea8-f519",
                             "type": "selectionEntry",
                             "constraints": [
                               {
-                                "id": "7f2d-e5ea-eef7-2e56",
+                                "id": "59ce-6b01-4e82-faf1",
                                 "field": "selections",
                                 "scope": "parent",
                                 "shared": true,
@@ -16745,7 +16925,7 @@
                                 "value": 1
                               },
                               {
-                                "id": "4e42-2fbc-5f7a-5fc3",
+                                "id": "13e2-e039-89db-ab36",
                                 "field": "selections",
                                 "scope": "parent",
                                 "shared": true,
@@ -19640,7 +19820,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 65
+            "value": 75
           }
         ],
         "infoLinks": [
@@ -19656,7 +19836,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 75,
+            "value": 85,
             "conditionGroups": [
               {
                 "type": "and",
@@ -20099,7 +20279,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 165
+            "value": 185
           }
         ],
         "infoLinks": [
@@ -20115,7 +20295,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 175,
+            "value": 195,
             "conditionGroups": [
               {
                 "type": "and",
@@ -20579,7 +20759,7 @@
                               {
                                 "name": "pts",
                                 "typeId": "51b2-306e-1021-d207",
-                                "value": 10
+                                "value": 5
                               }
                             ]
                           }
@@ -21219,7 +21399,7 @@
                               {
                                 "name": "pts",
                                 "typeId": "51b2-306e-1021-d207",
-                                "value": 10
+                                "value": 5
                               }
                             ]
                           }
@@ -21572,7 +21752,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 165
+            "value": 175
           }
         ],
         "infoLinks": [
@@ -21588,7 +21768,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 185,
+            "value": 195,
             "conditionGroups": [
               {
                 "type": "and",
@@ -22265,7 +22445,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 175
+            "value": 180
           }
         ],
         "entryLinks": [
@@ -22291,7 +22471,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 215,
+            "value": 220,
             "conditionGroups": [
               {
                 "type": "and",
@@ -23634,6 +23814,13 @@
             "hidden": false,
             "targetId": "fd17-e5fe-9e2b-1163",
             "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "259d-9b5d-bec1-e6f7",
+            "hidden": false,
+            "targetId": "98ab-3e91-6d48-d277",
+            "type": "rule"
           }
         ],
         "profiles": [
@@ -23687,20 +23874,6 @@
             ]
           },
           {
-            "name": "Fiery Conviction",
-            "id": "0363-119b-7cc7-2cbd",
-            "hidden": false,
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities",
-            "characteristics": [
-              {
-                "name": "Description",
-                "$text": "At the start of your Command phase, you can use this ability, while this model is on the battlefield, until the end of the phase:\n  Choose one of the following:\n    - Spend 1 Miracle die; you gain 1 CP.\n    - This model must take a Leadership test; if the triggering leadership roll succeeded, you gain 1 CP.",
-                "typeId": "9b8f-694b-e5e-b573"
-              }
-            ]
-          },
-          {
             "name": "Leader",
             "id": "352f-33e2-c3d2-2f8d",
             "hidden": false,
@@ -23738,6 +23911,20 @@
               {
                 "name": "Description",
                 "$text": "When this model is destroyed, after the units embarked within it have made their emergency disembark moves, roll one D6: on a 6+, for each unit: while this unit is within 6\" of this model, that unit suffers a number of mortal wounds equal to its rating.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "Tactical Leader (Once per battle round, per army)",
+            "id": "951f-08d2-9762-15c2",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "Nothing happens.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -25437,7 +25624,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 90
+            "value": 100
           }
         ],
         "infoLinks": [
@@ -25453,7 +25640,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 100,
+            "value": 110,
             "conditionGroups": [
               {
                 "type": "and",
@@ -25986,14 +26173,14 @@
                       },
                       {
                         "name": "Bolt pistol, Close combat weapon, Combi-weapon",
-                        "id": "d8f0-1ac8-e326-605a",
+                        "id": "f65e-ea03-ec6c-9fdd",
                         "collective": true,
                         "hidden": false,
                         "import": true,
                         "type": "upgrade",
                         "constraints": [
                           {
-                            "id": "2d5d-0b66-41aa-1793",
+                            "id": "224c-908b-7d5d-1973",
                             "field": "selections",
                             "scope": "parent",
                             "shared": true,
@@ -26011,7 +26198,7 @@
                         "entryLinks": [
                           {
                             "name": "Bolt pistol",
-                            "id": "4de2-f1f0-cd09-6c36",
+                            "id": "9605-bd66-5802-1bdf",
                             "collective": true,
                             "defaultAmount": 1,
                             "hidden": false,
@@ -26020,7 +26207,7 @@
                             "type": "selectionEntry",
                             "constraints": [
                               {
-                                "id": "d768-d9a6-d2a2-5d84",
+                                "id": "1d14-8f95-0105-5d99",
                                 "field": "selections",
                                 "scope": "parent",
                                 "shared": true,
@@ -26028,7 +26215,7 @@
                                 "value": 1
                               },
                               {
-                                "id": "683d-2aae-a45f-b7c2",
+                                "id": "73b0-13aa-bc9a-22f4",
                                 "field": "selections",
                                 "scope": "parent",
                                 "shared": true,
@@ -26039,7 +26226,7 @@
                           },
                           {
                             "name": "Close combat weapon",
-                            "id": "e408-3aa7-b7c1-8bc7",
+                            "id": "a6b6-5912-ffb0-3e07",
                             "collective": true,
                             "defaultAmount": 1,
                             "hidden": false,
@@ -26048,7 +26235,7 @@
                             "type": "selectionEntry",
                             "constraints": [
                               {
-                                "id": "04a3-352d-64a4-943e",
+                                "id": "dc00-fc7d-aa97-04fb",
                                 "field": "selections",
                                 "scope": "parent",
                                 "shared": true,
@@ -26056,7 +26243,7 @@
                                 "value": 1
                               },
                               {
-                                "id": "0b45-813e-7a4d-e917",
+                                "id": "a259-72cb-6618-2090",
                                 "field": "selections",
                                 "scope": "parent",
                                 "shared": true,
@@ -26067,16 +26254,16 @@
                           },
                           {
                             "name": "Combi-weapon",
-                            "id": "fc3c-cf37-a6cb-4937",
+                            "id": "ef40-31bd-4330-e838",
                             "collective": true,
                             "defaultAmount": 1,
                             "hidden": false,
                             "import": true,
-                            "targetId": "40f1-67e5-1c41-661",
+                            "targetId": "3183-cd7b-424c-e6c8",
                             "type": "selectionEntry",
                             "constraints": [
                               {
-                                "id": "bb58-ad4f-31b1-c501",
+                                "id": "0e62-866f-a61f-cfae",
                                 "field": "selections",
                                 "scope": "parent",
                                 "shared": true,
@@ -26084,7 +26271,7 @@
                                 "value": 1
                               },
                               {
-                                "id": "0bec-ac31-2539-b930",
+                                "id": "e856-b1bb-dd8b-f0b4",
                                 "field": "selections",
                                 "scope": "parent",
                                 "shared": true,
@@ -27523,7 +27710,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 135
+            "value": 125
           }
         ],
         "entryLinks": [
@@ -28583,14 +28770,14 @@
                       },
                       {
                         "name": "Bolt pistol, Close combat weapon, Combi-weapon",
-                        "id": "6090-20fc-1fa6-9b3b",
+                        "id": "0fd0-b323-cc52-5f01",
                         "collective": true,
                         "hidden": false,
                         "import": true,
                         "type": "upgrade",
                         "constraints": [
                           {
-                            "id": "3ccb-296b-6e3f-563a",
+                            "id": "0308-7586-e1d0-516d",
                             "field": "selections",
                             "scope": "parent",
                             "shared": true,
@@ -28608,7 +28795,7 @@
                         "entryLinks": [
                           {
                             "name": "Bolt pistol",
-                            "id": "de4f-abe4-beec-babb",
+                            "id": "25c1-1435-636a-9a6c",
                             "collective": true,
                             "defaultAmount": 1,
                             "hidden": false,
@@ -28617,7 +28804,7 @@
                             "type": "selectionEntry",
                             "constraints": [
                               {
-                                "id": "6c0d-43f7-cfe7-6e25",
+                                "id": "83af-a299-45ab-c08e",
                                 "field": "selections",
                                 "scope": "parent",
                                 "shared": true,
@@ -28625,7 +28812,7 @@
                                 "value": 1
                               },
                               {
-                                "id": "409f-4f5d-c613-0bd7",
+                                "id": "87ca-c94f-5cb1-8ad8",
                                 "field": "selections",
                                 "scope": "parent",
                                 "shared": true,
@@ -28636,7 +28823,7 @@
                           },
                           {
                             "name": "Close combat weapon",
-                            "id": "b51a-4433-b64e-59e6",
+                            "id": "6651-af38-5e56-2903",
                             "collective": true,
                             "defaultAmount": 1,
                             "hidden": false,
@@ -28645,7 +28832,7 @@
                             "type": "selectionEntry",
                             "constraints": [
                               {
-                                "id": "a243-87ce-8e19-f296",
+                                "id": "be07-a514-8049-132e",
                                 "field": "selections",
                                 "scope": "parent",
                                 "shared": true,
@@ -28653,7 +28840,7 @@
                                 "value": 1
                               },
                               {
-                                "id": "db8b-c0d9-3b06-4018",
+                                "id": "552d-d322-a678-2aaf",
                                 "field": "selections",
                                 "scope": "parent",
                                 "shared": true,
@@ -28664,16 +28851,16 @@
                           },
                           {
                             "name": "Combi-weapon",
-                            "id": "7561-4637-2582-420c",
+                            "id": "6ca5-4ce7-9088-2227",
                             "collective": true,
                             "defaultAmount": 1,
                             "hidden": false,
                             "import": true,
-                            "targetId": "40f1-67e5-1c41-661",
+                            "targetId": "6ef8-0f4d-a3ee-1f68",
                             "type": "selectionEntry",
                             "constraints": [
                               {
-                                "id": "bb6a-107e-e5dd-1709",
+                                "id": "2a8b-4493-8225-2125",
                                 "field": "selections",
                                 "scope": "parent",
                                 "shared": true,
@@ -28681,7 +28868,7 @@
                                 "value": 1
                               },
                               {
-                                "id": "946f-23e6-f7ee-089a",
+                                "id": "f2d6-b08e-52ac-c190",
                                 "field": "selections",
                                 "scope": "parent",
                                 "shared": true,
@@ -30183,6 +30370,13 @@
             "hidden": false,
             "targetId": "fd17-e5fe-9e2b-1163",
             "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "b0c6-34af-6900-93c6",
+            "hidden": false,
+            "targetId": "98ab-3e91-6d48-d277",
+            "type": "rule"
           }
         ],
         "modifiers": [
@@ -30283,15 +30477,15 @@
             ]
           },
           {
-            "name": "Sacred Command",
-            "id": "93eb-39d1-2d3b-aa7e",
+            "name": "Tactical Leader (Once per battle round, per army)",
+            "id": "4e67-baf3-481a-b232",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "When this model's unit is targeted with a Stratagem, you can use this ability, once per battle round per army, while this unit has the Sacred Command ability, reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.",
+                "$text": "Nothing happens.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -33076,7 +33270,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 135
+            "value": 155
           }
         ],
         "entryLinks": [
@@ -33114,6 +33308,13 @@
             "id": "3412-50c2-8c31-1d19",
             "hidden": false,
             "targetId": "fd17-e5fe-9e2b-1163",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "32e7-f159-6205-ef8c",
+            "hidden": false,
+            "targetId": "98ab-3e91-6d48-d277",
             "type": "rule"
           }
         ],
@@ -37003,7 +37204,7 @@
       },
       {
         "name": "Combi-weapon",
-        "id": "40f1-67e5-1c41-661",
+        "id": "35fc-2952-0ea8-f519",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -37017,7 +37218,7 @@
         "profiles": [
           {
             "name": "Combi-weapon",
-            "id": "7e26-60fd-41bc-7741",
+            "id": "4a49-3bca-7f47-0c66",
             "hidden": false,
             "typeId": "f77d-b953-8fa4-b762",
             "typeName": "Ranged Weapons",
@@ -37039,12 +37240,12 @@
               },
               {
                 "name": "S",
-                "$text": "4",
+                "$text": "5",
                 "typeId": "2229-f494-25db-c5d3"
               },
               {
                 "name": "AP",
-                "$text": "0",
+                "$text": "-1",
                 "typeId": "9ead-8a10-520-de15"
               },
               {
@@ -39296,6 +39497,66 @@
         ]
       },
       {
+        "name": "Combi-weapon",
+        "id": "3183-cd7b-424c-e6c8",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [
+          {
+            "name": "pts",
+            "typeId": "51b2-306e-1021-d207",
+            "value": 0
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Combi-weapon",
+            "id": "535a-823e-99b4-24c3",
+            "hidden": false,
+            "typeId": "f77d-b953-8fa4-b762",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {
+                "name": "Range",
+                "$text": "24\"",
+                "typeId": "9896-9419-16a1-92fc"
+              },
+              {
+                "name": "A",
+                "$text": "1",
+                "typeId": "3bb-c35f-f54-fb08"
+              },
+              {
+                "name": "BS",
+                "$text": "4+",
+                "typeId": "94d-8a98-cf90-183e"
+              },
+              {
+                "name": "S",
+                "$text": "5",
+                "typeId": "2229-f494-25db-c5d3"
+              },
+              {
+                "name": "AP",
+                "$text": "-1",
+                "typeId": "9ead-8a10-520-de15"
+              },
+              {
+                "name": "D",
+                "$text": "1",
+                "typeId": "a354-c1c8-a745-f9e3"
+              },
+              {
+                "name": "Keywords",
+                "$text": "Anti-Infantry 4+, Devastating Wounds, Rapid Fire 1",
+                "typeId": "7f1b-8591-2fcf-d01c"
+              }
+            ]
+          }
+        ]
+      },
+      {
         "name": "Artificer-crafted storm bolter",
         "id": "3ef3-5f25-c32b-6555",
         "hidden": false,
@@ -39814,6 +40075,66 @@
                 "name": "Keywords",
                 "$text": "",
                 "typeId": "893f-9000-ccf7-648e"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Combi-weapon",
+        "id": "6ef8-0f4d-a3ee-1f68",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [
+          {
+            "name": "pts",
+            "typeId": "51b2-306e-1021-d207",
+            "value": 0
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Combi-weapon",
+            "id": "0ae7-e338-fce0-4c62",
+            "hidden": false,
+            "typeId": "f77d-b953-8fa4-b762",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {
+                "name": "Range",
+                "$text": "24\"",
+                "typeId": "9896-9419-16a1-92fc"
+              },
+              {
+                "name": "A",
+                "$text": "1",
+                "typeId": "3bb-c35f-f54-fb08"
+              },
+              {
+                "name": "BS",
+                "$text": "4+",
+                "typeId": "94d-8a98-cf90-183e"
+              },
+              {
+                "name": "S",
+                "$text": "5",
+                "typeId": "2229-f494-25db-c5d3"
+              },
+              {
+                "name": "AP",
+                "$text": "-1",
+                "typeId": "9ead-8a10-520-de15"
+              },
+              {
+                "name": "D",
+                "$text": "1",
+                "typeId": "a354-c1c8-a745-f9e3"
+              },
+              {
+                "name": "Keywords",
+                "$text": "Anti-Infantry 4+, Devastating Wounds, Rapid Fire 1",
+                "typeId": "7f1b-8591-2fcf-d01c"
               }
             ]
           }
@@ -41036,13 +41357,6 @@
                     "hidden": false,
                     "primary": false,
                     "targetId": "1cc1-f11a-4e8f-1bcc"
-                  },
-                  {
-                    "name": "Priority Assets",
-                    "id": "febc-cb5f-82c4-8919",
-                    "hidden": false,
-                    "primary": false,
-                    "targetId": "0936-9767-1cc7-52ae"
                   }
                 ],
                 "constraints": [
@@ -44063,7 +44377,7 @@
               {
                 "name": "pts",
                 "typeId": "51b2-306e-1021-d207",
-                "value": 10
+                "value": 15
               },
               {
                 "name": "Enhancements",

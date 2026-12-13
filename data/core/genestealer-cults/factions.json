@@ -23,7 +23,8 @@
       }
     ],
     "faction_rule_ids": [
-      "cult-ambush-genestealer-cults"
+      "cult-ambush-genestealer-cults",
+      "strategic-commander-genestealer-cults"
     ],
     "keyword_limits": [
       {

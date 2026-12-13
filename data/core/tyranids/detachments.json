@@ -57,12 +57,11 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "pre-launch-provisional"
+      "dataslate": "2026-12-09"
     },
     "detachment_points": 3,
     "force_dispositions": [
-      "reconnaissance",
-      "disruption"
+      "reconnaissance"
     ],
     "external_refs": [
       {
@@ -90,7 +89,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "detachment_points": 1,
     "force_dispositions": [
@@ -114,7 +113,7 @@
     "enhancement_ids": [
       "ominous-presence-crusher-stampede-tyranids",
       "enraged-reserves-crusher-stampede-tyranids",
-      "null-nodules-crusher-stampede-tyranids",
+      "enhanced-senses-upgrade-crusher-stampede-tyranids",
       "monstrous-nemesis-crusher-stampede-tyranids"
     ],
     "stratagem_ids": [
@@ -123,11 +122,11 @@
       "savage-roar-crusher-stampede-tyranids",
       "untrammelled-ferocity-crusher-stampede-tyranids",
       "swarm-guided-salvoes-crusher-stampede-tyranids",
-      "massive-impact-crusher-stampede-tyranids"
+      "subdermal-cysts-crusher-stampede-tyranids"
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "detachment_points": 2,
     "force_dispositions": [
@@ -164,9 +163,9 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
-    "detachment_points": 2,
+    "detachment_points": 1,
     "force_dispositions": [
       "take-and-hold"
     ],
@@ -201,7 +200,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "detachment_points": 2,
     "force_dispositions": [
@@ -242,12 +241,11 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "pre-launch-provisional"
+      "dataslate": "2026-12-09"
     },
     "detachment_points": 3,
     "force_dispositions": [
-      "priority-assets",
-      "take-and-hold"
+      "priority-assets"
     ],
     "external_refs": [
       {
@@ -280,7 +278,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "detachment_points": 2,
     "force_dispositions": [
@@ -312,7 +310,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "detachment_points": 1,
     "force_dispositions": [
