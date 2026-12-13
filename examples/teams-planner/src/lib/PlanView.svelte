@@ -99,27 +99,36 @@
   </div>
 </div>
 
-<!-- Coverage summary -->
-<div class="mb-4">
-  <CoverageMatrix {plan} {coverage} onchange={onUpdatePlayer} />
-</div>
+<!-- Stacked on narrow screens (coverage above the roster). From lg — landscape
+     iPad and laptops — the roster and coverage sit side by side and coverage
+     sticks in view, so editing a player shows its effect without scrolling. -->
+<div class="grid gap-4 lg:grid-cols-[minmax(22rem,1fr)_minmax(36rem,1.3fr)] lg:items-start">
+  <!-- Coverage summary -->
+  <div
+    class="lg:sticky lg:top-3 lg:col-start-2 lg:row-start-1 lg:max-h-[calc(100dvh-1.5rem)] lg:overflow-y-auto"
+  >
+    <CoverageMatrix {plan} {coverage} onchange={onUpdatePlayer} />
+  </div>
 
-<!-- Players -->
-<div class="flex flex-col gap-2" data-tour="player">
-  {#each plan.players as p (p.id)}
-    <PlayerRow
-      player={p}
-      coverage={coverage.perPlayer.get(p.id) ?? new Set()}
-      onchange={onUpdatePlayer}
-      onremove={() => onRemovePlayer(p.id)}
-    />
-  {/each}
-</div>
+  <!-- Players -->
+  <div class="lg:col-start-1 lg:row-start-1">
+    <div class="flex flex-col gap-2" data-tour="player">
+      {#each plan.players as p (p.id)}
+        <PlayerRow
+          player={p}
+          coverage={coverage.perPlayer.get(p.id) ?? new Set()}
+          onchange={onUpdatePlayer}
+          onremove={() => onRemovePlayer(p.id)}
+        />
+      {/each}
+    </div>
 
-<button
-  type="button"
-  class="focus-ring mt-3 w-full rounded border border-dashed border-border-strong px-3 py-2 text-sm uppercase tracking-wide text-text-muted hover:border-accent hover:text-accent"
-  onclick={onAddPlayer}
->
-  + Add player
-</button>
+    <button
+      type="button"
+      class="focus-ring mt-3 w-full rounded border border-dashed border-border-strong px-3 py-2 text-sm uppercase tracking-wide text-text-muted hover:border-accent hover:text-accent"
+      onclick={onAddPlayer}
+    >
+      + Add player
+    </button>
+  </div>
+</div>

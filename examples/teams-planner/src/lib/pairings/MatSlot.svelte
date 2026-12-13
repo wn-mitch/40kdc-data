@@ -73,7 +73,7 @@
     gap: 0.25rem;
   }
   .slot {
-    width: calc(6rem + 10px);
+    width: calc(var(--card-md-w, 6rem) + 10px);
     aspect-ratio: 63 / 88;
     border: 2px dashed color-mix(in srgb, var(--hue) 55%, transparent);
     border-radius: 9%/6.4%;

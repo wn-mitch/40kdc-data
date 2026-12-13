@@ -16,7 +16,8 @@
     seedMatrixDoc,
     type MatrixDoc,
   } from "./lib/matrix/matrix-doc";
-  import { loadOpponents, type OpponentData } from "../../_shared/opponents";
+  import type { OpponentData } from "../../_shared/opponents";
+  import { readCachedOpponents, writeCachedOpponents } from "./lib/opponent-cache";
   import AppHeader from "../../_shared/AppHeader.svelte";
   import AppFooter from "../../_shared/AppFooter.svelte";
   import PwaInstallPrompt from "../../_shared/PwaInstallPrompt.svelte";
@@ -83,10 +84,10 @@
   // ── Threat matrix (opponent triage) ────────────────────────────────────────
   // The matrix doc (light opponent rows + axes + scores) is small and syncs; the
   // full opponents (with list text, ~1 MB for a 32-team event) stay local and
-  // never ride the wire — see lib/opponents.ts. Both persist to localStorage so
-  // a refresh keeps the loaded event.
+  // never ride the wire — see lib/opponents.ts. The matrix persists to
+  // localStorage; the opponents go to IndexedDB (lib/opponent-cache.ts), so a
+  // refresh keeps the loaded event.
   const MATRIX_KEY = "teams-planner.matrix.v1";
-  const OPPONENTS_KEY = "teams-planner.opponents.v1";
 
   function loadMatrix(): MatrixDoc {
     try {
@@ -96,17 +97,9 @@
       return emptyMatrixDoc();
     }
   }
-  function loadStoredOpponents(): OpponentData | null {
-    try {
-      const raw = localStorage.getItem(OPPONENTS_KEY);
-      return raw ? loadOpponents(JSON.parse(raw)) : null;
-    } catch {
-      return null;
-    }
-  }
-
   let matrixDoc = $state<MatrixDoc>(loadMatrix());
-  let opponents = $state<OpponentData | null>(loadStoredOpponents());
+  // Read from the IndexedDB cache in onMount (async); null until then.
+  let opponents = $state<OpponentData | null>(null);
 
   /** Plan / pairings-sim / threat-matrix tab, mirrored to the hash so a refresh
    *  sticks. Sim state is local to the simulator component (never synced). */
@@ -268,13 +261,6 @@
       /* quota — non-fatal */
     }
   });
-  $effect(() => {
-    try {
-      if (opponents) localStorage.setItem(OPPONENTS_KEY, JSON.stringify(opponents));
-    } catch {
-      /* a multi-MB event can blow localStorage quota; the matrix doc still syncs */
-    }
-  });
 
   let liveMatrixDocId = $state<string | null>(null);
 
@@ -296,6 +282,10 @@
    *  full opponents locally for list review. */
   function onLoadOpponents(data: OpponentData): void {
     opponents = data;
+    // Cache the raw object (not the $state proxy, which IndexedDB can't clone).
+    void writeCachedOpponents(data).then((ok) => {
+      if (!ok) flash("Couldn't cache the event on this device — reload the JSON after a refresh to read lists.");
+    });
     const hasWork = Object.keys(matrixDoc.cellsById).length > 0;
     if (hasWork && !confirm("Replace the current matrix with this event's teams? Your scores will be cleared.")) {
       return;
@@ -341,6 +331,11 @@
     // The OAuth callback may have delivered an entitlement token in the same
     // fragment slot — capture it before any gated UI reads the stored state.
     maybeCaptureEntitlement();
+
+    // Restore the cached event unless one was loaded in the meantime.
+    void readCachedOpponents().then((data) => {
+      if (data && !opponents) opponents = data;
+    });
 
     // Keep the tab in sync with back/forward navigation over `#sim`.
     window.addEventListener("hashchange", () => {
@@ -453,7 +448,9 @@
     {/snippet}
   </AppHeader>
 
-  <main class="mx-auto w-full max-w-6xl flex-1 px-3 py-4">
+  <!-- Wide cap: the plan's two-column layout, the threat matrix and the pairing
+       mat all want a laptop's full width; only very wide screens get margins. -->
+  <main class="mx-auto w-full max-w-[100rem] flex-1 px-3 py-4 lg:px-5">
     <!-- View tabs -->
     <div class="mb-4 flex gap-1 border-b border-panel-border" role="tablist">
       <button

@@ -184,7 +184,9 @@
 <div class="mat-grid">
   <div class="board rounded-lg border border-panel-border">
     <!-- Their pool -->
-    <CardRow label="Their pool" players={cpuPoolView} size="sm" />
+    <div class="pool their-pool">
+      <CardRow label="Their pool" players={cpuPoolView} size="sm" />
+    </div>
 
     <!-- Their slot rank -->
     <div class="slots their">
@@ -318,13 +320,15 @@
     </div>
 
     <!-- Your pool -->
-    <CardRow
-      label="Your pool"
-      players={poolView}
-      selectable={stepNeeds > 0}
-      onpick={(p) => place(p.id)}
-      size="sm"
-    />
+    <div class="pool your-pool">
+      <CardRow
+        label="Your pool"
+        players={poolView}
+        selectable={stepNeeds > 0}
+        onpick={(p) => place(p.id)}
+        size="sm"
+      />
+    </div>
   </div>
 
   <!-- Tables rail -->
@@ -370,6 +374,43 @@
     gap: 0.75rem;
     justify-content: center;
     flex-wrap: wrap;
+  }
+  .pool {
+    min-width: 0;
+  }
+  /* Wide but short (laptops, landscape iPad): stacked, the mat runs ~860px tall
+     and your pool drops below the fold. Put each pool beside its slot rank and
+     trim the slot cards so the whole mat fits one screen. */
+  @media (min-width: 64rem) and (max-height: 60rem) {
+    .board {
+      --card-md-w: 4.75rem;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      grid-template-areas:
+        "their-pool their-slots"
+        "center center"
+        "your-pool your-slots";
+      align-items: center;
+      column-gap: 1rem;
+    }
+    .their-pool {
+      grid-area: their-pool;
+    }
+    .slots.their {
+      grid-area: their-slots;
+    }
+    .center {
+      grid-area: center;
+    }
+    .slots.yours {
+      grid-area: your-slots;
+    }
+    .your-pool {
+      grid-area: your-pool;
+    }
+    .slots {
+      flex-wrap: nowrap;
+    }
   }
   .center {
     display: flex;

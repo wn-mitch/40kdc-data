@@ -87,6 +87,9 @@ export default defineConfig({
     pwaPlugin({
       name: "Teams Planner",
       description: "40kdc team Force Disposition coverage planner — 11e",
+      // The pairing cards mask these in by URL; precache them so the mat
+      // renders offline at a venue.
+      includeAssets: ["faction-icons/*.svg"],
     }),
   ],
   define: {

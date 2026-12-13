@@ -21,6 +21,9 @@ export interface PwaAppConfig {
   shortName?: string;
   /** Manifest description. */
   description: string;
+  /** Extra `public/` globs to precache, for static files the app loads at
+   *  runtime (outside the build graph), so they work offline. */
+  includeAssets?: string[];
 }
 
 export function pwaPlugin(app: PwaAppConfig): PluginOption {
@@ -28,7 +31,7 @@ export function pwaPlugin(app: PwaAppConfig): PluginOption {
     registerType: "autoUpdate",
     // Static icons referenced from index.html (not in the build graph) so the
     // precache manifest includes them.
-    includeAssets: ["favicon-32x32.png", "apple-touch-icon.png"],
+    includeAssets: ["favicon-32x32.png", "apple-touch-icon.png", ...(app.includeAssets ?? [])],
     manifest: {
       name: app.name,
       short_name: app.shortName ?? app.name,

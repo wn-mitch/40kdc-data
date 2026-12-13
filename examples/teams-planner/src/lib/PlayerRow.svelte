@@ -269,7 +269,7 @@
           {factionName(id)}
           <button
             type="button"
-            class="focus-ring text-text-muted hover:text-danger"
+            class="focus-ring rounded px-1 text-sm leading-none text-text-muted hover:text-danger pointer-coarse:px-2 pointer-coarse:py-1"
             onclick={() => removeFaction(id)}
             aria-label={`Remove ${factionName(id)}`}>×</button
           >
@@ -277,7 +277,7 @@
       {/each}
       {#if addable.length > 0}
         <select
-          class="focus-ring rounded border border-border-strong bg-panel px-2 py-0.5 text-xs text-text-muted"
+          class="focus-ring max-w-full rounded border border-border-strong bg-panel px-2 py-0.5 text-xs text-text-muted pointer-coarse:py-1.5"
           onchange={addFaction}
         >
           <option value="">+ Add faction…</option>
@@ -330,7 +330,7 @@
                 </span>
                 <button
                   type="button"
-                  class="focus-ring rounded border border-border-strong px-1.5 py-0.5 text-xs text-text-muted hover:border-danger hover:text-danger"
+                  class="focus-ring rounded border border-border-strong px-1.5 py-0.5 text-xs text-text-muted hover:border-danger hover:text-danger pointer-coarse:px-2.5 pointer-coarse:py-1.5"
                   onclick={() => removeArmy(army.id)}
                   aria-label={`Remove ${army.name || "army"}`}>×</button
                 >
@@ -349,7 +349,7 @@
                     {/each}
                     <button
                       type="button"
-                      class="focus-ring rounded px-1.5 py-0.5 text-sm leading-none text-text-muted hover:bg-danger/15 hover:text-danger"
+                      class="focus-ring rounded px-1.5 py-0.5 text-sm leading-none text-text-muted hover:bg-danger/15 hover:text-danger pointer-coarse:px-2 pointer-coarse:py-1"
                       onclick={() => removeDetachment(army.id, detId)}
                       aria-label={`Remove ${detachmentName(detId)}`}>×</button
                     >
@@ -357,7 +357,7 @@
                 {/each}
                 {#if addableDetachments(army).length > 0}
                   <select
-                    class="focus-ring rounded border border-border-strong bg-panel-surface px-1.5 py-0.5 text-xs text-text-muted"
+                    class="focus-ring max-w-full rounded border border-border-strong bg-panel-surface px-1.5 py-0.5 text-xs text-text-muted pointer-coarse:py-1.5"
                     onchange={(e) => addDetachment(army.id, e)}
                   >
                     <option value="">+ detachment…</option>

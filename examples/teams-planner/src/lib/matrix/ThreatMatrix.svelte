@@ -178,7 +178,7 @@
       <label class="sr-only" for="team-select">Opposing team</label>
       <select
         id="team-select"
-        class="focus-ring rounded border border-panel-border bg-panel-surface px-2 py-1 {present ? 'text-lg' : 'text-sm'} text-text"
+        class="focus-ring min-w-0 max-w-full rounded border border-panel-border bg-panel-surface px-2 py-1 pointer-coarse:py-2 {present ? 'text-lg' : 'text-sm'} text-text"
         bind:value={selectedTeamId}
       >
         {#each teams as t (t.id)}
@@ -189,7 +189,7 @@
       <div class="ml-auto flex items-center gap-2 text-xs">
         <button
           type="button"
-          class="focus-ring rounded border border-panel-border px-2 py-1 text-text-dim hover:text-text"
+          class="focus-ring rounded border border-panel-border px-2 py-1 text-text-dim hover:text-text pointer-coarse:px-3 pointer-coarse:py-2"
           onclick={refreshOurTeam}
           title="Re-snapshot our rows from the current team plan (Plan tab)"
         >
@@ -198,7 +198,7 @@
         {#if selectedTeam}
           <button
             type="button"
-            class="focus-ring rounded border border-panel-border px-2 py-1 text-text-dim hover:text-text"
+            class="focus-ring rounded border border-panel-border px-2 py-1 text-text-dim hover:text-text pointer-coarse:px-3 pointer-coarse:py-2"
             onclick={() => setOurTeam(doc.ourTeamId === selectedTeam.id ? null : selectedTeam.id)}
             title="Mark this loaded team as your own (excluded as an opponent)"
           >
@@ -207,7 +207,7 @@
         {/if}
         <button
           type="button"
-          class="focus-ring rounded border border-panel-border px-2 py-1 text-text-dim hover:text-text"
+          class="focus-ring rounded border border-panel-border px-2 py-1 text-text-dim hover:text-text pointer-coarse:px-3 pointer-coarse:py-2"
           onclick={() => (present = !present)}
           title="Large high-contrast layout for casting to a TV"
         >
@@ -216,7 +216,7 @@
         {#if hasTriage}
           <button
             type="button"
-            class="focus-ring rounded border border-panel-border px-2 py-1 text-text-dim hover:text-text"
+            class="focus-ring rounded border border-panel-border px-2 py-1 text-text-dim hover:text-text pointer-coarse:px-3 pointer-coarse:py-2"
             onclick={() => {
               rowStatus = {};
               colStatus = {};
@@ -239,7 +239,13 @@
         </p>
       {/if}
       <div class="overflow-x-auto rounded border border-panel-border">
-        <table class="w-full table-fixed border-collapse {present ? 'text-lg' : 'text-sm'}">
+        <!-- Each opponent column keeps a usable minimum width; past that the
+             wrapper scrolls sideways (our names stay pinned) instead of
+             crushing the header controls into each other on an iPad. -->
+        <table
+          class="w-full table-fixed border-collapse {present ? 'text-lg' : 'text-sm'}"
+          style="min-width: calc({present ? '13rem' : '10rem'} + {sortedCols.length} * {present ? '9rem' : '7rem'})"
+        >
           <colgroup>
             <col style="width: {present ? '13rem' : '10rem'}" />
             {#each sortedCols as opp (opp.id)}<col />{/each}
@@ -256,7 +262,7 @@
                 <th
                   class="px-2 py-2 text-center align-top font-normal {isDimmed(status) ? 'opacity-30 grayscale' : ''} {targeted ? 'bg-accent-dim/40 ring-2 ring-inset ring-accent' : ''}"
                 >
-                  <div class="flex flex-col items-center gap-0.5">
+                  <div class="flex min-w-0 flex-col items-center gap-0.5">
                     <div class="flex max-w-full items-center gap-0.5">
                       <button
                         type="button"
@@ -274,12 +280,12 @@
                         aria-label={`${opp.name}: ${triageTitle(status)}`}
                       >{opp.name}</button>
                     </div>
-                    {#if opp.faction}<span class="truncate text-xs text-text-dim">{opp.faction}</span>{/if}
+                    {#if opp.faction}<span class="max-w-full truncate text-xs text-text-dim">{opp.faction}</span>{/if}
                     {#if eff}
                       <span class="rounded px-1 text-xs" style="color:{DISPOSITION_COLORS[eff]}">●&nbsp;{eff.replace(/-/g, " ")}</span>
                     {/if}
                     <select
-                      class="focus-ring mt-0.5 max-w-[8rem] rounded border border-panel-border bg-panel px-1 py-0.5 text-xs text-text-muted"
+                      class="focus-ring mt-0.5 w-full max-w-[8rem] min-w-0 rounded border border-panel-border bg-panel px-1 py-0.5 text-xs text-text-muted pointer-coarse:py-1.5"
                       value={eff ?? ""}
                       aria-label="Force Disposition for {opp.name}"
                       title="Record this opponent's Force Disposition"
