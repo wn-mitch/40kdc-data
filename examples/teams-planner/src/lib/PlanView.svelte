@@ -34,6 +34,26 @@
     onGoLive: () => void;
     onLoadExample: () => void;
   } = $props();
+
+  // The team size pre-holds its slots: unfilled ones render as draft rows that
+  // join the plan on their first edit. Drafts stay out of the plan itself, so
+  // two live editors never each pad the shared doc with their own blanks. Ids
+  // are cached (plain array, not state) so a draft keeps its id, and so its
+  // row, when it is promoted; a promoted id leaves the cache.
+  const draftIds: string[] = [];
+  const drafts = $derived.by((): Player[] => {
+    const used = new Set(plan.players.map((p) => p.id));
+    for (let i = draftIds.length - 1; i >= 0; i--) if (used.has(draftIds[i])) draftIds.splice(i, 1);
+    const n = Math.max(0, plan.size - plan.players.length);
+    while (draftIds.length < n) draftIds.push(crypto.randomUUID?.() ?? `p-${Date.now()}-${draftIds.length}`);
+    return draftIds
+      .slice(0, n)
+      .map((id) => ({ id, name: "", factionIds: [], armies: [], preferences: [], locked: {} }));
+  });
+
+  function promoteDraft(next: Player) {
+    onPlanChange({ ...plan, players: [...plan.players, next] });
+  }
 </script>
 
 <!-- Team controls -->
@@ -113,22 +133,28 @@
   <!-- Players -->
   <div class="lg:col-start-1 lg:row-start-1">
     <div class="flex flex-col gap-2" data-tour="player">
-      {#each plan.players as p (p.id)}
+      <!-- One keyed list, so a promoted draft keeps its row (and the input
+           being typed in keeps focus). -->
+      {#each [...plan.players, ...drafts] as p, i (p.id)}
+        {@const real = i < plan.players.length}
         <PlayerRow
           player={p}
           coverage={coverage.perPlayer.get(p.id) ?? new Set()}
-          onchange={onUpdatePlayer}
-          onremove={() => onRemovePlayer(p.id)}
+          onchange={real ? onUpdatePlayer : promoteDraft}
+          onremove={real ? () => onRemovePlayer(p.id) : undefined}
         />
       {/each}
     </div>
 
-    <button
-      type="button"
-      class="focus-ring mt-3 w-full rounded border border-dashed border-border-strong px-3 py-2 text-sm uppercase tracking-wide text-text-muted hover:border-accent hover:text-accent"
-      onclick={onAddPlayer}
-    >
-      + Add player
-    </button>
+    <!-- Only past the team size: until then every slot is already on screen. -->
+    {#if drafts.length === 0}
+      <button
+        type="button"
+        class="focus-ring mt-3 w-full rounded border border-dashed border-border-strong px-3 py-2 text-sm uppercase tracking-wide text-text-muted hover:border-accent hover:text-accent"
+        onclick={onAddPlayer}
+      >
+        + Add player
+      </button>
+    {/if}
   </div>
 </div>

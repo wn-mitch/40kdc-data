@@ -33,7 +33,8 @@
     /** This player's covered dispositions, computed by the parent. */
     coverage: Set<ForceDispositionId>;
     onchange: (next: Player) => void;
-    onremove: () => void;
+    /** Omitted for an unfilled team-size slot, which has nothing to remove. */
+    onremove?: () => void;
   } = $props();
 
   const allFactions = factionOptions();
@@ -229,14 +230,16 @@
       value={player.name}
       oninput={(e) => patch({ name: (e.currentTarget as HTMLInputElement).value })}
     />
-    <button
-      type="button"
-      class="focus-ring rounded border border-border-strong px-2 py-1.5 text-xs uppercase tracking-wide text-text-muted hover:border-danger hover:text-danger"
-      onclick={onremove}
-      aria-label="Remove player"
-    >
-      Remove
-    </button>
+    {#if onremove}
+      <button
+        type="button"
+        class="focus-ring rounded border border-border-strong px-2 py-1.5 text-xs uppercase tracking-wide text-text-muted hover:border-danger hover:text-danger"
+        onclick={onremove}
+        aria-label="Remove player"
+      >
+        Remove
+      </button>
+    {/if}
   </div>
 
   {#if collapsed}
