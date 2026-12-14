@@ -925,7 +925,7 @@
                 {fromBoardEdge(k.keystone.edge)} → {refLabel(k.keystone.ref)}
               </span>
               {#if k.distance != null}
-                <span class="ks-dist">{formatKeystoneDistance(k.distance, piece.rotation_degrees)}</span>
+                <span class="ks-dist">{formatKeystoneDistance(k.distance)}</span>
               {:else}
                 <span class="ks-dist invalid" title="The referenced feature no longer exists on this footprint (re-authored template?). Remove and re-pin.">unmeasurable</span>
               {/if}

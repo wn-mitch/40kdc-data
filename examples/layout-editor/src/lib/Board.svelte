@@ -282,7 +282,7 @@
         from,
         to: t,
         labelAt: labelAnchor(from, t),
-        text: d.distance != null ? formatKeystoneDistance(d.distance, p.rotation_degrees) : "?",
+        text: d.distance != null ? formatKeystoneDistance(d.distance) : "?",
         invalid: d.distance == null,
         // Face the piece's player when the toggle is on and an overlay divider
         // exists; 0 keeps today's upright labels.

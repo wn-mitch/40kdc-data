@@ -5,6 +5,8 @@ import {
   facingAngle,
   formatKeystoneDistance,
   pieceRenderKey,
+  placeGuideLabels,
+  type PlacedLabel,
 } from "../../../_shared/layout-geometry.js";
 
 // Real divider endpoints (board frame, 60×44) for the patterns whose facing
@@ -58,14 +60,11 @@ describe("facingAngle", () => {
 });
 
 describe("formatKeystoneDistance", () => {
-  it("rounds cardinally aligned pieces to the nearest quarter inch", () => {
-    expect(formatKeystoneDistance(15.92, 0)).toBe("16″");
-    expect(formatKeystoneDistance(16.13, 90)).toBe("16.25″");
-    expect(formatKeystoneDistance(17.38, -90)).toBe("17.5″");
-  });
-
-  it("keeps two decimal places of precision for rotated pieces", () => {
-    expect(formatKeystoneDistance(15.92, 37)).toBe("15.92″");
+  it("rounds every piece to the nearest quarter inch, angled ones included", () => {
+    expect(formatKeystoneDistance(15.92)).toBe("16″");
+    expect(formatKeystoneDistance(16.13)).toBe("16.25″");
+    expect(formatKeystoneDistance(16.54)).toBe("16.5″"); // an angled Battlemaster ruin
+    expect(formatKeystoneDistance(20.71)).toBe("20.75″");
   });
 });
 
@@ -112,5 +111,36 @@ describe("resolved terrain piece render keys", () => {
     expect(rawIds.every((id) => id !== null)).toBe(true);
     expect(new Set(rawIds).size).toBe(rawIds.length);
     expect(new Set(keys).size).toBe(keys.length);
+  });
+});
+
+describe("placeGuideLabels", () => {
+  const disjoint = (a: PlacedLabel, b: PlacedLabel): boolean =>
+    Math.abs(a.x - b.x) >= (a.w + b.w) / 2 || Math.abs(a.y - b.y) >= (a.h + b.h) / 2;
+  const inside = (l: PlacedLabel): boolean =>
+    l.x - l.w / 2 >= 0 && l.x + l.w / 2 <= 44 && l.y - l.h / 2 >= 0 && l.y + l.h / 2 <= 60;
+
+  it("separates labels whose lines share a midpoint", () => {
+    // Two collinear 10" lines (a mirror layout's twins) → display x=22, y 0..10.
+    const g = { from: { x: 0, y: 22 }, to: { x: 10, y: 22 }, text: "10\u2033", facingAngle: 0 };
+    const [a, b] = placeGuideLabels([g, { ...g, text: "9\u2033" }]);
+    expect(disjoint(a, b)).toBe(true);
+    expect(inside(a) && inside(b)).toBe(true);
+  });
+
+  it("keeps a label on a short edge line inside the board", () => {
+    // Board y 0..1 at x=30 → display x 44..43: the midpoint label would overhang the edge.
+    const [l] = placeGuideLabels([{ from: { x: 30, y: 0 }, to: { x: 30, y: 1 }, text: "1\u2033", facingAngle: 0 }]);
+    expect(inside(l)).toBe(true);
+  });
+
+  it("steps clear of an objective ring on its midpoint", () => {
+    // Display line x 4..24 at y=30, objective ring (r 1.5) centred at its midpoint (14, 30).
+    const [l] = placeGuideLabels(
+      [{ from: { x: 30, y: 40 }, to: { x: 30, y: 20 }, text: "20\u2033", facingAngle: 0 }],
+      [{ at: { x: 14, y: 30 }, r: 1.5 }],
+    );
+    expect(disjoint(l, { x: 14, y: 30, w: 3, h: 3 })).toBe(true);
+    expect(Math.abs(l.y - 30)).toBeLessThan(0.01); // slid along its line, not off it
   });
 });
