@@ -7552,6 +7552,7 @@ Applies to: IMPERIAL KNIGHTS units.</description>
               </rules>
               <categoryLinks>
                 <categoryLink name="Priority Assets" id="bd22-e78d-8a87-96bb" hidden="false" primary="false" targetId="0936-9767-1cc7-52ae"/>
+                <categoryLink name="Purge the Foe" id="6538-8f78-4111-d417" hidden="false" primary="false" targetId="6fe0-3dbe-f7e0-10bb"/>
               </categoryLinks>
               <costs>
                 <cost name="pts" typeId="51b2-306e-1021-d207" value="0"/>

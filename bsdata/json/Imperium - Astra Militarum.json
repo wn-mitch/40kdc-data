@@ -98529,6 +98529,13 @@
                     "targetId": "6fe0-3dbe-f7e0-10bb"
                   },
                   {
+                    "name": "Take and Hold",
+                    "id": "29d6-6695-a39a-747c",
+                    "hidden": false,
+                    "primary": false,
+                    "targetId": "1cc1-f11a-4e8f-1bcc"
+                  },
+                  {
                     "name": "Detachment Tag: abhuman",
                     "id": "bf13-2bf8-415f-3764",
                     "hidden": false,
