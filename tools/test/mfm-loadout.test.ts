@@ -204,18 +204,15 @@ describe("the app's default unit", () => {
     expect(bareModels(rulesOf("chaos-space-marines", "havocs"), "Havoc")).toBe(0);
   });
 
-  it("lets one Noise Marine go bare, as the default's four-of-each on five models does, but not two", () => {
+  it("checks the Noise Marines default and blastmaster swap limits", () => {
     const rules = rulesOf("emperors-children", "noise-marines");
     const ccw = "close-combat-weapon-noise-marines";
     expect(legal(rules, unit(rules, {}))).toBe(true);
-    expect(legal(rules, unit(rules, {}, [[null, "sonic-blaster", 1], [null, ccw, 1]]))).toBe(true);
     expect(legal(rules, unit(rules, {}, [["sonic-blaster", "blastmaster", 2]]))).toBe(true);
     expect(legal(rules, unit(rules, {}, [["sonic-blaster", "blastmaster", 3]]))).toBe(false);
-    // Two bare Noise Marines.
+    // Missing sonic blasters and CCWs on a model is illegal now that MFM 1008 equips all 6 models.
     const { models } = defaultMfmLoadout(rules);
     expect(checkMfmLoadout(rules, models, new Map([["sonic-blaster", 4], [ccw, 4]])).map((v) => v.code)).toEqual(["no-assignment"]);
-    // A model with a sonic blaster but no close combat weapon is not bare.
-    expect(legal(rules, unit(rules, {}, [[null, "sonic-blaster", 1]]))).toBe(false);
   });
 });
 

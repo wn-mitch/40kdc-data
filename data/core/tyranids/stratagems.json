@@ -32,7 +32,7 @@
     "ability_id": "ablative-carapace-assimilation-swarm-tyranids",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -89,7 +89,7 @@
     "ability_id": "adaptive-optimisation-subterranean-assault-tyranids",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -189,7 +189,7 @@
     "ability_id": "adrenal-surge-invasion-fleet-tyranids",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -225,7 +225,7 @@
     "ability_id": "alien-physiology-warrior-bioform-onslaught-tyranids",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -290,7 +290,7 @@
     "ability_id": "assassin-beasts-vanguard-onslaught-tyranids",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -334,7 +334,7 @@
     "ability_id": "bounding-advance-unending-swarm-tyranids",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -382,7 +382,7 @@
     "ability_id": "broodguard-impulse-assimilation-swarm-tyranids",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -417,7 +417,7 @@
     "ability_id": "brute-speed-the-vardenghast-swarm-tyranids",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -455,7 +455,7 @@
     "ability_id": "catalytic-biofortification-talons-of-the-norn-queen-tyranids",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -493,7 +493,7 @@
     "ability_id": "corrosive-viscera-crusher-stampede-tyranids",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -531,7 +531,7 @@
     "ability_id": "counterpredation-ambush-predators-tyranids",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -576,7 +576,7 @@
     "ability_id": "death-frenzy-invasion-fleet-tyranids",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -663,7 +663,7 @@
     "ability_id": "endless-swarm-invasion-fleet-tyranids",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -719,7 +719,7 @@
     "ability_id": "enfilading-emergence-subterranean-assault-tyranids",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -764,7 +764,7 @@
     "ability_id": "hypersensory-adaptations-ambush-predators-tyranids",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -886,7 +886,7 @@
     "ability_id": "hypersensory-scillia-vanguard-onslaught-tyranids",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -950,7 +950,7 @@
     "ability_id": "imperative-dominance-synaptic-nexus-tyranids",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1055,7 +1055,7 @@
     "ability_id": "invisible-hunter-vanguard-onslaught-tyranids",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1121,7 +1121,7 @@
     "ability_id": "lesser-prey-talons-of-the-norn-queen-tyranids",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1135,16 +1135,16 @@
     ]
   },
   {
-    "id": "massive-impact-crusher-stampede-tyranids",
+    "id": "subdermal-cysts-crusher-stampede-tyranids",
     "name": "MASSIVE IMPACT",
     "category": "detachment",
     "type": "epic-deed",
     "detachment_id": "crusher-stampede",
-    "cp_cost": 1,
+    "cp_cost": 2,
     "phases": [
       "charge"
     ],
-    "player_turn": "your-turn",
+    "player_turn": "either",
     "timing": "once-per-phase",
     "target_restrictions": {
       "required_keywords": [
@@ -1155,10 +1155,10 @@
       "selects": "model",
       "bound_to": "triggering-unit"
     },
-    "ability_id": "massive-impact-crusher-stampede-tyranids",
+    "ability_id": "subdermal-cysts-crusher-stampede-tyranids",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "pre-launch-provisional"
     },
     "external_refs": [
       {
@@ -1234,7 +1234,7 @@
     "ability_id": "override-instincts-synaptic-nexus-tyranids",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1270,7 +1270,7 @@
     "ability_id": "overrun-invasion-fleet-tyranids",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1306,7 +1306,7 @@
     "ability_id": "parasitic-payload-warrior-bioform-onslaught-tyranids",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1380,7 +1380,7 @@
     "ability_id": "predatory-imperative-invasion-fleet-tyranids",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1425,7 +1425,7 @@
     "ability_id": "preservation-imperative-unending-swarm-tyranids",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1490,7 +1490,7 @@
     "ability_id": "rampaging-monstrosities-crusher-stampede-tyranids",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1534,7 +1534,7 @@
     "ability_id": "rapacious-hunger-assimilation-swarm-tyranids",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1580,7 +1580,7 @@
     "ability_id": "rapid-regeneration-invasion-fleet-tyranids",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1646,7 +1646,7 @@
     "ability_id": "reclaim-biomass-assimilation-swarm-tyranids",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1692,7 +1692,7 @@
     "ability_id": "reinforced-hive-node-synaptic-nexus-tyranids",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1811,7 +1811,7 @@
     "ability_id": "retreat-below-subterranean-assault-tyranids",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1857,7 +1857,7 @@
     "ability_id": "savage-roar-crusher-stampede-tyranids",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1916,7 +1916,7 @@
     "ability_id": "scanner-gheist-ambush-predators-tyranids",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1980,7 +1980,7 @@
     "ability_id": "secure-biomass-assimilation-swarm-tyranids",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -2060,7 +2060,7 @@
     "ability_id": "seeded-broods-vanguard-onslaught-tyranids",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -2096,7 +2096,7 @@
     "ability_id": "skulking-hunters-the-vardenghast-swarm-tyranids",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -2132,7 +2132,7 @@
     "ability_id": "surprise-assault-vanguard-onslaught-tyranids",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -2197,7 +2197,7 @@
     "ability_id": "swarm-guided-salvoes-crusher-stampede-tyranids",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -2233,7 +2233,7 @@
     "ability_id": "swarm-marked-the-vardenghast-swarm-tyranids",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -2289,7 +2289,7 @@
     "ability_id": "swarming-assault-subterranean-assault-tyranids",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -2369,7 +2369,7 @@
     "ability_id": "swarming-masses-unending-swarm-tyranids",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -2413,7 +2413,7 @@
     "ability_id": "synaptic-channelling-synaptic-nexus-tyranids",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -2453,7 +2453,7 @@
     "ability_id": "synaptic-goading-unending-swarm-tyranids",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -2489,7 +2489,7 @@
     "ability_id": "synaptic-micronodes-warrior-bioform-onslaught-tyranids",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -2524,7 +2524,7 @@
     "ability_id": "tanglestrike-rounds-talons-of-the-norn-queen-tyranids",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -2570,7 +2570,7 @@
     "ability_id": "teeming-masses-unending-swarm-tyranids",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -2636,7 +2636,7 @@
     "ability_id": "the-smothering-shadow-synaptic-nexus-tyranids",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -2729,7 +2729,7 @@
     "ability_id": "tyrannoformed-assimilation-swarm-tyranids",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {

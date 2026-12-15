@@ -12,7 +12,9 @@
   "expected": {
     "army": [
       "corsairs-and-travelling-players-drukhari",
-      "power-from-pain-drukhari"
+      "power-from-pain-coven-of-agonies-drukhari",
+      "power-from-pain-drukhari",
+      "strategic-commander-drukhari"
     ],
     "detachment": [
       "alliance-of-agony-drukhari"

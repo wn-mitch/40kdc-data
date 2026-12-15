@@ -156,6 +156,13 @@
       }
     },
     "adeptus-astartes": {
+      "aggressor-squad": {
+        "6": {
+          "auto-boltstorm-gauntlets-aggressor-squad": 6,
+          "fragstorm-grenade-launcher-aggressor-squad": 6,
+          "twin-power-fists-aggressor-squad": 6
+        }
+      },
       "assault-intercessor-squad": {
         "5": {
           "chainsword": 4,
@@ -225,6 +232,18 @@
           "relic-weapon-captain-with-jump-pack": 1
         }
       },
+      "damned-legionnaires": {
+        "10": {
+          "blazing-blade": 1,
+          "bolt-pistol-damned-legionnaires": 9,
+          "boltgun-damned-legionnaires": 7,
+          "heavy-flamer-damned-legionnaires": 1,
+          "legionnaire-banner": 1,
+          "meltagun": 1,
+          "plasma-pistol-damned-legionnaires": 1,
+          "spectral-weapon": 9
+        }
+      },
       "desolation-squad": {
         "5": {
           "bolt-pistol-desolation-squad": 5,
@@ -236,8 +255,9 @@
       "eliminator-squad": {
         "3": {
           "bolt-pistol-eliminator-squad": 3,
+          "bolt-sniper-rifle-eliminator-squad": 2,
           "ceramite-fists-eliminator-squad": 3,
-          "las-fusil-eliminator-squad": 3
+          "instigator-bolt-carbine-eliminator-squad": 1
         }
       },
       "eradicator-squad-with-melta-rifles": {
@@ -278,14 +298,6 @@
           "heavy-bolter-heavy-intercessor-squad": 2
         }
       },
-      "impulsor": {
-        "1": {
-          "armoured-hull-impulsor": 1,
-          "bellicatus-missile-array": 1,
-          "ironhail-heavy-stubber-impulsor": 1,
-          "storm-bolter-impulsor": 1
-        }
-      },
       "inceptor-squad": {
         "3": {
           "ceramite-fists-inceptor-squad": 3,
@@ -299,17 +311,19 @@
       "intercessor-squad": {
         "5": {
           "bolt-pistol-intercessor-squad": 5,
-          "bolt-rifle-intercessor-squad": 5,
-          "chainsword-intercessor-squad": 1,
+          "bolt-rifle-intercessor-squad": 4,
           "grenade-launcher": 1,
-          "knives-and-fists": 4
+          "knives-and-fists": 4,
+          "power-weapon-intercessor-squad": 1,
+          "thunder-hammer-intercessor-squad": 1
         },
         "10": {
           "bolt-pistol-intercessor-squad": 10,
-          "bolt-rifle-intercessor-squad": 10,
-          "chainsword-intercessor-squad": 1,
+          "bolt-rifle-intercessor-squad": 9,
           "grenade-launcher": 2,
-          "knives-and-fists": 9
+          "knives-and-fists": 9,
+          "power-weapon-intercessor-squad": 1,
+          "thunder-hammer-intercessor-squad": 1
         }
       },
       "invictor-tactical-warsuit": {
@@ -364,6 +378,12 @@
           "bolt-pistol-lieutenant": 1,
           "ceramite-fists-lieutenant": 1,
           "master-crafted-power-weapon-lieutenant": 1
+        }
+      },
+      "lieutenant-in-phobos-armour": {
+        "1": {
+          "master-crafted-bolt-carbine-lieutenant-in-phobos-armour": 1,
+          "monomolecular-combat-blades-lieutenant-in-phobos-armour": 1
         }
       },
       "outrider-squad": {
@@ -429,10 +449,11 @@
           "power-fist-sternguard-veteran-squad": 1
         },
         "10": {
-          "artificer-firearm-sternguard-veteran-squad": 10,
+          "artificer-firearm-sternguard-veteran-squad": 8,
           "bolt-pistol": 10,
           "ceramite-fists-sternguard-veteran-squad": 9,
-          "power-fist-sternguard-veteran-squad": 1
+          "chainsword-sternguard-veteran-squad": 1,
+          "heavy-bolter-sternguard-veteran-squad": 2
         }
       },
       "terminator-squad": {
@@ -766,6 +787,14 @@
           "singing-spear-farseer": 1
         }
       },
+      "farseer-skyrunner": {
+        "1": {
+          "eldritch-storm": 1,
+          "shuriken-pistol": 1,
+          "singing-spear-farseer-skyrunner": 1,
+          "twin-shuriken-catapult": 1
+        }
+      },
       "fire-dragons": {
         "5": {
           "close-combat-weapon": 5,
@@ -982,6 +1011,7 @@
         "1": {
           "armoured-hull": 1,
           "auspex-array": 1,
+          "hurricane-bolter": 1,
           "stormstrike-missile-launcher": 2,
           "twin-assault-cannon": 1
         }
@@ -1675,22 +1705,6 @@
           "lascannon": 2,
           "titanic-feet-chaos-acastus-knight-porphyrion": 1,
           "twin-magna-lascannon": 2
-        }
-      },
-      "chaos-questoris-knight-magaera": {
-        "1": {
-          "hekaton-siege-claw": 1,
-          "lightning-cannon": 1,
-          "phased-plasma-fusil": 1,
-          "twin-rad-cleanser": 1
-        }
-      },
-      "chaos-questoris-knight-styrix": {
-        "1": {
-          "graviton-crusher": 1,
-          "hekaton-siege-claw": 1,
-          "twin-rad-cleanser": 1,
-          "volkite-chierovile": 1
         }
       },
       "knight-despoiler": {
@@ -2667,22 +2681,6 @@
           "reaper-chainsword": 1,
           "stormspear-rocket-pod": 1
         }
-      },
-      "questoris-knight-magaera": {
-        "1": {
-          "hekaton-siege-claw": 1,
-          "lightning-cannon": 1,
-          "phased-plasma-fusil": 1,
-          "twin-rad-cleanser": 1
-        }
-      },
-      "questoris-knight-styrix": {
-        "1": {
-          "graviton-crusher": 1,
-          "hekaton-siege-claw": 1,
-          "twin-rad-cleanser": 1,
-          "volkite-chierovile": 1
-        }
       }
     },
     "leagues-of-votann": {
@@ -3397,16 +3395,23 @@
         "1": {
           "bio-plasma": 1,
           "chitinous-claws-and-teeth-carnifexes": 1,
-          "deathspitters-with-slimer-maggots": 1,
+          "devourers-with-brainleech-worms": 1,
           "spine-banks": 1,
           "stranglethorn-cannon-carnifexes": 1
         },
         "2": {
           "bio-plasma": 2,
           "chitinous-claws-and-teeth-carnifexes": 2,
-          "deathspitters-with-slimer-maggots": 2,
+          "devourers-with-brainleech-worms": 2,
           "spine-banks": 2,
           "stranglethorn-cannon-carnifexes": 2
+        }
+      },
+      "harpy": {
+        "1": {
+          "heavy-venom-cannon-harpy": 1,
+          "scything-wings": 1,
+          "stinger-salvoes": 1
         }
       },
       "hive-tyrant": {
@@ -3467,7 +3472,7 @@
       },
       "winged-hive-tyrant": {
         "1": {
-          "stranglethorn-cannon": 1,
+          "heavy-venom-cannon": 1,
           "tyrant-talons": 1
         }
       }

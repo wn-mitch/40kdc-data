@@ -4,9 +4,9 @@
     "id": "de7c-a30b-44f3-5d5c",
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-352e-adc2-7639-d610",
-    "gameSystemRevision": 10505,
+    "gameSystemRevision": 10600,
     "library": true,
-    "revision": 10505,
+    "revision": 10600,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "categoryEntries": [
@@ -336,12 +336,12 @@
         "hidden": false
       },
       {
-        "name": "Detachment Tag: mutant",
-        "id": "b993-d0ea-90c4-19d6",
+        "name": "Detachment Tag: rubricae",
+        "id": "0ed0-1fd9-0ceb-05f1",
         "hidden": true,
         "constraints": [
           {
-            "id": "d601-6847-8a07-9dcf",
+            "id": "c91c-d9af-d7b5-977f",
             "field": "selections",
             "includeChildSelections": true,
             "scope": "force",
@@ -717,6 +717,13 @@
         "hidden": false,
         "targetId": "cb84-1d12-885e-45f9",
         "type": "rule"
+      },
+      {
+        "name": "Strategic Commander",
+        "id": "6128-0876-b0d5-a184",
+        "hidden": false,
+        "targetId": "56d0-5341-11fe-14ea",
+        "type": "rule"
       }
     ],
     "sharedRules": [
@@ -730,6 +737,12 @@
         "name": "Pact of Sorcery",
         "id": "cb84-1d12-885e-45f9",
         "description": "You cannot select Scintillating Legions as your Army Faction.",
+        "hidden": false
+      },
+      {
+        "name": "Strategic Commander",
+        "id": "56d0-5341-11fe-14ea",
+        "description": "At the start of the battle round, while this model has the Strategic Commander ability and this model is the Warlord, you gain 1 CP.",
         "hidden": false
       }
     ],
@@ -799,7 +812,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 110
+            "value": 100
           }
         ],
         "modifiers": [
@@ -7111,7 +7124,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 100
+            "value": 95
           }
         ],
         "entryLinks": [
@@ -7164,7 +7177,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 110,
+            "value": 105,
             "conditionGroups": [
               {
                 "type": "and",
@@ -7639,14 +7652,14 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 185
+            "value": 175
           }
         ],
         "modifiers": [
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 195,
+            "value": 185,
             "conditionGroups": [
               {
                 "type": "and",
@@ -9293,7 +9306,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 105
+            "value": 95
           }
         ],
         "entryLinks": [
@@ -9331,6 +9344,13 @@
             "id": "813a-7bc3-66af-62fd",
             "hidden": false,
             "targetId": "da67-e345-a357-4020",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "118e-29d4-9428-e3a9",
+            "hidden": false,
+            "targetId": "56d0-5341-11fe-14ea",
             "type": "rule"
           }
         ],
@@ -9657,7 +9677,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 115
+            "value": 105
           }
         ],
         "infoLinks": [
@@ -9673,7 +9693,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 210,
+            "value": 190,
             "conditions": [
               {
                 "childId": "model",
@@ -9689,7 +9709,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 125,
+            "value": 115,
             "conditionGroups": [
               {
                 "type": "and",
@@ -9740,7 +9760,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 220,
+            "value": 200,
             "conditionGroups": [
               {
                 "type": "and",
@@ -10918,7 +10938,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 105
+            "value": 100
           }
         ],
         "entryLinks": [
@@ -12777,7 +12797,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 200
+            "value": 190
           }
         ],
         "infoLinks": [
@@ -12809,7 +12829,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 240,
+            "value": 230,
             "conditionGroups": [
               {
                 "type": "and",
@@ -14241,7 +14261,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 455
+            "value": 440
           }
         ],
         "entryLinks": [
@@ -14260,6 +14280,13 @@
             "id": "0509-6b12-d6bd-8fc5",
             "hidden": false,
             "targetId": "da67-e345-a357-4020",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "ded2-00aa-e21e-376c",
+            "hidden": false,
+            "targetId": "56d0-5341-11fe-14ea",
             "type": "rule"
           }
         ],
@@ -15846,7 +15873,7 @@
                       {
                         "name": "pts",
                         "typeId": "51b2-306e-1021-d207",
-                        "value": 15
+                        "value": 10
                       }
                     ]
                   }
@@ -16164,7 +16191,7 @@
                       {
                         "name": "pts",
                         "typeId": "51b2-306e-1021-d207",
-                        "value": 15
+                        "value": 10
                       }
                     ]
                   },
@@ -16254,7 +16281,7 @@
                       {
                         "name": "pts",
                         "typeId": "51b2-306e-1021-d207",
-                        "value": 15
+                        "value": 10
                       }
                     ]
                   },
@@ -16344,7 +16371,7 @@
                       {
                         "name": "pts",
                         "typeId": "51b2-306e-1021-d207",
-                        "value": 15
+                        "value": 10
                       }
                     ]
                   },
@@ -16441,7 +16468,7 @@
                       {
                         "name": "pts",
                         "typeId": "51b2-306e-1021-d207",
-                        "value": 15
+                        "value": 10
                       }
                     ]
                   }
@@ -17172,7 +17199,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 170
+            "value": 160
           }
         ],
         "entryLinks": [
@@ -17219,6 +17246,13 @@
             "hidden": false,
             "targetId": "da67-e345-a357-4020",
             "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "dca0-eff8-32cc-a66a",
+            "hidden": false,
+            "targetId": "56d0-5341-11fe-14ea",
+            "type": "rule"
           }
         ],
         "modifiers": [
@@ -17237,7 +17271,7 @@
                     "repeats": 1,
                     "scope": "parent",
                     "type": "atLeast",
-                    "value": 1,
+                    "value": 2,
                     "conditions": [
                       {
                         "childId": "any",
@@ -20210,7 +20244,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 95
+            "value": 85
           }
         ],
         "entryLinks": [
@@ -20256,6 +20290,13 @@
             "id": "b341-2227-49f8-d633",
             "hidden": false,
             "targetId": "da67-e345-a357-4020",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "e1ca-0bfd-6cc4-5a22",
+            "hidden": false,
+            "targetId": "56d0-5341-11fe-14ea",
             "type": "rule"
           }
         ],
@@ -21204,6 +21245,13 @@
             "id": "7017-b6d6-692d-b041",
             "hidden": false,
             "targetId": "da67-e345-a357-4020",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "74cd-e653-ae44-0932",
+            "hidden": false,
+            "targetId": "56d0-5341-11fe-14ea",
             "type": "rule"
           }
         ],
@@ -23697,7 +23745,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 175
+            "value": 160
           }
         ],
         "modifiers": [
@@ -24094,7 +24142,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 170
+            "value": 185
           }
         ],
         "entryLinks": [
@@ -24140,6 +24188,13 @@
             "id": "6862-ed21-e803-e3c8",
             "hidden": false,
             "targetId": "da67-e345-a357-4020",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "ab16-dd3c-06ec-c1e0",
+            "hidden": false,
+            "targetId": "56d0-5341-11fe-14ea",
             "type": "rule"
           }
         ],
@@ -25651,7 +25706,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 305
+            "value": 285
           }
         ],
         "infoLinks": [
@@ -25990,7 +26045,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 320
+            "value": 310
           }
         ],
         "entryLinks": [
@@ -26016,7 +26071,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 340,
+            "value": 330,
             "conditionGroups": [
               {
                 "type": "and",
@@ -26584,7 +26639,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 115
+            "value": 105
           }
         ],
         "infoLinks": [
@@ -34895,13 +34950,6 @@
                     "hidden": false,
                     "primary": false,
                     "targetId": "1cc1-f11a-4e8f-1bcc"
-                  },
-                  {
-                    "name": "Reconnaissance",
-                    "id": "0fb7-dffd-f9af-0641",
-                    "hidden": false,
-                    "primary": false,
-                    "targetId": "b4a7-5083-fe94-4d24"
                   }
                 ],
                 "constraints": [
@@ -34924,7 +34972,7 @@
                   {
                     "name": "Detachment Points",
                     "typeId": "82ae-1066-5107-6ae0",
-                    "value": 3
+                    "value": 2
                   }
                 ],
                 "rules": [
@@ -34951,11 +34999,11 @@
                     "targetId": "0936-9767-1cc7-52ae"
                   },
                   {
-                    "name": "Disruption",
-                    "id": "c42d-c772-44e9-d9af",
+                    "name": "Purge the Foe",
+                    "id": "41a1-d6d1-dd7f-9e40",
                     "hidden": false,
                     "primary": false,
-                    "targetId": "ecf8-cf72-7d5b-1b5b"
+                    "targetId": "6fe0-3dbe-f7e0-10bb"
                   }
                 ],
                 "constraints": [
@@ -35003,13 +35051,6 @@
                     "hidden": false,
                     "primary": false,
                     "targetId": "6fe0-3dbe-f7e0-10bb"
-                  },
-                  {
-                    "name": "Detachment Tag: mutant",
-                    "id": "328a-7cdf-f1a1-5b27",
-                    "hidden": false,
-                    "primary": false,
-                    "targetId": "b993-d0ea-90c4-19d6"
                   }
                 ],
                 "constraints": [
@@ -35052,18 +35093,18 @@
                 "type": "upgrade",
                 "categoryLinks": [
                   {
-                    "name": "Priority Assets",
-                    "id": "e377-84ee-1b36-51a1",
-                    "hidden": false,
-                    "primary": false,
-                    "targetId": "0936-9767-1cc7-52ae"
-                  },
-                  {
                     "name": "Take and Hold",
                     "id": "8883-a14c-9ab7-c017",
                     "hidden": false,
                     "primary": false,
                     "targetId": "1cc1-f11a-4e8f-1bcc"
+                  },
+                  {
+                    "name": "Detachment Tag: rubricae",
+                    "id": "06ba-3d7d-fd66-29f2",
+                    "hidden": false,
+                    "primary": false,
+                    "targetId": "0ed0-1fd9-0ceb-05f1"
                   }
                 ],
                 "constraints": [
@@ -35086,7 +35127,7 @@
                   {
                     "name": "Detachment Points",
                     "typeId": "82ae-1066-5107-6ae0",
-                    "value": 3
+                    "value": 2
                   }
                 ],
                 "rules": [
@@ -35106,11 +35147,18 @@
                 "type": "upgrade",
                 "categoryLinks": [
                   {
-                    "name": "Take and Hold",
-                    "id": "9cb8-d867-b062-461f",
+                    "name": "Priority Assets",
+                    "id": "578d-6c28-fee2-f8b2",
                     "hidden": false,
                     "primary": false,
-                    "targetId": "1cc1-f11a-4e8f-1bcc"
+                    "targetId": "0936-9767-1cc7-52ae"
+                  },
+                  {
+                    "name": "Detachment Tag: rubricae",
+                    "id": "348c-e3df-86f4-16ac",
+                    "hidden": false,
+                    "primary": false,
+                    "targetId": "0ed0-1fd9-0ceb-05f1"
                   }
                 ],
                 "constraints": [
@@ -35205,13 +35253,6 @@
                     "hidden": false,
                     "primary": false,
                     "targetId": "b4a7-5083-fe94-4d24"
-                  },
-                  {
-                    "name": "Detachment Tag: mutant",
-                    "id": "2fb0-a5f7-aeca-8d78",
-                    "hidden": false,
-                    "primary": false,
-                    "targetId": "b993-d0ea-90c4-19d6"
                   }
                 ],
                 "constraints": [
@@ -35439,7 +35480,7 @@
               {
                 "name": "pts",
                 "typeId": "51b2-306e-1021-d207",
-                "value": 20
+                "value": 15
               },
               {
                 "name": "Enhancements",
@@ -36961,7 +37002,7 @@
               {
                 "name": "pts",
                 "typeId": "51b2-306e-1021-d207",
-                "value": 20
+                "value": 15
               },
               {
                 "name": "Enhancements",
@@ -38252,7 +38293,7 @@
               {
                 "name": "pts",
                 "typeId": "51b2-306e-1021-d207",
-                "value": 20
+                "value": 15
               },
               {
                 "name": "Enhancements",
@@ -38504,7 +38545,7 @@
               {
                 "name": "pts",
                 "typeId": "51b2-306e-1021-d207",
-                "value": 20
+                "value": 30
               },
               {
                 "name": "Enhancements",

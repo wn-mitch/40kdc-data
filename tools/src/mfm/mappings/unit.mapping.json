@@ -2,7 +2,9 @@
   "$schema": "../mfm-source-map.schema.json",
   "entity_schema": "schemas/core/unit.schema.json",
   "mapping_version": 1,
-  "root_tables": ["datasheet"],
+  "root_tables": [
+    "datasheet"
+  ],
   "fields": {
     "/ability_ids": {
       "provenance": "derived",
@@ -186,7 +188,9 @@
           "operation": "Normalize the selected source tier."
         }
       ],
-      "filters": ["Retain only unambiguous host-faction pricing groups."],
+      "filters": [
+        "Retain only unambiguous host-faction pricing groups."
+      ],
       "precedence": [],
       "consumers": [
         "tools/src/mfm/seed-units.ts#buildSeedUnit",
@@ -234,7 +238,9 @@
           "operation": "Normalize the selected source tier."
         }
       ],
-      "filters": ["Retain only unambiguous host-faction pricing groups."],
+      "filters": [
+        "Retain only unambiguous host-faction pricing groups."
+      ],
       "precedence": [],
       "consumers": [
         "tools/src/mfm/seed-units.ts#buildSeedUnit",
@@ -282,7 +288,9 @@
           "operation": "Normalize the selected source tier."
         }
       ],
-      "filters": ["Retain only unambiguous host-faction pricing groups."],
+      "filters": [
+        "Retain only unambiguous host-faction pricing groups."
+      ],
       "precedence": [],
       "consumers": [
         "tools/src/mfm/seed-units.ts#buildSeedUnit",
@@ -330,7 +338,9 @@
           "operation": "Normalize the selected source tier."
         }
       ],
-      "filters": ["Retain only unambiguous host-faction pricing groups."],
+      "filters": [
+        "Retain only unambiguous host-faction pricing groups."
+      ],
       "precedence": [],
       "consumers": [
         "tools/src/mfm/seed-units.ts#buildSeedUnit",
@@ -378,7 +388,9 @@
           "operation": "Normalize the selected source tier."
         }
       ],
-      "filters": ["Retain only unambiguous host-faction pricing groups."],
+      "filters": [
+        "Retain only unambiguous host-faction pricing groups."
+      ],
       "precedence": [],
       "consumers": [
         "tools/src/mfm/seed-units.ts#buildSeedUnit",
@@ -426,7 +438,9 @@
           "operation": "Normalize the selected source tier."
         }
       ],
-      "filters": ["Retain only unambiguous host-faction pricing groups."],
+      "filters": [
+        "Retain only unambiguous host-faction pricing groups."
+      ],
       "precedence": [],
       "consumers": [
         "tools/src/mfm/seed-units.ts#buildSeedUnit",
@@ -474,7 +488,9 @@
           "operation": "Normalize the selected source tier."
         }
       ],
-      "filters": ["Retain only unambiguous host-faction pricing groups."],
+      "filters": [
+        "Retain only unambiguous host-faction pricing groups."
+      ],
       "precedence": [],
       "consumers": [
         "tools/src/mfm/seed-units.ts#buildSeedUnit",
@@ -522,7 +538,9 @@
           "operation": "Normalize the selected source tier."
         }
       ],
-      "filters": ["Retain only unambiguous host-faction pricing groups."],
+      "filters": [
+        "Retain only unambiguous host-faction pricing groups."
+      ],
       "precedence": [],
       "consumers": [
         "tools/src/mfm/seed-units.ts#buildSeedUnit",
@@ -533,7 +551,9 @@
     "/attachment_role": {
       "provenance": "derived",
       "coverage": "implemented",
-      "sources": ["data.datasheet_bodyguard_group.bodyguardType"],
+      "sources": [
+        "data.datasheet_bodyguard_group.bodyguardType"
+      ],
       "joins": [
         {
           "relation": "datasheet_bodyguard_group.datasheetId",
@@ -550,14 +570,20 @@
       "filters": [
         "Exclude Combat Patrol datasheets; scope groups to the current datasheet."
       ],
-      "precedence": ["Leader wins over support for mixed-role source rows."],
-      "consumers": ["tools/src/mfm/attachment.ts#runAttachmentRoles"],
+      "precedence": [
+        "Leader wins over support for mixed-role source rows."
+      ],
+      "consumers": [
+        "tools/src/mfm/attachment.ts#runAttachmentRoles"
+      ],
       "reason": "Attachment role is derived from the authoritative bodyguard-group role with the documented leader-wins flattening rule."
     },
     "/base_size_mm": {
       "provenance": "derived",
       "coverage": "partial",
-      "sources": ["data.datasheet.localisations.*.baseSize"],
+      "sources": [
+        "data.datasheet.localisations.*.baseSize"
+      ],
       "joins": [],
       "transforms": [
         {
@@ -571,13 +597,17 @@
       "precedence": [
         "A dump-parsed value overrides every authored value at unit and model level, except an authored value within 1 mm on the same shape, which is kept (the GW app rounds oval dimensions)."
       ],
-      "consumers": ["tools/src/mfm/base-sizes.ts#runBaseSizes"],
+      "consumers": [
+        "tools/src/mfm/base-sizes.ts#runBaseSizes"
+      ],
       "reason": "runBaseSizes makes the dump baseSize authoritative for the representative base of confident round/oval datasheets; categories, bare lists, and sub-millimetre rounding ties remain authored, so coverage is partial."
     },
     "/base_size_mm/diameter": {
       "provenance": "derived",
       "coverage": "partial",
-      "sources": ["data.datasheet.localisations.*.baseSize"],
+      "sources": [
+        "data.datasheet.localisations.*.baseSize"
+      ],
       "joins": [],
       "transforms": [
         {
@@ -591,13 +621,17 @@
       "precedence": [
         "A dump-parsed value overrides every authored value at unit and model level, except an authored value within 1 mm on the same shape, which is kept (the GW app rounds oval dimensions)."
       ],
-      "consumers": ["tools/src/mfm/base-sizes.ts#runBaseSizes"],
+      "consumers": [
+        "tools/src/mfm/base-sizes.ts#runBaseSizes"
+      ],
       "reason": "runBaseSizes makes the dump baseSize authoritative for the representative base of confident round/oval datasheets; categories, bare lists, and sub-millimetre rounding ties remain authored, so coverage is partial."
     },
     "/base_size_mm/draft": {
       "provenance": "derived",
       "coverage": "partial",
-      "sources": ["data.datasheet.localisations.*.baseSize"],
+      "sources": [
+        "data.datasheet.localisations.*.baseSize"
+      ],
       "joins": [],
       "transforms": [
         {
@@ -611,13 +645,17 @@
       "precedence": [
         "A dump-parsed value overrides every authored value at unit and model level, except an authored value within 1 mm on the same shape, which is kept (the GW app rounds oval dimensions)."
       ],
-      "consumers": ["tools/src/mfm/base-sizes.ts#runBaseSizes"],
+      "consumers": [
+        "tools/src/mfm/base-sizes.ts#runBaseSizes"
+      ],
       "reason": "runBaseSizes makes the dump baseSize authoritative for the representative base of confident round/oval datasheets; categories, bare lists, and sub-millimetre rounding ties remain authored, so coverage is partial."
     },
     "/base_size_mm/length": {
       "provenance": "derived",
       "coverage": "partial",
-      "sources": ["data.datasheet.localisations.*.baseSize"],
+      "sources": [
+        "data.datasheet.localisations.*.baseSize"
+      ],
       "joins": [],
       "transforms": [
         {
@@ -631,13 +669,17 @@
       "precedence": [
         "A dump-parsed value overrides every authored value at unit and model level, except an authored value within 1 mm on the same shape, which is kept (the GW app rounds oval dimensions)."
       ],
-      "consumers": ["tools/src/mfm/base-sizes.ts#runBaseSizes"],
+      "consumers": [
+        "tools/src/mfm/base-sizes.ts#runBaseSizes"
+      ],
       "reason": "runBaseSizes makes the dump baseSize authoritative for the representative base of confident round/oval datasheets; categories, bare lists, and sub-millimetre rounding ties remain authored, so coverage is partial."
     },
     "/base_size_mm/shape": {
       "provenance": "derived",
       "coverage": "partial",
-      "sources": ["data.datasheet.localisations.*.baseSize"],
+      "sources": [
+        "data.datasheet.localisations.*.baseSize"
+      ],
       "joins": [],
       "transforms": [
         {
@@ -651,13 +693,17 @@
       "precedence": [
         "A dump-parsed value overrides every authored value at unit and model level, except an authored value within 1 mm on the same shape, which is kept (the GW app rounds oval dimensions)."
       ],
-      "consumers": ["tools/src/mfm/base-sizes.ts#runBaseSizes"],
+      "consumers": [
+        "tools/src/mfm/base-sizes.ts#runBaseSizes"
+      ],
       "reason": "runBaseSizes makes the dump baseSize authoritative for the representative base of confident round/oval datasheets; categories, bare lists, and sub-millimetre rounding ties remain authored, so coverage is partial."
     },
     "/base_size_mm/size": {
       "provenance": "unresolved-candidate",
       "coverage": "not-applicable",
-      "sources": ["data.datasheet.localisations.*.baseSize"],
+      "sources": [
+        "data.datasheet.localisations.*.baseSize"
+      ],
       "joins": [],
       "transforms": [],
       "filters": [],
@@ -668,7 +714,9 @@
     "/base_size_mm/width": {
       "provenance": "derived",
       "coverage": "partial",
-      "sources": ["data.datasheet.localisations.*.baseSize"],
+      "sources": [
+        "data.datasheet.localisations.*.baseSize"
+      ],
       "joins": [],
       "transforms": [
         {
@@ -682,7 +730,9 @@
       "precedence": [
         "A dump-parsed value overrides every authored value at unit and model level, except an authored value within 1 mm on the same shape, which is kept (the GW app rounds oval dimensions)."
       ],
-      "consumers": ["tools/src/mfm/base-sizes.ts#runBaseSizes"],
+      "consumers": [
+        "tools/src/mfm/base-sizes.ts#runBaseSizes"
+      ],
       "reason": "runBaseSizes makes the dump baseSize authoritative for the representative base of confident round/oval datasheets; categories, bare lists, and sub-millimetre rounding ties remain authored, so coverage is partial."
     },
     "/conditional_keywords": {
@@ -827,7 +877,9 @@
     "/external_refs": {
       "provenance": "derived",
       "coverage": "implemented",
-      "sources": ["data.datasheet.id"],
+      "sources": [
+        "data.datasheet.id"
+      ],
       "joins": [],
       "transforms": [
         {
@@ -850,7 +902,9 @@
     "/external_refs/*": {
       "provenance": "derived",
       "coverage": "implemented",
-      "sources": ["data.datasheet.id"],
+      "sources": [
+        "data.datasheet.id"
+      ],
       "joins": [],
       "transforms": [
         {
@@ -858,8 +912,12 @@
           "operation": "Create one unique namespace/id pair."
         }
       ],
-      "filters": ["Only exact routed unit matches."],
-      "precedence": ["Additive; exact duplicate pairs are ignored."],
+      "filters": [
+        "Only exact routed unit matches."
+      ],
+      "precedence": [
+        "Additive; exact duplicate pairs are ignored."
+      ],
       "consumers": [
         "tools/src/mfm/external-refs.ts#runMfmExternalRefs",
         "tools/src/mfm/seed-units.ts#buildSeedUnit"
@@ -869,10 +927,14 @@
     "/external_refs/*/id": {
       "provenance": "direct",
       "coverage": "implemented",
-      "sources": ["data.datasheet.id"],
+      "sources": [
+        "data.datasheet.id"
+      ],
       "joins": [],
       "transforms": [],
-      "filters": ["Only exact routed unit matches."],
+      "filters": [
+        "Only exact routed unit matches."
+      ],
       "precedence": [],
       "consumers": [
         "tools/src/mfm/external-refs.ts#runMfmExternalRefs",
@@ -883,7 +945,9 @@
     "/external_refs/*/namespace": {
       "provenance": "derived",
       "coverage": "implemented",
-      "sources": ["data.datasheet.id"],
+      "sources": [
+        "data.datasheet.id"
+      ],
       "joins": [],
       "transforms": [
         {
@@ -929,7 +993,9 @@
         "Prefer publication ownership; shared-roster filing may select the parent repository directory."
       ],
       "precedence": [],
-      "consumers": ["tools/src/mfm/seed-units.ts#buildSeedUnit"],
+      "consumers": [
+        "tools/src/mfm/seed-units.ts#buildSeedUnit"
+      ],
       "reason": "Faction ownership follows the datasheet publication, never datasheet applicability overlays."
     },
     "/faction_keywords": {
@@ -959,7 +1025,9 @@
       ],
       "filters": [],
       "precedence": [],
-      "consumers": ["tools/src/mfm/seed-units.ts#buildSeedUnit"],
+      "consumers": [
+        "tools/src/mfm/seed-units.ts#buildSeedUnit"
+      ],
       "reason": "Faction keywords are applicability overlays and do not replace publication ownership."
     },
     "/faction_keywords/*": {
@@ -989,13 +1057,17 @@
       ],
       "filters": [],
       "precedence": [],
-      "consumers": ["tools/src/mfm/seed-units.ts#buildSeedUnit"],
+      "consumers": [
+        "tools/src/mfm/seed-units.ts#buildSeedUnit"
+      ],
       "reason": "Faction keywords are applicability overlays and do not replace publication ownership."
     },
     "/game_modes": {
       "provenance": "derived",
       "coverage": "implemented",
-      "sources": ["data.publication.isCombatPatrol"],
+      "sources": [
+        "data.publication.isCombatPatrol"
+      ],
       "joins": [
         {
           "relation": "datasheet.publicationId",
@@ -1011,13 +1083,17 @@
       ],
       "filters": [],
       "precedence": [],
-      "consumers": ["tools/src/mfm/seed-units.ts#buildSeedUnit"],
+      "consumers": [
+        "tools/src/mfm/seed-units.ts#buildSeedUnit"
+      ],
       "reason": "Combat Patrol publication state derives the unit game-mode reference."
     },
     "/game_modes/*": {
       "provenance": "derived",
       "coverage": "implemented",
-      "sources": ["data.publication.isCombatPatrol"],
+      "sources": [
+        "data.publication.isCombatPatrol"
+      ],
       "joins": [
         {
           "relation": "datasheet.publicationId",
@@ -1033,7 +1109,9 @@
       ],
       "filters": [],
       "precedence": [],
-      "consumers": ["tools/src/mfm/seed-units.ts#buildSeedUnit"],
+      "consumers": [
+        "tools/src/mfm/seed-units.ts#buildSeedUnit"
+      ],
       "reason": "Combat Patrol publication state derives the unit game-mode reference."
     },
     "/game_version": {
@@ -1044,7 +1122,9 @@
       "transforms": [],
       "filters": [],
       "precedence": [],
-      "consumers": ["tools/src/mfm/seed-units.ts#buildSeedUnit"],
+      "consumers": [
+        "tools/src/mfm/seed-units.ts#buildSeedUnit"
+      ],
       "reason": "Game version is repository release context, not inferred from dump metadata."
     },
     "/game_version/dataslate": {
@@ -1055,7 +1135,9 @@
       "transforms": [],
       "filters": [],
       "precedence": [],
-      "consumers": ["tools/src/mfm/seed-units.ts#buildSeedUnit"],
+      "consumers": [
+        "tools/src/mfm/seed-units.ts#buildSeedUnit"
+      ],
       "reason": "Game version is repository release context, not inferred from dump metadata."
     },
     "/game_version/edition": {
@@ -1066,13 +1148,17 @@
       "transforms": [],
       "filters": [],
       "precedence": [],
-      "consumers": ["tools/src/mfm/seed-units.ts#buildSeedUnit"],
+      "consumers": [
+        "tools/src/mfm/seed-units.ts#buildSeedUnit"
+      ],
       "reason": "Game version is repository release context, not inferred from dump metadata."
     },
     "/id": {
       "provenance": "derived",
       "coverage": "implemented",
-      "sources": ["data.datasheet.localisations.*.name"],
+      "sources": [
+        "data.datasheet.localisations.*.name"
+      ],
       "joins": [],
       "transforms": [
         {
@@ -1084,13 +1170,18 @@
         "Use the selected non-Legends datasheet in the resolved faction directory."
       ],
       "precedence": [],
-      "consumers": ["tools/src/mfm/seed-units.ts#buildSeedUnit"],
+      "consumers": [
+        "tools/src/mfm/seed-units.ts#buildSeedUnit"
+      ],
       "reason": "The unit id is deterministically slugged from the authoritative datasheet name."
     },
     "/is_legend": {
       "provenance": "derived",
       "coverage": "implemented",
-      "sources": ["data.datasheet.isLegends", "data.publication.isLegends"],
+      "sources": [
+        "data.datasheet.isLegends",
+        "data.publication.isLegends"
+      ],
       "joins": [
         {
           "relation": "datasheet.publicationId",
@@ -1144,7 +1235,9 @@
       ],
       "filters": [],
       "precedence": [],
-      "consumers": ["tools/src/mfm/seed-units.ts#buildSeedUnit"],
+      "consumers": [
+        "tools/src/mfm/seed-units.ts#buildSeedUnit"
+      ],
       "reason": "Unit keywords are derived from miniature keyword assignments."
     },
     "/keywords/*": {
@@ -1179,7 +1272,9 @@
       ],
       "filters": [],
       "precedence": [],
-      "consumers": ["tools/src/mfm/seed-units.ts#buildSeedUnit"],
+      "consumers": [
+        "tools/src/mfm/seed-units.ts#buildSeedUnit"
+      ],
       "reason": "Unit keywords are derived from miniature keyword assignments."
     },
     "/model_count": {
@@ -1212,9 +1307,13 @@
           "operation": "Aggregate composition row minima and maxima into the unit envelope."
         }
       ],
-      "filters": ["Use buildable compositions for the current datasheet."],
+      "filters": [
+        "Use buildable compositions for the current datasheet."
+      ],
       "precedence": [],
-      "consumers": ["tools/src/mfm/seed-units.ts#buildSeedUnit"],
+      "consumers": [
+        "tools/src/mfm/seed-units.ts#buildSeedUnit"
+      ],
       "reason": "Model-count bounds are aggregated from authoritative composition rows."
     },
     "/model_count/max": {
@@ -1247,9 +1346,13 @@
           "operation": "Aggregate composition row minima and maxima into the unit envelope."
         }
       ],
-      "filters": ["Use buildable compositions for the current datasheet."],
+      "filters": [
+        "Use buildable compositions for the current datasheet."
+      ],
       "precedence": [],
-      "consumers": ["tools/src/mfm/seed-units.ts#buildSeedUnit"],
+      "consumers": [
+        "tools/src/mfm/seed-units.ts#buildSeedUnit"
+      ],
       "reason": "Model-count bounds are aggregated from authoritative composition rows."
     },
     "/max_model_count": {
@@ -1304,20 +1407,30 @@
           "operation": "Aggregate composition row minima and maxima into the unit envelope."
         }
       ],
-      "filters": ["Use buildable compositions for the current datasheet."],
+      "filters": [
+        "Use buildable compositions for the current datasheet."
+      ],
       "precedence": [],
-      "consumers": ["tools/src/mfm/seed-units.ts#buildSeedUnit"],
+      "consumers": [
+        "tools/src/mfm/seed-units.ts#buildSeedUnit"
+      ],
       "reason": "Model-count bounds are aggregated from authoritative composition rows."
     },
     "/name": {
       "provenance": "direct",
       "coverage": "implemented",
-      "sources": ["data.datasheet.localisations.*.name"],
+      "sources": [
+        "data.datasheet.localisations.*.name"
+      ],
       "joins": [],
       "transforms": [],
-      "filters": ["Select the trimmed English localisation."],
+      "filters": [
+        "Select the trimmed English localisation."
+      ],
       "precedence": [],
-      "consumers": ["tools/src/mfm/seed-units.ts#buildSeedUnit"],
+      "consumers": [
+        "tools/src/mfm/seed-units.ts#buildSeedUnit"
+      ],
       "reason": "The display name comes directly from the selected datasheet localisation."
     },
     "/points": {
@@ -1701,7 +1814,9 @@
     "/points_provisional": {
       "provenance": "derived",
       "coverage": "implemented",
-      "sources": ["data.unit_composition.points"],
+      "sources": [
+        "data.unit_composition.points"
+      ],
       "joins": [
         {
           "relation": "unit_composition.datasheetId",
@@ -1717,7 +1832,9 @@
       ],
       "filters": [],
       "precedence": [],
-      "consumers": ["tools/src/mfm/seed-units.ts#buildSeedUnit"],
+      "consumers": [
+        "tools/src/mfm/seed-units.ts#buildSeedUnit"
+      ],
       "reason": "The provisional flag records whether the authoritative pricing graph could be resolved without ambiguity."
     },
     "/profiles": {
@@ -1744,7 +1861,9 @@
         "Ignore hidden stat lines and deduplicate identical visible profiles."
       ],
       "precedence": [],
-      "consumers": ["tools/src/mfm/seed-units.ts#buildSeedUnit"],
+      "consumers": [
+        "tools/src/mfm/seed-units.ts#buildSeedUnit"
+      ],
       "reason": "Profiles are derived from visible miniature stat lines."
     },
     "/profiles/*": {
@@ -1771,13 +1890,17 @@
         "Ignore hidden stat lines and deduplicate identical visible profiles."
       ],
       "precedence": [],
-      "consumers": ["tools/src/mfm/seed-units.ts#buildSeedUnit"],
+      "consumers": [
+        "tools/src/mfm/seed-units.ts#buildSeedUnit"
+      ],
       "reason": "Profiles are derived from visible miniature stat lines."
     },
     "/profiles/*/Ld": {
       "provenance": "derived",
       "coverage": "implemented",
-      "sources": ["data.miniature.leadership"],
+      "sources": [
+        "data.miniature.leadership"
+      ],
       "joins": [
         {
           "relation": "miniature.datasheetId",
@@ -1795,13 +1918,17 @@
         "Only visible miniature stat lines for the current datasheet."
       ],
       "precedence": [],
-      "consumers": ["tools/src/mfm/seed-units.ts#buildSeedUnit"],
+      "consumers": [
+        "tools/src/mfm/seed-units.ts#buildSeedUnit"
+      ],
       "reason": "The profile value is parsed from the matching miniature source field."
     },
     "/profiles/*/M": {
       "provenance": "derived",
       "coverage": "implemented",
-      "sources": ["data.miniature.movement"],
+      "sources": [
+        "data.miniature.movement"
+      ],
       "joins": [
         {
           "relation": "miniature.datasheetId",
@@ -1819,13 +1946,17 @@
         "Only visible miniature stat lines for the current datasheet."
       ],
       "precedence": [],
-      "consumers": ["tools/src/mfm/seed-units.ts#buildSeedUnit"],
+      "consumers": [
+        "tools/src/mfm/seed-units.ts#buildSeedUnit"
+      ],
       "reason": "The profile value is parsed from the matching miniature source field."
     },
     "/profiles/*/OC": {
       "provenance": "derived",
       "coverage": "implemented",
-      "sources": ["data.miniature.objectiveControl"],
+      "sources": [
+        "data.miniature.objectiveControl"
+      ],
       "joins": [
         {
           "relation": "miniature.datasheetId",
@@ -1843,13 +1974,17 @@
         "Only visible miniature stat lines for the current datasheet."
       ],
       "precedence": [],
-      "consumers": ["tools/src/mfm/seed-units.ts#buildSeedUnit"],
+      "consumers": [
+        "tools/src/mfm/seed-units.ts#buildSeedUnit"
+      ],
       "reason": "The profile value is parsed from the matching miniature source field."
     },
     "/profiles/*/Sv": {
       "provenance": "derived",
       "coverage": "implemented",
-      "sources": ["data.miniature.save"],
+      "sources": [
+        "data.miniature.save"
+      ],
       "joins": [
         {
           "relation": "miniature.datasheetId",
@@ -1867,13 +2002,17 @@
         "Only visible miniature stat lines for the current datasheet."
       ],
       "precedence": [],
-      "consumers": ["tools/src/mfm/seed-units.ts#buildSeedUnit"],
+      "consumers": [
+        "tools/src/mfm/seed-units.ts#buildSeedUnit"
+      ],
       "reason": "The profile value is parsed from the matching miniature source field."
     },
     "/profiles/*/T": {
       "provenance": "derived",
       "coverage": "implemented",
-      "sources": ["data.miniature.toughness"],
+      "sources": [
+        "data.miniature.toughness"
+      ],
       "joins": [
         {
           "relation": "miniature.datasheetId",
@@ -1891,13 +2030,17 @@
         "Only visible miniature stat lines for the current datasheet."
       ],
       "precedence": [],
-      "consumers": ["tools/src/mfm/seed-units.ts#buildSeedUnit"],
+      "consumers": [
+        "tools/src/mfm/seed-units.ts#buildSeedUnit"
+      ],
       "reason": "The profile value is parsed from the matching miniature source field."
     },
     "/profiles/*/W": {
       "provenance": "derived",
       "coverage": "implemented",
-      "sources": ["data.miniature.wounds"],
+      "sources": [
+        "data.miniature.wounds"
+      ],
       "joins": [
         {
           "relation": "miniature.datasheetId",
@@ -1915,13 +2058,17 @@
         "Only visible miniature stat lines for the current datasheet."
       ],
       "precedence": [],
-      "consumers": ["tools/src/mfm/seed-units.ts#buildSeedUnit"],
+      "consumers": [
+        "tools/src/mfm/seed-units.ts#buildSeedUnit"
+      ],
       "reason": "The profile value is parsed from the matching miniature source field."
     },
     "/profiles/*/invuln_sv": {
       "provenance": "derived",
       "coverage": "partial",
-      "sources": ["data.invulnerable_save.save"],
+      "sources": [
+        "data.invulnerable_save.save"
+      ],
       "joins": [
         {
           "relation": "invulnerable_save.datasheetId",
@@ -1950,7 +2097,9 @@
     "/profiles/*/invuln_sv_melee": {
       "provenance": "derived",
       "coverage": "partial",
-      "sources": ["data.invulnerable_save.meleeSave"],
+      "sources": [
+        "data.invulnerable_save.meleeSave"
+      ],
       "joins": [
         {
           "relation": "invulnerable_save.datasheetId",
@@ -1979,7 +2128,9 @@
     "/profiles/*/invuln_sv_ranged": {
       "provenance": "derived",
       "coverage": "partial",
-      "sources": ["data.invulnerable_save.rangedSave"],
+      "sources": [
+        "data.invulnerable_save.rangedSave"
+      ],
       "joins": [
         {
           "relation": "invulnerable_save.datasheetId",
@@ -2008,7 +2159,9 @@
     "/profiles/*/name": {
       "provenance": "derived",
       "coverage": "implemented",
-      "sources": ["data.miniature.localisations.*.name"],
+      "sources": [
+        "data.miniature.localisations.*.name"
+      ],
       "joins": [
         {
           "relation": "miniature.datasheetId",
@@ -2026,7 +2179,9 @@
         "Only visible miniature stat lines for the current datasheet."
       ],
       "precedence": [],
-      "consumers": ["tools/src/mfm/seed-units.ts#buildSeedUnit"],
+      "consumers": [
+        "tools/src/mfm/seed-units.ts#buildSeedUnit"
+      ],
       "reason": "The profile value is parsed from the matching miniature source field."
     },
     "/role": {
@@ -2063,7 +2218,9 @@
         "Union keywords across visible and hidden miniatures for the current datasheet."
       ],
       "precedence": [],
-      "consumers": ["tools/src/mfm/seed-units.ts#buildSeedUnit"],
+      "consumers": [
+        "tools/src/mfm/seed-units.ts#buildSeedUnit"
+      ],
       "reason": "Role is derived from the datasheet miniature keyword vocabulary."
     },
     "/transport_capacity": {
@@ -2159,7 +2316,9 @@
       "precedence": [
         "Use the tightest structurally supported cap for overlapping source limits."
       ],
-      "consumers": ["tools/src/mfm/wargear.ts#runWargearBudgets"],
+      "consumers": [
+        "tools/src/mfm/wargear.ts#runWargearBudgets"
+      ],
       "reason": "Budget coverage is partial because several cataloged all-model and alternate choice shapes remain intentionally unimplemented."
     },
     "/wargear_budgets/*": {
@@ -2189,7 +2348,9 @@
       "precedence": [
         "Use the tightest structurally supported cap for overlapping source limits."
       ],
-      "consumers": ["tools/src/mfm/wargear.ts#runWargearBudgets"],
+      "consumers": [
+        "tools/src/mfm/wargear.ts#runWargearBudgets"
+      ],
       "reason": "Budget coverage is partial because several cataloged all-model and alternate choice shapes remain intentionally unimplemented."
     },
     "/wargear_budgets/*/count": {
@@ -2219,7 +2380,9 @@
       "precedence": [
         "Use the tightest structurally supported cap for overlapping source limits."
       ],
-      "consumers": ["tools/src/mfm/wargear.ts#runWargearBudgets"],
+      "consumers": [
+        "tools/src/mfm/wargear.ts#runWargearBudgets"
+      ],
       "reason": "Budget coverage is partial because several cataloged all-model and alternate choice shapes remain intentionally unimplemented."
     },
     "/wargear_budgets/*/items": {
@@ -2249,7 +2412,9 @@
       "precedence": [
         "Use the tightest structurally supported cap for overlapping source limits."
       ],
-      "consumers": ["tools/src/mfm/wargear.ts#runWargearBudgets"],
+      "consumers": [
+        "tools/src/mfm/wargear.ts#runWargearBudgets"
+      ],
       "reason": "Budget coverage is partial because several cataloged all-model and alternate choice shapes remain intentionally unimplemented."
     },
     "/wargear_budgets/*/items/*": {
@@ -2279,7 +2444,9 @@
       "precedence": [
         "Use the tightest structurally supported cap for overlapping source limits."
       ],
-      "consumers": ["tools/src/mfm/wargear.ts#runWargearBudgets"],
+      "consumers": [
+        "tools/src/mfm/wargear.ts#runWargearBudgets"
+      ],
       "reason": "Budget coverage is partial because several cataloged all-model and alternate choice shapes remain intentionally unimplemented."
     },
     "/wargear_budgets/*/per_models": {
@@ -2309,7 +2476,9 @@
       "precedence": [
         "Use the tightest structurally supported cap for overlapping source limits."
       ],
-      "consumers": ["tools/src/mfm/wargear.ts#runWargearBudgets"],
+      "consumers": [
+        "tools/src/mfm/wargear.ts#runWargearBudgets"
+      ],
       "reason": "Budget coverage is partial because several cataloged all-model and alternate choice shapes remain intentionally unimplemented."
     },
     "/wargear_budgets/*/duplicate_limit": {
@@ -2369,7 +2538,9 @@
       "precedence": [
         "Per-item source prices override no inferred free default."
       ],
-      "consumers": ["tools/src/mfm/wargear.ts#runWargearCosts"],
+      "consumers": [
+        "tools/src/mfm/wargear.ts#runWargearCosts"
+      ],
       "reason": "Per-item costs come from priced source options after supported loadout resolution."
     },
     "/wargear_costs/*": {
@@ -2396,7 +2567,9 @@
       "precedence": [
         "Per-item source prices override no inferred free default."
       ],
-      "consumers": ["tools/src/mfm/wargear.ts#runWargearCosts"],
+      "consumers": [
+        "tools/src/mfm/wargear.ts#runWargearCosts"
+      ],
       "reason": "Per-item costs come from priced source options after supported loadout resolution."
     },
     "/wargear_costs/*/cost": {
@@ -2423,7 +2596,9 @@
       "precedence": [
         "Per-item source prices override no inferred free default."
       ],
-      "consumers": ["tools/src/mfm/wargear.ts#runWargearCosts"],
+      "consumers": [
+        "tools/src/mfm/wargear.ts#runWargearCosts"
+      ],
       "reason": "Per-item costs come from priced source options after supported loadout resolution."
     },
     "/wargear_costs/*/item_id": {
@@ -2450,7 +2625,9 @@
       "precedence": [
         "Per-item source prices override no inferred free default."
       ],
-      "consumers": ["tools/src/mfm/wargear.ts#runWargearCosts"],
+      "consumers": [
+        "tools/src/mfm/wargear.ts#runWargearCosts"
+      ],
       "reason": "Per-item costs come from priced source options after supported loadout resolution."
     },
     "/weapon_ids": {
@@ -2883,35 +3060,35 @@
       "candidate_pointer": null,
       "reason": "Datasheet banner artwork URL; artwork is never published.",
       "classification": "presentation",
-      "spread": "1174 rows, 1174 values (0 null/absent): string, 1170 distinct"
+      "spread": "1181 rows, 1181 values (0 null/absent): string, 1177 distinct"
     },
     {
       "source": "data.datasheet.rowImage",
       "candidate_pointer": null,
       "reason": "Datasheet list-row artwork URL; artwork is never published.",
       "classification": "presentation",
-      "spread": "1174 rows, 1174 values (0 null/absent): string, 1166 distinct"
+      "spread": "1181 rows, 1181 values (0 null/absent): string, 1173 distinct"
     },
     {
       "source": "data.datasheet.localisations.*.lore",
       "candidate_pointer": null,
       "reason": "Datasheet flavour text, GW prose kept in the dump.",
       "classification": "prose",
-      "spread": "1174 rows, 4086 values (3250 null/absent): string, 818 distinct"
+      "spread": "1181 rows, 4142 values (3306 null/absent): string, 818 distinct"
     },
     {
       "source": "data.datasheet.localisations.*.unitComposition",
       "candidate_pointer": "/model_count",
       "reason": "Unit composition text, GW prose; unit_composition tables carry the counts.",
       "classification": "prose",
-      "spread": "1174 rows, 4086 values (0 null/absent): string, 3933 distinct"
+      "spread": "1181 rows, 4142 values (0 null/absent): string, 3981 distinct"
     },
     {
       "source": "data.invulnerable_save.localisations.*.rules",
       "candidate_pointer": "/profiles/*/invuln_sv",
       "reason": "Invulnerable-save caveats on 56 rows (11 distinct texts); gear-projection.ts only normalizes a reviewed attack-scope form.",
       "classification": "prose",
-      "spread": "664 rows, 664 values (608 null/absent): string, 11 distinct"
+      "spread": "668 rows, 668 values (612 null/absent): string, 11 distinct"
     }
   ]
 }

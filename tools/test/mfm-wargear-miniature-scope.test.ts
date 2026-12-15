@@ -186,6 +186,12 @@ describe.skipIf(!fs.existsSync(DEFAULT_DUMP_PATH))("per-model Enhancement exclus
       })
       .sort();
     expect(flagged).toEqual([
+      "acastus-knight-asterius/Acastus Knight Asterius",
+      "acastus-knight-porphyrion/Acastus Knight Porphyrion",
+      "chaos-acastus-knight-asterius/Chaos Acastus Knight Asterius",
+      "chaos-acastus-knight-porphyrion/Chaos Acastus Knight Porphyrion",
+      "damned-legionnaires/Legionnaire",
+      "damned-legionnaires/Legionnaire Sergeant",
       "exalted-flamer/Exalted Flamer",
       "ogryn-bodyguard/Ogryn Bodyguard",
       "sir-hekhtur/Sir Hekhtur",
@@ -220,7 +226,7 @@ describe.skipIf(!fs.existsSync(DEFAULT_DUMP_PATH))("per-model Warlord flags over
     const supreme = rowsWith("is_supreme_commander");
     expect(cannot).toEqual(dumpNames(dump, "cannotBeWarlord"));
     expect(supreme).toEqual(dumpNames(dump, "isSupremeCommander"));
-    expect(cannot.length).toBe(29);
+    expect(cannot.length).toBe(28);
     expect(supreme).toContain("Szarekh");
     // Only Titan datasheets carry canBeNonCharacterWarlord.
     const nonCharacter = rowsWith("can_be_non_character_warlord");

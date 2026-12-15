@@ -36,7 +36,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -73,7 +73,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -119,7 +119,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -152,7 +152,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -195,7 +195,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -214,11 +214,11 @@
     "type": "ranged",
     "profiles": [
       {
-        "name": "Standard",
+        "name": "standard",
         "range": 36,
         "stats": {
           "A": "D6+3",
-          "S": 8,
+          "S": 9,
           "AP": -2,
           "D": 2,
           "BS": 3
@@ -230,11 +230,11 @@
         ]
       },
       {
-        "name": "Supercharge",
+        "name": "supercharge",
         "range": 36,
         "stats": {
           "A": "D6+3",
-          "S": 9,
+          "S": 10,
           "AP": -3,
           "D": 3,
           "BS": 3
@@ -251,7 +251,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -294,7 +294,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -337,7 +337,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -359,16 +359,13 @@
         "name": "Acheron flame cannon",
         "range": 18,
         "stats": {
-          "A": "2D6",
-          "S": 8,
-          "AP": -1,
+          "A": "D6+6",
+          "S": 10,
+          "AP": -2,
           "D": 2,
           "BS": null
         },
         "keywords": [
-          {
-            "keyword_id": "ignores-cover"
-          },
           {
             "keyword_id": "torrent"
           }
@@ -377,7 +374,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -420,7 +417,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -439,25 +436,25 @@
     "type": "melee",
     "profiles": [
       {
-        "name": "Sweep",
+        "name": "strike",
         "range": "Melee",
         "stats": {
-          "A": 12,
-          "S": 9,
-          "AP": -3,
-          "D": 2,
+          "A": 5,
+          "S": 14,
+          "AP": -4,
+          "D": 6,
           "WS": 3
         },
         "keywords": []
       },
       {
-        "name": "Strike",
+        "name": "sweep",
         "range": "Melee",
         "stats": {
-          "A": 4,
-          "S": 14,
-          "AP": -4,
-          "D": 6,
+          "A": 15,
+          "S": 9,
+          "AP": -3,
+          "D": 2,
           "WS": 3
         },
         "keywords": []
@@ -465,7 +462,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -508,7 +505,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -541,7 +538,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -585,7 +582,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -618,7 +615,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -666,7 +663,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -696,6 +693,9 @@
         },
         "keywords": [
           {
+            "keyword_id": "ignores-cover"
+          },
+          {
             "keyword_id": "twin-linked"
           }
         ]
@@ -703,7 +703,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -722,25 +722,25 @@
     "type": "melee",
     "profiles": [
       {
-        "name": "Sweep",
+        "name": "strike",
         "range": "Melee",
         "stats": {
-          "A": 12,
-          "S": 9,
-          "AP": -3,
-          "D": 2,
+          "A": 5,
+          "S": 14,
+          "AP": -4,
+          "D": 6,
           "WS": 3
         },
         "keywords": []
       },
       {
-        "name": "Strike",
+        "name": "sweep",
         "range": "Melee",
         "stats": {
-          "A": 4,
-          "S": 14,
-          "AP": -4,
-          "D": 6,
+          "A": 15,
+          "S": 9,
+          "AP": -3,
+          "D": 2,
           "WS": 3
         },
         "keywords": []
@@ -748,7 +748,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -788,7 +788,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -828,7 +828,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -879,7 +879,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -919,7 +919,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -952,7 +952,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -996,7 +996,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1015,25 +1015,25 @@
     "type": "melee",
     "profiles": [
       {
-        "name": "Sweep",
+        "name": "strike",
         "range": "Melee",
         "stats": {
-          "A": 12,
-          "S": 9,
-          "AP": -3,
-          "D": 2,
+          "A": 5,
+          "S": 14,
+          "AP": -4,
+          "D": 6,
           "WS": 3
         },
         "keywords": []
       },
       {
-        "name": "Strike",
+        "name": "sweep",
         "range": "Melee",
         "stats": {
-          "A": 4,
-          "S": 14,
-          "AP": -4,
-          "D": 6,
+          "A": 15,
+          "S": 9,
+          "AP": -3,
+          "D": 2,
           "WS": 3
         },
         "keywords": []
@@ -1041,12 +1041,16 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
         "namespace": "bsdata",
         "id": "1187-f3db-ea97-bada"
+      },
+      {
+        "namespace": "mfm",
+        "id": "bc529bf7-ca14-4b6f-be60-e6e72603d834"
       },
       {
         "namespace": "mfm",
@@ -1060,25 +1064,25 @@
     "type": "melee",
     "profiles": [
       {
-        "name": "Sweep",
+        "name": "strike",
         "range": "Melee",
         "stats": {
-          "A": 8,
-          "S": 10,
-          "AP": -2,
-          "D": 3,
+          "A": 5,
+          "S": 20,
+          "AP": -3,
+          "D": 8,
           "WS": 3
         },
         "keywords": []
       },
       {
-        "name": "Strike",
+        "name": "sweep",
         "range": "Melee",
         "stats": {
-          "A": 4,
-          "S": 20,
-          "AP": -3,
-          "D": 8,
+          "A": 10,
+          "S": 10,
+          "AP": -2,
+          "D": 3,
           "WS": 3
         },
         "keywords": []
@@ -1086,7 +1090,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1129,7 +1133,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1162,7 +1166,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1202,7 +1206,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1255,7 +1259,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1288,7 +1292,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1359,7 +1363,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1403,7 +1407,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1440,7 +1444,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1487,7 +1491,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1527,7 +1531,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1570,7 +1574,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1603,7 +1607,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1636,7 +1640,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1676,7 +1680,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1721,7 +1725,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1743,16 +1747,13 @@
         "name": "Conflagration cannon",
         "range": 18,
         "stats": {
-          "A": "3D6",
-          "S": 8,
-          "AP": -1,
+          "A": "D6+6",
+          "S": 10,
+          "AP": -2,
           "D": 2,
           "BS": null
         },
         "keywords": [
-          {
-            "keyword_id": "ignores-cover"
-          },
           {
             "keyword_id": "torrent"
           }
@@ -1761,7 +1762,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1801,7 +1802,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1841,7 +1842,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1885,7 +1886,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1928,7 +1929,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1965,7 +1966,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1998,7 +1999,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -2087,7 +2088,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -2106,11 +2107,11 @@
     "type": "ranged",
     "profiles": [
       {
-        "name": "Standard",
-        "range": 48,
+        "name": "standard",
+        "range": 36,
         "stats": {
           "A": "D6+3",
-          "S": 8,
+          "S": 9,
           "AP": -3,
           "D": 2,
           "BS": 3
@@ -2122,11 +2123,11 @@
         ]
       },
       {
-        "name": "Supercharge",
-        "range": 48,
+        "name": "supercharge",
+        "range": 36,
         "stats": {
           "A": "D6+3",
-          "S": 9,
+          "S": 10,
           "AP": -4,
           "D": 3,
           "BS": 3
@@ -2143,7 +2144,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -2180,7 +2181,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -2213,7 +2214,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -2253,7 +2254,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -2293,7 +2294,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -2343,7 +2344,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -2388,7 +2389,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -2432,7 +2433,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -2469,7 +2470,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -2566,7 +2567,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -2625,7 +2626,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -2662,7 +2663,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -2708,7 +2709,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -2753,7 +2754,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -2806,7 +2807,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -2871,7 +2872,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -2924,7 +2925,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -2977,7 +2978,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -3010,7 +3011,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -3043,7 +3044,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -3076,7 +3077,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -3109,7 +3110,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -3142,7 +3143,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -3185,7 +3186,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {

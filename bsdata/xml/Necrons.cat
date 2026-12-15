@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" name="Xenos - Necrons" id="b654-a18a-ea1-3bf2" battleScribeVersion="2.03" gameSystemId="sys-352e-adc2-7639-d610" gameSystemRevision="10505" library="false" revision="10505">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" name="Xenos - Necrons" id="b654-a18a-ea1-3bf2" battleScribeVersion="2.03" gameSystemId="sys-352e-adc2-7639-d610" gameSystemRevision="10600" library="false" revision="10600">
   <categoryEntries>
     <categoryEntry name="Aircraft" id="e338-4fef-195d-1d1e" hidden="false"/>
     <categoryEntry name="Annihilation Barge" id="f733-8fad-fee2-2d31" hidden="false"/>
@@ -143,6 +143,7 @@
   </entryLinks>
   <infoLinks>
     <infoLink name="Reanimation Protocols" id="6fb7-5f03-17de-6b76" hidden="false" targetId="6d84-ef1e-8ab6-e6da" type="rule"/>
+    <infoLink name="Strategic Commander" id="a13e-2701-e7aa-4a9e" hidden="false" targetId="d3e6-a23d-28b1-8624" type="rule"/>
   </infoLinks>
   <sharedSelectionEntries>
     <selectionEntry name="Ghost Ark" id="9928-da6-4e86-ec9f" hidden="false" import="true" type="model">
@@ -546,7 +547,7 @@ This unit is eligible to declare a charge in a turn in which it Fell Back.</char
     </selectionEntry>
     <selectionEntry name="Necron Warriors" id="58e9-5212-f5a6-c12d" hidden="false" import="true" type="unit">
       <modifiers>
-        <modifier field="51b2-306e-1021-d207" type="set" value="190">
+        <modifier field="51b2-306e-1021-d207" type="set" value="180">
           <conditions>
             <condition childId="model" field="selections" includeChildSelections="true" scope="58e9-5212-f5a6-c12d" shared="true" type="atLeast" value="11"/>
           </conditions>
@@ -704,7 +705,7 @@ This unit is eligible to declare a charge in a turn in which it Fell Back.</char
         <entryLink name="Enhancements" id="b08c-068a-23e2-c009" hidden="false" import="true" targetId="36bc-923c-451c-0297" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="85"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="80"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Canoptek Macrocytes" id="97d7-4b22-46b7-dae0" hidden="false" import="true" type="unit">
@@ -1140,14 +1141,15 @@ This unit is eligible to declare a charge in a turn in which it Fell Back.</char
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">This unit gains the Leader ability.</characteristic>
           </characteristics>
         </profile>
-        <profile name="My Will Be Done" id="ac8a-412c-4fc3-8e3d" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
+        <profile name="Tactical Leader (Once per battle round, per army)" id="7d9d-658e-a00f-c607" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">When this model's unit is targeted with a Stratagem, you can use this ability, once per battle round per army, while this unit has the My Will Be Done ability, reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Nothing happens.</characteristic>
           </characteristics>
         </profile>
       </profiles>
       <infoLinks>
         <infoLink name="Reanimation Protocols" id="7c92-154e-5d49-b095" hidden="false" targetId="6d84-ef1e-8ab6-e6da" type="rule"/>
+        <infoLink name="Strategic Commander" id="9fca-8e92-a8b9-73d2" hidden="false" targetId="d3e6-a23d-28b1-8624" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Character" id="edd4-4ee1-06ee-b7a1" hidden="false" primary="true" targetId="9cfd-1c32-585f-7d5c"/>
@@ -1471,12 +1473,12 @@ Applies to: NECRONS units.</characteristic>
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="130"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="125"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Immortals" id="f81-b23c-e183-39d7" hidden="false" import="true" type="unit">
       <modifiers>
-        <modifier field="51b2-306e-1021-d207" type="set" value="130">
+        <modifier field="51b2-306e-1021-d207" type="set" value="120">
           <conditions>
             <condition childId="model" field="selections" includeChildSelections="true" scope="f81-b23c-e183-39d7" shared="true" type="atLeast" value="6"/>
           </conditions>
@@ -3230,11 +3232,6 @@ While making attacks made with gauss destructor against MONSTER or VEHICLE targe
             <characteristic name="Base" typeId="nr-base-size">40mm</characteristic>
           </characteristics>
         </profile>
-        <profile name="Grand Strategist" id="d4dc-ede2-39bb-e47e" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
-          <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">At the start of your Command phase, while this model is on the battlefield, you gain 1 CP.</characteristic>
-          </characteristics>
-        </profile>
         <profile name="Leader" id="4a9a-fd91-b167-637e" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">This unit gains the Leader ability.</characteristic>
@@ -3250,9 +3247,15 @@ While making attacks made with gauss destructor against MONSTER or VEHICLE targe
       - On 6: That unit suffers D3+3 mortal wounds.</characteristic>
           </characteristics>
         </profile>
+        <profile name="Tactical Leader (Once per battle round, per army)" id="d022-2129-9f21-c927" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Nothing happens.</characteristic>
+          </characteristics>
+        </profile>
       </profiles>
       <infoLinks>
         <infoLink name="Reanimation Protocols" id="21e4-927b-06a8-c0bd" hidden="false" targetId="6d84-ef1e-8ab6-e6da" type="rule"/>
+        <infoLink name="Strategic Commander" id="e7cf-4c0c-0223-0751" hidden="false" targetId="d3e6-a23d-28b1-8624" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Epic Hero" id="d047-971e-aa9a-9e9c" hidden="false" primary="true" targetId="4f3a-f0f7-6647-348d"/>
@@ -3542,6 +3545,7 @@ While making attacks made with gauss destructor against MONSTER or VEHICLE targe
       </profiles>
       <infoLinks>
         <infoLink name="Reanimation Protocols" id="025c-10c8-49d5-28dd" hidden="false" targetId="6d84-ef1e-8ab6-e6da" type="rule"/>
+        <infoLink name="Strategic Commander" id="c12b-4f81-2c56-18fa" hidden="false" targetId="d3e6-a23d-28b1-8624" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Character" id="ed8a-314f-99a3-d9aa" hidden="false" primary="true" targetId="9cfd-1c32-585f-7d5c"/>
@@ -4175,14 +4179,15 @@ While making attacks made with gauss destructor against MONSTER or VEHICLE targe
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Until the end of the phase, add 6" to this unit's Move characteristic.</characteristic>
           </characteristics>
         </profile>
-        <profile name="My Will Be Done" id="6b4f-838a-e5b2-d2d1" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
+        <profile name="Tactical Leader (Once per battle round, per army)" id="0626-6848-34dd-05ec" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">When this model's unit is targeted with a Stratagem, you can use this ability, once per battle round per army, while this unit has the My Will Be Done ability, reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Nothing happens.</characteristic>
           </characteristics>
         </profile>
       </profiles>
       <infoLinks>
         <infoLink name="Reanimation Protocols" id="5762-9beb-b158-86a1" hidden="false" targetId="6d84-ef1e-8ab6-e6da" type="rule"/>
+        <infoLink name="Strategic Commander" id="5693-85c4-435f-0478" hidden="false" targetId="d3e6-a23d-28b1-8624" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Character" id="973c-cd8e-be56-9bab" hidden="false" primary="true" targetId="9cfd-1c32-585f-7d5c"/>
@@ -4605,6 +4610,7 @@ While this unit is within 6" of a friendly CRYPTEK model, set this unit's Object
       </profiles>
       <infoLinks>
         <infoLink name="Reanimation Protocols" id="9606-0322-1858-f3c2" hidden="false" targetId="6d84-ef1e-8ab6-e6da" type="rule"/>
+        <infoLink name="Strategic Commander" id="7d02-266e-5846-4df8" hidden="false" targetId="d3e6-a23d-28b1-8624" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Epic Hero" id="dd88-0344-62c8-6ded" hidden="false" primary="true" targetId="4f3a-f0f7-6647-348d"/>
@@ -5983,7 +5989,7 @@ When this model's unit is targeted with a Stratagem, for this activation, this u
         <entryLink name="Enhancements" id="1a06-8bb3-92ba-223f" hidden="false" import="true" targetId="36bc-923c-451c-0297" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="75"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="65"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="C'tan Shard of the Void Dragon" id="8065-e9c0-dcb5-be1d" hidden="false" import="true" type="model">
@@ -6399,7 +6405,7 @@ When this model's unit is targeted with a Stratagem, for this activation, this u
         <entryLink name="Enhancements" id="3107-7a8a-37b6-6f22" hidden="false" import="true" targetId="36bc-923c-451c-0297" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="75"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="65"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="The Silent King" id="7422-7fbf-8694-364c" hidden="false" import="true" type="unit">
@@ -6461,6 +6467,7 @@ When this model's unit is targeted with a Stratagem, for this activation, this u
       </profiles>
       <infoLinks>
         <infoLink name="Reanimation Protocols" id="ffe1-c089-2bbe-3399" hidden="false" targetId="6d84-ef1e-8ab6-e6da" type="rule"/>
+        <infoLink name="Strategic Commander" id="2832-6ef9-55e2-0d03" hidden="false" targetId="d3e6-a23d-28b1-8624" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Epic Hero" id="077d-dc14-fb62-dc0c" hidden="false" primary="true" targetId="4f3a-f0f7-6647-348d"/>
@@ -6697,7 +6704,7 @@ Against melee attacks, subtract 1 from the attacking unit's Hit rolls.</characte
         <entryLink name="Enhancements" id="b3e3-be38-989f-a0e3" hidden="false" import="true" targetId="36bc-923c-451c-0297" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="70"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="60"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Transcendent C'tan" id="276e-bc21-e1d0-3c41" hidden="false" import="true" type="model">
@@ -6816,7 +6823,7 @@ Against melee attacks, subtract 1 from the attacking unit's Hit rolls.</characte
     </selectionEntry>
     <selectionEntry name="Canoptek Spyders" id="cae9-5277-87f4-54b8" hidden="false" import="true" type="unit">
       <modifiers>
-        <modifier field="51b2-306e-1021-d207" type="set" value="110">
+        <modifier field="51b2-306e-1021-d207" type="set" value="100">
           <conditions>
             <condition childId="model" field="selections" includeChildSelections="true" scope="cae9-5277-87f4-54b8" shared="true" type="atLeast" value="2"/>
           </conditions>
@@ -7034,7 +7041,7 @@ Against melee attacks, subtract 1 from the attacking unit's Hit rolls.</characte
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="65"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="60"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Armoured bulk" id="927a-5f3d-6d88-260" hidden="false" import="true" type="upgrade">
@@ -11230,6 +11237,9 @@ If this unit was set up this turn, you can re-roll Hit rolls.</characteristic>
   - At the end of your Command phase:
     For each friendly unit with the Reanimation Protocols ability: While this unit is on the battlefield, that unit resolves the Reanimation Protocols ability now.
   - When you use Reanimation Protocols, this unit regains up to D3 lost wounds.</description>
+    </rule>
+    <rule name="Strategic Commander" id="d3e6-a23d-28b1-8624" hidden="false">
+      <description>At the start of the battle round, while this model has the Strategic Commander ability and this model is the Warlord, you gain 1 CP.</description>
     </rule>
   </sharedRules>
   <catalogueLinks>

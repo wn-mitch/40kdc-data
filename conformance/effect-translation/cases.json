@@ -147,7 +147,31 @@
     }
   },
   {
-    "caseId": "a-dark-network-brood-brothers-auxilia-genestealer-cults#3",
+    "caseId": "a-class-of-their-own-chaos-knights#3",
+    "effect": {
+      "type": "no-effect"
+    },
+    "scope": {
+      "duration": "permanent"
+    },
+    "expected": {
+      "text": "Nothing happens."
+    }
+  },
+  {
+    "caseId": "a-class-of-their-own-imperial-knights#4",
+    "effect": {
+      "type": "no-effect"
+    },
+    "scope": {
+      "duration": "permanent"
+    },
+    "expected": {
+      "text": "Nothing happens."
+    }
+  },
+  {
+    "caseId": "a-dark-network-brood-brothers-auxilia-genestealer-cults#5",
     "effect": {
       "type": "move",
       "target": "this-unit",
@@ -193,7 +217,7 @@
     }
   },
   {
-    "caseId": "a-deadly-snare-host-of-ascension-genestealer-cults#4",
+    "caseId": "a-deadly-snare-host-of-ascension-genestealer-cults#6",
     "effect": {
       "type": "dice-table",
       "dice": "D6",
@@ -252,7 +276,7 @@
     }
   },
   {
-    "caseId": "a-foot-in-the-future-fateful-performance-aeldari#5",
+    "caseId": "a-foot-in-the-future-fateful-performance-aeldari#7",
     "effect": {
       "type": "re-roll",
       "target": "this-unit",
@@ -270,7 +294,7 @@
     }
   },
   {
-    "caseId": "a-giant-amongst-giants-champions-of-fenris-space-wolves#6",
+    "caseId": "a-giant-amongst-giants-champions-of-fenris-space-wolves#8",
     "effect": {
       "type": "sequence",
       "steps": [
@@ -305,7 +329,7 @@
     }
   },
   {
-    "caseId": "a-gory-path-chaos-daemons#7",
+    "caseId": "a-gory-path-chaos-daemons#9",
     "effect": {
       "type": "move",
       "target": "event-subject",
@@ -330,7 +354,7 @@
     }
   },
   {
-    "caseId": "a-long-leash-traitoris-lance-chaos-knights#8",
+    "caseId": "a-long-leash-traitoris-lance-chaos-knights#10",
     "effect": {
       "type": "select-units",
       "selector": {
@@ -367,7 +391,7 @@
     }
   },
   {
-    "caseId": "a-perfect-ambush-genestealer-cults#9",
+    "caseId": "a-perfect-ambush-genestealer-cults#11",
     "effect": {
       "type": "weapon-ability-grant",
       "target": "event-subject",
@@ -407,7 +431,7 @@
     }
   },
   {
-    "caseId": "a-plan-generations-in-the-making-genestealer-cults#10",
+    "caseId": "a-plan-generations-in-the-making-genestealer-cults#12",
     "effect": {
       "type": "conditional",
       "condition": {
@@ -458,7 +482,7 @@
     }
   },
   {
-    "caseId": "a-tempting-trap-kauyon-tau-empire#11",
+    "caseId": "a-tempting-trap-kauyon-tau-empire#13",
     "effect": {
       "type": "sequence",
       "steps": [
@@ -559,7 +583,7 @@
     }
   },
   {
-    "caseId": "a-threat-ended-argent-assault-grey-knights#12",
+    "caseId": "a-threat-ended-argent-assault-grey-knights#14",
     "effect": {
       "type": "weapon-ability-grant",
       "target": "this-unit",
@@ -594,7 +618,7 @@
     }
   },
   {
-    "caseId": "a-trap-well-laid-kroot-hunting-pack-tau-empire#13",
+    "caseId": "a-trap-well-laid-kroot-hunting-pack-tau-empire#15",
     "effect": {
       "type": "designate-target",
       "designation": "a-trap-well-laid",
@@ -676,7 +700,7 @@
     }
   },
   {
-    "caseId": "a-trophy-for-the-throne-butchers-of-khorne-world-eaters#14",
+    "caseId": "a-trophy-for-the-throne-butchers-of-khorne-world-eaters#16",
     "effect": {
       "type": "conditional",
       "condition": {
@@ -722,7 +746,7 @@
     }
   },
   {
-    "caseId": "a-worthy-death-gladius-task-force-adeptus-astartes#15",
+    "caseId": "a-worthy-death-gladius-task-force-adeptus-astartes#17",
     "effect": {
       "type": "ability-part",
       "trigger": {
@@ -786,7 +810,7 @@
     }
   },
   {
-    "caseId": "a-worthy-skull-frenzied-reavers-master-of-executions-world-eaters#16",
+    "caseId": "a-worthy-skull-frenzied-reavers-master-of-executions-world-eaters#18",
     "effect": {
       "type": "sequence",
       "steps": [
@@ -874,7 +898,7 @@
     }
   },
   {
-    "caseId": "a-worthy-skull-khorne-daemonkin-world-eaters#17",
+    "caseId": "a-worthy-skull-khorne-daemonkin-world-eaters#19",
     "effect": {
       "type": "conditional",
       "condition": {
@@ -946,7 +970,7 @@
     }
   },
   {
-    "caseId": "a-worthy-skull-world-eaters#18",
+    "caseId": "a-worthy-skull-world-eaters#20",
     "effect": {
       "type": "sequence",
       "steps": [
@@ -1027,7 +1051,7 @@
     }
   },
   {
-    "caseId": "abbess-sanctorum-adepta-sororitas#19",
+    "caseId": "abbess-sanctorum-adepta-sororitas#21",
     "effect": {
       "type": "conditional",
       "condition": {
@@ -1067,7 +1091,7 @@
     }
   },
   {
-    "caseId": "abhuman-detail-grizzled-company-astra-militarum#20",
+    "caseId": "abhuman-detail-grizzled-company-astra-militarum#22",
     "effect": {
       "type": "sequence",
       "steps": [
@@ -1110,7 +1134,7 @@
     }
   },
   {
-    "caseId": "abject-fear-chaos-space-marines#21",
+    "caseId": "abject-fear-chaos-space-marines#23",
     "effect": {
       "type": "ability-grant",
       "target": {
@@ -1160,7 +1184,7 @@
     }
   },
   {
-    "caseId": "ablative-carapace-assimilation-swarm-tyranids#22",
+    "caseId": "ablative-carapace-assimilation-swarm-tyranids#24",
     "effect": {
       "type": "sequence",
       "steps": [
@@ -1239,7 +1263,7 @@
     }
   },
   {
-    "caseId": "ablative-plating-astra-militarum#23",
+    "caseId": "ablative-plating-astra-militarum#25",
     "effect": {
       "type": "damage-reduction",
       "target": "this-model",
@@ -1263,7 +1287,7 @@
     }
   },
   {
-    "caseId": "ablative-plating-hammer-of-the-emperor-astra-militarum#24",
+    "caseId": "ablative-plating-hammer-of-the-emperor-astra-militarum#26",
     "effect": {
       "type": "ability-part",
       "trigger": {
@@ -1295,7 +1319,7 @@
     }
   },
   {
-    "caseId": "abomination-agents-of-the-imperium#25",
+    "caseId": "abomination-agents-of-the-imperium#27",
     "effect": {
       "type": "feel-no-pain",
       "target": "this-model",
@@ -1312,7 +1336,7 @@
     }
   },
   {
-    "caseId": "abominus-class-targets-sanctic-spearhead-grey-knights#26",
+    "caseId": "abominus-class-targets-sanctic-spearhead-grey-knights#28",
     "effect": {
       "type": "conditional",
       "condition": {
@@ -1345,7 +1369,7 @@
     }
   },
   {
-    "caseId": "absolute-sensory-overload-frenzied-host-emperors-children#27",
+    "caseId": "absolute-sensory-overload-frenzied-host-emperors-children#29",
     "effect": {
       "type": "rule-state",
       "target": "this-unit",
@@ -1386,7 +1410,7 @@
     }
   },
   {
-    "caseId": "absolutist-principles-astra-militarum#28",
+    "caseId": "absolutist-principles-astra-militarum#30",
     "effect": {
       "type": "sequence",
       "steps": [
@@ -1443,7 +1467,7 @@
     }
   },
   {
-    "caseId": "accelerator-mandible-necrons#29",
+    "caseId": "accelerator-mandible-necrons#31",
     "effect": {
       "type": "select-units",
       "selector": {
@@ -1491,7 +1515,7 @@
     }
   },
   {
-    "caseId": "acceptable-losses-brood-brothers-auxilia-genestealer-cults#30",
+    "caseId": "acceptable-losses-brood-brothers-auxilia-genestealer-cults#32",
     "effect": {
       "type": "no-effect"
     },
@@ -1503,7 +1527,7 @@
     }
   },
   {
-    "caseId": "accomplished-tactician-rapid-evisceration-emperors-children#31",
+    "caseId": "accomplished-tactician-rapid-evisceration-emperors-children#33",
     "effect": {
       "type": "conditional",
       "condition": {
@@ -1648,7 +1672,7 @@
     }
   },
   {
-    "caseId": "acherons-duty-imperial-knights#32",
+    "caseId": "acherons-duty-imperial-knights#34",
     "effect": {
       "type": "conditional",
       "condition": {
@@ -1716,7 +1740,7 @@
     }
   },
   {
-    "caseId": "acquisitor-at-arms-gate-warden-lance-imperial-knights#33",
+    "caseId": "acquisitor-at-arms-gate-warden-lance-imperial-knights#35",
     "effect": {
       "type": "no-effect"
     },
@@ -1728,7 +1752,7 @@
     }
   },
   {
-    "caseId": "acrobatic-aeldari#34",
+    "caseId": "acrobatic-aeldari#36",
     "effect": {
       "type": "sequence",
       "steps": [
@@ -1764,38 +1788,7 @@
     }
   },
   {
-    "caseId": "acrobatic-display-exhibition-of-slaughter-drukhari#35",
-    "effect": {
-      "type": "invulnerable-save",
-      "target": "this-unit",
-      "modifier": {
-        "invuln_sv": 5
-      }
-    },
-    "scope": {
-      "duration": "phase"
-    },
-    "trigger": {
-      "event": "targets-selected",
-      "filter": {
-        "kind": "attack"
-      },
-      "subject": {
-        "owner": "enemy"
-      },
-      "object": {
-        "owner": "friendly",
-        "all_of": [
-          "WYCH CULT"
-        ]
-      }
-    },
-    "expected": {
-      "text": "When an enemy unit targets a friendly WYCH CULT unit, until the end of the phase, this unit has a 5+ invulnerable save."
-    }
-  },
-  {
-    "caseId": "acrobatic-display-spectacle-of-spite-drukhari#36",
+    "caseId": "acrobatic-display-spectacle-of-spite-drukhari#37",
     "effect": {
       "type": "invulnerable-save",
       "target": "this-unit",
@@ -1821,7 +1814,19 @@
     }
   },
   {
-    "caseId": "acrobatic-escape-agents-of-the-imperium#37",
+    "caseId": "acrobatic-escape-aeldari#38",
+    "effect": {
+      "type": "no-effect"
+    },
+    "scope": {
+      "duration": "permanent"
+    },
+    "expected": {
+      "text": "Nothing happens."
+    }
+  },
+  {
+    "caseId": "acrobatic-escape-agents-of-the-imperium#39",
     "effect": {
       "type": "sequence",
       "steps": [
@@ -1911,7 +1916,7 @@
     }
   },
   {
-    "caseId": "acrobatic-gladiators-drukhari#38",
+    "caseId": "acrobatic-gladiators-drukhari#40",
     "effect": {
       "type": "sequence",
       "steps": [
@@ -2001,7 +2006,7 @@
     }
   },
   {
-    "caseId": "acrobatic-grace-aeldari#39",
+    "caseId": "acrobatic-grace-aeldari#41",
     "effect": {
       "type": "sequence",
       "steps": [
@@ -2040,7 +2045,7 @@
     }
   },
   {
-    "caseId": "acrobatic-onslaught-aeldari#40",
+    "caseId": "acrobatic-onslaught-aeldari#42",
     "effect": {
       "type": "sequence",
       "steps": [
@@ -2079,7 +2084,7 @@
     }
   },
   {
-    "caseId": "acrobatic-onslaught-ghosts-of-the-webway-aeldari#41",
+    "caseId": "acrobatic-onslaught-ghosts-of-the-webway-aeldari#43",
     "effect": {
       "type": "move-modifier",
       "target": {
@@ -2106,7 +2111,7 @@
     }
   },
   {
-    "caseId": "acts-of-faith-adepta-sororitas#42",
+    "caseId": "acts-of-faith-adepta-sororitas#44",
     "effect": {
       "type": "resource-die",
       "target": "this-unit",
@@ -2133,19 +2138,7 @@
     }
   },
   {
-    "caseId": "acts-of-faith-sanctuary-guardians-adepta-sororitas#43",
-    "effect": {
-      "type": "no-effect"
-    },
-    "scope": {
-      "duration": "permanent"
-    },
-    "expected": {
-      "text": "Nothing happens."
-    }
-  },
-  {
-    "caseId": "adamantine-avalanche-world-eaters#44",
+    "caseId": "adamantine-avalanche-world-eaters#45",
     "effect": {
       "type": "conditional",
       "condition": {
@@ -2200,7 +2193,7 @@
     }
   },
   {
-    "caseId": "adamantine-behemoth-steel-hammer-astra-militarum#45",
+    "caseId": "adamantine-behemoth-steel-hammer-astra-militarum#46",
     "effect": {
       "type": "move-modifier",
       "target": "this-unit",
@@ -2235,7 +2228,7 @@
     }
   },
   {
-    "caseId": "adamantine-mantle-forgefathers-seekers-salamanders#46",
+    "caseId": "adamantine-mantle-forgefathers-seekers-salamanders#47",
     "effect": {
       "type": "damage-reduction",
       "target": "this-model",
@@ -2256,7 +2249,7 @@
     }
   },
   {
-    "caseId": "adamantine-terror-ironclad-champions-adeptus-astartes#47",
+    "caseId": "adamantine-terror-ironclad-champions-adeptus-astartes#48",
     "effect": {
       "type": "for-each-unit",
       "selector": {
@@ -2291,7 +2284,7 @@
     }
   },
   {
-    "caseId": "adaptable-avarice-persecution-prospect-leagues-of-votann#48",
+    "caseId": "adaptable-avarice-persecution-prospect-leagues-of-votann#49",
     "effect": {
       "type": "conditional",
       "condition": {
@@ -2359,7 +2352,7 @@
     }
   },
   {
-    "caseId": "adaptable-fighters-genestealer-cults#49",
+    "caseId": "adaptable-fighters-genestealer-cults#50",
     "effect": {
       "type": "choice",
       "options": [
@@ -2404,7 +2397,7 @@
     }
   },
   {
-    "caseId": "adaptable-predators-tyranids#50",
+    "caseId": "adaptable-predators-tyranids#51",
     "effect": {
       "type": "sequence",
       "steps": [
@@ -2440,7 +2433,7 @@
     }
   },
   {
-    "caseId": "adapted-organism-the-vardenghast-swarm-tyranids#51",
+    "caseId": "adapted-organism-the-vardenghast-swarm-tyranids#52",
     "effect": {
       "type": "sequence",
       "steps": [
@@ -2473,7 +2466,7 @@
     }
   },
   {
-    "caseId": "adaptive-biology-invasion-fleet-tyranids#52",
+    "caseId": "adaptive-biology-invasion-fleet-tyranids#53",
     "effect": {
       "type": "sequence",
       "steps": [
@@ -2518,7 +2511,7 @@
     }
   },
   {
-    "caseId": "adaptive-instincts-tyranids#53",
+    "caseId": "adaptive-instincts-tyranids#54",
     "effect": {
       "type": "conditional",
       "condition": {
@@ -2589,7 +2582,7 @@
     }
   },
   {
-    "caseId": "adaptive-optimisation-subterranean-assault-tyranids#54",
+    "caseId": "adaptive-optimisation-subterranean-assault-tyranids#55",
     "effect": {
       "type": "keyword-grant",
       "target": "this-unit",
@@ -2607,7 +2600,7 @@
     }
   },
   {
-    "caseId": "adaptive-reprisal-brood-brothers-auxilia-genestealer-cults#55",
+    "caseId": "adaptive-reprisal-brood-brothers-auxilia-genestealer-cults#56",
     "effect": {
       "type": "cost-modifier",
       "target": "this-unit",
@@ -2634,7 +2627,7 @@
     }
   },
   {
-    "caseId": "adaptive-strategy-gladius-task-force-adeptus-astartes#56",
+    "caseId": "adaptive-strategy-gladius-task-force-adeptus-astartes#57",
     "effect": {
       "type": "ability-activate",
       "target": "this-unit",
@@ -2654,7 +2647,7 @@
     }
   },
   {
-    "caseId": "adaptive-tactics-black-spear-task-force-deathwatch#57",
+    "caseId": "adaptive-tactics-black-spear-task-force-deathwatch#58",
     "effect": {
       "type": "ability-activate",
       "target": "this-unit",
@@ -2674,7 +2667,7 @@
     }
   },
   {
-    "caseId": "adaptive-tactics-ordo-xenos-alien-hunters-agents-of-the-imperium#58",
+    "caseId": "adaptive-tactics-ordo-xenos-alien-hunters-agents-of-the-imperium#59",
     "effect": {
       "type": "ability-activate",
       "target": "this-unit",
@@ -2695,7 +2688,7 @@
     }
   },
   {
-    "caseId": "additional-armour-grizzled-company-astra-militarum#59",
+    "caseId": "additional-armour-grizzled-company-astra-militarum#60",
     "effect": {
       "type": "stat-modifier",
       "target": "attacker",
@@ -2723,7 +2716,7 @@
     }
   },
   {
-    "caseId": "adept-of-the-codex-gladius-task-force-adeptus-astartes#60",
+    "caseId": "adept-of-the-codex-gladius-task-force-adeptus-astartes#61",
     "effect": {
       "type": "rule-state",
       "target": "this-unit",
@@ -2749,7 +2742,7 @@
     }
   },
   {
-    "caseId": "adept-of-the-omnissiah-medusas-wrath-iron-hands#61",
+    "caseId": "adept-of-the-omnissiah-medusas-wrath-iron-hands#62",
     "effect": {
       "type": "feel-no-pain",
       "target": "event-object",
@@ -2797,7 +2790,7 @@
     }
   },
   {
-    "caseId": "admired-leader-auxiliary-cadre-tau-empire#62",
+    "caseId": "admired-leader-auxiliary-cadre-tau-empire#63",
     "effect": {
       "type": "conditional",
       "condition": {
@@ -2877,7 +2870,7 @@
     }
   },
   {
-    "caseId": "adrenal-infusions-eldritch-raiders-aeldari#63",
+    "caseId": "adrenal-infusions-eldritch-raiders-aeldari#64",
     "effect": {
       "type": "sequence",
       "steps": [
@@ -2913,7 +2906,7 @@
     }
   },
   {
-    "caseId": "adrenal-surge-invasion-fleet-tyranids#64",
+    "caseId": "adrenal-surge-invasion-fleet-tyranids#65",
     "effect": {
       "type": "sequence",
       "steps": [
@@ -2947,7 +2940,7 @@
     }
   },
   {
-    "caseId": "adrenaline-junkies-orks#65",
+    "caseId": "adrenaline-junkies-orks#66",
     "effect": {
       "type": "sequence",
       "steps": [
@@ -3026,7 +3019,7 @@
     }
   },
   {
-    "caseId": "adrenalised-onslaught-unending-swarm-tyranids#66",
+    "caseId": "adrenalised-onslaught-unending-swarm-tyranids#67",
     "effect": {
       "type": "move-modifier",
       "target": "this-unit",
@@ -3055,7 +3048,7 @@
     }
   },
   {
-    "caseId": "advance-and-claim-rapid-evisceration-emperors-children#67",
+    "caseId": "advance-and-claim-rapid-evisceration-emperors-children#68",
     "effect": {
       "type": "select-objective",
       "selector": {
@@ -3091,7 +3084,7 @@
     }
   },
   {
-    "caseId": "advanced-armour-tau-empire#68",
+    "caseId": "advanced-armour-tau-empire#69",
     "effect": {
       "type": "feel-no-pain",
       "target": "this-unit",
@@ -3108,7 +3101,7 @@
     }
   },
   {
-    "caseId": "advanced-guardian-drone-tau-empire#69",
+    "caseId": "advanced-guardian-drone-tau-empire#70",
     "effect": {
       "type": "conditional",
       "condition": {
@@ -3135,7 +3128,7 @@
     }
   },
   {
-    "caseId": "advanced-quantum-shielding-necrons#70",
+    "caseId": "advanced-quantum-shielding-necrons#71",
     "effect": {
       "type": "conditional",
       "condition": {
@@ -3170,7 +3163,7 @@
     }
   },
   {
-    "caseId": "advanced-scouting-tau-empire#71",
+    "caseId": "advanced-scouting-tau-empire#72",
     "effect": {
       "type": "conditional",
       "condition": {
@@ -3196,7 +3189,7 @@
     }
   },
   {
-    "caseId": "aegis-eternal-warpbane-task-force-grey-knights#72",
+    "caseId": "aegis-eternal-warpbane-task-force-grey-knights#73",
     "effect": {
       "type": "conditional",
       "condition": {
@@ -3238,7 +3231,7 @@
     }
   },
   {
-    "caseId": "aerial-assault-grey-knights#73",
+    "caseId": "aerial-assault-grey-knights#74",
     "effect": {
       "type": "conditional",
       "condition": {
@@ -3286,7 +3279,7 @@
     }
   },
   {
-    "caseId": "aerial-deployment-adeptus-mechanicus#74",
+    "caseId": "aerial-deployment-adeptus-mechanicus#75",
     "effect": {
       "type": "conditional",
       "condition": {
@@ -3334,7 +3327,7 @@
     }
   },
   {
-    "caseId": "aerial-manoover-orks#75",
+    "caseId": "aerial-manoover-orks#76",
     "effect": {
       "type": "conditional",
       "condition": {
@@ -3387,7 +3380,7 @@
     }
   },
   {
-    "caseId": "aerial-seeding-tyranids#76",
+    "caseId": "aerial-seeding-tyranids#77",
     "effect": {
       "type": "sequence",
       "steps": [
@@ -3472,7 +3465,7 @@
     }
   },
   {
-    "caseId": "aerialists-drukhari#77",
+    "caseId": "aerialists-drukhari#78",
     "effect": {
       "type": "conditional",
       "condition": {
@@ -3595,7 +3588,7 @@
     }
   },
   {
-    "caseId": "aethersails-aeldari#78",
+    "caseId": "aethersails-aeldari#79",
     "effect": {
       "type": "move-modifier",
       "target": "this-unit",
@@ -3619,7 +3612,7 @@
     }
   },
   {
-    "caseId": "aethersense-aeldari#79",
+    "caseId": "aethersense-aeldari#80",
     "effect": {
       "type": "set-up",
       "target": {
@@ -3647,7 +3640,7 @@
     }
   },
   {
-    "caseId": "aetherstride-thousand-sons#80",
+    "caseId": "aetherstride-thousand-sons#81",
     "effect": {
       "type": "conditional",
       "condition": {
@@ -3758,7 +3751,7 @@
     }
   },
   {
-    "caseId": "agent-of-discord-chaos-space-marines#81",
+    "caseId": "agent-of-discord-chaos-space-marines#82",
     "effect": {
       "type": "cost-modifier",
       "target": "this-unit",
@@ -3800,7 +3793,7 @@
     }
   },
   {
-    "caseId": "aggressive-advance-world-eaters#82",
+    "caseId": "aggressive-advance-world-eaters#83",
     "effect": {
       "type": "conditional",
       "condition": {
@@ -3857,7 +3850,7 @@
     }
   },
   {
-    "caseId": "aggressive-deployment-goretrack-onslaught-world-eaters#83",
+    "caseId": "aggressive-deployment-goretrack-onslaught-world-eaters#84",
     "effect": {
       "type": "conditional",
       "condition": {
@@ -3905,7 +3898,7 @@
     }
   },
   {
-    "caseId": "aggressive-deployment-tau-empire#84",
+    "caseId": "aggressive-deployment-tau-empire#85",
     "effect": {
       "type": "conditional",
       "condition": {
@@ -3998,7 +3991,7 @@
     }
   },
   {
-    "caseId": "aggressive-disembarkation-goretrack-onslaught-world-eaters#85",
+    "caseId": "aggressive-disembarkation-goretrack-onslaught-world-eaters#86",
     "effect": {
       "type": "conditional",
       "condition": {
@@ -4069,7 +4062,7 @@
     }
   },
   {
-    "caseId": "aggressive-impulse-haloscreed-battle-clade-adeptus-mechanicus#86",
+    "caseId": "aggressive-impulse-haloscreed-battle-clade-adeptus-mechanicus#87",
     "effect": {
       "type": "conditional",
       "condition": {
@@ -4113,18 +4106,6 @@
     },
     "expected": {
       "text": "When a friendly ADEPTUS MECHANICUS unit disembarks from this Transport, if this unit made a Normal move this turn, until the end of the turn, that unit is eligible to declare a charge even if it disembarked this turn."
-    }
-  },
-  {
-    "caseId": "agile-reach-aeldari#87",
-    "effect": {
-      "type": "no-effect"
-    },
-    "scope": {
-      "duration": "permanent"
-    },
-    "expected": {
-      "text": "Nothing happens."
     }
   },
   {
@@ -6864,7 +6845,38 @@
     }
   },
   {
-    "caseId": "architect-of-ruin-chaos-space-marines#131",
+    "caseId": "archdisruptor-darts-exhibition-of-slaughter-drukhari#131",
+    "effect": {
+      "type": "invulnerable-save",
+      "target": "this-unit",
+      "modifier": {
+        "invuln_sv": 5
+      }
+    },
+    "scope": {
+      "duration": "phase"
+    },
+    "trigger": {
+      "event": "targets-selected",
+      "filter": {
+        "kind": "attack"
+      },
+      "subject": {
+        "owner": "enemy"
+      },
+      "object": {
+        "owner": "friendly",
+        "all_of": [
+          "WYCH CULT"
+        ]
+      }
+    },
+    "expected": {
+      "text": "When an enemy unit targets a friendly WYCH CULT unit, until the end of the phase, this unit has a 5+ invulnerable save."
+    }
+  },
+  {
+    "caseId": "architect-of-ruin-chaos-space-marines#132",
     "effect": {
       "type": "ability-part",
       "trigger": {
@@ -6941,7 +6953,7 @@
     }
   },
   {
-    "caseId": "archon-of-the-poisoned-tongue-drukhari#132",
+    "caseId": "archon-of-the-poisoned-tongue-drukhari#133",
     "effect": {
       "type": "conditional",
       "condition": {
@@ -7051,7 +7063,7 @@
     }
   },
   {
-    "caseId": "archons-will-drukhari#133",
+    "caseId": "archons-will-drukhari#134",
     "effect": {
       "type": "conditional",
       "condition": {
@@ -7143,7 +7155,7 @@
     }
   },
   {
-    "caseId": "ard-as-nails-orks#134",
+    "caseId": "ard-as-nails-orks#135",
     "effect": {
       "type": "sequence",
       "steps": [
@@ -7259,7 +7271,7 @@
     }
   },
   {
-    "caseId": "argath-the-king-of-blades-daemonic-incursion-chaos-daemons#135",
+    "caseId": "argath-the-king-of-blades-daemonic-incursion-chaos-daemons#136",
     "effect": {
       "type": "sequence",
       "steps": [
@@ -7354,7 +7366,7 @@
     }
   },
   {
-    "caseId": "argent-wrath-sanctic-spearhead-grey-knights#136",
+    "caseId": "argent-wrath-sanctic-spearhead-grey-knights#137",
     "effect": {
       "type": "aura",
       "target": "enemy-within-aura",
@@ -7399,7 +7411,7 @@
     }
   },
   {
-    "caseId": "arisen-tyrant-hypercrypt-legion-necrons#137",
+    "caseId": "arisen-tyrant-hypercrypt-legion-necrons#138",
     "effect": {
       "type": "sequence",
       "steps": [
@@ -7454,7 +7466,7 @@
     }
   },
   {
-    "caseId": "armour-obliteration-astra-militarum#138",
+    "caseId": "armour-obliteration-astra-militarum#139",
     "effect": {
       "type": "conditional",
       "condition": {
@@ -7484,7 +7496,7 @@
     }
   },
   {
-    "caseId": "armour-of-corruption-warpstrike-champions-chaos-space-marines#139",
+    "caseId": "armour-of-corruption-warpstrike-champions-chaos-space-marines#140",
     "effect": {
       "type": "damage-reduction",
       "target": "this-unit",
@@ -7522,7 +7534,7 @@
     }
   },
   {
-    "caseId": "armour-of-faith-black-templars#140",
+    "caseId": "armour-of-faith-black-templars#141",
     "effect": {
       "type": "damage-reduction",
       "target": "this-model",
@@ -7542,7 +7554,7 @@
     }
   },
   {
-    "caseId": "armoured-aegis-sanctic-spearhead-grey-knights#141",
+    "caseId": "armoured-aegis-sanctic-spearhead-grey-knights#142",
     "effect": {
       "type": "heal",
       "target": "this-unit",
@@ -7559,7 +7571,7 @@
     }
   },
   {
-    "caseId": "armoured-impact-gravis-linebreaker-force-adeptus-astartes#142",
+    "caseId": "armoured-impact-gravis-linebreaker-force-adeptus-astartes#143",
     "effect": {
       "type": "select-units",
       "selector": {
@@ -7631,7 +7643,7 @@
     }
   },
   {
-    "caseId": "artillery-support-astra-militarum#143",
+    "caseId": "artillery-support-astra-militarum#144",
     "effect": {
       "type": "choice",
       "options": [
@@ -7854,7 +7866,7 @@
     }
   },
   {
-    "caseId": "assailed-from-every-angle-leagues-of-votann#144",
+    "caseId": "assailed-from-every-angle-leagues-of-votann#145",
     "effect": {
       "type": "sequence",
       "steps": [
@@ -7970,7 +7982,7 @@
     }
   },
   {
-    "caseId": "assassins-poisons-drukhari#145",
+    "caseId": "assassins-poisons-drukhari#146",
     "effect": {
       "type": "conditional",
       "condition": {
@@ -8015,7 +8027,7 @@
     }
   },
   {
-    "caseId": "asset-manipulator-mercenary-oathband-leagues-of-votann#146",
+    "caseId": "asset-manipulator-mercenary-oathband-leagues-of-votann#147",
     "effect": {
       "type": "sequence",
       "steps": [
@@ -8068,7 +8080,7 @@
     }
   },
   {
-    "caseId": "assigned-agents-agents-of-the-imperium#147",
+    "caseId": "assigned-agents-agents-of-the-imperium#148",
     "effect": {
       "type": "army-rule",
       "target": {
@@ -8090,18 +8102,6 @@
     },
     "expected": {
       "text": "Your army can include AGENTS OF THE IMPERIUM units."
-    }
-  },
-  {
-    "caseId": "assigned-agents-inquisitors-hand-agents-of-the-imperium#148",
-    "effect": {
-      "type": "no-effect"
-    },
-    "scope": {
-      "duration": "permanent"
-    },
-    "expected": {
-      "text": "Nothing happens."
     }
   },
   {
@@ -16211,7 +16211,27 @@
     }
   },
   {
-    "caseId": "compact-astra-militarum#226",
+    "caseId": "combat-squads-adeptus-astartes#226",
+    "effect": {
+      "type": "split-unit",
+      "target": "this-unit",
+      "modifier": {
+        "equal_units": 2
+      }
+    },
+    "scope": {
+      "duration": "permanent"
+    },
+    "trigger": {
+      "event": "battle-formations-declared",
+      "optional": true
+    },
+    "expected": {
+      "text": "When declaring Battle Formations, you can use this ability, split this unit into 2 units with as equal a number of models as possible."
+    }
+  },
+  {
+    "caseId": "compact-astra-militarum#227",
     "effect": {
       "type": "sequence",
       "steps": [
@@ -16253,7 +16273,7 @@
     }
   },
   {
-    "caseId": "contemptuous-disregard-court-of-the-phoenician-emperors-children#227",
+    "caseId": "contemptuous-disregard-court-of-the-phoenician-emperors-children#228",
     "effect": {
       "type": "conditional",
       "condition": {
@@ -16293,7 +16313,7 @@
     }
   },
   {
-    "caseId": "coordinated-action-combined-arms-astra-militarum#228",
+    "caseId": "coordinated-action-combined-arms-astra-militarum#229",
     "effect": {
       "type": "order-share",
       "target": {
@@ -16317,7 +16337,7 @@
     }
   },
   {
-    "caseId": "corrupt-realspace-daemonic-incursion-chaos-daemons#229",
+    "caseId": "corrupt-realspace-daemonic-incursion-chaos-daemons#230",
     "effect": {
       "type": "sequence",
       "steps": [
@@ -16382,7 +16402,7 @@
     }
   },
   {
-    "caseId": "courageous-diversion-recon-element-astra-militarum#230",
+    "caseId": "courageous-diversion-recon-element-astra-militarum#231",
     "effect": {
       "type": "sequence",
       "steps": [
@@ -16445,7 +16465,7 @@
     }
   },
   {
-    "caseId": "crewed-platform-aeldari#231",
+    "caseId": "crewed-platform-aeldari#232",
     "effect": {
       "type": "destroy-models",
       "target": {
@@ -16480,7 +16500,7 @@
     }
   },
   {
-    "caseId": "cult-ambush-claw-of-ascension-genestealer-cults#232",
+    "caseId": "cult-ambush-claw-of-ascension-genestealer-cults#233",
     "effect": {
       "type": "sequence",
       "steps": [
@@ -16764,7 +16784,7 @@
     }
   },
   {
-    "caseId": "cult-ambush-genestealer-cults#233",
+    "caseId": "cult-ambush-genestealer-cults#234",
     "effect": {
       "type": "sequence",
       "steps": [
@@ -17115,7 +17135,7 @@
     }
   },
   {
-    "caseId": "curse-of-the-wulfen-space-wolves#234",
+    "caseId": "curse-of-the-wulfen-space-wolves#235",
     "effect": {
       "type": "sequence",
       "steps": [
@@ -17256,7 +17276,7 @@
     }
   },
   {
-    "caseId": "da-gobshot-thunderbuss-brute-bosses-orks#235",
+    "caseId": "da-gobshot-thunderbuss-brute-bosses-orks#236",
     "effect": {
       "type": "weapon-grant",
       "target": "this-model",
@@ -17272,7 +17292,7 @@
     }
   },
   {
-    "caseId": "da-krunch-wurrband-orks#236",
+    "caseId": "da-krunch-wurrband-orks#237",
     "effect": {
       "type": "weapon-grant",
       "target": "this-model",
@@ -17288,7 +17308,7 @@
     }
   },
   {
-    "caseId": "daemonic-allegiance-soul-grinder-chaos-daemons#237",
+    "caseId": "daemonic-allegiance-soul-grinder-chaos-daemons#238",
     "effect": {
       "type": "ability-part",
       "trigger": {
@@ -17409,7 +17429,7 @@
     }
   },
   {
-    "caseId": "daemonkin-aranis-zarkan-chaos-space-marines#238",
+    "caseId": "daemonkin-aranis-zarkan-chaos-space-marines#239",
     "effect": {
       "type": "conditional",
       "condition": {
@@ -17452,7 +17472,7 @@
     }
   },
   {
-    "caseId": "damaged#239",
+    "caseId": "damaged#240",
     "effect": {
       "type": "conditional",
       "condition": {
@@ -17482,7 +17502,7 @@
     }
   },
   {
-    "caseId": "damaged-1-6-wounds-remaining-adepta-sororitas#240",
+    "caseId": "damaged-1-6-wounds-remaining-adepta-sororitas#241",
     "effect": {
       "type": "conditional",
       "condition": {
@@ -17524,7 +17544,7 @@
     }
   },
   {
-    "caseId": "damaged-1-6-wounds-remaining-necrons#241",
+    "caseId": "damaged-1-6-wounds-remaining-necrons#242",
     "effect": {
       "type": "conditional",
       "condition": {
@@ -17565,7 +17585,7 @@
     }
   },
   {
-    "caseId": "damaged-1-7-wounds-remaining-chaos-daemons#242",
+    "caseId": "damaged-1-7-wounds-remaining-chaos-daemons#243",
     "effect": {
       "type": "conditional",
       "condition": {
@@ -17597,7 +17617,7 @@
     }
   },
   {
-    "caseId": "data-severed-adeptus-mechanicus#243",
+    "caseId": "data-severed-adeptus-mechanicus#244",
     "effect": {
       "type": "conditional",
       "condition": {
@@ -17640,7 +17660,7 @@
     }
   },
   {
-    "caseId": "dauntless-bravery-sanguinary-spearhead-blood-angels#244",
+    "caseId": "dauntless-bravery-sanguinary-spearhead-blood-angels#245",
     "effect": {
       "type": "conditional",
       "condition": {
@@ -17685,7 +17705,7 @@
     }
   },
   {
-    "caseId": "dauntless-defenders-imperial-knights#245",
+    "caseId": "dauntless-defenders-imperial-knights#246",
     "effect": {
       "type": "conditional",
       "condition": {
@@ -17747,7 +17767,7 @@
     }
   },
   {
-    "caseId": "death-korps-medi-pack-astra-militarum#246",
+    "caseId": "death-korps-medi-pack-astra-militarum#247",
     "effect": {
       "type": "conditional",
       "condition": {
@@ -17854,7 +17874,7 @@
     }
   },
   {
-    "caseId": "divinator-class-auspexes-adeptus-astartes#247",
+    "caseId": "divinator-class-auspexes-adeptus-astartes#248",
     "effect": {
       "type": "conditional",
       "condition": {
@@ -17974,7 +17994,7 @@
     }
   },
   {
-    "caseId": "downtrodden-orks#248",
+    "caseId": "downtrodden-orks#249",
     "effect": {
       "type": "transport-capacity",
       "target": "this-unit",
@@ -18000,7 +18020,7 @@
     }
   },
   {
-    "caseId": "drawn-to-the-slaughter-cult-of-blood-world-eaters#249",
+    "caseId": "drawn-to-the-slaughter-cult-of-blood-world-eaters#250",
     "effect": {
       "type": "add-unit",
       "target": "stratagem-target",
@@ -18027,7 +18047,7 @@
     }
   },
   {
-    "caseId": "dreadblades-chaos-knights#250",
+    "caseId": "dreadblades-chaos-knights#251",
     "effect": {
       "type": "conditional",
       "condition": {
@@ -18136,7 +18156,7 @@
     }
   },
   {
-    "caseId": "drive-them-out-gate-warden-lance-imperial-knights#251",
+    "caseId": "drive-them-out-gate-warden-lance-imperial-knights#252",
     "effect": {
       "type": "conditional",
       "condition": {
@@ -18168,7 +18188,7 @@
     }
   },
   {
-    "caseId": "drones-sudden-dawn-cadre-tau-empire#252",
+    "caseId": "drones-sudden-dawn-cadre-tau-empire#253",
     "effect": {
       "type": "sequence",
       "steps": [
@@ -18209,7 +18229,7 @@
     }
   },
   {
-    "caseId": "drones-tau-empire#253",
+    "caseId": "drones-tau-empire#254",
     "effect": {
       "type": "sequence",
       "steps": [
@@ -18354,7 +18374,7 @@
     }
   },
   {
-    "caseId": "embarking-krieg-heavy-weapons-squad-astra-militarum#254",
+    "caseId": "embarking-krieg-heavy-weapons-squad-astra-militarum#255",
     "effect": {
       "type": "transport-capacity",
       "target": "this-unit",
@@ -18373,7 +18393,7 @@
     }
   },
   {
-    "caseId": "empowered-manifestation-hexwarp-thrallband-thousand-sons#255",
+    "caseId": "empowered-manifestation-hexwarp-thrallband-thousand-sons#256",
     "effect": {
       "type": "conditional",
       "condition": {
@@ -18426,7 +18446,7 @@
     }
   },
   {
-    "caseId": "ethereal-pathway-guardian-battlehost-aeldari#256",
+    "caseId": "ethereal-pathway-guardian-battlehost-aeldari#257",
     "effect": {
       "type": "conditional",
       "condition": {
@@ -18466,7 +18486,7 @@
     }
   },
   {
-    "caseId": "exemplar-of-the-code-imperial-knights#257",
+    "caseId": "exemplar-of-the-code-imperial-knights#258",
     "effect": {
       "type": "ability-part",
       "trigger": {
@@ -18536,7 +18556,7 @@
     }
   },
   {
-    "caseId": "exemplar-of-the-kauyon-kauyon-tau-empire#258",
+    "caseId": "exemplar-of-the-kauyon-kauyon-tau-empire#259",
     "effect": {
       "type": "conditional",
       "condition": {
@@ -18579,7 +18599,7 @@
     }
   },
   {
-    "caseId": "exemplar-of-the-montka-montka-tau-empire#259",
+    "caseId": "exemplar-of-the-montka-montka-tau-empire#260",
     "effect": {
       "type": "conditional",
       "condition": {
@@ -18622,7 +18642,7 @@
     }
   },
   {
-    "caseId": "experimental-augmentations-chaos-space-marines#260",
+    "caseId": "experimental-augmentations-chaos-space-marines#261",
     "effect": {
       "type": "sequence",
       "steps": [
@@ -18850,7 +18870,7 @@
     }
   },
   {
-    "caseId": "eye-of-tzeentch-pactbound-zealots-chaos-space-marines#261",
+    "caseId": "eye-of-tzeentch-pactbound-zealots-chaos-space-marines#262",
     "effect": {
       "type": "conditional",
       "condition": {
@@ -18884,7 +18904,7 @@
     }
   },
   {
-    "caseId": "eyestinger-storm-mortarions-hammer-death-guard#262",
+    "caseId": "eyestinger-storm-mortarions-hammer-death-guard#263",
     "effect": {
       "type": "select-objective",
       "selector": {
@@ -18954,7 +18974,7 @@
     }
   },
   {
-    "caseId": "fables-of-nightmare-spearhead-at-arms-imperial-knights#263",
+    "caseId": "fables-of-nightmare-spearhead-at-arms-imperial-knights#264",
     "effect": {
       "type": "conditional",
       "condition": {
@@ -18997,7 +19017,7 @@
     }
   },
   {
-    "caseId": "faithful-cenobytes-black-templars#264",
+    "caseId": "faithful-cenobytes-black-templars#265",
     "effect": {
       "type": "sequence",
       "steps": [
@@ -19047,7 +19067,7 @@
     }
   },
   {
-    "caseId": "fated-hero-aeldari#265",
+    "caseId": "fated-hero-aeldari#266",
     "effect": {
       "type": "conditional",
       "condition": {
@@ -19090,7 +19110,7 @@
     }
   },
   {
-    "caseId": "fates-in-flux-chaos-daemons#266",
+    "caseId": "fates-in-flux-chaos-daemons#267",
     "effect": {
       "type": "conditional",
       "condition": {
@@ -19130,7 +19150,7 @@
     }
   },
   {
-    "caseId": "fearless-and-unrelenting-adeptus-custodes#267",
+    "caseId": "fearless-and-unrelenting-adeptus-custodes#268",
     "effect": {
       "type": "sequence",
       "steps": [
@@ -19204,7 +19224,7 @@
     }
   },
   {
-    "caseId": "ferocious-show-off-green-tide-orks#268",
+    "caseId": "ferocious-show-off-green-tide-orks#269",
     "effect": {
       "type": "choice",
       "options": [
@@ -19252,7 +19272,7 @@
     }
   },
   {
-    "caseId": "fire-and-fury-bringers-of-flame-adepta-sororitas#269",
+    "caseId": "fire-and-fury-bringers-of-flame-adepta-sororitas#270",
     "effect": {
       "type": "conditional",
       "condition": {
@@ -19312,7 +19332,7 @@
     }
   },
   {
-    "caseId": "fire-zone-purge-astra-militarum#270",
+    "caseId": "fire-zone-purge-astra-militarum#271",
     "effect": {
       "type": "sequence",
       "steps": [
@@ -19420,7 +19440,7 @@
     }
   },
   {
-    "caseId": "fires-of-damnation-sanctuary-guardians-adepta-sororitas#271",
+    "caseId": "fires-of-damnation-sanctuary-guardians-adepta-sororitas#272",
     "effect": {
       "type": "rules-bundle",
       "steps": [
@@ -19462,7 +19482,7 @@
     }
   },
   {
-    "caseId": "flames-of-sanctity-warpbane-task-force-grey-knights#272",
+    "caseId": "flames-of-sanctity-warpbane-task-force-grey-knights#273",
     "effect": {
       "type": "for-each-unit",
       "selector": {
@@ -19554,7 +19574,7 @@
     }
   },
   {
-    "caseId": "flow-of-magic-thousand-sons#273",
+    "caseId": "flow-of-magic-thousand-sons#274",
     "effect": {
       "type": "named-region-state",
       "target": {
@@ -19709,7 +19729,7 @@
     }
   },
   {
-    "caseId": "forward-assault-warsuit-adeptus-astartes#274",
+    "caseId": "forward-assault-warsuit-adeptus-astartes#275",
     "effect": {
       "type": "ability-part",
       "trigger": {
@@ -19787,7 +19807,7 @@
     }
   },
   {
-    "caseId": "gift-of-change-warpmeld-pact-thousand-sons#275",
+    "caseId": "gift-of-change-warpmeld-pact-thousand-sons#276",
     "effect": {
       "type": "add-unit",
       "target": "this-unit",
@@ -19808,7 +19828,7 @@
     }
   },
   {
-    "caseId": "grot-shields-runt-swarm-orks#276",
+    "caseId": "grot-shields-runt-swarm-orks#277",
     "effect": {
       "type": "ability-part",
       "trigger": {
@@ -19903,7 +19923,7 @@
     }
   },
   {
-    "caseId": "guns-blazing-chaos-space-marines#277",
+    "caseId": "guns-blazing-chaos-space-marines#278",
     "effect": {
       "type": "conditional",
       "condition": {
@@ -20016,7 +20036,7 @@
     }
   },
   {
-    "caseId": "hallowed-ground-grey-knights#278",
+    "caseId": "hallowed-ground-grey-knights#279",
     "effect": {
       "type": "named-region-state",
       "target": {
@@ -20222,7 +20242,7 @@
     }
   },
   {
-    "caseId": "headhunters-space-wolves#279",
+    "caseId": "headhunters-space-wolves#280",
     "effect": {
       "type": "ability-part",
       "trigger": {
@@ -20307,7 +20327,7 @@
     }
   },
   {
-    "caseId": "headlong-destruction-chaos-space-marines#280",
+    "caseId": "headlong-destruction-chaos-space-marines#281",
     "effect": {
       "type": "conditional",
       "condition": {
@@ -20336,7 +20356,7 @@
     }
   },
   {
-    "caseId": "heroes-of-legend-imperial-knights#281",
+    "caseId": "heroes-of-legend-imperial-knights#282",
     "effect": {
       "type": "sequence",
       "steps": [
@@ -20428,7 +20448,7 @@
     }
   },
   {
-    "caseId": "horrors-are-pink-horrors-are-blue-where-once-there-was-one-now-there-are-two-chaos-daemons#282",
+    "caseId": "horrors-are-pink-horrors-are-blue-where-once-there-was-one-now-there-are-two-chaos-daemons#283",
     "effect": {
       "type": "conditional",
       "condition": {
@@ -20455,7 +20475,7 @@
     }
   },
   {
-    "caseId": "horrors-are-pink-horrors-are-blue-where-once-there-was-one-now-there-are-two-thousand-sons#283",
+    "caseId": "horrors-are-pink-horrors-are-blue-where-once-there-was-one-now-there-are-two-thousand-sons#284",
     "effect": {
       "type": "conditional",
       "condition": {
@@ -20527,7 +20547,7 @@
     }
   },
   {
-    "caseId": "hyper-adaptations-tyranids#284",
+    "caseId": "hyper-adaptations-tyranids#285",
     "effect": {
       "type": "conditional",
       "condition": {
@@ -20667,7 +20687,7 @@
     }
   },
   {
-    "caseId": "hyperspace-hunters-necrons#285",
+    "caseId": "hyperspace-hunters-necrons#286",
     "effect": {
       "type": "conditional",
       "condition": {
@@ -20783,7 +20803,7 @@
     }
   },
   {
-    "caseId": "icon-of-khorne-world-eaters#286",
+    "caseId": "icon-of-khorne-world-eaters#287",
     "effect": {
       "type": "sequence",
       "steps": [
@@ -20825,7 +20845,7 @@
     }
   },
   {
-    "caseId": "idol-of-blessed-blood-khorne-lord-of-skulls-world-eaters#287",
+    "caseId": "idol-of-blessed-blood-khorne-lord-of-skulls-world-eaters#288",
     "effect": {
       "type": "conditional",
       "condition": {
@@ -20858,7 +20878,7 @@
     }
   },
   {
-    "caseId": "impossible-eclipse-scintillating-legion-chaos-daemons#288",
+    "caseId": "impossible-eclipse-scintillating-legion-chaos-daemons#289",
     "effect": {
       "type": "choice",
       "options": [
@@ -20933,7 +20953,7 @@
     }
   },
   {
-    "caseId": "infested-war-zone-runt-swarm-orks#289",
+    "caseId": "infested-war-zone-runt-swarm-orks#290",
     "effect": {
       "type": "conditional",
       "condition": {
@@ -21014,7 +21034,7 @@
     }
   },
   {
-    "caseId": "knightly-teachings-imperial-knights#290",
+    "caseId": "knightly-teachings-imperial-knights#291",
     "effect": {
       "type": "conditional",
       "condition": {
@@ -21168,7 +21188,7 @@
     }
   },
   {
-    "caseId": "let-loose-the-wolves-space-wolves#291",
+    "caseId": "let-loose-the-wolves-space-wolves#292",
     "effect": {
       "type": "split-unit",
       "target": "this-unit",
@@ -21193,7 +21213,7 @@
     }
   },
   {
-    "caseId": "line-breakers-adeptus-mechanicus#292",
+    "caseId": "line-breakers-adeptus-mechanicus#293",
     "effect": {
       "type": "select-units",
       "selector": {
@@ -21333,7 +21353,7 @@
     }
   },
   {
-    "caseId": "madcap-artillery-orks#293",
+    "caseId": "madcap-artillery-orks#294",
     "effect": {
       "type": "conditional",
       "condition": {
@@ -21665,7 +21685,7 @@
     }
   },
   {
-    "caseId": "martial-pride-imperial-knights#294",
+    "caseId": "martial-pride-imperial-knights#295",
     "effect": {
       "type": "conditional",
       "condition": {
@@ -21703,7 +21723,7 @@
     }
   },
   {
-    "caseId": "mass-transmogrification-pantheon-of-woe-necrons#295",
+    "caseId": "mass-transmogrification-pantheon-of-woe-necrons#296",
     "effect": {
       "type": "conditional",
       "condition": {
@@ -21747,7 +21767,7 @@
     }
   },
   {
-    "caseId": "mastered-doctrines-ultramarines#296",
+    "caseId": "mastered-doctrines-ultramarines#297",
     "effect": {
       "type": "conditional",
       "condition": {
@@ -21779,7 +21799,7 @@
     }
   },
   {
-    "caseId": "mechanised-spearhead-astra-militarum#297",
+    "caseId": "mechanised-spearhead-astra-militarum#298",
     "effect": {
       "type": "conditional",
       "condition": {
@@ -21841,7 +21861,7 @@
     }
   },
   {
-    "caseId": "melancholic-miasma-chaos-daemons#298",
+    "caseId": "melancholic-miasma-chaos-daemons#299",
     "effect": {
       "type": "sequence",
       "steps": [
@@ -21932,7 +21952,7 @@
     }
   },
   {
-    "caseId": "methodical-destruction-chaos-knights#299",
+    "caseId": "methodical-destruction-chaos-knights#300",
     "effect": {
       "type": "ability-part",
       "trigger": {
@@ -22009,7 +22029,7 @@
     }
   },
   {
-    "caseId": "moment-of-glory-questoris-companions-imperial-knights#300",
+    "caseId": "moment-of-glory-questoris-companions-imperial-knights#301",
     "effect": {
       "type": "ability-part",
       "trigger": {
@@ -22066,7 +22086,7 @@
     }
   },
   {
-    "caseId": "naturalised-camouflage-unending-swarm-tyranids#301",
+    "caseId": "naturalised-camouflage-unending-swarm-tyranids#302",
     "effect": {
       "type": "conditional",
       "condition": {
@@ -22143,7 +22163,7 @@
     }
   },
   {
-    "caseId": "neuroloids-tyranids#302",
+    "caseId": "neuroloids-tyranids#303",
     "effect": {
       "type": "conditional",
       "condition": {
@@ -22214,7 +22234,7 @@
     }
   },
   {
-    "caseId": "nova-charge-tau-empire#303",
+    "caseId": "nova-charge-tau-empire#304",
     "effect": {
       "type": "conditional",
       "condition": {
@@ -22287,7 +22307,7 @@
     }
   },
   {
-    "caseId": "old-greymanes-space-wolves#304",
+    "caseId": "old-greymanes-space-wolves#305",
     "effect": {
       "type": "split-unit",
       "target": "this-unit",
@@ -22307,7 +22327,7 @@
     }
   },
   {
-    "caseId": "one-man-army-astra-militarum#305",
+    "caseId": "one-man-army-astra-militarum#306",
     "effect": {
       "type": "conditional",
       "condition": {
@@ -22420,7 +22440,7 @@
     }
   },
   {
-    "caseId": "optimal-application-leagues-of-votann#306",
+    "caseId": "optimal-application-leagues-of-votann#307",
     "effect": {
       "type": "sequence",
       "steps": [
@@ -22501,7 +22521,7 @@
     }
   },
   {
-    "caseId": "orders-astra-militarum#307",
+    "caseId": "orders-astra-militarum#308",
     "effect": {
       "type": "issue-orders",
       "menu_from": "voice-of-command-astra-militarum",
@@ -22520,7 +22540,7 @@
     }
   },
   {
-    "caseId": "orders-cadian-castellan-astra-militarum#308",
+    "caseId": "orders-cadian-castellan-astra-militarum#309",
     "effect": {
       "type": "issue-orders",
       "menu_from": "voice-of-command-astra-militarum",
@@ -22539,7 +22559,7 @@
     }
   },
   {
-    "caseId": "orders-commissar-astra-militarum#309",
+    "caseId": "orders-commissar-astra-militarum#310",
     "effect": {
       "type": "issue-orders",
       "menu_from": "voice-of-command-astra-militarum",
@@ -22562,7 +22582,7 @@
     }
   },
   {
-    "caseId": "over-the-top-siege-regiment-astra-militarum#310",
+    "caseId": "over-the-top-siege-regiment-astra-militarum#311",
     "effect": {
       "type": "orders-modifier",
       "target": "this-model",
@@ -22611,7 +22631,7 @@
     }
   },
   {
-    "caseId": "pain-engine-coven-of-agonies-cronos-drukhari#311",
+    "caseId": "pain-engine-coven-of-agonies-cronos-drukhari#312",
     "effect": {
       "type": "sequence",
       "steps": [
@@ -22710,7 +22730,7 @@
     }
   },
   {
-    "caseId": "pain-engine-drukhari#312",
+    "caseId": "pain-engine-drukhari#313",
     "effect": {
       "type": "sequence",
       "steps": [
@@ -22809,7 +22829,7 @@
     }
   },
   {
-    "caseId": "paragon-of-sanctity-warpbane-task-force-grey-knights#313",
+    "caseId": "paragon-of-sanctity-warpbane-task-force-grey-knights#314",
     "effect": {
       "type": "select-units",
       "selector": {
@@ -22884,7 +22904,7 @@
     }
   },
   {
-    "caseId": "plasma-accelerator-rifle-experimental-prototype-cadre-tau-empire#314",
+    "caseId": "plasma-accelerator-rifle-experimental-prototype-cadre-tau-empire#315",
     "effect": {
       "type": "sequence",
       "steps": [
@@ -22977,7 +22997,7 @@
     }
   },
   {
-    "caseId": "pledges-to-the-dark-prince-emperors-children#315",
+    "caseId": "pledges-to-the-dark-prince-emperors-children#316",
     "effect": {
       "type": "sequence",
       "steps": [
@@ -23208,7 +23228,7 @@
     }
   },
   {
-    "caseId": "possessed-blade-carnival-of-excess-emperors-children#316",
+    "caseId": "possessed-blade-carnival-of-excess-emperors-children#317",
     "effect": {
       "type": "sequence",
       "steps": [
@@ -23328,7 +23348,7 @@
     }
   },
   {
-    "caseId": "postmortality-covenite-coterie-drukhari#317",
+    "caseId": "postmortality-covenite-coterie-drukhari#318",
     "effect": {
       "type": "sequence",
       "steps": [
@@ -23419,7 +23439,7 @@
     }
   },
   {
-    "caseId": "power-matrix-necrons#318",
+    "caseId": "power-matrix-necrons#319",
     "effect": {
       "type": "named-region-state",
       "target": {
@@ -23564,7 +23584,7 @@
     }
   },
   {
-    "caseId": "praise-the-fallen-hallowed-martyrs-adepta-sororitas#319",
+    "caseId": "praise-the-fallen-hallowed-martyrs-adepta-sororitas#320",
     "effect": {
       "type": "sequence",
       "steps": [
@@ -23629,7 +23649,7 @@
     }
   },
   {
-    "caseId": "prioritised-efficiency-leagues-of-votann#320",
+    "caseId": "prioritised-efficiency-leagues-of-votann#321",
     "effect": {
       "type": "conditional",
       "condition": {
@@ -24056,7 +24076,7 @@
     }
   },
   {
-    "caseId": "righteous-rage-bringers-of-flame-adepta-sororitas#321",
+    "caseId": "righteous-rage-bringers-of-flame-adepta-sororitas#322",
     "effect": {
       "type": "sequence",
       "steps": [
@@ -24112,7 +24132,7 @@
     }
   },
   {
-    "caseId": "rise-to-the-challenge-peerless-bladesmen-emperors-children#322",
+    "caseId": "rise-to-the-challenge-peerless-bladesmen-emperors-children#323",
     "effect": {
       "type": "conditional",
       "condition": {
@@ -24172,7 +24192,7 @@
     }
   },
   {
-    "caseId": "rune-of-mists-spirit-conclave-aeldari#323",
+    "caseId": "rune-of-mists-spirit-conclave-aeldari#324",
     "effect": {
       "type": "conditional",
       "condition": {
@@ -24280,7 +24300,7 @@
     }
   },
   {
-    "caseId": "ruthless-reinvestment-leagues-of-votann#324",
+    "caseId": "ruthless-reinvestment-leagues-of-votann#325",
     "effect": {
       "type": "sequence",
       "steps": [
@@ -24426,7 +24446,7 @@
     }
   },
   {
-    "caseId": "servo-sentry-astra-militarum#325",
+    "caseId": "servo-sentry-astra-militarum#326",
     "effect": {
       "type": "permission",
       "target": {
@@ -24474,7 +24494,7 @@
     }
   },
   {
-    "caseId": "special-move-types-adeptus-astartes#326",
+    "caseId": "special-move-types-adeptus-astartes#327",
     "effect": {
       "type": "rules-bundle",
       "steps": [
@@ -24629,7 +24649,7 @@
     }
   },
   {
-    "caseId": "special-move-types-adeptus-custodes#327",
+    "caseId": "special-move-types-adeptus-custodes#328",
     "effect": {
       "type": "rules-bundle",
       "steps": [
@@ -24703,7 +24723,7 @@
     }
   },
   {
-    "caseId": "special-move-types-orks#328",
+    "caseId": "special-move-types-orks#329",
     "effect": {
       "type": "rules-bundle",
       "steps": [
@@ -24872,7 +24892,7 @@
     }
   },
   {
-    "caseId": "speednob-support-orks#329",
+    "caseId": "speednob-support-orks#330",
     "effect": {
       "type": "conditional",
       "condition": {
@@ -24910,7 +24930,7 @@
     }
   },
   {
-    "caseId": "spirit-leech-tyranids#330",
+    "caseId": "spirit-leech-tyranids#331",
     "effect": {
       "type": "conditional",
       "condition": {
@@ -24970,7 +24990,7 @@
     }
   },
   {
-    "caseId": "stalwart-defenders-adeptus-astartes#331",
+    "caseId": "stalwart-defenders-adeptus-astartes#332",
     "effect": {
       "type": "conditional",
       "condition": {
@@ -25011,7 +25031,7 @@
     }
   },
   {
-    "caseId": "storm-swift-onslaught-white-scars#332",
+    "caseId": "storm-swift-onslaught-white-scars#333",
     "effect": {
       "type": "sequence",
       "steps": [
@@ -25175,7 +25195,7 @@
     }
   },
   {
-    "caseId": "strike-from-the-warp-grey-knights#333",
+    "caseId": "strike-from-the-warp-grey-knights#334",
     "effect": {
       "type": "sequence",
       "steps": [
@@ -25281,7 +25301,7 @@
     }
   },
   {
-    "caseId": "supernova-launcher-experimental-prototype-cadre-tau-empire#334",
+    "caseId": "supernova-launcher-experimental-prototype-cadre-tau-empire#335",
     "effect": {
       "type": "sequence",
       "steps": [
@@ -25360,7 +25380,7 @@
     }
   },
   {
-    "caseId": "swift-demise-aeldari#335",
+    "caseId": "swift-demise-aeldari#336",
     "effect": {
       "type": "conditional",
       "condition": {
@@ -25426,7 +25446,7 @@
     }
   },
   {
-    "caseId": "taken-alive-kabalite-cartel-drukhari#336",
+    "caseId": "taken-alive-kabalite-cartel-drukhari#337",
     "effect": {
       "type": "sequence",
       "steps": [
@@ -25486,48 +25506,6 @@
     },
     "expected": {
       "text": "Until the end of the phase:\n  - Add 1 to this unit's Hit rolls.\n  - Each time this unit destroys a unit that is designated as Contract Unit:\n    For each enemy unit: That unit must take a Battle-shock test.\n    - You cannot gain more than 3 Pain tokens from failed Battle-shock tests this ability causes."
-    }
-  },
-  {
-    "caseId": "taktikal-know-wotz-orks#337",
-    "effect": {
-      "type": "sequence",
-      "steps": [
-        {
-          "type": "split-unit",
-          "target": "this-unit",
-          "modifier": {
-            "model_counts": [
-              5,
-              5
-            ]
-          }
-        },
-        {
-          "type": "ability-grant",
-          "target": "this-unit",
-          "modifier": {
-            "ability": "bomb-squig-orks"
-          }
-        },
-        {
-          "type": "ability-grant",
-          "target": "this-unit",
-          "modifier": {
-            "ability": "found-em-orks"
-          }
-        }
-      ]
-    },
-    "scope": {
-      "duration": "permanent"
-    },
-    "trigger": {
-      "event": "battle-formations-declared",
-      "optional": true
-    },
-    "expected": {
-      "text": "When declaring Battle Formations, you can use this ability:\n  - Split this unit into 2 units of 5 and 5 models.\n  - This unit gains the Bomb Squig ability.\n  - This unit gains the Found Em ability."
     }
   },
   {

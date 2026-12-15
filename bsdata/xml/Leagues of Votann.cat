@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" name="Xenos - Leagues of Votann" id="f616-3f08-ee8e-3349" battleScribeVersion="2.03" gameSystemId="sys-352e-adc2-7639-d610" gameSystemRevision="10505" library="false" revision="10505">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" name="Xenos - Leagues of Votann" id="f616-3f08-ee8e-3349" battleScribeVersion="2.03" gameSystemId="sys-352e-adc2-7639-d610" gameSystemRevision="10600" library="false" revision="10600">
   <categoryEntries>
     <categoryEntry name="Arkanyst Evaluator" id="7fd8-0a60-f46f-e16e" hidden="false"/>
     <categoryEntry name="Artillery" id="515e-6ef8-4425-cf94" hidden="false"/>
@@ -80,6 +80,7 @@
   </entryLinks>
   <infoLinks>
     <infoLink name="Prioritised Efficiency" id="37cd-da5c-a092-4167" hidden="false" targetId="e8a2-a9a7-0c99-e17f" type="rule"/>
+    <infoLink name="Strategic Commander" id="d961-650c-6394-ee96" hidden="false" targetId="13c4-8196-fb03-5823" type="rule"/>
   </infoLinks>
   <sharedSelectionEntries>
     <selectionEntry name="Memnyr Strategist" id="7932-6aac-cd01-3181" hidden="false" import="true" type="model">
@@ -1975,6 +1976,7 @@
       </profiles>
       <infoLinks>
         <infoLink name="Prioritised Efficiency" id="d701-e7ef-be9e-2540" hidden="false" targetId="e8a2-a9a7-0c99-e17f" type="rule"/>
+        <infoLink name="Strategic Commander" id="3865-e332-eea5-b147" hidden="false" targetId="13c4-8196-fb03-5823" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Epic Hero" id="85a7-e8e4-1b0e-9942" hidden="false" primary="true" targetId="4f3a-f0f7-6647-348d"/>
@@ -2406,6 +2408,7 @@ This unit's Heroic Intervention ability has no limit on its number of uses, and 
       </profiles>
       <infoLinks>
         <infoLink name="Prioritised Efficiency" id="7523-3792-b38f-2be9" hidden="false" targetId="e8a2-a9a7-0c99-e17f" type="rule"/>
+        <infoLink name="Strategic Commander" id="019f-62f5-7f20-06bd" hidden="false" targetId="13c4-8196-fb03-5823" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Epic Hero" id="c325-8220-df1c-b4cb" hidden="false" primary="true" targetId="4f3a-f0f7-6647-348d"/>
@@ -2734,19 +2737,20 @@ This unit's Heroic Intervention ability has no limit on its number of uses, and 
     - One of this unit's saving throw rolls counts as 6.</characteristic>
           </characteristics>
         </profile>
-        <profile name="Grim Efficiency" id="6b77-7a6e-964a-3383" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
-          <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">When a friendly LEAGUES OF VOTANN unit within 12" of this model is targeted with a Stratagem, you can use this ability, once per battle round per model, reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.</characteristic>
-          </characteristics>
-        </profile>
         <profile name="Leader" id="b3ab-6709-d7e7-d1ea" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">This unit gains the Leader ability.</characteristic>
           </characteristics>
         </profile>
+        <profile name="Tactical Leader (Once per battle round, per army)" id="a34b-4d4f-5406-c491" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Nothing happens.</characteristic>
+          </characteristics>
+        </profile>
       </profiles>
       <infoLinks>
         <infoLink name="Prioritised Efficiency" id="0bfb-090c-b39d-202a" hidden="false" targetId="e8a2-a9a7-0c99-e17f" type="rule"/>
+        <infoLink name="Strategic Commander" id="81e5-2adc-c13a-b41c" hidden="false" targetId="13c4-8196-fb03-5823" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Epic Hero" id="ccc7-1dcd-eb51-8bd9" hidden="false" primary="true" targetId="4f3a-f0f7-6647-348d"/>
@@ -2807,7 +2811,7 @@ This unit's Heroic Intervention ability has no limit on its number of uses, and 
         </entryLink>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="100"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="80"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Hernkyn Yaegirs" id="5b0b-c18d-1470-44bb" hidden="false" import="true" type="unit">
@@ -4353,6 +4357,7 @@ This unit's Heroic Intervention ability has no limit on its number of uses, and 
       </profiles>
       <infoLinks>
         <infoLink name="Prioritised Efficiency" id="0aa2-d4db-dc83-c6c3" hidden="false" targetId="e8a2-a9a7-0c99-e17f" type="rule"/>
+        <infoLink name="Strategic Commander" id="8ede-7b57-3b31-601a" hidden="false" targetId="13c4-8196-fb03-5823" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Character" id="2c24-ce63-04a1-e166" hidden="false" primary="true" targetId="9cfd-1c32-585f-7d5c"/>
@@ -4496,7 +4501,7 @@ This unit's Heroic Intervention ability has no limit on its number of uses, and 
         <entryLink name="Enhancements" id="38b0-2a7f-2a77-d6c0" hidden="false" import="true" targetId="94f6-df14-5012-78a6" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="65"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="75"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Hearthkyn Warriors" id="ba4f-c3f9-6925-af0c" hidden="false" import="true" type="unit">
@@ -7021,9 +7026,14 @@ You cannot select this Detachment together with another HEARTHGUARD Detachment.<
               </conditions>
             </modifier>
             <modifier field="hidden" type="set" value="true">
-              <conditions>
-                <condition childId="7932-6aac-cd01-3181" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
-              </conditions>
+              <conditionGroups>
+                <conditionGroup type="and">
+                  <conditions>
+                    <condition childId="7932-6aac-cd01-3181" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+                    <condition childId="8f33-5601-3707-78f4" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+                  </conditions>
+                </conditionGroup>
+              </conditionGroups>
             </modifier>
           </modifiers>
           <constraints>
@@ -7032,13 +7042,12 @@ You cannot select this Detachment together with another HEARTHGUARD Detachment.<
           <profiles>
             <profile name="Mantle of Elders" id="6de6-e05e-ce34-b02a" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
               <characteristics>
-                <characteristic name="Description" typeId="9b8f-694b-e5e-b573">When this unit is selected to shoot, you can use this ability, while this unit is using Optimal Application:
-  - Roll one D6: on a 2+, you gain 1 YP.</characteristic>
+                <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Ranged weapons equipped by models in this unit gain [IGNORES COVER].</characteristic>
               </characteristics>
             </profile>
           </profiles>
           <costs>
-            <cost name="pts" typeId="51b2-306e-1021-d207" value="10"/>
+            <cost name="pts" typeId="51b2-306e-1021-d207" value="15"/>
             <cost name="Enhancements" typeId="f759-1bc4-cb3a-f0d2" value="1"/>
           </costs>
         </selectionEntry>
@@ -7050,9 +7059,18 @@ You cannot select this Detachment together with another HEARTHGUARD Detachment.<
               </conditions>
             </modifier>
             <modifier field="hidden" type="set" value="true">
-              <conditions>
-                <condition childId="8f33-5601-3707-78f4" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
-              </conditions>
+              <conditionGroups>
+                <conditionGroup type="and">
+                  <conditions>
+                    <condition childId="7932-6aac-cd01-3181" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+                    <condition childId="d3a3-2d20-bd7e-6778" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+                    <condition childId="8f33-5601-3707-78f4" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+                    <condition childId="2cc6-e2bf-635f-1260" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+                    <condition childId="e5c2-d1a0-b54d-65df" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+                    <condition childId="1b00-2abb-718f-def6" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+                  </conditions>
+                </conditionGroup>
+              </conditionGroups>
             </modifier>
           </modifiers>
           <constraints>
@@ -7069,7 +7087,7 @@ You cannot select this Detachment together with another HEARTHGUARD Detachment.<
             </profile>
           </profiles>
           <costs>
-            <cost name="pts" typeId="51b2-306e-1021-d207" value="5"/>
+            <cost name="pts" typeId="51b2-306e-1021-d207" value="10"/>
             <cost name="Enhancements" typeId="f759-1bc4-cb3a-f0d2" value="1"/>
           </costs>
         </selectionEntry>
@@ -7143,7 +7161,7 @@ You cannot select this Detachment together with another HEARTHGUARD Detachment.<
             </profile>
           </profiles>
           <costs>
-            <cost name="pts" typeId="51b2-306e-1021-d207" value="10"/>
+            <cost name="pts" typeId="51b2-306e-1021-d207" value="20"/>
             <cost name="Enhancements" typeId="f759-1bc4-cb3a-f0d2" value="1"/>
           </costs>
         </selectionEntry>
@@ -7175,8 +7193,8 @@ You cannot select this Detachment together with another HEARTHGUARD Detachment.<
           <profiles>
             <profile name="Surgical Saboteur" id="0d03-bffd-ec6f-a4d3" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
               <characteristics>
-                <characteristic name="Description" typeId="9b8f-694b-e5e-b573">After this unit resolves its attacks, during your Shooting phase, until the start of your next Shooting phase:
-  - Select one enemy unit with the MONSTER or VEHICLE keyword that was hit by an attack made by the triggering unit during that shooting sequence. That unit is Pinned.</characteristic>
+                <characteristic name="Description" typeId="9b8f-694b-e5e-b573">After this unit resolves its attacks, during your Shooting phase:
+  - Select one enemy unit that was hit by an attack made by the triggering unit during that shooting sequence. That unit is Assailed.</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -8120,6 +8138,9 @@ When this unit is selected to shoot, you can use this ability or when this unit 
       - While you have at most 6 yp pool, until the start of your next Command phase, friendly LEAGUES OF VOTANN units gain the Hostile Acquisition (Prioritised Efficiency) ability.
     - During your Command phase:
       - While you have 7 or more yp pool, until the start of your next Command phase, friendly LEAGUES OF VOTANN units gain the Fortify Takeover ability (while this unit is within range of an objective marker you control, add 1 to this unit's Hit rolls; when the attack's S is more than the target's T, unless this unit has the VEHICLE keyword, subtract 1 from the attacking unit's Wound rolls).</description>
+    </rule>
+    <rule name="Strategic Commander" id="13c4-8196-fb03-5823" hidden="false">
+      <description>At the start of the battle round, while this model has the Strategic Commander ability and this model is the Warlord, you gain 1 CP.</description>
     </rule>
   </sharedRules>
   <catalogueLinks>

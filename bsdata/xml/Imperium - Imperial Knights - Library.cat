@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" name="Imperium - Imperial Knights - Library" id="1b6d-dc06-5db9-c7d1" battleScribeVersion="2.03" gameSystemId="sys-352e-adc2-7639-d610" gameSystemRevision="10505" library="true" revision="10505">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" name="Imperium - Imperial Knights - Library" id="1b6d-dc06-5db9-c7d1" battleScribeVersion="2.03" gameSystemId="sys-352e-adc2-7639-d610" gameSystemRevision="10600" library="true" revision="10600">
   <categoryEntries>
     <categoryEntry name="Acastus" id="5435-37bb-d231-df11" hidden="false"/>
     <categoryEntry name="Acastus Knight Asterius" id="94bd-f269-cf9f-f9f1" hidden="false"/>
@@ -389,6 +389,7 @@
     <infoLink name="Bondsman" id="6f67-3700-08bb-51d5" hidden="false" targetId="5a02-96fa-cd86-e47a" type="rule"/>
     <infoLink name="Super-heavy Walker" id="1da9-02a7-0af5-e4da" hidden="false" targetId="8789-fe15-fdef-1305" type="rule"/>
     <infoLink name="Freeblades" id="35b4-6c11-fd85-9845" hidden="false" targetId="23c7-ce00-8ab2-6f48" type="rule"/>
+    <infoLink name="Strategic Commander" id="7a5b-5532-1f1b-f683" hidden="false" targetId="7aa4-fee4-9c2b-3c16" type="rule"/>
   </infoLinks>
   <sharedSelectionEntries>
     <selectionEntry name="Acastus Knight Asterius" id="f8d0-fdf2-2e5e-3b74" hidden="false" import="true" type="model">
@@ -441,14 +442,21 @@
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">While the model is Damaged, subtract its rating from this model's Objective Control characteristic.</characteristic>
           </characteristics>
         </profile>
+        <profile name="A Class of Their Own" id="9282-909f-a583-a89d" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Nothing happens.</characteristic>
+          </characteristics>
+        </profile>
       </profiles>
       <infoLinks>
         <infoLink name="Code Chivalric" id="afdf-3112-1ada-7d22" hidden="false" targetId="7d93-51b3-fd61-3213" type="rule"/>
         <infoLink name="Super-heavy Walker" id="7ed2-3e42-0210-41a2" hidden="false" targetId="8789-fe15-fdef-1305" type="rule"/>
+        <infoLink name="Strategic Commander" id="9506-18e0-bdb3-d1a9" hidden="false" targetId="7aa4-fee4-9c2b-3c16" type="rule"/>
       </infoLinks>
       <categoryLinks>
-        <categoryLink name="Vehicle" id="f975-c1e1-c333-ea41" hidden="false" primary="true" targetId="dbd4-63-af05-998"/>
+        <categoryLink name="Character" id="9d06-fbfa-ce64-5b8b" hidden="false" primary="true" targetId="9cfd-1c32-585f-7d5c"/>
         <categoryLink name="Faction: Imperial Knights" id="5bef-8d57-824e-4646" hidden="false" primary="false" targetId="b5e4-3253-c157-54fd"/>
+        <categoryLink name="Vehicle" id="f975-c1e1-c333-ea41" hidden="false" primary="false" targetId="dbd4-63-af05-998"/>
         <categoryLink name="Walker" id="d626-25d2-46ed-4ad0" hidden="false" primary="false" targetId="01c4-2a36-de4a-1006"/>
         <categoryLink name="Titanic" id="942e-f25d-386e-01ec" hidden="false" primary="false" targetId="f569-8baa-1777-39d2"/>
         <categoryLink name="Towering" id="7713-194c-08d1-beab" hidden="false" primary="false" targetId="a4d2-9b37-b4f0-0d21"/>
@@ -502,6 +510,48 @@
           </selectionEntries>
         </selectionEntryGroup>
       </selectionEntryGroups>
+      <entryLinks>
+        <entryLink name="Warlord" id="3101-fbdd-0ebf-45f9" hidden="false" import="true" targetId="ad65-d3cb-c677-7cb3" type="selectionEntry">
+          <modifiers>
+            <modifier field="hidden" type="set" value="true">
+              <conditionGroups>
+                <conditionGroup type="and">
+                  <conditionGroups>
+                    <conditionGroup type="or">
+                      <conditions>
+                        <condition childId="1f19-6509-d906-ca10" field="selections" scope="primary-catalogue" shared="true" type="instanceOf" value="1"/>
+                        <condition childId="2261-79a5-19d9-1668" field="selections" scope="primary-catalogue" shared="true" type="instanceOf" value="1"/>
+                        <condition childId="36d3-36bc-68dd-40ac" field="selections" scope="primary-catalogue" shared="true" type="instanceOf" value="1"/>
+                        <condition childId="4029-9237-e8db-af55" field="selections" scope="primary-catalogue" shared="true" type="instanceOf" value="1"/>
+                        <condition childId="470a-6daa-9014-12df" field="selections" scope="primary-catalogue" shared="true" type="instanceOf" value="1"/>
+                        <condition childId="4ef9-15ce-e3e6-36de" field="selections" scope="primary-catalogue" shared="true" type="instanceOf" value="1"/>
+                        <condition childId="50c4-3e83-fe54-97c4" field="selections" scope="primary-catalogue" shared="true" type="instanceOf" value="1"/>
+                        <condition childId="5d6e-fd3-330a-11dd" field="selections" scope="primary-catalogue" shared="true" type="instanceOf" value="1"/>
+                        <condition childId="67c1-fc13-f9a1-cbbf" field="selections" scope="primary-catalogue" shared="true" type="instanceOf" value="1"/>
+                        <condition childId="6e59-e1ee-47ad-6ce5" field="selections" scope="primary-catalogue" shared="true" type="instanceOf" value="1"/>
+                        <condition childId="77b9-2f66-3f9b-5cf3" field="selections" scope="primary-catalogue" shared="true" type="instanceOf" value="1"/>
+                        <condition childId="94bb-3284-ee14-57a1" field="selections" scope="primary-catalogue" shared="true" type="instanceOf" value="1"/>
+                        <condition childId="b00-cd86-4b4c-97ba" field="selections" scope="primary-catalogue" shared="true" type="instanceOf" value="1"/>
+                        <condition childId="b0ae-12a5-c84-ea45" field="selections" scope="primary-catalogue" shared="true" type="instanceOf" value="1"/>
+                        <condition childId="b39e-4401-8f3e-fdf7" field="selections" scope="primary-catalogue" shared="true" type="instanceOf" value="1"/>
+                        <condition childId="bdc0-c0d-72d7-87e2" field="selections" scope="primary-catalogue" shared="true" type="instanceOf" value="1"/>
+                        <condition childId="e0af-67df-9d63-8fb7" field="selections" scope="primary-catalogue" shared="true" type="instanceOf" value="1"/>
+                        <condition childId="f27e-18c0-b73e-748e" field="selections" scope="primary-catalogue" shared="true" type="instanceOf" value="1"/>
+                        <condition childId="f89b-84e0-6e3b-f1e2" field="selections" scope="primary-catalogue" shared="true" type="instanceOf" value="1"/>
+                      </conditions>
+                    </conditionGroup>
+                  </conditionGroups>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+            <modifier field="hidden" type="set" value="true">
+              <conditions>
+                <condition childId="75fe-c657-43c6-7c09" field="selections" includeChildForces="true" includeChildSelections="true" scope="roster" shared="true" type="atLeast" value="1"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+        </entryLink>
+      </entryLinks>
       <costs>
         <cost name="pts" typeId="51b2-306e-1021-d207" value="785"/>
       </costs>
@@ -561,6 +611,7 @@
       <infoLinks>
         <infoLink name="Code Chivalric" id="a8fc-c175-f6d3-d7e5" hidden="false" targetId="7d93-51b3-fd61-3213" type="rule"/>
         <infoLink name="Super-heavy Walker" id="326f-b30a-38d9-45df" hidden="false" targetId="8789-fe15-fdef-1305" type="rule"/>
+        <infoLink name="Strategic Commander" id="b10b-3c6c-c7ca-35cc" hidden="false" targetId="7aa4-fee4-9c2b-3c16" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Character" id="526b-df3b-80a8-d228" hidden="false" primary="true" targetId="9cfd-1c32-585f-7d5c"/>
@@ -755,6 +806,7 @@
       <infoLinks>
         <infoLink name="Code Chivalric" id="a8b6-992a-1dfe-156b" hidden="false" targetId="7d93-51b3-fd61-3213" type="rule"/>
         <infoLink name="Super-heavy Walker" id="69dc-d698-56c7-ca69" hidden="false" targetId="8789-fe15-fdef-1305" type="rule"/>
+        <infoLink name="Strategic Commander" id="ebdf-897b-2997-26b6" hidden="false" targetId="7aa4-fee4-9c2b-3c16" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Character" id="8e77-8507-8af0-2d55" hidden="false" primary="true" targetId="9cfd-1c32-585f-7d5c"/>
@@ -927,14 +979,21 @@
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">While the model is Damaged, subtract its rating from this model's Objective Control characteristic.</characteristic>
           </characteristics>
         </profile>
+        <profile name="A Class of Their Own" id="5d05-172d-138d-bd57" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Nothing happens.</characteristic>
+          </characteristics>
+        </profile>
       </profiles>
       <infoLinks>
         <infoLink name="Code Chivalric" id="487e-9baa-a0b5-5c62" hidden="false" targetId="7d93-51b3-fd61-3213" type="rule"/>
         <infoLink name="Super-heavy Walker" id="9ea1-41a4-6822-602c" hidden="false" targetId="8789-fe15-fdef-1305" type="rule"/>
+        <infoLink name="Strategic Commander" id="7740-8897-ce21-f429" hidden="false" targetId="7aa4-fee4-9c2b-3c16" type="rule"/>
       </infoLinks>
       <categoryLinks>
-        <categoryLink name="Vehicle" id="4855-989e-a674-3d55" hidden="false" primary="true" targetId="dbd4-63-af05-998"/>
+        <categoryLink name="Character" id="4d10-962b-d34d-a13b" hidden="false" primary="true" targetId="9cfd-1c32-585f-7d5c"/>
         <categoryLink name="Faction: Imperial Knights" id="3432-2082-4408-4517" hidden="false" primary="false" targetId="b5e4-3253-c157-54fd"/>
+        <categoryLink name="Vehicle" id="4855-989e-a674-3d55" hidden="false" primary="false" targetId="dbd4-63-af05-998"/>
         <categoryLink name="Walker" id="1364-2d08-be4b-2aac" hidden="false" primary="false" targetId="01c4-2a36-de4a-1006"/>
         <categoryLink name="Titanic" id="a2bb-d326-b1a7-9950" hidden="false" primary="false" targetId="f569-8baa-1777-39d2"/>
         <categoryLink name="Towering" id="213c-1a80-4b4f-eb37" hidden="false" primary="false" targetId="a4d2-9b37-b4f0-0d21"/>
@@ -1078,6 +1137,48 @@
           </selectionEntries>
         </selectionEntryGroup>
       </selectionEntryGroups>
+      <entryLinks>
+        <entryLink name="Warlord" id="6f3b-a2e8-fa6a-ca3a" hidden="false" import="true" targetId="ad65-d3cb-c677-7cb3" type="selectionEntry">
+          <modifiers>
+            <modifier field="hidden" type="set" value="true">
+              <conditionGroups>
+                <conditionGroup type="and">
+                  <conditionGroups>
+                    <conditionGroup type="or">
+                      <conditions>
+                        <condition childId="1f19-6509-d906-ca10" field="selections" scope="primary-catalogue" shared="true" type="instanceOf" value="1"/>
+                        <condition childId="2261-79a5-19d9-1668" field="selections" scope="primary-catalogue" shared="true" type="instanceOf" value="1"/>
+                        <condition childId="36d3-36bc-68dd-40ac" field="selections" scope="primary-catalogue" shared="true" type="instanceOf" value="1"/>
+                        <condition childId="4029-9237-e8db-af55" field="selections" scope="primary-catalogue" shared="true" type="instanceOf" value="1"/>
+                        <condition childId="470a-6daa-9014-12df" field="selections" scope="primary-catalogue" shared="true" type="instanceOf" value="1"/>
+                        <condition childId="4ef9-15ce-e3e6-36de" field="selections" scope="primary-catalogue" shared="true" type="instanceOf" value="1"/>
+                        <condition childId="50c4-3e83-fe54-97c4" field="selections" scope="primary-catalogue" shared="true" type="instanceOf" value="1"/>
+                        <condition childId="5d6e-fd3-330a-11dd" field="selections" scope="primary-catalogue" shared="true" type="instanceOf" value="1"/>
+                        <condition childId="67c1-fc13-f9a1-cbbf" field="selections" scope="primary-catalogue" shared="true" type="instanceOf" value="1"/>
+                        <condition childId="6e59-e1ee-47ad-6ce5" field="selections" scope="primary-catalogue" shared="true" type="instanceOf" value="1"/>
+                        <condition childId="77b9-2f66-3f9b-5cf3" field="selections" scope="primary-catalogue" shared="true" type="instanceOf" value="1"/>
+                        <condition childId="94bb-3284-ee14-57a1" field="selections" scope="primary-catalogue" shared="true" type="instanceOf" value="1"/>
+                        <condition childId="b00-cd86-4b4c-97ba" field="selections" scope="primary-catalogue" shared="true" type="instanceOf" value="1"/>
+                        <condition childId="b0ae-12a5-c84-ea45" field="selections" scope="primary-catalogue" shared="true" type="instanceOf" value="1"/>
+                        <condition childId="b39e-4401-8f3e-fdf7" field="selections" scope="primary-catalogue" shared="true" type="instanceOf" value="1"/>
+                        <condition childId="bdc0-c0d-72d7-87e2" field="selections" scope="primary-catalogue" shared="true" type="instanceOf" value="1"/>
+                        <condition childId="e0af-67df-9d63-8fb7" field="selections" scope="primary-catalogue" shared="true" type="instanceOf" value="1"/>
+                        <condition childId="f27e-18c0-b73e-748e" field="selections" scope="primary-catalogue" shared="true" type="instanceOf" value="1"/>
+                        <condition childId="f89b-84e0-6e3b-f1e2" field="selections" scope="primary-catalogue" shared="true" type="instanceOf" value="1"/>
+                      </conditions>
+                    </conditionGroup>
+                  </conditionGroups>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+            <modifier field="hidden" type="set" value="true">
+              <conditions>
+                <condition childId="75fe-c657-43c6-7c09" field="selections" includeChildForces="true" includeChildSelections="true" scope="roster" shared="true" type="atLeast" value="1"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+        </entryLink>
+      </entryLinks>
       <costs>
         <cost name="pts" typeId="51b2-306e-1021-d207" value="725"/>
       </costs>
@@ -1140,6 +1241,7 @@
       <infoLinks>
         <infoLink name="Code Chivalric" id="2037-1124-8beb-0b98" hidden="false" targetId="7d93-51b3-fd61-3213" type="rule"/>
         <infoLink name="Super-heavy Walker" id="2c6e-f9c4-c3ad-c520" hidden="false" targetId="8789-fe15-fdef-1305" type="rule"/>
+        <infoLink name="Strategic Commander" id="9dc8-964a-e3fe-76a0" hidden="false" targetId="7aa4-fee4-9c2b-3c16" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Character" id="e520-6307-66ec-071f" hidden="false" primary="true" targetId="9cfd-1c32-585f-7d5c"/>
@@ -1317,6 +1419,7 @@
       <infoLinks>
         <infoLink name="Code Chivalric" id="02e7-4a05-724d-5927" hidden="false" targetId="7d93-51b3-fd61-3213" type="rule"/>
         <infoLink name="Super-heavy Walker" id="c2fe-3239-501c-f214" hidden="false" targetId="8789-fe15-fdef-1305" type="rule"/>
+        <infoLink name="Strategic Commander" id="ed3a-64e5-4ef8-c47e" hidden="false" targetId="7aa4-fee4-9c2b-3c16" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Character" id="5f57-d8cf-359b-f4f4" hidden="false" primary="true" targetId="9cfd-1c32-585f-7d5c"/>
@@ -1637,6 +1740,7 @@
       <infoLinks>
         <infoLink name="Code Chivalric" id="bfa3-46d3-fdf5-5369" hidden="false" targetId="7d93-51b3-fd61-3213" type="rule"/>
         <infoLink name="Super-heavy Walker" id="e77a-c545-ce0b-b97b" hidden="false" targetId="8789-fe15-fdef-1305" type="rule"/>
+        <infoLink name="Strategic Commander" id="97f9-de40-4e68-6b87" hidden="false" targetId="7aa4-fee4-9c2b-3c16" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Character" id="988d-11c4-62b3-71d4" hidden="false" primary="true" targetId="9cfd-1c32-585f-7d5c"/>
@@ -1949,6 +2053,7 @@
       <infoLinks>
         <infoLink name="Code Chivalric" id="7b95-ded7-8d3f-ae9e" hidden="false" targetId="7d93-51b3-fd61-3213" type="rule"/>
         <infoLink name="Super-heavy Walker" id="d682-1202-6891-4147" hidden="false" targetId="8789-fe15-fdef-1305" type="rule"/>
+        <infoLink name="Strategic Commander" id="2e32-b6ea-bca0-ce7c" hidden="false" targetId="7aa4-fee4-9c2b-3c16" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Character" id="c938-dcb0-33da-d48b" hidden="false" primary="true" targetId="9cfd-1c32-585f-7d5c"/>
@@ -2303,6 +2408,7 @@
       <infoLinks>
         <infoLink name="Code Chivalric" id="1f36-81a8-67bf-7b6d" hidden="false" targetId="7d93-51b3-fd61-3213" type="rule"/>
         <infoLink name="Super-heavy Walker" id="c021-1b9a-c6dc-b92d" hidden="false" targetId="8789-fe15-fdef-1305" type="rule"/>
+        <infoLink name="Strategic Commander" id="0fad-289f-bec2-4428" hidden="false" targetId="7aa4-fee4-9c2b-3c16" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Character" id="0b0c-4a91-89d9-9202" hidden="false" primary="true" targetId="9cfd-1c32-585f-7d5c"/>
@@ -2622,6 +2728,7 @@
       <infoLinks>
         <infoLink name="Code Chivalric" id="9c98-f81f-f324-bdf0" hidden="false" targetId="7d93-51b3-fd61-3213" type="rule"/>
         <infoLink name="Super-heavy Walker" id="709f-afa7-212e-da49" hidden="false" targetId="8789-fe15-fdef-1305" type="rule"/>
+        <infoLink name="Strategic Commander" id="fb14-8c59-dee7-9b8a" hidden="false" targetId="7aa4-fee4-9c2b-3c16" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Character" id="ae9b-5553-1e49-c804" hidden="false" primary="true" targetId="9cfd-1c32-585f-7d5c"/>
@@ -2951,6 +3058,7 @@ This model's Crushing Impact ability has no limit on its number of uses, and thi
       <infoLinks>
         <infoLink name="Code Chivalric" id="5548-4795-44e1-e15b" hidden="false" targetId="7d93-51b3-fd61-3213" type="rule"/>
         <infoLink name="Super-heavy Walker" id="146a-6e48-97e0-92b7" hidden="false" targetId="8789-fe15-fdef-1305" type="rule"/>
+        <infoLink name="Strategic Commander" id="70c9-2f46-39c3-d74a" hidden="false" targetId="7aa4-fee4-9c2b-3c16" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Character" id="df53-39a2-2f15-3098" hidden="false" primary="true" targetId="9cfd-1c32-585f-7d5c"/>
@@ -3383,6 +3491,7 @@ This unit's Heroic Intervention ability has no limit on its number of uses, and 
       <infoLinks>
         <infoLink name="Code Chivalric" id="0862-9ab0-f57f-2900" hidden="false" targetId="7d93-51b3-fd61-3213" type="rule"/>
         <infoLink name="Super-heavy Walker" id="6b50-b816-e184-6c5a" hidden="false" targetId="8789-fe15-fdef-1305" type="rule"/>
+        <infoLink name="Strategic Commander" id="8545-f22d-96a4-1c29" hidden="false" targetId="7aa4-fee4-9c2b-3c16" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Character" id="e747-37a4-d0d3-0a69" hidden="false" primary="true" targetId="9cfd-1c32-585f-7d5c"/>
@@ -3873,6 +3982,7 @@ This unit's Heroic Intervention ability has no limit on its number of uses, and 
       <infoLinks>
         <infoLink name="Code Chivalric" id="938f-0182-8c44-050d" hidden="false" targetId="7d93-51b3-fd61-3213" type="rule"/>
         <infoLink name="Super-heavy Walker" id="6b7f-2e23-b647-a82a" hidden="false" targetId="8789-fe15-fdef-1305" type="rule"/>
+        <infoLink name="Strategic Commander" id="cd17-d471-0d91-9498" hidden="false" targetId="7aa4-fee4-9c2b-3c16" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Character" id="a10d-d927-6a4a-d0f9" hidden="false" primary="true" targetId="9cfd-1c32-585f-7d5c"/>
@@ -4061,7 +4171,7 @@ This unit's Heroic Intervention ability has no limit on its number of uses, and 
         </entryLink>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="390"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="400"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Sir Hekhtur" id="6871-9e33-44d5-5914" hidden="false" import="true" type="model">
@@ -4086,11 +4196,9 @@ This unit's Heroic Intervention ability has no limit on its number of uses, and 
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Enemy units cannot target this model with ranged weapons unless the attacking unit is within 12".</characteristic>
           </characteristics>
         </profile>
-        <profile name="Using Sir Hekhtur" id="55c0-3d1b-6f70-4252" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
+        <profile name="Using Sir Hekhtur" id="21c4-6670-4cf9-fa5c" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">If one or more CANIS REX models destroyed, this model can be set up on the battlefield from its Transport.
-Friendly units cannot target this model with Stratagems.
-This unit is not destroyed until this model is also destroyed.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Nothing happens.</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -4172,11 +4280,6 @@ This unit is not destroyed until this model is also destroyed.</characteristic>
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">At the start of each phase, you can use this ability, once per battle per unit, select one friendly IMPERIUM unit that is Battle-shocked and within 12" of this model. That unit is no longer Battle-shocked.</characteristic>
           </characteristics>
         </profile>
-        <profile name="Legendary Freeblade" id="11f5-a75c-9248-b163" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
-          <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Once per turn, Stratagems that target this model cost 0 CP.</characteristic>
-          </characteristics>
-        </profile>
         <profile name="Deadly Demise" id="c3bf-ee6b-cb46-d6e6" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">When this model is destroyed, after the units embarked within it have made their emergency disembark moves, roll one D6: on a 6+, for each unit: while this unit is within 6" of this model, that unit suffers a number of mortal wounds equal to its rating.</characteristic>
@@ -4199,10 +4302,16 @@ This unit is not destroyed until this model is also destroyed.</characteristic>
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">While the model is Damaged, subtract its rating from this model's Objective Control characteristic.</characteristic>
           </characteristics>
         </profile>
+        <profile name="Tactical Leader (Once per battle round, per army)" id="a290-edee-63c2-d699" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Nothing happens.</characteristic>
+          </characteristics>
+        </profile>
       </profiles>
       <infoLinks>
         <infoLink name="Code Chivalric" id="96f5-c21b-7991-02b6" hidden="false" targetId="7d93-51b3-fd61-3213" type="rule"/>
         <infoLink name="Super-heavy Walker" id="4528-dbf1-72b4-a3c0" hidden="false" targetId="8789-fe15-fdef-1305" type="rule"/>
+        <infoLink name="Strategic Commander" id="acc4-ead9-4b85-e3d7" hidden="false" targetId="7aa4-fee4-9c2b-3c16" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Epic Hero" id="df5c-3164-c135-a41b" hidden="false" primary="true" targetId="4f3a-f0f7-6647-348d"/>
@@ -4353,6 +4462,7 @@ This unit is not destroyed until this model is also destroyed.</characteristic>
       <infoLinks>
         <infoLink name="Code Chivalric" id="a618-860c-f949-8689" hidden="false" targetId="7d93-51b3-fd61-3213" type="rule"/>
         <infoLink name="Super-heavy Walker" id="c929-4cda-a299-6239" hidden="false" targetId="8789-fe15-fdef-1305" type="rule"/>
+        <infoLink name="Strategic Commander" id="f911-e3ce-44f8-41af" hidden="false" targetId="7aa4-fee4-9c2b-3c16" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Character" id="8b93-e58c-d184-59b2" hidden="false" primary="true" targetId="9cfd-1c32-585f-7d5c"/>
@@ -4541,7 +4651,7 @@ This unit is not destroyed until this model is also destroyed.</characteristic>
         </entryLink>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="425"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="435"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Armiger Helverin" id="7314-3c4a-36ab-a594" hidden="false" import="true" type="model">
@@ -4807,6 +4917,7 @@ This unit is not destroyed until this model is also destroyed.</characteristic>
       <infoLinks>
         <infoLink name="Code Chivalric" id="8f7b-b2b5-7506-8874" hidden="false" targetId="7d93-51b3-fd61-3213" type="rule"/>
         <infoLink name="Super-heavy Walker" id="6a1e-abbb-6f9e-8eef" hidden="false" targetId="8789-fe15-fdef-1305" type="rule"/>
+        <infoLink name="Strategic Commander" id="14c7-35a0-48b4-aa20" hidden="false" targetId="7aa4-fee4-9c2b-3c16" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Character" id="eac9-4b74-8846-70d1" hidden="false" primary="true" targetId="9cfd-1c32-585f-7d5c"/>
@@ -5033,6 +5144,7 @@ This unit is not destroyed until this model is also destroyed.</characteristic>
       <infoLinks>
         <infoLink name="Code Chivalric" id="6b33-85ce-6c7d-f735" hidden="false" targetId="7d93-51b3-fd61-3213" type="rule"/>
         <infoLink name="Super-heavy Walker" id="6a84-77f2-59f0-32db" hidden="false" targetId="8789-fe15-fdef-1305" type="rule"/>
+        <infoLink name="Strategic Commander" id="5cdf-6c9d-d119-6363" hidden="false" targetId="7aa4-fee4-9c2b-3c16" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Character" id="26cf-a3fb-58dd-1885" hidden="false" primary="true" targetId="9cfd-1c32-585f-7d5c"/>
@@ -5258,6 +5370,7 @@ This unit is not destroyed until this model is also destroyed.</characteristic>
       <infoLinks>
         <infoLink name="Code Chivalric" id="719d-a7f1-f345-2384" hidden="false" targetId="7d93-51b3-fd61-3213" type="rule"/>
         <infoLink name="Super-heavy Walker" id="3224-fb39-6d71-f281" hidden="false" targetId="8789-fe15-fdef-1305" type="rule"/>
+        <infoLink name="Strategic Commander" id="1e46-6329-d8c4-447b" hidden="false" targetId="7aa4-fee4-9c2b-3c16" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Character" id="b03b-8da0-356d-12ba" hidden="false" primary="true" targetId="9cfd-1c32-585f-7d5c"/>
@@ -5809,23 +5922,23 @@ This unit is not destroyed until this model is also destroyed.</characteristic>
     </selectionEntry>
     <selectionEntry name="Plasma executor" id="615e-5655-130f-d14a" hidden="false" import="true" type="upgrade">
       <profiles>
-        <profile name="➤ Plasma executor - Standard" id="f336-69d6-8322-2c18" hidden="false" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons">
-          <characteristics>
-            <characteristic name="Range" typeId="9896-9419-16a1-92fc">36"</characteristic>
-            <characteristic name="A" typeId="3bb-c35f-f54-fb08">D6+3</characteristic>
-            <characteristic name="BS" typeId="94d-8a98-cf90-183e">3+</characteristic>
-            <characteristic name="S" typeId="2229-f494-25db-c5d3">8</characteristic>
-            <characteristic name="AP" typeId="9ead-8a10-520-de15">-2</characteristic>
-            <characteristic name="D" typeId="a354-c1c8-a745-f9e3">2</characteristic>
-            <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Blast</characteristic>
-          </characteristics>
-        </profile>
-        <profile name="➤ Plasma executor - Supercharge" id="d700-f72d-6a48-dfbc" hidden="false" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons">
+        <profile name="➤ Plasma executor - standard" id="f336-69d6-8322-2c18" hidden="false" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons">
           <characteristics>
             <characteristic name="Range" typeId="9896-9419-16a1-92fc">36"</characteristic>
             <characteristic name="A" typeId="3bb-c35f-f54-fb08">D6+3</characteristic>
             <characteristic name="BS" typeId="94d-8a98-cf90-183e">3+</characteristic>
             <characteristic name="S" typeId="2229-f494-25db-c5d3">9</characteristic>
+            <characteristic name="AP" typeId="9ead-8a10-520-de15">-2</characteristic>
+            <characteristic name="D" typeId="a354-c1c8-a745-f9e3">2</characteristic>
+            <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Blast</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="➤ Plasma executor - supercharge" id="d700-f72d-6a48-dfbc" hidden="false" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons">
+          <characteristics>
+            <characteristic name="Range" typeId="9896-9419-16a1-92fc">36"</characteristic>
+            <characteristic name="A" typeId="3bb-c35f-f54-fb08">D6+3</characteristic>
+            <characteristic name="BS" typeId="94d-8a98-cf90-183e">3+</characteristic>
+            <characteristic name="S" typeId="2229-f494-25db-c5d3">10</characteristic>
             <characteristic name="AP" typeId="9ead-8a10-520-de15">-3</characteristic>
             <characteristic name="D" typeId="a354-c1c8-a745-f9e3">3</characteristic>
             <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Blast, Hazardous</characteristic>
@@ -5877,12 +5990,12 @@ This unit is not destroyed until this model is also destroyed.</characteristic>
         <profile name="Acheron flame cannon" id="99ae-2681-7a23-0903" hidden="false" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons">
           <characteristics>
             <characteristic name="Range" typeId="9896-9419-16a1-92fc">18"</characteristic>
-            <characteristic name="A" typeId="3bb-c35f-f54-fb08">2D6</characteristic>
+            <characteristic name="A" typeId="3bb-c35f-f54-fb08">D6+6</characteristic>
             <characteristic name="BS" typeId="94d-8a98-cf90-183e">N/A</characteristic>
-            <characteristic name="S" typeId="2229-f494-25db-c5d3">8</characteristic>
-            <characteristic name="AP" typeId="9ead-8a10-520-de15">-1</characteristic>
+            <characteristic name="S" typeId="2229-f494-25db-c5d3">10</characteristic>
+            <characteristic name="AP" typeId="9ead-8a10-520-de15">-2</characteristic>
             <characteristic name="D" typeId="a354-c1c8-a745-f9e3">2</characteristic>
-            <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Ignores Cover, Torrent</characteristic>
+            <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Torrent</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -5892,25 +6005,25 @@ This unit is not destroyed until this model is also destroyed.</characteristic>
     </selectionEntry>
     <selectionEntry name="Reaper chainfist" id="1bbe-fc7c-926e-4181" hidden="false" import="true" type="upgrade">
       <profiles>
-        <profile name="➤ Reaper chainfist - Sweep" id="9a94-f2be-050b-0fce" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
+        <profile name="➤ Reaper chainfist - strike" id="9a94-f2be-050b-0fce" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
           <characteristics>
             <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
-            <characteristic name="A" typeId="2337-daa1-6682-b110">12</characteristic>
-            <characteristic name="WS" typeId="95d1-95f-45b4-11d6">3+</characteristic>
-            <characteristic name="S" typeId="ab33-d393-96ce-ccba">9</characteristic>
-            <characteristic name="AP" typeId="41a0-1301-112a-e2f2">-3</characteristic>
-            <characteristic name="D" typeId="3254-9fe6-d824-513e">2</characteristic>
-            <characteristic name="Keywords" typeId="893f-9000-ccf7-648e"></characteristic>
-          </characteristics>
-        </profile>
-        <profile name="➤ Reaper chainfist - Strike" id="7005-9591-efb3-ff29" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
-          <characteristics>
-            <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
-            <characteristic name="A" typeId="2337-daa1-6682-b110">4</characteristic>
+            <characteristic name="A" typeId="2337-daa1-6682-b110">5</characteristic>
             <characteristic name="WS" typeId="95d1-95f-45b4-11d6">3+</characteristic>
             <characteristic name="S" typeId="ab33-d393-96ce-ccba">14</characteristic>
             <characteristic name="AP" typeId="41a0-1301-112a-e2f2">-4</characteristic>
             <characteristic name="D" typeId="3254-9fe6-d824-513e">6</characteristic>
+            <characteristic name="Keywords" typeId="893f-9000-ccf7-648e"></characteristic>
+          </characteristics>
+        </profile>
+        <profile name="➤ Reaper chainfist - sweep" id="7005-9591-efb3-ff29" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
+          <characteristics>
+            <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
+            <characteristic name="A" typeId="2337-daa1-6682-b110">15</characteristic>
+            <characteristic name="WS" typeId="95d1-95f-45b4-11d6">3+</characteristic>
+            <characteristic name="S" typeId="ab33-d393-96ce-ccba">9</characteristic>
+            <characteristic name="AP" typeId="41a0-1301-112a-e2f2">-3</characteristic>
+            <characteristic name="D" typeId="3254-9fe6-d824-513e">2</characteristic>
             <characteristic name="Keywords" typeId="893f-9000-ccf7-648e"></characteristic>
           </characteristics>
         </profile>
@@ -6037,7 +6150,7 @@ This unit is not destroyed until this model is also destroyed.</characteristic>
             <characteristic name="S" typeId="2229-f494-25db-c5d3">6</characteristic>
             <characteristic name="AP" typeId="9ead-8a10-520-de15">-2</characteristic>
             <characteristic name="D" typeId="a354-c1c8-a745-f9e3">2</characteristic>
-            <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Twin-linked</characteristic>
+            <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Ignores Cover, Twin-linked</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -6047,25 +6160,25 @@ This unit is not destroyed until this model is also destroyed.</characteristic>
     </selectionEntry>
     <selectionEntry name="Tempest warblade" id="c4b7-de58-e772-4156" hidden="false" import="true" type="upgrade">
       <profiles>
-        <profile name="➤ Tempest warblade - Sweep" id="93f0-5691-4a7b-4efb" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
+        <profile name="➤ Tempest warblade - strike" id="93f0-5691-4a7b-4efb" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
           <characteristics>
             <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
-            <characteristic name="A" typeId="2337-daa1-6682-b110">12</characteristic>
-            <characteristic name="WS" typeId="95d1-95f-45b4-11d6">3+</characteristic>
-            <characteristic name="S" typeId="ab33-d393-96ce-ccba">9</characteristic>
-            <characteristic name="AP" typeId="41a0-1301-112a-e2f2">-3</characteristic>
-            <characteristic name="D" typeId="3254-9fe6-d824-513e">2</characteristic>
-            <characteristic name="Keywords" typeId="893f-9000-ccf7-648e"></characteristic>
-          </characteristics>
-        </profile>
-        <profile name="➤ Tempest warblade - Strike" id="d780-41f2-fa07-b0b3" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
-          <characteristics>
-            <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
-            <characteristic name="A" typeId="2337-daa1-6682-b110">4</characteristic>
+            <characteristic name="A" typeId="2337-daa1-6682-b110">5</characteristic>
             <characteristic name="WS" typeId="95d1-95f-45b4-11d6">3+</characteristic>
             <characteristic name="S" typeId="ab33-d393-96ce-ccba">14</characteristic>
             <characteristic name="AP" typeId="41a0-1301-112a-e2f2">-4</characteristic>
             <characteristic name="D" typeId="3254-9fe6-d824-513e">6</characteristic>
+            <characteristic name="Keywords" typeId="893f-9000-ccf7-648e"></characteristic>
+          </characteristics>
+        </profile>
+        <profile name="➤ Tempest warblade - sweep" id="d780-41f2-fa07-b0b3" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
+          <characteristics>
+            <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
+            <characteristic name="A" typeId="2337-daa1-6682-b110">15</characteristic>
+            <characteristic name="WS" typeId="95d1-95f-45b4-11d6">3+</characteristic>
+            <characteristic name="S" typeId="ab33-d393-96ce-ccba">9</characteristic>
+            <characteristic name="AP" typeId="41a0-1301-112a-e2f2">-3</characteristic>
+            <characteristic name="D" typeId="3254-9fe6-d824-513e">2</characteristic>
             <characteristic name="Keywords" typeId="893f-9000-ccf7-648e"></characteristic>
           </characteristics>
         </profile>
@@ -6184,25 +6297,25 @@ This unit is not destroyed until this model is also destroyed.</characteristic>
     </selectionEntry>
     <selectionEntry name="Reaper chainsword" id="1187-f3db-ea97-bada" hidden="false" import="true" type="upgrade">
       <profiles>
-        <profile name="➤ Reaper chainsword - Sweep" id="2934-8384-e805-fae0" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
+        <profile name="➤ Reaper chainsword - strike" id="2934-8384-e805-fae0" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
           <characteristics>
             <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
-            <characteristic name="A" typeId="2337-daa1-6682-b110">12</characteristic>
-            <characteristic name="WS" typeId="95d1-95f-45b4-11d6">3+</characteristic>
-            <characteristic name="S" typeId="ab33-d393-96ce-ccba">9</characteristic>
-            <characteristic name="AP" typeId="41a0-1301-112a-e2f2">-3</characteristic>
-            <characteristic name="D" typeId="3254-9fe6-d824-513e">2</characteristic>
-            <characteristic name="Keywords" typeId="893f-9000-ccf7-648e"></characteristic>
-          </characteristics>
-        </profile>
-        <profile name="➤ Reaper chainsword - Strike" id="5c80-9711-ad68-149c" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
-          <characteristics>
-            <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
-            <characteristic name="A" typeId="2337-daa1-6682-b110">4</characteristic>
+            <characteristic name="A" typeId="2337-daa1-6682-b110">5</characteristic>
             <characteristic name="WS" typeId="95d1-95f-45b4-11d6">3+</characteristic>
             <characteristic name="S" typeId="ab33-d393-96ce-ccba">14</characteristic>
             <characteristic name="AP" typeId="41a0-1301-112a-e2f2">-4</characteristic>
             <characteristic name="D" typeId="3254-9fe6-d824-513e">6</characteristic>
+            <characteristic name="Keywords" typeId="893f-9000-ccf7-648e"></characteristic>
+          </characteristics>
+        </profile>
+        <profile name="➤ Reaper chainsword - sweep" id="5c80-9711-ad68-149c" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
+          <characteristics>
+            <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
+            <characteristic name="A" typeId="2337-daa1-6682-b110">15</characteristic>
+            <characteristic name="WS" typeId="95d1-95f-45b4-11d6">3+</characteristic>
+            <characteristic name="S" typeId="ab33-d393-96ce-ccba">9</characteristic>
+            <characteristic name="AP" typeId="41a0-1301-112a-e2f2">-3</characteristic>
+            <characteristic name="D" typeId="3254-9fe6-d824-513e">2</characteristic>
             <characteristic name="Keywords" typeId="893f-9000-ccf7-648e"></characteristic>
           </characteristics>
         </profile>
@@ -6213,25 +6326,25 @@ This unit is not destroyed until this model is also destroyed.</characteristic>
     </selectionEntry>
     <selectionEntry name="Thunderstrike gauntlet" id="46b4-d0f2-76f3-1fbb" hidden="false" import="true" type="upgrade">
       <profiles>
-        <profile name="➤ Thunderstrike gauntlet - Sweep" id="fe87-f9f1-993f-cb07" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
+        <profile name="➤ Thunderstrike gauntlet - strike" id="fe87-f9f1-993f-cb07" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
           <characteristics>
             <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
-            <characteristic name="A" typeId="2337-daa1-6682-b110">8</characteristic>
-            <characteristic name="WS" typeId="95d1-95f-45b4-11d6">3+</characteristic>
-            <characteristic name="S" typeId="ab33-d393-96ce-ccba">10</characteristic>
-            <characteristic name="AP" typeId="41a0-1301-112a-e2f2">-2</characteristic>
-            <characteristic name="D" typeId="3254-9fe6-d824-513e">3</characteristic>
-            <characteristic name="Keywords" typeId="893f-9000-ccf7-648e"></characteristic>
-          </characteristics>
-        </profile>
-        <profile name="➤ Thunderstrike gauntlet - Strike" id="96cc-07ad-557c-591e" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
-          <characteristics>
-            <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
-            <characteristic name="A" typeId="2337-daa1-6682-b110">4</characteristic>
+            <characteristic name="A" typeId="2337-daa1-6682-b110">5</characteristic>
             <characteristic name="WS" typeId="95d1-95f-45b4-11d6">3+</characteristic>
             <characteristic name="S" typeId="ab33-d393-96ce-ccba">20</characteristic>
             <characteristic name="AP" typeId="41a0-1301-112a-e2f2">-3</characteristic>
             <characteristic name="D" typeId="3254-9fe6-d824-513e">8</characteristic>
+            <characteristic name="Keywords" typeId="893f-9000-ccf7-648e"></characteristic>
+          </characteristics>
+        </profile>
+        <profile name="➤ Thunderstrike gauntlet - sweep" id="96cc-07ad-557c-591e" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
+          <characteristics>
+            <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
+            <characteristic name="A" typeId="2337-daa1-6682-b110">10</characteristic>
+            <characteristic name="WS" typeId="95d1-95f-45b4-11d6">3+</characteristic>
+            <characteristic name="S" typeId="ab33-d393-96ce-ccba">10</characteristic>
+            <characteristic name="AP" typeId="41a0-1301-112a-e2f2">-2</characteristic>
+            <characteristic name="D" typeId="3254-9fe6-d824-513e">3</characteristic>
             <characteristic name="Keywords" typeId="893f-9000-ccf7-648e"></characteristic>
           </characteristics>
         </profile>
@@ -6635,12 +6748,12 @@ This unit is not destroyed until this model is also destroyed.</characteristic>
         <profile name="Conflagration cannon" id="b2f0-b1b4-a441-bc42" hidden="false" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons">
           <characteristics>
             <characteristic name="Range" typeId="9896-9419-16a1-92fc">18"</characteristic>
-            <characteristic name="A" typeId="3bb-c35f-f54-fb08">3D6</characteristic>
+            <characteristic name="A" typeId="3bb-c35f-f54-fb08">D6+6</characteristic>
             <characteristic name="BS" typeId="94d-8a98-cf90-183e">N/A</characteristic>
-            <characteristic name="S" typeId="2229-f494-25db-c5d3">8</characteristic>
-            <characteristic name="AP" typeId="9ead-8a10-520-de15">-1</characteristic>
+            <characteristic name="S" typeId="2229-f494-25db-c5d3">10</characteristic>
+            <characteristic name="AP" typeId="9ead-8a10-520-de15">-2</characteristic>
             <characteristic name="D" typeId="a354-c1c8-a745-f9e3">2</characteristic>
-            <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Ignores Cover, Torrent</characteristic>
+            <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Torrent</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -6852,23 +6965,23 @@ This unit is not destroyed until this model is also destroyed.</characteristic>
     </selectionEntry>
     <selectionEntry name="Plasma decimator" id="18d7-565e-a1b7-4040" hidden="false" import="true" type="upgrade">
       <profiles>
-        <profile name="➤ Plasma decimator - Standard" id="d17a-1045-d9a9-79a5" hidden="false" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons">
+        <profile name="➤ Plasma decimator - standard" id="d17a-1045-d9a9-79a5" hidden="false" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons">
           <characteristics>
-            <characteristic name="Range" typeId="9896-9419-16a1-92fc">48"</characteristic>
+            <characteristic name="Range" typeId="9896-9419-16a1-92fc">36"</characteristic>
             <characteristic name="A" typeId="3bb-c35f-f54-fb08">D6+3</characteristic>
             <characteristic name="BS" typeId="94d-8a98-cf90-183e">3+</characteristic>
-            <characteristic name="S" typeId="2229-f494-25db-c5d3">8</characteristic>
+            <characteristic name="S" typeId="2229-f494-25db-c5d3">9</characteristic>
             <characteristic name="AP" typeId="9ead-8a10-520-de15">-3</characteristic>
             <characteristic name="D" typeId="a354-c1c8-a745-f9e3">2</characteristic>
             <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Blast</characteristic>
           </characteristics>
         </profile>
-        <profile name="➤ Plasma decimator - Supercharge" id="a4b0-3f04-655a-4f66" hidden="false" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons">
+        <profile name="➤ Plasma decimator - supercharge" id="a4b0-3f04-655a-4f66" hidden="false" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons">
           <characteristics>
-            <characteristic name="Range" typeId="9896-9419-16a1-92fc">48"</characteristic>
+            <characteristic name="Range" typeId="9896-9419-16a1-92fc">36"</characteristic>
             <characteristic name="A" typeId="3bb-c35f-f54-fb08">D6+3</characteristic>
             <characteristic name="BS" typeId="94d-8a98-cf90-183e">3+</characteristic>
-            <characteristic name="S" typeId="2229-f494-25db-c5d3">9</characteristic>
+            <characteristic name="S" typeId="2229-f494-25db-c5d3">10</characteristic>
             <characteristic name="AP" typeId="9ead-8a10-520-de15">-4</characteristic>
             <characteristic name="D" typeId="a354-c1c8-a745-f9e3">3</characteristic>
             <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Blast, Hazardous</characteristic>
@@ -7383,11 +7496,10 @@ For this unit, on completion of additional Code Chivalric deeds, regardless of h
               </rules>
               <categoryLinks>
                 <categoryLink name="Take and Hold" id="d806-1eab-7426-29e2" hidden="false" primary="false" targetId="1cc1-f11a-4e8f-1bcc"/>
-                <categoryLink name="Reconnaissance" id="bff4-228b-6148-5280" hidden="false" primary="false" targetId="b4a7-5083-fe94-4d24"/>
               </categoryLinks>
               <costs>
                 <cost name="pts" typeId="51b2-306e-1021-d207" value="0"/>
-                <cost name="Detachment Points" typeId="82ae-1066-5107-6ae0" value="3"/>
+                <cost name="Detachment Points" typeId="82ae-1066-5107-6ae0" value="2"/>
               </costs>
             </selectionEntry>
             <selectionEntry name="Dominus Foebreakers" id="d3a1-4b10-4d2c-d44f" hidden="false" import="true" type="upgrade">
@@ -8665,6 +8777,9 @@ When this model moves through terrain over 4" tall:
     - Your army can include at most 3 models from ARMIGER units.
   - Friendly TITANIC IMPERIAL KNIGHTS or ARMIGER units cannot be your Warlord.
   - Friendly TITANIC IMPERIAL KNIGHTS or ARMIGER units cannot be given Enhancements.</description>
+    </rule>
+    <rule name="Strategic Commander" id="7aa4-fee4-9c2b-3c16" hidden="false">
+      <description>At the start of the battle round, while this model has the Strategic Commander ability and this model is the Warlord, you gain 1 CP.</description>
     </rule>
   </sharedRules>
 </catalogue>

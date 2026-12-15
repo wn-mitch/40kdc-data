@@ -105,15 +105,15 @@ describe.skipIf(!fs.existsSync(DEFAULT_DUMP_PATH))("faction-fields over the real
   });
 
   it("confirms an authored faction rule array", () => {
-    expect(byDir.get("adepta-sororitas")?.ruleConfirmed).toBe(true);
+    expect(byDir.get("necrons")?.ruleConfirmed).toBe(true);
   });
 
   it("confirms the army rules the mirror stored for a faction with several", () => {
-    // `mfm:mirror` writes both of Death Guard's army rules, so this pass confirms rather than reviews.
-    const dg = byDir.get("death-guard");
-    expect(dg?.ruleConfirmed).toBe(true);
-    expect(dg?.ruleReview).toBeUndefined();
-    expect(dg?.ruleFilled).toBeUndefined();
+    // `mfm:mirror` writes all of Thousand Sons' army rules, so this pass confirms rather than reviews.
+    const ts = byDir.get("thousand-sons");
+    expect(ts?.ruleConfirmed).toBe(true);
+    expect(ts?.ruleReview).toBeUndefined();
+    expect(ts?.ruleFilled).toBeUndefined();
   });
 
   it("confirms multi-rule factions by order-insensitive set equality", () => {

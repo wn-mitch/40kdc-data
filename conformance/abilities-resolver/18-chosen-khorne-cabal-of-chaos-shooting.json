@@ -14,7 +14,8 @@
   "expected": {
     "army": [
       "cults-of-the-dark-gods-chaos-space-marines",
-      "dark-pacts-chaos-space-marines"
+      "dark-pacts-chaos-space-marines",
+      "strategic-commander-chaos-space-marines"
     ],
     "unit": [
       "chaos-icon-chaos-space-marines",

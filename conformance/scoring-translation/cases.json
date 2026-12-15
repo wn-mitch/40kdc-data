@@ -145,7 +145,7 @@
     "cardId": "determined-acquisition",
     "expected": {
       "awards": [
-        "End of your turn: 2 VP per objective newly controlled this turn",
+        "End of your turn: 2 VP when you newly control one or more objectives this turn",
         "End of your Command phase (round 2+), or end of your turn in round 5: 3 VP per controlled objective",
         "+ End of your Command phase (round 2+), or end of your turn in round 5: 3 VP per controlled objective in enemy territory"
       ]

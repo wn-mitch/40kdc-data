@@ -21,7 +21,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -167,7 +167,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -331,7 +331,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -476,7 +476,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -655,7 +655,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -872,7 +872,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -1019,7 +1019,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -1360,7 +1360,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -1484,7 +1484,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -1608,7 +1608,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -1751,12 +1751,13 @@
           "acastus-autocannon",
           "acastus-ironstorm-missile-pod"
         ],
-        "hull_shape_id": "acastus"
+        "hull_shape_id": "acastus",
+        "excluded_from_enhancements": true
       }
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -1957,7 +1958,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -2060,12 +2061,13 @@
           "asterius-volkite-culverin",
           "asterius-volkite-culverin"
         ],
-        "hull_shape_id": "acastus"
+        "hull_shape_id": "acastus",
+        "excluded_from_enhancements": true
       }
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -2206,7 +2208,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -2310,7 +2312,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -2398,7 +2400,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -2522,7 +2524,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -2683,7 +2685,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -2926,7 +2928,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -3068,7 +3070,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {

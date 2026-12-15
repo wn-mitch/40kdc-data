@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" name="Chaos - Death Guard Library" id="fb4a-fea9-2e89-6fb0" battleScribeVersion="2.03" gameSystemId="sys-352e-adc2-7639-d610" gameSystemRevision="10505" library="true" revision="10505">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" name="Chaos - Death Guard Library" id="fb4a-fea9-2e89-6fb0" battleScribeVersion="2.03" gameSystemId="sys-352e-adc2-7639-d610" gameSystemRevision="10600" library="true" revision="10600">
   <categoryEntries>
     <categoryEntry name="Beasts of Nurgle" id="8e0c-3cee-40c0-d9b2" hidden="false"/>
     <categoryEntry name="Biologus Putrifier" id="a376-7f02-1fc8-6be0" hidden="false"/>
@@ -185,6 +185,7 @@
   <infoLinks>
     <infoLink name="Nurgle's Gift (Aura)" id="2169-236e-d660-83dd" hidden="false" targetId="060a-4f66-a08e-c72b" type="rule"/>
     <infoLink name="Pact of Decay" id="7274-b5e6-3348-432d" hidden="false" targetId="6a4d-ab07-7a66-17e6" type="rule"/>
+    <infoLink name="Strategic Commander" id="a25e-989b-fcbd-1958" hidden="false" targetId="8817-f016-2aad-0a0a" type="rule"/>
   </infoLinks>
   <sharedSelectionEntries>
     <selectionEntry name="Lord of Poxes" id="c5a7-5f07-2b1a-8f98" hidden="false" import="true" type="model">
@@ -229,6 +230,7 @@
       </profiles>
       <infoLinks>
         <infoLink name="Nurgle's Gift (Aura)" id="03ca-5eb1-8c06-0cf8" hidden="false" targetId="060a-4f66-a08e-c72b" type="rule"/>
+        <infoLink name="Strategic Commander" id="3632-993a-2360-fb1c" hidden="false" targetId="8817-f016-2aad-0a0a" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Character" id="8dfc-228c-eae7-7e75" hidden="false" primary="true" targetId="9cfd-1c32-585f-7d5c"/>
@@ -415,7 +417,7 @@
                     <constraint id="d7ad-51c6-1805-3e92" field="selections" scope="parent" shared="true" type="max" value="1"/>
                   </constraints>
                   <costs>
-                    <cost name="pts" typeId="51b2-306e-1021-d207" value="15"/>
+                    <cost name="pts" typeId="51b2-306e-1021-d207" value="10"/>
                   </costs>
                 </entryLink>
               </entryLinks>
@@ -503,7 +505,7 @@
                     <constraint id="635c-8a5b-99b2-a001" field="selections" scope="parent" shared="true" type="max" value="1"/>
                   </constraints>
                   <costs>
-                    <cost name="pts" typeId="51b2-306e-1021-d207" value="15"/>
+                    <cost name="pts" typeId="51b2-306e-1021-d207" value="10"/>
                   </costs>
                 </entryLink>
                 <entryLink name="Heavy baleflamer" id="01e1-3a69-e163-ca6e" collective="true" hidden="false" import="true" targetId="f13e-596b-9971-a34b" type="selectionEntry">
@@ -528,7 +530,7 @@
                     <constraint id="192b-7237-8d50-e6e4" field="selections" scope="parent" shared="true" type="max" value="1"/>
                   </constraints>
                   <costs>
-                    <cost name="pts" typeId="51b2-306e-1021-d207" value="15"/>
+                    <cost name="pts" typeId="51b2-306e-1021-d207" value="10"/>
                   </costs>
                 </entryLink>
                 <entryLink name="Heavy missile launcher" id="7faa-6e73-1d3b-07c5" collective="true" hidden="false" import="true" targetId="e614-711a-eac2-6449" type="selectionEntry">
@@ -553,7 +555,7 @@
                     <constraint id="df29-5eec-db78-42a1" field="selections" scope="parent" shared="true" type="max" value="1"/>
                   </constraints>
                   <costs>
-                    <cost name="pts" typeId="51b2-306e-1021-d207" value="15"/>
+                    <cost name="pts" typeId="51b2-306e-1021-d207" value="10"/>
                   </costs>
                 </entryLink>
                 <entryLink name="Heavy reaper autocannon" id="a44b-dc93-77ed-373f" collective="true" hidden="false" import="true" targetId="ade6-0a87-9a51-fb2e" type="selectionEntry">
@@ -581,7 +583,7 @@
                     <constraint id="2a38-9263-013b-0bbf" field="selections" scope="parent" shared="true" type="max" value="2"/>
                   </constraints>
                   <costs>
-                    <cost name="pts" typeId="51b2-306e-1021-d207" value="15"/>
+                    <cost name="pts" typeId="51b2-306e-1021-d207" value="10"/>
                   </costs>
                 </entryLink>
               </entryLinks>
@@ -963,7 +965,7 @@
     </selectionEntry>
     <selectionEntry name="Poxwalkers" id="7c30-1e92-2faa-eb03" hidden="false" import="true" type="unit">
       <modifiers>
-        <modifier field="51b2-306e-1021-d207" type="set" value="130">
+        <modifier field="51b2-306e-1021-d207" type="set" value="140">
           <conditions>
             <condition childId="model" field="selections" includeChildSelections="true" scope="7c30-1e92-2faa-eb03" shared="true" type="atLeast" value="11"/>
           </conditions>
@@ -1186,6 +1188,7 @@
       </profiles>
       <infoLinks>
         <infoLink name="Nurgle's Gift (Aura)" id="c355-9b99-ef4f-acc4" hidden="false" targetId="060a-4f66-a08e-c72b" type="rule"/>
+        <infoLink name="Strategic Commander" id="04a3-5a7d-3e01-e4c4" hidden="false" targetId="8817-f016-2aad-0a0a" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Character" id="8e3f-5559-4cf7-0b8f" hidden="false" primary="true" targetId="9cfd-1c32-585f-7d5c"/>
@@ -2093,7 +2096,7 @@ After this model resolves its attacks:
             <condition childId="model" field="selections" includeChildSelections="true" scope="8467-b3a2-2597-de0d" shared="true" type="atLeast" value="6"/>
           </conditions>
         </modifier>
-        <modifier field="51b2-306e-1021-d207" type="set" value="175">
+        <modifier field="51b2-306e-1021-d207" type="set" value="190">
           <conditions>
             <condition childId="model" field="selections" includeChildSelections="true" scope="8467-b3a2-2597-de0d" shared="true" type="atLeast" value="8"/>
           </conditions>
@@ -2684,7 +2687,7 @@ After this model resolves its attacks:
         </entryLink>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="90"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="100"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Plague Surgeon" id="9a82-ea13-3511-6c08" hidden="false" import="true" type="model">
@@ -2819,11 +2822,6 @@ After this model resolves its attacks:
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">While this model is within 3" of a friendly DEATH GUARD INFANTRY unit, this model gains the Lone Operative ability.</characteristic>
           </characteristics>
         </profile>
-        <profile name="Fevered Strategist" id="2997-6a7c-8e39-d129" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
-          <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Each time you target a friendly DEATH GUARD unit within 12" of this model with a Stratagem, you can use this ability, once per battle round per army, reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.</characteristic>
-          </characteristics>
-        </profile>
         <profile name="Miasma of Pestilence (Aura)" id="4ce7-56ff-0c7c-25ea" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">While making ranged attacks, while a friendly DEATH GUARD unit is within 6" of this model, that unit has the Benefit of Cover.</characteristic>
@@ -2834,9 +2832,15 @@ After this model resolves its attacks:
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">When this model is destroyed, after the units embarked within it have made their emergency disembark moves, roll one D6: on a 6+, for each unit: while this unit is within 6" of this model, that unit suffers a number of mortal wounds equal to its rating.</characteristic>
           </characteristics>
         </profile>
+        <profile name="Tactical Leader (Once per battle round, per army)" id="ea85-cafa-5b9f-5547" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Nothing happens.</characteristic>
+          </characteristics>
+        </profile>
       </profiles>
       <infoLinks>
         <infoLink name="Nurgle's Gift (Aura)" id="137b-68f8-2241-7b48" hidden="false" targetId="060a-4f66-a08e-c72b" type="rule"/>
+        <infoLink name="Strategic Commander" id="686c-0444-bf40-d14b" hidden="false" targetId="8817-f016-2aad-0a0a" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Character" id="e69e-d724-6d08-bc39" hidden="false" primary="true" targetId="9cfd-1c32-585f-7d5c"/>
@@ -2893,7 +2897,7 @@ After this model resolves its attacks:
         <entryLink name="Enhancements" id="a74a-e006-5ea9-e005" hidden="false" import="true" targetId="a73c-cfda-1ffb-a6fd" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="185"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="170"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Deathshroud Terminators" id="83e8-ebb7-785a-2115" hidden="false" import="true" type="unit">
@@ -3199,6 +3203,7 @@ After this model resolves its attacks:
       </profiles>
       <infoLinks>
         <infoLink name="Nurgle's Gift (Aura)" id="9505-e845-eb80-577e" hidden="false" targetId="060a-4f66-a08e-c72b" type="rule"/>
+        <infoLink name="Strategic Commander" id="105c-5181-86cc-457b" hidden="false" targetId="8817-f016-2aad-0a0a" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Character" id="1edd-b0b2-c928-3abe" hidden="false" primary="true" targetId="9cfd-1c32-585f-7d5c"/>
@@ -3545,6 +3550,7 @@ This model is eligible to declare a charge in a turn in which it Fell Back.</cha
       </profiles>
       <infoLinks>
         <infoLink name="Nurgle's Gift (Aura)" id="c37c-5dbc-cc42-a6ba" hidden="false" targetId="060a-4f66-a08e-c72b" type="rule"/>
+        <infoLink name="Strategic Commander" id="bbc5-0859-4cb0-cfaf" hidden="false" targetId="8817-f016-2aad-0a0a" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Character" id="6767-5120-593b-b1b1" hidden="false" primary="true" targetId="9cfd-1c32-585f-7d5c"/>
@@ -5088,7 +5094,7 @@ This model is eligible to declare a charge in a turn in which it Fell Back.</cha
         <entryLink name="Enhancements" id="cbe2-7bf5-4c15-58b0" hidden="false" import="true" targetId="a73c-cfda-1ffb-a6fd" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="95"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="105"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Mortarion" id="f5ac-4f37-fe7b-36b6" hidden="false" import="true" type="model">
@@ -5162,6 +5168,7 @@ This model is eligible to declare a charge in a turn in which it Fell Back.</cha
       </profiles>
       <infoLinks>
         <infoLink name="Nurgle's Gift (Aura)" id="1a2b-4d3b-d28f-babc" hidden="false" targetId="060a-4f66-a08e-c72b" type="rule"/>
+        <infoLink name="Strategic Commander" id="0a6c-0ccb-1500-b1c3" hidden="false" targetId="8817-f016-2aad-0a0a" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Epic Hero" id="026a-879a-9754-913f" hidden="false" primary="true" targetId="4f3a-f0f7-6647-348d"/>
@@ -5220,7 +5227,7 @@ This model is eligible to declare a charge in a turn in which it Fell Back.</cha
         <entryLink name="Warlord" id="17bb-9e8d-4f1e-2ea3" hidden="false" import="true" targetId="b526-972f-7394-632a" type="selectionEntry"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="375"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="390"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Malignant Plaguecaster" id="9900-77d7-10e3-5c91" hidden="false" import="true" type="model">
@@ -5330,7 +5337,7 @@ This model is eligible to declare a charge in a turn in which it Fell Back.</cha
         <entryLink name="Enhancements" id="4b2b-9d6d-2c96-4126" hidden="false" import="true" targetId="a73c-cfda-1ffb-a6fd" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="60"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="75"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Chaos Rhino" id="b899-92e2-693a-975f" hidden="false" import="true" type="model">
@@ -5588,7 +5595,7 @@ This model is eligible to declare a charge in a turn in which it Fell Back.</cha
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="75"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="85"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Chaos Land Raider" id="89d-b0c0-6e19-f017" hidden="false" import="true" type="model">
@@ -6014,6 +6021,7 @@ This model is eligible to declare a charge in a turn in which it Fell Back.</cha
       </profiles>
       <infoLinks>
         <infoLink name="Nurgle's Gift (Aura)" id="9e8a-3f58-4605-6ebf" hidden="false" targetId="060a-4f66-a08e-c72b" type="rule"/>
+        <infoLink name="Strategic Commander" id="be22-d28a-3861-07eb" hidden="false" targetId="8817-f016-2aad-0a0a" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Epic Hero" id="b621-d1c6-cb9e-a7f5" hidden="false" primary="true" targetId="4f3a-f0f7-6647-348d"/>
@@ -6065,7 +6073,7 @@ This model is eligible to declare a charge in a turn in which it Fell Back.</cha
         </entryLink>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="90"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="105"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Blightlord Terminators" id="5b4e-dcf1-5c6f-4d35" hidden="false" import="true" type="unit">
@@ -6075,7 +6083,7 @@ This model is eligible to declare a charge in a turn in which it Fell Back.</cha
             <condition childId="model" field="selections" includeChildSelections="true" scope="5b4e-dcf1-5c6f-4d35" shared="true" type="atLeast" value="4"/>
           </conditions>
         </modifier>
-        <modifier field="51b2-306e-1021-d207" type="set" value="370">
+        <modifier field="51b2-306e-1021-d207" type="set" value="390">
           <conditions>
             <condition childId="model" field="selections" includeChildSelections="true" scope="5b4e-dcf1-5c6f-4d35" shared="true" type="atLeast" value="6"/>
           </conditions>
@@ -6954,7 +6962,7 @@ This model is eligible to declare a charge in a turn in which it Fell Back.</cha
         <entryLink name="Enhancements" id="e83b-b480-9ce7-cc0b" hidden="false" import="true" targetId="a73c-cfda-1ffb-a6fd" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="265"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="255"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Nurglings" id="7e32-0162-71e2-57a0" hidden="false" import="true" type="unit">
@@ -7087,12 +7095,12 @@ This model is eligible to declare a charge in a turn in which it Fell Back.</cha
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="45"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="40"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Plague Drones" id="cd03-e1f3-fa31-a271" hidden="false" import="true" type="unit">
       <modifiers>
-        <modifier field="51b2-306e-1021-d207" type="set" value="220">
+        <modifier field="51b2-306e-1021-d207" type="set" value="200">
           <conditions>
             <condition childId="model" field="selections" includeChildSelections="true" scope="cd03-e1f3-fa31-a271" shared="true" type="atLeast" value="4"/>
           </conditions>
@@ -7347,7 +7355,7 @@ This model is eligible to declare a charge in a turn in which it Fell Back.</cha
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="110"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="100"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Plaguebearers" id="904b-0319-7b2e-2145" hidden="false" import="true" type="unit">
@@ -7547,7 +7555,7 @@ This model is eligible to declare a charge in a turn in which it Fell Back.</cha
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="115"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="105"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Rotigus" id="66dd-f8c9-f9a6-0e6b" hidden="false" import="true" type="model">
@@ -7647,7 +7655,7 @@ This model is eligible to declare a charge in a turn in which it Fell Back.</cha
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="280"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="270"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Great plague blade" id="fad4-447d-2c40-a484" hidden="false" import="true" type="upgrade">
@@ -10408,7 +10416,7 @@ Applies to: PLAGUE MARINES units.</characteristic>
             </profile>
           </profiles>
           <costs>
-            <cost name="pts" typeId="51b2-306e-1021-d207" value="35"/>
+            <cost name="pts" typeId="51b2-306e-1021-d207" value="20"/>
             <cost name="Enhancements" typeId="f759-1bc4-cb3a-f0d2" value="1"/>
           </costs>
         </selectionEntry>
@@ -10943,7 +10951,7 @@ Applies to: DEATH GUARD INFANTRY units (excluding TERMINATOR units).</characteri
             </profile>
           </profiles>
           <costs>
-            <cost name="pts" typeId="51b2-306e-1021-d207" value="20"/>
+            <cost name="pts" typeId="51b2-306e-1021-d207" value="30"/>
             <cost name="Enhancements" typeId="f759-1bc4-cb3a-f0d2" value="1"/>
           </costs>
         </selectionEntry>
@@ -10985,7 +10993,7 @@ Applies to: DEATH GUARD INFANTRY units.</characteristic>
             </profile>
           </profiles>
           <costs>
-            <cost name="pts" typeId="51b2-306e-1021-d207" value="40"/>
+            <cost name="pts" typeId="51b2-306e-1021-d207" value="25"/>
             <cost name="Enhancements" typeId="f759-1bc4-cb3a-f0d2" value="1"/>
           </costs>
         </selectionEntry>
@@ -10999,6 +11007,9 @@ When declaring Battle Formations, for the rest of the battle, if your Army Facti
     </rule>
     <rule name="Pact of Decay" id="6a4d-ab07-7a66-17e6" hidden="false">
       <description>You cannot select Plague Legions as your Army Faction.</description>
+    </rule>
+    <rule name="Strategic Commander" id="8817-f016-2aad-0a0a" hidden="false">
+      <description>At the start of the battle round, while this model has the Strategic Commander ability and this model is the Warlord, you gain 1 CP.</description>
     </rule>
   </sharedRules>
 </catalogue>

@@ -1001,7 +1001,7 @@
       "candidate_pointer": "/card_type",
       "reason": "Set on 26 detachment-scoped primary reskins; missions.ts reads it to skip them.",
       "classification": "consumed-elsewhere",
-      "spread": "51 rows, 51 values (25 null/absent): string, 26 distinct"
+      "spread": "52 rows, 52 values (25 null/absent): string, 27 distinct"
     },
     {
       "source": "data.primary_mission_action.localisations.*.startsText",
@@ -1022,7 +1022,7 @@
       "candidate_pointer": "/awards/*/trigger",
       "reason": "The battle rounds (or end of battle) a primary objective scores in; mission-triggers.ts checks each authored award trigger's battle_round window and end-of-battle timing against them.",
       "classification": "consumed-elsewhere",
-      "spread": "455 rows, 455 values (0 null/absent): string, 6 distinct"
+      "spread": "464 rows, 464 values (0 null/absent): string, 6 distinct"
     },
     {
       "source": "data.secondary_mission_objective_scoring.inputType",
@@ -1036,7 +1036,7 @@
       "candidate_pointer": "/awards/*",
       "reason": "checkbox or stepper per primary scoring row; mission-triggers.ts checks the authored award form (vp or vp_per) against it, with an accepted-exception list for rows whose label disagrees with the criterion.",
       "classification": "consumed-elsewhere",
-      "spread": "170 rows, 170 values (0 null/absent): string, 2 distinct"
+      "spread": "172 rows, 172 values (0 null/absent): string, 2 distinct"
     },
     {
       "source": "data.secondary_mission.isScorableFirstTurn",

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" name="Chaos - World Eaters Library" id="54ed-c115-c58f-b491" battleScribeVersion="2.03" gameSystemId="sys-352e-adc2-7639-d610" gameSystemRevision="10505" library="true" revision="10505">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" name="Chaos - World Eaters Library" id="54ed-c115-c58f-b491" battleScribeVersion="2.03" gameSystemId="sys-352e-adc2-7639-d610" gameSystemRevision="10600" library="true" revision="10600">
   <categoryEntries>
     <categoryEntry name="Angron" id="8a1c-5832-fe04-fd64" hidden="false"/>
     <categoryEntry name="Berzerkers" id="802c-f8e1-e339-84b3" hidden="false"/>
@@ -183,6 +183,7 @@
   <infoLinks>
     <infoLink name="Blessings of Khorne" id="f26a-25e2-2432-dbe3" hidden="false" targetId="04d0-95eb-5267-baf6" type="rule"/>
     <infoLink name="Pact of Blood" id="4b24-b589-b98a-d162" hidden="false" targetId="6c8f-eed0-235f-8442" type="rule"/>
+    <infoLink name="Strategic Commander" id="1c51-5eab-c466-52b1" hidden="false" targetId="e893-08fe-c116-ce2f" type="rule"/>
   </infoLinks>
   <sharedSelectionEntries>
     <selectionEntry name="Forgefiend" id="81e1-b212-69c1-308f" hidden="false" import="true" type="model">
@@ -354,7 +355,7 @@
         <entryLink name="Enhancements" id="f33b-628f-aa26-ccbc" hidden="false" import="true" targetId="fdd7-b823-fe8b-10ec" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="140"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="150"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Khârn the Betrayer" id="3449-7dac-6ac8-5d51" hidden="false" import="true" type="model">
@@ -568,7 +569,7 @@ Each time this unit destroys an enemy CHARACTER model, you gain 1 CP.</character
     </selectionEntry>
     <selectionEntry name="Khorne Berzerkers" id="f909-00c7-8ba4-018a" hidden="false" import="true" type="unit">
       <modifiers>
-        <modifier field="51b2-306e-1021-d207" type="set" value="330">
+        <modifier field="51b2-306e-1021-d207" type="set" value="340">
           <conditions>
             <condition childId="model" field="selections" includeChildSelections="true" scope="f909-00c7-8ba4-018a" shared="true" type="atLeast" value="11"/>
           </conditions>
@@ -965,7 +966,7 @@ Each time this unit destroys an enemy CHARACTER model, you gain 1 CP.</character
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="170"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="180"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Jakhals" id="6f81-4538-a414-251e" hidden="false" import="true" type="unit">
@@ -1402,6 +1403,7 @@ Each time this unit destroys an enemy CHARACTER model, you gain 1 CP.</character
       </profiles>
       <infoLinks>
         <infoLink name="Blessings of Khorne" id="21d1-b0d4-6b9e-68c8" hidden="false" targetId="04d0-95eb-5267-baf6" type="rule"/>
+        <infoLink name="Strategic Commander" id="4a82-7bd4-106b-a630" hidden="false" targetId="e893-08fe-c116-ce2f" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Character" id="3cea-72cc-34e3-73db" hidden="false" primary="true" targetId="9cfd-1c32-585f-7d5c"/>
@@ -1463,7 +1465,7 @@ Each time this unit destroys an enemy CHARACTER model, you gain 1 CP.</character
         <entryLink name="Enhancements" id="bad6-4d40-3499-1574" hidden="false" import="true" targetId="fdd7-b823-fe8b-10ec" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="95"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="105"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Daemon Prince of Khorne with Wings" id="0294-61a4-c6ed-b2e8" hidden="false" import="true" type="model">
@@ -1516,6 +1518,7 @@ Each time this unit destroys an enemy CHARACTER model, you gain 1 CP.</character
       </profiles>
       <infoLinks>
         <infoLink name="Blessings of Khorne" id="a4e1-d6d4-601c-f732" hidden="false" targetId="04d0-95eb-5267-baf6" type="rule"/>
+        <infoLink name="Strategic Commander" id="7ae3-510d-dd6f-f108" hidden="false" targetId="e893-08fe-c116-ce2f" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Character" id="21cf-5788-01e1-7862" hidden="false" primary="true" targetId="9cfd-1c32-585f-7d5c"/>
@@ -2019,7 +2022,7 @@ Each time this unit destroys an enemy CHARACTER model, you gain 1 CP.</character
                     <constraint id="1931-ecdb-f85b-f34f" field="selections" scope="parent" shared="true" type="max" value="1"/>
                   </constraints>
                   <costs>
-                    <cost name="pts" typeId="51b2-306e-1021-d207" value="15"/>
+                    <cost name="pts" typeId="51b2-306e-1021-d207" value="10"/>
                   </costs>
                 </entryLink>
               </entryLinks>
@@ -2107,7 +2110,7 @@ Each time this unit destroys an enemy CHARACTER model, you gain 1 CP.</character
                     <constraint id="803e-1991-0ad9-17ad" field="selections" scope="parent" shared="true" type="max" value="1"/>
                   </constraints>
                   <costs>
-                    <cost name="pts" typeId="51b2-306e-1021-d207" value="15"/>
+                    <cost name="pts" typeId="51b2-306e-1021-d207" value="10"/>
                   </costs>
                 </entryLink>
                 <entryLink name="Heavy baleflamer" id="d245-9acc-1417-0ccd" collective="true" hidden="false" import="true" targetId="9289-e765-9eb6-30b5" type="selectionEntry">
@@ -2132,7 +2135,7 @@ Each time this unit destroys an enemy CHARACTER model, you gain 1 CP.</character
                     <constraint id="5a1b-8df7-f34c-bceb" field="selections" scope="parent" shared="true" type="max" value="1"/>
                   </constraints>
                   <costs>
-                    <cost name="pts" typeId="51b2-306e-1021-d207" value="15"/>
+                    <cost name="pts" typeId="51b2-306e-1021-d207" value="10"/>
                   </costs>
                 </entryLink>
                 <entryLink name="Heavy missile launcher" id="8fa1-958d-9984-ea2a" collective="true" hidden="false" import="true" targetId="6792-55bf-deb5-fdee" type="selectionEntry">
@@ -2157,7 +2160,7 @@ Each time this unit destroys an enemy CHARACTER model, you gain 1 CP.</character
                     <constraint id="c7da-2338-0317-2155" field="selections" scope="parent" shared="true" type="max" value="1"/>
                   </constraints>
                   <costs>
-                    <cost name="pts" typeId="51b2-306e-1021-d207" value="15"/>
+                    <cost name="pts" typeId="51b2-306e-1021-d207" value="10"/>
                   </costs>
                 </entryLink>
                 <entryLink name="Heavy reaper autocannon" id="1fa5-aa10-9b5a-3e4c" collective="true" hidden="false" import="true" targetId="8e4e-08dd-0af5-398c" type="selectionEntry">
@@ -2185,7 +2188,7 @@ Each time this unit destroys an enemy CHARACTER model, you gain 1 CP.</character
                     <constraint id="2439-9ba7-e3e9-1fbf" field="selections" scope="parent" shared="true" type="max" value="2"/>
                   </constraints>
                   <costs>
-                    <cost name="pts" typeId="51b2-306e-1021-d207" value="15"/>
+                    <cost name="pts" typeId="51b2-306e-1021-d207" value="10"/>
                   </costs>
                 </entryLink>
               </entryLinks>
@@ -2485,7 +2488,7 @@ Each time this unit destroys an enemy CHARACTER model, you gain 1 CP.</character
         <entryLink name="Enhancements" id="c6d1-f474-5b23-6ad3" hidden="false" import="true" targetId="fdd7-b823-fe8b-10ec" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="175"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="155"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Daemon Prince of Khorne" id="40c5-9ebd-6d42-2855" hidden="false" import="true" type="model">
@@ -2522,19 +2525,20 @@ Each time this unit destroys an enemy CHARACTER model, you gain 1 CP.</character
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">When this unit ends a Charge move, until the end of the turn, hellforged weapons equipped by this model gain [DEVASTATING WOUNDS].</characteristic>
           </characteristics>
         </profile>
-        <profile name="Direct the Slaughter" id="9b88-b838-2561-1346" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
-          <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Each time you target a friendly WORLD EATERS unit within 12" of this model with a Stratagem, you can use this ability, once per battle round per army, reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.</characteristic>
-          </characteristics>
-        </profile>
         <profile name="Lord of Murder" id="13d5-8cb4-5950-6d3a" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">While this model is within 3" of a friendly INFANTRY WORLD EATERS unit, this model gains the Lone Operative ability.</characteristic>
           </characteristics>
         </profile>
+        <profile name="Tactical Leader (Once per battle round, per army)" id="8b29-2727-e1c0-65e0" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Nothing happens.</characteristic>
+          </characteristics>
+        </profile>
       </profiles>
       <infoLinks>
         <infoLink name="Blessings of Khorne" id="afe6-b335-479d-0c4e" hidden="false" targetId="04d0-95eb-5267-baf6" type="rule"/>
+        <infoLink name="Strategic Commander" id="4f3e-4488-54ee-28db" hidden="false" targetId="e893-08fe-c116-ce2f" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Character" id="18b4-ee03-5ad4-5dfd" hidden="false" primary="true" targetId="9cfd-1c32-585f-7d5c"/>
@@ -2591,7 +2595,7 @@ Each time this unit destroys an enemy CHARACTER model, you gain 1 CP.</character
         <entryLink name="Enhancements" id="55c2-ff34-cbba-b540" hidden="false" import="true" targetId="fdd7-b823-fe8b-10ec" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="200"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="180"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Eightbound" id="9435-1f44-7e5b-d510" hidden="false" import="true" type="unit">
@@ -2888,7 +2892,7 @@ Each time this unit destroys an enemy CHARACTER model, you gain 1 CP.</character
     </selectionEntry>
     <selectionEntry name="Exalted Eightbound" id="9932-3d2b-1e47-d53b" hidden="false" import="true" type="unit">
       <modifiers>
-        <modifier field="51b2-306e-1021-d207" type="set" value="260">
+        <modifier field="51b2-306e-1021-d207" type="set" value="270">
           <conditions>
             <condition childId="model" field="selections" includeChildSelections="true" scope="9932-3d2b-1e47-d53b" shared="true" type="atLeast" value="4"/>
           </conditions>
@@ -3065,7 +3069,7 @@ Each time this unit destroys an enemy CHARACTER model, you gain 1 CP.</character
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="130"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="135"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Lord Invocatus" id="3b15-b424-2059-71fa" hidden="false" import="true" type="model">
@@ -3122,6 +3126,7 @@ When this unit ends a Normal, Advance or Fall Back move, while this model is lea
       </profiles>
       <infoLinks>
         <infoLink name="Blessings of Khorne" id="e921-ad7b-59db-71fa" hidden="false" targetId="04d0-95eb-5267-baf6" type="rule"/>
+        <infoLink name="Strategic Commander" id="d176-af19-ba2d-56f1" hidden="false" targetId="e893-08fe-c116-ce2f" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Epic Hero" id="b448-b7ac-8598-035a" hidden="false" primary="true" targetId="4f3a-f0f7-6647-348d"/>
@@ -3459,7 +3464,7 @@ When this unit ends a Normal, Advance or Fall Back move, while this model is lea
         <entryLink name="Enhancements" id="822c-cbd9-8fa0-9161" hidden="false" import="true" targetId="fdd7-b823-fe8b-10ec" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="75"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="80"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Helbrute" id="273a-db24-3f7c-b977" hidden="false" import="true" type="model">
@@ -4945,6 +4950,7 @@ When this unit ends a Normal, Advance or Fall Back move, while this model is lea
       </profiles>
       <infoLinks>
         <infoLink name="Blessings of Khorne" id="ce30-ca70-282f-06a1" hidden="false" targetId="04d0-95eb-5267-baf6" type="rule"/>
+        <infoLink name="Strategic Commander" id="e744-81ce-e668-b324" hidden="false" targetId="e893-08fe-c116-ce2f" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Epic Hero" id="2074-7886-fad2-9e18" hidden="false" primary="true" targetId="4f3a-f0f7-6647-348d"/>
@@ -4989,7 +4995,7 @@ When this unit ends a Normal, Advance or Fall Back move, while this model is lea
         <entryLink name="Warlord" id="8fe6-00ff-c3de-813d" hidden="false" import="true" targetId="9754-481c-c292-a1f9" type="selectionEntry"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="330"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="350"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Chaos Predator Annihilator" id="497c-f787-5a7e-1020" hidden="false" import="true" type="model">
@@ -7881,7 +7887,7 @@ When this unit moves through terrain over 4" tall:
         <entryLink name="Enhancements" id="a69b-298a-6350-0d04" hidden="false" import="true" targetId="fdd7-b823-fe8b-10ec" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="320"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="310"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Flesh Hounds" id="b657-1743-6e3a-0838" hidden="false" import="true" type="unit">
@@ -11102,6 +11108,9 @@ Applies to: TERMINATOR SQUAD units.</characteristic>
     </rule>
     <rule name="Pact of Blood" id="6c8f-eed0-235f-8442" hidden="false">
       <description>You cannot select Blood Legions as your Army Faction.</description>
+    </rule>
+    <rule name="Strategic Commander" id="e893-08fe-c116-ce2f" hidden="false">
+      <description>At the start of the battle round, while this model has the Strategic Commander ability and this model is the Warlord, you gain 1 CP.</description>
     </rule>
   </sharedRules>
 </catalogue>

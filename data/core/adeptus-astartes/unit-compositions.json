@@ -20,7 +20,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -125,7 +125,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -262,7 +262,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -578,7 +578,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -723,7 +723,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -973,9 +973,9 @@
         "min": 5,
         "max": 11,
         "default_weapon_ids": [
-          "close-combat-weapon",
+          "bolt-pistol",
           "bolt-rifle",
-          "bolt-pistol"
+          "knives-and-fists"
         ],
         "is_leader_model": false,
         "base_size_mm": {
@@ -1000,7 +1000,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -1057,7 +1057,7 @@
               "count": 5
             },
             {
-              "id": "close-combat-weapon",
+              "id": "knives-and-fists",
               "count": 5
             }
           ]
@@ -1104,7 +1104,7 @@
               "count": 1
             },
             {
-              "id": "close-combat-weapon",
+              "id": "knives-and-fists",
               "count": 1
             }
           ]
@@ -1153,17 +1153,13 @@
                 "count": 1
               },
               {
-                "id": "close-combat-weapon",
+                "id": "knives-and-fists",
                 "count": 1
               }
             ],
             [
               {
                 "id": "bolt-pistol",
-                "count": 1
-              },
-              {
-                "id": "close-combat-weapon",
                 "count": 1
               },
               {
@@ -1173,6 +1169,10 @@
               {
                 "id": "initiate-chainsword",
                 "count": 1
+              },
+              {
+                "id": "knives-and-fists",
+                "count": 1
               }
             ],
             [
@@ -1181,11 +1181,11 @@
                 "count": 1
               },
               {
-                "id": "close-combat-weapon",
+                "id": "heavy-bolt-pistol",
                 "count": 1
               },
               {
-                "id": "heavy-bolt-pistol",
+                "id": "knives-and-fists",
                 "count": 1
               },
               {
@@ -1199,7 +1199,7 @@
                 "count": 1
               },
               {
-                "id": "close-combat-weapon",
+                "id": "knives-and-fists",
                 "count": 1
               },
               {
@@ -1316,12 +1316,6 @@
         },
         {
           "model": "Initiate",
-          "id": "close-combat-weapon",
-          "input": "stepper",
-          "default": 5
-        },
-        {
-          "model": "Initiate",
           "id": "heavy-bolt-pistol",
           "input": "stepper",
           "default": 0
@@ -1337,6 +1331,12 @@
           "id": "initiate-chainsword",
           "input": "stepper",
           "default": 0
+        },
+        {
+          "model": "Initiate",
+          "id": "knives-and-fists",
+          "input": "stepper",
+          "default": 5
         },
         {
           "model": "Initiate",
@@ -1417,7 +1417,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -1574,7 +1574,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -1888,7 +1888,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -2086,7 +2086,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -2234,7 +2234,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -2372,7 +2372,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -2476,7 +2476,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -2683,7 +2683,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -2866,7 +2866,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -3006,7 +3006,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -3113,7 +3113,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -3316,7 +3316,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -3440,7 +3440,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -3624,7 +3624,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -3728,7 +3728,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -3980,7 +3980,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -4329,7 +4329,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -4415,7 +4415,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -4566,7 +4566,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -4688,7 +4688,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -4792,7 +4792,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -4895,7 +4895,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -4981,7 +4981,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -5132,7 +5132,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -5343,7 +5343,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -5665,7 +5665,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -5818,7 +5818,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -5957,7 +5957,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -6239,7 +6239,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -6375,7 +6375,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -6728,7 +6728,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -6842,7 +6842,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -6968,7 +6968,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -7115,7 +7115,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -7277,7 +7277,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -7393,7 +7393,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -7590,7 +7590,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -7695,7 +7695,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -7835,7 +7835,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -8200,7 +8200,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -8307,7 +8307,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -8434,7 +8434,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -8574,7 +8574,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -8707,7 +8707,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -9029,7 +9029,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -9605,7 +9605,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -10194,8 +10194,8 @@
       },
       {
         "name": "Kill Team Intercessor with Jump Pack",
-        "min": 5,
-        "max": 5,
+        "min": 4,
+        "max": 4,
         "default_weapon_ids": [
           "heavy-bolt-pistol",
           "chainsword"
@@ -10208,8 +10208,8 @@
       },
       {
         "name": "Kill Team Heavy Intercessor with Jump Pack",
-        "min": 4,
-        "max": 4,
+        "min": 5,
+        "max": 5,
         "default_weapon_ids": [
           "assault-bolters",
           "ceramite-fists"
@@ -10223,7 +10223,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -10235,13 +10235,13 @@
           },
           {
             "name": "Kill Team Intercessor with Jump Pack",
-            "min": 5,
-            "max": 5
+            "min": 4,
+            "max": 4
           },
           {
             "name": "Kill Team Heavy Intercessor with Jump Pack",
-            "min": 4,
-            "max": 4
+            "min": 5,
+            "max": 5
           }
         ]
       }
@@ -10250,29 +10250,29 @@
       "stock": [
         {
           "model": "Kill Team Heavy Intercessor with Jump Pack",
-          "models": 4,
+          "models": 5,
           "items": [
             {
               "id": "assault-bolters",
-              "count": 4
+              "count": 5
             },
             {
               "id": "ceramite-fists",
-              "count": 4
+              "count": 5
             }
           ]
         },
         {
           "model": "Kill Team Intercessor with Jump Pack",
-          "models": 5,
+          "models": 4,
           "items": [
             {
               "id": "chainsword",
-              "count": 5
+              "count": 4
             },
             {
               "id": "heavy-bolt-pistol",
-              "count": 5
+              "count": 4
             }
           ]
         },
@@ -10526,13 +10526,13 @@
           "model": "Kill Team Heavy Intercessor with Jump Pack",
           "id": "assault-bolters",
           "input": "stepper",
-          "default": 4
+          "default": 5
         },
         {
           "model": "Kill Team Heavy Intercessor with Jump Pack",
           "id": "ceramite-fists",
           "input": "stepper",
-          "default": 4
+          "default": 5
         },
         {
           "model": "Kill Team Heavy Intercessor with Jump Pack",
@@ -10544,13 +10544,13 @@
           "model": "Kill Team Intercessor with Jump Pack",
           "id": "chainsword",
           "input": "stepper",
-          "default": 5
+          "default": 4
         },
         {
           "model": "Kill Team Intercessor with Jump Pack",
           "id": "heavy-bolt-pistol",
           "input": "stepper",
-          "default": 5
+          "default": 4
         },
         {
           "model": "Kill Team Intercessor with Jump Pack",
@@ -10618,7 +10618,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -10708,7 +10708,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -10928,7 +10928,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -11520,7 +11520,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -12597,7 +12597,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -13023,7 +13023,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -13181,7 +13181,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -13300,7 +13300,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -13565,7 +13565,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -13812,7 +13812,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -13918,7 +13918,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -14059,7 +14059,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -14182,7 +14182,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -14307,7 +14307,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -14447,7 +14447,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -14552,7 +14552,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -14673,7 +14673,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -14771,7 +14771,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -14974,7 +14974,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -15188,7 +15188,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -15319,7 +15319,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -15459,7 +15459,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -15563,7 +15563,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -15667,7 +15667,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -15806,7 +15806,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -15907,7 +15907,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -15956,7 +15956,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -16204,7 +16204,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -16345,7 +16345,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -16468,7 +16468,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -16606,7 +16606,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -16860,7 +16860,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -17122,7 +17122,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -17279,7 +17279,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -17646,7 +17646,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -17752,7 +17752,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -17937,7 +17937,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -18060,7 +18060,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -18184,7 +18184,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -18370,7 +18370,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -18923,7 +18923,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -19046,7 +19046,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -19185,7 +19185,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -19486,7 +19486,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -19819,7 +19819,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -20151,7 +20151,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -20325,7 +20325,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -20741,7 +20741,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -20969,7 +20969,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -21113,7 +21113,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -21234,13 +21234,12 @@
         "default_weapon_ids": [
           "combi-weapon-lieutenant-with-combi-weapon",
           "paired-combat-blades-lieutenant-with-combi-weapon"
-        ],
-        "cannot_be_warlord": true
+        ]
       }
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -21361,7 +21360,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -21591,7 +21590,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -21867,7 +21866,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -21985,7 +21984,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -22356,7 +22355,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -22715,7 +22714,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -22987,7 +22986,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -23203,7 +23202,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -23326,7 +23325,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -23448,7 +23447,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -23569,7 +23568,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -24118,7 +24117,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -24364,7 +24363,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -24556,7 +24555,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -24736,7 +24735,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -24877,7 +24876,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -25154,7 +25153,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -25310,7 +25309,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -25526,7 +25525,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -25630,7 +25629,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -25767,7 +25766,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -26021,7 +26020,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -26128,7 +26127,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -26308,7 +26307,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -26413,7 +26412,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -26611,7 +26610,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -26732,7 +26731,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -27074,7 +27073,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -27331,7 +27330,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -27426,7 +27425,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -27544,7 +27543,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -27750,7 +27749,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -27855,7 +27854,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -27992,7 +27991,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -28206,7 +28205,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -28311,7 +28310,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -28512,7 +28511,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -28793,7 +28792,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -28953,7 +28952,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -29089,7 +29088,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -29244,7 +29243,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -29330,7 +29329,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -29497,7 +29496,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -29863,7 +29862,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -30000,7 +29999,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -30137,7 +30136,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -30355,7 +30354,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -30658,7 +30657,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "loadout": {
       "stock": [
@@ -30864,7 +30863,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -30969,7 +30968,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -31168,7 +31167,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "game_modes": [
       "combat-patrol"
@@ -31429,7 +31428,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "game_modes": [
       "combat-patrol"
@@ -31550,7 +31549,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "game_modes": [
       "combat-patrol"
@@ -31742,7 +31741,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "game_modes": [
       "combat-patrol"
@@ -31852,7 +31851,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "game_modes": [
       "combat-patrol"
@@ -31990,7 +31989,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -32249,7 +32248,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -32333,7 +32332,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -32518,7 +32517,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "game_modes": [
       "combat-patrol"
@@ -32676,7 +32675,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "game_modes": [
       "combat-patrol"
@@ -32873,7 +32872,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "game_modes": [
       "combat-patrol"
@@ -33064,7 +33063,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "game_modes": [
       "combat-patrol"
@@ -33205,7 +33204,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "game_modes": [
       "combat-patrol"
@@ -33285,7 +33284,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "game_modes": [
       "combat-patrol"
@@ -33408,7 +33407,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "game_modes": [
       "combat-patrol"
@@ -33633,7 +33632,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "game_modes": [
       "combat-patrol"
@@ -33908,7 +33907,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "game_modes": [
       "combat-patrol"
@@ -34073,7 +34072,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "game_modes": [
       "combat-patrol"
@@ -34439,7 +34438,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "game_modes": [
       "combat-patrol"
@@ -34546,7 +34545,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "game_modes": [
       "combat-patrol"
@@ -34702,7 +34701,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "game_modes": [
       "combat-patrol"
@@ -34857,7 +34856,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "game_modes": [
       "combat-patrol"
@@ -34999,7 +34998,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "game_modes": [
       "combat-patrol"
@@ -35142,7 +35141,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -35286,7 +35285,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -35432,7 +35431,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -35473,24 +35472,7 @@
       "templates": [
         {
           "model": "Gladiator Valiant",
-          "items": [
-            {
-              "id": "armoured-hull-gladiator-valiant",
-              "count": 1
-            },
-            {
-              "id": "defensive-array-gladiator-valiant",
-              "count": 1
-            },
-            {
-              "id": "multi-melta-gladiator-valiant",
-              "count": 2
-            },
-            {
-              "id": "twin-las-talon",
-              "count": 1
-            }
-          ]
+          "items": []
         }
       ],
       "slots": [
@@ -35596,7 +35578,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -35797,7 +35779,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -36023,7 +36005,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -36196,6 +36178,432 @@
         {
           "model": "Repulsor Executioner",
           "id": "twin-heavy-bolter-repulsor-executioner",
+          "input": "checkbox",
+          "default": 1
+        }
+      ],
+      "uniform": []
+    }
+  },
+  {
+    "unit_id": "damned-legionnaires",
+    "faction_id": "adeptus-astartes",
+    "models": [
+      {
+        "name": "Legionnaire Sergeant",
+        "min": 1,
+        "max": 1,
+        "is_leader_model": true,
+        "base_size_mm": {
+          "shape": "round",
+          "diameter": 32
+        },
+        "default_weapon_ids": [
+          "bolt-pistol-damned-legionnaires",
+          "chainsword-damned-legionnaires"
+        ],
+        "excluded_from_enhancements": true,
+        "profile_name": "Legionnaire"
+      },
+      {
+        "name": "Legionnaire",
+        "min": 9,
+        "max": 9,
+        "is_leader_model": false,
+        "base_size_mm": {
+          "shape": "round",
+          "diameter": 32
+        },
+        "default_weapon_ids": [
+          "boltgun-damned-legionnaires",
+          "bolt-pistol-damned-legionnaires",
+          "spectral-weapon"
+        ],
+        "excluded_from_enhancements": true
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "tiers": [
+      {
+        "models": [
+          {
+            "name": "Legionnaire Sergeant",
+            "min": 1,
+            "max": 1
+          },
+          {
+            "name": "Legionnaire",
+            "min": 9,
+            "max": 9
+          }
+        ]
+      }
+    ],
+    "loadout": {
+      "stock": [
+        {
+          "model": "Legionnaire Sergeant",
+          "models": 1,
+          "items": [
+            {
+              "id": "bolt-pistol-damned-legionnaires",
+              "count": 1
+            },
+            {
+              "id": "chainsword-damned-legionnaires",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "model": "Legionnaire",
+          "models": 9,
+          "items": [
+            {
+              "id": "bolt-pistol-damned-legionnaires",
+              "count": 9
+            },
+            {
+              "id": "boltgun-damned-legionnaires",
+              "count": 9
+            },
+            {
+              "id": "spectral-weapon",
+              "count": 9
+            }
+          ]
+        }
+      ],
+      "templates": [
+        {
+          "model": "Legionnaire Sergeant",
+          "items": [
+            {
+              "id": "bolt-pistol-damned-legionnaires",
+              "count": 1
+            },
+            {
+              "id": "chainsword-damned-legionnaires",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "model": "Legionnaire",
+          "items": [
+            {
+              "id": "bolt-pistol-damned-legionnaires",
+              "count": 1
+            },
+            {
+              "id": "boltgun-damned-legionnaires",
+              "count": 1
+            },
+            {
+              "id": "spectral-weapon",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "slots": [
+        {
+          "model": "Legionnaire Sergeant",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [
+              {
+                "id": "blazing-blade",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "chainsword-damned-legionnaires",
+                "count": 1
+              }
+            ]
+          ]
+        },
+        {
+          "model": "Legionnaire Sergeant",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [
+              {
+                "id": "bolt-pistol-damned-legionnaires",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "plasma-pistol-damned-legionnaires",
+                "count": 1
+              }
+            ]
+          ]
+        },
+        {
+          "model": "Legionnaire",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [
+              {
+                "id": "bolt-pistol-damned-legionnaires",
+                "count": 1
+              },
+              {
+                "id": "spectral-weapon",
+                "count": 1
+              }
+            ]
+          ]
+        },
+        {
+          "model": "Legionnaire",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [
+              {
+                "id": "boltgun-damned-legionnaires",
+                "count": 1
+              },
+              {
+                "id": "legionnaire-banner",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "boltgun-damned-legionnaires",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "heavy-flamer-damned-legionnaires",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "meltagun",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "plasma-gun-damned-legionnaires",
+                "count": 1
+              }
+            ]
+          ]
+        }
+      ],
+      "limits": [
+        {
+          "model": "Legionnaire",
+          "breakpoints": [
+            {
+              "models": 0,
+              "choices": 1
+            }
+          ],
+          "choices": [
+            [
+              {
+                "id": "meltagun",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "plasma-gun-damned-legionnaires",
+                "count": 1
+              }
+            ]
+          ]
+        }
+      ],
+      "options": [
+        {
+          "model": "Legionnaire Sergeant",
+          "id": "blazing-blade",
+          "input": "checkbox",
+          "default": 0
+        },
+        {
+          "model": "Legionnaire Sergeant",
+          "id": "bolt-pistol-damned-legionnaires",
+          "input": "checkbox",
+          "default": 1
+        },
+        {
+          "model": "Legionnaire Sergeant",
+          "id": "chainsword-damned-legionnaires",
+          "input": "checkbox",
+          "default": 1
+        },
+        {
+          "model": "Legionnaire Sergeant",
+          "id": "plasma-pistol-damned-legionnaires",
+          "input": "checkbox",
+          "default": 0
+        },
+        {
+          "model": "Legionnaire",
+          "id": "bolt-pistol-damned-legionnaires",
+          "input": "stepper",
+          "default": 9
+        },
+        {
+          "model": "Legionnaire",
+          "id": "boltgun-damned-legionnaires",
+          "input": "stepper",
+          "default": 9
+        },
+        {
+          "model": "Legionnaire",
+          "id": "heavy-flamer-damned-legionnaires",
+          "input": "checkbox",
+          "default": 0
+        },
+        {
+          "model": "Legionnaire",
+          "id": "legionnaire-banner",
+          "input": "checkbox",
+          "default": 0
+        },
+        {
+          "model": "Legionnaire",
+          "id": "meltagun",
+          "input": "checkbox",
+          "default": 0
+        },
+        {
+          "model": "Legionnaire",
+          "id": "plasma-gun-damned-legionnaires",
+          "input": "checkbox",
+          "default": 0
+        },
+        {
+          "model": "Legionnaire",
+          "id": "spectral-weapon",
+          "input": "stepper",
+          "default": 9
+        }
+      ],
+      "uniform": []
+    }
+  },
+  {
+    "unit_id": "blood-angels-chaplain-with-jump-pack",
+    "faction_id": "adeptus-astartes",
+    "models": [
+      {
+        "name": "Blood Angels Chaplain with Jump Pack",
+        "min": 1,
+        "max": 1,
+        "is_leader_model": false,
+        "base_size_mm": {
+          "shape": "round",
+          "diameter": 32
+        },
+        "default_weapon_ids": [
+          "inferno-pistol",
+          "crozius-arcanum-blood-angels-chaplain-with-jump-pack"
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "tiers": [
+      {
+        "models": [
+          {
+            "name": "Blood Angels Chaplain with Jump Pack",
+            "min": 1,
+            "max": 1
+          }
+        ]
+      }
+    ],
+    "loadout": {
+      "stock": [
+        {
+          "model": "Blood Angels Chaplain with Jump Pack",
+          "models": 1,
+          "items": [
+            {
+              "id": "crozius-arcanum-blood-angels-chaplain-with-jump-pack",
+              "count": 1
+            },
+            {
+              "id": "inferno-pistol",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "templates": [
+        {
+          "model": "Blood Angels Chaplain with Jump Pack",
+          "items": [
+            {
+              "id": "crozius-arcanum-blood-angels-chaplain-with-jump-pack",
+              "count": 1
+            },
+            {
+              "id": "inferno-pistol",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "slots": [
+        {
+          "model": "Blood Angels Chaplain with Jump Pack",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [
+              {
+                "id": "crozius-arcanum-blood-angels-chaplain-with-jump-pack",
+                "count": 1
+              },
+              {
+                "id": "inferno-pistol",
+                "count": 1
+              }
+            ]
+          ]
+        }
+      ],
+      "limits": [],
+      "options": [
+        {
+          "model": "Blood Angels Chaplain with Jump Pack",
+          "id": "crozius-arcanum-blood-angels-chaplain-with-jump-pack",
+          "input": "checkbox",
+          "default": 1
+        },
+        {
+          "model": "Blood Angels Chaplain with Jump Pack",
+          "id": "inferno-pistol",
           "input": "checkbox",
           "default": 1
         }

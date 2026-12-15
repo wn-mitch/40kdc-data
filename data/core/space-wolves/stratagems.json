@@ -22,7 +22,7 @@
     "ability_id": "adaptive-strategy-gladius-task-force-adeptus-astartes",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -83,7 +83,7 @@
     "ability_id": "battle-instincts-saga-of-the-great-wolf-space-wolves",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "type": "strategic-ploy",
     "external_refs": [
@@ -117,7 +117,7 @@
     "ability_id": "bestial-dominance-askars-wolfpack-space-wolves",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -161,7 +161,7 @@
     "ability_id": "birth-of-a-saga-champions-of-fenris-space-wolves",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     }
   },
   {
@@ -197,7 +197,7 @@
     "ability_id": "born-hunters-askars-wolfpack-space-wolves",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -231,7 +231,7 @@
     "ability_id": "bring-it-down-askars-wolfpack-space-wolves",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -272,7 +272,7 @@
     "ability_id": "champions-guidance-champions-of-fenris-space-wolves",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     }
   },
   {
@@ -340,7 +340,7 @@
     "ability_id": "co-ordinated-strike-saga-of-the-beastslayer-space-wolves",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     }
   },
   {
@@ -367,7 +367,7 @@
     "ability_id": "eye-of-the-pack-saga-of-the-great-wolf-space-wolves",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "type": "battle-tactic",
     "external_refs": [
@@ -420,7 +420,7 @@
     "ability_id": "fangs-of-the-pack-saga-of-the-great-wolf-space-wolves",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     }
   },
   {
@@ -443,7 +443,7 @@
     "ability_id": "fenrisian-ferocity-saga-of-the-great-wolf-space-wolves",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "type": "strategic-ploy",
     "external_refs": [
@@ -483,7 +483,7 @@
     "ability_id": "grimnars-command-saga-of-the-great-wolf-space-wolves",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "type": "strategic-ploy",
     "external_refs": [
@@ -527,7 +527,7 @@
     "ability_id": "heroic-resolve-champions-of-fenris-space-wolves",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     }
   },
   {
@@ -565,7 +565,7 @@
     "ability_id": "impetuosity-saga-of-the-beastslayer-space-wolves",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -608,7 +608,7 @@
     "ability_id": "unbridled-feroicity-saga-of-the-beastslayer-space-wolves",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     }
   },
   {
@@ -642,7 +642,7 @@
     "ability_id": "wind-swift-evasion-stormlance-task-force-adeptus-astartes",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -698,7 +698,7 @@
     "ability_id": "wolf-totems-saga-of-the-great-wolf-space-wolves",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     }
   }
 ]

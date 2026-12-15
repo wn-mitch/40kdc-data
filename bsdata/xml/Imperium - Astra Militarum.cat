@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" name="Imperium - Astra Militarum" id="b0ae-12a5-c84-ea45" battleScribeVersion="2.03" gameSystemId="sys-352e-adc2-7639-d610" gameSystemRevision="10505" library="false" revision="10505">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" name="Imperium - Astra Militarum" id="b0ae-12a5-c84-ea45" battleScribeVersion="2.03" gameSystemId="sys-352e-adc2-7639-d610" gameSystemRevision="10600" library="false" revision="10600">
   <categoryEntries>
     <categoryEntry name="Aegis Defence Line" id="a56a-23f-9ea1-d8ee" hidden="false"/>
     <categoryEntry name="Aircraft" id="4e9f-6f7d-bcc4-1ab3" hidden="false"/>
@@ -938,6 +938,7 @@
   </entryLinks>
   <infoLinks>
     <infoLink name="Voice of Command" id="71a5-05bb-0fc6-7a49" hidden="false" targetId="c40b-2bab-d7c3-7e99" type="rule"/>
+    <infoLink name="Strategic Commander" id="37d4-730c-adca-6e3b" hidden="false" targetId="d56b-67ee-ad02-1351" type="rule"/>
   </infoLinks>
   <sharedSelectionEntries>
     <selectionEntry name="Scout Sentinels" id="4424-a6ec-6d9e-a936" hidden="false" import="true" type="unit">
@@ -1314,6 +1315,7 @@
             </modifier>
           </modifiers>
         </infoLink>
+        <infoLink name="Strategic Commander" id="fab1-a223-0311-5bde" hidden="false" targetId="d56b-67ee-ad02-1351" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Character" id="e259-4f5a-bfaf-9438" hidden="false" primary="true" targetId="9cfd-1c32-585f-7d5c"/>
@@ -2007,7 +2009,7 @@ This model cannot be your Warlord.</characteristic>
     </selectionEntry>
     <selectionEntry name="Cadian Shock Troops" id="a2aa-7688-dcb1-4132" hidden="false" import="true" type="unit">
       <modifiers>
-        <modifier field="51b2-306e-1021-d207" type="set" value="145">
+        <modifier field="51b2-306e-1021-d207" type="set" value="130">
           <conditions>
             <condition childId="model" field="selections" includeChildSelections="true" scope="a2aa-7688-dcb1-4132" shared="true" type="atLeast" value="20"/>
           </conditions>
@@ -2541,7 +2543,7 @@ This model cannot be your Warlord.</characteristic>
         </entryLink>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="70"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="65"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Militarum Tempestus Command Squad" id="497-36ad-8ecb-f7c7" hidden="false" import="true" type="unit">
@@ -3092,7 +3094,7 @@ This model cannot be your Warlord.</characteristic>
         <entryLink name="Enhancements" id="3706-4448-f15a-124f" hidden="false" import="true" targetId="6b21-85e9-d1f4-dde6" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="85"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="90"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Lord Solar Leontus" id="a9d-55c1-3d24-fa25" hidden="false" import="true" type="model">
@@ -3131,19 +3133,20 @@ This model cannot be your Warlord.</characteristic>
       - That unit can be placed into Strategic Reserves, ignoring any limits on units in Strategic Reserves.</characteristic>
           </characteristics>
         </profile>
-        <profile name="The Lord Solar" id="2141-29ed-3ab5-2373" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
-          <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">At the start of your Command phase, while this model is on the battlefield, you gain 1 CP.</characteristic>
-          </characteristics>
-        </profile>
         <profile name="Orders" id="7533-ef46-7e7c-e37e" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">This model can issue up to 3 Orders from Voice of Command to eligible friendly units with the REGIMENT, SQUADRON or TITANIC keyword.</characteristic>
           </characteristics>
         </profile>
+        <profile name="Tactical Leader (Once per battle round, per army)" id="1cee-5db1-b036-463f" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Nothing happens.</characteristic>
+          </characteristics>
+        </profile>
       </profiles>
       <infoLinks>
         <infoLink name="Voice of Command" id="4b76-8615-bddc-5249" hidden="false" targetId="c40b-2bab-d7c3-7e99" type="rule"/>
+        <infoLink name="Strategic Commander" id="74b2-faed-e9b4-ca34" hidden="false" targetId="d56b-67ee-ad02-1351" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Epic Hero" id="0be6-9cf0-d196-f011" hidden="false" primary="true" targetId="4f3a-f0f7-6647-348d"/>
@@ -5564,6 +5567,7 @@ For Transport capacity when embarking as INFANTRY, this model occupies 7 model s
             </modifier>
           </modifiers>
         </infoLink>
+        <infoLink name="Strategic Commander" id="42f4-d21b-c976-cd9c" hidden="false" targetId="d56b-67ee-ad02-1351" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Character" id="3336-0f1e-b2f1-1af1" hidden="false" primary="true" targetId="9cfd-1c32-585f-7d5c"/>
@@ -5836,7 +5840,7 @@ For Transport capacity when embarking as INFANTRY, this model occupies 7 model s
         </entryLink>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="290"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="275"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Leman Russ Exterminator" id="d8c8-ea02-21bf-de0b" hidden="false" import="true" type="model">
@@ -9632,7 +9636,7 @@ While the target is within range of an objective marker, you can re-roll Wound r
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="75"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="70"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Stormlord" id="892b-678c-72e6-ee58" hidden="false" import="true" type="model">
@@ -12400,7 +12404,7 @@ While the target is within range of an objective marker, you can re-roll Wound r
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="260"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="245"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Ministorum Priest" id="ba72-7b05-33c9-a1c0" hidden="false" import="true" type="model">
@@ -12518,7 +12522,7 @@ While the target is within range of an objective marker, you can re-roll Wound r
     </selectionEntry>
     <selectionEntry name="Death Korps of Krieg" id="ade0-fa44-d4cf-4fc8" hidden="false" import="true" type="unit">
       <modifiers>
-        <modifier field="51b2-306e-1021-d207" type="set" value="135">
+        <modifier field="51b2-306e-1021-d207" type="set" value="130">
           <conditions>
             <condition childId="model" field="selections" includeChildSelections="true" scope="ade0-fa44-d4cf-4fc8" shared="true" type="atLeast" value="20"/>
           </conditions>
@@ -13276,7 +13280,7 @@ While this unit is Below Half-strength, add 1 to this unit's Wound rolls.</chara
         </entryLink>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="70"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="65"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Banesword" id="30f5-d90a-9811-d763" hidden="false" import="true" type="model">
@@ -14255,7 +14259,7 @@ This unit is eligible to declare a charge in a turn in which it Fell Back.</char
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="115"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="105"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Leman Russ Punisher" id="e529-5853-d7e2-17ad" hidden="false" import="true" type="model">
@@ -16346,6 +16350,7 @@ While making ranged attacks, this model ignores any negative modifiers to its Hi
       </profiles>
       <infoLinks>
         <infoLink name="Voice of Command" id="e5bb-c8f5-efbc-6eef" hidden="false" targetId="c40b-2bab-d7c3-7e99" type="rule"/>
+        <infoLink name="Strategic Commander" id="3af5-29c6-8afb-8d43" hidden="false" targetId="d56b-67ee-ad02-1351" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Epic Hero" id="223e-2b29-b71b-8df1" hidden="false" primary="true" targetId="4f3a-f0f7-6647-348d"/>
@@ -16756,7 +16761,7 @@ While making ranged attacks, this model ignores any negative modifiers to its Hi
     </selectionEntry>
     <selectionEntry name="Catachan Jungle Fighters" id="fe5a-764e-37ed-7cef" hidden="false" import="true" type="unit">
       <modifiers>
-        <modifier field="51b2-306e-1021-d207" type="set" value="135">
+        <modifier field="51b2-306e-1021-d207" type="set" value="120">
           <conditions>
             <condition childId="model" field="selections" includeChildSelections="true" scope="fe5a-764e-37ed-7cef" shared="true" type="atLeast" value="20"/>
           </conditions>
@@ -17040,7 +17045,7 @@ While making ranged attacks, this model ignores any negative modifiers to its Hi
         </entryLink>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="70"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="65"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Leman Russ Commander" id="5430-18e-d7b0-1d54" hidden="false" import="true" type="model">
@@ -17107,6 +17112,7 @@ While making ranged attacks, this model ignores any negative modifiers to its Hi
             </modifier>
           </modifiers>
         </infoLink>
+        <infoLink name="Strategic Commander" id="3141-55f8-60a3-496c" hidden="false" targetId="d56b-67ee-ad02-1351" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Character" id="faa0-eacf-d4c5-f7a8" hidden="false" primary="true" targetId="9cfd-1c32-585f-7d5c"/>
@@ -17727,7 +17733,7 @@ While making ranged attacks, this model ignores any negative modifiers to its Hi
         </entryLink>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="195"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="180"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Valkyrie" id="9665-3160-8a04-d2bc" hidden="false" import="true" type="model">
@@ -17952,19 +17958,20 @@ While making ranged attacks, this model ignores any negative modifiers to its Hi
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">While this model is leading a unit, the number that can apply at once of this unit's Voice of Command ability is 2.</characteristic>
           </characteristics>
         </profile>
-        <profile name="Tactical Genius" id="dead-5515-78c1-96c8" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
-          <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Each time you target a friendly REGIMENT unit within 12" of this model with a Stratagem, you can use this ability, once per battle round per army, reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.</characteristic>
-          </characteristics>
-        </profile>
         <profile name="Orders" id="6c5a-64ac-afb6-21cc" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">This model can issue up to 3 Orders from Voice of Command to eligible friendly REGIMENT units.</characteristic>
           </characteristics>
         </profile>
+        <profile name="Tactical Leader (Once per battle round, per army)" id="308d-1478-1fc4-961e" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Nothing happens.</characteristic>
+          </characteristics>
+        </profile>
       </profiles>
       <infoLinks>
         <infoLink name="Voice of Command" id="d65a-0793-6399-f3a0" hidden="false" targetId="c40b-2bab-d7c3-7e99" type="rule"/>
+        <infoLink name="Strategic Commander" id="13c0-d31d-309d-de84" hidden="false" targetId="d56b-67ee-ad02-1351" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Epic Hero" id="b81a-ce27-efc8-f22c" hidden="false" primary="true" targetId="4f3a-f0f7-6647-348d"/>
@@ -18020,7 +18027,7 @@ While making ranged attacks, this model ignores any negative modifiers to its Hi
         </entryLink>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="85"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="70"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Shadowsword" id="1b48-2f2-8e9c-1308" hidden="false" import="true" type="model">
@@ -21363,6 +21370,16 @@ While making ranged attacks, this model ignores any negative modifiers to its Hi
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">This model can issue up to 1 Order from Voice of Command to eligible friendly units with the REGIMENT or SQUADRON keyword, only Move Move Move, Duty and Honour or Fix Bayonets.</characteristic>
           </characteristics>
         </profile>
+        <profile name="Rush Them!" id="6125-447a-7eb2-016c" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Nothing happens.</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Vox-net" id="c6f5-64c0-f3df-6cb6" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Nothing happens.</characteristic>
+          </characteristics>
+        </profile>
       </profiles>
       <infoLinks>
         <infoLink name="Voice of Command" id="1624-971e-9b14-d8ea" hidden="false" targetId="c40b-2bab-d7c3-7e99" type="rule"/>
@@ -21377,6 +21394,7 @@ While making ranged attacks, this model ignores any negative modifiers to its Hi
         <categoryLink name="Officer" id="cef9-fd94-c8ec-f66d" hidden="false" primary="false" targetId="e4d8-c6a1-7c23-ae25"/>
         <categoryLink name="Commissar Graves" id="c2bd-c837-29f2-909a" hidden="false" primary="false" targetId="b207-2651-7723-66ef"/>
         <categoryLink name="Frame" id="19dc-ee86-ca06-aaaa" hidden="false" primary="false" targetId="8ebd-2a64-9d15-26b8"/>
+        <categoryLink name="Commissar" id="52fc-0c59-d3af-5ffa" hidden="false" primary="false" targetId="cf38-2338-aa71-ed56"/>
       </categoryLinks>
       <selectionEntryGroups>
         <selectionEntryGroup name="Wargear 1" id="11ef-2e0e-4881-4706" hidden="false" defaultSelectionEntryId="802d-61cd-cb15-4ee0">
@@ -21495,6 +21513,11 @@ This unit is eligible to declare a charge in a turn in which it Fell Back.</char
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Your army can include only one friendly unit with the COMMISSAR GRAVES or COMMISSAR GRAVES ON FOOT keyword.</characteristic>
           </characteristics>
         </profile>
+        <profile name="Rush Them!" id="0729-71a1-765b-9780" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Nothing happens.</characteristic>
+          </characteristics>
+        </profile>
       </profiles>
       <infoLinks>
         <infoLink name="Voice of Command" id="7bc7-da12-f59e-98b5" hidden="false" targetId="c40b-2bab-d7c3-7e99" type="rule"/>
@@ -21507,6 +21530,7 @@ This unit is eligible to declare a charge in a turn in which it Fell Back.</char
         <categoryLink name="Imperium" id="d316-849e-986d-e769" hidden="false" primary="false" targetId="c731-b307-818b-22e2"/>
         <categoryLink name="Commissar Graves on Foot" id="0c32-a56e-ca03-a2a9" hidden="false" primary="false" targetId="7313-5061-65c3-7330"/>
         <categoryLink name="Officer" id="d4a6-f39c-5028-6c8f" hidden="false" primary="false" targetId="e4d8-c6a1-7c23-ae25"/>
+        <categoryLink name="Commissar" id="141d-8bf2-badb-f2e3" hidden="false" primary="false" targetId="cf38-2338-aa71-ed56"/>
         <categoryLink name="Leader" id="ef64-6d09-5596-0c33" hidden="false" primary="false" targetId="1556-9b56-fba6-4370"/>
       </categoryLinks>
       <selectionEntryGroups>
@@ -21573,38 +21597,6 @@ This unit is eligible to declare a charge in a turn in which it Fell Back.</char
             <characteristic name="Base" typeId="nr-base-size">32mm</characteristic>
           </characteristics>
         </profile>
-        <profile name="Hero of Hades Hive" id="f401-b35c-b6e0-8884" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
-          <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">During the Command phase, during the Command phase, until the start of your next Command phase:
-  - Select up to one:
-    - Counterstrategist: Select up to one enemy unit within 8" of this model that was set up this phase or moved this phase; that unit is designated as Counterstrategist Target until the end of the phase; select up to one friendly REGIMENT unit within 6" of this model visible to this model if this unit did not make a Normal move this phase and not this unit used the Fire Overwatch stratagem this phase; choose one of the following: that unit can make a Normal move of up to D6" / that unit is eligible to shoot; that unit must target units that are designated as Counterstrategist Target with ranged attacks; that unit's Hit rolls with ranged weapons succeed only on an unmodified 6+ / that unit is eligible to declare a charge.
-    - Decisive Command: The range of this model's Voice of Command ability is 12".
-    - Inspiring Hero: You can re-roll the Battle-shock roll for friendly ASTRA MILITARUM units within 6" of this model; you can re-roll the Leadership roll for friendly ASTRA MILITARUM units within 6" of this model.</characteristic>
-          </characteristics>
-        </profile>
-        <profile name="Counterstrategist" id="a6a7-a52b-8e4d-0063" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
-          <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">During the Command phase, during the Command phase, until the start of your next Command phase:
-  - Select up to one enemy unit within 8" of this model that was set up this phase or moved this phase. That unit is designated as Counterstrategist Target until the end of the phase.
-  - Select up to one friendly REGIMENT unit within 6" of this model visible to this model if this unit did not make a Normal move this phase and not this unit used the Fire Overwatch stratagem this phase:
-    Choose one of the following:
-      - That unit can make a Normal move of up to D6".
-      - That unit is eligible to shoot; that unit must target units that are designated as Counterstrategist Target with ranged attacks; that unit's Hit rolls with ranged weapons succeed only on an unmodified 6+.
-      - That unit is eligible to declare a charge.</characteristic>
-          </characteristics>
-        </profile>
-        <profile name="Decisive Command" id="43f7-bdb7-abb1-5368" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
-          <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">During the Command phase, during the Command phase, until the start of your next Command phase, the range of this model's Voice of Command ability is 12".</characteristic>
-          </characteristics>
-        </profile>
-        <profile name="Inspiring Hero" id="f3aa-f54b-f054-13f8" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
-          <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">During the Command phase, during the Command phase, until the start of your next Command phase:
-  - You can re-roll the Battle-shock roll for friendly ASTRA MILITARUM units within 6" of this model.
-  - You can re-roll the Leadership roll for friendly ASTRA MILITARUM units within 6" of this model.</characteristic>
-          </characteristics>
-        </profile>
         <profile name="Leader" id="fa7f-9644-c9c9-8e0b" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">This unit gains the Leader ability.</characteristic>
@@ -21620,9 +21612,25 @@ This unit is eligible to declare a charge in a turn in which it Fell Back.</char
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">At the end of each phase, if this model was destroyed this phase (one or more times), the first time this battle per model, roll one D6: on a 2+, this model can be set up on the battlefield more than 1" away from all enemy models, with 3 wounds remaining.</characteristic>
           </characteristics>
         </profile>
+        <profile name="Counterstrategist" id="ae43-5a02-ee32-f6c5" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Nothing happens.</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Decisive Command (Once per battle round, per army)" id="11af-a32d-f31e-6f32" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Nothing happens.</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Inspiring Hero (Aura)" id="99d4-9e38-2ac5-73e8" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">While a friendly ASTRA MILITARUM unit is within 6" of this model, you can re-roll the Leadership roll for that unit.</characteristic>
+          </characteristics>
+        </profile>
       </profiles>
       <infoLinks>
         <infoLink name="Voice of Command" id="7de5-fac2-0e74-c428" hidden="false" targetId="c40b-2bab-d7c3-7e99" type="rule"/>
+        <infoLink name="Strategic Commander" id="f5f4-6c82-59dc-d6d8" hidden="false" targetId="d56b-67ee-ad02-1351" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Epic Hero" id="152d-9bb6-3a06-7674" hidden="false" primary="true" targetId="4f3a-f0f7-6647-348d"/>
@@ -21632,6 +21640,7 @@ This unit is eligible to declare a charge in a turn in which it Fell Back.</char
         <categoryLink name="Imperium" id="37b7-6a78-8951-d402" hidden="false" primary="false" targetId="c731-b307-818b-22e2"/>
         <categoryLink name="Officer" id="e9b7-ba31-b233-8407" hidden="false" primary="false" targetId="e4d8-c6a1-7c23-ae25"/>
         <categoryLink name="Commissar Yarrick" id="e56e-c02c-07d6-bba7" hidden="false" primary="false" targetId="47ba-841a-62ce-27cd"/>
+        <categoryLink name="Commissar" id="627e-bd34-27eb-a975" hidden="false" primary="false" targetId="cf38-2338-aa71-ed56"/>
         <categoryLink name="Leader" id="804e-422b-aee4-d8ac" hidden="false" primary="false" targetId="1556-9b56-fba6-4370"/>
       </categoryLinks>
       <selectionEntryGroups>
@@ -21696,12 +21705,12 @@ This unit is eligible to declare a charge in a turn in which it Fell Back.</char
         </entryLink>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="110"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="130"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Hippogriff AFV" id="b566-8903-3a36-62f1" hidden="false" import="true" type="unit">
       <modifiers>
-        <modifier field="51b2-306e-1021-d207" type="set" value="140">
+        <modifier field="51b2-306e-1021-d207" type="set" value="130">
           <conditions>
             <condition childId="model" field="selections" includeChildSelections="true" scope="b566-8903-3a36-62f1" shared="true" type="atLeast" value="2"/>
           </conditions>
@@ -27541,7 +27550,7 @@ You can re-roll Hit rolls of 1 for attacks made by friendly ASTRA MILITARUM unit
               </rules>
               <categoryLinks>
                 <categoryLink name="Purge the Foe" id="dcf1-a043-c68b-93b7" hidden="false" primary="false" targetId="6fe0-3dbe-f7e0-10bb"/>
-                <categoryLink name="Priority Assets" id="3040-23f1-6893-0036" hidden="false" primary="false" targetId="0936-9767-1cc7-52ae"/>
+                <categoryLink name="Take and Hold" id="29d6-6695-a39a-747c" hidden="false" primary="false" targetId="1cc1-f11a-4e8f-1bcc"/>
                 <categoryLink name="Detachment Tag: abhuman" id="bf13-2bf8-415f-3764" hidden="false" primary="false" targetId="325a-6e1d-52f7-a005"/>
               </categoryLinks>
               <costs>
@@ -29047,6 +29056,9 @@ Applies to: ASTRA MILITARUM OFFICER units.</characteristic>
     A unit holds at most one Order; a newer Order replaces it.
     An Order ends when its unit becomes Battle-shocked.
     Only ASTRA MILITARUM models in that unit benefit from its Order.</description>
+    </rule>
+    <rule name="Strategic Commander" id="d56b-67ee-ad02-1351" hidden="false">
+      <description>At the start of the battle round, while this model has the Strategic Commander ability and this model is the Warlord, you gain 1 CP.</description>
     </rule>
   </sharedRules>
   <catalogueLinks>

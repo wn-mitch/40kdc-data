@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" name="Chaos - Chaos Space Marines Library" id="eb4a-ef06-cb2f-4c32" battleScribeVersion="2.03" gameSystemId="sys-352e-adc2-7639-d610" gameSystemRevision="10505" library="true" revision="10505">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" name="Chaos - Chaos Space Marines Library" id="eb4a-ef06-cb2f-4c32" battleScribeVersion="2.03" gameSystemId="sys-352e-adc2-7639-d610" gameSystemRevision="10600" library="true" revision="10600">
   <categoryEntries>
     <categoryEntry name="Abaddon The Despoiler" id="cb46-6836-8c31-aa88" hidden="false"/>
     <categoryEntry name="Abaddon the Despoiler" id="a86c-a6a7-50db-d628" hidden="false"/>
@@ -242,6 +242,7 @@
   <infoLinks>
     <infoLink name="Dark Pacts" id="c104-1b55-0517-6292" hidden="false" targetId="ae8f-a598-b4d3-c749" type="rule"/>
     <infoLink name="Cults of the Dark Gods" id="c791-289c-f237-4cb2" hidden="false" targetId="9efe-45a1-aa81-2355" type="rule"/>
+    <infoLink name="Strategic Commander" id="9651-9e12-f5a4-2146" hidden="false" targetId="e0b3-b8ab-d2c7-575c" type="rule"/>
   </infoLinks>
   <sharedSelectionEntries>
     <selectionEntry name="Heretic Astartes Daemon Prince" id="9bbd-a535-a4ef-9680" hidden="false" import="true" type="model">
@@ -291,7 +292,7 @@ Add 2 to this unit's Strength characteristic.</characteristic>
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">When this model is destroyed, after the units embarked within it have made their emergency disembark moves, roll one D6: on a 6+, for each unit: while this unit is within 6" of this model, that unit suffers a number of mortal wounds equal to its rating.</characteristic>
           </characteristics>
         </profile>
-        <profile name="Lord of Chaos" id="022c-16dd-26c5-0ae7" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
+        <profile name="Lord of Chaos" id="c1f8-5855-4e10-6dbb" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">While this model is within 3" of a friendly HERETIC ASTARTES INFANTRY unit, this model gains the Lone Operative ability.</characteristic>
           </characteristics>
@@ -299,6 +300,7 @@ Add 2 to this unit's Strength characteristic.</characteristic>
       </profiles>
       <infoLinks>
         <infoLink name="Dark Pacts" id="6bd7-7794-2ae8-ca88" hidden="false" targetId="ae8f-a598-b4d3-c749" type="rule"/>
+        <infoLink name="Strategic Commander" id="9f98-94c1-b667-1334" hidden="false" targetId="e0b3-b8ab-d2c7-575c" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Character" id="7ddf-a90d-9233-0d14" hidden="false" primary="true" targetId="9cfd-1c32-585f-7d5c"/>
@@ -413,6 +415,7 @@ Add 2 to this unit's Strength characteristic.</characteristic>
       </profiles>
       <infoLinks>
         <infoLink name="Dark Pacts" id="a204-f2fb-f98e-51d8" hidden="false" targetId="ae8f-a598-b4d3-c749" type="rule"/>
+        <infoLink name="Strategic Commander" id="586e-57e5-2bc3-81d3" hidden="false" targetId="e0b3-b8ab-d2c7-575c" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Character" id="cced-ef40-4e01-590b" hidden="false" primary="true" targetId="9cfd-1c32-585f-7d5c"/>
@@ -1388,7 +1391,7 @@ Add 2 to this unit's Strength characteristic.</characteristic>
     </selectionEntry>
     <selectionEntry name="Sorcerer" id="980d-c80a-19b2-f641" hidden="false" import="true" type="model">
       <modifiers>
-        <modifier field="51b2-306e-1021-d207" type="set" value="100">
+        <modifier field="51b2-306e-1021-d207" type="set" value="95">
           <conditionGroups>
             <conditionGroup type="or">
               <conditions>
@@ -2056,7 +2059,7 @@ Add 2 to this unit's Strength characteristic.</characteristic>
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="160"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="150"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Lord Discordant on Helstalker" id="46e1-2159-7c26-9105" hidden="false" import="true" type="model">
@@ -2103,6 +2106,7 @@ Add 2 to this unit's Strength characteristic.</characteristic>
       </profiles>
       <infoLinks>
         <infoLink name="Dark Pacts" id="9667-8e39-814e-ca14" hidden="false" targetId="ae8f-a598-b4d3-c749" type="rule"/>
+        <infoLink name="Strategic Commander" id="0831-eff2-d611-9321" hidden="false" targetId="e0b3-b8ab-d2c7-575c" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Character" id="a8f2-8506-b1f5-07dd" hidden="false" primary="true" targetId="9cfd-1c32-585f-7d5c"/>
@@ -2249,7 +2253,7 @@ Add 2 to this unit's Strength characteristic.</characteristic>
     </selectionEntry>
     <selectionEntry name="Chaos Terminator Squad" id="203d-c50f-a438-4982" hidden="false" import="true" type="unit">
       <modifiers>
-        <modifier field="51b2-306e-1021-d207" type="set" value="370">
+        <modifier field="51b2-306e-1021-d207" type="set" value="390">
           <conditions>
             <condition childId="model" field="selections" includeChildSelections="true" scope="203d-c50f-a438-4982" shared="true" type="atLeast" value="6"/>
           </conditions>
@@ -4305,7 +4309,7 @@ Add 2 to this unit's Strength characteristic.</characteristic>
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="130"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="120"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Traitor Enforcer" id="f69d-2171-5f95-9c88" hidden="false" import="true" type="unit">
@@ -4835,20 +4839,11 @@ Add 2 to this unit's Strength characteristic.</characteristic>
     </selectionEntry>
     <selectionEntry name="Chaos Predator Annihilator" id="279e-62d4-bff1-141" hidden="false" import="true" type="model">
       <modifiers>
-        <modifier field="51b2-306e-1021-d207" type="set" value="130">
+        <modifier field="51b2-306e-1021-d207" type="set" value="140">
           <conditionGroups>
             <conditionGroup type="or">
               <conditions>
-                <condition childId="5108-f98-63c2-53cb" field="selections" scope="primary-catalogue" shared="true" type="instanceOf" value="1"/>
-              </conditions>
-            </conditionGroup>
-          </conditionGroups>
-        </modifier>
-        <modifier field="51b2-306e-1021-d207" type="set" value="130">
-          <conditionGroups>
-            <conditionGroup type="or">
-              <conditions>
-                <condition childId="df9a-59b2-f464-59ad" field="selections" scope="primary-catalogue" shared="true" type="instanceOf" value="1"/>
+                <condition childId="1069-10ff-3ba9-873b" field="selections" scope="primary-catalogue" shared="true" type="instanceOf" value="1"/>
               </conditions>
             </conditionGroup>
           </conditionGroups>
@@ -5064,7 +5059,7 @@ Add 2 to this unit's Strength characteristic.</characteristic>
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="140"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="130"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Venomcrawler" id="3e98-7689-8bf0-96e0" hidden="false" import="true" type="model">
@@ -5527,7 +5522,7 @@ Add 2 to this unit's Strength characteristic.</characteristic>
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="135"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="125"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Noctilith Crown" id="a3ab-ed12-fa70-2042" hidden="false" import="true" type="model">
@@ -5617,7 +5612,7 @@ Add 2 to this unit's Strength characteristic.</characteristic>
     </selectionEntry>
     <selectionEntry name="Raptors" id="acb5-dbf2-e3a6-ad94" hidden="false" import="true" type="unit">
       <modifiers>
-        <modifier field="51b2-306e-1021-d207" type="set" value="225">
+        <modifier field="51b2-306e-1021-d207" type="set" value="210">
           <conditions>
             <condition childId="model" field="selections" includeChildSelections="true" scope="acb5-dbf2-e3a6-ad94" shared="true" type="atLeast" value="6"/>
           </conditions>
@@ -6154,7 +6149,7 @@ Add 2 to this unit's Strength characteristic.</characteristic>
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="115"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="105"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Defiler" id="29f9-fc47-787e-d9d3" hidden="false" import="true" type="model">
@@ -6315,7 +6310,7 @@ Add 2 to this unit's Strength characteristic.</characteristic>
                     <constraint id="4f45-503a-d8db-218d" field="selections" scope="parent" shared="true" type="max" value="1"/>
                   </constraints>
                   <costs>
-                    <cost name="pts" typeId="51b2-306e-1021-d207" value="15"/>
+                    <cost name="pts" typeId="51b2-306e-1021-d207" value="10"/>
                   </costs>
                 </entryLink>
               </entryLinks>
@@ -6403,7 +6398,7 @@ Add 2 to this unit's Strength characteristic.</characteristic>
                     <constraint id="c74d-f617-e317-abd9" field="selections" scope="parent" shared="true" type="max" value="1"/>
                   </constraints>
                   <costs>
-                    <cost name="pts" typeId="51b2-306e-1021-d207" value="15"/>
+                    <cost name="pts" typeId="51b2-306e-1021-d207" value="10"/>
                   </costs>
                 </entryLink>
                 <entryLink name="Heavy baleflamer" id="3030-641d-2aca-d49c" collective="true" hidden="false" import="true" targetId="de9a-ea6d-9d30-a60f" type="selectionEntry">
@@ -6428,7 +6423,7 @@ Add 2 to this unit's Strength characteristic.</characteristic>
                     <constraint id="a3d5-2bb4-4a0b-aff4" field="selections" scope="parent" shared="true" type="max" value="1"/>
                   </constraints>
                   <costs>
-                    <cost name="pts" typeId="51b2-306e-1021-d207" value="15"/>
+                    <cost name="pts" typeId="51b2-306e-1021-d207" value="10"/>
                   </costs>
                 </entryLink>
                 <entryLink name="Heavy missile launcher" id="eea5-5b64-57be-0441" collective="true" hidden="false" import="true" targetId="db71-036c-d005-6634" type="selectionEntry">
@@ -6453,7 +6448,7 @@ Add 2 to this unit's Strength characteristic.</characteristic>
                     <constraint id="fa74-8c98-517f-7bff" field="selections" scope="parent" shared="true" type="max" value="1"/>
                   </constraints>
                   <costs>
-                    <cost name="pts" typeId="51b2-306e-1021-d207" value="15"/>
+                    <cost name="pts" typeId="51b2-306e-1021-d207" value="10"/>
                   </costs>
                 </entryLink>
                 <entryLink name="Heavy reaper autocannon" id="97ba-7889-9945-741d" collective="true" hidden="false" import="true" targetId="120a-e254-8840-b075" type="selectionEntry">
@@ -6481,7 +6476,7 @@ Add 2 to this unit's Strength characteristic.</characteristic>
                     <constraint id="cffa-c4c8-fca3-9fb2" field="selections" scope="parent" shared="true" type="max" value="2"/>
                   </constraints>
                   <costs>
-                    <cost name="pts" typeId="51b2-306e-1021-d207" value="15"/>
+                    <cost name="pts" typeId="51b2-306e-1021-d207" value="10"/>
                   </costs>
                 </entryLink>
               </entryLinks>
@@ -6867,12 +6862,12 @@ Add 2 to this unit's Strength characteristic.</characteristic>
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="145"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="135"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Chosen" id="4e85-615b-5d49-dfa4" hidden="false" import="true" type="unit">
       <modifiers>
-        <modifier field="51b2-306e-1021-d207" type="set" value="280">
+        <modifier field="51b2-306e-1021-d207" type="set" value="260">
           <conditions>
             <condition childId="model" field="selections" includeChildSelections="true" scope="4e85-615b-5d49-dfa4" shared="true" type="atLeast" value="6"/>
           </conditions>
@@ -8430,7 +8425,7 @@ This unit is eligible to declare a charge in a turn in which it Fell Back.</char
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="140"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="130"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Traitor Guardsmen Squad" id="8dc5-4dcb-d77f-7d23" hidden="false" import="true" type="unit">
@@ -8957,6 +8952,15 @@ This unit is eligible to declare a charge in a turn in which it Fell Back.</char
     </selectionEntry>
     <selectionEntry name="Heldrake" id="79e5-a673-cca5-91a4" hidden="false" import="true" type="model">
       <modifiers>
+        <modifier field="51b2-306e-1021-d207" type="set" value="160">
+          <conditionGroups>
+            <conditionGroup type="or">
+              <conditions>
+                <condition childId="1069-10ff-3ba9-873b" field="selections" scope="primary-catalogue" shared="true" type="instanceOf" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
         <modifier field="d238-acfc-9a07-7584" type="set" value="2">
           <conditions>
             <condition childId="d62d-db22-4893-4bc0" field="selections" includeChildForces="true" includeChildSelections="true" scope="roster" shared="true" type="atLeast" value="1"/>
@@ -9078,12 +9082,12 @@ This unit is eligible to declare a charge in a turn in which it Fell Back.</char
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="175"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="155"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Chaos Vindicator" id="e687-6d7a-bb28-dcaa" hidden="false" import="true" type="model">
       <modifiers>
-        <modifier field="51b2-306e-1021-d207" type="set" value="185">
+        <modifier field="51b2-306e-1021-d207" type="set" value="175">
           <conditionGroups>
             <conditionGroup type="or">
               <conditions>
@@ -9256,7 +9260,7 @@ While making ranged attacks, this model ignores any negative modifiers to its Hi
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="180"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="170"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Forgefiend" id="45b-19f6-38d2-703f" hidden="false" import="true" type="model">
@@ -9270,7 +9274,7 @@ While making ranged attacks, this model ignores any negative modifiers to its Hi
             </conditionGroup>
           </conditionGroups>
         </modifier>
-        <modifier field="51b2-306e-1021-d207" type="set" value="140">
+        <modifier field="51b2-306e-1021-d207" type="set" value="150">
           <conditionGroups>
             <conditionGroup type="or">
               <conditions>
@@ -9585,14 +9589,15 @@ While making ranged attacks, this model ignores any negative modifiers to its Hi
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">When this unit ends an Ingress move, while this unit has the Deep Strike ability, the triggering unit can be set up on the battlefield more than 8" away from all enemy models.</characteristic>
           </characteristics>
         </profile>
-        <profile name="Lord of Chaos" id="babc-7dac-ae72-e5fd" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
+        <profile name="Tactical Leader (Once per battle round, per army)" id="8c65-c0d0-1bb6-6357" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">When this model's unit is targeted with a Stratagem, you can use this ability, once per battle round per army, while this unit has the Lord of Chaos ability, reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Nothing happens.</characteristic>
           </characteristics>
         </profile>
       </profiles>
       <infoLinks>
         <infoLink name="Dark Pacts" id="425c-ca99-d821-5fca" hidden="false" targetId="ae8f-a598-b4d3-c749" type="rule"/>
+        <infoLink name="Strategic Commander" id="be50-fa9a-3ad6-d0d5" hidden="false" targetId="e0b3-b8ab-d2c7-575c" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Character" id="f2d2-bd6f-da7a-f022" hidden="false" primary="true" targetId="9cfd-1c32-585f-7d5c"/>
@@ -9793,7 +9798,7 @@ While making ranged attacks, this model ignores any negative modifiers to its Hi
     </selectionEntry>
     <selectionEntry name="Red Corsairs Raiders" id="2078-97ce-8793-3382" hidden="false" import="true" type="unit">
       <modifiers>
-        <modifier field="51b2-306e-1021-d207" type="set" value="220">
+        <modifier field="51b2-306e-1021-d207" type="set" value="200">
           <conditions>
             <condition childId="model" field="selections" includeChildSelections="true" scope="2078-97ce-8793-3382" shared="true" type="atLeast" value="6"/>
           </conditions>
@@ -10092,7 +10097,7 @@ While making ranged attacks, this model ignores any negative modifiers to its Hi
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="120"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="110"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Master of Executions" id="da34-7071-8658-a453" hidden="false" import="true" type="model">
@@ -10203,7 +10208,7 @@ While making ranged attacks, this model ignores any negative modifiers to its Hi
         <entryLink name="Enhancements" id="e539-2f5a-b430-b081" hidden="false" import="true" targetId="fe45-265b-e1e3-a973" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="75"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="65"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Accursed Cultists" id="23aa-b45a-6d5d-e92b" hidden="false" import="true" type="unit">
@@ -10419,7 +10424,7 @@ While making ranged attacks, this model ignores any negative modifiers to its Hi
             </conditionGroup>
           </conditionGroups>
         </modifier>
-        <modifier field="51b2-306e-1021-d207" type="set" value="110">
+        <modifier field="51b2-306e-1021-d207" type="set" value="100">
           <conditionGroups>
             <conditionGroup type="or">
               <conditions>
@@ -11639,14 +11644,15 @@ While making ranged attacks, this model ignores any negative modifiers to its Hi
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">When this unit ends an Ingress move, while this unit has the Deep Strike ability, the triggering unit can be set up on the battlefield more than 8" away from all enemy models.</characteristic>
           </characteristics>
         </profile>
-        <profile name="Lord of Chaos" id="0afd-9674-9ac6-68d2" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
+        <profile name="Tactical Leader (Once per battle round, per army)" id="ea4b-28c4-6e6d-9409" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">When this model's unit is targeted with a Stratagem, you can use this ability, once per battle round per army, while this unit has the Lord of Chaos ability, reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Nothing happens.</characteristic>
           </characteristics>
         </profile>
       </profiles>
       <infoLinks>
         <infoLink name="Dark Pacts" id="f78f-d70c-4bc7-3f9c" hidden="false" targetId="ae8f-a598-b4d3-c749" type="rule"/>
+        <infoLink name="Strategic Commander" id="0c3b-bcf8-271a-e179" hidden="false" targetId="e0b3-b8ab-d2c7-575c" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Character" id="1c01-531a-ebba-425a" hidden="false" primary="true" targetId="9cfd-1c32-585f-7d5c"/>
@@ -11800,7 +11806,7 @@ While making ranged attacks, this model ignores any negative modifiers to its Hi
         <entryLink name="Enhancements" id="3462-dc04-d017-4c43" hidden="false" import="true" targetId="fe45-265b-e1e3-a973" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="85"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="75"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Cultist Mob" id="1267-78f1-7774-859" hidden="false" import="true" type="unit">
@@ -12052,14 +12058,15 @@ While making ranged attacks, this model ignores any negative modifiers to its Hi
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">This unit gains the Leader ability.</characteristic>
           </characteristics>
         </profile>
-        <profile name="Lord of Chaos" id="a4b5-54ee-9ab6-7b7d" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
+        <profile name="Tactical Leader (Once per battle round, per army)" id="c7a8-db51-6027-af18" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">When this model's unit is targeted with a Stratagem, you can use this ability, once per battle round per army, while this unit has the Lord of Chaos ability, reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Nothing happens.</characteristic>
           </characteristics>
         </profile>
       </profiles>
       <infoLinks>
         <infoLink name="Dark Pacts" id="6da1-48a0-ae57-1943" hidden="false" targetId="ae8f-a598-b4d3-c749" type="rule"/>
+        <infoLink name="Strategic Commander" id="4853-0da3-7bb3-7c46" hidden="false" targetId="e0b3-b8ab-d2c7-575c" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Character" id="470a-bc3b-21b3-fecc" hidden="false" primary="true" targetId="9cfd-1c32-585f-7d5c"/>
@@ -12810,7 +12817,7 @@ While making ranged attacks, this model ignores any negative modifiers to its Hi
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="80"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="75"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Warp Talons" id="9f33-ff4a-d948-4636" hidden="false" import="true" type="unit">
@@ -12993,7 +13000,7 @@ While making ranged attacks, this model ignores any negative modifiers to its Hi
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="130"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="115"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Fellgor Beastmen" id="6bf7-888c-7aa6-6831" hidden="false" import="true" type="unit">
@@ -13390,20 +13397,11 @@ This model ignores any modifiers to its Charge and Advance rolls.</characteristi
     </selectionEntry>
     <selectionEntry name="Chaos Rhino" id="e981-27ae-112f-aa9a" hidden="false" import="true" type="model">
       <modifiers>
-        <modifier field="51b2-306e-1021-d207" type="set" value="75">
+        <modifier field="51b2-306e-1021-d207" type="set" value="80">
           <conditionGroups>
             <conditionGroup type="or">
               <conditions>
                 <condition childId="df9a-59b2-f464-59ad" field="selections" scope="primary-catalogue" shared="true" type="instanceOf" value="1"/>
-              </conditions>
-            </conditionGroup>
-          </conditionGroups>
-        </modifier>
-        <modifier field="51b2-306e-1021-d207" type="set" value="70">
-          <conditionGroups>
-            <conditionGroup type="or">
-              <conditions>
-                <condition childId="03fe-a162-4c02-f07b" field="selections" scope="primary-catalogue" shared="true" type="instanceOf" value="1"/>
               </conditions>
             </conditionGroup>
           </conditionGroups>
@@ -13417,7 +13415,7 @@ This model ignores any modifiers to its Charge and Advance rolls.</characteristi
             </conditionGroup>
           </conditionGroups>
         </modifier>
-        <modifier field="51b2-306e-1021-d207" type="set" value="75">
+        <modifier field="51b2-306e-1021-d207" type="set" value="85">
           <conditionGroups>
             <conditionGroup type="or">
               <conditions>
@@ -13677,12 +13675,12 @@ This model ignores any modifiers to its Charge and Advance rolls.</characteristi
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="65"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="75"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Legionaries" id="615-e6bf-cfd2-9384" hidden="false" import="true" type="unit">
       <modifiers>
-        <modifier field="51b2-306e-1021-d207" type="set" value="180">
+        <modifier field="51b2-306e-1021-d207" type="set" value="165">
           <conditions>
             <condition childId="model" field="selections" includeChildSelections="true" scope="615-e6bf-cfd2-9384" shared="true" type="atLeast" value="6"/>
           </conditions>
@@ -15174,7 +15172,7 @@ This model ignores any modifiers to its Charge and Advance rolls.</characteristi
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="95"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="85"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Red Corsairs Reave-Captain" id="beed-356b-2fec-2c2a" hidden="false" import="true" type="model">
@@ -15226,6 +15224,7 @@ This model ignores any modifiers to its Charge and Advance rolls.</characteristi
       </profiles>
       <infoLinks>
         <infoLink name="Dark Pacts" id="be40-124a-3e38-4977" hidden="false" targetId="ae8f-a598-b4d3-c749" type="rule"/>
+        <infoLink name="Strategic Commander" id="cd3a-bd5a-422e-45af" hidden="false" targetId="e0b3-b8ab-d2c7-575c" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Character" id="634e-4dcd-2e60-4603" hidden="false" primary="true" targetId="9cfd-1c32-585f-7d5c"/>
@@ -15693,7 +15692,7 @@ This model ignores any modifiers to its Charge and Advance rolls.</characteristi
         </entryLink>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="150"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="140"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Vashtorr the Arkifane" id="dcc0-b70c-9779-e6c9" hidden="false" import="true" type="model">
@@ -15748,6 +15747,7 @@ This model ignores any modifiers to its Charge and Advance rolls.</characteristi
       </profiles>
       <infoLinks>
         <infoLink name="Dark Pacts" id="1a30-52aa-700c-26a0" hidden="false" targetId="ae8f-a598-b4d3-c749" type="rule"/>
+        <infoLink name="Strategic Commander" id="18d0-dc70-7ae8-9f3b" hidden="false" targetId="e0b3-b8ab-d2c7-575c" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Epic Hero" id="2044-9323-648d-6aca" hidden="false" primary="true" targetId="4f3a-f0f7-6647-348d"/>
@@ -15851,6 +15851,7 @@ This model ignores any modifiers to its Charge and Advance rolls.</characteristi
       </profiles>
       <infoLinks>
         <infoLink name="Dark Pacts" id="b5f8-74a4-9a68-5dee" hidden="false" targetId="ae8f-a598-b4d3-c749" type="rule"/>
+        <infoLink name="Strategic Commander" id="df9a-1bbf-363d-0ce8" hidden="false" targetId="e0b3-b8ab-d2c7-575c" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Epic Hero" id="458a-c609-f731-d33d" hidden="false" primary="true" targetId="4f3a-f0f7-6647-348d"/>
@@ -15950,6 +15951,7 @@ This model ignores any modifiers to its Charge and Advance rolls.</characteristi
       </profiles>
       <infoLinks>
         <infoLink name="Dark Pacts" id="2220-13db-14bc-bf7e" hidden="false" targetId="ae8f-a598-b4d3-c749" type="rule"/>
+        <infoLink name="Strategic Commander" id="1f89-7f86-4512-fcb9" hidden="false" targetId="e0b3-b8ab-d2c7-575c" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Epic Hero" id="86d9-5e5c-50f4-1132" hidden="false" primary="true" targetId="4f3a-f0f7-6647-348d"/>
@@ -16007,7 +16009,7 @@ This model ignores any modifiers to its Charge and Advance rolls.</characteristi
         </entryLink>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="95"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="85"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Abaddon the Despoiler" id="76b4-a2c4-208e-ceb9" hidden="false" import="true" type="model">
@@ -16025,11 +16027,6 @@ This model ignores any modifiers to its Charge and Advance rolls.</characteristi
             <characteristic name="OC" typeId="bef7-942a-1a23-59f8">4</characteristic>
             <characteristic name="InSv" typeId="55a7-5b54-c60d-11dc">4+</characteristic>
             <characteristic name="Base" typeId="nr-base-size">60mm</characteristic>
-          </characteristics>
-        </profile>
-        <profile name="Dark Destiny" id="67c2-468d-d676-b825" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
-          <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">You gain 1 CP.</characteristic>
           </characteristics>
         </profile>
         <profile name="Leader" id="d737-90b5-3a93-43aa" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
@@ -16071,9 +16068,15 @@ This model ignores any modifiers to its Charge and Advance rolls.</characteristi
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">When this unit ends an Ingress move, while this unit has the Deep Strike ability, the triggering unit can be set up on the battlefield more than 8" away from all enemy models.</characteristic>
           </characteristics>
         </profile>
+        <profile name="Tactical Leader (Once per battle round, per army)" id="c3ab-db8c-0c2e-834b" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Nothing happens.</characteristic>
+          </characteristics>
+        </profile>
       </profiles>
       <infoLinks>
         <infoLink name="Dark Pacts" id="ee88-5ee8-d349-9391" hidden="false" targetId="ae8f-a598-b4d3-c749" type="rule"/>
+        <infoLink name="Strategic Commander" id="62e1-d599-e88e-838d" hidden="false" targetId="e0b3-b8ab-d2c7-575c" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Epic Hero" id="f807-0b0f-04cf-b6a2" hidden="false" primary="true" targetId="4f3a-f0f7-6647-348d"/>
@@ -16400,7 +16403,7 @@ This model ignores any modifiers to its Charge and Advance rolls.</characteristi
         </entryLink>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="95"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="90"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Khorne Lord of Skulls" id="b27f-1c85-5e7f-4e7d" hidden="false" import="true" type="model">
@@ -16738,6 +16741,7 @@ Each time a friendly unit ends a Charge move:
       </profiles>
       <infoLinks>
         <infoLink name="Dark Pacts" id="46e6-bdda-481f-4a5c" hidden="false" targetId="ae8f-a598-b4d3-c749" type="rule"/>
+        <infoLink name="Strategic Commander" id="1881-0337-9a95-83e4" hidden="false" targetId="e0b3-b8ab-d2c7-575c" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Epic Hero" id="3e47-4649-f945-33b5" hidden="false" primary="true" targetId="4f3a-f0f7-6647-348d"/>
@@ -17255,7 +17259,7 @@ Each time a friendly unit ends a Charge move:
             <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
             <characteristic name="A" typeId="2337-daa1-6682-b110">3</characteristic>
             <characteristic name="WS" typeId="95d1-95f-45b4-11d6">3+</characteristic>
-            <characteristic name="S" typeId="ab33-d393-96ce-ccba">4</characteristic>
+            <characteristic name="S" typeId="ab33-d393-96ce-ccba">5</characteristic>
             <characteristic name="AP" typeId="41a0-1301-112a-e2f2">0</characteristic>
             <characteristic name="D" typeId="3254-9fe6-d824-513e">1</characteristic>
             <characteristic name="Keywords" typeId="893f-9000-ccf7-648e"></characteristic>
@@ -19847,8 +19851,8 @@ Each time a friendly unit ends a Charge move:
             <characteristic name="Range" typeId="9896-9419-16a1-92fc">24"</characteristic>
             <characteristic name="A" typeId="3bb-c35f-f54-fb08">1</characteristic>
             <characteristic name="BS" typeId="94d-8a98-cf90-183e">4+</characteristic>
-            <characteristic name="S" typeId="2229-f494-25db-c5d3">4</characteristic>
-            <characteristic name="AP" typeId="9ead-8a10-520-de15">0</characteristic>
+            <characteristic name="S" typeId="2229-f494-25db-c5d3">5</characteristic>
+            <characteristic name="AP" typeId="9ead-8a10-520-de15">-1</characteristic>
             <characteristic name="D" typeId="a354-c1c8-a745-f9e3">1</characteristic>
             <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Anti-Infantry 4+, Devastating Wounds, Rapid Fire 1</characteristic>
           </characteristics>
@@ -21046,12 +21050,11 @@ At the start of each phase:
                 </rule>
               </rules>
               <categoryLinks>
-                <categoryLink name="Disruption" id="83b6-f2bb-5a42-807f" hidden="false" primary="false" targetId="ecf8-cf72-7d5b-1b5b"/>
                 <categoryLink name="Purge the Foe" id="54b9-2ac6-bf5b-9145" hidden="false" primary="false" targetId="6fe0-3dbe-f7e0-10bb"/>
               </categoryLinks>
               <costs>
                 <cost name="pts" typeId="51b2-306e-1021-d207" value="0"/>
-                <cost name="Detachment Points" typeId="82ae-1066-5107-6ae0" value="3"/>
+                <cost name="Detachment Points" typeId="82ae-1066-5107-6ae0" value="2"/>
               </costs>
             </selectionEntry>
             <selectionEntry name="Cabal of Chaos" id="9e8b-efe2-7ff2-6b36" hidden="false" import="true" type="upgrade">
@@ -21087,12 +21090,11 @@ While the target is within range of an objective marker, improve friendly HERETI
                 </rule>
               </rules>
               <categoryLinks>
-                <categoryLink name="Priority Assets" id="f486-a890-95cd-2d7c" hidden="false" primary="false" targetId="0936-9767-1cc7-52ae"/>
                 <categoryLink name="Reconnaissance" id="7621-c05e-0bf1-3863" hidden="false" primary="false" targetId="b4a7-5083-fe94-4d24"/>
               </categoryLinks>
               <costs>
                 <cost name="pts" typeId="51b2-306e-1021-d207" value="0"/>
-                <cost name="Detachment Points" typeId="82ae-1066-5107-6ae0" value="3"/>
+                <cost name="Detachment Points" typeId="82ae-1066-5107-6ae0" value="2"/>
               </costs>
             </selectionEntry>
             <selectionEntry name="Fellhammer Siege-host" id="89a5-170b-1bf3-7016" hidden="false" import="true" type="upgrade">
@@ -21242,7 +21244,7 @@ While the target is Battle-shocked, add 1 to friendly HERETIC ASTARTES models' W
                 </rule>
               </rules>
               <categoryLinks>
-                <categoryLink name="Disruption" id="3119-b711-52d9-dec1" hidden="false" primary="false" targetId="ecf8-cf72-7d5b-1b5b"/>
+                <categoryLink name="Reconnaissance" id="d683-e73d-2ca1-4dde" hidden="false" primary="false" targetId="b4a7-5083-fe94-4d24"/>
                 <categoryLink name="Detachment Tag: nightmare" id="fbf2-34c2-8fa1-cccd" hidden="false" primary="false" targetId="995c-86ac-5dfc-dc65"/>
               </categoryLinks>
               <costs>
@@ -21292,12 +21294,11 @@ When you use Experimental Augmentations, you can use this ability: if your army 
                 </rule>
               </rules>
               <categoryLinks>
-                <categoryLink name="Take and Hold" id="17b5-6592-97d9-a131" hidden="false" primary="false" targetId="1cc1-f11a-4e8f-1bcc"/>
                 <categoryLink name="Purge the Foe" id="9c56-60f0-5cc7-2cde" hidden="false" primary="false" targetId="6fe0-3dbe-f7e0-10bb"/>
               </categoryLinks>
               <costs>
                 <cost name="pts" typeId="51b2-306e-1021-d207" value="0"/>
-                <cost name="Detachment Points" typeId="82ae-1066-5107-6ae0" value="3"/>
+                <cost name="Detachment Points" typeId="82ae-1066-5107-6ae0" value="2"/>
               </costs>
             </selectionEntry>
             <selectionEntry name="Devotees of Destruction" id="c6ca-bde2-8304-c97c" hidden="false" import="true" type="upgrade">
@@ -21350,7 +21351,7 @@ Applies to: HERETIC ASTARTES units.</description>
                 </rule>
               </rules>
               <categoryLinks>
-                <categoryLink name="Disruption" id="bf6a-9c09-7c77-75e3" hidden="false" primary="false" targetId="ecf8-cf72-7d5b-1b5b"/>
+                <categoryLink name="Purge the Foe" id="2f25-3296-ff2b-d68d" hidden="false" primary="false" targetId="6fe0-3dbe-f7e0-10bb"/>
               </categoryLinks>
               <costs>
                 <cost name="pts" typeId="51b2-306e-1021-d207" value="0"/>
@@ -23860,6 +23861,9 @@ Applies to: WARPSMITH units.</characteristic>
   - Your army can include friendly units with the KHORNE BERZERKERS, NOISE MARINES, PLAGUE MARINES or RUBRIC MARINES keyword.
   - Friendly units with the KHORNE BERZERKERS, NOISE MARINES, PLAGUE MARINES or RUBRIC MARINES keyword gain the HERETIC ASTARTES keyword, replacing their WORLD EATERS, THOUSAND SONS, DEATH GUARD and EMPEROR'S CHILDREN keywords.
   - Your army can include at most 250/500/750 (Incursion/Strike Force/Onslaught) points of friendly units with the KHORNE BERZERKERS, NOISE MARINES, PLAGUE MARINES or RUBRIC MARINES keyword.</description>
+    </rule>
+    <rule name="Strategic Commander" id="e0b3-b8ab-d2c7-575c" hidden="false">
+      <description>At the start of the battle round, while this model has the Strategic Commander ability and this model is the Warlord, you gain 1 CP.</description>
     </rule>
   </sharedRules>
 </catalogue>

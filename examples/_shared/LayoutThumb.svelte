@@ -1,6 +1,6 @@
 <script lang="ts" module>
   import type { Dataset, TerrainLayout } from "@alpaca-software/40kdc-data";
-  import { BOARD, diagramModel, pieceRenderKey, type DiagramModel } from "./layout-geometry.js";
+  import { BOARD, diagramModel, pieceRenderKey, rendersAsWallsOnly, type DiagramModel, type ResolvedPiece } from "./layout-geometry.js";
 
   // Memoized across every thumb instance: dataset layouts are immutable for
   // the life of the build, and a grid renders dozens of thumbs.
@@ -17,15 +17,17 @@
 <script lang="ts">
   /**
    * Mini read-only render of a terrain layout: the deployment pattern (zones +
-   * divider) under the resolved piece polygons on the portrait-rotated board.
-   * No grid, no labels — it reads at thumbnail size. Built on `diagramModel`
-   * (package types only), unlike the editor's LayoutThumb which rides the
-   * editor model.
+   * divider) under the resolved piece polygons and composed walls on the
+   * portrait-rotated board. No grid, no labels — it reads at thumbnail size.
+   * Built on `diagramModel` (package types only), unlike the editor's
+   * LayoutThumb which rides the editor model.
    */
   let { ds, layout }: { ds: Dataset; layout: TerrainLayout } = $props();
 
   const model = $derived(modelFor(ds, layout));
   const pts = (vs: { x: number; y: number }[]): string => vs.map((v) => `${v.x},${v.y}`).join(" ");
+  const categoryOf = (p: ResolvedPiece): string =>
+    model.pieceCategories.get(p.id ?? "") ?? p.terrain_category ?? "";
 </script>
 
 <svg class="thumb" viewBox="0 0 44 60" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
@@ -49,7 +51,21 @@
       />
     {/if}
     {#each model.pieces as p, i (pieceRenderKey(p, i))}
-      <polygon points={pts(p.vertices)} class="piece {p.piece_type} {model.pieceCategories.get(p.id ?? '') ?? ''}" />
+      {#if !rendersAsWallsOnly(p)}
+        <polygon points={pts(p.vertices)} class="piece {p.piece_type} {categoryOf(p)}" />
+      {/if}
+    {/each}
+    {#each model.pieces as p, i (`walls:${pieceRenderKey(p, i)}`)}
+      {#if p.walls && p.walls.length > 0}
+        {@const cat = categoryOf(p)}
+        {#each p.walls as w, wi (`${i}:${wi}`)}
+          <polyline
+            points={pts(w.points)}
+            class="wall {cat}"
+            stroke-width={Math.max(w.thickness ?? 0.35, 0.48)}
+          />
+        {/each}
+      {/if}
     {/each}
   </g>
 </svg>
@@ -62,7 +78,7 @@
     border-radius: 3px;
   }
   .bg {
-    fill: oklch(0.74 0.008 220);
+    fill: oklch(0.76 0.008 220);
   }
   /* Stronger than the full-size card's zone treatment so the pattern reads at
      thumb size. */
@@ -89,11 +105,23 @@
     stroke: oklch(0.5 0.16 58);
   }
   .piece.feature.dense {
-    fill: oklch(0.70 0.14 145 / 0.45);
-    stroke: oklch(0.52 0.15 145);
+    fill: oklch(0.66 0.14 150 / 0.45);
+    stroke: oklch(0.42 0.16 150);
   }
   .piece.feature.light {
     fill: oklch(0.68 0.15 62 / 0.55);
     stroke: oklch(0.5 0.16 58);
+  }
+  .wall {
+    fill: none;
+    stroke: oklch(0.28 0.04 250);
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+  .wall.dense {
+    stroke: oklch(0.32 0.16 152);
+  }
+  .wall.light {
+    stroke: oklch(0.48 0.16 68);
   }
 </style>

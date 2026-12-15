@@ -8,7 +8,8 @@
   "phase": "shooting",
   "expected": {
     "army": [
-      "doctrina-imperatives-adeptus-mechanicus"
+      "doctrina-imperatives-adeptus-mechanicus",
+      "strategic-commander-adeptus-mechanicus"
     ],
     "detachment": [
       "stealth-optimisation-adeptus-mechanicus"

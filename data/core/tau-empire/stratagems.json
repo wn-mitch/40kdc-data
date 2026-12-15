@@ -50,7 +50,7 @@
     "ability_id": "a-tempting-trap-kauyon-tau-empire",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -130,7 +130,7 @@
     "ability_id": "a-trap-well-laid-kroot-hunting-pack-tau-empire",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -194,7 +194,7 @@
     "ability_id": "aggressive-mobility-montka-tau-empire",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -231,7 +231,7 @@
     "ability_id": "alien-expertise-auxiliary-cadre-tau-empire",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "pre-launch-provisional"
     },
     "external_refs": [
       {
@@ -392,7 +392,7 @@
     "ability_id": "coordinate-to-engage-kauyon-tau-empire",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -437,7 +437,7 @@
     "ability_id": "counterfire-defence-systems-montka-tau-empire",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -501,7 +501,7 @@
     "ability_id": "emp-grenades-kroot-hunting-pack-tau-empire",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -538,7 +538,7 @@
     "ability_id": "experimental-ammunition-experimental-prototype-cadre-tau-empire",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -576,7 +576,7 @@
     "ability_id": "experimental-modifications-auxiliary-cadre-tau-empire",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "pre-launch-provisional"
     },
     "external_refs": [
       {
@@ -613,7 +613,7 @@
     "ability_id": "fail-safe-detonator-retaliation-cadre-tau-empire",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -715,7 +715,7 @@
     "ability_id": "focused-fire-montka-tau-empire",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -774,7 +774,7 @@
     "ability_id": "grav-inhibitor-field-retaliation-cadre-tau-empire",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -810,7 +810,7 @@
     "ability_id": "guerrilla-warriors-kroot-hunting-pack-tau-empire",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -845,7 +845,7 @@
     "ability_id": "guided-by-unity-auxiliary-cadre-tau-empire",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -890,7 +890,7 @@
     "ability_id": "hidden-hunters-kroot-hunting-pack-tau-empire",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -966,7 +966,7 @@
     "ability_id": "marker-beacon-advanced-acquisition-cadre-tau-empire",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1011,7 +1011,7 @@
     "ability_id": "microdrone-support-advanced-acquisition-cadre-tau-empire",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1083,7 +1083,7 @@
     "ability_id": "photon-grenades-kauyon-tau-empire",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "pre-launch-provisional"
     },
     "external_refs": [
       {
@@ -1134,7 +1134,7 @@
     "ability_id": "pinpoint-counter-offensive-montka-tau-empire",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1198,7 +1198,7 @@
     "ability_id": "point-blank-ambush-kauyon-tau-empire",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1272,7 +1272,7 @@
     "ability_id": "pulse-onslaught-montka-tau-empire",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1307,7 +1307,7 @@
     "ability_id": "rapid-acquisition-sudden-dawn-cadre-tau-empire",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1353,7 +1353,7 @@
     "ability_id": "stimm-injectors-retaliation-cadre-tau-empire",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1389,7 +1389,7 @@
     "ability_id": "suppressing-fire-sudden-dawn-cadre-tau-empire",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1466,7 +1466,7 @@
     "ability_id": "swift-embarkation-sudden-dawn-cadre-tau-empire",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1530,7 +1530,7 @@
     "ability_id": "the-arrokon-protocol-retaliation-cadre-tau-empire",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1592,7 +1592,7 @@
     "ability_id": "the-grisly-feast-kroot-hunting-pack-tau-empire",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1665,7 +1665,7 @@
     "ability_id": "the-shortened-blade-retaliation-cadre-tau-empire",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1723,7 +1723,7 @@
     "ability_id": "the-torchstar-gambit-retaliation-cadre-tau-empire",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1794,7 +1794,7 @@
     "ability_id": "wall-of-mirrors-kauyon-tau-empire",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {

@@ -4,9 +4,9 @@
     "id": "d81a-61dd-6d27-a3ce",
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-352e-adc2-7639-d610",
-    "gameSystemRevision": 10505,
+    "gameSystemRevision": 10600,
     "library": false,
-    "revision": 10505,
+    "revision": 10600,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -1065,6 +1065,13 @@
         "hidden": false,
         "targetId": "f67c-fe00-db17-281c",
         "type": "rule"
+      },
+      {
+        "name": "Strategic Commander",
+        "id": "ad47-a1bc-eaf1-3d7d",
+        "hidden": false,
+        "targetId": "c2a2-d7dd-73ce-52c4",
+        "type": "rule"
       }
     ],
     "sharedRules": [
@@ -1078,6 +1085,12 @@
         "name": "For the Greater Good",
         "id": "f67c-fe00-db17-281c",
         "description": "At the start of your Shooting phase, you can use this ability, if your Army Faction is TAU EMPIRE:\n  - Select one or more friendly units with the For the Greater Good ability. Those units are an Observer.\n  - Until the end of the phase, during your Shooting phase, for each friendly unit that is Observers: select one enemy unit that is not Spotted and visible to this unit; unless this unit has been selected to shoot this phase, if this unit is eligible to shoot (excluding Fortification units), while this unit is not Battle-shocked, that unit is Spotted by that unit until the end of the phase; if the attacking unit is Guided, while the target is Spotted, improve friendly models' Ballistic Skill characteristic by 1; if the attacking unit is Guided, while the target is Spotted and the target is Spotted by a friendly MARKERLIGHT unit that is an Observer, friendly models' weapons gain [IGNORES COVER].",
+        "hidden": false
+      },
+      {
+        "name": "Strategic Commander",
+        "id": "c2a2-d7dd-73ce-52c4",
+        "description": "At the start of the battle round, while this model has the Strategic Commander ability and this model is the Warlord, you gain 1 CP.",
         "hidden": false
       }
     ],
@@ -11001,7 +11014,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 70
+            "value": 65
           }
         ],
         "infoLinks": [
@@ -12099,7 +12112,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 240
+            "value": 250
           }
         ],
         "entryLinks": [
@@ -16534,7 +16547,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 375
+            "value": 360
           }
         ],
         "infoLinks": [
@@ -16550,7 +16563,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 400,
+            "value": 385,
             "conditionGroups": [
               {
                 "type": "and",
@@ -18050,7 +18063,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 50
+            "value": 40
           }
         ],
         "entryLinks": [
@@ -18692,7 +18705,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 190
+            "value": 180
           }
         ],
         "infoLinks": [
@@ -18708,7 +18721,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 220,
+            "value": 210,
             "conditionGroups": [
               {
                 "type": "and",
@@ -19586,6 +19599,13 @@
             "hidden": false,
             "targetId": "f67c-fe00-db17-281c",
             "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "9389-d20e-21e7-1773",
+            "hidden": false,
+            "targetId": "c2a2-d7dd-73ce-52c4",
+            "type": "rule"
           }
         ],
         "profiles": [
@@ -19667,20 +19687,6 @@
             ]
           },
           {
-            "name": "Puretide's Teachings",
-            "id": "7bcd-6940-1d7d-9621",
-            "hidden": false,
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities",
-            "characteristics": [
-              {
-                "name": "Description",
-                "$text": "When this model's unit is targeted with a Stratagem, you can use this ability, once per battle round per army, while this unit has the My Will Be Done ability, reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.",
-                "typeId": "9b8f-694b-e5e-b573"
-              }
-            ]
-          },
-          {
             "name": "Way of the Short Blade",
             "id": "73dd-c4e8-f86e-3012",
             "hidden": false,
@@ -19704,6 +19710,20 @@
               {
                 "name": "Description",
                 "$text": "When this unit ends an Ingress move, while this unit has the Deep Strike ability, the triggering unit can be set up on the battlefield more than 8\" away from all enemy models.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "Tactical Leader (Once per battle round, per army)",
+            "id": "f88a-cda7-10f7-cbcb",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "Nothing happens.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -20521,6 +20541,13 @@
             "id": "f793-daad-0983-d8fd",
             "hidden": false,
             "targetId": "f67c-fe00-db17-281c",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "892e-58ae-32ec-89e6",
+            "hidden": false,
+            "targetId": "c2a2-d7dd-73ce-52c4",
             "type": "rule"
           }
         ],
@@ -24139,6 +24166,13 @@
             "id": "5a9f-d323-d662-d8a8",
             "hidden": false,
             "targetId": "f67c-fe00-db17-281c",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "d83f-3f45-be10-5c2f",
+            "hidden": false,
+            "targetId": "c2a2-d7dd-73ce-52c4",
             "type": "rule"
           }
         ],
@@ -30690,6 +30724,13 @@
             "hidden": false,
             "targetId": "f67c-fe00-db17-281c",
             "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "9258-6964-5ade-f3e8",
+            "hidden": false,
+            "targetId": "c2a2-d7dd-73ce-52c4",
+            "type": "rule"
           }
         ],
         "modifiers": [
@@ -33311,7 +33352,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 50
+            "value": 40
           }
         ],
         "entryLinks": [
@@ -39337,20 +39378,6 @@
             ]
           },
           {
-            "name": "War Leader",
-            "id": "602a-90ec-c03b-5797",
-            "hidden": false,
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities",
-            "characteristics": [
-              {
-                "name": "Description",
-                "$text": "When this model's unit is targeted with a Stratagem, you can use this ability, once per battle round per army, while this unit has the War Leader ability, reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.",
-                "typeId": "9b8f-694b-e5e-b573"
-              }
-            ]
-          },
-          {
             "name": "Stealth",
             "id": "0b2f-d6d4-75a4-1a35",
             "hidden": false,
@@ -39388,6 +39415,20 @@
               {
                 "name": "Description",
                 "$text": "This unit gains the Scouts X\" ability, X being its rating.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "Tactical Leader (Once per battle round, per army)",
+            "id": "9f83-be3f-c08f-f50c",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "Nothing happens.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -50199,7 +50240,7 @@
               },
               {
                 "name": "S",
-                "$text": "4",
+                "$text": "5",
                 "typeId": "ab33-d393-96ce-ccba"
               },
               {

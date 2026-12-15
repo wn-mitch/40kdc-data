@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" name="Chaos - Chaos Space Marines" id="c8da-e875-58f7-f6d6" battleScribeVersion="2.03" gameSystemId="sys-352e-adc2-7639-d610" gameSystemRevision="10505" library="false" revision="10505">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" name="Chaos - Chaos Space Marines" id="c8da-e875-58f7-f6d6" battleScribeVersion="2.03" gameSystemId="sys-352e-adc2-7639-d610" gameSystemRevision="10600" library="false" revision="10600">
   <entryLinks>
     <entryLink name="Heretic Astartes Daemon Prince" id="21df-fb73-4174-7e15" hidden="false" import="true" targetId="9bbd-a535-a4ef-9680" type="selectionEntry"/>
     <entryLink name="Heretic Astartes Daemon Prince with Wings" id="8278-3709-9a2d-973b" hidden="false" import="true" targetId="2a1d-2757-347c-58f2" type="selectionEntry"/>
@@ -897,6 +897,7 @@
   <infoLinks>
     <infoLink name="Dark Pacts" id="c104-1b55-0517-6292" hidden="false" targetId="ae8f-a598-b4d3-c749" type="rule"/>
     <infoLink name="Cults of the Dark Gods" id="c791-289c-f237-4cb2" hidden="false" targetId="9efe-45a1-aa81-2355" type="rule"/>
+    <infoLink name="Strategic Commander" id="9651-9e12-f5a4-2146" hidden="false" targetId="e0b3-b8ab-d2c7-575c" type="rule"/>
   </infoLinks>
   <catalogueLinks>
     <catalogueLink name="Chaos - Chaos Space Marines Library" id="d1ef-86fe-5fd8-e357" importRootEntries="false" targetId="eb4a-ef06-cb2f-4c32" type="catalogue"/>

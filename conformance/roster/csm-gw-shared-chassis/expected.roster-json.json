@@ -13,11 +13,11 @@
         "resolved": true,
         "candidates": []
       },
-      "dp_cost": 3
+      "dp_cost": 2
     }
   ],
   "battle_size": null,
-  "force_disposition": null,
+  "force_disposition": "purge-the-foe",
   "points": {
     "declared_limit": 295,
     "detachment_cap": null,

@@ -4491,6 +4491,61 @@
     "expected": []
   },
   {
+    "name": "adeptus-astartes/blood-angels-chaplain-with-jump-pack default",
+    "args": {
+      "unitId": "blood-angels-chaplain-with-jump-pack",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Blood Angels Chaplain with Jump Pack": 1
+      },
+      "counts": {
+        "crozius-arcanum-blood-angels-chaplain-with-jump-pack": 1,
+        "inferno-pistol": 1
+      }
+    },
+    "expected": []
+  },
+  {
+    "name": "adeptus-astartes/blood-angels-chaplain-with-jump-pack crozius-arcanum-blood-angels-chaplain-with-jump-pack+1",
+    "args": {
+      "unitId": "blood-angels-chaplain-with-jump-pack",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Blood Angels Chaplain with Jump Pack": 1
+      },
+      "counts": {
+        "crozius-arcanum-blood-angels-chaplain-with-jump-pack": 2,
+        "inferno-pistol": 1
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts within the unit's limits"
+      }
+    ]
+  },
+  {
+    "name": "adeptus-astartes/blood-angels-chaplain-with-jump-pack crozius-arcanum-blood-angels-chaplain-with-jump-pack-1",
+    "args": {
+      "unitId": "blood-angels-chaplain-with-jump-pack",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Blood Angels Chaplain with Jump Pack": 1
+      },
+      "counts": {
+        "crozius-arcanum-blood-angels-chaplain-with-jump-pack": 0,
+        "inferno-pistol": 1
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts"
+      }
+    ]
+  },
+  {
     "name": "adeptus-astartes/blood-claws default",
     "args": {
       "unitId": "blood-claws",
@@ -6090,8 +6145,8 @@
       "counts": {
         "bolt-pistol": 9,
         "bolt-rifle": 5,
-        "close-combat-weapon": 5,
         "heavy-bolt-pistol": 1,
+        "knives-and-fists": 5,
         "master-crafted-power-weapon-crusader-squad": 1,
         "neophyte-chainsword": 4
       }
@@ -6111,8 +6166,8 @@
       "counts": {
         "bolt-pistol": 10,
         "bolt-rifle": 5,
-        "close-combat-weapon": 5,
         "heavy-bolt-pistol": 1,
+        "knives-and-fists": 5,
         "master-crafted-power-weapon-crusader-squad": 1,
         "neophyte-chainsword": 4
       }
@@ -6137,8 +6192,8 @@
       "counts": {
         "bolt-pistol": 8,
         "bolt-rifle": 5,
-        "close-combat-weapon": 5,
         "heavy-bolt-pistol": 1,
+        "knives-and-fists": 5,
         "master-crafted-power-weapon-crusader-squad": 1,
         "neophyte-chainsword": 4
       }
@@ -6163,9 +6218,9 @@
       "counts": {
         "bolt-pistol": 8,
         "bolt-rifle": 5,
-        "close-combat-weapon": 5,
         "combat-knife": 1,
         "heavy-bolt-pistol": 1,
+        "knives-and-fists": 5,
         "master-crafted-power-weapon-crusader-squad": 1,
         "neophyte-chainsword": 4
       }
@@ -6174,6 +6229,94 @@
       {
         "code": "no-assignment",
         "message": "no assignment of wargear choices to models gives these counts"
+      }
+    ]
+  },
+  {
+    "name": "adeptus-astartes/damned-legionnaires default",
+    "args": {
+      "unitId": "damned-legionnaires",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Legionnaire": 9,
+        "Legionnaire Sergeant": 1
+      },
+      "counts": {
+        "bolt-pistol-damned-legionnaires": 10,
+        "boltgun-damned-legionnaires": 9,
+        "chainsword-damned-legionnaires": 1,
+        "spectral-weapon": 9
+      }
+    },
+    "expected": []
+  },
+  {
+    "name": "adeptus-astartes/damned-legionnaires bolt-pistol-damned-legionnaires+1",
+    "args": {
+      "unitId": "damned-legionnaires",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Legionnaire": 9,
+        "Legionnaire Sergeant": 1
+      },
+      "counts": {
+        "bolt-pistol-damned-legionnaires": 11,
+        "boltgun-damned-legionnaires": 9,
+        "chainsword-damned-legionnaires": 1,
+        "spectral-weapon": 9
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts within the unit's limits"
+      }
+    ]
+  },
+  {
+    "name": "adeptus-astartes/damned-legionnaires bolt-pistol-damned-legionnaires-1",
+    "args": {
+      "unitId": "damned-legionnaires",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Legionnaire": 9,
+        "Legionnaire Sergeant": 1
+      },
+      "counts": {
+        "bolt-pistol-damned-legionnaires": 9,
+        "boltgun-damned-legionnaires": 9,
+        "chainsword-damned-legionnaires": 1,
+        "spectral-weapon": 9
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts within the unit's limits"
+      }
+    ]
+  },
+  {
+    "name": "adeptus-astartes/damned-legionnaires bolt-pistol-damned-legionnaires->blazing-blade",
+    "args": {
+      "unitId": "damned-legionnaires",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Legionnaire": 9,
+        "Legionnaire Sergeant": 1
+      },
+      "counts": {
+        "blazing-blade": 1,
+        "bolt-pistol-damned-legionnaires": 9,
+        "boltgun-damned-legionnaires": 9,
+        "chainsword-damned-legionnaires": 1,
+        "spectral-weapon": 9
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts within the unit's limits"
       }
     ]
   },
@@ -13218,15 +13361,15 @@
       "unitId": "talonstrike-kill-team",
       "factionId": "adeptus-astartes",
       "models": {
-        "Kill Team Heavy Intercessor with Jump Pack": 4,
-        "Kill Team Intercessor with Jump Pack": 5,
+        "Kill Team Heavy Intercessor with Jump Pack": 5,
+        "Kill Team Intercessor with Jump Pack": 4,
         "Kill Team Sergeant with Jump Pack": 1
       },
       "counts": {
-        "assault-bolters": 4,
-        "ceramite-fists": 4,
-        "chainsword": 6,
-        "heavy-bolt-pistol": 6
+        "assault-bolters": 5,
+        "ceramite-fists": 5,
+        "chainsword": 5,
+        "heavy-bolt-pistol": 5
       }
     },
     "expected": []
@@ -13237,15 +13380,15 @@
       "unitId": "talonstrike-kill-team",
       "factionId": "adeptus-astartes",
       "models": {
-        "Kill Team Heavy Intercessor with Jump Pack": 4,
-        "Kill Team Intercessor with Jump Pack": 5,
+        "Kill Team Heavy Intercessor with Jump Pack": 5,
+        "Kill Team Intercessor with Jump Pack": 4,
         "Kill Team Sergeant with Jump Pack": 1
       },
       "counts": {
-        "assault-bolters": 5,
-        "ceramite-fists": 4,
-        "chainsword": 6,
-        "heavy-bolt-pistol": 6
+        "assault-bolters": 6,
+        "ceramite-fists": 5,
+        "chainsword": 5,
+        "heavy-bolt-pistol": 5
       }
     },
     "expected": [
@@ -13261,15 +13404,15 @@
       "unitId": "talonstrike-kill-team",
       "factionId": "adeptus-astartes",
       "models": {
-        "Kill Team Heavy Intercessor with Jump Pack": 4,
-        "Kill Team Intercessor with Jump Pack": 5,
+        "Kill Team Heavy Intercessor with Jump Pack": 5,
+        "Kill Team Intercessor with Jump Pack": 4,
         "Kill Team Sergeant with Jump Pack": 1
       },
       "counts": {
-        "assault-bolters": 3,
-        "ceramite-fists": 4,
-        "chainsword": 6,
-        "heavy-bolt-pistol": 6
+        "assault-bolters": 4,
+        "ceramite-fists": 5,
+        "chainsword": 5,
+        "heavy-bolt-pistol": 5
       }
     },
     "expected": [
@@ -13285,16 +13428,16 @@
       "unitId": "talonstrike-kill-team",
       "factionId": "adeptus-astartes",
       "models": {
-        "Kill Team Heavy Intercessor with Jump Pack": 4,
-        "Kill Team Intercessor with Jump Pack": 5,
+        "Kill Team Heavy Intercessor with Jump Pack": 5,
+        "Kill Team Intercessor with Jump Pack": 4,
         "Kill Team Sergeant with Jump Pack": 1
       },
       "counts": {
-        "assault-bolters": 3,
-        "ceramite-fists": 4,
-        "chainsword": 6,
+        "assault-bolters": 4,
+        "ceramite-fists": 5,
+        "chainsword": 5,
         "hand-flamer": 1,
-        "heavy-bolt-pistol": 6
+        "heavy-bolt-pistol": 5
       }
     },
     "expected": [
@@ -15748,9 +15891,49 @@
       "models": {
         "Shield-Captain": 1
       },
-      "counts": {}
+      "counts": {
+        "eternity-pattern-paragon-blade": 1
+      }
     },
     "expected": []
+  },
+  {
+    "name": "adeptus-custodes/aquilan-wing-shield-captain eternity-pattern-paragon-blade+1",
+    "args": {
+      "unitId": "aquilan-wing-shield-captain",
+      "factionId": "adeptus-custodes",
+      "models": {
+        "Shield-Captain": 1
+      },
+      "counts": {
+        "eternity-pattern-paragon-blade": 2
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts within the unit's limits"
+      }
+    ]
+  },
+  {
+    "name": "adeptus-custodes/aquilan-wing-shield-captain eternity-pattern-paragon-blade-1",
+    "args": {
+      "unitId": "aquilan-wing-shield-captain",
+      "factionId": "adeptus-custodes",
+      "models": {
+        "Shield-Captain": 1
+      },
+      "counts": {
+        "eternity-pattern-paragon-blade": 0
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts within the unit's limits"
+      }
+    ]
   },
   {
     "name": "adeptus-custodes/aquilan-wing-venatari-with-kinetic-destroyers default",
@@ -26734,7 +26917,7 @@
     ]
   },
   {
-    "name": "agents-of-the-imperium/corvus-blackstar armoured-hull->stormstrike-missile-launcher",
+    "name": "agents-of-the-imperium/corvus-blackstar armoured-hull->hurricane-bolter",
     "args": {
       "unitId": "corvus-blackstar",
       "factionId": "agents-of-the-imperium",
@@ -26745,7 +26928,7 @@
         "armoured-hull": 0,
         "auspex-array": 1,
         "blackstar-rocket-launcher": 2,
-        "stormstrike-missile-launcher": 1,
+        "hurricane-bolter": 1,
         "twin-assault-cannon": 1
       }
     },
@@ -49038,8 +49221,8 @@
         "Noise Marine": 5
       },
       "counts": {
-        "close-combat-weapon-noise-marines": 5,
-        "sonic-blaster": 5
+        "close-combat-weapon-noise-marines": 6,
+        "sonic-blaster": 6
       }
     },
     "expected": []
@@ -49054,8 +49237,8 @@
         "Noise Marine": 5
       },
       "counts": {
-        "close-combat-weapon-noise-marines": 6,
-        "sonic-blaster": 5
+        "close-combat-weapon-noise-marines": 7,
+        "sonic-blaster": 6
       }
     },
     "expected": [
@@ -49075,8 +49258,8 @@
         "Noise Marine": 5
       },
       "counts": {
-        "close-combat-weapon-noise-marines": 4,
-        "sonic-blaster": 5
+        "close-combat-weapon-noise-marines": 5,
+        "sonic-blaster": 6
       }
     },
     "expected": [
@@ -49097,8 +49280,8 @@
       },
       "counts": {
         "blastmaster": 1,
-        "close-combat-weapon-noise-marines": 4,
-        "sonic-blaster": 5
+        "close-combat-weapon-noise-marines": 5,
+        "sonic-blaster": 6
       }
     },
     "expected": [
@@ -71270,7 +71453,7 @@
       "counts": {
         "scything-wings": 1,
         "stinger-salvoes": 1,
-        "twin-stranglethorn-cannon": 1
+        "stranglethorn-cannon-harpy": 1
       }
     },
     "expected": []
@@ -71286,7 +71469,7 @@
       "counts": {
         "scything-wings": 2,
         "stinger-salvoes": 1,
-        "twin-stranglethorn-cannon": 1
+        "stranglethorn-cannon-harpy": 1
       }
     },
     "expected": [
@@ -71307,7 +71490,7 @@
       "counts": {
         "scything-wings": 0,
         "stinger-salvoes": 1,
-        "twin-stranglethorn-cannon": 1
+        "stranglethorn-cannon-harpy": 1
       }
     },
     "expected": [
@@ -71318,7 +71501,7 @@
     ]
   },
   {
-    "name": "tyranids/harpy scything-wings->twin-heavy-venom-cannon",
+    "name": "tyranids/harpy scything-wings->heavy-venom-cannon-harpy",
     "args": {
       "unitId": "harpy",
       "factionId": "tyranids",
@@ -71326,10 +71509,10 @@
         "Harpy": 1
       },
       "counts": {
+        "heavy-venom-cannon-harpy": 1,
         "scything-wings": 0,
         "stinger-salvoes": 1,
-        "twin-heavy-venom-cannon": 1,
-        "twin-stranglethorn-cannon": 1
+        "stranglethorn-cannon-harpy": 1
       }
     },
     "expected": [
@@ -77195,8 +77378,8 @@
       },
       "counts": {
         "blastmaster": 2,
-        "close-combat-weapon-noise-marines": 5,
-        "sonic-blaster": 3
+        "close-combat-weapon-noise-marines": 6,
+        "sonic-blaster": 4
       }
     },
     "expected": []
@@ -77211,11 +77394,16 @@
         "Noise Marine": 5
       },
       "counts": {
-        "close-combat-weapon-noise-marines": 6,
-        "sonic-blaster": 6
+        "close-combat-weapon-noise-marines": 7,
+        "sonic-blaster": 7
       }
     },
-    "expected": []
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts within the unit's limits"
+      }
+    ]
   },
   {
     "name": "noise marines two bare models",
@@ -77227,8 +77415,8 @@
         "Noise Marine": 5
       },
       "counts": {
-        "close-combat-weapon-noise-marines": 4,
-        "sonic-blaster": 4
+        "close-combat-weapon-noise-marines": 5,
+        "sonic-blaster": 5
       }
     },
     "expected": [
@@ -77248,8 +77436,8 @@
         "Noise Marine": 5
       },
       "counts": {
-        "close-combat-weapon-noise-marines": 5,
-        "sonic-blaster": 6
+        "close-combat-weapon-noise-marines": 6,
+        "sonic-blaster": 7
       }
     },
     "expected": [

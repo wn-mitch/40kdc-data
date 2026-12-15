@@ -5,7 +5,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "pre-launch-provisional"
     },
     "source_digest": "6f837d64cca275be85e9e5328975f553e78562f8d5223333b33c366fd6cd4d46",
     "version": "2025-q3",
@@ -46,7 +46,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "42c35110fe7df9638f8c0364d9a4018ae650c7cfbe122f4f8b15cb9d718f25c6",
     "version": "2025-q3",
@@ -111,7 +111,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "c4fdbc02c764837dffe6b00bb755d3390ba0cb1d01e468dde5aaec4cedc03b60",
     "version": "2025-q3",
@@ -158,7 +158,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "c0269b2a93dbe580bebd53d7e86c17caef7144ebd21032677263964748cd0ddf",
     "version": "2025-q3",
@@ -198,7 +198,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "90e915d7a5170e1f20ba1c9dfa1a44bcd5eb473d7d3813350159b241d9b5025f",
     "version": "2025-q3",
@@ -239,7 +239,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "e4054ed35da4ad09adc667e62009a43280f2afa0523d44a353f0a310de9efd01",
     "version": "2025-q3",
@@ -337,7 +337,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "4dbe26d609287cfb91f80dd5605a241cda279539d79db5d26fd4c6e4ae1e7d7d",
     "version": "2025-q3",
@@ -393,7 +393,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "76d73ebd2088828b0540361b0d99884cca892debfc6315f2839f5bebc510ad40",
     "version": "2025-q3",
@@ -469,7 +469,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "ac0ddb485def70c4ff04e0bdb58aa6b84c0d6379db686bdb18c4d97daaab63a5",
     "version": "2025-q3",
@@ -624,7 +624,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "f014911a8476dede7ce6d289f8cbae99b0743c5272843b5ee827cd89e798d443",
     "version": "2025-q3",
@@ -692,7 +692,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "4c3b11905d342b8587a1cc0c28998b7b464097e44c84cc825de1f1af3ae5e8d6",
     "version": "2025-q3",
@@ -724,9 +724,9 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
-    "source_digest": "ae98819057eb4c08d9bdb153d7673f7aedfa91405d7751a0705fe11afdb8ce7f",
+    "source_digest": "18f82c7202511d392b667cf3b67e7a19212e2dd8d3b273249f73bce6ba21ec43",
     "version": "2025-q3",
     "effect": {
       "type": "aura",
@@ -761,7 +761,7 @@
         "eligible": {
           "owner": "friendly",
           "all_of": [
-            "SPACE WOLVES"
+            "ADEPTUS ASTARTES"
           ]
         },
         "of": "this-unit"
@@ -783,7 +783,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "9f7cf4be1984a2bf62747bb6de7d49db48cb03d4d99bd2ea2cf624b0fdd4f956",
     "version": "2025-q3",
@@ -810,7 +810,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "pre-launch-provisional"
     },
     "source_digest": "2111e0fb604ddaa4e4815ed26525bcd7020bf39ee73dfd19324be256e81afde4",
     "version": "2025-q3",
@@ -916,7 +916,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "162e611360cefd6bca994b0592a475828420fb4bcb9e305a85e52ee7b92f7a6a",
     "version": "2025-q3",
@@ -980,7 +980,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "82e20887b8f22e20a76f1169dca1a41aabef32b0ec6a44dbeebe80c56a42de61",
     "version": "2025-q3",
@@ -1073,7 +1073,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "eee299033e5db481ad917844a629ca0acdf5789f316ef86cf54ff05063699a5c",
     "version": "2025-q3",
@@ -1170,7 +1170,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "79bfaa6529dcbcb7e0813896ea5744df68cafa0283ece96f808ff78fc3ffe194",
     "version": "2025-q3",
@@ -1217,7 +1217,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "71adeee5b1a5174c0de1f1e79a8cfad3a424531d68f78a28e66b2da4eeae451f",
     "version": "2025-q3",
@@ -1418,7 +1418,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "b69b27f222b9f2dc2f45cfe4811f9d9b863d10d9880590bdce631f326e1f6c7f",
     "version": "2025-q3",
@@ -1468,7 +1468,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "93b0827d3941850df672877c776546031a66fb551d58116078709e41b1bbc599",
     "version": "2025-q3",
@@ -1514,7 +1514,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "35ba2ba0300ab3921266d1e2d8f316518fab6efc8e46958869f63b8d1f2ea22a",
     "version": "2025-q3",
@@ -1560,7 +1560,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "a89f0952fa759fbb3aed0501d07e8fe9fadd4e584c62d04c7781b169cdba8966",
     "version": "2025-q3",
@@ -1597,7 +1597,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "7e5929c56ef701ccc4bad5c0a7a6ca41a01c7db0b4756c7492c353edfc12c817",
     "version": "2025-q3",
@@ -1683,7 +1683,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "da0d7846d5b89f922c28fc8d064aba82a51a6df8316cf999afac7d4f5c9bff7a",
     "version": "2025-q3",
@@ -1767,7 +1767,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "pre-launch-provisional"
     },
     "source_digest": "56ee28822b8b11d6b2be7c1cd8456f2793e0240d2d01644c3b7ca93c4df4d7cf",
     "version": "2025-q3",
@@ -1931,7 +1931,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "26535febc698c61b9a78e3ea65ad2f0da5ea1d0d499be89ec5bf6556627f69e3",
     "version": "2025-q3",
@@ -2065,7 +2065,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "9310148a80c28e27ef059359d2c45dda1427bdc539c0151b6612257c8fa3e6d3",
     "version": "2025-q3",
@@ -2166,7 +2166,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "c379f2bbeae8e2ebf2c805ee97b9205974d0912682595f0c1bca9c3ea4bae9a2",
     "version": "2025-q3",
@@ -2198,7 +2198,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "e0a6823fa0e330ec6d9b3ead3a78e1c8515df89ae1974cfe69c1bebdad1fa777",
     "version": "2025-q3",
@@ -2263,7 +2263,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "1ab1edc3eae59d52a153bf6956e29c033ccbde773b104d6b90f5d7a19e2bc16b",
     "version": "2025-q3",
@@ -2425,7 +2425,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "e409fe51c0be12882320734882e2dd174d085bf12062ede1b69c8cc22671249b",
     "version": "2025-q3",
@@ -2489,7 +2489,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "85b0a01406556b70d43bb7e66e368ee4c8fbdab4482b0946ff8a1e09dae17a4e",
     "version": "2025-q3",
@@ -2533,7 +2533,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "caabafa0cd292adc28657c624180e389fde5068a4aab3bb1f09edcce066bda41",
     "version": "2025-q3",
@@ -2641,7 +2641,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "source_digest": "54e87cd517799e141ec8119b68500b59e09f614086b96cd5435042cc7237031e",
     "version": "2025-q3",
@@ -2701,7 +2701,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "space-wolves",
@@ -2745,7 +2745,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "space-wolves",
@@ -2823,7 +2823,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "space-wolves",
@@ -2883,7 +2883,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [
       "askars-wolfpack-blood-claws"
@@ -2922,7 +2922,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "space-wolves",
@@ -2962,7 +2962,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "space-wolves",
@@ -2989,7 +2989,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "space-wolves",
@@ -3065,7 +3065,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "space-wolves",
@@ -3116,7 +3116,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "space-wolves",
@@ -3180,7 +3180,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "space-wolves",
@@ -3237,7 +3237,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "space-wolves",
@@ -3282,7 +3282,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [
       "askars-wolfpack-wulfen"
@@ -3319,7 +3319,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "space-wolves",
@@ -3358,7 +3358,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "space-wolves",
@@ -3406,7 +3406,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "space-wolves",
@@ -3467,7 +3467,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "space-wolves",
@@ -3496,7 +3496,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "space-wolves",
@@ -3580,7 +3580,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "pre-launch-provisional"
     },
     "unit_ids": [
       "wolf-scouts"
@@ -3705,7 +3705,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [
       "fyrri-askar"
@@ -3779,7 +3779,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "space-wolves",
@@ -3822,7 +3822,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "space-wolves",
@@ -3854,7 +3854,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "space-wolves",
@@ -3920,7 +3920,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "space-wolves",
@@ -3979,7 +3979,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "space-wolves",
@@ -4029,7 +4029,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "pre-launch-provisional"
     },
     "unit_ids": [],
     "faction_id": "space-wolves",
@@ -4081,7 +4081,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [
       "wolf-priest"
@@ -4115,7 +4115,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "space-wolves",
@@ -4162,7 +4162,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "space-wolves",
@@ -4533,7 +4533,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [
       "grey-hunters"
@@ -4564,7 +4564,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "space-wolves",
@@ -4591,7 +4591,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [
       "askars-wolfpack-wolf-guard-terminators"
@@ -4637,7 +4637,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [
       "askars-wolfpack-wulfen"
@@ -4734,7 +4734,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "space-wolves",
@@ -4766,7 +4766,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [
       "fyrri-askar"
@@ -4795,7 +4795,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [
       "thunderwolf-cavalry",
@@ -4823,7 +4823,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [
       "wolf-guard-battle-leader",
@@ -4853,7 +4853,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "pre-launch-provisional"
     },
     "unit_ids": [],
     "faction_id": "space-wolves",
@@ -4906,7 +4906,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "space-wolves",
@@ -4945,7 +4945,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "pre-launch-provisional"
     },
     "unit_ids": [],
     "faction_id": "space-wolves",
@@ -4986,7 +4986,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [
       "arjac-rockfist",
@@ -5143,7 +5143,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [
       "askars-wolfpack-blood-claws",
@@ -5275,7 +5275,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [
       "njal-stormcaller"
@@ -5691,7 +5691,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [
       "fenrisian-wolves"
@@ -5764,7 +5764,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [
       "askars-wolfpack-blood-claws",
@@ -5800,7 +5800,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [
       "logan-grimnar",
@@ -5859,7 +5859,7 @@
     "authored_by": "40kdc-community",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "unit_ids": [],
     "faction_id": "space-wolves",

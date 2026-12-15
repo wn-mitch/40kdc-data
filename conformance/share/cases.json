@@ -9,7 +9,7 @@
       "disposition": null,
       "units": []
     },
-    "token": "ASoAAgEAAAA"
+    "token": "ASwAAgEAAAA"
   },
   {
     "name": "warlord-enhancement-grants",
@@ -62,7 +62,7 @@
         }
       ]
     },
-    "token": "ASoSU3Ryw65rZSBGb3JjZSDwn5SoAgEBAasCAgoFE7EPAQlDaGFyYWN0ZXICDwIRAQ4KAAERCg"
+    "token": "ASwSU3Ryw65rZSBGb3JjZSDwn5SoAgEBAasCAgoFE7EPAQlDaGFyYWN0ZXICDwIRAQ4KAAERCg"
   },
   {
     "name": "allies-attachment",
@@ -104,7 +104,7 @@
           "isWarlord": false,
           "enhancementId": null,
           "allyFactionId": "chaos-daemons",
-          "allyRuleId": "adeptus-astartes-allies",
+          "allyRuleId": "adeptus-astartes-allies-deathwatch-support",
           "attachedToOrdinal": null,
           "grants": [
             "Battleline"
@@ -118,7 +118,7 @@
         }
       ]
     },
-    "token": "ASoEU291cAIAAQKrAo0CAwoBBQEADgUAABABGAoZAQpCYXR0bGVsaW5lAeUaAQ"
+    "token": "ASwEU291cAIAAQKrAo0CAwoBBQEADgUAABABGAodAQpCYXR0bGVsaW5lAeUaAQ"
   },
   {
     "name": "malformed-bad-format-byte",
@@ -130,7 +130,7 @@
   },
   {
     "name": "stale-future-index",
-    "decode_token": "ASoAgIl6",
+    "decode_token": "ASwAgIl6",
     "expected_decode": {
       "ok": false,
       "reason": "stale-registry"

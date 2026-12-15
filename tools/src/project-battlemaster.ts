@@ -2002,13 +2002,14 @@ function projectFromRestApi(
         footprintCenter.x - objectiveHost.center.x,
         footprintCenter.y - objectiveHost.center.y,
       );
-      if (
-        centerError > ERROR_TOLERANCE ||
-        norm360(fp.rotationDeg) !== norm360(objectiveHost.rotationDegrees)
-      ) {
+      const rawAngleDiff = Math.abs(
+        norm360(fp.rotationDeg) - norm360(objectiveHost.rotationDegrees),
+      );
+      const angleError = Math.min(rawAngleDiff, 360 - rawAngleDiff);
+      if (centerError > 0.05 || angleError > 0.05) {
         fail(
           `${meta.slug}/terrain[${ti}]: lite instance pose does not match ` +
-            `the REST terrain footprint`,
+            `the REST terrain footprint (centerError=${centerError.toFixed(4)}, angleError=${angleError.toFixed(4)})`,
         );
       }
       const sc = sizeClassFromDims(fp.widthIn, fp.heightIn);

@@ -22,7 +22,7 @@
     "ability_id": "adaptive-strategy-gladius-task-force-adeptus-astartes",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -92,7 +92,7 @@
     "ability_id": "blazing-earth-forgefathers-seekers-salamanders",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -136,7 +136,7 @@
     "ability_id": "burning-vengeance-forgefathers-seekers-salamanders",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -207,7 +207,7 @@
     "ability_id": "forged-in-fire-forgefathers-seekers-salamanders",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     }
   },
   {
@@ -234,7 +234,7 @@
     "ability_id": "immolation-protocols-forgefathers-seekers-salamanders",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -278,7 +278,7 @@
     "ability_id": "wind-swift-evasion-stormlance-task-force-adeptus-astartes",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -320,7 +320,7 @@
     "ability_id": "wrath-and-ruin-forgefathers-seekers-salamanders",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     }
   }
 ]

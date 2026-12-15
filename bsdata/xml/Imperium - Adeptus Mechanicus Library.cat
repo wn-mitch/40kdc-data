@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" name="Imperium - Adeptus Mechanicus Library" id="cc02-17c0-408c-a028" battleScribeVersion="2.03" gameSystemId="sys-352e-adc2-7639-d610" gameSystemRevision="10505" library="true" revision="10505">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" name="Imperium - Adeptus Mechanicus Library" id="cc02-17c0-408c-a028" battleScribeVersion="2.03" gameSystemId="sys-352e-adc2-7639-d610" gameSystemRevision="10600" library="true" revision="10600">
   <categoryEntries>
     <categoryEntry name="Aircraft" id="8086-c30f-a208-7346" hidden="false"/>
     <categoryEntry name="Archaeopter Fusilave" id="f826-1ad1-a542-2058" hidden="false"/>
@@ -446,6 +446,7 @@
   </categoryEntries>
   <infoLinks>
     <infoLink name="Doctrina Imperatives" id="3aee-76de-9965-3f70" hidden="false" targetId="01d3-b088-6c56-897a" type="rule"/>
+    <infoLink name="Strategic Commander" id="b682-034e-fb46-6264" hidden="false" targetId="c8a2-fe4c-ea5c-e0e8" type="rule"/>
   </infoLinks>
   <sharedSelectionEntries>
     <selectionEntry name="Archaeopter Stratoraptor" id="d54e-1007-26b5-6a79" hidden="false" import="true" type="model">
@@ -880,7 +881,7 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="150"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="160"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Kataphron Destroyers" id="7bee-a476-2167-76e7" hidden="false" import="true" type="unit">
@@ -1211,12 +1212,12 @@
     </selectionEntry>
     <selectionEntry name="Ironstrider Ballistarii" id="7efb-de37-79c4-cccb" hidden="false" import="true" type="unit">
       <modifiers>
-        <modifier field="51b2-306e-1021-d207" type="set" value="160">
+        <modifier field="51b2-306e-1021-d207" type="set" value="170">
           <conditions>
             <condition childId="model" field="selections" includeChildSelections="true" scope="7efb-de37-79c4-cccb" shared="true" type="atLeast" value="2"/>
           </conditions>
         </modifier>
-        <modifier field="51b2-306e-1021-d207" type="set" value="250">
+        <modifier field="51b2-306e-1021-d207" type="set" value="265">
           <conditions>
             <condition childId="model" field="selections" includeChildSelections="true" scope="7efb-de37-79c4-cccb" shared="true" type="atLeast" value="3"/>
           </conditions>
@@ -1376,7 +1377,7 @@ You can re-roll the Desperate Escape roll.</characteristic>
                             <constraint id="23f8-10d6-8c46-1144" field="selections" scope="parent" shared="true" type="max" value="1"/>
                           </constraints>
                           <costs>
-                            <cost name="pts" typeId="51b2-306e-1021-d207" value="10"/>
+                            <cost name="pts" typeId="51b2-306e-1021-d207" value="5"/>
                           </costs>
                         </entryLink>
                       </entryLinks>
@@ -1395,7 +1396,7 @@ You can re-roll the Desperate Escape roll.</characteristic>
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="80"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="85"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Tech-Priest Manipulus" id="2d9b-610a-dc4d-15ae" hidden="false" import="true" type="model">
@@ -1440,6 +1441,7 @@ You can re-roll the Desperate Escape roll.</characteristic>
       </profiles>
       <infoLinks>
         <infoLink name="Doctrina Imperatives" id="ba92-578c-ff07-ed3a" hidden="false" targetId="01d3-b088-6c56-897a" type="rule"/>
+        <infoLink name="Strategic Commander" id="b254-f8dc-d8d5-b610" hidden="false" targetId="c8a2-fe4c-ea5c-e0e8" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Character" id="d6b2-ec5d-1393-28a1" hidden="false" primary="true" targetId="9cfd-1c32-585f-7d5c"/>
@@ -1549,12 +1551,12 @@ You can re-roll the Desperate Escape roll.</characteristic>
     </selectionEntry>
     <selectionEntry name="Sydonian Dragoons with Radium Jezzails" id="d99a-6563-8c08-23c" hidden="false" import="true" type="unit">
       <modifiers>
-        <modifier field="51b2-306e-1021-d207" type="set" value="95">
+        <modifier field="51b2-306e-1021-d207" type="set" value="90">
           <conditions>
             <condition childId="model" field="selections" includeChildSelections="true" scope="d99a-6563-8c08-23c" shared="true" type="atLeast" value="2"/>
           </conditions>
         </modifier>
-        <modifier field="51b2-306e-1021-d207" type="set" value="140">
+        <modifier field="51b2-306e-1021-d207" type="set" value="130">
           <conditions>
             <condition childId="model" field="selections" includeChildSelections="true" scope="d99a-6563-8c08-23c" shared="true" type="atLeast" value="3"/>
           </conditions>
@@ -1708,7 +1710,7 @@ You can re-roll the Desperate Escape roll.</characteristic>
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="55"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="50"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Belisarius Cawl" id="1f1e-2989-4762-cf88" hidden="false" import="true" type="model">
@@ -1780,6 +1782,7 @@ You can re-roll the Desperate Escape roll.</characteristic>
       </profiles>
       <infoLinks>
         <infoLink name="Doctrina Imperatives" id="aaa1-d277-ddb0-0365" hidden="false" targetId="01d3-b088-6c56-897a" type="rule"/>
+        <infoLink name="Strategic Commander" id="e9d0-3d0c-1dad-1347" hidden="false" targetId="c8a2-fe4c-ea5c-e0e8" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Epic Hero" id="db0f-0bf3-ee31-0da1" hidden="false" primary="true" targetId="4f3a-f0f7-6647-348d"/>
@@ -1841,7 +1844,7 @@ You can re-roll the Desperate Escape roll.</characteristic>
         <entryLink name="Warlord" id="da3f-93cf-e62b-a181" hidden="false" import="true" targetId="0580-79ca-da98-77c3" type="selectionEntry"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="220"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="245"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Servitor Battleclade" id="a523-606f-b05c-851e" hidden="false" import="true" type="unit">
@@ -2281,7 +2284,7 @@ You can re-roll the Desperate Escape roll.</characteristic>
     </selectionEntry>
     <selectionEntry name="Fulgurite Electro-Priests" id="841-f339-8086-efe2" hidden="false" import="true" type="unit">
       <modifiers>
-        <modifier field="51b2-306e-1021-d207" type="set" value="130">
+        <modifier field="51b2-306e-1021-d207" type="set" value="110">
           <conditions>
             <condition childId="model" field="selections" includeChildSelections="true" scope="841-f339-8086-efe2" shared="true" type="atLeast" value="6"/>
           </conditions>
@@ -2404,7 +2407,7 @@ You can re-roll the Desperate Escape roll.</characteristic>
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="65"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="55"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Skorpius Disintegrator" id="3fcc-b6a1-399b-1a29" hidden="false" import="true" type="model">
@@ -2547,7 +2550,7 @@ While making attacks made with ferrumite cannon against MONSTER or VEHICLE targe
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="160"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="170"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Sydonian Skatros" id="52e7-9347-3f16-9eec" hidden="false" import="true" type="model">
@@ -3443,7 +3446,7 @@ While making attacks made with Skatros transuranic arquebus against MONSTER or V
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="85"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="80"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Tech-Priest Dominus" id="6424-ed86-9e15-3e14" hidden="false" import="true" type="model">
@@ -3492,6 +3495,7 @@ While making attacks made with Skatros transuranic arquebus against MONSTER or V
       </profiles>
       <infoLinks>
         <infoLink name="Doctrina Imperatives" id="1396-9ff6-4235-ea8e" hidden="false" targetId="01d3-b088-6c56-897a" type="rule"/>
+        <infoLink name="Strategic Commander" id="2341-e53c-97ac-0517" hidden="false" targetId="c8a2-fe4c-ea5c-e0e8" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Character" id="09b5-f1e1-0530-73dc" hidden="false" primary="true" targetId="9cfd-1c32-585f-7d5c"/>
@@ -3842,7 +3846,7 @@ While making attacks made with Skatros transuranic arquebus against MONSTER or V
     </selectionEntry>
     <selectionEntry name="Kataphron Breachers" id="a46f-848-b87d-4484" hidden="false" import="true" type="unit">
       <modifiers>
-        <modifier field="51b2-306e-1021-d207" type="set" value="290">
+        <modifier field="51b2-306e-1021-d207" type="set" value="260">
           <conditions>
             <condition childId="model" field="selections" includeChildSelections="true" scope="a46f-848-b87d-4484" shared="true" type="atLeast" value="4"/>
           </conditions>
@@ -4017,7 +4021,7 @@ While this unit is within 6" of a friendly ADEPTUS MECHANICUS BATTLELINE unit, y
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="140"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="130"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Sicarian Ruststalkers" id="8863-9784-8377-aa7a" hidden="false" import="true" type="unit">
@@ -4342,7 +4346,7 @@ While this unit is within 6" of a friendly ADEPTUS MECHANICUS BATTLELINE unit:
     </selectionEntry>
     <selectionEntry name="Corpuscarii Electro-Priests" id="fd5a-f7a3-833c-85b" hidden="false" import="true" type="unit">
       <modifiers>
-        <modifier field="51b2-306e-1021-d207" type="set" value="120">
+        <modifier field="51b2-306e-1021-d207" type="set" value="100">
           <conditions>
             <condition childId="model" field="selections" includeChildSelections="true" scope="fd5a-f7a3-833c-85b" shared="true" type="atLeast" value="6"/>
           </conditions>
@@ -4471,7 +4475,7 @@ While this unit is within 6" of a friendly ADEPTUS MECHANICUS BATTLELINE unit:
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="60"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="50"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Serberys Raiders" id="5797-adb8-930-e832" hidden="false" import="true" type="unit">
@@ -5240,7 +5244,7 @@ You can re-roll the Desperate Escape roll.</characteristic>
         <entryLink name="Enhancements" id="d828-d714-9418-f49c" hidden="false" import="true" targetId="2e6c-7983-6dfb-a0a9" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="55"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="65"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Skitarii Marshal" id="b897-e4c6-fcb6-6538" hidden="false" import="true" type="model">
@@ -5354,7 +5358,7 @@ You can re-roll the Desperate Escape roll.</characteristic>
         <entryLink name="Enhancements" id="8349-fd0d-6808-1f5d" hidden="false" import="true" targetId="2e6c-7983-6dfb-a0a9" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="35"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="30"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Skorpius Dunerider" id="2b9c-3982-701d-f8fd" hidden="false" import="true" type="model">
@@ -5455,7 +5459,7 @@ You can re-roll the Desperate Escape roll.</characteristic>
     </selectionEntry>
     <selectionEntry name="Kastelan Robots" id="bd6c-8683-8bc4-962d" hidden="false" import="true" type="unit">
       <modifiers>
-        <modifier field="51b2-306e-1021-d207" type="set" value="300">
+        <modifier field="51b2-306e-1021-d207" type="set" value="320">
           <conditions>
             <condition childId="model" field="selections" includeChildSelections="true" scope="bd6c-8683-8bc4-962d" shared="true" type="atLeast" value="3"/>
           </conditions>
@@ -6537,7 +6541,7 @@ You can re-roll the Desperate Escape roll.</characteristic>
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="100"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="90"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Hastarii Fusiliers" id="d653-1ac3-d944-224f" hidden="false" import="true" type="unit">
@@ -6777,6 +6781,7 @@ You can re-roll the Desperate Escape roll.</characteristic>
       </profiles>
       <infoLinks>
         <infoLink name="Doctrina Imperatives" id="5947-c827-8b2b-5c0b" hidden="false" targetId="01d3-b088-6c56-897a" type="rule"/>
+        <infoLink name="Strategic Commander" id="6533-0576-8f02-ec05" hidden="false" targetId="c8a2-fe4c-ea5c-e0e8" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Epic Hero" id="b38f-345f-6d29-0c6d" hidden="false" primary="true" targetId="4f3a-f0f7-6647-348d"/>
@@ -6826,7 +6831,7 @@ You can re-roll the Desperate Escape roll.</characteristic>
         <entryLink name="Warlord" id="df54-be5c-d9c3-ee5a" hidden="false" import="true" targetId="0580-79ca-da98-77c3" type="selectionEntry"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="180"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="205"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Armoured hull" id="eea3-949a-21d2-d33f" hidden="false" import="true" type="upgrade">
@@ -9334,7 +9339,7 @@ Add 1 to the Damage characteristic of melee weapons equipped by this model.</cha
             </profile>
           </profiles>
           <costs>
-            <cost name="pts" typeId="51b2-306e-1021-d207" value="20"/>
+            <cost name="pts" typeId="51b2-306e-1021-d207" value="40"/>
             <cost name="Enhancements" typeId="f759-1bc4-cb3a-f0d2" value="1"/>
           </costs>
         </selectionEntry>
@@ -10372,6 +10377,9 @@ Applies to: SKITARII MARSHAL units.</characteristic>
   - Select one:
     - PROTECTOR IMPERATIVE: Ranged weapons equipped by models in this unit gain [HEAVY]; improve the Ballistic Skill characteristic of ranged weapons equipped by models in this unit by 1; against melee attacks, if this unit has the BATTLELINE keyword or while this unit is within 6" of a friendly ADEPTUS MECHANICUS BATTLELINE unit, subtract 1 from the attacking unit's Hit rolls.
     - CONQUEROR IMPERATIVE: Ranged weapons equipped by models in this unit gain [ASSAULT]; improve the Weapon Skill characteristic of melee weapons equipped by models in this unit by 1; if this unit has the BATTLELINE keyword or while this unit is within 6" of a friendly ADEPTUS MECHANICUS BATTLELINE unit, improve this unit's Armour Penetration characteristic by 1.</description>
+    </rule>
+    <rule name="Strategic Commander" id="c8a2-fe4c-ea5c-e0e8" hidden="false">
+      <description>At the start of the battle round, while this model has the Strategic Commander ability and this model is the Warlord, you gain 1 CP.</description>
     </rule>
   </sharedRules>
 </catalogue>

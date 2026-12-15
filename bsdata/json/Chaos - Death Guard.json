@@ -4,9 +4,9 @@
     "id": "5108-f98-63c2-53cb",
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-352e-adc2-7639-d610",
-    "gameSystemRevision": 10505,
+    "gameSystemRevision": 10600,
     "library": false,
-    "revision": 10505,
+    "revision": 10600,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -1155,6 +1155,13 @@
         "id": "7274-b5e6-3348-432d",
         "hidden": false,
         "targetId": "6a4d-ab07-7a66-17e6",
+        "type": "rule"
+      },
+      {
+        "name": "Strategic Commander",
+        "id": "a25e-989b-fcbd-1958",
+        "hidden": false,
+        "targetId": "8817-f016-2aad-0a0a",
         "type": "rule"
       }
     ]

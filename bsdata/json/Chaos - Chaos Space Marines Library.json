@@ -4,9 +4,9 @@
     "id": "eb4a-ef06-cb2f-4c32",
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-352e-adc2-7639-d610",
-    "gameSystemRevision": 10505,
+    "gameSystemRevision": 10600,
     "library": true,
-    "revision": 10505,
+    "revision": 10600,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "categoryEntries": [
@@ -937,6 +937,13 @@
         "hidden": false,
         "targetId": "9efe-45a1-aa81-2355",
         "type": "rule"
+      },
+      {
+        "name": "Strategic Commander",
+        "id": "9651-9e12-f5a4-2146",
+        "hidden": false,
+        "targetId": "e0b3-b8ab-d2c7-575c",
+        "type": "rule"
       }
     ],
     "sharedRules": [
@@ -950,6 +957,12 @@
         "name": "Cults of the Dark Gods",
         "id": "9efe-45a1-aa81-2355",
         "description": "If your Army Faction is CHAOS SPACE MARINES, you can use this ability:\n  - Your army can include friendly units with the KHORNE BERZERKERS, NOISE MARINES, PLAGUE MARINES or RUBRIC MARINES keyword.\n  - Friendly units with the KHORNE BERZERKERS, NOISE MARINES, PLAGUE MARINES or RUBRIC MARINES keyword gain the HERETIC ASTARTES keyword, replacing their WORLD EATERS, THOUSAND SONS, DEATH GUARD and EMPEROR'S CHILDREN keywords.\n  - Your army can include at most 250/500/750 (Incursion/Strike Force/Onslaught) points of friendly units with the KHORNE BERZERKERS, NOISE MARINES, PLAGUE MARINES or RUBRIC MARINES keyword.",
+        "hidden": false
+      },
+      {
+        "name": "Strategic Commander",
+        "id": "e0b3-b8ab-d2c7-575c",
+        "description": "At the start of the battle round, while this model has the Strategic Commander ability and this model is the Warlord, you gain 1 CP.",
         "hidden": false
       }
     ],
@@ -1072,6 +1085,13 @@
             "id": "6bd7-7794-2ae8-ca88",
             "hidden": false,
             "targetId": "ae8f-a598-b4d3-c749",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "9f98-94c1-b667-1334",
+            "hidden": false,
+            "targetId": "e0b3-b8ab-d2c7-575c",
             "type": "rule"
           }
         ],
@@ -1202,7 +1222,7 @@
           },
           {
             "name": "Lord of Chaos",
-            "id": "022c-16dd-26c5-0ae7",
+            "id": "c1f8-5855-4e10-6dbb",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
@@ -1453,6 +1473,13 @@
             "id": "a204-f2fb-f98e-51d8",
             "hidden": false,
             "targetId": "ae8f-a598-b4d3-c749",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "586e-57e5-2bc3-81d3",
+            "hidden": false,
+            "targetId": "e0b3-b8ab-d2c7-575c",
             "type": "rule"
           }
         ],
@@ -5189,7 +5216,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 100,
+            "value": 95,
             "conditionGroups": [
               {
                 "type": "or",
@@ -5209,7 +5236,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 110,
+            "value": 105,
             "conditionGroups": [
               {
                 "type": "or",
@@ -7202,7 +7229,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 160
+            "value": 150
           }
         ],
         "infoLinks": [
@@ -7218,7 +7245,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 170,
+            "value": 160,
             "conditionGroups": [
               {
                 "type": "and",
@@ -7657,6 +7684,13 @@
             "id": "9667-8e39-814e-ca14",
             "hidden": false,
             "targetId": "ae8f-a598-b4d3-c749",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "0831-eff2-d611-9321",
+            "hidden": false,
+            "targetId": "e0b3-b8ab-d2c7-575c",
             "type": "rule"
           }
         ],
@@ -8257,7 +8291,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 370,
+            "value": 390,
             "conditions": [
               {
                 "childId": "model",
@@ -8273,7 +8307,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 215,
+            "value": 225,
             "conditionGroups": [
               {
                 "type": "and",
@@ -8324,7 +8358,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 400,
+            "value": 430,
             "conditionGroups": [
               {
                 "type": "and",
@@ -14994,7 +15028,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 130
+            "value": 120
           }
         ],
         "infoLinks": [
@@ -15026,7 +15060,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 150,
+            "value": 140,
             "conditionGroups": [
               {
                 "type": "and",
@@ -17809,7 +17843,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 140
+            "value": 130
           }
         ],
         "infoLinks": [
@@ -17825,146 +17859,73 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
+            "value": 140,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "localConditionGroups": [
+                  {
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "repeats": 1,
+                    "scope": "parent",
+                    "type": "atLeast",
+                    "value": 2,
+                    "conditions": [
+                      {
+                        "childId": "any",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "type": "before",
+                        "value": 1
+                      },
+                      {
+                        "childId": "279e-62d4-bff1-141",
+                        "childName": "Chaos Predator Annihilator",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "field": "51b2-306e-1021-d207",
+            "type": "set",
+            "value": 140,
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "1069-10ff-3ba9-873b",
+                    "field": "selections",
+                    "scope": "primary-catalogue",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "field": "51b2-306e-1021-d207",
+            "type": "set",
             "value": 150,
             "conditionGroups": [
               {
-                "type": "and",
-                "localConditionGroups": [
-                  {
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "repeats": 1,
-                    "scope": "parent",
-                    "type": "atLeast",
-                    "value": 2,
-                    "conditions": [
-                      {
-                        "childId": "any",
-                        "field": "selections",
-                        "scope": "self",
-                        "shared": true,
-                        "type": "before",
-                        "value": 1
-                      },
-                      {
-                        "childId": "279e-62d4-bff1-141",
-                        "childName": "Chaos Predator Annihilator",
-                        "field": "selections",
-                        "scope": "self",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      }
-                    ]
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "field": "51b2-306e-1021-d207",
-            "type": "set",
-            "value": 130,
-            "conditionGroups": [
-              {
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "5108-f98-63c2-53cb",
-                    "field": "selections",
-                    "scope": "primary-catalogue",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "field": "51b2-306e-1021-d207",
-            "type": "set",
-            "value": 140,
-            "conditionGroups": [
-              {
-                "type": "or",
-                "conditions": [
-                  {
-                    "childId": "5108-f98-63c2-53cb",
-                    "field": "selections",
-                    "scope": "primary-catalogue",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  }
-                ]
-              },
-              {
-                "type": "and",
-                "localConditionGroups": [
-                  {
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "repeats": 1,
-                    "scope": "parent",
-                    "type": "atLeast",
-                    "value": 2,
-                    "conditions": [
-                      {
-                        "childId": "any",
-                        "field": "selections",
-                        "scope": "self",
-                        "shared": true,
-                        "type": "before",
-                        "value": 1
-                      },
-                      {
-                        "childId": "279e-62d4-bff1-141",
-                        "childName": "Chaos Predator Annihilator",
-                        "field": "selections",
-                        "scope": "self",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      }
-                    ]
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "field": "51b2-306e-1021-d207",
-            "type": "set",
-            "value": 130,
-            "conditionGroups": [
-              {
-                "type": "or",
-                "conditions": [
-                  {
-                    "childId": "df9a-59b2-f464-59ad",
-                    "field": "selections",
-                    "scope": "primary-catalogue",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "field": "51b2-306e-1021-d207",
-            "type": "set",
-            "value": 140,
-            "conditionGroups": [
-              {
-                "type": "or",
-                "conditions": [
-                  {
-                    "childId": "df9a-59b2-f464-59ad",
+                    "childId": "1069-10ff-3ba9-873b",
                     "field": "selections",
                     "scope": "primary-catalogue",
                     "shared": true,
@@ -19052,7 +19013,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 135
+            "value": 125
           }
         ],
         "infoLinks": [
@@ -19068,7 +19029,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 145,
+            "value": 135,
             "conditionGroups": [
               {
                 "type": "and",
@@ -20701,7 +20662,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 115
+            "value": 105
           }
         ],
         "infoLinks": [
@@ -20717,7 +20678,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 225,
+            "value": 210,
             "conditions": [
               {
                 "childId": "model",
@@ -20733,7 +20694,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 125,
+            "value": 115,
             "conditionGroups": [
               {
                 "type": "and",
@@ -20784,7 +20745,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 235,
+            "value": 220,
             "conditionGroups": [
               {
                 "type": "and",
@@ -23343,7 +23304,7 @@
                       {
                         "name": "pts",
                         "typeId": "51b2-306e-1021-d207",
-                        "value": 15
+                        "value": 10
                       }
                     ]
                   }
@@ -23661,7 +23622,7 @@
                       {
                         "name": "pts",
                         "typeId": "51b2-306e-1021-d207",
-                        "value": 15
+                        "value": 10
                       }
                     ]
                   },
@@ -23751,7 +23712,7 @@
                       {
                         "name": "pts",
                         "typeId": "51b2-306e-1021-d207",
-                        "value": 15
+                        "value": 10
                       }
                     ]
                   },
@@ -23841,7 +23802,7 @@
                       {
                         "name": "pts",
                         "typeId": "51b2-306e-1021-d207",
-                        "value": 15
+                        "value": 10
                       }
                     ]
                   },
@@ -23938,7 +23899,7 @@
                       {
                         "name": "pts",
                         "typeId": "51b2-306e-1021-d207",
-                        "value": 15
+                        "value": 10
                       }
                     ]
                   }
@@ -24483,7 +24444,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 145
+            "value": 135
           }
         ],
         "infoLinks": [
@@ -24499,7 +24460,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 155,
+            "value": 145,
             "conditionGroups": [
               {
                 "type": "and",
@@ -25488,7 +25449,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 140
+            "value": 130
           }
         ],
         "infoLinks": [
@@ -25504,7 +25465,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 280,
+            "value": 260,
             "conditions": [
               {
                 "childId": "model",
@@ -25520,7 +25481,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 150,
+            "value": 140,
             "conditionGroups": [
               {
                 "type": "and",
@@ -25571,7 +25532,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 290,
+            "value": 270,
             "conditionGroups": [
               {
                 "type": "and",
@@ -33098,7 +33059,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 175
+            "value": 155
           }
         ],
         "infoLinks": [
@@ -33111,6 +33072,26 @@
           }
         ],
         "modifiers": [
+          {
+            "field": "51b2-306e-1021-d207",
+            "type": "set",
+            "value": 160,
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "1069-10ff-3ba9-873b",
+                    "field": "selections",
+                    "scope": "primary-catalogue",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
           {
             "field": "d238-acfc-9a07-7584",
             "type": "set",
@@ -33530,7 +33511,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 180
+            "value": 170
           }
         ],
         "infoLinks": [
@@ -33546,7 +33527,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 190,
+            "value": 180,
             "conditionGroups": [
               {
                 "type": "and",
@@ -33586,7 +33567,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 185,
+            "value": 175,
             "conditionGroups": [
               {
                 "type": "or",
@@ -33606,7 +33587,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 195,
+            "value": 185,
             "conditionGroups": [
               {
                 "type": "or",
@@ -34343,7 +34324,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 140,
+            "value": 150,
             "conditionGroups": [
               {
                 "type": "or",
@@ -34363,7 +34344,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 155,
+            "value": 165,
             "conditionGroups": [
               {
                 "type": "or",
@@ -35506,6 +35487,13 @@
             "hidden": false,
             "targetId": "ae8f-a598-b4d3-c749",
             "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "be50-fa9a-3ad6-d0d5",
+            "hidden": false,
+            "targetId": "e0b3-b8ab-d2c7-575c",
+            "type": "rule"
           }
         ],
         "modifiers": [
@@ -35620,15 +35608,15 @@
             ]
           },
           {
-            "name": "Lord of Chaos",
-            "id": "babc-7dac-ae72-e5fd",
+            "name": "Tactical Leader (Once per battle round, per army)",
+            "id": "8c65-c0d0-1bb6-6357",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "When this model's unit is targeted with a Stratagem, you can use this ability, once per battle round per army, while this unit has the Lord of Chaos ability, reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.",
+                "$text": "Nothing happens.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -36295,7 +36283,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 120
+            "value": 110
           }
         ],
         "infoLinks": [
@@ -36311,7 +36299,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 220,
+            "value": 200,
             "conditions": [
               {
                 "childId": "model",
@@ -36327,7 +36315,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 130,
+            "value": 120,
             "conditionGroups": [
               {
                 "type": "and",
@@ -36378,7 +36366,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 230,
+            "value": 210,
             "conditionGroups": [
               {
                 "type": "and",
@@ -37582,7 +37570,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 75
+            "value": 65
           }
         ],
         "entryLinks": [
@@ -38772,7 +38760,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 110,
+            "value": 100,
             "conditionGroups": [
               {
                 "type": "or",
@@ -43318,7 +43306,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 85
+            "value": 75
           }
         ],
         "entryLinks": [
@@ -43389,6 +43377,13 @@
             "id": "f78f-d70c-4bc7-3f9c",
             "hidden": false,
             "targetId": "ae8f-a598-b4d3-c749",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "0c3b-bcf8-271a-e179",
+            "hidden": false,
+            "targetId": "e0b3-b8ab-d2c7-575c",
             "type": "rule"
           }
         ],
@@ -43504,15 +43499,15 @@
             ]
           },
           {
-            "name": "Lord of Chaos",
-            "id": "0afd-9674-9ac6-68d2",
+            "name": "Tactical Leader (Once per battle round, per army)",
+            "id": "ea4b-28c4-6e6d-9409",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "When this model's unit is targeted with a Stratagem, you can use this ability, once per battle round per army, while this unit has the Lord of Chaos ability, reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.",
+                "$text": "Nothing happens.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -44900,6 +44895,13 @@
             "hidden": false,
             "targetId": "ae8f-a598-b4d3-c749",
             "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "4853-0da3-7bb3-7c46",
+            "hidden": false,
+            "targetId": "e0b3-b8ab-d2c7-575c",
+            "type": "rule"
           }
         ],
         "modifiers": [
@@ -45000,15 +45002,15 @@
             ]
           },
           {
-            "name": "Lord of Chaos",
-            "id": "a4b5-54ee-9ab6-7b7d",
+            "name": "Tactical Leader (Once per battle round, per army)",
+            "id": "c7a8-db51-6027-af18",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "When this model's unit is targeted with a Stratagem, you can use this ability, once per battle round per army, while this unit has the Lord of Chaos ability, reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.",
+                "$text": "Nothing happens.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -45404,7 +45406,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 80
+            "value": 75
           }
         ],
         "infoLinks": [
@@ -47556,7 +47558,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 130
+            "value": 115
           }
         ],
         "infoLinks": [
@@ -47588,7 +47590,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 140,
+            "value": 125,
             "conditionGroups": [
               {
                 "type": "and",
@@ -49772,7 +49774,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 65
+            "value": 75
           }
         ],
         "infoLinks": [
@@ -49788,82 +49790,9 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 75,
-            "conditionGroups": [
-              {
-                "type": "and",
-                "localConditionGroups": [
-                  {
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "repeats": 1,
-                    "scope": "parent",
-                    "type": "atLeast",
-                    "value": 3,
-                    "conditions": [
-                      {
-                        "childId": "any",
-                        "field": "selections",
-                        "scope": "self",
-                        "shared": true,
-                        "type": "before",
-                        "value": 1
-                      },
-                      {
-                        "childId": "e981-27ae-112f-aa9a",
-                        "childName": "Chaos Rhino",
-                        "field": "selections",
-                        "scope": "self",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      }
-                    ]
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "field": "51b2-306e-1021-d207",
-            "type": "set",
-            "value": 75,
-            "conditionGroups": [
-              {
-                "type": "or",
-                "conditions": [
-                  {
-                    "childId": "df9a-59b2-f464-59ad",
-                    "field": "selections",
-                    "scope": "primary-catalogue",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "field": "51b2-306e-1021-d207",
-            "type": "set",
             "value": 85,
             "conditionGroups": [
               {
-                "type": "or",
-                "conditions": [
-                  {
-                    "childId": "df9a-59b2-f464-59ad",
-                    "field": "selections",
-                    "scope": "primary-catalogue",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  }
-                ]
-              },
-              {
                 "type": "and",
                 "localConditionGroups": [
                   {
@@ -49893,26 +49822,6 @@
                         "value": 1
                       }
                     ]
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "field": "51b2-306e-1021-d207",
-            "type": "set",
-            "value": 70,
-            "conditionGroups": [
-              {
-                "type": "or",
-                "conditions": [
-                  {
-                    "childId": "03fe-a162-4c02-f07b",
-                    "field": "selections",
-                    "scope": "primary-catalogue",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
                   }
                 ]
               }
@@ -49927,7 +49836,27 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "03fe-a162-4c02-f07b",
+                    "childId": "df9a-59b2-f464-59ad",
+                    "field": "selections",
+                    "scope": "primary-catalogue",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "field": "51b2-306e-1021-d207",
+            "type": "set",
+            "value": 90,
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "df9a-59b2-f464-59ad",
                     "field": "selections",
                     "scope": "primary-catalogue",
                     "shared": true,
@@ -50047,7 +49976,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 75,
+            "value": 85,
             "conditionGroups": [
               {
                 "type": "or",
@@ -50067,7 +49996,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 85,
+            "value": 95,
             "conditionGroups": [
               {
                 "type": "or",
@@ -51033,7 +50962,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 95
+            "value": 85
           }
         ],
         "infoLinks": [
@@ -51049,7 +50978,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 180,
+            "value": 165,
             "conditions": [
               {
                 "childId": "model",
@@ -56535,6 +56464,13 @@
             "hidden": false,
             "targetId": "ae8f-a598-b4d3-c749",
             "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "cd3a-bd5a-422e-45af",
+            "hidden": false,
+            "targetId": "e0b3-b8ab-d2c7-575c",
+            "type": "rule"
           }
         ],
         "modifiers": [
@@ -57127,7 +57063,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 150
+            "value": 140
           }
         ],
         "entryLinks": [
@@ -58350,6 +58286,13 @@
             "hidden": false,
             "targetId": "ae8f-a598-b4d3-c749",
             "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "18d0-dc70-7ae8-9f3b",
+            "hidden": false,
+            "targetId": "e0b3-b8ab-d2c7-575c",
+            "type": "rule"
           }
         ],
         "profiles": [
@@ -58776,6 +58719,13 @@
             "hidden": false,
             "targetId": "ae8f-a598-b4d3-c749",
             "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "df9a-1bbf-363d-0ce8",
+            "hidden": false,
+            "targetId": "e0b3-b8ab-d2c7-575c",
+            "type": "rule"
           }
         ],
         "profiles": [
@@ -59136,7 +59086,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 95
+            "value": 85
           }
         ],
         "entryLinks": [
@@ -59174,6 +59124,13 @@
             "id": "2220-13db-14bc-bf7e",
             "hidden": false,
             "targetId": "ae8f-a598-b4d3-c749",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "1f89-7f86-4512-fcb9",
+            "hidden": false,
+            "targetId": "e0b3-b8ab-d2c7-575c",
             "type": "rule"
           }
         ],
@@ -59557,6 +59514,13 @@
             "hidden": false,
             "targetId": "ae8f-a598-b4d3-c749",
             "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "62e1-d599-e88e-838d",
+            "hidden": false,
+            "targetId": "e0b3-b8ab-d2c7-575c",
+            "type": "rule"
           }
         ],
         "profiles": [
@@ -59606,20 +59570,6 @@
                 "name": "Base",
                 "$text": "60mm",
                 "typeId": "nr-base-size"
-              }
-            ]
-          },
-          {
-            "name": "Dark Destiny",
-            "id": "67c2-468d-d676-b825",
-            "hidden": false,
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities",
-            "characteristics": [
-              {
-                "name": "Description",
-                "$text": "You gain 1 CP.",
-                "typeId": "9b8f-694b-e5e-b573"
               }
             ]
           },
@@ -59717,6 +59667,20 @@
               {
                 "name": "Description",
                 "$text": "When this unit ends an Ingress move, while this unit has the Deep Strike ability, the triggering unit can be set up on the battlefield more than 8\" away from all enemy models.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "Tactical Leader (Once per battle round, per army)",
+            "id": "c3ab-db8c-0c2e-834b",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "Nothing happens.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -60587,7 +60551,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 95
+            "value": 90
           }
         ],
         "entryLinks": [
@@ -62142,6 +62106,13 @@
             "id": "46e6-bdda-481f-4a5c",
             "hidden": false,
             "targetId": "ae8f-a598-b4d3-c749",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "1881-0337-9a95-83e4",
+            "hidden": false,
+            "targetId": "e0b3-b8ab-d2c7-575c",
             "type": "rule"
           }
         ],
@@ -63939,7 +63910,7 @@
               },
               {
                 "name": "S",
-                "$text": "4",
+                "$text": "5",
                 "typeId": "ab33-d393-96ce-ccba"
               },
               {
@@ -72657,12 +72628,12 @@
               },
               {
                 "name": "S",
-                "$text": "4",
+                "$text": "5",
                 "typeId": "2229-f494-25db-c5d3"
               },
               {
                 "name": "AP",
-                "$text": "0",
+                "$text": "-1",
                 "typeId": "9ead-8a10-520-de15"
               },
               {
@@ -76684,13 +76655,6 @@
                 "type": "upgrade",
                 "categoryLinks": [
                   {
-                    "name": "Disruption",
-                    "id": "83b6-f2bb-5a42-807f",
-                    "hidden": false,
-                    "primary": false,
-                    "targetId": "ecf8-cf72-7d5b-1b5b"
-                  },
-                  {
                     "name": "Purge the Foe",
                     "id": "54b9-2ac6-bf5b-9145",
                     "hidden": false,
@@ -76718,7 +76682,7 @@
                   {
                     "name": "Detachment Points",
                     "typeId": "82ae-1066-5107-6ae0",
-                    "value": 3
+                    "value": 2
                   }
                 ],
                 "rules": [
@@ -76785,13 +76749,6 @@
                 "type": "upgrade",
                 "categoryLinks": [
                   {
-                    "name": "Priority Assets",
-                    "id": "f486-a890-95cd-2d7c",
-                    "hidden": false,
-                    "primary": false,
-                    "targetId": "0936-9767-1cc7-52ae"
-                  },
-                  {
                     "name": "Reconnaissance",
                     "id": "7621-c05e-0bf1-3863",
                     "hidden": false,
@@ -76819,7 +76776,7 @@
                   {
                     "name": "Detachment Points",
                     "typeId": "82ae-1066-5107-6ae0",
-                    "value": 3
+                    "value": 2
                   }
                 ],
                 "rules": [
@@ -77168,11 +77125,11 @@
                 "type": "upgrade",
                 "categoryLinks": [
                   {
-                    "name": "Disruption",
-                    "id": "3119-b711-52d9-dec1",
+                    "name": "Reconnaissance",
+                    "id": "d683-e73d-2ca1-4dde",
                     "hidden": false,
                     "primary": false,
-                    "targetId": "ecf8-cf72-7d5b-1b5b"
+                    "targetId": "b4a7-5083-fe94-4d24"
                   },
                   {
                     "name": "Detachment Tag: nightmare",
@@ -77276,13 +77233,6 @@
                 "type": "upgrade",
                 "categoryLinks": [
                   {
-                    "name": "Take and Hold",
-                    "id": "17b5-6592-97d9-a131",
-                    "hidden": false,
-                    "primary": false,
-                    "targetId": "1cc1-f11a-4e8f-1bcc"
-                  },
-                  {
                     "name": "Purge the Foe",
                     "id": "9c56-60f0-5cc7-2cde",
                     "hidden": false,
@@ -77310,7 +77260,7 @@
                   {
                     "name": "Detachment Points",
                     "typeId": "82ae-1066-5107-6ae0",
-                    "value": 3
+                    "value": 2
                   }
                 ],
                 "rules": [
@@ -77431,11 +77381,11 @@
                 "type": "upgrade",
                 "categoryLinks": [
                   {
-                    "name": "Disruption",
-                    "id": "bf6a-9c09-7c77-75e3",
+                    "name": "Purge the Foe",
+                    "id": "2f25-3296-ff2b-d68d",
                     "hidden": false,
                     "primary": false,
-                    "targetId": "ecf8-cf72-7d5b-1b5b"
+                    "targetId": "6fe0-3dbe-f7e0-10bb"
                   }
                 ],
                 "constraints": [

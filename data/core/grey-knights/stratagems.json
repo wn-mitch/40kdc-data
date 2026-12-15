@@ -21,7 +21,7 @@
     "ability_id": "a-threat-ended-argent-assault-grey-knights",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -101,7 +101,7 @@
     "ability_id": "abominus-class-targets-sanctic-spearhead-grey-knights",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -147,7 +147,7 @@
     "ability_id": "aegis-eternal-warpbane-task-force-grey-knights",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -228,7 +228,7 @@
     "ability_id": "aggressive-anticipation-augurium-task-force-grey-knights",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -309,7 +309,7 @@
     "ability_id": "appointed-hour-augurium-task-force-grey-knights",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -342,7 +342,7 @@
     "ability_id": "argent-wrath-sanctic-spearhead-grey-knights",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -380,7 +380,7 @@
     "ability_id": "armoured-aegis-sanctic-spearhead-grey-knights",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -415,7 +415,7 @@
     "ability_id": "aura-of-vengeance-argent-assault-grey-knights",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -450,7 +450,7 @@
     "ability_id": "blades-from-the-beyond-immaterial-interdiction-grey-knights",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -485,7 +485,7 @@
     "ability_id": "by-thought-alone-immaterial-interdiction-grey-knights",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -531,7 +531,7 @@
     "ability_id": "celerity-banishers-grey-knights",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -596,7 +596,7 @@
     "ability_id": "chaos-bane-banishers-grey-knights",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -641,7 +641,7 @@
     "ability_id": "circle-of-sanctuary-banishers-grey-knights",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -713,7 +713,7 @@
     "ability_id": "combat-manifestation-brotherhood-strike-grey-knights",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -774,7 +774,7 @@
     "ability_id": "duty-unending-brotherhood-strike-grey-knights",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -809,7 +809,7 @@
     "ability_id": "exigent-assignments-crowes-sanctifiers-grey-knights",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -854,7 +854,7 @@
     "ability_id": "expeditious-exit-brotherhood-strike-grey-knights",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -899,7 +899,7 @@
     "ability_id": "fires-of-covenant-warpbane-task-force-grey-knights",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -955,7 +955,7 @@
     "ability_id": "flames-of-sanctity-warpbane-task-force-grey-knights",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -990,7 +990,7 @@
     "ability_id": "focused-immolation-fires-of-purgation-grey-knights",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1071,7 +1071,7 @@
     "ability_id": "force-wave-sanctic-spearhead-grey-knights",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1118,7 +1118,7 @@
     "ability_id": "forewarned-evasion-augurium-task-force-grey-knights",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1183,7 +1183,7 @@
     "ability_id": "giants-of-the-battlefield-hallowed-conclave-grey-knights",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1219,7 +1219,7 @@
     "ability_id": "grind-them-underfoot-hallowed-conclave-grey-knights",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1282,7 +1282,7 @@
     "ability_id": "hallowed-beacon-warpbane-task-force-grey-knights",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1355,7 +1355,7 @@
     "ability_id": "hexwrought-reprisal-banishers-grey-knights",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1431,7 +1431,7 @@
     "ability_id": "mirage-of-echoes-augurium-task-force-grey-knights",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1477,7 +1477,7 @@
     "ability_id": "necessary-end-augurium-task-force-grey-knights",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1542,7 +1542,7 @@
     "ability_id": "point-blank-purgation-hallowed-conclave-grey-knights",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1618,7 +1618,7 @@
     "ability_id": "precognitive-strategies-hallowed-conclave-grey-knights",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1653,7 +1653,7 @@
     "ability_id": "psi-reactive-ammunition-crowes-sanctifiers-grey-knights",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1739,7 +1739,7 @@
     "ability_id": "purgation-pattern-brotherhood-strike-grey-knights",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1802,7 +1802,7 @@
     "ability_id": "redirected-strike-augurium-task-force-grey-knights",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1839,7 +1839,7 @@
     "ability_id": "redoubled-assault-sanctic-spearhead-grey-knights",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1875,7 +1875,7 @@
     "ability_id": "refusal-to-yield-crowes-sanctifiers-grey-knights",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1919,7 +1919,7 @@
     "ability_id": "repelling-sphere-warpbane-task-force-grey-knights",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -1962,7 +1962,7 @@
     "ability_id": "responsive-displacement-immaterial-interdiction-grey-knights",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -2055,7 +2055,7 @@
     "ability_id": "sanctified-kill-zone-warpbane-task-force-grey-knights",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -2131,7 +2131,7 @@
     "ability_id": "shadow-of-anarch-banishers-grey-knights",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -2177,7 +2177,7 @@
     "ability_id": "shining-resolve-hallowed-conclave-grey-knights",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -2214,7 +2214,7 @@
     "ability_id": "shining-veil-brotherhood-strike-grey-knights",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -2249,7 +2249,7 @@
     "ability_id": "soul-locked-fires-of-purgation-grey-knights",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -2284,7 +2284,7 @@
     "ability_id": "spiritsear-fires-of-purgation-grey-knights",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -2323,7 +2323,7 @@
     "ability_id": "truesilver-aegis-argent-assault-grey-knights",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -2388,7 +2388,7 @@
     "ability_id": "truesilver-channelling-brotherhood-strike-grey-knights",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -2430,7 +2430,7 @@
     "ability_id": "truesilver-will-sanctic-spearhead-grey-knights",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -2477,7 +2477,7 @@
     "ability_id": "unending-fidelity-hallowed-conclave-grey-knights",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -2524,7 +2524,7 @@
     "ability_id": "warding-chant-banishers-grey-knights",
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {

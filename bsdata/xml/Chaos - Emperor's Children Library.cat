@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" name="Chaos - Emperor's Children Library" id="5533-e22a-b2e4-eec5" battleScribeVersion="2.03" gameSystemId="sys-352e-adc2-7639-d610" gameSystemRevision="10505" library="true" revision="10505">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" name="Chaos - Emperor's Children Library" id="5533-e22a-b2e4-eec5" battleScribeVersion="2.03" gameSystemId="sys-352e-adc2-7639-d610" gameSystemRevision="10600" library="true" revision="10600">
   <categoryEntries>
     <categoryEntry name="Chaos" id="f7f9-b439-45c8-e932" hidden="false"/>
     <categoryEntry name="Chaos Land Raider" id="9880-adb6-e322-a026" hidden="false"/>
@@ -169,6 +169,7 @@
   <infoLinks>
     <infoLink name="Thrill Seekers" id="4a27-3d4b-75ee-2e38" hidden="false" targetId="3e41-919c-e639-f8bf" type="rule"/>
     <infoLink name="Pact of Excess" id="ab8d-ae44-74f6-94e4" hidden="false" targetId="2ec9-1af5-cacd-4db7" type="rule"/>
+    <infoLink name="Strategic Commander" id="2a5f-7672-0d0f-21ab" hidden="false" targetId="3911-483a-2a7d-4268" type="rule"/>
   </infoLinks>
   <sharedSelectionEntries>
     <selectionEntry name="Chaos Land Raider" id="f10c-5f3e-c09d-0b12" hidden="false" import="true" type="model">
@@ -1724,6 +1725,7 @@
       </profiles>
       <infoLinks>
         <infoLink name="Thrill Seekers" id="a144-2229-adf8-3bc4" hidden="false" targetId="3e41-919c-e639-f8bf" type="rule"/>
+        <infoLink name="Strategic Commander" id="c0a0-5f26-e353-8509" hidden="false" targetId="3911-483a-2a7d-4268" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Character" id="efa3-81de-af28-dd76" hidden="false" primary="true" targetId="9cfd-1c32-585f-7d5c"/>
@@ -2166,6 +2168,7 @@ After an enemy unit shoots, remove this model from play.</characteristic>
       </profiles>
       <infoLinks>
         <infoLink name="Thrill Seekers" id="890b-fb29-5203-9777" hidden="false" targetId="3e41-919c-e639-f8bf" type="rule"/>
+        <infoLink name="Strategic Commander" id="ecdb-a3c5-b096-4f12" hidden="false" targetId="3911-483a-2a7d-4268" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Character" id="1c73-96f8-6704-a37e" hidden="false" primary="true" targetId="9cfd-1c32-585f-7d5c"/>
@@ -2307,7 +2310,7 @@ After an enemy unit shoots, remove this model from play.</characteristic>
                     </selectionEntry>
                   </selectionEntries>
                 </selectionEntryGroup>
-                <selectionEntryGroup name="Wargear 2" id="a5aa-fc83-6ae5-b746" hidden="false" defaultSelectionEntryId="d685-7542-c88f-321d">
+                <selectionEntryGroup name="Wargear 2" id="a5aa-fc83-6ae5-b746" hidden="false" defaultSelectionEntryId="6abf-e690-d0cc-6bf8">
                   <constraints>
                     <constraint id="1781-1508-6ddf-3360" field="selections" scope="parent" shared="true" type="min" value="1"/>
                     <constraint id="77b6-efaa-1151-1017" field="selections" scope="parent" shared="true" type="max" value="1"/>
@@ -2358,133 +2361,101 @@ After an enemy unit shoots, remove this model from play.</characteristic>
                 <cost name="pts" typeId="51b2-306e-1021-d207" value="0"/>
               </costs>
             </selectionEntry>
-          </selectionEntries>
-          <selectionEntryGroups>
-            <selectionEntryGroup name="Noise Marine" id="83cd-444b-5e9e-1e73" hidden="false">
+            <selectionEntry name="Noise Marine" id="6615-8c14-9437-51f1" hidden="false" import="true" type="model">
               <constraints>
-                <constraint id="96d2-91b1-c0e0-d24f" field="selections" includeChildSelections="false" scope="parent" shared="true" type="min" value="5"/>
-                <constraint id="a767-0acd-c773-9864" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="5"/>
+                <constraint id="5c79-6d43-cadd-3e8f" field="selections" scope="parent" shared="true" type="min" value="5"/>
+                <constraint id="f339-f01e-3fa6-b5ca" field="selections" scope="parent" shared="true" type="max" value="5"/>
               </constraints>
-              <selectionEntries>
-                <selectionEntry name="Noise Marine" id="6615-8c14-9437-51f1" hidden="false" import="true" type="model">
+              <profiles>
+                <profile name="Noise Marine" id="5276-7b80-c699-e940" hidden="false" typeId="c547-1836-d8a-ff4f" typeName="Unit">
+                  <characteristics>
+                    <characteristic name="M" typeId="e703-ecb6-5ce7-aec1">6"</characteristic>
+                    <characteristic name="T" typeId="d29d-cf75-fc2d-34a4">5</characteristic>
+                    <characteristic name="Sv" typeId="450-a17e-9d5e-29da">3+</characteristic>
+                    <characteristic name="W" typeId="750a-a2ec-90d3-21fe">3</characteristic>
+                    <characteristic name="LD" typeId="58d2-b879-49c7-43bc">6+</characteristic>
+                    <characteristic name="OC" typeId="bef7-942a-1a23-59f8">1</characteristic>
+                    <characteristic name="InSv" typeId="55a7-5b54-c60d-11dc"></characteristic>
+                    <characteristic name="Base" typeId="nr-base-size">40mm</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <selectionEntryGroups>
+                <selectionEntryGroup name="Wargear 3" id="7e3c-ad87-6550-c552" hidden="false" defaultSelectionEntryId="3c6c-0b6b-3fcb-00d5">
                   <constraints>
-                    <constraint id="5c79-6d43-cadd-3e8f" field="selections" scope="parent" shared="true" type="min" value="0"/>
-                    <constraint id="f339-f01e-3fa6-b5ca" field="selections" scope="parent" shared="true" type="max" value="5"/>
+                    <constraint id="741f-1bfb-4404-4736" field="selections" scope="parent" shared="true" type="min" value="1"/>
+                    <constraint id="e56b-cdb3-44cf-22c3" field="selections" scope="parent" shared="true" type="max" value="1"/>
                   </constraints>
-                  <profiles>
-                    <profile name="Noise Marine" id="5276-7b80-c699-e940" hidden="false" typeId="c547-1836-d8a-ff4f" typeName="Unit">
-                      <characteristics>
-                        <characteristic name="M" typeId="e703-ecb6-5ce7-aec1">6"</characteristic>
-                        <characteristic name="T" typeId="d29d-cf75-fc2d-34a4">5</characteristic>
-                        <characteristic name="Sv" typeId="450-a17e-9d5e-29da">3+</characteristic>
-                        <characteristic name="W" typeId="750a-a2ec-90d3-21fe">3</characteristic>
-                        <characteristic name="LD" typeId="58d2-b879-49c7-43bc">6+</characteristic>
-                        <characteristic name="OC" typeId="bef7-942a-1a23-59f8">1</characteristic>
-                        <characteristic name="InSv" typeId="55a7-5b54-c60d-11dc"></characteristic>
-                        <characteristic name="Base" typeId="nr-base-size">40mm</characteristic>
-                      </characteristics>
-                    </profile>
-                  </profiles>
-                  <selectionEntryGroups>
-                    <selectionEntryGroup name="Wargear 3" id="7e3c-ad87-6550-c552" hidden="false" defaultSelectionEntryId="3c6c-0b6b-3fcb-00d5">
+                  <selectionEntries>
+                    <selectionEntry name="Blastmaster" id="e52c-638c-d093-38ff" hidden="false" collective="true" import="true" type="upgrade">
                       <constraints>
-                        <constraint id="741f-1bfb-4404-4736" field="selections" scope="parent" shared="true" type="min" value="1"/>
-                        <constraint id="e56b-cdb3-44cf-22c3" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                        <constraint id="7d8d-2c8a-2a7a-76ef" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                        <constraint id="6786-18df-954c-e1d1" field="selections" includeChildSelections="true" scope="unit" shared="true" type="max" value="2"/>
                       </constraints>
-                      <selectionEntries>
-                        <selectionEntry name="Blastmaster" id="e52c-638c-d093-38ff" hidden="false" collective="true" import="true" type="upgrade">
+                      <entryLinks>
+                        <entryLink name="Blastmaster" id="330d-0987-e883-6b05" collective="true" hidden="false" import="true" targetId="bc5c-a180-faf7-1093" type="selectionEntry">
                           <constraints>
-                            <constraint id="7d8d-2c8a-2a7a-76ef" field="selections" scope="parent" shared="true" type="max" value="1"/>
-                            <constraint id="6786-18df-954c-e1d1" field="selections" includeChildSelections="true" scope="unit" shared="true" type="max" value="2"/>
+                            <constraint id="deda-2d89-1686-0b20" field="selections" scope="parent" shared="true" type="min" value="1"/>
+                            <constraint id="72de-bd8d-b1ad-c099" field="selections" scope="parent" shared="true" type="max" value="1"/>
                           </constraints>
-                          <entryLinks>
-                            <entryLink name="Blastmaster" id="330d-0987-e883-6b05" collective="true" hidden="false" import="true" targetId="bc5c-a180-faf7-1093" type="selectionEntry">
-                              <constraints>
-                                <constraint id="deda-2d89-1686-0b20" field="selections" scope="parent" shared="true" type="min" value="1"/>
-                                <constraint id="72de-bd8d-b1ad-c099" field="selections" scope="parent" shared="true" type="max" value="1"/>
-                              </constraints>
-                            </entryLink>
-                          </entryLinks>
-                          <costs>
-                            <cost name="pts" typeId="51b2-306e-1021-d207" value="0"/>
-                          </costs>
-                        </selectionEntry>
-                        <selectionEntry name="Sonic blaster" id="3c6c-0b6b-3fcb-00d5" hidden="false" collective="true" import="true" type="upgrade">
-                          <constraints>
-                            <constraint id="557d-789c-308f-fa9e" field="selections" scope="parent" shared="true" type="max" value="1"/>
-                          </constraints>
-                          <entryLinks>
-                            <entryLink name="Sonic blaster" id="02dd-16a1-c852-5751" collective="true" hidden="false" import="true" targetId="5086-e851-0cbc-3762" type="selectionEntry">
-                              <constraints>
-                                <constraint id="acef-ed48-93a2-800f" field="selections" scope="parent" shared="true" type="min" value="1"/>
-                                <constraint id="8469-2500-4bb3-d8f1" field="selections" scope="parent" shared="true" type="max" value="1"/>
-                              </constraints>
-                            </entryLink>
-                          </entryLinks>
-                          <costs>
-                            <cost name="pts" typeId="51b2-306e-1021-d207" value="0"/>
-                          </costs>
-                        </selectionEntry>
-                      </selectionEntries>
-                    </selectionEntryGroup>
-                    <selectionEntryGroup name="Wargear 4" id="f4ed-9c14-500f-f26d" hidden="false" defaultSelectionEntryId="8029-3b5d-768a-b456">
+                        </entryLink>
+                      </entryLinks>
+                      <costs>
+                        <cost name="pts" typeId="51b2-306e-1021-d207" value="0"/>
+                      </costs>
+                    </selectionEntry>
+                    <selectionEntry name="Sonic blaster" id="3c6c-0b6b-3fcb-00d5" hidden="false" collective="true" import="true" type="upgrade">
                       <constraints>
-                        <constraint id="7e96-456c-3afb-649e" field="selections" scope="parent" shared="true" type="min" value="1"/>
-                        <constraint id="a862-54e8-23a2-a7dd" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                        <constraint id="557d-789c-308f-fa9e" field="selections" scope="parent" shared="true" type="max" value="1"/>
                       </constraints>
-                      <selectionEntries>
-                        <selectionEntry name="Close combat weapon" id="8029-3b5d-768a-b456" hidden="false" collective="true" import="true" type="upgrade">
+                      <entryLinks>
+                        <entryLink name="Sonic blaster" id="02dd-16a1-c852-5751" collective="true" hidden="false" import="true" targetId="5086-e851-0cbc-3762" type="selectionEntry">
                           <constraints>
-                            <constraint id="fe80-67cf-720e-a56a" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                            <constraint id="acef-ed48-93a2-800f" field="selections" scope="parent" shared="true" type="min" value="1"/>
+                            <constraint id="8469-2500-4bb3-d8f1" field="selections" scope="parent" shared="true" type="max" value="1"/>
                           </constraints>
-                          <entryLinks>
-                            <entryLink name="Close combat weapon" id="7a92-5be5-e334-843a" collective="true" hidden="false" import="true" targetId="6b77-8df5-3648-14a2" type="selectionEntry">
-                              <constraints>
-                                <constraint id="127c-9cee-9817-e757" field="selections" scope="parent" shared="true" type="min" value="1"/>
-                                <constraint id="30e7-e8aa-d189-3321" field="selections" scope="parent" shared="true" type="max" value="1"/>
-                              </constraints>
-                            </entryLink>
-                          </entryLinks>
-                          <costs>
-                            <cost name="pts" typeId="51b2-306e-1021-d207" value="0"/>
-                          </costs>
-                        </selectionEntry>
-                      </selectionEntries>
-                    </selectionEntryGroup>
-                  </selectionEntryGroups>
-                  <costs>
-                    <cost name="pts" typeId="51b2-306e-1021-d207" value="0"/>
-                  </costs>
-                </selectionEntry>
-                <selectionEntry name="Noise Marine (no wargear)" id="e4b1-5860-afeb-eac4" hidden="false" import="true" type="model">
+                        </entryLink>
+                      </entryLinks>
+                      <costs>
+                        <cost name="pts" typeId="51b2-306e-1021-d207" value="0"/>
+                      </costs>
+                    </selectionEntry>
+                  </selectionEntries>
+                </selectionEntryGroup>
+                <selectionEntryGroup name="Wargear 4" id="f4ed-9c14-500f-f26d" hidden="false" defaultSelectionEntryId="8029-3b5d-768a-b456">
                   <constraints>
-                    <constraint id="8d49-86cd-4d9d-efb7" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                    <constraint id="7e96-456c-3afb-649e" field="selections" scope="parent" shared="true" type="min" value="1"/>
+                    <constraint id="a862-54e8-23a2-a7dd" field="selections" scope="parent" shared="true" type="max" value="1"/>
                   </constraints>
-                  <profiles>
-                    <profile name="Noise Marine" id="45d3-a304-88ed-e130" hidden="false" typeId="c547-1836-d8a-ff4f" typeName="Unit">
-                      <characteristics>
-                        <characteristic name="M" typeId="e703-ecb6-5ce7-aec1">6"</characteristic>
-                        <characteristic name="T" typeId="d29d-cf75-fc2d-34a4">5</characteristic>
-                        <characteristic name="Sv" typeId="450-a17e-9d5e-29da">3+</characteristic>
-                        <characteristic name="W" typeId="750a-a2ec-90d3-21fe">3</characteristic>
-                        <characteristic name="LD" typeId="58d2-b879-49c7-43bc">6+</characteristic>
-                        <characteristic name="OC" typeId="bef7-942a-1a23-59f8">1</characteristic>
-                        <characteristic name="InSv" typeId="55a7-5b54-c60d-11dc"></characteristic>
-                        <characteristic name="Base" typeId="nr-base-size">40mm</characteristic>
-                      </characteristics>
-                    </profile>
-                  </profiles>
-                  <costs>
-                    <cost name="pts" typeId="51b2-306e-1021-d207" value="0"/>
-                  </costs>
-                </selectionEntry>
-              </selectionEntries>
-            </selectionEntryGroup>
-          </selectionEntryGroups>
+                  <selectionEntries>
+                    <selectionEntry name="Close combat weapon" id="8029-3b5d-768a-b456" hidden="false" collective="true" import="true" type="upgrade">
+                      <constraints>
+                        <constraint id="fe80-67cf-720e-a56a" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                      </constraints>
+                      <entryLinks>
+                        <entryLink name="Close combat weapon" id="7a92-5be5-e334-843a" collective="true" hidden="false" import="true" targetId="6b77-8df5-3648-14a2" type="selectionEntry">
+                          <constraints>
+                            <constraint id="127c-9cee-9817-e757" field="selections" scope="parent" shared="true" type="min" value="1"/>
+                            <constraint id="30e7-e8aa-d189-3321" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                          </constraints>
+                        </entryLink>
+                      </entryLinks>
+                      <costs>
+                        <cost name="pts" typeId="51b2-306e-1021-d207" value="0"/>
+                      </costs>
+                    </selectionEntry>
+                  </selectionEntries>
+                </selectionEntryGroup>
+              </selectionEntryGroups>
+              <costs>
+                <cost name="pts" typeId="51b2-306e-1021-d207" value="0"/>
+              </costs>
+            </selectionEntry>
+          </selectionEntries>
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="160"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="150"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Tormentors" id="4494-dd7d-69f7-306c" hidden="false" import="true" type="unit">
@@ -3086,7 +3057,7 @@ When a friendly unit disembarks from a Transport, if this model advanced this tu
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="70"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="75"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Daemon Prince of Slaanesh with Wings" id="e452-08be-33e6-3864" hidden="false" import="true" type="model">
@@ -3139,6 +3110,7 @@ When a friendly unit disembarks from a Transport, if this model advanced this tu
       </profiles>
       <infoLinks>
         <infoLink name="Thrill Seekers" id="63b6-4d1a-3af1-fab8" hidden="false" targetId="3e41-919c-e639-f8bf" type="rule"/>
+        <infoLink name="Strategic Commander" id="05f1-01a1-cd2c-43d3" hidden="false" targetId="3911-483a-2a7d-4268" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Character" id="9449-7325-e18c-48bf" hidden="false" primary="true" targetId="9cfd-1c32-585f-7d5c"/>
@@ -3196,7 +3168,7 @@ When a friendly unit disembarks from a Transport, if this model advanced this tu
         <entryLink name="Enhancements" id="9b5b-cd5b-8ce6-b81a" hidden="false" import="true" targetId="0232-27dd-c43b-ec1e" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="205"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="190"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Fulgrim" id="1e0a-cf2b-6602-2a34" hidden="false" import="true" type="model">
@@ -3277,6 +3249,7 @@ At the start of the Command phase:
       </profiles>
       <infoLinks>
         <infoLink name="Thrill Seekers" id="2dd1-c520-b4a3-8b96" hidden="false" targetId="3e41-919c-e639-f8bf" type="rule"/>
+        <infoLink name="Strategic Commander" id="321a-0299-f75e-0cdd" hidden="false" targetId="3911-483a-2a7d-4268" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Epic Hero" id="253d-4ecf-0640-07c6" hidden="false" primary="true" targetId="4f3a-f0f7-6647-348d"/>
@@ -3334,7 +3307,7 @@ At the start of the Command phase:
         <entryLink name="Warlord" id="6a9e-c918-548b-cdc4" hidden="false" import="true" targetId="c7a7-3164-12bc-3462" type="selectionEntry"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="340"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="315"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Lucius the Eternal" id="e390-b58b-db9-816" hidden="false" import="true" type="model">
@@ -3384,6 +3357,7 @@ At the start of the Command phase:
       </profiles>
       <infoLinks>
         <infoLink name="Thrill Seekers" id="4377-7ad7-b010-20bb" hidden="false" targetId="3e41-919c-e639-f8bf" type="rule"/>
+        <infoLink name="Strategic Commander" id="b5a3-20a7-16fa-5503" hidden="false" targetId="3911-483a-2a7d-4268" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Epic Hero" id="ece8-404a-a4dd-ce63" hidden="false" primary="true" targetId="4f3a-f0f7-6647-348d"/>
@@ -3569,7 +3543,7 @@ At the start of the Command phase:
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="175"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="155"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Infractors" id="e456-0afc-9b42-226c" hidden="false" import="true" type="unit">
@@ -3848,7 +3822,7 @@ At the start of the Command phase:
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="95"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="90"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Maulerfiend" id="656c-8b78-8e59-0591" hidden="false" import="true" type="model">
@@ -4312,12 +4286,12 @@ At the end of the Fight phase, if this unit used the Daemonic Patrons ability th
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="100"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="90"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="Fiends" id="c2ca-f754-cc05-0743" hidden="false" import="true" type="unit">
       <modifiers>
-        <modifier field="51b2-306e-1021-d207" type="set" value="190">
+        <modifier field="51b2-306e-1021-d207" type="set" value="180">
           <conditions>
             <condition childId="model" field="selections" includeChildSelections="true" scope="c2ca-f754-cc05-0743" shared="true" type="atLeast" value="4"/>
           </conditions>
@@ -5158,7 +5132,7 @@ You can re-roll the Advance roll.</characteristic>
                     <constraint id="f4ae-e4bd-8d73-ae40" field="selections" scope="parent" shared="true" type="max" value="1"/>
                   </constraints>
                   <costs>
-                    <cost name="pts" typeId="51b2-306e-1021-d207" value="15"/>
+                    <cost name="pts" typeId="51b2-306e-1021-d207" value="10"/>
                   </costs>
                 </entryLink>
               </entryLinks>
@@ -5246,7 +5220,7 @@ You can re-roll the Advance roll.</characteristic>
                     <constraint id="f628-4558-9067-65ef" field="selections" scope="parent" shared="true" type="max" value="1"/>
                   </constraints>
                   <costs>
-                    <cost name="pts" typeId="51b2-306e-1021-d207" value="15"/>
+                    <cost name="pts" typeId="51b2-306e-1021-d207" value="10"/>
                   </costs>
                 </entryLink>
                 <entryLink name="Heavy baleflamer" id="6b98-35f4-ac17-3b7c" collective="true" hidden="false" import="true" targetId="4376-3a66-d9f7-8105" type="selectionEntry">
@@ -5271,7 +5245,7 @@ You can re-roll the Advance roll.</characteristic>
                     <constraint id="a9c0-a18b-1183-b265" field="selections" scope="parent" shared="true" type="max" value="1"/>
                   </constraints>
                   <costs>
-                    <cost name="pts" typeId="51b2-306e-1021-d207" value="15"/>
+                    <cost name="pts" typeId="51b2-306e-1021-d207" value="10"/>
                   </costs>
                 </entryLink>
                 <entryLink name="Heavy missile launcher" id="a6a2-a081-4a8e-8cb7" collective="true" hidden="false" import="true" targetId="abeb-fd42-d013-6b96" type="selectionEntry">
@@ -5296,7 +5270,7 @@ You can re-roll the Advance roll.</characteristic>
                     <constraint id="e3d4-473a-7103-4e5e" field="selections" scope="parent" shared="true" type="max" value="1"/>
                   </constraints>
                   <costs>
-                    <cost name="pts" typeId="51b2-306e-1021-d207" value="15"/>
+                    <cost name="pts" typeId="51b2-306e-1021-d207" value="10"/>
                   </costs>
                 </entryLink>
                 <entryLink name="Heavy reaper autocannon" id="cfb3-7583-a846-49ed" collective="true" hidden="false" import="true" targetId="34b5-f449-28f6-b365" type="selectionEntry">
@@ -5324,7 +5298,7 @@ You can re-roll the Advance roll.</characteristic>
                     <constraint id="8717-0bae-797c-3b6f" field="selections" scope="parent" shared="true" type="max" value="2"/>
                   </constraints>
                   <costs>
-                    <cost name="pts" typeId="51b2-306e-1021-d207" value="15"/>
+                    <cost name="pts" typeId="51b2-306e-1021-d207" value="10"/>
                   </costs>
                 </entryLink>
               </entryLinks>
@@ -8632,6 +8606,9 @@ Applies to: EMPEROR’S CHILDREN FLAWLESS BLADES units.</characteristic>
     </rule>
     <rule name="Pact of Excess" id="2ec9-1af5-cacd-4db7" hidden="false">
       <description>You cannot select Legions of Excess as your Army Faction.</description>
+    </rule>
+    <rule name="Strategic Commander" id="3911-483a-2a7d-4268" hidden="false">
+      <description>At the start of the battle round, while this model has the Strategic Commander ability and this model is the Warlord, you gain 1 CP.</description>
     </rule>
   </sharedRules>
 </catalogue>

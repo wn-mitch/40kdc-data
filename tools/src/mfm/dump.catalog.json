@@ -3820,6 +3820,112 @@
         }
       }
     },
+    "publication_art": {
+      "description": "Defines an artwork gallery entry associated with a publication.",
+      "row_shape": "observed",
+      "identity": {
+        "fields": [
+          "id"
+        ],
+        "status": "verified"
+      },
+      "fields": {
+        "displayOrder": {
+          "description": "Orders artwork entries within a publication.",
+          "ip_class": "numeric",
+          "shape_review": "observed"
+        },
+        "id": {
+          "description": "Identifies the publication artwork entry.",
+          "ip_class": "identifier",
+          "shape_review": "observed"
+        },
+        "localisations": {
+          "description": "Maps locale identifiers to artwork entry display payloads.",
+          "ip_class": "structural",
+          "shape_review": "observed"
+        },
+        "localisations.*": {
+          "description": "Contains the artwork entry display payload for one locale.",
+          "ip_class": "structural",
+          "shape_review": "observed"
+        },
+        "localisations.*.introduction": {
+          "description": "Carries optional localized introductory prose for the artwork entry.",
+          "ip_class": "prose",
+          "shape_review": "null-only"
+        },
+        "localisations.*.title": {
+          "description": "Provides the localized artwork entry title.",
+          "ip_class": "display-name",
+          "shape_review": "observed"
+        },
+        "publicationId": {
+          "description": "References the publication that owns the artwork entry.",
+          "ip_class": "identifier",
+          "shape_review": "observed",
+          "relation": "publication_art.publicationId"
+        },
+        "publishDate": {
+          "description": "Records the publication date string for the artwork entry.",
+          "ip_class": "structural",
+          "shape_review": "observed"
+        }
+      }
+    },
+    "publication_lore": {
+      "description": "Defines a lore section entry associated with a publication.",
+      "row_shape": "observed",
+      "identity": {
+        "fields": [
+          "id"
+        ],
+        "status": "verified"
+      },
+      "fields": {
+        "bannerImage": {
+          "description": "References banner artwork for the lore entry.",
+          "ip_class": "artwork-reference",
+          "shape_review": "observed"
+        },
+        "displayOrder": {
+          "description": "Orders lore entries within a publication.",
+          "ip_class": "numeric",
+          "shape_review": "observed"
+        },
+        "id": {
+          "description": "Identifies the publication lore entry.",
+          "ip_class": "identifier",
+          "shape_review": "observed"
+        },
+        "localisations": {
+          "description": "Maps locale identifiers to lore entry display payloads.",
+          "ip_class": "structural",
+          "shape_review": "observed"
+        },
+        "localisations.*": {
+          "description": "Contains the lore entry display payload for one locale.",
+          "ip_class": "structural",
+          "shape_review": "observed"
+        },
+        "localisations.*.title": {
+          "description": "Provides the localized lore entry title.",
+          "ip_class": "display-name",
+          "shape_review": "observed"
+        },
+        "publicationId": {
+          "description": "References the publication that owns the lore entry.",
+          "ip_class": "identifier",
+          "shape_review": "observed",
+          "relation": "publication_lore.publicationId"
+        },
+        "publishDate": {
+          "description": "Records the publication date string for the lore entry.",
+          "ip_class": "structural",
+          "shape_review": "observed"
+        }
+      }
+    },
     "restriction_group_detachment_limit": {
       "description": "Applies a keyword restriction group to a detachment with optional roster bounds.",
       "row_shape": "observed",
@@ -4017,6 +4123,18 @@
           "ip_class": "identifier",
           "shape_review": "null-only",
           "relation": "rule_container_component.objectiveId"
+        },
+        "publicationArtId": {
+          "description": "References the optional publication artwork entry represented by the component.",
+          "ip_class": "identifier",
+          "shape_review": "observed",
+          "relation": "rule_container_component.publicationArtId"
+        },
+        "publicationLoreId": {
+          "description": "References the optional publication lore entry represented by the component.",
+          "ip_class": "identifier",
+          "shape_review": "observed",
+          "relation": "rule_container_component.publicationLoreId"
         },
         "ruleContainerId": {
           "description": "References the optional rule container that owns the component placement.",
@@ -6768,6 +6886,26 @@
       "status": "external",
       "meaning": "general"
     },
+    "publication_art.publicationId": {
+      "source_table": "publication_art",
+      "source_field": "publicationId",
+      "target_table": "publication",
+      "target_field": "id",
+      "cardinality": "many-to-one",
+      "nullable": false,
+      "status": "verified",
+      "meaning": "ownership"
+    },
+    "publication_lore.publicationId": {
+      "source_table": "publication_lore",
+      "source_field": "publicationId",
+      "target_table": "publication",
+      "target_field": "id",
+      "cardinality": "many-to-one",
+      "nullable": false,
+      "status": "verified",
+      "meaning": "ownership"
+    },
     "restriction_group_detachment_limit.detachmentId": {
       "source_table": "restriction_group_detachment_limit",
       "source_field": "detachmentId",
@@ -6857,6 +6995,26 @@
       "nullable": true,
       "status": "candidate",
       "meaning": "general"
+    },
+    "rule_container_component.publicationArtId": {
+      "source_table": "rule_container_component",
+      "source_field": "publicationArtId",
+      "target_table": "publication_art",
+      "target_field": "id",
+      "cardinality": "many-to-one",
+      "nullable": true,
+      "status": "verified",
+      "meaning": "ownership"
+    },
+    "rule_container_component.publicationLoreId": {
+      "source_table": "rule_container_component",
+      "source_field": "publicationLoreId",
+      "target_table": "publication_lore",
+      "target_field": "id",
+      "cardinality": "many-to-one",
+      "nullable": true,
+      "status": "verified",
+      "meaning": "ownership"
     },
     "rule_container_component.ruleContainerId": {
       "source_table": "rule_container_component",

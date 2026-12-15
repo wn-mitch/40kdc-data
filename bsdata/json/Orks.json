@@ -4,9 +4,9 @@
     "id": "a55f-b7b3-6c65-a05f",
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-352e-adc2-7639-d610",
-    "gameSystemRevision": 10505,
+    "gameSystemRevision": 10600,
     "library": false,
-    "revision": 10505,
+    "revision": 10600,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -3833,7 +3833,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 275,
+            "value": 285,
             "conditions": [
               {
                 "childId": "model",
@@ -3900,7 +3900,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 315,
+            "value": 325,
             "conditionGroups": [
               {
                 "type": "and",
@@ -4995,7 +4995,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 130
+            "value": 120
           }
         ],
         "infoLinks": [
@@ -5011,7 +5011,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 260,
+            "value": 240,
             "conditions": [
               {
                 "childId": "model",
@@ -5027,7 +5027,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 160,
+            "value": 150,
             "conditionGroups": [
               {
                 "type": "and",
@@ -5078,7 +5078,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 290,
+            "value": 270,
             "conditionGroups": [
               {
                 "type": "and",
@@ -6980,7 +6980,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 160
+            "value": 170
           }
         ],
         "entryLinks": [
@@ -7006,7 +7006,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 180,
+            "value": 190,
             "conditionGroups": [
               {
                 "type": "and",
@@ -8045,7 +8045,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 345
+            "value": 325
           }
         ],
         "infoLinks": [
@@ -8061,7 +8061,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 375,
+            "value": 355,
             "conditionGroups": [
               {
                 "type": "and",
@@ -8926,7 +8926,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 120
+            "value": 110
           }
         ],
         "infoLinks": [
@@ -8942,7 +8942,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 130,
+            "value": 120,
             "conditionGroups": [
               {
                 "type": "and",
@@ -10790,7 +10790,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 160
+            "value": 170
           }
         ],
         "infoLinks": [
@@ -10806,7 +10806,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 170,
+            "value": 180,
             "conditionGroups": [
               {
                 "type": "and",
@@ -11730,7 +11730,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 125
+            "value": 115
           }
         ],
         "entryLinks": [
@@ -14489,7 +14489,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 60
+            "value": 70
           }
         ],
         "entryLinks": [
@@ -14515,7 +14515,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 70,
+            "value": 80,
             "conditionGroups": [
               {
                 "type": "and",
@@ -15523,7 +15523,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 325
+            "value": 305
           }
         ],
         "infoLinks": [
@@ -15539,7 +15539,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 355,
+            "value": 335,
             "conditionGroups": [
               {
                 "type": "and",
@@ -16814,7 +16814,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 70
+            "value": 65
           }
         ],
         "entryLinks": [
@@ -16840,7 +16840,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 140,
+            "value": 130,
             "conditions": [
               {
                 "childId": "model",
@@ -22662,7 +22662,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 55
+            "value": 65
           }
         ],
         "entryLinks": [
@@ -23761,7 +23761,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 80,
+            "value": 90,
             "conditions": [
               {
                 "childId": "model",
@@ -24800,7 +24800,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 175
+            "value": 185
           }
         ],
         "entryLinks": [
@@ -24833,7 +24833,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 195,
+            "value": 205,
             "conditionGroups": [
               {
                 "type": "and",
@@ -25319,7 +25319,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 115
+            "value": 110
           }
         ],
         "entryLinks": [
@@ -25345,7 +25345,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 230,
+            "value": 220,
             "conditions": [
               {
                 "childId": "model",
@@ -25361,7 +25361,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 145,
+            "value": 130,
             "conditionGroups": [
               {
                 "type": "and",
@@ -25412,7 +25412,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 260,
+            "value": 240,
             "conditionGroups": [
               {
                 "type": "and",
@@ -29575,7 +29575,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 30
+            "value": 25
           }
         ],
         "entryLinks": [
@@ -29900,7 +29900,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 160
+            "value": 165
           }
         ],
         "entryLinks": [
@@ -29953,7 +29953,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 180,
+            "value": 190,
             "conditionGroups": [
               {
                 "type": "and",
@@ -32150,7 +32150,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 165
+            "value": 175
           }
         ],
         "entryLinks": [
@@ -48179,7 +48179,7 @@
               {
                 "name": "pts",
                 "typeId": "51b2-306e-1021-d207",
-                "value": 25
+                "value": 35
               },
               {
                 "name": "Enhancements",
@@ -52075,7 +52075,7 @@
               {
                 "name": "pts",
                 "typeId": "51b2-306e-1021-d207",
-                "value": 25
+                "value": 35
               },
               {
                 "name": "Enhancements",

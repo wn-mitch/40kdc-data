@@ -65,7 +65,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -103,7 +103,7 @@
     "points": [
       {
         "models": 1,
-        "cost": 150
+        "cost": 160
       }
     ],
     "keywords": [
@@ -153,7 +153,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -231,7 +231,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -304,7 +304,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -343,37 +343,37 @@
     "points": [
       {
         "models": 1,
-        "cost": 80,
+        "cost": 85,
         "unit_count_min": 1,
         "unit_count_max": 2
       },
       {
         "models": 2,
-        "cost": 160,
+        "cost": 170,
         "unit_count_min": 1,
         "unit_count_max": 2
       },
       {
         "models": 3,
-        "cost": 250,
+        "cost": 265,
         "unit_count_min": 1,
         "unit_count_max": 2
       },
       {
         "models": 1,
-        "cost": 95,
+        "cost": 100,
         "unit_count_min": 3,
         "unit_count_max": null
       },
       {
         "models": 2,
-        "cost": 175,
+        "cost": 185,
         "unit_count_min": 3,
         "unit_count_max": null
       },
       {
         "models": 3,
-        "cost": 265,
+        "cost": 280,
         "unit_count_min": 3,
         "unit_count_max": null
       }
@@ -414,14 +414,14 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
     "wargear_costs": [
       {
         "item_id": "twin-cognis-lascannon-ironstrider-ballistarii",
-        "cost": 10
+        "cost": 5
       }
     ],
     "external_refs": [
@@ -491,11 +491,12 @@
       "defend-the-divine-work-adeptus-mechanicus",
       "galvanic-field-adeptus-mechanicus",
       "leader",
-      "doctrina-imperatives-adeptus-mechanicus"
+      "doctrina-imperatives-adeptus-mechanicus",
+      "strategic-commander-adeptus-mechanicus"
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -534,15 +535,15 @@
     "points": [
       {
         "models": 1,
-        "cost": 55
+        "cost": 50
       },
       {
         "models": 2,
-        "cost": 95
+        "cost": 90
       },
       {
         "models": 3,
-        "cost": 140
+        "cost": 130
       }
     ],
     "keywords": [
@@ -584,7 +585,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -623,7 +624,7 @@
     "points": [
       {
         "models": 1,
-        "cost": 220
+        "cost": 245
       }
     ],
     "keywords": [
@@ -659,11 +660,12 @@
       "mechanicus-bodyguard-adeptus-mechanicus",
       "self-repair-mechanisms-adeptus-mechanicus",
       "supreme-commander-adeptus-mechanicus",
-      "doctrina-imperatives-adeptus-mechanicus"
+      "doctrina-imperatives-adeptus-mechanicus",
+      "strategic-commander-adeptus-mechanicus"
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -757,7 +759,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -811,12 +813,12 @@
     "points": [
       {
         "models": 5,
-        "cost": 65
+        "cost": 55
       },
       {
         "models": 6,
         "models_max": 10,
-        "cost": 130
+        "cost": 110
       }
     ],
     "keywords": [
@@ -851,7 +853,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -893,7 +895,7 @@
     "points": [
       {
         "models": 1,
-        "cost": 160
+        "cost": 170
       }
     ],
     "keywords": [
@@ -936,7 +938,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1020,7 +1022,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1117,7 +1119,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1208,7 +1210,7 @@
     },
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1247,7 +1249,7 @@
     "points": [
       {
         "models": 10,
-        "cost": 85
+        "cost": 80
       }
     ],
     "keywords": [
@@ -1292,7 +1294,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1396,11 +1398,12 @@
       "dataspike-adeptus-mechanicus",
       "leader",
       "lord-of-the-machine-cult-adeptus-mechanicus",
-      "doctrina-imperatives-adeptus-mechanicus"
+      "doctrina-imperatives-adeptus-mechanicus",
+      "strategic-commander-adeptus-mechanicus"
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1499,7 +1502,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1541,12 +1544,12 @@
     "points": [
       {
         "models": 3,
-        "cost": 140
+        "cost": 130
       },
       {
         "models": 4,
         "models_max": 6,
-        "cost": 290
+        "cost": 260
       }
     ],
     "keywords": [
@@ -1580,7 +1583,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1674,7 +1677,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1747,7 +1750,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1786,12 +1789,12 @@
     "points": [
       {
         "models": 5,
-        "cost": 60
+        "cost": 50
       },
       {
         "models": 6,
         "models_max": 10,
-        "cost": 120
+        "cost": 100
       }
     ],
     "keywords": [
@@ -1826,7 +1829,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1913,7 +1916,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2009,7 +2012,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2087,7 +2090,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2126,7 +2129,7 @@
     "points": [
       {
         "models": 1,
-        "cost": 55
+        "cost": 65
       }
     ],
     "keywords": [
@@ -2163,7 +2166,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2203,7 +2206,7 @@
     "points": [
       {
         "models": 1,
-        "cost": 35
+        "cost": 30
       }
     ],
     "keywords": [
@@ -2237,7 +2240,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2333,7 +2336,7 @@
     },
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2378,7 +2381,7 @@
       {
         "models": 3,
         "models_max": 4,
-        "cost": 300,
+        "cost": 320,
         "unit_count_min": 1,
         "unit_count_max": 2
       },
@@ -2391,7 +2394,7 @@
       {
         "models": 3,
         "models_max": 4,
-        "cost": 330,
+        "cost": 350,
         "unit_count_min": 3,
         "unit_count_max": null
       }
@@ -2434,7 +2437,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2531,7 +2534,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2618,7 +2621,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2706,7 +2709,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2775,13 +2778,13 @@
     "points": [
       {
         "models": 5,
-        "cost": 100,
+        "cost": 90,
         "unit_count_min": 1,
         "unit_count_max": 2
       },
       {
         "models": 5,
-        "cost": 115,
+        "cost": 105,
         "unit_count_min": 3,
         "unit_count_max": null
       }
@@ -2803,7 +2806,7 @@
     },
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2883,7 +2886,7 @@
     },
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2936,7 +2939,7 @@
     "points": [
       {
         "models": 1,
-        "cost": 180
+        "cost": 205
       }
     ],
     "keywords": [
@@ -2958,7 +2961,7 @@
     },
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -2989,7 +2992,8 @@
       "rod-of-the-war-forge-adeptus-mechanicus",
       "secutor-of-olympus-adeptus-mechanicus",
       "supreme-commander-adeptus-mechanicus",
-      "doctrina-imperatives-adeptus-mechanicus"
+      "doctrina-imperatives-adeptus-mechanicus",
+      "strategic-commander-adeptus-mechanicus"
     ]
   },
   {
@@ -3043,7 +3047,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "game_modes": [
       "combat-patrol"
@@ -3111,7 +3115,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "game_modes": [
       "combat-patrol"
@@ -3167,7 +3171,7 @@
     },
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "game_modes": [
       "combat-patrol"
@@ -3257,7 +3261,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "game_modes": [
       "combat-patrol"

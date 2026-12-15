@@ -23,7 +23,8 @@
       }
     ],
     "faction_rule_ids": [
-      "reanimation-protocols-necrons"
+      "reanimation-protocols-necrons",
+      "strategic-commander-necrons"
     ]
   }
 ]

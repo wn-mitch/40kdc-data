@@ -52,7 +52,7 @@ export interface DiagramGuide {
   from: Vec2;
   to: Vec2;
   mid: Vec2;
-  /** Display distance: cardinal pieces use ¼″ increments; other rotations use 2 dp. */
+  /** Display distance: rounded to ¼″ increments for physical tape-measure readability. */
   text: string;
   /**
    * Label rotation (degrees, display frame, about the label anchor): turns the
@@ -437,7 +437,6 @@ export function diagramModel(
     const rp = byIndex.get(m.piece_index);
     if (!rp) continue;
     const onX = m.edge === "left" || m.edge === "right";
-    const coord = (v: Vec2): number => (onX ? v.x : v.y);
     let to: Vec2;
     if (m.ref.kind === "vertex") {
       const v = rp.vertices[m.ref.index];
@@ -467,10 +466,11 @@ export function diagramModel(
           : m.edge === "top"
             ? { x: to.x, y: 0 }
             : { x: to.x, y: BOARD.height };
+    const mid = { x: (from.x + to.x) / 2, y: (from.y + to.y) / 2 };
     guides.push({
       from,
       to,
-      mid: { x: (from.x + to.x) / 2, y: (from.y + to.y) / 2 },
+      mid,
       text: formatKeystoneDistance(m.distance),
       facingAngle:
         opts?.playerFacing && divider
@@ -495,6 +495,13 @@ export function diagramModel(
       | undefined;
     if (tpl?.terrain_category)
       pieceCategories.set(piece.id, tpl.terrain_category);
+  }
+  // Composed features carry their own resolved terrain_category ("dense" | "light");
+  // record them too so class lookups work uniformly for top-level and composed pieces.
+  for (const rp of pieces) {
+    if (rp.id && rp.terrain_category && !pieceCategories.has(rp.id)) {
+      pieceCategories.set(rp.id, rp.terrain_category);
+    }
   }
 
   return {

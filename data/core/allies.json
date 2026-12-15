@@ -1,6 +1,6 @@
 [
   {
-    "id": "adeptus-astartes-allies",
+    "id": "adeptus-astartes-allies-deathwatch-support",
     "name": "Deathwatch",
     "game_version": {
       "edition": "11th",
@@ -33,9 +33,11 @@
       "ultramarines",
       "white-scars"
     ],
+    "detachment_ids": [
+      "deathwatch-support"
+    ],
     "source_faction_id": "adeptus-astartes",
     "source_datasheet_ids": [
-      "corvus-blackstar",
       "deathwatch-terminator-squad",
       "deathwatch-veterans",
       "decimus-kill-team",
@@ -46,18 +48,36 @@
       "watch-captain-artemis",
       "watch-master"
     ],
-    "points_limits": [
+    "keyword_limits": [
       {
+        "keyword": "Character",
         "battle_size": "incursion",
-        "max_points": 500
+        "max_count": 1
       },
       {
+        "keyword": "Character",
         "battle_size": "strike-force",
-        "max_points": 500
+        "max_count": 1
       },
       {
+        "keyword": "Character",
         "battle_size": "onslaught",
-        "max_points": 500
+        "max_count": 1
+      },
+      {
+        "keyword": "Deathwatch Non-Character",
+        "battle_size": "incursion",
+        "max_count": 1
+      },
+      {
+        "keyword": "Deathwatch Non-Character",
+        "battle_size": "strike-force",
+        "max_count": 1
+      },
+      {
+        "keyword": "Deathwatch Non-Character",
+        "battle_size": "onslaught",
+        "max_count": 1
       }
     ],
     "cannot_be_warlord": true

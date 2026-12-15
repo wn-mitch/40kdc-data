@@ -12,7 +12,13 @@
   "expected": {
     "army": [
       "cults-of-the-dark-gods-chaos-space-marines",
-      "dark-pacts-chaos-space-marines"
+      "dark-pacts-chaos-space-marines",
+      "strategic-commander-chaos-space-marines"
+    ],
+    "attached": [
+      "chance-for-glory-chaos-space-marines",
+      "leader",
+      "tactical-leader-chaos-space-marines"
     ],
     "detachment": [
       "marks-of-chaos-chaos-space-marines"
@@ -23,11 +29,6 @@
     ],
     "unit": [
       "chaos-icon-chaos-space-marines"
-    ],
-    "attached": [
-      "chance-for-glory-chaos-space-marines",
-      "leader",
-      "lord-of-chaos-chaos-space-marines"
     ]
   }
 }

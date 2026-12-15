@@ -2,7 +2,9 @@
   "$schema": "../mfm-source-map.schema.json",
   "entity_schema": "schemas/core/enhancement.schema.json",
   "mapping_version": 1,
-  "root_tables": ["enhancement"],
+  "root_tables": [
+    "enhancement"
+  ],
   "fields": {
     "/ability_id": {
       "provenance": "unresolved-candidate",
@@ -40,7 +42,9 @@
       "precedence": [
         "Resolved MFM bodyguards replace the field on matched entities and populate newly seeded matched-play entities."
       ],
-      "consumers": ["tools/src/mfm/enhancements.ts#runEnhancements"],
+      "consumers": [
+        "tools/src/mfm/enhancements.ts#runEnhancements"
+      ],
       "reason": "Some enhancements grant their bearer attachment targets beyond the datasheet's ordinary leader or support eligibility."
     },
     "/attachment_bodyguard_ids/*": {
@@ -59,13 +63,17 @@
       ],
       "filters": [],
       "precedence": [],
-      "consumers": ["tools/src/mfm/enhancements.ts#runEnhancements"],
+      "consumers": [
+        "tools/src/mfm/enhancements.ts#runEnhancements"
+      ],
       "reason": "Each source relation contributes one additional legal bodyguard unit id."
     },
     "/cost": {
       "provenance": "direct",
       "coverage": "partial",
-      "sources": ["data.enhancement.basePointsCost"],
+      "sources": [
+        "data.enhancement.basePointsCost"
+      ],
       "joins": [],
       "transforms": [],
       "filters": [
@@ -74,7 +82,9 @@
       "precedence": [
         "A non-null basePointsCost replaces the matched entity cost; a null source preserves the authored cost."
       ],
-      "consumers": ["tools/src/mfm/enhancements.ts#runEnhancements"],
+      "consumers": [
+        "tools/src/mfm/enhancements.ts#runEnhancements"
+      ],
       "reason": "The reconciliation pass applies non-null MFM costs only to existing entities whose derived ids match."
     },
     "/counts_toward_enhancement_limit": {
@@ -187,13 +197,17 @@
       "precedence": [
         "Resolved MFM groups replace the field on matched entities and populate newly seeded matched-play entities."
       ],
-      "consumers": ["tools/src/mfm/enhancements.ts#runEnhancements"],
+      "consumers": [
+        "tools/src/mfm/enhancements.ts#runEnhancements"
+      ],
       "reason": "A datasheet-scoped group admits that datasheet only; writing the datasheet name as a keyword would admit other units carrying that keyword."
     },
     "/datasheet_restriction_groups/*": {
       "provenance": "derived",
       "coverage": "implemented",
-      "sources": ["data.enhancement_required_keyword_group.id"],
+      "sources": [
+        "data.enhancement_required_keyword_group.id"
+      ],
       "joins": [],
       "transforms": [
         {
@@ -203,13 +217,17 @@
       ],
       "filters": [],
       "precedence": [],
-      "consumers": ["tools/src/mfm/enhancements.ts#runEnhancements"],
+      "consumers": [
+        "tools/src/mfm/enhancements.ts#runEnhancements"
+      ],
       "reason": "Each entry is one alternative bearer-eligibility conjunction scoped to one datasheet."
     },
     "/datasheet_restriction_groups/*/unit_id": {
       "provenance": "derived",
       "coverage": "implemented",
-      "sources": ["data.enhancement_required_keyword_group.datasheetId"],
+      "sources": [
+        "data.enhancement_required_keyword_group.datasheetId"
+      ],
       "joins": [],
       "transforms": [
         {
@@ -217,9 +235,13 @@
           "operation": "Resolve the datasheet id to the one core unit whose mfm external reference names it."
         }
       ],
-      "filters": ["A datasheet several distinct core units claim is unresolved."],
+      "filters": [
+        "A datasheet several distinct core units claim is unresolved."
+      ],
       "precedence": [],
-      "consumers": ["tools/src/mfm/enhancements.ts#runEnhancements"],
+      "consumers": [
+        "tools/src/mfm/enhancements.ts#runEnhancements"
+      ],
       "reason": "The unit id is the bearer's identity, unlike its keywords."
     },
     "/datasheet_restriction_groups/*/keywords": {
@@ -238,7 +260,9 @@
       ],
       "filters": [],
       "precedence": [],
-      "consumers": ["tools/src/mfm/enhancements.ts#runEnhancements"],
+      "consumers": [
+        "tools/src/mfm/enhancements.ts#runEnhancements"
+      ],
       "reason": "Keywords the datasheet group requires together with the datasheet."
     },
     "/datasheet_restriction_groups/*/keywords/*": {
@@ -259,7 +283,9 @@
       ],
       "filters": [],
       "precedence": [],
-      "consumers": ["tools/src/mfm/enhancements.ts#runEnhancements"],
+      "consumers": [
+        "tools/src/mfm/enhancements.ts#runEnhancements"
+      ],
       "reason": "Each keyword is required together with the datasheet."
     },
     "/detachment_id": {
@@ -315,7 +341,9 @@
         "Fill-only: written when the repo authored no exclusion; a populated disagreement is surfaced for review, not overwritten."
       ],
       "precedence": [],
-      "consumers": ["tools/src/mfm/enhancements.ts#runEnhancements"],
+      "consumers": [
+        "tools/src/mfm/enhancements.ts#runEnhancements"
+      ],
       "reason": "Excluded-keyword edges resolve to repo labels and fill an empty exclusion_keywords; authored values are preserved."
     },
     "/exclusion_keywords/*": {
@@ -337,7 +365,9 @@
         "Fill-only: written when the repo authored no exclusion; a populated disagreement is surfaced for review, not overwritten."
       ],
       "precedence": [],
-      "consumers": ["tools/src/mfm/enhancements.ts#runEnhancements"],
+      "consumers": [
+        "tools/src/mfm/enhancements.ts#runEnhancements"
+      ],
       "reason": "Each excluded-keyword edge resolves to one repository keyword label."
     },
     "/required_ability_ids": {
@@ -362,7 +392,9 @@
       "precedence": [
         "RULES_TEXT_ELIGIBILITY (tools/src/mfm/enhancement-overrides.ts) replaces the field where the dump's rules text names an ability its rows omit."
       ],
-      "consumers": ["tools/src/mfm/enhancements.ts#runEnhancements"],
+      "consumers": [
+        "tools/src/mfm/enhancements.ts#runEnhancements"
+      ],
       "reason": "\"<KEYWORD> model with the Deep Strike ability only\": the bearer's datasheet must have these core abilities."
     },
     "/required_ability_ids/*": {
@@ -381,7 +413,9 @@
       ],
       "filters": [],
       "precedence": [],
-      "consumers": ["tools/src/mfm/enhancements.ts#runEnhancements"],
+      "consumers": [
+        "tools/src/mfm/enhancements.ts#runEnhancements"
+      ],
       "reason": "Each source relation names one core ability the bearer must have."
     },
     "/required_wargear_ids": {
@@ -444,7 +478,9 @@
     "/external_refs": {
       "provenance": "derived",
       "coverage": "implemented",
-      "sources": ["data.enhancement.id"],
+      "sources": [
+        "data.enhancement.id"
+      ],
       "joins": [],
       "transforms": [
         {
@@ -468,7 +504,9 @@
     "/external_refs/*": {
       "provenance": "derived",
       "coverage": "implemented",
-      "sources": ["data.enhancement.id"],
+      "sources": [
+        "data.enhancement.id"
+      ],
       "joins": [],
       "transforms": [
         {
@@ -476,8 +514,12 @@
           "operation": "Create one unique namespace/id pair."
         }
       ],
-      "filters": ["Only exact detachment-scoped enhancement matches."],
-      "precedence": ["Additive; exact duplicate pairs are ignored."],
+      "filters": [
+        "Only exact detachment-scoped enhancement matches."
+      ],
+      "precedence": [
+        "Additive; exact duplicate pairs are ignored."
+      ],
       "consumers": [
         "tools/src/mfm/external-refs.ts#runMfmExternalRefs",
         "tools/src/mfm/enhancements.ts#runEnhancements",
@@ -488,10 +530,14 @@
     "/external_refs/*/id": {
       "provenance": "direct",
       "coverage": "implemented",
-      "sources": ["data.enhancement.id"],
+      "sources": [
+        "data.enhancement.id"
+      ],
       "joins": [],
       "transforms": [],
-      "filters": ["Only exact detachment-scoped enhancement matches."],
+      "filters": [
+        "Only exact detachment-scoped enhancement matches."
+      ],
       "precedence": [],
       "consumers": [
         "tools/src/mfm/external-refs.ts#runMfmExternalRefs",
@@ -503,7 +549,9 @@
     "/external_refs/*/namespace": {
       "provenance": "derived",
       "coverage": "implemented",
-      "sources": ["data.enhancement.id"],
+      "sources": [
+        "data.enhancement.id"
+      ],
       "joins": [],
       "transforms": [
         {
@@ -523,7 +571,9 @@
     "/game_modes": {
       "provenance": "derived",
       "coverage": "partial",
-      "sources": ["data.enhancement.isCombatPatrol"],
+      "sources": [
+        "data.enhancement.isCombatPatrol"
+      ],
       "joins": [],
       "transforms": [
         {
@@ -546,7 +596,9 @@
     "/game_modes/*": {
       "provenance": "derived",
       "coverage": "partial",
-      "sources": ["data.enhancement.isCombatPatrol"],
+      "sources": [
+        "data.enhancement.isCombatPatrol"
+      ],
       "joins": [],
       "transforms": [
         {
@@ -569,7 +621,9 @@
     "/game_version": {
       "provenance": "derived",
       "coverage": "partial",
-      "sources": ["data.enhancement.basePointsCost"],
+      "sources": [
+        "data.enhancement.basePointsCost"
+      ],
       "joins": [],
       "transforms": [
         {
@@ -583,13 +637,17 @@
       "precedence": [
         "The reconciliation pass sets both game-version members to the current dump's dataslate."
       ],
-      "consumers": ["tools/src/mfm/enhancements.ts#runEnhancements"],
+      "consumers": [
+        "tools/src/mfm/enhancements.ts#runEnhancements"
+      ],
       "reason": "The game-version value is a repository confirmation stamp triggered by a matched MFM row, looked up from the dump's data_version, not a conversion of it."
     },
     "/game_version/dataslate": {
       "provenance": "derived",
       "coverage": "partial",
-      "sources": ["data.enhancement.basePointsCost"],
+      "sources": [
+        "data.enhancement.basePointsCost"
+      ],
       "joins": [],
       "transforms": [
         {
@@ -603,13 +661,17 @@
       "precedence": [
         "The reconciliation pass replaces the existing dataslate with the current dump's dataslate."
       ],
-      "consumers": ["tools/src/mfm/enhancements.ts#runEnhancements"],
+      "consumers": [
+        "tools/src/mfm/enhancements.ts#runEnhancements"
+      ],
       "reason": "This is repository confirmation metadata, not an implicit translation of the dump snapshot version."
     },
     "/game_version/edition": {
       "provenance": "derived",
       "coverage": "partial",
-      "sources": ["data.enhancement.basePointsCost"],
+      "sources": [
+        "data.enhancement.basePointsCost"
+      ],
       "joins": [],
       "transforms": [
         {
@@ -623,7 +685,9 @@
       "precedence": [
         "The reconciliation pass replaces the existing edition with its confirmed constant."
       ],
-      "consumers": ["tools/src/mfm/enhancements.ts#runEnhancements"],
+      "consumers": [
+        "tools/src/mfm/enhancements.ts#runEnhancements"
+      ],
       "reason": "This is repository confirmation metadata, not an implicit translation of the dump snapshot version."
     },
     "/id": {
@@ -700,13 +764,17 @@
       "precedence": [
         "Resolved MFM groups replace the field on matched entities and populate newly seeded matched-play entities."
       ],
-      "consumers": ["tools/src/mfm/enhancements.ts#runEnhancements"],
+      "consumers": [
+        "tools/src/mfm/enhancements.ts#runEnhancements"
+      ],
       "reason": "The nested field exactly represents the source model: AND within a required-keyword group and OR across groups."
     },
     "/keyword_restriction_groups/*": {
       "provenance": "derived",
       "coverage": "implemented",
-      "sources": ["data.enhancement_required_keyword_group.id"],
+      "sources": [
+        "data.enhancement_required_keyword_group.id"
+      ],
       "joins": [],
       "transforms": [
         {
@@ -714,9 +782,13 @@
           "operation": "Emit one nested list for each distinct non-empty source group."
         }
       ],
-      "filters": ["Empty and duplicate source groups are omitted."],
+      "filters": [
+        "Empty and duplicate source groups are omitted."
+      ],
       "precedence": [],
-      "consumers": ["tools/src/mfm/enhancements.ts#runEnhancements"],
+      "consumers": [
+        "tools/src/mfm/enhancements.ts#runEnhancements"
+      ],
       "reason": "Each nested list is one alternative bearer-eligibility conjunction."
     },
     "/keyword_restriction_groups/*/*": {
@@ -739,7 +811,9 @@
         "Do not emit any group when one of its source ids is unresolved."
       ],
       "precedence": [],
-      "consumers": ["tools/src/mfm/enhancements.ts#runEnhancements"],
+      "consumers": [
+        "tools/src/mfm/enhancements.ts#runEnhancements"
+      ],
       "reason": "Every member of one nested list is required together for that eligibility alternative."
     },
     "/keyword_restrictions": {
@@ -767,7 +841,9 @@
         "Fill-only: written when the repo authored none and exactly one source eligibility group exists; divergent alternatives are represented only by keyword_restriction_groups."
       ],
       "precedence": [],
-      "consumers": ["tools/src/mfm/enhancements.ts#runEnhancements"],
+      "consumers": [
+        "tools/src/mfm/enhancements.ts#runEnhancements"
+      ],
       "reason": "The flat field remains a backward-compatible single-group representation; the nested field is authoritative."
     },
     "/keyword_restrictions/*": {
@@ -790,26 +866,34 @@
         "Fill-only member of the legacy flat field; emitted only for a single source eligibility group."
       ],
       "precedence": [],
-      "consumers": ["tools/src/mfm/enhancements.ts#runEnhancements"],
+      "consumers": [
+        "tools/src/mfm/enhancements.ts#runEnhancements"
+      ],
       "reason": "Each member is required together in the one group representable by the legacy flat field."
     },
     "/max_targets": {
       "provenance": "direct",
       "coverage": "implemented",
-      "sources": ["data.enhancement.limit"],
+      "sources": [
+        "data.enhancement.limit"
+      ],
       "joins": [],
       "transforms": [],
       "filters": [],
       "precedence": [
         "The dump copy limit is authoritative and overwrites the authored value."
       ],
-      "consumers": ["tools/src/mfm/enhancements.ts#runEnhancements"],
+      "consumers": [
+        "tools/src/mfm/enhancements.ts#runEnhancements"
+      ],
       "reason": "MFM limit is the number of copies an enhancement may be taken; runEnhancements overwrites max_targets from it."
     },
     "/name": {
       "provenance": "direct",
       "coverage": "implemented",
-      "sources": ["data.enhancement.localisations.*.name"],
+      "sources": [
+        "data.enhancement.localisations.*.name"
+      ],
       "joins": [],
       "transforms": [
         {
@@ -830,7 +914,9 @@
     "/points_provisional": {
       "provenance": "derived",
       "coverage": "partial",
-      "sources": ["data.enhancement.basePointsCost"],
+      "sources": [
+        "data.enhancement.basePointsCost"
+      ],
       "joins": [],
       "transforms": [
         {
@@ -844,13 +930,17 @@
       "precedence": [
         "The reconciliation pass sets points_provisional to false after any matched row, including null Combat Patrol cost rows."
       ],
-      "consumers": ["tools/src/mfm/enhancements.ts#runEnhancements"],
+      "consumers": [
+        "tools/src/mfm/enhancements.ts#runEnhancements"
+      ],
       "reason": "The flag is repository confirmation state derived from a matching MFM enhancement, not a dump column."
     },
     "/upgrade_tag": {
       "provenance": "derived",
       "coverage": "implemented",
-      "sources": ["data.enhancement.enhancementType"],
+      "sources": [
+        "data.enhancement.enhancementType"
+      ],
       "joins": [],
       "transforms": [
         {
@@ -862,7 +952,9 @@
       "precedence": [
         "The GW enhancement classification is authoritative and overwrites the authored flag."
       ],
-      "consumers": ["tools/src/mfm/enhancements.ts#runEnhancements"],
+      "consumers": [
+        "tools/src/mfm/enhancements.ts#runEnhancements"
+      ],
       "reason": "The 11e upgrade class is exactly the dump's \"upgrade\" enhancementType; runEnhancements overwrites the authored flag from it."
     }
   },
@@ -872,35 +964,35 @@
       "candidate_pointer": null,
       "reason": "App sort position of an enhancement within its detachment (0..56).",
       "classification": "presentation",
-      "spread": "869 rows, 869 values (0 null/absent): number, 57 distinct, 0..56"
+      "spread": "871 rows, 871 values (0 null/absent): number, 57 distinct, 0..56"
     },
     {
       "source": "data.enhancement.isCombatPatrolDefault",
       "candidate_pointer": null,
       "reason": "Marks the enhancement the app preselects for 26 Combat Patrol detachments; the player may still choose another, so it does not change legality.",
       "classification": "presentation",
-      "spread": "869 rows, 869 values (0 null/absent): boolean false×843, true×26"
+      "spread": "871 rows, 871 values (0 null/absent): boolean false×844, true×27"
     },
     {
       "source": "data.enhancement.localisations.*.lore",
       "candidate_pointer": null,
       "reason": "Enhancement flavour text, GW prose kept in the dump.",
       "classification": "prose",
-      "spread": "869 rows, 3158 values (0 null/absent): string, 3145 distinct"
+      "spread": "871 rows, 3174 values (0 null/absent): string, 3161 distinct"
     },
     {
       "source": "data.enhancement.localisations.*.rules",
       "candidate_pointer": null,
       "reason": "Enhancement rules text; record-prose.ts reads it from the dump on demand and it is never copied into data.",
       "classification": "prose",
-      "spread": "869 rows, 3158 values (0 null/absent): string, 3114 distinct"
+      "spread": "871 rows, 3174 values (0 null/absent): string, 3130 distinct"
     },
     {
       "source": "data.enhancement.publicationId",
       "candidate_pointer": null,
       "reason": "game-mode.ts reads the publication's isCombatPatrol through the detachment; the enhancement's own copy adds no field.",
       "classification": "consumed-elsewhere",
-      "spread": "869 rows, 869 values (0 null/absent): string, 60 distinct"
+      "spread": "871 rows, 871 values (0 null/absent): string, 61 distinct"
     },
     {
       "source": "data.enhancement_bodyguard_group.enhancementId",

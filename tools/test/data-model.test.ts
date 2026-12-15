@@ -767,6 +767,7 @@ describe("collection integrity", () => {
     expect(tyranids?.raw.faction_rule_ids).toEqual([
       "synapse-tyranids",
       "shadow-in-the-warp-tyranids",
+      "strategic-commander-tyranids",
     ]);
 
     for (const ruleId of tyranids!.raw.faction_rule_ids) {

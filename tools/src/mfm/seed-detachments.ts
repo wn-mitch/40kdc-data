@@ -101,7 +101,7 @@ export interface CandidateDet {
   id: string;
   name: string;
   dp: number;
-  disposition: string;
+  disposition?: string;
   combatPatrol: boolean;
   enhancements: SeedEnhancement[];
 }
@@ -166,7 +166,7 @@ export function collectSeedDetachments(dump: MfmDump): CandidateDet[] {
 
     const dispUuid = detDisp.get(det.id)?.[0]?.forceDispositionId;
     const disposition = dispUuid ? dispOf.get(dispUuid) : undefined;
-    if (!disposition)
+    if (!disposition && !det.isCombatPatrol)
       throw new Error(
         `detachment "${name}" has no force disposition in the dump`,
       );
@@ -322,7 +322,7 @@ export function runSeedDetachments(
       enhancement_ids: enhancementIds,
       game_version: { ...confirmed },
       detachment_points: c.dp,
-      force_dispositions: [c.disposition],
+      force_dispositions: c.disposition ? [c.disposition] : [],
     };
     if (c.combatPatrol) detachment.game_modes = [...COMBAT_PATROL_ONLY];
     dets.push(detachment as unknown as IdRecord);

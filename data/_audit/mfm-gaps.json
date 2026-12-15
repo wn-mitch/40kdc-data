@@ -3,11 +3,25 @@
     "detachments": {
       "deathwatch": [
         "deathwatch-support"
+      ],
+      "tyranids": [
+        "assault-brood"
       ]
     },
     "enhancements": {
       "deathwatch": [
         "beacon-angelis-deathwatch-support-deathwatch"
+      ],
+      "tyranids": [
+        "cerebral-parasites-assault-brood-tyranids",
+        "hive-champions-upgrade-assault-brood-tyranids"
+      ]
+    },
+    "stratagems": {
+      "tyranids": [
+        "evasion-imperatives-assault-brood-tyranids",
+        "hardened-chitin-assault-brood-tyranids",
+        "shadow-stalkers-assault-brood-tyranids"
       ]
     },
     "units": {
@@ -36,6 +50,7 @@
         "astorath",
         "baal-predator",
         "blood-angels-captain",
+        "blood-angels-chaplain-with-jump-pack",
         "captain-raldeo",
         "chief-librarian-mephiston",
         "commander-dante",
@@ -111,6 +126,12 @@
         "wulfen",
         "wulfen-dreadnought",
         "wulfen-with-storm-shields"
+      ],
+      "tyranids": [
+        "assault-brood-biovore",
+        "assault-brood-genestealers",
+        "assault-brood-leader",
+        "assault-brood-tyrant-guard"
       ]
     },
     "weapons": {
@@ -133,6 +154,7 @@
         "grav-chutes",
         "haywire-mine-once-per-battle-per-unit",
         "helix-gauntlet",
+        "legionnaire-banner",
         "orbital-comms-array",
         "relic-shield",
         "shield-dome",
@@ -142,7 +164,6 @@
       ],
       "adeptus-custodes": [
         "praesidium-shield",
-        "tarsis-buckler",
         "vexilla"
       ],
       "adeptus-mechanicus": [
@@ -296,6 +317,7 @@
         "recon-drone",
         "shield-drone",
         "shield-generator",
+        "tidewall-defence-platform",
         "transport-bay",
         "weapon-support-system"
       ],
@@ -314,8 +336,26 @@
       ]
     }
   },
-  "data_version": 995,
+  "data_version": 1008,
   "modes": {
+    "detachments": {
+      "tyranids": {
+        "assault-brood": "combat-patrol"
+      }
+    },
+    "enhancements": {
+      "tyranids": {
+        "cerebral-parasites-assault-brood-tyranids": "combat-patrol",
+        "hive-champions-upgrade-assault-brood-tyranids": "combat-patrol"
+      }
+    },
+    "stratagems": {
+      "tyranids": {
+        "evasion-imperatives-assault-brood-tyranids": "combat-patrol",
+        "hardened-chitin-assault-brood-tyranids": "combat-patrol",
+        "shadow-stalkers-assault-brood-tyranids": "combat-patrol"
+      }
+    },
     "units": {
       "black-templars": {
         "emperors-champion-vedrenn": "combat-patrol",
@@ -339,6 +379,12 @@
         "askars-wolfpack-wolf-guard-terminators": "combat-patrol",
         "askars-wolfpack-wulfen": "combat-patrol",
         "fyrri-askar": "combat-patrol"
+      },
+      "tyranids": {
+        "assault-brood-biovore": "combat-patrol",
+        "assault-brood-genestealers": "combat-patrol",
+        "assault-brood-leader": "combat-patrol",
+        "assault-brood-tyrant-guard": "combat-patrol"
       }
     }
   }

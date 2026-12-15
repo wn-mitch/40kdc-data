@@ -65,7 +65,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -161,7 +161,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -257,7 +257,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -358,7 +358,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -464,7 +464,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -559,7 +559,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -672,11 +672,12 @@
         "value": 5
       },
       "harbingers-of-dread-chaos-knights",
-      "super-heavy-walker-chaos-knights"
+      "super-heavy-walker-chaos-knights",
+      "strategic-commander-chaos-knights"
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -781,11 +782,12 @@
         "value": 5
       },
       "harbingers-of-dread-chaos-knights",
-      "super-heavy-walker-chaos-knights"
+      "super-heavy-walker-chaos-knights",
+      "strategic-commander-chaos-knights"
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -879,11 +881,12 @@
         "value": 5
       },
       "harbingers-of-dread-chaos-knights",
-      "super-heavy-walker-chaos-knights"
+      "super-heavy-walker-chaos-knights",
+      "strategic-commander-chaos-knights"
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -978,11 +981,12 @@
         "value": 5
       },
       "harbingers-of-dread-chaos-knights",
-      "super-heavy-walker-chaos-knights"
+      "super-heavy-walker-chaos-knights",
+      "strategic-commander-chaos-knights"
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1041,7 +1045,8 @@
       "Acastus",
       "Knight Porphyrion",
       "Frame",
-      "Chaos Acastus Knight Porphyrion"
+      "Chaos Acastus Knight Porphyrion",
+      "Character"
     ],
     "faction_keywords": [
       "Chaos Knights"
@@ -1076,11 +1081,13 @@
         "value": 5
       },
       "harbingers-of-dread-chaos-knights",
-      "super-heavy-walker-chaos-knights"
+      "super-heavy-walker-chaos-knights",
+      "a-class-of-their-own-chaos-knights",
+      "strategic-commander-chaos-knights"
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1173,11 +1180,12 @@
         "value": 5
       },
       "harbingers-of-dread-chaos-knights",
-      "super-heavy-walker-chaos-knights"
+      "super-heavy-walker-chaos-knights",
+      "strategic-commander-chaos-knights"
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1236,7 +1244,8 @@
       "Acastus",
       "Knight Asterius",
       "Frame",
-      "Chaos Acastus Knight Asterius"
+      "Chaos Acastus Knight Asterius",
+      "Character"
     ],
     "faction_keywords": [
       "Chaos Knights"
@@ -1269,11 +1278,13 @@
         "value": 5
       },
       "harbingers-of-dread-chaos-knights",
-      "super-heavy-walker-chaos-knights"
+      "super-heavy-walker-chaos-knights",
+      "a-class-of-their-own-chaos-knights",
+      "strategic-commander-chaos-knights"
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1367,11 +1378,12 @@
         "value": 5
       },
       "harbingers-of-dread-chaos-knights",
-      "super-heavy-walker-chaos-knights"
+      "super-heavy-walker-chaos-knights",
+      "strategic-commander-chaos-knights"
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1463,11 +1475,12 @@
         "value": 5
       },
       "harbingers-of-dread-chaos-knights",
-      "super-heavy-walker-chaos-knights"
+      "super-heavy-walker-chaos-knights",
+      "strategic-commander-chaos-knights"
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1561,11 +1574,12 @@
         "value": 5
       },
       "harbingers-of-dread-chaos-knights",
-      "super-heavy-walker-chaos-knights"
+      "super-heavy-walker-chaos-knights",
+      "strategic-commander-chaos-knights"
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1661,11 +1675,12 @@
         "value": 5
       },
       "harbingers-of-dread-chaos-knights",
-      "super-heavy-walker-chaos-knights"
+      "super-heavy-walker-chaos-knights",
+      "strategic-commander-chaos-knights"
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1705,13 +1720,13 @@
     "points": [
       {
         "models": 1,
-        "cost": 390,
+        "cost": 400,
         "unit_count_min": 1,
         "unit_count_max": 1
       },
       {
         "models": 1,
-        "cost": 410,
+        "cost": 420,
         "unit_count_min": 2,
         "unit_count_max": null
       }
@@ -1763,11 +1778,12 @@
         "value": 5
       },
       "harbingers-of-dread-chaos-knights",
-      "super-heavy-walker-chaos-knights"
+      "super-heavy-walker-chaos-knights",
+      "strategic-commander-chaos-knights"
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1863,11 +1879,12 @@
         "value": 5
       },
       "harbingers-of-dread-chaos-knights",
-      "super-heavy-walker-chaos-knights"
+      "super-heavy-walker-chaos-knights",
+      "strategic-commander-chaos-knights"
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,
@@ -1963,11 +1980,12 @@
         "value": 5
       },
       "harbingers-of-dread-chaos-knights",
-      "super-heavy-walker-chaos-knights"
+      "super-heavy-walker-chaos-knights",
+      "strategic-commander-chaos-knights"
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "is_legend": false,
     "points_provisional": false,

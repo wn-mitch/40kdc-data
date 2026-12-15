@@ -114,6 +114,20 @@ describe("resolved terrain piece render keys", () => {
   });
 });
 
+describe("diagramModel composed feature categories", () => {
+  const ds = Dataset.embedded();
+
+  it("populates dense/light categories for composed features", () => {
+    const layout = ds.terrainLayouts.get("bm-disrupt-vs-assets-01")!;
+    const { pieces, pieceCategories } = diagramModel(ds, layout);
+    const features = pieces.filter((p) => p.piece_type === "feature");
+    expect(features.length).toBeGreaterThan(0);
+    for (const f of features) {
+      expect(["dense", "light"]).toContain(pieceCategories.get(f.id ?? ""));
+    }
+  });
+});
+
 describe("placeGuideLabels", () => {
   const disjoint = (a: PlacedLabel, b: PlacedLabel): boolean =>
     Math.abs(a.x - b.x) >= (a.w + b.w) / 2 || Math.abs(a.y - b.y) >= (a.h + b.h) / 2;

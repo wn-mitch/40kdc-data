@@ -19,6 +19,7 @@ export interface GameVersion {
 export const DATASLATE_BY_DATA_VERSION: Readonly<Record<number, string>> = Object.freeze({
   963: "2026-09-30",
   995: "2026-10-14",
+  1008: "2026-12-09",
 });
 
 /** The slate a record falls back to when its dump verification fails. */

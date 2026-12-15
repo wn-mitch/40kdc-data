@@ -22,7 +22,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -213,7 +213,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -608,7 +608,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -732,7 +732,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -940,7 +940,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -1065,7 +1065,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -1151,7 +1151,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -1285,7 +1285,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -1325,11 +1325,11 @@
           "items": [
             {
               "id": "close-combat-weapon-noise-marines",
-              "count": 4
+              "count": 5
             },
             {
               "id": "sonic-blaster",
-              "count": 4
+              "count": 5
             }
           ]
         }
@@ -1490,13 +1490,13 @@
           "model": "Noise Marine",
           "id": "close-combat-weapon-noise-marines",
           "input": "stepper",
-          "default": 4
+          "default": 5
         },
         {
           "model": "Noise Marine",
           "id": "sonic-blaster",
           "input": "stepper",
-          "default": 4
+          "default": 5
         }
       ],
       "uniform": []
@@ -1590,7 +1590,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -1919,7 +1919,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -2117,7 +2117,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -2209,7 +2209,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -2313,7 +2313,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -2418,7 +2418,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -2559,7 +2559,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -2795,7 +2795,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -2922,7 +2922,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -3035,7 +3035,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -3142,7 +3142,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -3284,7 +3284,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -3388,7 +3388,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -3629,7 +3629,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "loadout": {
       "stock": [
@@ -3788,7 +3788,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "loadout": {
       "stock": [
@@ -4008,7 +4008,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -4149,7 +4149,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
@@ -4320,7 +4320,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "2026-10-14"
+      "dataslate": "2026-12-09"
     },
     "tiers": [
       {
