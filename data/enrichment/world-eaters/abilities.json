@@ -9720,7 +9720,11 @@
         "owner": "enemy"
       }
     },
-    "source_digest": "ad3dec5b144932b9b22f1dcca321cbb27e19a99277ba5f4c841cd12bcda83f6c"
+    "source_digest": "ad3dec5b144932b9b22f1dcca321cbb27e19a99277ba5f4c841cd12bcda83f6c",
+    "usage": {
+      "frequency": "once-per-turn",
+      "per": "unit"
+    }
   },
   {
     "ability_id": "fearsome-presence-frenzied-reavers-world-eaters",

@@ -7667,12 +7667,13 @@ Add 1 to the Strength characteristic of melee weapons equipped by models in this
         </profile>
         <profile name="Teleport Homer" id="b50c-e320-5940-811c" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">At the start of the battle, you can use this ability: place a teleport homer token marker.
-When you target this unit with the Rapid Ingress Stratagem, you can use this ability, for this activation:
-  - Reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.
-  - This unit must be set up on the battlefield within 3" of a teleport homer token marker more than 8" away from all enemy models.
-  - Remove that teleport homer token marker from the battlefield.
-Each time an enemy unit ends a move, while the triggering unit is within 1" of a teleport homer token marker, remove that teleport homer token marker from the battlefield.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Once per battle per unit:
+  - At the start of the battle, you can use this ability: place a teleport homer token marker.
+  - When you target this unit with the Rapid Ingress Stratagem, you can use this ability, for this activation:
+    - Reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.
+    - This unit must be set up on the battlefield within 3" of a teleport homer token marker more than 8" away from all enemy models.
+    - Remove that teleport homer token marker from the battlefield.
+  - Each time an enemy unit ends a move, while the triggering unit is within 1" of a teleport homer token marker, remove that teleport homer token marker from the battlefield.</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -12584,7 +12585,7 @@ For Transport capacity, each Cenobyte Servitor model occupies 0 model spaces.</c
         </profile>
         <profile name="Martial Honour" id="a0ff-a59a-e11a-d474" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">If this unit has destroyed one or more enemy units with melee attacks this phase, for the rest of the battle, you can improve this model's Objective Control characteristic by 5.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Once per battle per unit, if this unit has destroyed one or more enemy units with melee attacks this phase, for the rest of the battle, you can improve this model's Objective Control characteristic by 5.</characteristic>
           </characteristics>
         </profile>
         <profile name="Vengeful Exhortation" id="5f78-52fe-ffbb-6792" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
@@ -13972,7 +13973,7 @@ While this unit is not within 6" of a friendly BLOOD ANGELS CHARACTER unit or wh
         </profile>
         <profile name="Narthecium (Once per turn, per unit)" id="c902-b9ca-b479-6ae6" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">During your Command phase, this unit regains up to D3+1 lost wounds.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Once per turn per unit, during your Command phase, this unit regains up to D3+1 lost wounds.</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -15422,7 +15423,7 @@ While this unit is not within 6" of a friendly BLOOD ANGELS CHARACTER unit or wh
         </profile>
         <profile name="Finest Hour" id="e09e-4548-5c9a-b71f" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">When this unit is selected to fight, you can use this ability, during the Fight phase, until the end of the phase:
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">When this unit is selected to fight, you can use this ability, once per battle per unit, during the Fight phase, until the end of the phase:
   - Improve the Attacks characteristic of melee weapons equipped by this model by 3.
   - Melee weapons equipped by this model gain [DEVASTATING WOUNDS].</characteristic>
           </characteristics>
@@ -19956,7 +19957,7 @@ Against melee attacks, subtract 1 from the attacking unit's Hit rolls.</characte
         </profile>
         <profile name="Storm of Vengeance" id="32fa-3906-0008-b012" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">After an enemy unit shoots, you can use this ability, during your opponent's Shooting phase, if the triggering unit has destroyed one or more friendly DARK ANGELS units with those attacks within 6" of this unit, until the end of the phase:
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">After an enemy unit shoots, you can use this ability, once per turn per unit, during your opponent's Shooting phase, if the triggering unit has destroyed one or more friendly DARK ANGELS units with those attacks within 6" of this unit, until the end of the phase:
   - While making normal shooting attacks, this unit is eligible to shoot.
   - While making normal shooting attacks, this unit must target the triggering unit with ranged attacks.</characteristic>
           </characteristics>
@@ -20652,12 +20653,13 @@ This unit cannot be targeted with the Tactical Dreadnought Fortitude Terminator 
         </profile>
         <profile name="Teleport Homer" id="592d-f628-1ee5-a1b8" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">At the start of the battle, you can use this ability: place a teleport homer token marker.
-When you target this unit with the Rapid Ingress Stratagem, you can use this ability, for this activation:
-  - Reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.
-  - This unit must be set up on the battlefield within 3" of a teleport homer token marker more than 8" away from all enemy models.
-  - Remove that teleport homer token marker from the battlefield.
-Each time an enemy unit ends a move, while the triggering unit is within 1" of a teleport homer token marker, remove that teleport homer token marker from the battlefield.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Once per battle per unit:
+  - At the start of the battle, you can use this ability: place a teleport homer token marker.
+  - When you target this unit with the Rapid Ingress Stratagem, you can use this ability, for this activation:
+    - Reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.
+    - This unit must be set up on the battlefield within 3" of a teleport homer token marker more than 8" away from all enemy models.
+    - Remove that teleport homer token marker from the battlefield.
+  - Each time an enemy unit ends a move, while the triggering unit is within 1" of a teleport homer token marker, remove that teleport homer token marker from the battlefield.</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -22653,7 +22655,7 @@ When you target this unit with the Heroic Intervention Stratagem, if this unit c
         </profile>
         <profile name="Unstoppable Champion" id="b754-129e-4bfd-dc35" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">At the end of each phase, if this model was destroyed this phase (one or more times), roll one D6: on a 2+, this model can be set up on the battlefield as close as possible to where it was destroyed and not within Engagement Range of any enemy units, with 3 wounds remaining.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">At the end of each phase, if this model was destroyed this phase (one or more times), once per battle per army, roll one D6: on a 2+, this model can be set up on the battlefield as close as possible to where it was destroyed and not within Engagement Range of any enemy units, with 3 wounds remaining.</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -31094,9 +31096,10 @@ When this unit is selected to make an Advance move:
         </profile>
         <profile name="Blackwing Mantle" id="fae0-51b2-bc96-0478" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">You can use this ability: This unit is eligible to be targeted with the Heroic Intervention Stratagem even if it has already been targeted with that Stratagem this phase.
-Reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.
-This unit's Heroic Intervention ability has no limit on its number of uses, and this use does not count toward that ability's limit for other units.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Once per phase per army, you can use this ability:
+  - This unit is eligible to be targeted with the Heroic Intervention Stratagem even if it has already been targeted with that Stratagem this phase.
+  - Reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.
+  - This unit's Heroic Intervention ability has no limit on its number of uses, and this use does not count toward that ability's limit for other units.</characteristic>
           </characteristics>
         </profile>
         <profile name="Master of Shadows" id="9fde-fa20-7419-19c1" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
@@ -31425,7 +31428,7 @@ You can:
         </profile>
         <profile name="Rampart" id="5ae3-4461-f21d-bd59" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">At the start of each phase, you can use this ability, until the end of the phase, this model has a 2+ invulnerable save.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">At the start of each phase, you can use this ability, once per battle per army, until the end of the phase, this model has a 2+ invulnerable save.</characteristic>
           </characteristics>
         </profile>
         <profile name="Deep Strike" id="2655-9e51-3173-4867" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
@@ -31533,12 +31536,13 @@ You can:
         </profile>
         <profile name="Teleport Homer" id="67c4-6226-cbf4-9723" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">At the start of the battle, you can use this ability: place a teleport homer token marker.
-When you target this unit with the Rapid Ingress Stratagem, you can use this ability, for this activation:
-  - Reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.
-  - This unit must be set up on the battlefield within 3" of a teleport homer token marker more than 8" away from all enemy models.
-  - Remove that teleport homer token marker from the battlefield.
-Each time an enemy unit ends a move, while the triggering unit is within 1" of a teleport homer token marker, remove that teleport homer token marker from the battlefield.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Once per battle per unit:
+  - At the start of the battle, you can use this ability: place a teleport homer token marker.
+  - When you target this unit with the Rapid Ingress Stratagem, you can use this ability, for this activation:
+    - Reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.
+    - This unit must be set up on the battlefield within 3" of a teleport homer token marker more than 8" away from all enemy models.
+    - Remove that teleport homer token marker from the battlefield.
+  - Each time an enemy unit ends a move, while the triggering unit is within 1" of a teleport homer token marker, remove that teleport homer token marker from the battlefield.</characteristic>
           </characteristics>
         </profile>
         <profile name="Terminatus Assault" id="dedb-4dec-f88a-bab8" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
@@ -31843,7 +31847,7 @@ Each time an enemy unit ends a move, while the triggering unit is within 1" of a
       <profiles>
         <profile name="Bladeguard" id="aefe-2742-7b0d-da83" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">When this unit is selected to fight, you can use this ability or when an enemy unit targets this unit, you can use this ability, during the Fight phase, until the end of the phase:
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">When this unit is selected to fight, you can use this ability or when an enemy unit targets this unit, you can use this ability, once per turn per unit, during the Fight phase, until the end of the phase:
   Choose one of the following:
     - Add 1 to this unit's Hit rolls with melee weapons.
     - Subtract 1 from the attacking unit's Hit rolls.</characteristic>
@@ -32092,10 +32096,11 @@ Each time an enemy unit ends a move, while the triggering unit is within 1" of a
       <profiles>
         <profile name="Sentinel Protocols" id="9362-b1a1-b3a6-4052" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">You can use this ability: This unit is eligible to be targeted with the Fire Overwatch Stratagem even if it has already been targeted with that Stratagem this phase.
-While making snap shooting attacks:
-  - For this activation, this unit's Hit rolls succeed only on an unmodified 4+.
-This unit's Fire Overwatch ability has no limit on its number of uses, and this use does not count toward that ability's limit for other units.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Once per phase per unit, you can use this ability:
+  - This unit is eligible to be targeted with the Fire Overwatch Stratagem even if it has already been targeted with that Stratagem this phase.
+  - While making snap shooting attacks:
+    - For this activation, this unit's Hit rolls succeed only on an unmodified 4+.
+  - This unit's Fire Overwatch ability has no limit on its number of uses, and this use does not count toward that ability's limit for other units.</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -35546,9 +35551,10 @@ Add 1 to this unit's Hazard rolls with Plasma pistol weapons.</characteristic>
         </profile>
         <profile name="Brutalis Charge" id="edcb-4fde-8e1d-34b4" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">You can use this ability: This unit is eligible to be targeted with the Crushing Impact Stratagem even if it has already been targeted with that Stratagem this phase.
-Reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.
-This unit's Crushing Impact ability has no limit on its number of uses, and this use does not count toward that ability's limit for other units.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Once per phase per unit, you can use this ability:
+  - This unit is eligible to be targeted with the Crushing Impact Stratagem even if it has already been targeted with that Stratagem this phase.
+  - Reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.
+  - This unit's Crushing Impact ability has no limit on its number of uses, and this use does not count toward that ability's limit for other units.</characteristic>
           </characteristics>
         </profile>
         <profile name="Deadly Demise" id="a019-054f-30a3-103a" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
@@ -36192,7 +36198,7 @@ You can:
         </profile>
         <profile name="Demi-company Commander (Once per turn, per unit)" id="76d5-a00a-6c61-757a" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Each time a friendly CAPTAIN unit uses Strategic Acumen, you can use this ability, until the start of your next Command phase, the Combat Doctrines option the triggering use selected is active for that unit (and no other option is).</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Each time a friendly CAPTAIN unit uses Strategic Acumen, you can use this ability, once per turn per unit, until the start of your next Command phase, the Combat Doctrines option the triggering use selected is active for that unit (and no other option is).</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -37352,7 +37358,7 @@ While the Assault Doctrine option of Combat Doctrines is active, melee weapons e
         </profile>
         <profile name="Righteous Fury (Once per battle, per army)" id="306b-d75e-2c84-105d" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">During the Fight phase, until the end of the phase:
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Once per battle per army, during the Fight phase, until the end of the phase:
   - Improve the Strength characteristic of melee weapons equipped by models in this unit by 1.
   - After this unit resolves its attacks, you can use this ability:
     Choose one of the following:
@@ -38623,7 +38629,7 @@ While the Assault Doctrine option of Combat Doctrines is active, melee weapons e
         </profile>
         <profile name="Knight Champion of Macragge" id="ea39-8ef3-869c-e77d" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Each time an enemy unit ends a move, during your opponent's Movement phase, while the triggering unit is within 8" of this unit and this unit is unengaged, until the end of the phase:
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Each time an enemy unit ends a move, once per phase per army, during your opponent's Movement phase, while the triggering unit is within 8" of this unit and this unit is unengaged, until the end of the phase:
   - This unit can make a Normal move.
   - This unit can move up to 6", during its Normal moves.</characteristic>
           </characteristics>
@@ -39767,7 +39773,7 @@ While the Assault Doctrine option of Combat Doctrines is active, melee weapons e
         </profile>
         <profile name="Evade and Survive" id="562e-0501-3ae9-2784" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Each time an enemy unit ends a move, during your opponent's Movement phase, while the triggering unit is within 8" of this unit and this unit is unengaged, this unit can make a Normal move of up to D3+3".</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Each time an enemy unit ends a move, once per phase per unit, during your opponent's Movement phase, while the triggering unit is within 8" of this unit and this unit is unengaged, this unit can make a Normal move of up to D3+3".</characteristic>
           </characteristics>
         </profile>
         <profile name="Stealth" id="cb24-7048-a42c-f893" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
@@ -39792,7 +39798,7 @@ While the Assault Doctrine option of Combat Doctrines is active, melee weapons e
         </profile>
         <profile name="Priority Target Identified (Once per battle, per unit)" id="bc3e-5aa2-28d7-753f" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">During your Command phase, until the end of the turn, you can use this ability:
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Once per battle per unit, during your Command phase, until the end of the turn, you can use this ability:
   - One visible terrain area is Identified.
   - While an enemy unit is within a terrain area tagged identified, add 3" to that unit's detection range.</characteristic>
           </characteristics>
@@ -39869,7 +39875,7 @@ While the Assault Doctrine option of Combat Doctrines is active, melee weapons e
       <profiles>
         <profile name="Haywire Mine" id="ff8b-42c4-46ea-738d" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">During your Shooting phase, you can use this ability:
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Once per battle per unit, during your Shooting phase, you can use this ability:
   - Select one enemy unit visible to this model that is within 6" of this unit:
     - Roll one D6: on a 2+, unless the selected unit has the VEHICLE keyword, that unit suffers D3 mortal wounds; if the selected unit has the VEHICLE keyword, that unit suffers 2D3 mortal wounds.</characteristic>
           </characteristics>
@@ -39881,7 +39887,7 @@ While the Assault Doctrine option of Combat Doctrines is active, melee weapons e
         </profile>
         <profile name="Divinator-class Auspexes (Once per phase, per unit)" id="6517-4a20-6203-7183" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">When a friendly ADEPTUS ASTARTES unit is selected to shoot, you can use this ability, during your Shooting phase, until the end of the phase:
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">When a friendly ADEPTUS ASTARTES unit is selected to shoot, you can use this ability, once per phase per unit, during your Shooting phase, until the end of the phase:
   - Select one enemy unit within 18" of this unit visible to this model:
     - That unit is designated as Auspex Scanned.
     - While the target is designated as Auspex Scanned, while making ranged attacks, if the target unit is the same unit as the selected unit, you can re-roll Hit rolls of 1.</characteristic>
@@ -41704,7 +41710,7 @@ While the Assault Doctrine option of Combat Doctrines is active, melee weapons e
         </profile>
         <profile name="Finest Hour" id="ac43-2b85-16f0-abfd" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">When this unit is selected to fight, you can use this ability, during the Fight phase, until the end of the phase:
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">When this unit is selected to fight, you can use this ability, once per battle per unit, during the Fight phase, until the end of the phase:
   - Improve the Attacks characteristic of melee weapons equipped by this model by 3.
   - Melee weapons equipped by this model gain [DEVASTATING WOUNDS].</characteristic>
           </characteristics>
@@ -42104,8 +42110,9 @@ While the Assault Doctrine option of Combat Doctrines is active, melee weapons e
         </profile>
         <profile name="Tactical Fluidity (Once per battle round, per unit)" id="ff9f-42fb-ddc9-cbfb" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">After this unit resolves its attacks, during your Shooting phase, while this unit is unengaged, this unit can make a Normal move of up to D6".
-At the end of your opponent's Fight phase, while this unit is engaged, this unit can Fall Back up to 6".</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Once per battle round per unit:
+  - After this unit resolves its attacks, during your Shooting phase, while this unit is unengaged, this unit can make a Normal move of up to D6".
+  - At the end of your opponent's Fight phase, while this unit is engaged, this unit can Fall Back up to 6".</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -43689,9 +43696,10 @@ Each time this unit uses action, this unit is eligible to shoot even if it is pe
         </profile>
         <profile name="Veiling Smoke (Once per phase, per unit)" id="cc0c-7526-2197-4da9" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">You can use this ability: This unit is eligible to be targeted with the Smokescreen Stratagem even if it has already been targeted with that Stratagem this phase.
-Reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.
-This unit's Smokescreen ability has no limit on its number of uses, and this use does not count toward that ability's limit for other units.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Once per phase per unit, you can use this ability:
+  - This unit is eligible to be targeted with the Smokescreen Stratagem even if it has already been targeted with that Stratagem this phase.
+  - Reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.
+  - This unit's Smokescreen ability has no limit on its number of uses, and this use does not count toward that ability's limit for other units.</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -44664,7 +44672,7 @@ Subtract 3" from this unit's detection range.</characteristic>
         </profile>
         <profile name="Demi-company Commander (Once per turn, per unit)" id="676c-3c70-7428-7c5f" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Each time a friendly CAPTAIN unit uses Strategic Acumen, you can use this ability, until the start of your next Command phase, the Combat Doctrines option the triggering use selected is active for that unit (and no other option is).</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Each time a friendly CAPTAIN unit uses Strategic Acumen, you can use this ability, once per turn per unit, until the start of your next Command phase, the Combat Doctrines option the triggering use selected is active for that unit (and no other option is).</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -45074,7 +45082,7 @@ Subtract 3" from this unit's detection range.</characteristic>
         </profile>
         <profile name="Spiritual Leader" id="06aa-84f5-0fcd-67fa" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">At the start of each phase, you can use this ability, select one friendly ADEPTUS ASTARTES unit that is Battle-shocked and within 6" of this model. That unit is no longer Battle-shocked.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">At the start of each phase, you can use this ability, once per battle round per unit, select one friendly ADEPTUS ASTARTES unit that is Battle-shocked and within 6" of this model. That unit is no longer Battle-shocked.</characteristic>
           </characteristics>
         </profile>
         <profile name="Litany of Hate" id="7ce2-3ce1-990f-fd08" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
@@ -46940,7 +46948,7 @@ Subtract 3" from this unit's detection range.</characteristic>
       <profiles>
         <profile name="Predatory Instinct" id="85da-e102-97d9-18a8" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Each time an enemy unit ends a move, during your opponent's Movement phase, while the triggering unit is within 8" of this unit and this unit is unengaged, this unit can make a Normal move of up to D6".</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Each time an enemy unit ends a move, once per battle round per unit, during your opponent's Movement phase, while the triggering unit is within 8" of this unit and this unit is unengaged, this unit can make a Normal move of up to D6".</characteristic>
           </characteristics>
         </profile>
         <profile name="Hunting Hounds" id="5102-a37d-4d61-63de" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
@@ -50000,7 +50008,7 @@ You can:
         </profile>
         <profile name="Ancient Tactician" id="ef45-5871-55c0-b16d" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Each time you target this unit with a Stratagem, reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Each time you target this unit with a Stratagem, once per turn per army, reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.</characteristic>
           </characteristics>
         </profile>
         <profile name="Legendary Tenacity" id="fe21-ae2f-1bac-5782" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
@@ -64093,7 +64101,7 @@ When this unit is selected to fight, you can use this ability, once per battle p
       <profiles>
         <profile name="Haywire Mine" id="3894-1ae9-1187-a863" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">During your Shooting phase:
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Once per battle per unit, during your Shooting phase:
   - Select up to one enemy unit within 6" of this unit visible to this model:
     - Roll one D6: on a 2+, unless the selected unit has the VEHICLE keyword, that unit suffers D3 mortal wounds; if the selected unit has the VEHICLE keyword, that unit suffers 2D3 mortal wounds.</characteristic>
           </characteristics>

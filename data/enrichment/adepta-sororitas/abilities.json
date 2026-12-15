@@ -9932,7 +9932,12 @@
       },
       "optional": true
     },
-    "source_digest": "e817d9dd3c8da5cef5e8020d85ecece21f49049acb92b82422f83ca503989358"
+    "source_digest": "e817d9dd3c8da5cef5e8020d85ecece21f49049acb92b82422f83ca503989358",
+    "usage": {
+      "frequency": "n-per-battle",
+      "count": 1,
+      "per": "unit"
+    }
   },
   {
     "ability_id": "damaged-1-6-wounds-remaining-adepta-sororitas",
@@ -10088,7 +10093,11 @@
       },
       "optional": true
     },
-    "source_digest": "093b73d7899a1f76ac1f5532edc49ef446e8fb91d3a35a141c0a4761014bb1e0"
+    "source_digest": "093b73d7899a1f76ac1f5532edc49ef446e8fb91d3a35a141c0a4761014bb1e0",
+    "usage": {
+      "frequency": "once-per-turn",
+      "per": "unit"
+    }
   },
   {
     "ability_id": "extremis-trigger-word-sanctuary-guardians-arco-flagellants-adepta-sororitas",

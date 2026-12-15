@@ -2917,6 +2917,10 @@
         "owner": "enemy"
       },
       "optional": true
+    },
+    "usage": {
+      "frequency": "once-per-turn",
+      "per": "unit"
     }
   },
   {
@@ -3939,7 +3943,12 @@
       "duration": "permanent"
     },
     "behavior": "reactive",
-    "source_digest": "366e36491dee4900ac413d56653dc02c5441f5c62c8ff3fe4c0161df9c1429c6"
+    "source_digest": "366e36491dee4900ac413d56653dc02c5441f5c62c8ff3fe4c0161df9c1429c6",
+    "usage": {
+      "frequency": "n-per-battle",
+      "count": 1,
+      "per": "unit"
+    }
   },
   {
     "ability_id": "vowed-target-dark-angels",

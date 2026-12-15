@@ -298,7 +298,12 @@
         }
       }
     },
-    "faction_id": "agents-of-the-imperium"
+    "faction_id": "agents-of-the-imperium",
+    "usage": {
+      "frequency": "n-per-battle",
+      "count": 1,
+      "per": "army"
+    }
   },
   {
     "ability_id": "rapid-deployment-agents-of-the-imperium",
@@ -4797,7 +4802,12 @@
       },
       "optional": true
     },
-    "faction_id": "agents-of-the-imperium"
+    "faction_id": "agents-of-the-imperium",
+    "usage": {
+      "frequency": "n-per-battle",
+      "count": 1,
+      "per": "unit"
+    }
   },
   {
     "ability_id": "tome-skull-inquisitors-hand-inquisitorial-agents-agents-of-the-imperium",
@@ -5004,7 +5014,12 @@
       },
       "optional": true
     },
-    "faction_id": "agents-of-the-imperium"
+    "faction_id": "agents-of-the-imperium",
+    "usage": {
+      "frequency": "n-per-battle",
+      "count": 1,
+      "per": "unit"
+    }
   },
   {
     "ability_id": "holy-hatred-preacher-teguen-agents-of-the-imperium",

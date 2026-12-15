@@ -1223,7 +1223,11 @@
         "object": "this-unit",
         "optional": true
       }
-    ]
+    ],
+    "usage": {
+      "frequency": "once-per-turn",
+      "per": "unit"
+    }
   },
   {
     "ability_id": "bio-minefield-tyranids",
@@ -7105,7 +7109,11 @@
         "owner": "enemy"
       }
     },
-    "faction_id": "tyranids"
+    "faction_id": "tyranids",
+    "usage": {
+      "frequency": "once-per-phase",
+      "per": "unit"
+    }
   },
   {
     "ability_id": "pouncing-leap-vardenghast-swarm-von-ryans-leapers-tyranids",
@@ -7164,7 +7172,11 @@
     "ability_type": "unit",
     "behavior": "activated",
     "faction_id": "tyranids",
-    "optional": true
+    "optional": true,
+    "usage": {
+      "frequency": "once-per-turn",
+      "per": "unit"
+    }
   },
   {
     "ability_id": "ablative-carapace-assimilation-swarm-tyranids",
@@ -7770,7 +7782,12 @@
         "optional": true
       }
     ],
-    "source_digest": "829c1bad64132cf4a91e274da48152c84966d17ff96b3799a1671f26a09933bd"
+    "source_digest": "829c1bad64132cf4a91e274da48152c84966d17ff96b3799a1671f26a09933bd",
+    "usage": {
+      "frequency": "n-per-battle",
+      "count": 1,
+      "per": "unit"
+    }
   },
   {
     "ability_id": "biophagic-flow-aura-assimilation-swarm-tyranids",

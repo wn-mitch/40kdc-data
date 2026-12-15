@@ -7305,7 +7305,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "When this unit is selected to fight, you can use this ability or when an enemy unit targets this unit, you can use this ability, during the Fight phase, until the end of the phase:\n  Choose one of the following:\n    - Improve the Strength characteristic of melee weapons equipped by models in this unit by 1.\n    - Add 1 to this unit's Toughness characteristic.",
+                "$text": "When this unit is selected to fight, you can use this ability or when an enemy unit targets this unit, you can use this ability, once per turn per unit, during the Fight phase, until the end of the phase:\n  Choose one of the following:\n    - Improve the Strength characteristic of melee weapons equipped by models in this unit by 1.\n    - Add 1 to this unit's Toughness characteristic.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]

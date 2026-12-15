@@ -210,7 +210,12 @@
     ],
     "ability_type": "unit",
     "behavior": "reactive",
-    "faction_id": "adeptus-astartes"
+    "faction_id": "adeptus-astartes",
+    "usage": {
+      "frequency": "n-per-battle",
+      "count": 1,
+      "per": "unit"
+    }
   },
   {
     "ability_id": "fury-of-the-first-adeptus-astartes",
@@ -1260,7 +1265,11 @@
     "ability_type": "unit",
     "behavior": "activated",
     "faction_id": "adeptus-astartes",
-    "optional": true
+    "optional": true,
+    "usage": {
+      "frequency": "once-per-phase",
+      "per": "army"
+    }
   },
   {
     "ability_id": "icon-of-obstinacy-adeptus-astartes",
@@ -1320,6 +1329,11 @@
     "trigger": {
       "event": "phase-started",
       "optional": true
+    },
+    "usage": {
+      "frequency": "n-per-battle",
+      "count": 1,
+      "per": "army"
     }
   },
   {
@@ -1398,7 +1412,11 @@
         "object": "this-unit",
         "optional": true
       }
-    ]
+    ],
+    "usage": {
+      "frequency": "once-per-turn",
+      "per": "unit"
+    }
   },
   {
     "ability_id": "sentinel-protocols-adeptus-astartes",
@@ -1468,7 +1486,11 @@
     "ability_type": "unit",
     "behavior": "activated",
     "faction_id": "adeptus-astartes",
-    "optional": true
+    "optional": true,
+    "usage": {
+      "frequency": "once-per-phase",
+      "per": "unit"
+    }
   },
   {
     "ability_id": "hammerstrike-adeptus-astartes",
@@ -2666,7 +2688,11 @@
     "ability_type": "unit",
     "behavior": "activated",
     "faction_id": "adeptus-astartes",
-    "optional": true
+    "optional": true,
+    "usage": {
+      "frequency": "once-per-phase",
+      "per": "unit"
+    }
   },
   {
     "ability_id": "shrouding-adeptus-astartes",
@@ -3183,7 +3209,11 @@
         "owner": "enemy"
       }
     },
-    "faction_id": "adeptus-astartes"
+    "faction_id": "adeptus-astartes",
+    "usage": {
+      "frequency": "once-per-phase",
+      "per": "army"
+    }
   },
   {
     "ability_id": "strategium-command-adeptus-astartes",
@@ -3412,7 +3442,11 @@
         "owner": "enemy"
       }
     },
-    "faction_id": "adeptus-astartes"
+    "faction_id": "adeptus-astartes",
+    "usage": {
+      "frequency": "once-per-phase",
+      "per": "unit"
+    }
   },
   {
     "ability_id": "haywire-mine-adeptus-astartes",
@@ -3541,7 +3575,12 @@
     "ability_type": "unit",
     "behavior": "activated",
     "faction_id": "adeptus-astartes",
-    "optional": true
+    "optional": true,
+    "usage": {
+      "frequency": "n-per-battle",
+      "count": 1,
+      "per": "unit"
+    }
   },
   {
     "ability_id": "hammer-of-wrath-adeptus-astartes",
@@ -4695,6 +4734,10 @@
     "trigger": {
       "event": "phase-started",
       "optional": true
+    },
+    "usage": {
+      "frequency": "once-per-battle-round",
+      "per": "unit"
     }
   },
   {
@@ -6176,7 +6219,11 @@
       "duration": "permanent"
     },
     "community_notes": "Once per turn, in the opponent's Shooting phase, after an enemy unit that targeted this unit has shot: this unit can make a normal move of up to D6+1\"",
-    "faction_id": "adeptus-astartes"
+    "faction_id": "adeptus-astartes",
+    "usage": {
+      "frequency": "once-per-turn",
+      "per": "unit"
+    }
   },
   {
     "ability_id": "armour-of-contempt-assault-brethren-adeptus-astartes",
@@ -6689,7 +6736,12 @@
       },
       "optional": true
     },
-    "source_digest": "37064c534b8663b622b4c41c602ac62804ba5cd5561ab14139e163e750f668a3"
+    "source_digest": "37064c534b8663b622b4c41c602ac62804ba5cd5561ab14139e163e750f668a3",
+    "usage": {
+      "frequency": "n-per-battle",
+      "count": 1,
+      "per": "unit"
+    }
   },
   {
     "ability_id": "for-the-khan-adeptus-astartes",
@@ -9237,7 +9289,11 @@
       },
       "optional": true
     },
-    "source_digest": "98ebe34033d26391eaf311b5bea95b06c8063cdba9fd8af87aadcb088fe082f1"
+    "source_digest": "98ebe34033d26391eaf311b5bea95b06c8063cdba9fd8af87aadcb088fe082f1",
+    "usage": {
+      "frequency": "once-per-turn",
+      "per": "unit"
+    }
   },
   {
     "ability_id": "devastator-mastery-adeptus-astartes",
@@ -9396,7 +9452,11 @@
       },
       "optional": true
     },
-    "source_digest": "22b597bd5ab6d92485ca79341488b7a122a3cf7cd99f32545cf14e017edf3868"
+    "source_digest": "22b597bd5ab6d92485ca79341488b7a122a3cf7cd99f32545cf14e017edf3868",
+    "usage": {
+      "frequency": "once-per-phase",
+      "per": "unit"
+    }
   },
   {
     "ability_id": "domination-fire-tactical-brethren-adeptus-astartes",
@@ -12138,7 +12198,12 @@
     },
     "behavior": "activated",
     "optional": true,
-    "source_digest": "3ef7b507a9eea4826c442a6bbbf4aa4b76a12e8d952dc46b4259ff7c6beadbd4"
+    "source_digest": "3ef7b507a9eea4826c442a6bbbf4aa4b76a12e8d952dc46b4259ff7c6beadbd4",
+    "usage": {
+      "frequency": "n-per-battle",
+      "count": 1,
+      "per": "unit"
+    }
   },
   {
     "ability_id": "purgation-push-gravis-linebreaker-force-adeptus-astartes",
@@ -12530,7 +12595,12 @@
       "duration": "phase"
     },
     "behavior": "reactive",
-    "source_digest": "807e9630ce4998356bb5e674970167ab40cb65bca92cc18f54ed4c4a30a401d5"
+    "source_digest": "807e9630ce4998356bb5e674970167ab40cb65bca92cc18f54ed4c4a30a401d5",
+    "usage": {
+      "frequency": "n-per-battle",
+      "count": 1,
+      "per": "army"
+    }
   },
   {
     "ability_id": "rites-of-thermal-appeasement-adeptus-astartes",
@@ -13414,7 +13484,11 @@
       "duration": "permanent"
     },
     "behavior": "reactive",
-    "source_digest": "c59afeffecc03b0bdf5095e58ee54f3d8ebddaa980544ff8e53161bac952348a"
+    "source_digest": "c59afeffecc03b0bdf5095e58ee54f3d8ebddaa980544ff8e53161bac952348a",
+    "usage": {
+      "frequency": "once-per-battle-round",
+      "per": "unit"
+    }
   },
   {
     "ability_id": "tactical-focus-tacticus-attack-force-adeptus-astartes",
@@ -14105,7 +14179,11 @@
     },
     "behavior": "activated",
     "source_digest": "49bc4c0915994d09f14b04df55cf33c2ea510d3bef9730a89fe9df36aefc7e07",
-    "optional": true
+    "optional": true,
+    "usage": {
+      "frequency": "once-per-phase",
+      "per": "unit"
+    }
   },
   {
     "ability_id": "veteran-marksmen-adeptus-astartes",
