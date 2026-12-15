@@ -169,6 +169,7 @@
             {/if}
             <p class="hint">
               Dimensions run from the board edge to the marked corner; place with a tape measure.
+              Tap a piece to show only its dimensions.
               Swipe or use ←/→ for the other variants.
             </p>
           </div>

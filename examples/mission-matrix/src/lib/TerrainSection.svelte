@@ -114,6 +114,7 @@
           </div>
           <p class="m-0 text-[11px] leading-snug text-text-dim">
             Dimensions run from the board edge to the marked corner; place with a tape measure.
+            Tap a piece to show only its dimensions.
           </p>
         </div>
       {:else}

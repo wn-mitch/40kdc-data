@@ -7,7 +7,13 @@
     ResolvedPiece,
     Vec2,
   } from "./layout-geometry.js";
-  import { pieceRenderKey, rendersAsWallsOnly } from "./layout-geometry.js";
+  import {
+    insetOnBoard,
+    pieceRenderKey,
+    placeGuideLabels,
+    rendersAsWallsOnly,
+    toDisplay,
+  } from "./layout-geometry.js";
 
   // Read-only GW-style terrain card: the resolved layout drawn portrait
   // (board rotated 90° CW, like the printed cards and the layout editor) with
@@ -34,18 +40,64 @@
   } = $props();
 
   const BOARD = { width: 60, height: 44 };
+  const BADGE_R = 1.4;
+  const OBJ_R = 1.5;
 
   const pts = (vs: Vec2[]): string => vs.map((v) => `${v.x},${v.y}`).join(" ");
-  /** Board (x,y) → display, matching translate(44,0) rotate(90), for upright labels. */
-  const toDisplay = (b: Vec2): Vec2 => ({ x: BOARD.height - b.y, y: b.x });
   const categoryOf = (p: ResolvedPiece): string =>
     pieceCategories.get(p.id ?? "") ?? p.terrain_category ?? "";
   const roleLabel = (role?: string): string =>
     role === "center" ? "C" : role === "expansion" ? "N" : role === "home" ? "H" : "";
+
+  // ── Tap-to-focus ──────────────────────────────────────────────────────────
+  // Tapping a piece shows only its dimension lines and dims the rest, so one
+  // piece can be placed without reading through the whole web of lines.
+  // Tapping it again, the board, or Escape clears it. Per-card view state.
+  let focus = $state<number | null>(null);
+  $effect(() => {
+    void pieces; // a new layout (variant swipe) starts unfocused
+    focus = null;
+  });
+  const measured = $derived(new Set(guides.map((g) => g.piece)));
+  const shown = $derived(focus === null ? guides : guides.filter((g) => g.piece === focus));
+
+  // Badges are centred on the board edge; pull them on so they aren't clipped.
+  const badges = $derived(
+    (divider?.badges ?? []).map((b) => ({ ...b, at: toDisplay(insetOnBoard(b.at, BADGE_R)) })),
+  );
+  const labels = $derived(
+    placeGuideLabels(shown, [
+      ...markers.map((m) => ({ at: toDisplay(m.at), r: OBJ_R })),
+      ...badges.map((b) => ({ at: b.at, r: BADGE_R })),
+    ]),
+  );
+
+  // A drag (the host's swipe between variants) must not also toggle focus.
+  let downAt: { x: number; y: number } | null = null;
+  const wasTap = (e: MouseEvent): boolean =>
+    !downAt || Math.hypot(e.clientX - downAt.x, e.clientY - downAt.y) < 10;
+
+  function togglePiece(i: number): void {
+    focus = focus === i ? null : i;
+  }
 </script>
 
 <div class="diagram-wrap">
-  <svg class="diagram" viewBox="0 0 44 60" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Terrain layout card, 60 by 44 inch board shown portrait">
+  <!-- svelte-ignore a11y_click_events_have_key_events, a11y_no_noninteractive_element_interactions -->
+  <svg
+    class="diagram"
+    viewBox="0 0 44 60"
+    preserveAspectRatio="xMidYMid meet"
+    role="group"
+    aria-label="Terrain layout card, 60 by 44 inch board shown portrait. Tap a piece to show only its dimensions."
+    onpointerdown={(e) => (downAt = { x: e.clientX, y: e.clientY })}
+    onclick={(e) => {
+      if (wasTap(e)) focus = null;
+    }}
+    onkeydown={(e) => {
+      if (e.key === "Escape") focus = null;
+    }}
+  >
     <g transform="translate(44,0) rotate(90)">
       <rect x="0" y="0" width={BOARD.width} height={BOARD.height} class="bg" />
 
@@ -67,17 +119,41 @@
 
       {#each pieces as p, i (pieceRenderKey(p, i))}
         {#if !rendersAsWallsOnly(p)}
-          <polygon points={pts(p.vertices)} class="piece {p.piece_type} {categoryOf(p)}" />
+          {@const cls = `piece ${p.piece_type} ${categoryOf(p)}`}
+          {@const state = focus === null ? "" : focus === i ? "focused" : "dimmed"}
+          {#if measured.has(i)}
+            <polygon
+              points={pts(p.vertices)}
+              class="{cls} {state} tappable"
+              role="button"
+              tabindex="0"
+              aria-pressed={focus === i}
+              aria-label="Show only this piece's dimensions"
+              onclick={(e) => {
+                e.stopPropagation();
+                if (wasTap(e)) togglePiece(i);
+              }}
+              onkeydown={(e) => {
+                if (e.key === "Enter" || e.key === " ") {
+                  e.preventDefault();
+                  togglePiece(i);
+                }
+              }}
+            />
+          {:else}
+            <polygon points={pts(p.vertices)} class="{cls} {state}" />
+          {/if}
         {/if}
       {/each}
 
       {#each pieces as p, i (`walls:${pieceRenderKey(p, i)}`)}
         {#if p.walls && p.walls.length > 0}
           {@const cat = categoryOf(p)}
+          {@const state = focus === null ? "" : focus === i ? "focused" : "dimmed"}
           {#each p.walls as w, wi (`${i}:${wi}`)}
             <polyline
               points={pts(w.points)}
-              class="wall {cat}"
+              class="wall {cat} {state}"
               stroke-width={Math.max(w.thickness ?? 0.28, 0.34)}
             />
           {/each}
@@ -91,7 +167,7 @@
         {/if}
       {/each}
 
-      {#each guides as g, i (i)}
+      {#each shown as g, i (i)}
         <line x1={g.from.x} y1={g.from.y} x2={g.to.x} y2={g.to.y} class="keystone" />
         <circle cx={g.to.x} cy={g.to.y} r="0.32" class="keystone-dot" />
       {/each}
@@ -99,13 +175,10 @@
 
     <!-- upright labels (the svg itself is not rotated) -->
     <g>
-      {#if divider}
-        {#each divider.badges as b, i (i)}
-          {@const d = toDisplay(b.at)}
-          <circle cx={d.x} cy={d.y} r="1.4" class="badge" style:fill={b.color} />
-          <text x={d.x} y={d.y} class="badge-text">{b.player}</text>
-        {/each}
-      {/if}
+      {#each badges as b, i (i)}
+        <circle cx={b.at.x} cy={b.at.y} r={BADGE_R} class="badge" style:fill={b.color} />
+        <text x={b.at.x} y={b.at.y} class="badge-text">{b.player}</text>
+      {/each}
       {#each markers as m, i (`ml:${i}`)}
         {@const label = roleLabel(m.role)}
         {#if label}
@@ -113,10 +186,12 @@
           <text x={d.x} y={d.y} class="obj-label {m.role ?? ''}">{label}</text>
         {/if}
       {/each}
-      {#each guides as g, i (i)}
-        {@const d = g.labelAt ?? toDisplay(g.mid)}
+      {#each shown as g, i (i)}
+        {@const l = labels[i]}
+        <!-- A backing pill keeps lines from striking through the digits. -->
+        <rect x={l.x - l.w / 2} y={l.y - l.h / 2} width={l.w} height={l.h} rx="0.45" class="keystone-label-bg" />
         <!-- facingAngle turns the label toward its owning player (0 = upright) -->
-        <text x={d.x} y={d.y} transform="rotate({g.facingAngle}, {d.x}, {d.y})" class="keystone-label">{g.text}</text>
+        <text x={l.x} y={l.y} transform="rotate({g.facingAngle}, {l.x}, {l.y})" class="keystone-label">{g.text}</text>
       {/each}
     </g>
   </svg>
@@ -260,9 +335,28 @@
     dominant-baseline: central;
     font-family: ui-monospace, monospace;
   }
+  .piece.tappable {
+    cursor: pointer;
+    outline: none;
+  }
+  .piece.tappable:focus-visible,
+  .piece.focused {
+    stroke-width: 0.4;
+  }
+  .piece.dimmed,
+  .wall.dimmed {
+    opacity: 0.3;
+  }
+  .keystone-label-bg {
+    fill: oklch(0.87 0.008 220 / 0.92);
+    stroke: oklch(0.36 0.14 22 / 0.45);
+    stroke-width: 0.08;
+    pointer-events: none;
+  }
   .keystone-label {
+    pointer-events: none;
     fill: oklch(0.28 0.13 22);
-    font-size: 1.65px;
+    font-size: 1.7px;
     font-weight: 700;
     text-anchor: middle;
     /* Centre the glyph box on the anchor so facing rotation pivots cleanly. */

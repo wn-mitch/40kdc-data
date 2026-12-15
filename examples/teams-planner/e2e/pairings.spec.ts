@@ -16,9 +16,9 @@ const PLAN = {
   size: 5,
   players: [
     ["p1", "Ash", "orks", "green-tide"], // take-and-hold
-    ["p2", "Blair", "aeldari", "aspect-host"], // disruption
+    ["p2", "Blair", "aeldari", "windrider-host"], // disruption
     ["p3", "Cam", "necrons", "annihilation-legion"], // purge-the-foe
-    ["p4", "Drew", "tau-empire", "kauyon"], // priority-assets
+    ["p4", "Drew", "tau-empire", "experimental-prototype-cadre"], // priority-assets
     ["p5", "Em", "chaos-knights", "houndpack-lance"], // reconnaissance
   ].map(([id, name, factionId, detachmentId]) => ({
     id,

@@ -5,6 +5,8 @@ import {
   facingAngle,
   formatKeystoneDistance,
   pieceRenderKey,
+  placeGuideLabels,
+  type PlacedLabel,
 } from "../../../_shared/layout-geometry.js";
 
 // Real divider endpoints (board frame, 60×44) for the patterns whose facing
@@ -58,16 +60,11 @@ describe("facingAngle", () => {
 });
 
 describe("formatKeystoneDistance", () => {
-  it("rounds cardinally aligned pieces to the nearest quarter inch", () => {
-    expect(formatKeystoneDistance(15.92, 0)).toBe("16″");
-    expect(formatKeystoneDistance(16.13, 90)).toBe("16.25″");
-    expect(formatKeystoneDistance(17.38, -90)).toBe("17.5″");
-  });
-
-  it("rounds rotated pieces to the nearest quarter inch for tape-measure readability", () => {
-    expect(formatKeystoneDistance(15.92, 37)).toBe("16″");
-    expect(formatKeystoneDistance(16.22, 153.01)).toBe("16.25″");
-    expect(formatKeystoneDistance(21.33, 153.01)).toBe("21.25″");
+  it("rounds every piece to the nearest quarter inch, angled ones included", () => {
+    expect(formatKeystoneDistance(15.92)).toBe("16″");
+    expect(formatKeystoneDistance(16.13)).toBe("16.25″");
+    expect(formatKeystoneDistance(16.54)).toBe("16.5″"); // an angled Battlemaster ruin
+    expect(formatKeystoneDistance(20.71)).toBe("20.75″");
   });
 });
 
@@ -117,9 +114,8 @@ describe("resolved terrain piece render keys", () => {
   });
 });
 
-describe("diagramModel readability invariants across all Battlemaster layouts", () => {
+describe("diagramModel composed feature categories", () => {
   const ds = Dataset.embedded();
-  const bmLayouts = ds.terrainLayouts.all.filter((l) => l.source === "battlemaster-11e");
 
   it("populates dense/light categories for composed features", () => {
     const layout = ds.terrainLayouts.get("bm-disrupt-vs-assets-01")!;
@@ -130,34 +126,35 @@ describe("diagramModel readability invariants across all Battlemaster layouts", 
       expect(["dense", "light"]).toContain(pieceCategories.get(f.id ?? ""));
     }
   });
+});
 
-  it("clamps all keystone labels inside the 44×60 display frame with zero overlaps", () => {
-    for (const layout of bmLayouts) {
-      const { guides } = diagramModel(ds, layout, { playerFacing: true });
-      for (const g of guides) {
-        expect(g.labelAt.x, `${layout.id} ${g.text}`).toBeGreaterThan(0);
-        expect(g.labelAt.x, `${layout.id} ${g.text}`).toBeLessThan(44);
-        expect(g.labelAt.y, `${layout.id} ${g.text}`).toBeGreaterThan(0);
-        expect(g.labelAt.y, `${layout.id} ${g.text}`).toBeLessThan(60);
-      }
-      let overlaps = 0;
-      for (let i = 0; i < guides.length; i += 1) {
-        for (let j = i + 1; j < guides.length; j += 1) {
-          const a = guides[i]!;
-          const b = guides[j]!;
-          const aw = Math.abs(a.facingAngle) === 90 ? 1.8 : a.text.length * 0.95;
-          const ah = Math.abs(a.facingAngle) === 90 ? a.text.length * 0.95 : 1.8;
-          const bw = Math.abs(b.facingAngle) === 90 ? 1.8 : b.text.length * 0.95;
-          const bh = Math.abs(b.facingAngle) === 90 ? b.text.length * 0.95 : 1.8;
-          if (
-            Math.abs(a.labelAt.x - b.labelAt.x) < (aw + bw) / 2 &&
-            Math.abs(a.labelAt.y - b.labelAt.y) < (ah + bh) / 2
-          ) {
-            overlaps += 1;
-          }
-        }
-      }
-      expect(overlaps, `${layout.id} has overlapping keystone labels`).toBe(0);
-    }
+describe("placeGuideLabels", () => {
+  const disjoint = (a: PlacedLabel, b: PlacedLabel): boolean =>
+    Math.abs(a.x - b.x) >= (a.w + b.w) / 2 || Math.abs(a.y - b.y) >= (a.h + b.h) / 2;
+  const inside = (l: PlacedLabel): boolean =>
+    l.x - l.w / 2 >= 0 && l.x + l.w / 2 <= 44 && l.y - l.h / 2 >= 0 && l.y + l.h / 2 <= 60;
+
+  it("separates labels whose lines share a midpoint", () => {
+    // Two collinear 10" lines (a mirror layout's twins) → display x=22, y 0..10.
+    const g = { from: { x: 0, y: 22 }, to: { x: 10, y: 22 }, text: "10\u2033", facingAngle: 0 };
+    const [a, b] = placeGuideLabels([g, { ...g, text: "9\u2033" }]);
+    expect(disjoint(a, b)).toBe(true);
+    expect(inside(a) && inside(b)).toBe(true);
+  });
+
+  it("keeps a label on a short edge line inside the board", () => {
+    // Board y 0..1 at x=30 → display x 44..43: the midpoint label would overhang the edge.
+    const [l] = placeGuideLabels([{ from: { x: 30, y: 0 }, to: { x: 30, y: 1 }, text: "1\u2033", facingAngle: 0 }]);
+    expect(inside(l)).toBe(true);
+  });
+
+  it("steps clear of an objective ring on its midpoint", () => {
+    // Display line x 4..24 at y=30, objective ring (r 1.5) centred at its midpoint (14, 30).
+    const [l] = placeGuideLabels(
+      [{ from: { x: 30, y: 40 }, to: { x: 30, y: 20 }, text: "20\u2033", facingAngle: 0 }],
+      [{ at: { x: 14, y: 30 }, r: 1.5 }],
+    );
+    expect(disjoint(l, { x: 14, y: 30, w: 3, h: 3 })).toBe(true);
+    expect(Math.abs(l.y - 30)).toBeLessThan(0.01); // slid along its line, not off it
   });
 });

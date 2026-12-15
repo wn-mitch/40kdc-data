@@ -36,7 +36,8 @@
 
   const style = $derived(factionStyle(player.factionId));
   const factionName = $derived(ds.factions.get(player.factionId)?.name ?? player.factionId);
-  const W: Record<string, string> = { sm: "4.5rem", md: "6rem", lg: "7.25rem" };
+  // md (slot) width is overridable so the mat can shrink its slots on short screens.
+  const W: Record<string, string> = { sm: "4.5rem", md: "var(--card-md-w, 6rem)", lg: "7.25rem" };
 
   function ondragstart(e: DragEvent) {
     if (!selectable || !e.dataTransfer) return;
