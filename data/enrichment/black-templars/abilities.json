@@ -455,7 +455,12 @@
     "behavior": "activated",
     "community_notes": "community-authored from 10e source (provisional 11e); see #21",
     "faction_id": "black-templars",
-    "optional": true
+    "optional": true,
+    "usage": {
+      "frequency": "n-per-battle",
+      "count": 1,
+      "per": "unit"
+    }
   },
   {
     "ability_id": "pious-fervour-black-templars",
@@ -1607,7 +1612,11 @@
         "optional": true
       }
     ],
-    "source_digest": "c58a9af3a2389906fbbce3fb536c80d5c74a7a761addef88223139c043bda891"
+    "source_digest": "c58a9af3a2389906fbbce3fb536c80d5c74a7a761addef88223139c043bda891",
+    "usage": {
+      "frequency": "once-per-turn",
+      "per": "unit"
+    }
   },
   {
     "ability_id": "blessed-aura-vow-sworn-of-vedrenn-black-templars",
@@ -3037,7 +3046,11 @@
         "owner": "enemy"
       }
     },
-    "source_digest": "ad3dec5b144932b9b22f1dcca321cbb27e19a99277ba5f4c841cd12bcda83f6c"
+    "source_digest": "ad3dec5b144932b9b22f1dcca321cbb27e19a99277ba5f4c841cd12bcda83f6c",
+    "usage": {
+      "frequency": "once-per-turn",
+      "per": "unit"
+    }
   },
   {
     "ability_id": "shield-dome-black-templars",

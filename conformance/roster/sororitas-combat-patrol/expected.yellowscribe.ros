@@ -17,7 +17,7 @@
             </profile>
             <profile name="Divine Guidance (Once per turn per unit)" typeName="Abilities">
               <characteristics>
-                <characteristic name="Description">When a friendly SANCTUARY GUARDIANS unit is selected to shoot or fight, you can use this ability, you can re-roll Hit rolls for attacks made by that unit.</characteristic>
+                <characteristic name="Description">When a friendly SANCTUARY GUARDIANS unit is selected to shoot or fight, you can use this ability, once per turn per unit, you can re-roll Hit rolls for attacks made by that unit.</characteristic>
               </characteristics>
             </profile>
             <profile name="Null Rod" typeName="Abilities">
@@ -92,7 +92,7 @@
             </profile>
             <profile name="Cherub (Once per battle per unit)" typeName="Abilities">
               <characteristics>
-                <characteristic name="Description">When an Act of Faith is performed, you can use this ability, you gain 1 Miracle die.</characteristic>
+                <characteristic name="Description">When an Act of Faith is performed, you can use this ability, once per battle per unit, you gain 1 Miracle die.</characteristic>
               </characteristics>
             </profile>
             <profile name="Defenders of the Faith" typeName="Abilities">

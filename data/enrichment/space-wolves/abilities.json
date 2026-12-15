@@ -34,6 +34,10 @@
         "kind": "stratagem"
       },
       "object": "this-unit"
+    },
+    "usage": {
+      "frequency": "once-per-turn",
+      "per": "army"
     }
   },
   {
@@ -1841,7 +1845,11 @@
         "owner": "enemy"
       }
     },
-    "faction_id": "space-wolves"
+    "faction_id": "space-wolves",
+    "usage": {
+      "frequency": "once-per-battle-round",
+      "per": "unit"
+    }
   },
   {
     "ability_id": "rugged-resilience-space-wolves",
@@ -3684,7 +3692,12 @@
       "duration": "permanent"
     },
     "behavior": "passive",
-    "source_digest": "528b16825ddfeb764623dc91adc13c63b33c550e60e5dcd7bda930dd75b2eab6"
+    "source_digest": "528b16825ddfeb764623dc91adc13c63b33c550e60e5dcd7bda930dd75b2eab6",
+    "usage": {
+      "frequency": "n-per-battle",
+      "count": 1,
+      "per": "unit"
+    }
   },
   {
     "ability_id": "heroic-last-stand-fyrri-askar-space-wolves",

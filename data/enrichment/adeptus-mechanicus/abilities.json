@@ -7020,6 +7020,11 @@
     "trigger": {
       "event": "phase-started",
       "optional": true
+    },
+    "usage": {
+      "frequency": "n-per-battle",
+      "count": 1,
+      "per": "unit"
     }
   },
   {

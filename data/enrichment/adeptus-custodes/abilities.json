@@ -6897,7 +6897,11 @@
     },
     "behavior": "activated",
     "optional": true,
-    "source_digest": "68d0ba3d40430307abb1789911d8456c8fd2fcedf7029f2ae333cfe00e322567"
+    "source_digest": "68d0ba3d40430307abb1789911d8456c8fd2fcedf7029f2ae333cfe00e322567",
+    "usage": {
+      "frequency": "once-per-phase",
+      "per": "army"
+    }
   },
   {
     "ability_id": "sword-of-the-throne-adeptus-custodes",

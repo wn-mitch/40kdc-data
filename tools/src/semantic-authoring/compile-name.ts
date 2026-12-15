@@ -49,14 +49,17 @@ export function compileWithName(
     }
   }
   if (named.every((leaf) => leaf.family_id === "usage-limit")) {
-    if (named.length > 1) return fail("A record's name prints more than one use limit.");
     if (body.length === 0) return fail("A use limit in the record's name needs the rule it limits.");
     const bodyResult = compile(body, sourceText, options);
     if (!bodyResult.ok) return { ok: false, signature, errors: bodyResult.errors };
-    const usage = usageFor(named[0]!.parameters);
+    // Several limits in one name all apply ("Once per turn, twice per battle, per unit").
+    const limits = [...named].sort((a, b) => a.start_byte - b.start_byte).map((leaf) => usageFor(leaf.parameters));
+    const usage = limits.length === 1 ? limits[0]! : limits;
     const printed = bodyResult.mechanics.usage;
-    // The rule's own text may repeat the limit; a different one would be two limits for one use.
-    if (printed != null && hashJson(printed) !== hashJson(usage)) return fail("The record's name and its rule print different use limits.");
+    // The rule's own text may repeat a limit the name prints; any other limit would be one more for the same use.
+    const nameHashes = new Set(limits.map((limit) => hashJson(limit)));
+    const repeated = printed == null ? [] : Array.isArray(printed) ? printed : [printed];
+    if (repeated.some((limit) => !nameHashes.has(hashJson(limit)))) return fail("The record's name and its rule print different use limits.");
     return { ...bodyResult, signature: `${signature} NAME RESTRICTION(usage-limit)`, mechanics: { ...bodyResult.mechanics, usage } };
   }
   // The name leaves compile as ordinary leaves over the name text; the fragment tag and the stored

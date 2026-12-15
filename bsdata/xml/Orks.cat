@@ -862,7 +862,7 @@ This unit ignores any modifiers to its Hit rolls.</characteristic>
         </profile>
         <profile name="Catch Dat Red Bit (Once per battle, per unit)" id="0aa2-05ae-9b99-e098" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Each time this model uses Crude Surgery, you can use this ability:
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Each time this model uses Crude Surgery, you can use this ability, once per battle per unit:
   - This unit regains up to D3 lost wounds.
   - Place a Grot Orderly token marker.
   - Remove that Grot Orderly token marker from the battlefield.</characteristic>
@@ -1456,7 +1456,7 @@ While this unit is riled up, ranged weapons equipped by models in this unit gain
         </profile>
         <profile name="Intimidating Motivation" id="6aa0-93dc-a886-c27e" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">When this unit starts a move, you can use this ability or when this unit ends a move, you can use this ability, during your Movement phase, until the start of your next turn:
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">When this unit starts a move, you can use this ability or when this unit ends a move, you can use this ability, once per battle round per army, during your Movement phase, until the start of your next turn:
   - Select one friendly ORKS unit that is within 6" of this unit:
     - That unit is no longer Battle-shocked.
     - That unit is riled up.</characteristic>
@@ -2165,7 +2165,7 @@ While this unit is riled up, ranged weapons equipped by models in this unit gain
         </profile>
         <profile name="Makari, Hoist Dat Banner" id="5530-cb7c-41e5-2bc7" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">During your Movement phase, until the start of your next turn, you can use this ability:
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Once per battle per army, during your Movement phase, until the start of your next turn, you can use this ability:
   - Select any number of friendly ORKS units (at most the battle round number):
     - For each selected unit:
       - That unit is riled up.
@@ -2258,7 +2258,7 @@ While this unit is riled up, ranged weapons equipped by models in this unit gain
       <profiles>
         <profile name="Bomb Squigs" id="e9e4-2587-2bf7-338c" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">When this unit ends a Normal move, you can use this ability, twice per battle per unit, during your Movement phase:
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">When this unit ends a Normal move, you can use this ability, once per turn per unit and twice per battle per unit, during your Movement phase:
   - Select one enemy unit visible to this model that is within 12" of this unit:
     - Roll one D6: on a 3+, that unit suffers D3 mortal wounds.</characteristic>
           </characteristics>
@@ -2771,7 +2771,7 @@ While this unit is riled up, ranged weapons equipped by models in this unit gain
       <profiles>
         <profile name="Bomb Squigs" id="eb29-5119-21ce-748d" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">When this unit ends a Normal move, you can use this ability, twice per battle per unit, during your Movement phase:
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">When this unit ends a Normal move, you can use this ability, once per turn per unit and twice per battle per unit, during your Movement phase:
   - Select one enemy unit visible to this model that is within 12" of this unit:
     - Roll one D6: on a 3+, that unit suffers D3 mortal wounds.</characteristic>
           </characteristics>
@@ -3346,7 +3346,7 @@ While this unit is riled up, ranged weapons equipped by models in this unit gain
       <profiles>
         <profile name="Ammo Runts (Once per battle, per unit)" id="faea-b8de-6188-5ef3" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">When this unit is selected to shoot, you can use this ability, during your Shooting phase, while making ranged attacks, until the end of the phase, add 1 to this unit's Hit rolls.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">When this unit is selected to shoot, you can use this ability, once per battle per unit, during your Shooting phase, while making ranged attacks, until the end of the phase, add 1 to this unit's Hit rolls.</characteristic>
           </characteristics>
         </profile>
         <profile name="Never Too Busy to Fight" id="52b9-b8dc-59d9-5273" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
@@ -3959,7 +3959,7 @@ While this unit is riled up, ranged weapons equipped by models in this unit gain
         </profile>
         <profile name="Push Dat Bit Back In" id="8dbb-9353-a69f-7c40" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">During your Command phase:
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Once per battle per unit, during your Command phase:
   - Select one friendly BEAST SNAGGA unit that is within 6" of this unit. That unit regains up to 3 lost wounds.</characteristic>
           </characteristics>
         </profile>
@@ -5191,7 +5191,7 @@ While this unit is riled up, ranged weapons equipped by models in this unit gain
         </profile>
         <profile name="Keep Huntin'" id="2c36-1303-dbe6-936e" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">When this unit starts a move, you can use this ability or when this unit ends a move, you can use this ability, during your Movement phase, until the start of your next turn:
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">When this unit starts a move, you can use this ability or when this unit ends a move, you can use this ability, once per battle round per army, during your Movement phase, until the start of your next turn:
   - Select one friendly BEAST SNAGGA unit within 6" of this unit:
     - That unit is no longer Battle-shocked.
     - That unit is riled up.</characteristic>
@@ -5864,7 +5864,7 @@ While this unit is riled up, ranged weapons equipped by models in this unit gain
         </profile>
         <profile name="Get Back in da Race!" id="8bda-41d9-e7b4-4cf5" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">When this unit starts a move, you can use this ability or when this unit ends a move, you can use this ability, during your Movement phase, until the start of your next turn:
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">When this unit starts a move, you can use this ability or when this unit ends a move, you can use this ability, once per battle round per army, during your Movement phase, until the start of your next turn:
   - Select one friendly SPEED FREEKS unit within 6" of this unit:
     - That unit is no longer Battle-shocked.
     - Friendly units embarked within that unit are no longer Battle-shocked.
@@ -6703,7 +6703,7 @@ While this unit is riled up, ranged weapons equipped by models in this unit gain
       <profiles>
         <profile name="Ammo Runts (Once per battle, per unit)" id="1d81-a4bd-df76-74e3" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">When this unit is selected to shoot, you can use this ability, during your Shooting phase, while making ranged attacks, until the end of the phase, add 1 to this unit's Hit rolls.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">When this unit is selected to shoot, you can use this ability, once per battle per unit, during your Shooting phase, while making ranged attacks, until the end of the phase, add 1 to this unit's Hit rolls.</characteristic>
           </characteristics>
         </profile>
         <profile name="Get Out da Way!" id="7f5d-dcc9-34cf-548a" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
@@ -6998,7 +6998,7 @@ While this unit is riled up, ranged weapons equipped by models in this unit gain
         </profile>
         <profile name="Keep Huntin'! (Once per battle round, per army)" id="3aae-fcf8-8736-ff41" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">When this unit starts a move, you can use this ability or when this unit ends a move, you can use this ability, during your Movement phase, until the start of your next turn:
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">When this unit starts a move, you can use this ability or when this unit ends a move, you can use this ability, once per battle round per army, during your Movement phase, until the start of your next turn:
   - Select one friendly BEAST SNAGGA unit within 6" of this unit:
     - That unit is no longer Battle-shocked.
     - That unit is riled up.</characteristic>
@@ -7628,7 +7628,7 @@ While this unit is riled up, ranged weapons equipped by models in this unit gain
         </profile>
         <profile name="Intimidating Motivation" id="2d27-347c-6649-3ef9" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">When this unit starts a move, you can use this ability or when this unit ends a move, you can use this ability, during your Movement phase, until the start of your next turn:
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">When this unit starts a move, you can use this ability or when this unit ends a move, you can use this ability, once per battle round per army, during your Movement phase, until the start of your next turn:
   - Select one friendly ORKS unit that is within 6" of this unit:
     - That unit is no longer Battle-shocked.
     - That unit is riled up.</characteristic>
@@ -7643,7 +7643,7 @@ While this unit is riled up, ranged weapons equipped by models in this unit gain
         </profile>
         <profile name="Boss' Ammo Runt (Once per battle, per unit)" id="c960-b7df-c70e-0c08" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">When this unit is selected to shoot, you can use this ability, during your Shooting phase, while making ranged attacks, until the end of the phase, add 1 to this model's Hit rolls.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">When this unit is selected to shoot, you can use this ability, once per battle per unit, during your Shooting phase, while making ranged attacks, until the end of the phase, add 1 to this model's Hit rolls.</characteristic>
           </characteristics>
         </profile>
         <profile name="Leader" id="e2e6-c6e2-0802-de97" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
@@ -8505,7 +8505,7 @@ While this unit is riled up, ranged weapons equipped by models in this unit gain
         </profile>
         <profile name="Intimidating Motivation" id="46b2-0406-3943-3b38" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">When this unit starts a move, you can use this ability or when this unit ends a move, you can use this ability, during your Movement phase, until the start of your next turn:
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">When this unit starts a move, you can use this ability or when this unit ends a move, you can use this ability, once per battle round per army, during your Movement phase, until the start of your next turn:
   - Select one friendly ORKS unit that is within 6" of this unit:
     - That unit is no longer Battle-shocked.
     - That unit is riled up.</characteristic>
@@ -8519,7 +8519,7 @@ Ranged weapons equipped by models in this unit gain [IGNORES COVER].</characteri
         </profile>
         <profile name="Supreme Kunnin'" id="0e7e-9ea6-1e3a-4474" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Each time an enemy unit ends a move, you can use this ability, during your opponent's Movement phase, while the triggering unit is within 8" of this unit and this unit is unengaged:
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Each time an enemy unit ends a move, you can use this ability, once per phase per army, during your opponent's Movement phase, while the triggering unit is within 8" of this unit and this unit is unengaged:
   Choose one of the following:
     - This unit can make a Normal move of up to D6".
     - While this unit is riled up, this unit can make a Normal move of up to 5".</characteristic>

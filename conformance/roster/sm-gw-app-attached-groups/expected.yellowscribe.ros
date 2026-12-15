@@ -27,7 +27,7 @@
             </profile>
             <profile name="Finest Hour" typeName="Abilities">
               <characteristics>
-                <characteristic name="Description">When this unit is selected to fight, you can use this ability, during the Fight phase, until the end of the phase:
+                <characteristic name="Description">When this unit is selected to fight, you can use this ability, once per battle per unit, during the Fight phase, until the end of the phase:
   - Improve the Attacks characteristic of melee weapons equipped by this model by 3.
   - Melee weapons equipped by this model gain [DEVASTATING WOUNDS].</characteristic>
               </characteristics>
@@ -421,7 +421,7 @@ Each time this unit uses action, this unit is eligible to shoot even if it is pe
             </profile>
             <profile name="Demi-company Commander (Once per turn, per unit)" typeName="Abilities">
               <characteristics>
-                <characteristic name="Description">Each time a friendly CAPTAIN unit uses Strategic Acumen, you can use this ability, until the start of your next Command phase, the Combat Doctrines option the triggering use selected is active for that unit (and no other option is).</characteristic>
+                <characteristic name="Description">Each time a friendly CAPTAIN unit uses Strategic Acumen, you can use this ability, once per turn per unit, until the start of your next Command phase, the Combat Doctrines option the triggering use selected is active for that unit (and no other option is).</characteristic>
               </characteristics>
             </profile>
             <profile name="Combat Doctrines" typeName="Abilities">
