@@ -553,7 +553,7 @@ fn terrain_catalog_and_layouts_are_embedded() {
     let sample = ds
         .terrain_templates
         .iter()
-        .find(|template| template.name.as_str() == "Battlemaster BigRect CD EF 01")
+        .find(|template| template.name.as_str() == "Battlemaster BigRect CD EF 02")
         .expect("Battlemaster composite");
     assert_eq!(sample.features.len(), 2);
     assert!(ds.terrain_templates.get("area-large").is_some());

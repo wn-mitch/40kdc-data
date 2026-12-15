@@ -27550,6 +27550,7 @@ You can re-roll Hit rolls of 1 for attacks made by friendly ASTRA MILITARUM unit
               </rules>
               <categoryLinks>
                 <categoryLink name="Purge the Foe" id="dcf1-a043-c68b-93b7" hidden="false" primary="false" targetId="6fe0-3dbe-f7e0-10bb"/>
+                <categoryLink name="Take and Hold" id="29d6-6695-a39a-747c" hidden="false" primary="false" targetId="1cc1-f11a-4e8f-1bcc"/>
                 <categoryLink name="Detachment Tag: abhuman" id="bf13-2bf8-415f-3764" hidden="false" primary="false" targetId="325a-6e1d-52f7-a005"/>
               </categoryLinks>
               <costs>

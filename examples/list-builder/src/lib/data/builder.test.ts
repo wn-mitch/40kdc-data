@@ -127,11 +127,11 @@ describe('builder points', () => {
 
 	// Issue 75: a unit's displayed cost includes its per-item MFM wargear costs
 	// summed over the final loadout. A Terminator Assault Squad's storm shields
-	// (5 pts each) are priced, so five of them add 25 to the base.
+	// (10 pts each since the 2026-12-09 MFM) are priced, so five of them add 50 to the base.
 	it('charges wargear_costs over the loadout (Terminator Assault Squad storm shields)', () => {
 		const fac = 'adeptus-astartes';
 		const raw = unitRaw('terminator-assault-squad', undefined, fac)!;
-		expect(raw.wargear_costs).toContainEqual({ item_id: 'storm-shield', cost: 5 });
+		expect(raw.wargear_costs).toContainEqual({ item_id: 'storm-shield', cost: 10 });
 		const bu: BuilderUnit = {
 			key: 'tas',
 			datasheetId: 'terminator-assault-squad',
@@ -141,7 +141,7 @@ describe('builder points', () => {
 			isWarlord: false,
 		};
 		const base = baseUnitPoints(raw, 5);
-		expect(unitPoints(bu, fac)).toBe(base + 25);
+		expect(unitPoints(bu, fac)).toBe(base + 50);
 		// Dropping the shields drops the surcharge.
 		const noShields: BuilderUnit = { ...bu, loadout: new Map(bu.loadout).set('storm-shield', 0) };
 		expect(unitPoints(noShields, fac)).toBe(base);

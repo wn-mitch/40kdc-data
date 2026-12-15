@@ -429,7 +429,8 @@
     },
     "detachment_points": 3,
     "force_dispositions": [
-      "disruption"
+      "disruption",
+      "priority-assets"
     ],
     "external_refs": [
       {

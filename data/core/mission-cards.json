@@ -32,7 +32,7 @@
     "awards": [
       {
         "trigger": { "timing": "end-of-turn", "player_turn": "your-turn" },
-        "when": { "type": "controls", "parameters": { "objective": { "role": "non-home" }, "count": { "min": 1 } } },
+        "when": { "type": "happened", "parameters": { "event": "objective-gained", "window": "turn" } },
         "vp": 2
       },
       {
@@ -47,7 +47,7 @@
         "cumulative": true
       }
     ],
-    "text": "Take-and-Hold against Disruption. Every turn pays per objective you took this turn that you did not control at its start. From the second battle round, per-objective control pays at the end of your Command phase, with a stacking per-objective bonus for those inside the opponent's territory.",
+    "text": "Take-and-Hold against Disruption. Every turn pays a flat bonus at end of turn when you took one or more non-home objectives you did not control at its start. From the second battle round, per-objective control pays at the end of your Command phase, with a stacking per-objective bonus for those inside the opponent's territory.",
     "game_version": { "edition": "11th", "dataslate": "launch" }
   },
   {

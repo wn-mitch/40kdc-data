@@ -9701,6 +9701,7 @@ Friendly THOUSAND SONS units gain the Mortal Sorcery ability:
               </rules>
               <categoryLinks>
                 <categoryLink name="Priority Assets" id="2ce5-12ac-896b-d9c6" hidden="false" primary="false" targetId="0936-9767-1cc7-52ae"/>
+                <categoryLink name="Purge the Foe" id="41a1-d6d1-dd7f-9e40" hidden="false" primary="false" targetId="6fe0-3dbe-f7e0-10bb"/>
               </categoryLinks>
               <costs>
                 <cost name="pts" typeId="51b2-306e-1021-d207" value="0"/>

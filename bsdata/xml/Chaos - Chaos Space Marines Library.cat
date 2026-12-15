@@ -21268,6 +21268,7 @@ While the target is Battle-shocked, add 1 to friendly HERETIC ASTARTES models' W
               </rules>
               <categoryLinks>
                 <categoryLink name="Disruption" id="8fdf-362f-b066-7191" hidden="false" primary="false" targetId="ecf8-cf72-7d5b-1b5b"/>
+                <categoryLink name="Priority Assets" id="5a95-716e-9552-348f" hidden="false" primary="false" targetId="0936-9767-1cc7-52ae"/>
               </categoryLinks>
               <costs>
                 <cost name="pts" typeId="51b2-306e-1021-d207" value="0"/>
