@@ -9,6 +9,7 @@ import {
 	rosterTextToBuilderState,
 	shareListToBuilderState,
 	type BuilderState,
+	type RuleGroup,
 } from "$lib/data/builder";
 import {
 	decodeDoublesShare,
@@ -80,6 +81,8 @@ interface SavedEntry {
 	disposition: string | null;
 	/** Present iff this entry is a Doubles team. */
 	doubles?: SavedDoublesData;
+	/** Custom-rules switches turned off for this list; absent = matched play. */
+	disabledRules?: RuleGroup[];
 	/** Epoch ms of the last save, for display + sort. */
 	modified: number;
 }
@@ -385,6 +388,7 @@ function editEntry(entry: SavedEntry) {
 		flash(`"${entry.name}" couldn't be re-opened (its roster text won't import).`);
 		return;
 	}
+	if (entry.disabledRules?.length) state.disabledRules = entry.disabledRules;
 	seed = state;
 	editingId = entry.id;
 	view = "build";
@@ -459,13 +463,19 @@ function handleSaveDoubles(draft: DoublesDraft) {
 	editingId = null;
 }
 
-function handleSave(rosterJson: string, name: string, disposition: string | null) {
+function handleSave(
+	rosterJson: string,
+	name: string,
+	disposition: string | null,
+	disabledRules: RuleGroup[],
+) {
 	const now = Date.now();
+	const rules = disabledRules.length ? disabledRules : undefined;
 	if (editingId) {
 		persist(
 			entries.map((e) =>
 				e.id === editingId
-					? { ...e, name, rosterJson, disposition, doubles: undefined, modified: now }
+					? { ...e, name, rosterJson, disposition, disabledRules: rules, doubles: undefined, modified: now }
 					: e,
 			),
 		);
@@ -474,7 +484,7 @@ function handleSave(rosterJson: string, name: string, disposition: string | null
 			typeof crypto !== "undefined" && crypto.randomUUID
 				? crypto.randomUUID()
 				: `list-${now}-${Math.floor(Math.random() * 1e6)}`;
-		persist([...entries, { id, name, rosterJson, disposition, modified: now }]);
+		persist([...entries, { id, name, rosterJson, disposition, disabledRules: rules, modified: now }]);
 	}
 	flash(`Saved “${name}” to library.`);
 	view = "list";

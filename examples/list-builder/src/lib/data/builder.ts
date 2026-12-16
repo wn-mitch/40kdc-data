@@ -18,12 +18,15 @@ import {
 	exportRoster,
 	pointsTierMissing,
 	tryImportRoster,
+	validateRosterCore,
 	wargearPoints,
 	type AlliedRule,
 	type Detachment,
 	type Enhancement,
 	type LoadoutGroup,
+	type NormRoster,
 	type Roster,
+	type RosterViolationCode,
 	type ShareList,
 	type Unit,
 	type WargearOption,
@@ -98,6 +101,30 @@ export interface BuilderState {
 	pointsLimitOverride?: number | null;
 	disposition: string | null;
 	units: BuilderUnit[];
+	/**
+	 * Custom rules: the list-building rule groups the player switched off for
+	 * this list (casual or narrative games). Absent or empty means matched play.
+	 * Builder-only; the package's own validation never reads it.
+	 */
+	disabledRules?: RuleGroup[];
+}
+
+/** Rule groups a player can switch off under custom rules. */
+export const RULE_GROUPS = [
+	{ id: 'faction', label: 'Faction units only', hint: 'Off: add units from any faction' },
+	{ id: 'chapters', label: 'Single chapter', hint: 'Space Marine chapter units' },
+	{ id: 'points', label: 'Points limit' },
+	{ id: 'detachments', label: 'Detachment rules', hint: 'DP budget, exclusions, minimums' },
+	{ id: 'datasheet-limits', label: 'Datasheet limits', hint: 'Rule of 3, unique Epic Heroes' },
+	{ id: 'enhancements', label: 'Enhancement limits' },
+	{ id: 'allies', label: 'Allied unit limits' },
+	{ id: 'unit-composition', label: 'Unit size & wargear' },
+	{ id: 'army-requirements', label: 'Warlord & disposition' },
+] as const;
+export type RuleGroup = (typeof RULE_GROUPS)[number]['id'];
+
+export function ruleEnabled(state: BuilderState, rule: RuleGroup): boolean {
+	return !state.disabledRules?.includes(rule);
 }
 
 export function emptyBuilderState(): BuilderState {
@@ -186,18 +213,121 @@ function exclusivePoolIds(factionId: string): Set<string> {
 	return ids;
 }
 
-/**
- * The faction's own pickable units, sorted by name; empty when factionId is null.
- * Legends and units reachable only through an exclusive allied rule are left out.
- */
-export function unitsForFaction(factionId: string | null): Unit[] {
-	if (!factionId) return [];
+/** Units filed under exactly this faction, less Legends and exclusive-ally-only units. */
+function factionPool(factionId: string): Unit[] {
 	const poolOnly = exclusivePoolIds(factionId);
 	return ds.units
 		.byFaction(factionId)
 		.map((v) => v.raw)
-		.filter((u) => !u.is_legend && !poolOnly.has(u.id))
+		.filter((u) => !u.is_legend && !poolOnly.has(u.id));
+}
+
+/**
+ * The faction's pickable units, sorted by name; empty when factionId is null.
+ * Legends and units reachable only through an exclusive allied rule are left out.
+ * A chapter (a faction with a `parent_faction_id`) also lists its parent's units,
+ * since the shared roster is filed under the parent; {@link chapterBarredIds}
+ * says which of those the army may not take.
+ */
+export function unitsForFaction(factionId: string | null): Unit[] {
+	if (!factionId) return [];
+	const own = factionPool(factionId);
+	const parentId = ds.factions.get(factionId)?.raw.parent_faction_id;
+	const ownIds = new Set(own.map((u) => u.id));
+	const inherited = parentId ? factionPool(parentId).filter((u) => !ownIds.has(u.id)) : [];
+	return [...own, ...inherited].sort((a, b) => a.name.localeCompare(b.name));
+}
+
+/**
+ * Under custom rules with the faction restriction off: every other faction's
+ * pickable units, grouped by faction and sorted by faction name. Units the army
+ * already lists (a chapter's inherited parent roster) are left out.
+ */
+export function otherFactionUnits(factionId: string | null): { factionId: string; name: string; units: Unit[] }[] {
+	const listed = new Set(unitsForFaction(factionId).map((u) => u.id));
+	return ds.factions.all
+		.filter((f) => f.id !== factionId)
+		.map((f) => ({
+			factionId: f.id,
+			name: f.name,
+			units: factionPool(f.id)
+				.filter((u) => !listed.has(u.id))
+				.sort((a, b) => a.name.localeCompare(b.name)),
+		}))
+		.filter((g) => g.units.length > 0)
 		.sort((a, b) => a.name.localeCompare(b.name));
+}
+
+/**
+ * List restrictions the builder takes from the package's roster checker
+ * (`validateRosterCore`) instead of re-deriving, by custom-rules group: chapter
+ * cohesion (a chapter army takes only its own Chapter's units, the Space Marines
+ * army none), datasheets a faction excludes (Black Templars field their own
+ * Repulsor), and a Detachment's required/excluded keywords (Blade of Ultramar
+ * takes only Ultramarines).
+ */
+const PACKAGE_RULES: Partial<Record<RosterViolationCode, RuleGroup>> = {
+	'unit-chapter-mismatch': 'chapters',
+	'unit-excluded-from-faction': 'chapters',
+	'detachment-restriction-required': 'detachments',
+	'detachment-restriction-excluded': 'detachments',
+};
+
+/** Run the package checker over `units` as one army of `state`'s faction and detachments. */
+function packageCheck(state: BuilderState, units: { unitId: string; modelCount: number; isWarlord?: boolean }[]) {
+	const spec: NormRoster = {
+		factionId: state.factionId,
+		battleSize: effectiveBattleSize(state),
+		forceDisposition: state.disposition,
+		detachmentIds: state.detachmentIds,
+		units: units.map((u) => ({
+			unitId: u.unitId,
+			modelCount: u.modelCount,
+			isWarlord: u.isWarlord ?? false,
+			enhancementId: null,
+			leaderBodyguardId: null,
+			counts: new Map(),
+		})),
+	};
+	return validateRosterCore(spec, ds).army.filter((v) => PACKAGE_RULES[v.code]);
+}
+
+/**
+ * Units of `factionId`'s pool the package's chapter rules bar from its army, by
+ * id: another Chapter's units, or a datasheet the faction excludes.
+ */
+export function chapterBarredIds(state: BuilderState, units: Unit[]): Set<string> {
+	if (!state.factionId) return new Set();
+	const barred = packageCheck(
+		{ ...state, detachmentIds: [] },
+		units.map((u) => ({ unitId: u.id, modelCount: u.model_count?.min ?? 1 })),
+	);
+	return new Set(barred.flatMap((v) => (v.unitIndex != null ? [units[v.unitIndex].id] : [])));
+}
+
+/** The package's chapter and Detachment keyword restrictions for the draft. */
+function packageViolations(state: BuilderState): BuilderViolation[] {
+	if (!state.factionId || state.units.length === 0) return [];
+	const armyFaction = state.factionId;
+	const armyName = ds.factions.get(armyFaction)?.name ?? armyFaction;
+	const units = state.units.filter((u) => !u.allyRuleId);
+	return packageCheck(
+		state,
+		units.map((u) => ({ unitId: u.datasheetId, modelCount: u.modelCount, isWarlord: u.isWarlord })),
+	).flatMap((v) => {
+		const bu = v.unitIndex != null ? units[v.unitIndex] : undefined;
+		if (!bu) return [];
+		const name = buRaw(bu, armyFaction)?.name ?? bu.datasheetId;
+		const message =
+			v.code === 'unit-chapter-mismatch'
+				? `${name} belongs to another Chapter than ${armyName}`
+				: v.code === 'unit-excluded-from-faction'
+					? `${name} cannot be taken by ${armyName}`
+					: v.code === 'detachment-restriction-required'
+						? `${name} lacks a keyword a selected Detachment requires`
+						: `${name} carries a keyword a selected Detachment excludes`;
+		return [{ rule: PACKAGE_RULES[v.code], unitKey: bu.key, message }];
+	});
 }
 
 export function detachmentsForFaction(factionId: string | null): Detachment[] {
@@ -638,6 +768,7 @@ export function nextCopyCost(state: BuilderState, unit: Unit, armyFactionId?: st
  * block — so callers use this to grey/annotate, not to forbid the add.
  */
 export function canAfford(state: BuilderState, unit: Unit, armyFactionId?: string): boolean {
+	if (!ruleEnabled(state, 'points')) return true;
 	return totalPoints(state) + nextCopyCost(state, unit, armyFactionId) <= pointsLimit(state);
 }
 
@@ -1150,6 +1281,8 @@ export interface BuilderViolation {
 	message: string;
 	/** `info` renders neutrally (team-coordination notes); default is `warn`. */
 	severity?: 'warn' | 'info';
+	/** The rule group that raises it; custom rules can switch the group off. */
+	rule?: RuleGroup;
 }
 
 /**
@@ -1257,7 +1390,7 @@ function allyViolations(state: BuilderState): BuilderViolation[] {
 			}
 		}
 	}
-	return out;
+	return out.map((v) => ({ ...v, rule: 'allies' as const }));
 }
 
 /**
@@ -1287,7 +1420,7 @@ function constructionViolations(state: BuilderState): BuilderViolation[] {
 		else counts.set(u.datasheetId, { count: 1, cap, name: raw.name });
 	}
 	for (const { count, cap, name } of counts.values()) {
-		if (count > cap) out.push({ unitKey: null, message: `${count}× ${name} (max ${cap} of a datasheet)` });
+		if (count > cap) out.push({ rule: 'datasheet-limits', unitKey: null, message: `${count}× ${name} (max ${cap} of a datasheet)` });
 	}
 
 	// Enhancements: each unique, none on Epic Heroes, and at most the battle
@@ -1296,19 +1429,19 @@ function constructionViolations(state: BuilderState): BuilderViolation[] {
 	const enhLimit = effectiveBattleSize(state) === 'incursion' ? 2 : 4;
 	const enhChosen = new Set(enhUsed).size;
 	if (enhChosen > enhLimit) {
-		out.push({ unitKey: null, message: `${enhChosen} Enhancements (max ${enhLimit})` });
+		out.push({ rule: 'enhancements', unitKey: null, message: `${enhChosen} Enhancements (max ${enhLimit})` });
 	}
 	const dupes = new Set(enhUsed.filter((id, i) => enhUsed.indexOf(id) !== i));
 	for (const id of dupes) {
-		out.push({ unitKey: null, message: `Enhancement '${ds.enhancements.get(id)?.name ?? id}' used more than once` });
+		out.push({ rule: 'enhancements', unitKey: null, message: `Enhancement '${ds.enhancements.get(id)?.name ?? id}' used more than once` });
 	}
 	for (const u of state.units) {
 		const raw = u.enhancementId ? buRaw(u, armyFaction) : undefined;
 		if (!raw) continue;
 		if (raw.role === 'epic-hero') {
-			out.push({ unitKey: u.key, message: 'Epic Heroes cannot take Enhancements' });
+			out.push({ rule: 'enhancements', unitKey: u.key, message: 'Epic Heroes cannot take Enhancements' });
 		} else if (excludedFromEnhancements(raw)) {
-			out.push({ unitKey: u.key, message: `${raw.name} cannot take Enhancements` });
+			out.push({ rule: 'enhancements', unitKey: u.key, message: `${raw.name} cannot take Enhancements` });
 		}
 	}
 
@@ -1322,7 +1455,7 @@ function constructionViolations(state: BuilderState): BuilderViolation[] {
 		else epic.set(u.datasheetId, { count: 1, name: raw.name });
 	}
 	for (const { count, name } of epic.values()) {
-		if (count > 1) out.push({ unitKey: null, message: `${name} included ${count}× (Epic Heroes are unique)` });
+		if (count > 1) out.push({ rule: 'datasheet-limits', unitKey: null, message: `${name} included ${count}× (Epic Heroes are unique)` });
 	}
 
 	// Count-limited detachment grants (e.g. Houndpack Lance: ≤3 CHARACTER War Dogs).
@@ -1335,6 +1468,7 @@ function constructionViolations(state: BuilderState): BuilderViolation[] {
 			const picked = grantSelectionCount(state, grant.keyword);
 			if (picked > grant.max_selected) {
 				out.push({
+					rule: 'detachments',
 					unitKey: null,
 					message: `${det?.name ?? id}: ${picked} ${grant.keyword} selected (max ${grant.max_selected})`,
 				});
@@ -1349,7 +1483,7 @@ function constructionViolations(state: BuilderState): BuilderViolation[] {
 		const mandated = det?.mandatory_warlord_datasheet_ids ?? [];
 		if (warlord && mandated.length && !mandated.includes(warlord.datasheetId)) {
 			const names = mandated.map((m) => unitRaw(m, undefined, armyFaction)?.name ?? m);
-			out.push({ unitKey: warlord.key, message: `${det?.name ?? id}: Warlord must be ${names.join(' or ')}` });
+			out.push({ rule: 'detachments', unitKey: warlord.key, message: `${det?.name ?? id}: Warlord must be ${names.join(' or ')}` });
 		}
 	}
 
@@ -1360,7 +1494,7 @@ function constructionViolations(state: BuilderState): BuilderViolation[] {
 		for (const u of state.units) {
 			if (excluded.has(u.datasheetId)) {
 				const name = buRaw(u, armyFaction)?.name ?? u.datasheetId;
-				out.push({ unitKey: u.key, message: `${det?.name ?? id}: ${name} cannot be included` });
+				out.push({ rule: 'detachments', unitKey: u.key, message: `${det?.name ?? id}: ${name} cannot be included` });
 			}
 		}
 	}
@@ -1371,7 +1505,7 @@ function constructionViolations(state: BuilderState): BuilderViolation[] {
 		if (!u.allyRuleId || offered.has(u.allyRuleId)) continue;
 		const rule = ds.alliedRules.get(u.allyRuleId);
 		const name = buRaw(u, armyFaction)?.name ?? u.datasheetId;
-		out.push({ unitKey: u.key, message: `${name}: ${rule?.label ?? rule?.name ?? u.allyRuleId} is not available to this army` });
+		out.push({ rule: 'allies', unitKey: u.key, message: `${name}: ${rule?.label ?? rule?.name ?? u.allyRuleId} is not available to this army` });
 	}
 
 	// Army-wide keyword caps (faction `keyword_limits`, e.g. one Patriarch), with a
@@ -1404,12 +1538,12 @@ function constructionViolations(state: BuilderState): BuilderViolation[] {
 			// Each keyword is an alternative (Farsight / Ethereal): cap the distinct ones present.
 			const present = kl.keywords.filter((k) => counted.some((have) => have.has(k.toLowerCase())));
 			if (present.length > max) {
-				out.push({ unitKey: null, message: `${present.join(' and ')} cannot be taken together (max ${max} of them)` });
+				out.push({ rule: 'datasheet-limits', unitKey: null, message: `${present.join(' and ')} cannot be taken together (max ${max} of them)` });
 			}
 		} else {
 			const count = counted.filter((have) => kl.keywords.every((k) => have.has(k.toLowerCase()))).length;
 			if (count > max) {
-				out.push({ unitKey: null, message: `${kl.keywords.join(' + ')}: ${count} included (max ${max})` });
+				out.push({ rule: 'datasheet-limits', unitKey: null, message: `${kl.keywords.join(' + ')}: ${count} included (max ${max})` });
 			}
 		}
 	}
@@ -1425,6 +1559,7 @@ function constructionViolations(state: BuilderState): BuilderViolation[] {
 			}).length;
 			if (have < req.min) {
 				out.push({
+					rule: 'detachments',
 					unitKey: null,
 					message: `${det?.name ?? id}: requires ${req.min}+ ${req.keyword} units (have ${have})`,
 				});
@@ -1435,21 +1570,25 @@ function constructionViolations(state: BuilderState): BuilderViolation[] {
 	return out;
 }
 
-/** Every advisory issue in the draft: points overrun, model-count, loadout. */
+/**
+ * Every advisory issue in the draft: points overrun, model-count, loadout.
+ * Issues from rule groups the list switched off under custom rules are dropped.
+ */
 export function builderViolations(state: BuilderState): BuilderViolation[] {
 	const out: BuilderViolation[] = [];
 	const total = totalPoints(state);
 	const limit = pointsLimit(state);
 	if (total > limit) {
-		out.push({ unitKey: null, message: `${total} pts over the ${limit} pt limit` });
+		out.push({ rule: 'points', unitKey: null, message: `${total} pts over the ${limit} pt limit` });
 	}
 	const dp = totalDetachmentPoints(state);
 	const dpCap = detachmentPointCap(state);
 	if (dp > dpCap) {
-		out.push({ unitKey: null, message: `${dp} DP over the ${dpCap} DP budget` });
+		out.push({ rule: 'detachments', unitKey: null, message: `${dp} DP over the ${dpCap} DP budget` });
 	}
 	for (const conflict of detachmentTagConflicts(state)) {
 		out.push({
+			rule: 'detachments',
 			unitKey: null,
 			message: `only one ‘${conflict.tag}’ detachment allowed: ${conflict.detachmentNames.join(', ')}`,
 		});
@@ -1465,6 +1604,7 @@ export function builderViolations(state: BuilderState): BuilderViolation[] {
 		const mc = unit.model_count;
 		if (mc && (bu.modelCount < mc.min || bu.modelCount > mc.max)) {
 			out.push({
+				rule: 'unit-composition',
 				unitKey: bu.key,
 				message: `model count ${bu.modelCount} outside ${mc.min}–${mc.max}`,
 			});
@@ -1473,30 +1613,35 @@ export function builderViolations(state: BuilderState): BuilderViolation[] {
 			out.push({ unitKey: bu.key, message: 'no points cost for this model count' });
 		}
 		for (const v of loadoutViolations(bu, armyFaction)) {
-			out.push({ unitKey: bu.key, message: v.message });
+			out.push({ rule: 'unit-composition', unitKey: bu.key, message: v.message });
+		}
+		// Added from another faction's pool under custom rules (no allied rule).
+		if (bu.factionId && !bu.allyRuleId && bu.factionId !== state.factionId) {
+			out.push({ rule: 'faction', unitKey: bu.key, message: `${unit.name} is not from this army's faction` });
 		}
 		// A Support-role unit cannot be taken solo — it is only legal attached to
 		// a host (11e attachment_role; see the unit schema).
 		if (unit.attachment_role === 'support' && !bu.attachedToKey) {
-			out.push({ unitKey: bu.key, message: 'Support unit cannot be taken solo — attach it to a host' });
+			out.push({ rule: 'unit-composition', unitKey: bu.key, message: 'Support unit cannot be taken solo — attach it to a host' });
 		}
 	}
 	// Exactly one warlord: every army must name one, and only one.
 	const warlords = state.units.filter((u) => u.isWarlord).length;
-	if (warlords > 1) out.push({ unitKey: null, message: `${warlords} warlords (pick one)` });
+	if (warlords > 1) out.push({ rule: 'army-requirements', unitKey: null, message: `${warlords} warlords (pick one)` });
 	else if (warlords === 0 && state.units.length > 0)
-		out.push({ unitKey: null, message: 'no Warlord set — every army must name one' });
+		out.push({ rule: 'army-requirements', unitKey: null, message: 'no Warlord set — every army must name one' });
 	// A valid matched-play list MUST have a Force Disposition; without one the
 	// ATC exporter would render a silent "—" (a builder bug per the repo's data
 	// contract), so surface it here rather than papering over it downstream.
 	if (state.disposition == null && state.units.length > 0)
 		out.push({
+			rule: 'army-requirements',
 			unitKey: null,
 			message: 'no Force Disposition set — required for a valid matched-play list',
 		});
 	// Allied-rule limits and core army-construction caps (advisory).
-	out.push(...allyViolations(state), ...constructionViolations(state));
-	return out;
+	out.push(...allyViolations(state), ...constructionViolations(state), ...packageViolations(state));
+	return out.filter((v) => !v.rule || ruleEnabled(state, v.rule));
 }
 
 // ── Export ─────────────────────────────────────────────────────────────────────

@@ -18,6 +18,9 @@ import {
 	groupDraftByRole,
 	cloneBuilderUnit,
 	unitRaw,
+	ruleEnabled,
+	RULE_GROUPS,
+	type RuleGroup,
 	type BuilderState,
 	type BuilderUnit,
 	type UnitConfigurationSuggestion,
@@ -33,8 +36,8 @@ import { viewport } from '$lib/media.svelte';
 interface Props {
 	/** Seed for "Edit in Builder"; omitted for a from-scratch build. */
 	initial?: BuilderState;
-	/** Persist: roster-json text + display name + disposition id. */
-	onsave: (text: string, name: string, disposition: string | null) => void;
+	/** Persist: roster-json text + display name + disposition id + custom-rules switches. */
+	onsave: (text: string, name: string, disposition: string | null, disabledRules: RuleGroup[]) => void;
 	oncancel: () => void;
 	/**
 	 * Live-session tap: fires after every draft mutation with the current
@@ -125,10 +128,16 @@ function dispositionName(id: string | null): string {
 
 const total = $derived(totalPoints(draft));
 const limit = $derived(pointsLimit(draft));
-const overLimit = $derived(total > limit);
+const overLimit = $derived(ruleEnabled(draft, 'points') && total > limit);
 const dpSpent = $derived(totalDetachmentPoints(draft));
 const dpCap = $derived(detachmentPointCap(draft));
-const overDp = $derived(dpSpent > dpCap);
+const overDp = $derived(ruleEnabled(draft, 'detachments') && dpSpent > dpCap);
+const rulesOff = $derived(draft.disabledRules?.length ?? 0);
+
+function toggleRule(rule: RuleGroup, on: boolean) {
+	const off = (draft.disabledRules ?? []).filter((r) => r !== rule);
+	draft.disabledRules = on ? off : [...off, rule];
+}
 const armyIssues = $derived(builderViolations(draft).filter((v) => v.unitKey === null));
 const draftGroups = $derived(groupDraftByRole(draft));
 const selected = $derived(draft.units.find((u) => u.key === selectedKey) ?? null);
@@ -229,7 +238,7 @@ function setWarlord(key: string) {
 }
 
 function save() {
-	onsave(builderToRosterJson(draft), draft.name || 'Untitled', draft.disposition);
+	onsave(builderToRosterJson(draft), draft.name || 'Untitled', draft.disposition, draft.disabledRules ?? []);
 }
 </script>
 
@@ -313,6 +322,42 @@ function save() {
 				Doubles
 			</label>
 		{/if}
+		<!-- Custom rules: switch list-building rule groups off for casual or narrative games. -->
+		<details class="relative self-end">
+			<summary
+				class="border-panel-border bg-panel flex cursor-pointer list-none items-center gap-1.5 rounded border px-2 py-1.5 text-xs uppercase tracking-wider {rulesOff
+					? 'border-sky-400/50 text-sky-300'
+					: 'text-text-muted hover:text-text'}"
+				title="Switch list-building rules off for casual or narrative games"
+			>
+				Rules: {rulesOff ? `Custom (${rulesOff} off)` : 'Matched play'} ▾
+			</summary>
+			<div
+				class="bg-panel border-panel-border absolute left-0 z-20 mt-1 flex w-64 flex-col gap-1 rounded border p-2 text-sm shadow-lg"
+			>
+				{#each RULE_GROUPS as g (g.id)}
+					<label class="flex items-start gap-2 rounded px-1 py-0.5 hover:bg-panel-hover">
+						<input
+							type="checkbox"
+							class="mt-0.5"
+							checked={ruleEnabled(draft, g.id)}
+							onchange={(e) => toggleRule(g.id, (e.target as HTMLInputElement).checked)}
+						/>
+						<span class="flex flex-col">
+							<span class="text-text">{g.label}</span>
+							{#if 'hint' in g}<span class="text-text-muted text-xs">{g.hint}</span>{/if}
+						</span>
+					</label>
+				{/each}
+				{#if rulesOff}
+					<button
+						type="button"
+						class="text-text-muted hover:text-text mt-1 self-start text-xs underline"
+						onclick={() => (draft.disabledRules = [])}>Restore matched play</button
+					>
+				{/if}
+			</div>
+		</details>
 		<label class="flex flex-col text-xs uppercase tracking-wider text-text-muted max-lg:flex-1 max-lg:basis-[46%]">
 			Disposition
 			{#if forcedDispositions.length > 1}

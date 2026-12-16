@@ -51,6 +51,8 @@ import {
 	configurationSuggestionsFor,
 	applyConfigurationSuggestion,
 	selectableGrantsFor,
+	chapterBarredIds,
+	otherFactionUnits,
 	type BuilderState,
 	type BuilderUnit,
 } from './builder';
@@ -1379,5 +1381,92 @@ describe('affordability (nextCopyCost / canAfford)', () => {
 
 		const roomy: BuilderState = { ...emptyBuilderState(), factionId: we, pointsLimitOverride: 400 };
 		expect(canAfford(roomy, raw)).toBe(true);
+	});
+});
+
+describe('chapter cohesion (package rules)', () => {
+	const army = (factionId: string, ids: string[], detachmentIds: string[] = []): BuilderState => ({
+		...emptyBuilderState(),
+		factionId,
+		detachmentIds,
+		units: ids.map((id, i) => ({ ...makeUnit(id, 1), key: `c${i}` })),
+	});
+	const restrictionIssues = (s: BuilderState) =>
+		builderViolations(s).filter((v) => v.rule === 'chapters' || /Detachment requires/.test(v.message));
+
+	it("flags another Chapter's units in a chapter army, not its own or generic ones", () => {
+		const issues = restrictionIssues(army('blood-angels', ['commander-dante', 'marneus-calgar', 'captain']));
+		expect(issues.map((v) => v.unitKey)).toEqual(['c1']);
+	});
+
+	it('keeps chapter units out of the generic Space Marines army', () => {
+		expect(restrictionIssues(army('adeptus-astartes', ['captain', 'commander-dante'])).map((v) => v.unitKey)).toEqual(
+			['c1'],
+		);
+	});
+
+	it("enforces a Detachment's required keywords", () => {
+		const issues = restrictionIssues(army('adeptus-astartes', ['chaplain'], ['blade-of-ultramar']));
+		expect(issues.map((v) => v.unitKey)).toEqual(['c0']);
+	});
+
+	it('lists the shared roster for a chapter army and bars only other Chapters', () => {
+		const pool = unitsForFaction('blood-angels');
+		expect(pool.map((u) => u.id)).toEqual(expect.arrayContaining(['captain', 'commander-dante', 'marneus-calgar']));
+		const barred = chapterBarredIds(army('blood-angels', []), pool);
+		expect(barred.has('marneus-calgar')).toBe(true);
+		expect(barred.has('commander-dante') || barred.has('captain')).toBe(false);
+	});
+});
+
+describe('custom rules', () => {
+	const twoDantes = (): BuilderState => ({
+		...emptyBuilderState(),
+		factionId: 'adeptus-astartes',
+		units: [
+			{ ...makeUnit('commander-dante', 1), key: 'a' },
+			{ ...makeUnit('commander-dante', 1), key: 'b' },
+			{ ...makeUnit('marneus-calgar', 1), key: 'c' },
+		],
+	});
+
+	it('drops only the issues of the rule groups switched off', () => {
+		const all = builderViolations(twoDantes()).map((v) => v.message);
+		expect(all.some((m) => /Epic Heroes are unique/.test(m))).toBe(true);
+		expect(all.some((m) => /another Chapter/.test(m))).toBe(true);
+		expect(all.some((m) => /Warlord/.test(m))).toBe(true);
+
+		const custom = builderViolations({ ...twoDantes(), disabledRules: ['datasheet-limits', 'chapters'] }).map(
+			(v) => v.message,
+		);
+		expect(custom.some((m) => /Epic Heroes are unique|another Chapter/.test(m))).toBe(false);
+		expect(custom.some((m) => /Warlord/.test(m))).toBe(true);
+	});
+
+	it('offers other factions only for units the army does not already list', () => {
+		const groups = otherFactionUnits('adeptus-custodes');
+		expect(groups.some((g) => g.factionId === 'adeptus-custodes')).toBe(false);
+		const marines = groups.find((g) => g.factionId === 'adeptus-astartes');
+		expect(marines?.units.map((u) => u.id)).toContain('marneus-calgar');
+		expect(otherFactionUnits('blood-angels').find((g) => g.factionId === 'adeptus-astartes')).toBeUndefined();
+	});
+
+	it('flags an out-of-faction unit until the faction rule is switched off', () => {
+		const state: BuilderState = {
+			...emptyBuilderState(),
+			factionId: 'adeptus-custodes',
+			units: [{ ...makeUnit('marneus-calgar', 1), key: 'x', factionId: 'adeptus-astartes' }],
+		};
+		expect(builderViolations(state).some((v) => v.unitKey === 'x' && /not from this army/.test(v.message))).toBe(true);
+		expect(
+			builderViolations({ ...state, disabledRules: ['faction'] }).some((v) => /not from this army/.test(v.message)),
+		).toBe(false);
+	});
+
+	it('stops greying units over the points limit when the points rule is off', () => {
+		const tight = { ...twoDantes(), pointsLimitOverride: 1 };
+		const calgar = unitRaw('marneus-calgar')!;
+		expect(canAfford(tight, calgar)).toBe(false);
+		expect(canAfford({ ...tight, disabledRules: ['points'] }, calgar)).toBe(true);
 	});
 });
