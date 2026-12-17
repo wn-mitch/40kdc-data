@@ -63,6 +63,7 @@ ROSTER_VIOLATION_CODES = (
     "detachment-restriction-excluded",
     "unit-excluded-from-faction",
     "unit-chapter-mismatch",
+    "unit-not-allowed",
     "no-warlord",
     "multiple-warlords",
     "warlord-not-mandated",
@@ -581,6 +582,30 @@ def validate_roster_core(spec: dict[str, Any], dataset: Dataset) -> dict[str, An
             f"{view.id} belongs to {', '.join(chapter_keywords)}, not {faction_id}",
             index,
         )
+
+    # --- Foreign units no offered allied rule admits. --------------------------
+    # Mirror of TS ``unit-not-allowed``.
+    if faction_id:
+
+        def family(fid: str) -> str:
+            f = dataset.factions.get(fid)
+            return (f.raw.get("parent_faction_id") if f else None) or fid
+
+        army_family = family(faction_id)
+        for idx, view in enumerate(views):
+            if view is None or idx in allies:
+                continue
+            owner = view.raw.get("faction_id") or ""
+            if family(owner) == army_family:
+                continue
+            if all(k in army_keyword_set for k in view.raw.get("faction_keywords") or []):
+                continue
+            err(
+                "unit-not-allowed",
+                view.id,
+                f"{view.id} is from {owner}, and no allied rule this army offers admits it",
+                idx,
+            )
 
     # --- Warlord present (exactly one). ---------------------------------------
     warlords = sum(1 for su in spec_units if su.get("is_warlord") is True)

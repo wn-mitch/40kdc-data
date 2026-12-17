@@ -4613,5 +4613,92 @@
       ]
     },
     "expected": []
+  },
+  {
+    "name": "brood-brothers-admits-militarum-unit",
+    "note": "Brood Brothers admits Cadian Shock Troops to a Genestealer Cults army.",
+    "args": {
+      "factionId": "genestealer-cults",
+      "battleSize": "strike-force",
+      "forceDisposition": "take-and-hold",
+      "detachments": [
+        {
+          "id": "brood-brothers-auxilia"
+        }
+      ],
+      "units": [
+        {
+          "unitId": "primus",
+          "modelCount": 1,
+          "isWarlord": true,
+          "enhancementId": null,
+          "leaderBodyguardId": null,
+          "counts": {
+            "cult-bonesword": 1,
+            "scoped-needle-pistol": 1,
+            "toxin-injector-claw": 1
+          }
+        },
+        {
+          "unitId": "cadian-shock-troops",
+          "modelCount": 10,
+          "isWarlord": false,
+          "enhancementId": null,
+          "leaderBodyguardId": null,
+          "counts": {
+            "bolt-pistol-cadian-shock-troops": 1,
+            "chainsword-cadian-shock-troops": 1,
+            "close-combat-weapon-cadian-shock-troops": 9,
+            "lasgun": 7,
+            "meltagun": 1,
+            "plasma-gun": 1,
+            "vox-caster": 1
+          }
+        }
+      ]
+    },
+    "expected": []
+  },
+  {
+    "name": "brood-brothers-bars-commissar",
+    "note": "Brood Brothers bars COMMISSAR units, so no allied rule admits a Commissar to a Genestealer Cults army.",
+    "args": {
+      "factionId": "genestealer-cults",
+      "battleSize": "strike-force",
+      "forceDisposition": "take-and-hold",
+      "detachments": [
+        {
+          "id": "brood-brothers-auxilia"
+        }
+      ],
+      "units": [
+        {
+          "unitId": "primus",
+          "modelCount": 1,
+          "isWarlord": true,
+          "enhancementId": null,
+          "leaderBodyguardId": null,
+          "counts": {
+            "cult-bonesword": 1,
+            "scoped-needle-pistol": 1,
+            "toxin-injector-claw": 1
+          }
+        },
+        {
+          "unitId": "commissar",
+          "modelCount": 1,
+          "isWarlord": false,
+          "enhancementId": null,
+          "leaderBodyguardId": null,
+          "counts": {
+            "chainsword-commissar": 1,
+            "plasma-pistol": 1
+          }
+        }
+      ]
+    },
+    "expected": [
+      "u1|error|unit-not-allowed:commissar"
+    ]
   }
 ]

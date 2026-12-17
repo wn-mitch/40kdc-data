@@ -1508,3 +1508,22 @@ describe('package restrictions in the builder', () => {
 		expect(repeats(tanks(4))).toHaveLength(1);
 	});
 });
+
+describe('Brood Brothers admits only its allied datasheets', () => {
+	const army = (extra: string): BuilderState => ({
+		...emptyBuilderState(),
+		factionId: 'genestealer-cults',
+		detachmentIds: ['brood-brothers-auxilia'],
+		units: [
+			{ ...makeUnit('primus', 1), key: 'p', isWarlord: true },
+			{ ...makeUnit(extra, 1), key: 'x', factionId: 'astra-militarum', allyRuleId: 'brood-brothers' },
+		],
+	});
+	const flagged = (s: BuilderState) => builderViolations(s).some((v) => v.unitKey === 'x' && v.rule === 'faction');
+
+	it('takes Cadian Shock Troops but flags a Commissar', () => {
+		expect(flagged(army('cadian-shock-troops'))).toBe(false);
+		expect(flagged(army('commissar'))).toBe(true);
+		expect(flagged({ ...army('commissar'), disabledRules: ['faction'] })).toBe(false);
+	});
+});

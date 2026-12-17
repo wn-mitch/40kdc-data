@@ -479,6 +479,41 @@ func validateRosterCore(spec normRoster, ds *Dataset) ([]unitLoadoutResult, []ro
 		}
 	}
 
+	// --- Foreign units no offered allied rule admits. --------------------------
+	// Mirror of TS unit-not-allowed.
+	if spec.factionID != "" {
+		family := func(id string) string {
+			if f, ok := ds.Factions.Get(id); ok {
+				if p := getStr(f.Raw, "parent_faction_id"); p != "" {
+					return p
+				}
+			}
+			return id
+		}
+		armyFamily := family(spec.factionID)
+		for idx, view := range views {
+			if view == nil {
+				continue
+			}
+			if _, allied := allies[idx]; allied {
+				continue
+			}
+			if family(getStr(view.Raw, "faction_id")) == armyFamily {
+				continue
+			}
+			inArmy := true
+			for _, k := range getStrList(view.Raw, "faction_keywords") {
+				if _, has := armyKeywordSet[k]; !has {
+					inArmy = false
+					break
+				}
+			}
+			if !inArmy {
+				errV("unit-not-allowed", view.ID(), idx)
+			}
+		}
+	}
+
 	// --- Warlord present (exactly one). ---------------------------------------
 	warlords := 0
 	for _, su := range spec.units {
