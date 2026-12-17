@@ -25,7 +25,7 @@ import {
 import { DISPOSITIONS } from "../../../_shared/matchup-grid.js";
 
 const KNOWN_DISPOSITIONS = new Set<string>(DISPOSITIONS);
-const KNOWN_TIERS = new Set<PrefTier>(["could", "pref", "want"]);
+const KNOWN_TIERS = new Set<PrefTier>(["could", "pref", "want", "no"]);
 /** Old (pre-army) intent tier → new desire tier. */
 const LEGACY_TIER: Record<string, PrefTier> = { prefer: "want", leaning: "pref" };
 

@@ -26,8 +26,8 @@ export const DISPOSITION_COLORS: Record<ForceDispositionId, string> = {
 export type PillTier = "could" | "pref" | "want" | "uncovered" | "tag";
 
 /** The desire ladder rendered as bare glyphs (matrix cells, band headers). */
-export const TIER_SYMBOL = { could: "○", pref: "●", want: "★" } as const;
-export const TIER_LABEL = { could: "could", pref: "pref", want: "want" } as const;
+export const TIER_SYMBOL = { could: "○", pref: "●", want: "★", no: "✕" } as const;
+export const TIER_LABEL = { could: "could", pref: "pref", want: "want", no: "no" } as const;
 
 /** "#rrggbb" → `[r, g, b]` (0–255). Assumes a 6-digit hex from the table above. */
 function hexToRgb(hex: string): [number, number, number] {
