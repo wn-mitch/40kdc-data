@@ -2,6 +2,8 @@
   import type { ForceDispositionId } from "@alpaca-software/40kdc-data";
   import {
     armyDetachmentPoints,
+    detachmentPointCost,
+    autoArmyName,
     armyDispositions,
     detachmentDispositions,
     reconcileArmyName,
@@ -138,7 +140,7 @@
     if (!detId) return;
     sel.value = "";
     const army = findArmy(player, armyId);
-    if (!army || army.detachmentIds.includes(detId)) return;
+    if (!army || !addableDetachments(army).some((d) => d.id === detId)) return;
     setDetachments(armyId, [...army.detachmentIds, detId]);
   }
 
@@ -148,14 +150,32 @@
     setDetachments(armyId, army.detachmentIds.filter((d) => d !== detId));
   }
 
-  /** Detachments of the army's faction not yet in it, for its "+" picker. */
+  /**
+   * Detachments of the army's faction not yet in it that fit its remaining DP,
+   * for its "+" picker. Empty at the cap, which hides the picker.
+   */
   function addableDetachments(army: Army) {
-    return factionPool(army.factionId).filter((d) => !army.detachmentIds.includes(d.id));
+    const room = DP_CAP - armyDetachmentPoints(army);
+    return factionPool(army.factionId).filter(
+      (d) => !army.detachmentIds.includes(d.id) && detachmentPointCost(d.id) <= room,
+    );
   }
 
   // ── Preferences (three bands) ───────────────────────────────────────────────
-  const BANDS: PrefTier[] = ["want", "pref", "could"];
+  const BANDS: PrefTier[] = ["want", "pref", "could", "no"];
   const armyName = (id: string) => findArmy(player, id)?.name || "(army)";
+  /**
+   * A preference row's label: the army's name with its detachments after it,
+   * "Test (Emperor's Chosen, Lions of the Emperor)". A name that already is the
+   * detachment list (the auto name) shows as is.
+   */
+  const prefLabel = (id: string) => {
+    const army = findArmy(player, id);
+    const name = army?.name || "(army)";
+    const ids = army?.detachmentIds ?? [];
+    if (ids.length === 0 || name.startsWith(autoArmyName(ids))) return name;
+    return `${name} (${ids.map(detachmentName).join(", ")})`;
+  };
 
   // Placements grouped by band, preserving the global rank order within each.
   const banded = $derived(
@@ -192,14 +212,18 @@
   // builder expands on demand.
   let collapsed = $state(true);
   const coveredCount = $derived(coverage.size);
-  const effTier = (d: ForceDispositionId): PrefTier | null => effectivePlacement(player, d)?.tier ?? null;
+  const effTier = (d: ForceDispositionId): Exclude<PrefTier, "no"> | null => {
+    const t = effectivePlacement(player, d)?.tier;
+    return t && t !== "no" ? t : null;
+  };
 
   // The player's three most-wanted armies, ranked by each army's best placement
   // (tier first, then its rank within the preference list). Shown collapsed.
-  const TIER_SCORE: Record<PrefTier, number> = { want: 3, pref: 2, could: 1 };
+  const TIER_SCORE: Record<PrefTier, number> = { want: 3, pref: 2, could: 1, no: 0 };
   const topArmies = $derived.by(() => {
     const best = new Map<string, { score: number; idx: number }>();
     player.preferences.forEach((pl, idx) => {
+      if (pl.tier === "no") return;
       const score = TIER_SCORE[pl.tier];
       const cur = best.get(pl.armyId);
       if (!cur || score > cur.score || (score === cur.score && idx < cur.idx)) {
@@ -387,7 +411,7 @@
       </details>
     {/if}
 
-    <!-- Preferences: drag each (army × disposition) into a Want / Pref / Could band. -->
+    <!-- Preferences: drag each (army × disposition) into a Want / Pref / Could / No band. -->
     {#if player.preferences.length > 0}
       <details class="group mt-2" open>
         <summary
@@ -427,7 +451,7 @@
                         : ''}"
                     >
                       <span class="select-none text-text-dim" aria-hidden="true">⠿</span>
-                      <span class="min-w-0 flex-1 truncate">{armyName(pl.armyId)}</span>
+                      <span class="min-w-0 flex-1 truncate" title={prefLabel(pl.armyId)}>{prefLabel(pl.armyId)}</span>
                       <span
                         class="rounded px-1.5 py-0.5 text-[10px] font-medium uppercase tracking-wide"
                         style="color:{DISPOSITION_COLORS[pl.disposition]}"

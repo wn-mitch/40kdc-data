@@ -22,13 +22,14 @@ import { ds } from "./dataset";
 
 /**
  * Desire tier for a disposition a player can field. `"could"` = capable, no
- * stated lean; `"pref"` = a real preference; `"want"` = a top pick. Rendered as
- * ○ / ● / ★; an uncoverable disposition is blank.
+ * stated lean; `"pref"` = a real preference; `"want"` = a top pick; `"no"` =
+ * won't field this army as this disposition, so it doesn't count as coverage.
+ * Rendered as ○ / ● / ★ / ✕; an uncoverable disposition is blank.
  */
-export type PrefTier = "could" | "pref" | "want";
+export type PrefTier = "could" | "pref" | "want" | "no";
 
 /** Tier ordering for picking a disposition's effective (best) placement. */
-const TIER_RANK: Record<PrefTier, number> = { want: 3, pref: 2, could: 1 };
+const TIER_RANK: Record<PrefTier, number> = { want: 3, pref: 2, could: 1, no: 0 };
 
 /** A named ≤3-DP combo of detachments — the unit a player actually brings. */
 export interface Army {
@@ -146,11 +147,17 @@ export function armyDispositions(army: Army): Set<ForceDispositionId> {
   return out;
 }
 
-/** Union of force dispositions a player can field across their whole army pool. */
+/**
+ * Force dispositions a player will field: the union over their army pool, less
+ * any disposition where every placement is banded `"no"`.
+ */
 export function playerCoverage(p: Player): Set<ForceDispositionId> {
   const out = new Set<ForceDispositionId>();
   for (const army of p.armies) {
-    for (const d of armyDispositions(army)) out.add(d);
+    for (const d of armyDispositions(army)) {
+      const ruledOut = p.preferences.some((pl) => pl.armyId === army.id && pl.disposition === d && pl.tier === "no");
+      if (!ruledOut) out.add(d);
+    }
   }
   return out;
 }
@@ -194,13 +201,13 @@ export function syncPreferences(p: Player): Placement[] {
 /**
  * The placement that represents a player on a disposition: the highest-banded
  * copy (want > pref > could), ties broken by rank (earliest in `preferences`).
- * `null` when the player can't field the disposition at all. Drives the matrix
- * symbol and the displayed army label.
+ * `null` when the player can't or won't (`"no"`) field the disposition. Drives
+ * the matrix symbol and the displayed army label.
  */
 export function effectivePlacement(p: Player, d: ForceDispositionId): Placement | null {
   let best: Placement | null = null;
   for (const pl of p.preferences) {
-    if (pl.disposition !== d) continue;
+    if (pl.disposition !== d || pl.tier === "no") continue;
     if (best === null || TIER_RANK[pl.tier] > TIER_RANK[best.tier]) best = pl;
     // Equal tier → keep the earlier one (already `best`), so rank wins ties.
   }
@@ -280,7 +287,7 @@ export function teamCoverage(plan: TeamPlan): TeamCoverage {
       if (!cov.has(d)) continue;
       byDisposition[d].push(p);
       const eff = effectivePlacement(p, d);
-      if (eff) tierByDisposition[d][eff.tier].push(p);
+      if (eff && eff.tier !== "no") tierByDisposition[d][eff.tier].push(p);
       // A lock only counts when the locked army still fields the disposition.
       const lockedArmy = p.locked?.[d];
       if (lockedArmy && findArmy(p, lockedArmy) && armyDispositions(findArmy(p, lockedArmy)!).has(d)) {

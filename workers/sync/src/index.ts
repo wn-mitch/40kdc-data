@@ -142,6 +142,26 @@ export default {
       return json({ ok: true });
     }
 
+    // ── Listhammer list lookup: Listhammer sends no CORS headers, so browser
+    // apps read a list link's text through here. Only this one path and a
+    // well-formed id are forwarded, so it is not an open proxy.
+    if (request.method === "GET" && url.pathname === "/listhammer/api/listSummary") {
+      const listId = url.searchParams.get("listId") ?? "";
+      if (!/^[A-Za-z0-9]{1,64}$/.test(listId)) return json({ error: "bad_list_id" }, 400);
+      let upstream: Response;
+      try {
+        upstream = await fetch(`https://listhammer.info/api/listSummary?listId=${listId}`, {
+          headers: { Accept: "application/json" },
+        });
+      } catch {
+        return json({ error: "upstream_unreachable" }, 502);
+      }
+      if (!upstream.ok) return json({ error: `upstream_${upstream.status}` }, 502);
+      const body = await upstream.json().catch(() => null);
+      if (body === null) return json({ error: "upstream_bad_json" }, 502);
+      return json(body);
+    }
+
     // ── Shortlinks: resolving is free (this is the whole point of a link) ────
     const linkMatch = url.pathname.match(/^\/links\/([^/]+)$/);
     if (request.method === "GET" && linkMatch) {

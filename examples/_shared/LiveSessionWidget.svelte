@@ -14,7 +14,7 @@
    * modal — it's the one moment that must not be missed (especially on a
    * phone, where the floating panel hid below the fold). Everything after —
    * connection status, doc name, participant roster, rename, invite-link
-   * copy, the snapshot fallback — lives in the floating bottom-left panel,
+   * copy, the snapshot fallback — lives in the floating bottom-right panel,
    * which minimizes to a status pill so it doesn't eat phone screen. Hidden
    * while idle; the host's "Go live" / invite-link handling drives state.
    */
@@ -233,7 +233,7 @@
   /* Self-contained palette, same convention as Modal/CloudSavesPane. */
   .widget {
     position: fixed;
-    left: 1rem;
+    right: 1rem;
     bottom: 1rem;
     z-index: 60;
     width: min(20rem, calc(100vw - 2rem));
@@ -253,7 +253,7 @@
   }
   .pill {
     position: fixed;
-    left: 1rem;
+    right: 1rem;
     bottom: 1rem;
     z-index: 60;
     display: inline-flex;

@@ -94,6 +94,28 @@ describe("playerCoverage", () => {
   it("an empty pool covers nothing", () => {
     expect(playerCoverage(player({ armies: [] })).size).toBe(0);
   });
+
+  it("a `no` placement stops counting; another army can still cover the disposition", () => {
+    const tah = army({ id: "a1", detachmentIds: ["goretrack-onslaught"] }); // take-and-hold
+    const tahToo = army({ id: "a2", detachmentIds: ["butchers-of-khorne"] }); // take-and-hold
+    const allNo = player({
+      armies: [tah],
+      preferences: [{ armyId: "a1", disposition: "take-and-hold", tier: "no" }],
+    });
+    expect(playerCoverage(allNo).has("take-and-hold")).toBe(false);
+    expect(effectivePlacement(allNo, "take-and-hold")).toBeNull();
+
+    // The `no` copy ranks first, so ignoring the tier would pick it.
+    const oneNo = player({
+      armies: [tah, tahToo],
+      preferences: [
+        { armyId: "a1", disposition: "take-and-hold", tier: "no" },
+        { armyId: "a2", disposition: "take-and-hold", tier: "could" },
+      ],
+    });
+    expect(playerCoverage(oneNo).has("take-and-hold")).toBe(true);
+    expect(effectivePlacement(oneNo, "take-and-hold")).toMatchObject({ armyId: "a2", tier: "could" });
+  });
 });
 
 describe("syncPreferences", () => {

@@ -5,6 +5,8 @@
  * results, not throws — only network-level faults reject.
  */
 
+import { fetchListhammerList, listhammerListId } from "@alpaca-software/40kdc-data";
+
 export const SYNC_URL: string =
   (import.meta.env as Record<string, string | undefined>).VITE_SYNC_URL ??
   "https://sync.alpacasoft.dev";
@@ -188,4 +190,16 @@ export function parseDocInvite(search: string): { docId: string; token: string }
   const docId = params.get("d") ?? "";
   const token = params.get("token") ?? "";
   return docId && token ? { docId, token } : null;
+}
+
+/**
+ * Pasted list text, with a Listhammer list link swapped for the list it names
+ * (read through this worker, since Listhammer sends no CORS headers). Any other
+ * text comes back unchanged.
+ */
+export async function expandListhammerLink(
+  text: string,
+): Promise<{ ok: true; text: string } | { ok: false; message: string }> {
+  if (!listhammerListId(text)) return { ok: true, text };
+  return fetchListhammerList(text, { origin: `${SYNC_URL.replace(/\/$/, "")}/listhammer` });
 }

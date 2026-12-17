@@ -146,6 +146,10 @@ export {
   tryImportRoster,
   decodeListForge,
   importBattleScribe,
+  LISTHAMMER_ORIGIN,
+  listhammerListId,
+  listhammerListText,
+  fetchListhammerList,
 } from "./import/index.js";
 
 // Army-list exporter (Roster → text or JSON for any of the supported formats).
@@ -170,6 +174,7 @@ export type {
   ImportResult,
   ImportFailureReason,
   AdapterTrial,
+  ListhammerFetchResult,
   Roster,
   RosterUnit,
   RosterWargear,
