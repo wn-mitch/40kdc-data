@@ -166,6 +166,7 @@ export type RosterViolationCode =
   | "detachment-restriction-excluded"
   | "unit-excluded-from-faction"
   | "unit-chapter-mismatch"
+  | "unit-not-allowed"
   | "no-warlord"
   | "multiple-warlords"
   | "warlord-not-mandated"
@@ -529,6 +530,25 @@ export function validateRosterCore(spec: NormRoster, dataset: Dataset): RosterLe
         m.index,
       );
     }
+  }
+
+  // --- Foreign units no offered allied rule admits. --------------------------
+  // A unit from another faction is legal only through an allied rule the army
+  // offers (e.g. Brood Brothers admits 51 Astra Militarum datasheets, not its
+  // Commissars or Ogryns). Units carrying only the army's faction keywords
+  // (agents a faction prints itself) and units of the army's faction family (a
+  // chapter and its parent's shared roster, judged by chapter cohesion above)
+  // are not foreign.
+  if (spec.factionId) {
+    const family = (id: string) => dataset.factions.get(id)?.raw.parent_faction_id ?? id;
+    const armyFamily = family(spec.factionId);
+    views.forEach((view, idx) => {
+      if (!view || allies.has(idx)) return;
+      const owner = view.raw.faction_id;
+      if (family(owner) === armyFamily) return;
+      if ((view.raw.faction_keywords ?? []).every((k) => armyKeywordSet.has(k))) return;
+      err("unit-not-allowed", view.id, `${view.id} is from ${owner}, and no allied rule this army offers admits it`, idx);
+    });
   }
 
   // --- Warlord present (exactly one). ---------------------------------------

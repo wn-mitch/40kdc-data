@@ -269,6 +269,8 @@ const PACKAGE_RULES: Partial<Record<RosterViolationCode, RuleGroup>> = {
 	// One Chapter per army; datasheets a faction excludes (Black Templars' Repulsor).
 	'unit-chapter-mismatch': 'chapters',
 	'unit-excluded-from-faction': 'chapters',
+	// Another faction's unit no offered allied rule admits (a Commissar under Brood Brothers).
+	'unit-not-allowed': 'faction',
 	// A Detachment's required/excluded keywords (Blade of Ultramar: Ultramarines only).
 	'detachment-restriction-required': 'detachments',
 	'detachment-restriction-excluded': 'detachments',
@@ -347,6 +349,7 @@ function packageViolations(state: BuilderState): BuilderViolation[] {
 		const message = {
 			'unit-chapter-mismatch': `${name} belongs to another Chapter than ${armyName}`,
 			'unit-excluded-from-faction': `${name} cannot be taken by ${armyName}`,
+			'unit-not-allowed': `${name} is not from this army's faction, and no allied rule it offers includes it`,
 			'detachment-restriction-required': `${name} lacks a keyword a selected Detachment requires`,
 			'detachment-restriction-excluded': `${name} carries a keyword a selected Detachment excludes`,
 			'ally-keyword-limits-exclusive': `${ally?.label ?? ally?.name ?? v.id}: take only one of ${[...new Set((ally?.keyword_limits ?? []).map((l) => l.keyword))].join(' or ')}`,
@@ -1650,10 +1653,6 @@ export function builderViolations(state: BuilderState): BuilderViolation[] {
 		}
 		for (const v of loadoutViolations(bu, armyFaction)) {
 			out.push({ rule: 'unit-composition', unitKey: bu.key, message: v.message });
-		}
-		// Added from another faction's pool under custom rules (no allied rule).
-		if (bu.factionId && !bu.allyRuleId && bu.factionId !== state.factionId) {
-			out.push({ rule: 'faction', unitKey: bu.key, message: `${unit.name} is not from this army's faction` });
 		}
 		// A Support-role unit cannot be taken solo — it is only legal attached to
 		// a host (11e attachment_role; see the unit schema).

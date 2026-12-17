@@ -54,6 +54,7 @@ pub enum RosterViolationCode {
     DetachmentRestrictionExcluded,
     UnitExcludedFromFaction,
     UnitChapterMismatch,
+    UnitNotAllowed,
     NoWarlord,
     MultipleWarlords,
     WarlordNotMandated,
@@ -100,6 +101,7 @@ impl RosterViolationCode {
             RosterViolationCode::DetachmentRestrictionExcluded => "detachment-restriction-excluded",
             RosterViolationCode::UnitExcludedFromFaction => "unit-excluded-from-faction",
             RosterViolationCode::UnitChapterMismatch => "unit-chapter-mismatch",
+            RosterViolationCode::UnitNotAllowed => "unit-not-allowed",
             RosterViolationCode::NoWarlord => "no-warlord",
             RosterViolationCode::MultipleWarlords => "multiple-warlords",
             RosterViolationCode::WarlordNotMandated => "warlord-not-mandated",
@@ -886,6 +888,50 @@ pub fn validate_roster_core_with_keyword_overrides(
             unit_index: Some(m.index),
             severity: Severity::Error,
         });
+    }
+
+    // --- Foreign units no offered allied rule admits. --------------------------
+    // Mirror of TS `unit-not-allowed`: a unit outside the army's faction family
+    // that no offered allied rule admits, unless it carries only army keywords.
+    if let Some(army_id) = faction {
+        let family = |id: &str| -> String {
+            dataset
+                .factions
+                .get(id)
+                .and_then(|f| f.parent_faction_id.as_ref())
+                .map(|p| p.as_str().to_string())
+                .unwrap_or_else(|| id.to_string())
+        };
+        let army_family = family(army_id);
+        for (idx, view) in views.iter().enumerate() {
+            let Some(view) = view else { continue };
+            if allies.contains_key(&idx) {
+                continue;
+            }
+            let owner = view.faction_id.as_str();
+            if family(owner) == army_family {
+                continue;
+            }
+            let in_army = view
+                .faction_keywords
+                .as_ref()
+                .map(|kws| kws.0.iter().all(|k| army_keywords.contains(k.as_str())))
+                .unwrap_or(true);
+            if in_army {
+                continue;
+            }
+            army.push(RosterViolation {
+                code: RosterViolationCode::UnitNotAllowed,
+                id: view.id.as_str().to_string(),
+                message: format!(
+                    "{} is from {}, and no allied rule this army offers admits it",
+                    view.id.as_str(),
+                    owner
+                ),
+                unit_index: Some(idx),
+                severity: Severity::Error,
+            });
+        }
     }
 
     // --- Warlord present (exactly one). ---------------------------------------
