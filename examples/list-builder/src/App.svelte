@@ -28,7 +28,7 @@ import LiveSessionWidget from "../../_shared/LiveSessionWidget.svelte";
 import ShareLinksModal from "../../_shared/ShareLinksModal.svelte";
 import Modal from "../../_shared/Modal.svelte";
 import { maybeCaptureEntitlement } from "../../_shared/entitlement.svelte";
-import { parseDocInvite, resolveLink, type DocMeta } from "../../_shared/sync-api";
+import { expandListhammerLink, parseDocInvite, resolveLink, type DocMeta } from "../../_shared/sync-api";
 import {
 	docSession,
 	goLive,
@@ -407,10 +407,15 @@ function exitDoubles(army: BuilderState) {
 	view = "build";
 }
 
-function importList() {
-	const text = importText.trim();
-	if (!text) return;
-	const state = rosterTextToBuilderState(text, "Imported list", null);
+async function importList() {
+	const pasted = importText.trim();
+	if (!pasted) return;
+	const expanded = await expandListhammerLink(pasted);
+	if (!expanded.ok) {
+		importError = `Couldn't load that Listhammer link: ${expanded.message}.`;
+		return;
+	}
+	const state = rosterTextToBuilderState(expanded.text, "Imported list", null);
 	if (!state) {
 		importError = "Couldn't import that text — paste a roster-json (or any supported roster format).";
 		return;
@@ -641,7 +646,7 @@ function downloadEntry(entry: SavedEntry) {
 					<textarea
 						id="import-box"
 						class="bg-panel border-panel-border text-text h-28 w-full resize-y rounded border p-2 font-mono text-xs"
-						placeholder="Paste roster-json (or a NewRecruit / ListForge export) here…"
+						placeholder="Paste a Listhammer link, roster-json, or a NewRecruit / ListForge export here…"
 						bind:value={importText}
 					></textarea>
 					{#if importError}

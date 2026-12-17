@@ -3,6 +3,7 @@
   import { listUnits } from "./list-grid.js";
   import type { AdapterTrial, RosterFormat } from "@alpaca-software/40kdc-data";
   import EmptyState from "./EmptyState.svelte";
+  import { expandListhammerLink } from "../../../_shared/sync-api";
 
   let attackerText = $state("");
   let attackerError = $state<string | null>(null);
@@ -13,8 +14,15 @@
   let targetTrials = $state<AdapterTrial[]>([]);
   let targetFormat = $state<RosterFormat | null>(null);
 
-  function importAttacker() {
-    const { roster, format, error, trials } = importRosterText(attackerText);
+  /** Import pasted text, first swapping a Listhammer link for its list. */
+  async function importPasted(text: string) {
+    const expanded = await expandListhammerLink(text);
+    if (!expanded.ok) return { roster: null, format: null, error: expanded.message, trials: [] };
+    return importRosterText(expanded.text);
+  }
+
+  async function importAttacker() {
+    const { roster, format, error, trials } = await importPasted(attackerText);
     salvo.attackerRoster = roster;
     attackerError = error;
     attackerTrials = trials;
@@ -26,8 +34,8 @@
 
   const plural = (n: number, word: string) => `${n} ${word}${n === 1 ? "" : "s"}`;
 
-  function importTarget() {
-    const { roster, format, error, trials } = importRosterText(targetText);
+  async function importTarget() {
+    const { roster, format, error, trials } = await importPasted(targetText);
     salvo.targetRoster = roster;
     targetError = error;
     targetTrials = trials;
@@ -42,7 +50,7 @@
   id="attacker-paste"
   aria-describedby="attacker-paste-hint"
   bind:value={attackerText}
-  placeholder="ListForge URL, NewRecruit JSON, WTC compact or full, or a plain text list"
+  placeholder="ListForge or Listhammer link, NewRecruit JSON, WTC compact or full, or a plain text list"
   rows="4"
 ></textarea>
 <div class="row">
