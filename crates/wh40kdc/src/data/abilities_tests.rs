@@ -404,3 +404,32 @@ fn top_level_trigger_snapshot_rejects_current_membership_as_historical_evidence(
             "trigger-time recipient snapshot is unavailable; current membership cannot establish historical recipients");
     }
 }
+
+#[test]
+fn ability_verification_helpers_match_embedded_dataset() {
+    let ds = Dataset::embedded();
+    let all = ds.abilities.all();
+    assert!(!all.is_empty());
+    let (mut verified, mut provisional, mut stubs) = (0usize, 0usize, 0usize);
+    for a in all {
+        let want_stub = a.stub.as_ref().and_then(|v| v.as_bool()).unwrap_or(false);
+        let slate = a.game_version.dataslate.as_str();
+        let want_prov = slate.is_empty() || slate == crate::PROVISIONAL_DATASLATE;
+        let want_ver = !want_stub && !want_prov;
+        assert_eq!(a.is_stub(), want_stub);
+        assert_eq!(a.is_provisional(), want_prov);
+        assert_eq!(a.is_verified(), want_ver);
+        if a.is_verified() {
+            verified += 1;
+        }
+        if a.is_provisional() {
+            provisional += 1;
+        }
+        if a.is_stub() {
+            stubs += 1;
+        }
+    }
+    assert!(verified > 0);
+    assert!(provisional > 0);
+    assert!(stubs > 0);
+}

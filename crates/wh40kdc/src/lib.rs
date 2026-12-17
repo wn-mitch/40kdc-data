@@ -74,6 +74,33 @@ pub fn encode_base_size(b: &BaseSize) -> String {
     parts.join(":")
 }
 
+/// Dataslate string stamped on records not yet verified against a published
+/// 11th-edition dataslate.
+pub const PROVISIONAL_DATASLATE: &str = "pre-launch-provisional";
+
+impl Ability {
+    /// Whether this record is a seeded placeholder awaiting DSL authoring (`stub: true`).
+    pub fn is_stub(&self) -> bool {
+        self.stub
+            .as_ref()
+            .and_then(|v| v.as_bool())
+            .unwrap_or(false)
+    }
+
+    /// Whether this record's `game_version.dataslate` is still `"pre-launch-provisional"`,
+    /// meaning its DSL has not been verified against the current 11th-edition dataslate.
+    pub fn is_provisional(&self) -> bool {
+        let ds = self.game_version.dataslate.as_str();
+        ds.is_empty() || ds == PROVISIONAL_DATASLATE
+    }
+
+    /// Whether this record is authored (not a stub) and verified against a published
+    /// dataslate (`!self.is_stub() && !self.is_provisional()`).
+    pub fn is_verified(&self) -> bool {
+        !self.is_stub() && !self.is_provisional()
+    }
+}
+
 /// Linked, typed access over the embedded dataset (default `bundled-data`).
 #[cfg(feature = "bundled-data")]
 pub mod data;

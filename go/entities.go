@@ -83,6 +83,27 @@ type AbilityView struct {
 func (a *AbilityView) ID() string   { return getStr(a.Raw, "ability_id") }
 func (a *AbilityView) Name() string { return getStr(a.Raw, "name") }
 
+// IsStub reports whether this record is a seeded placeholder awaiting DSL authoring.
+func (a *AbilityView) IsStub() bool {
+	b, _ := a.Raw["stub"].(bool)
+	return b
+}
+
+// IsProvisional reports whether this record's game_version.dataslate is still
+// "pre-launch-provisional" (or missing), meaning its DSL has not been verified
+// against the current 11th-edition dataslate.
+func (a *AbilityView) IsProvisional() bool {
+	gv, _ := getMap(a.Raw, "game_version")
+	ds := getStr(gv, "dataslate")
+	return ds == "" || ds == "pre-launch-provisional"
+}
+
+// IsVerified reports whether this record is authored (not a stub) and verified
+// against a published dataslate (!IsStub() && !IsProvisional()).
+func (a *AbilityView) IsVerified() bool {
+	return !a.IsStub() && !a.IsProvisional()
+}
+
 func (a *AbilityView) Phases() []string {
 	return a.ds.phasesFor("ability", getStr(a.Raw, "ability_id"))
 }

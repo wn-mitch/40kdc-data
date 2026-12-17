@@ -190,6 +190,34 @@ export class AbilityView {
   }
 
   /**
+   * Whether this record is a seeded placeholder awaiting DSL authoring
+   * (`stub: true`). Its effect is not the ability's real mechanics.
+   */
+  get isStub(): boolean {
+    return this.raw.stub === true;
+  }
+
+  /**
+   * Whether this record's `game_version.dataslate` is still
+   * `"pre-launch-provisional"` (or missing) — meaning its DSL has not been
+   * verified against the current 11th-edition dataslate and may reflect older
+   * wording or pre-launch drafts.
+   */
+  get isProvisional(): boolean {
+    const dataslate = this.raw.game_version?.dataslate;
+    return !dataslate || dataslate === "pre-launch-provisional";
+  }
+
+  /**
+   * Whether this record is authored (not a stub) and verified against a
+   * published dataslate (`!isStub && !isProvisional`). Consumers that render
+   * rules sheets can fall back or show a caveat when `isVerified` is `false`.
+   */
+  get isVerified(): boolean {
+    return !this.isStub && !this.isProvisional;
+  }
+
+  /**
    * Generated plain-English approximation of this ability's effect + scope,
    * rendered from the DSL by the conformance-pinned describer
    * (`translate/effect.ts`). The dataset carries no rules prose; this is the

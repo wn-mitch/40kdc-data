@@ -23,6 +23,24 @@ To filter to abilities active in a specific game phase (`"command"`, `"movement"
 const fightAbilities = kharn.abilities.filter(a => a.phases.includes("fight"));
 ```
 
+## Checking Verification Status
+
+Not every ability in the dataset is verified against the latest published dataslate: some are seeded placeholders (`stub: true`) and some remain at `game_version.dataslate === "pre-launch-provisional"` (either carried over from pre-launch drafts or demoted when a dataslate changed their wording).
+
+Every language port exposes three booleans on abilities:
+
+- `isVerified` (`is_verified` in Python/Rust, `IsVerified()` in Go): `true` only when the record is authored (not a stub) and verified against a published dataslate.
+- `isProvisional` (`is_provisional`, `IsProvisional()`): `true` when `game_version.dataslate` is `"pre-launch-provisional"` or absent.
+- `isStub` (`is_stub`, `IsStub()`): `true` when `stub: true` is set.
+
+```ts
+for (const ability of kharn.abilities) {
+  if (!ability.isVerified) {
+    // Fall back or flag as provisional in your UI
+  }
+}
+```
+
 ## Rendering Standalone DSL Nodes
 
 Use the translator functions directly when working with raw DSL objects (for example, in an editor or custom validator):

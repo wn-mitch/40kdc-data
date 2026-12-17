@@ -625,3 +625,29 @@ def test_public_historical_enhancement_snapshot_persists_recipient_buffs() -> No
     )
     assert conflict["applied"] == []
     assert conflict["unsupported"][0]["reason"] == "conflicting trigger-time recipient snapshots"
+
+
+def test_ability_verification_helpers() -> None:
+    from wh40kdc import Dataset
+
+    ds = Dataset.embedded()
+    assert len(ds.abilities.all) > 0
+    verified = 0
+    provisional = 0
+    stubs = 0
+    for a in ds.abilities.all:
+        gv = a.raw.get("game_version") or {}
+        slate = gv.get("dataslate")
+        assert a.is_stub is (a.raw.get("stub") is True)
+        assert a.is_provisional is (not slate or slate == "pre-launch-provisional")
+        assert a.is_verified is (not a.is_stub and not a.is_provisional)
+        if a.is_verified:
+            verified += 1
+        if a.is_provisional:
+            provisional += 1
+        if a.is_stub:
+            stubs += 1
+    assert verified > 0
+    assert provisional > 0
+    assert stubs > 0
+

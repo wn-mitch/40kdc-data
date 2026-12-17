@@ -840,6 +840,29 @@ describe("collection integrity", () => {
   });
 });
 
+describe("AbilityView verification helpers", () => {
+  it("reports isVerified, isProvisional, and isStub consistently across the embedded dataset", () => {
+    const all = dataset.abilities.all;
+    expect(all.length).toBeGreaterThan(0);
+
+    let verifiedCount = 0;
+    let provisionalCount = 0;
+    let stubCount = 0;
+    for (const a of all) {
+      const ds = a.raw.game_version?.dataslate;
+      expect(a.isStub).toBe(a.raw.stub === true);
+      expect(a.isProvisional).toBe(!ds || ds === "pre-launch-provisional");
+      expect(a.isVerified).toBe(!a.isStub && !a.isProvisional);
+      if (a.isVerified) verifiedCount++;
+      if (a.isProvisional) provisionalCount++;
+      if (a.isStub) stubCount++;
+    }
+    expect(verifiedCount).toBeGreaterThan(0);
+    expect(provisionalCount).toBeGreaterThan(0);
+    expect(stubCount).toBeGreaterThan(0);
+  });
+});
+
 function emptyRaw() {
   return {
     units: [],

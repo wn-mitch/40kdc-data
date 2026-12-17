@@ -693,3 +693,35 @@ func TestHistoricalSnapshotBuffsRediscoverEligibleEnhancementAfterDetach(t *test
 		t.Fatalf("conflicting historical snapshots produced buffs: %#v", got)
 	}
 }
+
+func TestAbilityVerificationHelpers(t *testing.T) {
+	ds := EmbeddedDataset()
+	all := ds.Abilities.All()
+	if len(all) == 0 {
+		t.Fatal("expected embedded abilities")
+	}
+	verified, provisional, stubs := 0, 0, 0
+	for _, a := range all {
+		gv, _ := getMap(a.Raw, "game_version")
+		slate := getStr(gv, "dataslate")
+		wantStub, _ := a.Raw["stub"].(bool)
+		wantProv := slate == "" || slate == "pre-launch-provisional"
+		wantVer := !wantStub && !wantProv
+		if a.IsStub() != wantStub || a.IsProvisional() != wantProv || a.IsVerified() != wantVer {
+			t.Fatalf("%s: got (stub=%v, prov=%v, ver=%v), want (%v, %v, %v)",
+				a.ID(), a.IsStub(), a.IsProvisional(), a.IsVerified(), wantStub, wantProv, wantVer)
+		}
+		if a.IsVerified() {
+			verified++
+		}
+		if a.IsProvisional() {
+			provisional++
+		}
+		if a.IsStub() {
+			stubs++
+		}
+	}
+	if verified == 0 || provisional == 0 || stubs == 0 {
+		t.Fatalf("expected non-zero counts, got verified=%d provisional=%d stubs=%d", verified, provisional, stubs)
+	}
+}

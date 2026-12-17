@@ -221,6 +221,26 @@ class AbilityView:
     def name(self) -> str:
         return self.raw["name"]
 
+    @property
+    def is_stub(self) -> bool:
+        """Whether this record is a seeded placeholder awaiting DSL authoring."""
+        return self.raw.get("stub") is True
+
+    @property
+    def is_provisional(self) -> bool:
+        """Whether this record's ``game_version.dataslate`` is still
+        ``"pre-launch-provisional"`` (or missing), meaning its DSL has not been
+        verified against the current 11th-edition dataslate."""
+        gv = self.raw.get("game_version")
+        dataslate = gv.get("dataslate") if isinstance(gv, dict) else None
+        return not dataslate or dataslate == "pre-launch-provisional"
+
+    @property
+    def is_verified(self) -> bool:
+        """Whether this record is authored (not a stub) and verified against a
+        published dataslate (``not is_stub and not is_provisional``)."""
+        return not self.is_stub and not self.is_provisional
+
     def describe(self) -> str:
         """Generated plain-English approximation of this ability's effect + scope.
 
