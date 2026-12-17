@@ -260,34 +260,46 @@ export function otherFactionUnits(factionId: string | null): { factionId: string
 
 /**
  * List restrictions the builder takes from the package's roster checker
- * (`validateRosterCore`) instead of re-deriving, by custom-rules group: chapter
- * cohesion (a chapter army takes only its own Chapter's units, the Space Marines
- * army none), datasheets a faction excludes (Black Templars field their own
- * Repulsor), and a Detachment's required/excluded keywords (Blade of Ultramar
- * takes only Ultramarines).
+ * (`validateRosterCore`) rather than re-deriving, keyed to the custom-rules
+ * group that can switch each off. The builder's own checks cover the rest
+ * (points, DP, datasheet counts, ally caps, …); only codes it has no check for
+ * are listed, so nothing is reported twice.
  */
 const PACKAGE_RULES: Partial<Record<RosterViolationCode, RuleGroup>> = {
+	// One Chapter per army; datasheets a faction excludes (Black Templars' Repulsor).
 	'unit-chapter-mismatch': 'chapters',
 	'unit-excluded-from-faction': 'chapters',
+	// A Detachment's required/excluded keywords (Blade of Ultramar: Ultramarines only).
 	'detachment-restriction-required': 'detachments',
 	'detachment-restriction-excluded': 'detachments',
+	// Ally pools that offer one keyword line or another, never both (Knights, Titans).
+	'ally-keyword-limits-exclusive': 'allies',
+	// Own-faction units reachable only through an allied rule the army does not offer.
+	'ally-pool-not-offered': 'allies',
+	// Enhancement eligibility the picker enforces but an imported list can break.
+	'enhancement-wrong-detachment': 'enhancements',
+	'enhancement-on-non-character': 'enhancements',
+	'enhancement-keyword-mismatch': 'enhancements',
+	'enhancement-missing-ability': 'enhancements',
+	'enhancement-missing-wargear': 'enhancements',
+	'enhancement-excluded-keyword': 'enhancements',
+	'enhancement-bearer-cannot-be-warlord': 'enhancements',
+	'enhancement-over-max-targets': 'enhancements',
+	'leader-attachment-illegal': 'unit-composition',
+	'cannot-be-warlord': 'army-requirements',
+	'warlord-not-character': 'army-requirements',
+	'warlord-not-supreme-commander': 'army-requirements',
+	'disposition-invalid': 'army-requirements',
 };
 
 /** Run the package checker over `units` as one army of `state`'s faction and detachments. */
-function packageCheck(state: BuilderState, units: { unitId: string; modelCount: number; isWarlord?: boolean }[]) {
+function packageCheck(state: BuilderState, units: NormRoster['units']) {
 	const spec: NormRoster = {
 		factionId: state.factionId,
 		battleSize: effectiveBattleSize(state),
 		forceDisposition: state.disposition,
 		detachmentIds: state.detachmentIds,
-		units: units.map((u) => ({
-			unitId: u.unitId,
-			modelCount: u.modelCount,
-			isWarlord: u.isWarlord ?? false,
-			enhancementId: null,
-			leaderBodyguardId: null,
-			counts: new Map(),
-		})),
+		units,
 	};
 	return validateRosterCore(spec, ds).army.filter((v) => PACKAGE_RULES[v.code]);
 }
@@ -300,33 +312,60 @@ export function chapterBarredIds(state: BuilderState, units: Unit[]): Set<string
 	if (!state.factionId) return new Set();
 	const barred = packageCheck(
 		{ ...state, detachmentIds: [] },
-		units.map((u) => ({ unitId: u.id, modelCount: u.model_count?.min ?? 1 })),
-	);
+		units.map((u) => ({
+			unitId: u.id,
+			modelCount: u.model_count?.min ?? 1,
+			isWarlord: false,
+			enhancementId: null,
+			leaderBodyguardId: null,
+			counts: new Map(),
+		})),
+	).filter((v) => PACKAGE_RULES[v.code] === 'chapters');
 	return new Set(barred.flatMap((v) => (v.unitIndex != null ? [units[v.unitIndex].id] : [])));
 }
 
-/** The package's chapter and Detachment keyword restrictions for the draft. */
+/** The package's restrictions (see {@link PACKAGE_RULES}) for the draft, worded with display names. */
 function packageViolations(state: BuilderState): BuilderViolation[] {
 	if (!state.factionId || state.units.length === 0) return [];
 	const armyFaction = state.factionId;
 	const armyName = ds.factions.get(armyFaction)?.name ?? armyFaction;
-	const units = state.units.filter((u) => !u.allyRuleId);
-	return packageCheck(
-		state,
-		units.map((u) => ({ unitId: u.datasheetId, modelCount: u.modelCount, isWarlord: u.isWarlord })),
-	).flatMap((v) => {
-		const bu = v.unitIndex != null ? units[v.unitIndex] : undefined;
-		if (!bu) return [];
-		const name = buRaw(bu, armyFaction)?.name ?? bu.datasheetId;
-		const message =
-			v.code === 'unit-chapter-mismatch'
-				? `${name} belongs to another Chapter than ${armyName}`
-				: v.code === 'unit-excluded-from-faction'
-					? `${name} cannot be taken by ${armyName}`
-					: v.code === 'detachment-restriction-required'
-						? `${name} lacks a keyword a selected Detachment requires`
-						: `${name} carries a keyword a selected Detachment excludes`;
-		return [{ rule: PACKAGE_RULES[v.code], unitKey: bu.key, message }];
+	const byKey = new Map(state.units.map((u) => [u.key, u]));
+	const units = state.units.map((u) => ({
+		unitId: u.datasheetId,
+		modelCount: u.modelCount,
+		isWarlord: u.isWarlord,
+		keywordOverrides: u.selectedGrants ?? [],
+		enhancementId: u.enhancementId,
+		leaderBodyguardId: u.attachedToKey ? (byKey.get(u.attachedToKey)?.datasheetId ?? null) : null,
+		counts: u.loadout,
+	}));
+	return packageCheck(state, units).map((v) => {
+		const bu = v.unitIndex != null ? state.units[v.unitIndex] : undefined;
+		const name = bu ? (buRaw(bu, armyFaction)?.name ?? bu.datasheetId) : '';
+		const enh = ds.enhancements.get(v.id)?.name ?? ds.enhancements.get(bu?.enhancementId ?? '')?.name ?? v.id;
+		const ally = ds.alliedRules.get(v.id);
+		const message = {
+			'unit-chapter-mismatch': `${name} belongs to another Chapter than ${armyName}`,
+			'unit-excluded-from-faction': `${name} cannot be taken by ${armyName}`,
+			'detachment-restriction-required': `${name} lacks a keyword a selected Detachment requires`,
+			'detachment-restriction-excluded': `${name} carries a keyword a selected Detachment excludes`,
+			'ally-keyword-limits-exclusive': `${ally?.label ?? ally?.name ?? v.id}: take only one of ${[...new Set((ally?.keyword_limits ?? []).map((l) => l.keyword))].join(' or ')}`,
+			'ally-pool-not-offered': `${name} is only available through an allied rule this army does not offer`,
+			'enhancement-wrong-detachment': `${enh} is not from a selected Detachment`,
+			'enhancement-on-non-character': `${enh} can only be given to a Character`,
+			'enhancement-keyword-mismatch': `${name} cannot take ${enh}`,
+			'enhancement-missing-ability': `${name} lacks the ability ${enh} requires`,
+			'enhancement-missing-wargear': `${name} lacks the wargear ${enh} requires`,
+			'enhancement-excluded-keyword': `${name} carries a keyword ${enh} excludes`,
+			'enhancement-bearer-cannot-be-warlord': `${name} carries ${enh} and cannot be the Warlord`,
+			'enhancement-over-max-targets': `${enh} given to ${state.units.filter((u) => u.enhancementId === v.id).length} units (max ${ds.enhancements.get(v.id)?.max_targets ?? 1})`,
+			'leader-attachment-illegal': `${name} cannot attach to that unit`,
+			'cannot-be-warlord': `${name} cannot be the Warlord`,
+			'warlord-not-character': `${name} is not a Character and cannot be the Warlord`,
+			'warlord-not-supreme-commander': `${name} cannot be the Warlord while a Supreme Commander is in the army`,
+			'disposition-invalid': `the Force Disposition is not one a selected Detachment allows`,
+		}[v.code as string] ?? v.message;
+		return { rule: PACKAGE_RULES[v.code], unitKey: bu?.key ?? null, message };
 	});
 }
 
@@ -1431,10 +1470,7 @@ function constructionViolations(state: BuilderState): BuilderViolation[] {
 	if (enhChosen > enhLimit) {
 		out.push({ rule: 'enhancements', unitKey: null, message: `${enhChosen} Enhancements (max ${enhLimit})` });
 	}
-	const dupes = new Set(enhUsed.filter((id, i) => enhUsed.indexOf(id) !== i));
-	for (const id of dupes) {
-		out.push({ rule: 'enhancements', unitKey: null, message: `Enhancement '${ds.enhancements.get(id)?.name ?? id}' used more than once` });
-	}
+	// Repeats beyond an Enhancement's max_targets come from the package (enhancement-over-max-targets).
 	for (const u of state.units) {
 		const raw = u.enhancementId ? buRaw(u, armyFaction) : undefined;
 		if (!raw) continue;

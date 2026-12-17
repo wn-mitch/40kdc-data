@@ -1470,3 +1470,41 @@ describe('custom rules', () => {
 		expect(canAfford({ ...tight, disabledRules: ['points'] }, calgar)).toBe(true);
 	});
 });
+
+describe('package restrictions in the builder', () => {
+	it('flags an ally pool that mixes exclusive keyword lines (Armigers and a Titanic Knight)', () => {
+		const ally = (id: string, key: string): BuilderUnit => ({
+			...makeUnit(id, 1),
+			key,
+			factionId: 'imperial-knights',
+			allyRuleId: 'imperial-knights-allies',
+		});
+		const base: BuilderState = {
+			...emptyBuilderState(),
+			factionId: 'adeptus-astartes',
+			units: [{ ...makeUnit('captain', 1), key: 'cap', isWarlord: true }, ally('armiger-helverin', 'a1')],
+		};
+		const exclusive = (s: BuilderState) => builderViolations(s).filter((v) => /take only one of/.test(v.message));
+		expect(exclusive(base)).toEqual([]);
+		const mixed = { ...base, units: [...base.units, ally('knight-paladin', 'k1')] };
+		expect(exclusive(mixed)).toHaveLength(1);
+		expect(exclusive({ ...mixed, disabledRules: ['allies'] })).toEqual([]);
+	});
+
+	it('lets an Upgrade Enhancement go on up to its max_targets units', () => {
+		const enh = 'gunnery-honours-upgrade-ironstorm-spearhead-adeptus-astartes';
+		const tanks = (n: number): BuilderState => ({
+			...emptyBuilderState(),
+			factionId: 'adeptus-astartes',
+			detachmentIds: ['ironstorm-spearhead'],
+			units: Array.from({ length: n }, (_, i) => ({
+				...makeUnit(i % 2 ? 'gladiator-lancer' : 'gladiator-reaper', 1),
+				key: `t${i}`,
+				enhancementId: enh,
+			})),
+		});
+		const repeats = (s: BuilderState) => builderViolations(s).filter((v) => /given to \d+ units|more than once/.test(v.message));
+		expect(repeats(tanks(3))).toEqual([]);
+		expect(repeats(tanks(4))).toHaveLength(1);
+	});
+});
