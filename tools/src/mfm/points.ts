@@ -31,7 +31,7 @@
 import * as fs from "fs";
 import * as path from "path";
 import { nameToId } from "../converters/id-generator.js";
-import { unitIdForDatasheet } from "./chapter-reprints.js";
+import { isShadowedLegend, unitIdForDatasheet } from "./chapter-reprints.js";
 import { MfmDump, type DatasheetRow,
 type UnitCompositionRow,
 type UnitCompositionMiniatureRow,
@@ -365,7 +365,7 @@ export function runPoints(dump: MfmDump, write: boolean): PointsReport {
   // Ravenwing, Thunderwolf Cavalry, Deathwatch Veterans, etc.
   const byDir = new Map<string, DatasheetRow[]>();
   for (const ds of dump.table("datasheet")) {
-    if (ds.isLegends) continue;
+    if (isShadowedLegend(dump, ds)) continue;
     for (const dir of candidateDirs(dump, ds)) {
       if (!dirs.has(dir)) continue;
       (byDir.get(dir) ?? byDir.set(dir, []).get(dir)!).push(ds);
@@ -526,7 +526,7 @@ export function runPoints(dump: MfmDump, write: boolean): PointsReport {
   const newInDump: { dir: string; id: string }[] = [];
   const seenNew = new Set<string>();
   for (const ds of dump.table("datasheet")) {
-    if (ds.isLegends || matchedDatasheets.has(ds.id!) || seenNew.has(ds.id!)) continue;
+    if (isShadowedLegend(dump, ds) || matchedDatasheets.has(ds.id!) || seenNew.has(ds.id!)) continue;
     const cands = candidateDirs(dump, ds).filter((d) => dirs.has(d));
     if (!cands.length) continue;
     const id = unitIdForDatasheet(dump, ds);

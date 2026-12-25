@@ -575,6 +575,7 @@
       "duration": "permanent"
     },
     "unit_ids": [
+      "aleya",
       "anathema-psykana-rhino",
       "knight-centura",
       "prosecutor-squad",
@@ -2224,16 +2225,21 @@
       "contemptor-achillus-dreadnought",
       "contemptor-galatus-dreadnought",
       "custodian-guard-sodality",
+      "custodian-guard-sodality-with-adrasite-spears",
+      "custodian-guard-sodality-with-pyrithite-spears",
       "custodian-wardens",
       "gyrfalcon-jetbike-sodality",
+      "sagittarum-custodians-sodality",
       "sentinel-guard-sodality",
       "shield-captain",
       "shield-captain-in-allarus-terminator-armour",
       "shield-captain-on-dawneagle-jetbike",
       "telemon-heavy-dreadnought",
       "trajann-valoris",
+      "valerian",
       "venatari-with-kinetic-destroyers",
       "venatari-with-verutum-lances",
+      "venerable-contemptor-dreadnought",
       "vertus-praetors"
     ]
   },
@@ -4316,18 +4322,24 @@
       "contemptor-galatus-dreadnought",
       "coronus-grav-carrier",
       "custodian-guard-sodality",
+      "custodian-guard-sodality-with-adrasite-spears",
+      "custodian-guard-sodality-with-pyrithite-spears",
       "custodian-wardens",
       "gyrfalcon-jetbike-sodality",
       "orion-assault-dropship",
       "pallas-grav-attack",
+      "sagittarum-custodians-sodality",
       "sentinel-guard-sodality",
       "shield-captain",
       "shield-captain-in-allarus-terminator-armour",
       "shield-captain-on-dawneagle-jetbike",
       "telemon-heavy-dreadnought",
       "trajann-valoris",
+      "valerian",
       "venatari-with-kinetic-destroyers",
       "venatari-with-verutum-lances",
+      "venerable-contemptor-dreadnought",
+      "venerable-land-raider",
       "vertus-praetors"
     ],
     "faction_id": "adeptus-custodes",
@@ -4367,7 +4379,8 @@
       "shield-captain",
       "shield-captain-in-allarus-terminator-armour",
       "shield-captain-on-dawneagle-jetbike",
-      "trajann-valoris"
+      "trajann-valoris",
+      "valerian"
     ],
     "faction_id": "adeptus-custodes",
     "detachment_id": null,
@@ -10672,5 +10685,225 @@
       "optional": true
     },
     "source_digest": "26c32e1ecd2aa9d764b2866f30be496c321a103f09bb3b2922ce2d5d0509cc68"
+  },
+  {
+    "ability_id": "assault-ramp-adeptus-custodes",
+    "name": "Assault Ramp",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "stub": true,
+    "unit_ids": [
+      "venerable-land-raider"
+    ],
+    "faction_id": "adeptus-custodes",
+    "detachment_id": null,
+    "ability_type": "unit",
+    "effect": {
+      "type": "no-effect"
+    },
+    "scope": {
+      "duration": "permanent"
+    }
+  },
+  {
+    "ability_id": "disintegration-beams-adeptus-custodes",
+    "name": "Disintegration Beams (Once per battle, per unit)",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "stub": true,
+    "unit_ids": [
+      "sagittarum-custodians-sodality"
+    ],
+    "faction_id": "adeptus-custodes",
+    "detachment_id": null,
+    "ability_type": "unit",
+    "effect": {
+      "type": "no-effect"
+    },
+    "scope": {
+      "duration": "permanent"
+    }
+  },
+  {
+    "ability_id": "golden-laurels-adeptus-custodes",
+    "name": "Golden Laurels",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "stub": true,
+    "unit_ids": [
+      "valerian"
+    ],
+    "faction_id": "adeptus-custodes",
+    "detachment_id": null,
+    "ability_type": "unit",
+    "effect": {
+      "type": "no-effect"
+    },
+    "scope": {
+      "duration": "permanent"
+    }
+  },
+  {
+    "ability_id": "hero-of-lions-gate-adeptus-custodes",
+    "name": "Hero of Lion's Gate (Once per battle, per unit)",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "stub": true,
+    "unit_ids": [
+      "valerian"
+    ],
+    "faction_id": "adeptus-custodes",
+    "detachment_id": null,
+    "ability_type": "unit",
+    "effect": {
+      "type": "no-effect"
+    },
+    "scope": {
+      "duration": "permanent"
+    }
+  },
+  {
+    "ability_id": "no-foe-shall-stand-adeptus-custodes",
+    "name": "No Foe Shall Stand (Once per battle, per unit)",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "stub": true,
+    "unit_ids": [
+      "custodian-guard-sodality-with-pyrithite-spears"
+    ],
+    "faction_id": "adeptus-custodes",
+    "detachment_id": null,
+    "ability_type": "unit",
+    "effect": {
+      "type": "no-effect"
+    },
+    "scope": {
+      "duration": "permanent"
+    }
+  },
+  {
+    "ability_id": "saturation-volleys-adeptus-custodes",
+    "name": "Saturation Volleys",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "stub": true,
+    "unit_ids": [
+      "sagittarum-custodians-sodality"
+    ],
+    "faction_id": "adeptus-custodes",
+    "detachment_id": null,
+    "ability_type": "unit",
+    "effect": {
+      "type": "no-effect"
+    },
+    "scope": {
+      "duration": "permanent"
+    }
+  },
+  {
+    "ability_id": "stand-vigil-custodian-guard-sodality-with-adrasite-spears-adeptus-custodes",
+    "name": "Stand Vigil",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "stub": true,
+    "unit_ids": [
+      "custodian-guard-sodality-with-adrasite-spears"
+    ],
+    "faction_id": "adeptus-custodes",
+    "detachment_id": null,
+    "ability_type": "unit",
+    "effect": {
+      "type": "no-effect"
+    },
+    "scope": {
+      "duration": "permanent"
+    }
+  },
+  {
+    "ability_id": "tactical-perception-adeptus-custodes",
+    "name": "Tactical Perception",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "stub": true,
+    "unit_ids": [
+      "aleya"
+    ],
+    "faction_id": "adeptus-custodes",
+    "detachment_id": null,
+    "ability_type": "unit",
+    "effect": {
+      "type": "no-effect"
+    },
+    "scope": {
+      "duration": "permanent"
+    }
+  },
+  {
+    "ability_id": "tenacious-spirit-adeptus-custodes",
+    "name": "Tenacious Spirit",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "stub": true,
+    "unit_ids": [
+      "aleya"
+    ],
+    "faction_id": "adeptus-custodes",
+    "detachment_id": null,
+    "ability_type": "unit",
+    "effect": {
+      "type": "no-effect"
+    },
+    "scope": {
+      "duration": "permanent"
+    }
+  },
+  {
+    "ability_id": "unyielding-ancient-venerable-contemptor-dreadnought-adeptus-custodes",
+    "name": "Unyielding Ancient (Once per battle, per unit)",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "stub": true,
+    "unit_ids": [
+      "venerable-contemptor-dreadnought"
+    ],
+    "faction_id": "adeptus-custodes",
+    "detachment_id": null,
+    "ability_type": "unit",
+    "effect": {
+      "type": "no-effect"
+    },
+    "scope": {
+      "duration": "permanent"
+    }
   }
 ]

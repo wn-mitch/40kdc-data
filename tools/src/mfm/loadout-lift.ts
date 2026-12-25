@@ -10,7 +10,7 @@ import * as fs from "fs";
 import * as path from "path";
 import { nameToId } from "../converters/id-generator.js";
 import type { MfmDump, DatasheetRow } from "./loader.js";
-import { unitIdForDatasheet, weaponOwnerId } from "./chapter-reprints.js";
+import { isShadowedLegend, unitIdForDatasheet, weaponOwnerId } from "./chapter-reprints.js";
 import { CORE_DIR, readJsonArray } from "./repo-files.js";
 import { repoDirs } from "./faction-map.js";
 import type { StagedWrite } from "./apply.js";
@@ -311,7 +311,7 @@ export function runLoadoutLift(dump: MfmDump, onlyDir?: string): LoadoutLiftRepo
   const dirs = repoDirs();
   const byDir = new Map<string, DatasheetRow[]>();
   for (const ds of dump.table("datasheet")) {
-    if (ds.isLegends) continue;
+    if (isShadowedLegend(dump, ds)) continue;
     for (const dir of candidateDirs(dump, ds)) {
       if (!dirs.has(dir)) continue;
       (byDir.get(dir) ?? byDir.set(dir, []).get(dir)!).push(ds);

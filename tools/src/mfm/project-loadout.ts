@@ -53,7 +53,7 @@ import {
   type AutoResolution,
 } from "./wargear.js";
 import { repoDirForFactionName, SHARED_ROSTERS } from "./faction-map.js";
-import { reprintForUnit, unitIdForDatasheet, weaponOwnerId } from "./chapter-reprints.js";
+import { isShadowedLegend, reprintForUnit, unitIdForDatasheet, weaponOwnerId } from "./chapter-reprints.js";
 import { datasheetTwins, twinForUnit } from "./datasheet-twins.js";
 import { nameToId } from "../converters/id-generator.js";
 import { applyWrites, type StagedWrite } from "./apply.js";
@@ -281,7 +281,7 @@ export function findDatasheet(dump: MfmDump, unitId: string, dir: string, mfmRef
   if (routed) return dump.byId("datasheet").get(routed) ?? null;
   const byName = findDatasheetByName(dump, unitId, dir);
   if (byName || mfmRefs.length === 0) return byName;
-  const cited = mfmRefs.map((id) => dump.byId("datasheet").get(id)).filter((ds): ds is DatasheetRow => !!ds && !ds.isLegends);
+  const cited = mfmRefs.map((id) => dump.byId("datasheet").get(id)).filter((ds): ds is DatasheetRow => !!ds && !isShadowedLegend(dump, ds));
   return cited.length === 1 ? cited[0] : null;
 }
 
@@ -291,7 +291,7 @@ function findDatasheetByName(dump: MfmDump, unitId: string, dir: string): Datash
   for (const ds of dump.table("datasheet")) {
     // A chapter reprint or a distinct same-named copy maps to its own unit, never the slug's; of
     // identical copies, the first stands for them all.
-    if (ds.isLegends || unitIdForDatasheet(dump, ds) !== unitId) continue;
+    if (isShadowedLegend(dump, ds) || unitIdForDatasheet(dump, ds) !== unitId) continue;
     const twin = twins.get(ds.id!);
     if (twin && twin.primaryId !== ds.id) continue;
     matches.push(ds);

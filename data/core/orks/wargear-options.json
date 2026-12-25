@@ -1058,5 +1058,949 @@
     "model_constraint": {
       "any_number": true
     }
+  },
+  {
+    "id": "big-trakk-wgo-mfm-1",
+    "unit_id": "big-trakk",
+    "faction_id": "orks",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_free": true,
+    "replacement_choice": [
+      [
+        "kannon-big-trakk"
+      ],
+      [
+        "supa-kannon-big-trakk"
+      ]
+    ],
+    "model_constraint": {
+      "any_number": true
+    }
+  },
+  {
+    "id": "burna-boyz-wgo-mfm-1",
+    "unit_id": "burna-boyz",
+    "faction_id": "orks",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_free": true,
+    "replaces": [
+      "big-shoota"
+    ],
+    "replacement_choice": [
+      [
+        "rokkit-launcha-burna-boyz"
+      ],
+      [
+        "kustom-mega-blasta-burna-boyz"
+      ]
+    ],
+    "model_constraint": {
+      "model_name": "Spanner",
+      "any_number": true
+    }
+  },
+  {
+    "id": "grot-mega-tank-wgo-mfm-1",
+    "unit_id": "grot-mega-tank",
+    "faction_id": "orks",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_free": true,
+    "replaces": [
+      "dual-big-shoota-grot-mega-tank"
+    ],
+    "replacement_choice": [
+      [
+        "dual-skorcha"
+      ],
+      [
+        "dual-kustom-mega-blasta"
+      ],
+      [
+        "dual-grotzooka"
+      ],
+      [
+        "dual-rokkit-launcha"
+      ]
+    ],
+    "model_constraint": {
+      "any_number": true
+    }
+  },
+  {
+    "id": "grot-mega-tank-wgo-mfm-2",
+    "unit_id": "grot-mega-tank",
+    "faction_id": "orks",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_free": true,
+    "replaces": [
+      "dual-big-shoota-grot-mega-tank",
+      "dual-grotzooka"
+    ],
+    "replacement_choice": [
+      [
+        "dual-kustom-mega-blasta",
+        "dual-kustom-mega-blasta"
+      ],
+      [
+        "dual-rokkit-launcha",
+        "dual-rokkit-launcha"
+      ],
+      [
+        "dual-skorcha",
+        "dual-kustom-mega-blasta"
+      ],
+      [
+        "dual-skorcha",
+        "dual-rokkit-launcha"
+      ],
+      [
+        "dual-skorcha",
+        "dual-skorcha"
+      ],
+      [
+        "dual-kustom-mega-blasta",
+        "dual-rokkit-launcha"
+      ]
+    ],
+    "model_constraint": {
+      "any_number": true
+    }
+  },
+  {
+    "id": "grot-mega-tank-wgo-mfm-3",
+    "unit_id": "grot-mega-tank",
+    "faction_id": "orks",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_free": true,
+    "replaces": [
+      "dual-grotzooka"
+    ],
+    "replacement_choice": [
+      [
+        "dual-kustom-mega-blasta"
+      ],
+      [
+        "dual-rokkit-launcha"
+      ],
+      [
+        "dual-big-shoota-grot-mega-tank"
+      ],
+      [
+        "dual-skorcha"
+      ]
+    ],
+    "model_constraint": {
+      "any_number": true
+    }
+  },
+  {
+    "id": "grot-tanks-wgo-mfm-1",
+    "unit_id": "grot-tanks",
+    "faction_id": "orks",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_free": true,
+    "replaces": [
+      "grot-tank-shoota"
+    ],
+    "replacement_choice": [
+      [
+        "skorcha"
+      ],
+      [
+        "grotzooka"
+      ],
+      [
+        "skorcha",
+        "grotzooka"
+      ],
+      [
+        "grotzooka",
+        "grotzooka"
+      ],
+      [
+        "grot-tank-shoota",
+        "grot-tank-shoota"
+      ],
+      [
+        "kustom-mega-blasta",
+        "skorcha"
+      ],
+      [
+        "grotzooka",
+        "grot-tank-shoota"
+      ],
+      [
+        "skorcha",
+        "grot-tank-shoota"
+      ],
+      [
+        "kustom-mega-blasta",
+        "grotzooka"
+      ],
+      [
+        "skorcha",
+        "skorcha"
+      ],
+      [
+        "rokkit-launcha-grot-tanks",
+        "rokkit-launcha-grot-tanks"
+      ],
+      [
+        "rokkit-launcha-grot-tanks",
+        "grotzooka"
+      ],
+      [
+        "rokkit-launcha-grot-tanks",
+        "kustom-mega-blasta"
+      ],
+      [
+        "kustom-mega-blasta"
+      ],
+      [
+        "grot-tank-shoota",
+        "kustom-mega-blasta"
+      ],
+      [
+        "rokkit-launcha-grot-tanks",
+        "grot-tank-shoota"
+      ],
+      [
+        "kustom-mega-blasta",
+        "kustom-mega-blasta"
+      ],
+      [
+        "rokkit-launcha-grot-tanks"
+      ],
+      [
+        "skorcha",
+        "rokkit-launcha-grot-tanks"
+      ]
+    ],
+    "model_constraint": {
+      "any_number": true
+    }
+  },
+  {
+    "id": "kill-tank-wgo-mfm-1",
+    "unit_id": "kill-tank",
+    "faction_id": "orks",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_free": true,
+    "replaces": [
+      "skorcha"
+    ],
+    "replacement_choice": [
+      [
+        "dual-big-shoota"
+      ],
+      [
+        "rokkit-launcha-kill-tank"
+      ]
+    ],
+    "model_constraint": {
+      "any_number": true
+    }
+  },
+  {
+    "id": "kill-tank-wgo-mfm-2",
+    "unit_id": "kill-tank",
+    "faction_id": "orks",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_free": true,
+    "replaces": [
+      "dual-big-shoota",
+      "skorcha"
+    ],
+    "replacement": [
+      "rokkit-launcha-kill-tank",
+      "rokkit-launcha-kill-tank"
+    ],
+    "model_constraint": {
+      "any_number": true
+    }
+  },
+  {
+    "id": "kill-tank-wgo-mfm-3",
+    "unit_id": "kill-tank",
+    "faction_id": "orks",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_free": true,
+    "replaces": [
+      "dual-big-shoota"
+    ],
+    "replacement_choice": [
+      [
+        "skorcha"
+      ],
+      [
+        "rokkit-launcha-kill-tank"
+      ]
+    ],
+    "model_constraint": {
+      "any_number": true
+    }
+  },
+  {
+    "id": "kill-tank-wgo-mfm-4",
+    "unit_id": "kill-tank",
+    "faction_id": "orks",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_free": true,
+    "replaces": [
+      "crushin-bulk-kill-tank",
+      "tank-kannon"
+    ],
+    "replacement_choice": [
+      [
+        "deff-rolla",
+        "lobba-kill-tank",
+        "zzap-gun-kill-tank",
+        "zzap-gun-kill-tank",
+        "big-shoota",
+        "big-shoota",
+        "big-shoota",
+        "big-shoota",
+        "big-shoota"
+      ],
+      [
+        "deff-rolla",
+        "lobba-kill-tank",
+        "lobba-kill-tank",
+        "zzap-gun-kill-tank",
+        "big-shoota",
+        "big-shoota",
+        "big-shoota",
+        "big-shoota",
+        "big-shoota"
+      ],
+      [
+        "deff-rolla",
+        "kannon-kill-tank",
+        "kannon-kill-tank",
+        "zzap-gun-kill-tank",
+        "big-shoota",
+        "big-shoota"
+      ],
+      [
+        "deff-rolla",
+        "kannon-kill-tank",
+        "kannon-kill-tank",
+        "zzap-gun-kill-tank",
+        "big-shoota"
+      ],
+      [
+        "deff-rolla",
+        "kannon-kill-tank",
+        "kannon-kill-tank",
+        "zzap-gun-kill-tank",
+        "big-shoota",
+        "big-shoota",
+        "big-shoota",
+        "big-shoota",
+        "big-shoota"
+      ],
+      [
+        "deff-rolla",
+        "kannon-kill-tank",
+        "lobba-kill-tank",
+        "zzap-gun-kill-tank"
+      ],
+      [
+        "deff-rolla",
+        "lobba-kill-tank",
+        "lobba-kill-tank",
+        "zzap-gun-kill-tank",
+        "big-shoota",
+        "big-shoota",
+        "big-shoota",
+        "big-shoota"
+      ],
+      [
+        "deff-rolla",
+        "kannon-kill-tank",
+        "lobba-kill-tank",
+        "zzap-gun-kill-tank",
+        "big-shoota",
+        "big-shoota",
+        "big-shoota",
+        "big-shoota"
+      ],
+      [
+        "deff-rolla",
+        "kannon-kill-tank",
+        "kannon-kill-tank",
+        "lobba-kill-tank",
+        "big-shoota",
+        "big-shoota",
+        "big-shoota",
+        "big-shoota"
+      ],
+      [
+        "deff-rolla",
+        "lobba-kill-tank",
+        "lobba-kill-tank",
+        "zzap-gun-kill-tank",
+        "big-shoota",
+        "big-shoota"
+      ],
+      [
+        "deff-rolla",
+        "kannon-kill-tank",
+        "kannon-kill-tank",
+        "kannon-kill-tank",
+        "big-shoota",
+        "big-shoota",
+        "big-shoota"
+      ],
+      [
+        "deff-rolla",
+        "lobba-kill-tank",
+        "lobba-kill-tank",
+        "kannon-kill-tank",
+        "big-shoota"
+      ],
+      [
+        "deff-rolla",
+        "lobba-kill-tank",
+        "lobba-kill-tank",
+        "zzap-gun-kill-tank",
+        "big-shoota",
+        "big-shoota",
+        "big-shoota"
+      ],
+      [
+        "deff-rolla",
+        "lobba-kill-tank",
+        "lobba-kill-tank",
+        "kannon-kill-tank",
+        "big-shoota",
+        "big-shoota",
+        "big-shoota",
+        "big-shoota",
+        "big-shoota"
+      ],
+      [
+        "deff-rolla",
+        "kannon-kill-tank",
+        "kannon-kill-tank",
+        "kannon-kill-tank",
+        "big-shoota",
+        "big-shoota",
+        "big-shoota",
+        "big-shoota"
+      ],
+      [
+        "deff-rolla",
+        "lobba-kill-tank",
+        "lobba-kill-tank",
+        "lobba-kill-tank",
+        "big-shoota"
+      ],
+      [
+        "deff-rolla",
+        "lobba-kill-tank",
+        "lobba-kill-tank",
+        "lobba-kill-tank"
+      ],
+      [
+        "deff-rolla",
+        "lobba-kill-tank",
+        "zzap-gun-kill-tank",
+        "zzap-gun-kill-tank",
+        "big-shoota",
+        "big-shoota",
+        "big-shoota",
+        "big-shoota"
+      ],
+      [
+        "deff-rolla",
+        "kannon-kill-tank",
+        "lobba-kill-tank",
+        "zzap-gun-kill-tank",
+        "big-shoota",
+        "big-shoota"
+      ],
+      [
+        "deff-rolla",
+        "kannon-kill-tank",
+        "kannon-kill-tank",
+        "zzap-gun-kill-tank",
+        "big-shoota",
+        "big-shoota",
+        "big-shoota"
+      ],
+      [
+        "deff-rolla",
+        "zzap-gun-kill-tank",
+        "zzap-gun-kill-tank",
+        "kannon-kill-tank"
+      ],
+      [
+        "deff-rolla",
+        "kannon-kill-tank",
+        "kannon-kill-tank",
+        "lobba-kill-tank",
+        "big-shoota"
+      ],
+      [
+        "deff-rolla",
+        "kannon-kill-tank",
+        "lobba-kill-tank",
+        "zzap-gun-kill-tank",
+        "big-shoota"
+      ],
+      [
+        "deff-rolla",
+        "kannon-kill-tank",
+        "lobba-kill-tank",
+        "zzap-gun-kill-tank",
+        "big-shoota",
+        "big-shoota",
+        "big-shoota",
+        "big-shoota",
+        "big-shoota"
+      ],
+      [
+        "deff-rolla",
+        "kannon-kill-tank",
+        "kannon-kill-tank",
+        "lobba-kill-tank",
+        "big-shoota",
+        "big-shoota"
+      ],
+      [
+        "deff-rolla",
+        "kannon-kill-tank",
+        "kannon-kill-tank",
+        "zzap-gun-kill-tank",
+        "big-shoota",
+        "big-shoota",
+        "big-shoota",
+        "big-shoota"
+      ],
+      [
+        "deff-rolla",
+        "zzap-gun-kill-tank",
+        "zzap-gun-kill-tank",
+        "zzap-gun-kill-tank",
+        "big-shoota",
+        "big-shoota",
+        "big-shoota",
+        "big-shoota",
+        "big-shoota"
+      ],
+      [
+        "deff-rolla",
+        "zzap-gun-kill-tank",
+        "zzap-gun-kill-tank",
+        "zzap-gun-kill-tank"
+      ],
+      [
+        "deff-rolla",
+        "zzap-gun-kill-tank",
+        "zzap-gun-kill-tank",
+        "zzap-gun-kill-tank",
+        "big-shoota",
+        "big-shoota",
+        "big-shoota",
+        "big-shoota"
+      ],
+      [
+        "deff-rolla",
+        "lobba-kill-tank",
+        "kannon-kill-tank",
+        "big-shoota",
+        "big-shoota",
+        "big-shoota",
+        "big-shoota"
+      ],
+      [
+        "deff-rolla",
+        "kannon-kill-tank",
+        "kannon-kill-tank",
+        "zzap-gun-kill-tank"
+      ],
+      [
+        "deff-rolla",
+        "kannon-kill-tank",
+        "kannon-kill-tank",
+        "lobba-kill-tank",
+        "big-shoota",
+        "big-shoota",
+        "big-shoota"
+      ],
+      [
+        "deff-rolla",
+        "lobba-kill-tank",
+        "lobba-kill-tank",
+        "kannon-kill-tank"
+      ],
+      [
+        "deff-rolla",
+        "lobba-kill-tank",
+        "lobba-kill-tank",
+        "lobba-kill-tank",
+        "big-shoota",
+        "big-shoota",
+        "big-shoota",
+        "big-shoota",
+        "big-shoota"
+      ],
+      [
+        "deff-rolla",
+        "kannon-kill-tank",
+        "lobba-kill-tank",
+        "zzap-gun-kill-tank",
+        "big-shoota",
+        "big-shoota",
+        "big-shoota"
+      ],
+      [
+        "deff-rolla",
+        "lobba-kill-tank",
+        "lobba-kill-tank",
+        "lobba-kill-tank",
+        "big-shoota",
+        "big-shoota",
+        "big-shoota",
+        "big-shoota"
+      ],
+      [
+        "deff-rolla",
+        "kannon-kill-tank",
+        "zzap-gun-kill-tank",
+        "zzap-gun-kill-tank",
+        "big-shoota",
+        "big-shoota",
+        "big-shoota"
+      ],
+      [
+        "deff-rolla",
+        "lobba-kill-tank",
+        "lobba-kill-tank",
+        "zzap-gun-kill-tank",
+        "big-shoota"
+      ],
+      [
+        "deff-rolla",
+        "lobba-kill-tank",
+        "lobba-kill-tank",
+        "kannon-kill-tank",
+        "big-shoota",
+        "big-shoota"
+      ],
+      [
+        "deff-rolla",
+        "kannon-kill-tank",
+        "kannon-kill-tank",
+        "kannon-kill-tank"
+      ],
+      [
+        "deff-rolla",
+        "lobba-kill-tank",
+        "lobba-kill-tank",
+        "zzap-gun-kill-tank"
+      ],
+      [
+        "deff-rolla",
+        "kannon-kill-tank",
+        "kannon-kill-tank",
+        "kannon-kill-tank",
+        "big-shoota",
+        "big-shoota"
+      ],
+      [
+        "deff-rolla",
+        "lobba-kill-tank",
+        "lobba-kill-tank",
+        "lobba-kill-tank",
+        "big-shoota",
+        "big-shoota"
+      ],
+      [
+        "deff-rolla",
+        "zzap-gun-kill-tank",
+        "zzap-gun-kill-tank",
+        "zzap-gun-kill-tank",
+        "big-shoota"
+      ],
+      [
+        "deff-rolla",
+        "kannon-kill-tank",
+        "zzap-gun-kill-tank",
+        "zzap-gun-kill-tank",
+        "big-shoota",
+        "big-shoota",
+        "big-shoota",
+        "big-shoota",
+        "big-shoota"
+      ],
+      [
+        "deff-rolla",
+        "kannon-kill-tank",
+        "zzap-gun-kill-tank",
+        "zzap-gun-kill-tank",
+        "big-shoota",
+        "big-shoota"
+      ],
+      [
+        "deff-rolla",
+        "kannon-kill-tank",
+        "kannon-kill-tank",
+        "lobba-kill-tank",
+        "big-shoota",
+        "big-shoota",
+        "big-shoota",
+        "big-shoota",
+        "big-shoota"
+      ],
+      [
+        "deff-rolla",
+        "kannon-kill-tank",
+        "kannon-kill-tank",
+        "kannon-kill-tank",
+        "big-shoota"
+      ],
+      [
+        "deff-rolla",
+        "lobba-kill-tank",
+        "zzap-gun-kill-tank",
+        "zzap-gun-kill-tank",
+        "big-shoota"
+      ],
+      [
+        "deff-rolla",
+        "zzap-gun-kill-tank",
+        "zzap-gun-kill-tank",
+        "lobba-kill-tank"
+      ],
+      [
+        "deff-rolla",
+        "zzap-gun-kill-tank",
+        "zzap-gun-kill-tank",
+        "zzap-gun-kill-tank",
+        "big-shoota",
+        "big-shoota"
+      ],
+      [
+        "deff-rolla",
+        "lobba-kill-tank",
+        "lobba-kill-tank",
+        "kannon-kill-tank",
+        "big-shoota",
+        "big-shoota",
+        "big-shoota"
+      ],
+      [
+        "deff-rolla",
+        "lobba-kill-tank",
+        "zzap-gun-kill-tank",
+        "zzap-gun-kill-tank",
+        "big-shoota",
+        "big-shoota",
+        "big-shoota"
+      ],
+      [
+        "deff-rolla",
+        "kannon-kill-tank",
+        "zzap-gun-kill-tank",
+        "zzap-gun-kill-tank",
+        "big-shoota"
+      ],
+      [
+        "deff-rolla",
+        "kannon-kill-tank",
+        "kannon-kill-tank",
+        "lobba-kill-tank"
+      ],
+      [
+        "deff-rolla",
+        "lobba-kill-tank",
+        "zzap-gun-kill-tank",
+        "zzap-gun-kill-tank",
+        "big-shoota",
+        "big-shoota"
+      ],
+      [
+        "deff-rolla",
+        "kannon-kill-tank",
+        "zzap-gun-kill-tank",
+        "zzap-gun-kill-tank",
+        "big-shoota",
+        "big-shoota",
+        "big-shoota",
+        "big-shoota"
+      ],
+      [
+        "deff-rolla",
+        "zzap-gun-kill-tank",
+        "zzap-gun-kill-tank",
+        "zzap-gun-kill-tank",
+        "big-shoota",
+        "big-shoota",
+        "big-shoota"
+      ],
+      [
+        "deff-rolla",
+        "lobba-kill-tank",
+        "lobba-kill-tank",
+        "lobba-kill-tank",
+        "big-shoota",
+        "big-shoota",
+        "big-shoota"
+      ],
+      [
+        "deff-rolla",
+        "kannon-kill-tank",
+        "kannon-kill-tank",
+        "kannon-kill-tank",
+        "big-shoota",
+        "big-shoota",
+        "big-shoota",
+        "big-shoota",
+        "big-shoota"
+      ]
+    ],
+    "model_constraint": {
+      "any_number": true
+    }
+  },
+  {
+    "id": "lifta-wagon-wgo-mfm-1",
+    "unit_id": "lifta-wagon",
+    "faction_id": "orks",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_free": true,
+    "replacement": [
+      "wreckin-ball"
+    ],
+    "model_constraint": {
+      "any_number": true
+    }
+  },
+  {
+    "id": "lifta-wagon-wgo-mfm-2",
+    "unit_id": "lifta-wagon",
+    "faction_id": "orks",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_free": true,
+    "replacement_choice": [
+      [
+        "big-shoota",
+        "big-shoota"
+      ],
+      [
+        "rokkit-launcha-lifta-wagon",
+        "big-shoota"
+      ],
+      [
+        "rokkit-launcha-lifta-wagon",
+        "rokkit-launcha-lifta-wagon"
+      ]
+    ],
+    "model_constraint": {
+      "any_number": true
+    }
+  },
+  {
+    "id": "lifta-wagon-wgo-mfm-3",
+    "unit_id": "lifta-wagon",
+    "faction_id": "orks",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_free": true,
+    "replacement": [
+      "grabbin-klaw"
+    ],
+    "model_constraint": {
+      "any_number": true
+    }
+  },
+  {
+    "id": "lootas-wgo-mfm-1",
+    "unit_id": "lootas",
+    "faction_id": "orks",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_free": true,
+    "replaces": [
+      "big-shoota"
+    ],
+    "replacement_choice": [
+      [
+        "kustom-mega-blasta-lootas"
+      ],
+      [
+        "rokkit-launcha-lootas"
+      ]
+    ],
+    "model_constraint": {
+      "model_name": "Spanner",
+      "any_number": true
+    }
+  },
+  {
+    "id": "warboss-on-warbike-wgo-mfm-1",
+    "unit_id": "warboss-on-warbike",
+    "faction_id": "orks",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_free": true,
+    "replaces": [
+      "killsaw-warboss-on-warbike"
+    ],
+    "replacement_choice": [
+      [
+        "power-klaw-warboss-on-warbike"
+      ],
+      [
+        "big-choppa-warboss-on-warbike"
+      ]
+    ],
+    "model_constraint": {
+      "any_number": true
+    }
   }
 ]

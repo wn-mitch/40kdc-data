@@ -9,7 +9,7 @@
       "disposition": null,
       "units": []
     },
-    "token": "ASwAAgEAAAA"
+    "token": "AS0AAgEAAAA"
   },
   {
     "name": "warlord-enhancement-grants",
@@ -62,7 +62,7 @@
         }
       ]
     },
-    "token": "ASwSU3Ryw65rZSBGb3JjZSDwn5SoAgEBAasCAgoFE7EPAQlDaGFyYWN0ZXICDwIRAQ4KAAERCg"
+    "token": "AS0SU3Ryw65rZSBGb3JjZSDwn5SoAgEBAasCAgoFE7EPAQlDaGFyYWN0ZXICDwIRAQ4KAAERCg"
   },
   {
     "name": "allies-attachment",
@@ -118,7 +118,7 @@
         }
       ]
     },
-    "token": "ASwEU291cAIAAQKrAo0CAwoBBQEADgUAABABGAodAQpCYXR0bGVsaW5lAeUaAQ"
+    "token": "AS0EU291cAIAAQKrAo0CAwoBBQEADgUAABABGAodAQpCYXR0bGVsaW5lAeUaAQ"
   },
   {
     "name": "malformed-bad-format-byte",
@@ -130,7 +130,7 @@
   },
   {
     "name": "stale-future-index",
-    "decode_token": "ASwAgIl6",
+    "decode_token": "AS0AgIl6",
     "expected_decode": {
       "ok": false,
       "reason": "stale-registry"

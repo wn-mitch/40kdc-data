@@ -1,5 +1,17 @@
 [
   {
+    "leader_id": "aleya",
+    "eligible_bodyguard_ids": [
+      "prosecutor-squad",
+      "vigilator-squad",
+      "witchseeker-squad"
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    }
+  },
+  {
     "leader_id": "blade-champion",
     "eligible_bodyguard_ids": [
       "custodian-guard-sodality",
@@ -27,7 +39,10 @@
     "leader_id": "shield-captain",
     "eligible_bodyguard_ids": [
       "custodian-guard-sodality",
+      "custodian-guard-sodality-with-adrasite-spears",
+      "custodian-guard-sodality-with-pyrithite-spears",
       "custodian-wardens",
+      "sagittarum-custodians-sodality",
       "sentinel-guard-sodality"
     ],
     "game_version": {
@@ -65,7 +80,25 @@
       "aquilon-terminators-with-solarite-power-gauntlets",
       "aquilon-terminators-with-solarite-power-talons",
       "custodian-guard-sodality",
+      "custodian-guard-sodality-with-adrasite-spears",
+      "custodian-guard-sodality-with-pyrithite-spears",
       "custodian-wardens",
+      "sagittarum-custodians-sodality",
+      "sentinel-guard-sodality"
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    }
+  },
+  {
+    "leader_id": "valerian",
+    "eligible_bodyguard_ids": [
+      "custodian-guard-sodality",
+      "custodian-guard-sodality-with-adrasite-spears",
+      "custodian-guard-sodality-with-pyrithite-spears",
+      "custodian-wardens",
+      "sagittarum-custodians-sodality",
       "sentinel-guard-sodality"
     ],
     "game_version": {

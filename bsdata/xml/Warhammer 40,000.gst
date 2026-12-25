@@ -186,6 +186,7 @@
   <entryLinks>
     <entryLink name="Battle Size" id="7380-3e40-6ed6-b7cc" hidden="false" import="true" targetId="564e-fbc6-5266-3ea4" type="selectionEntry"/>
     <entryLink name="Force Disposition" id="8bc8-6bfe-78bd-2480" hidden="false" import="true" targetId="2f69-9148-45b4-86a8" type="selectionEntry"/>
+    <entryLink name="Show Legends" id="d382-3263-9c24-2861" hidden="false" import="true" targetId="9ed-cbf4-bfe5-90bf" type="selectionEntry"/>
   </entryLinks>
   <sharedSelectionEntries>
     <selectionEntry name="Battle Size" id="564e-fbc6-5266-3ea4" hidden="false" import="true" type="upgrade">
@@ -231,6 +232,17 @@
       <entryLinks>
         <entryLink name="Force Disposition" id="e0b7-0ab0-9d51-a9ba" hidden="false" import="true" targetId="eece-6d68-6710-7a7f" type="selectionEntryGroup"/>
       </entryLinks>
+      <costs>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="Show Legends" id="9ed-cbf4-bfe5-90bf" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="d8dc-7f26-4264-6487" field="selections" includeChildForces="true" includeChildSelections="true" scope="roster" shared="true" type="max" value="1"/>
+      </constraints>
+      <categoryLinks>
+        <categoryLink name="Configuration" id="daf8-4acd-a602-f6cd" hidden="false" primary="true" targetId="4ac9-fd30-1e3d-b249"/>
+      </categoryLinks>
       <costs>
         <cost name="pts" typeId="51b2-306e-1021-d207" value="0"/>
       </costs>

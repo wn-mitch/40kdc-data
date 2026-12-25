@@ -18,7 +18,7 @@ import {
 } from "./weapon-variants.js";
 import type { GameVersion } from "./gear-projection.js";
 import { findDatasheet } from "./project-loadout.js";
-import { chapterReprints, unitIdForDatasheet } from "./chapter-reprints.js";
+import { chapterReprints, isShadowedLegend, unitIdForDatasheet } from "./chapter-reprints.js";
 import { datasheetTwins } from "./datasheet-twins.js";
 import { currentGameVersion } from "./dataslate.js";
 
@@ -110,7 +110,7 @@ export function runMfmExternalRefs(
 
   const datasheetHomes = new Map<string, { dir: string; unitId: string }>();
   for (const datasheet of dump.table("datasheet")) {
-    if (!datasheet.id || datasheet.isLegends) continue;
+    if (!datasheet.id || isShadowedLegend(dump, datasheet)) continue;
     const factionKeywordId = dump.factionKeywordOfDatasheet(datasheet.id);
     const factionName = factionKeywordId
       ? dump.enName(dump.byId("faction_keyword").get(factionKeywordId))

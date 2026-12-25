@@ -495,8 +495,8 @@
         "range": 24,
         "stats": {
           "A": 2,
-          "S": 4,
-          "AP": 0,
+          "S": 5,
+          "AP": -1,
           "D": 1,
           "BS": 2
         },
@@ -512,7 +512,7 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "pre-launch-provisional"
+      "dataslate": "2026-12-09"
     },
     "external_refs": [
       {
@@ -522,6 +522,10 @@
       {
         "namespace": "mfm",
         "id": "31446857-0af3-4fb6-8ba5-603eadfdb0d4"
+      },
+      {
+        "namespace": "mfm",
+        "id": "b4d56a16-ad4d-46ed-886e-6a56f1c1f190"
       }
     ]
   },
@@ -535,16 +539,16 @@
         "range": 18,
         "stats": {
           "A": 2,
-          "S": 9,
-          "AP": -4,
-          "D": "D6",
+          "S": 10,
+          "AP": -3,
+          "D": "D3+2",
           "BS": 2
         },
         "keywords": [
           {
             "keyword_id": "melta",
             "parameters": {
-              "value": 2
+              "value": 3
             }
           }
         ]
@@ -562,6 +566,10 @@
       {
         "namespace": "mfm",
         "id": "0be65028-8c16-40b6-a213-30e6547251fb"
+      },
+      {
+        "namespace": "mfm",
+        "id": "6279ba88-1380-4354-bea5-1048ac2c90d8"
       }
     ]
   },
@@ -1035,8 +1043,8 @@
         "name": "Misericordia",
         "range": "Melee",
         "stats": {
-          "A": 5,
-          "S": 5,
+          "A": 4,
+          "S": 6,
           "AP": -2,
           "D": 1,
           "WS": 2
@@ -1060,6 +1068,10 @@
       {
         "namespace": "mfm",
         "id": "09edc5c6-a636-4dbf-9b2e-0d91583bd0ba"
+      },
+      {
+        "namespace": "mfm",
+        "id": "c273a7c4-31c3-45d0-b5b1-c552acde455e"
       }
     ]
   },
@@ -1659,6 +1671,10 @@
       {
         "namespace": "mfm",
         "id": "4b8b97d5-aa03-43c8-ba84-f591e3e27992"
+      },
+      {
+        "namespace": "mfm",
+        "id": "a09fec7f-ba6d-4894-af6e-bedc02933fe4"
       }
     ]
   },
@@ -1823,7 +1839,7 @@
     "type": "ranged",
     "profiles": [
       {
-        "name": "Twin heavy bolter",
+        "name": "Twin Heavy Bolter",
         "range": 36,
         "stats": {
           "A": 3,
@@ -1833,6 +1849,12 @@
           "BS": 2
         },
         "keywords": [
+          {
+            "keyword_id": "rapid-fire",
+            "parameters": {
+              "value": 2
+            }
+          },
           {
             "keyword_id": "sustained-hits",
             "parameters": {
@@ -1856,6 +1878,10 @@
       },
       {
         "namespace": "mfm",
+        "id": "255c063b-eb15-459d-b0cc-d5a3c1843739"
+      },
+      {
+        "namespace": "mfm",
         "id": "cd917866-260d-4b42-a676-2ceef3c31925"
       }
     ]
@@ -1866,13 +1892,13 @@
     "type": "ranged",
     "profiles": [
       {
-        "name": "Godhammer lascannon",
+        "name": "Godhammer Lascannon",
         "range": 48,
         "stats": {
           "A": 2,
           "S": 12,
           "AP": -3,
-          "D": "D6+1",
+          "D": "D3+3",
           "BS": 2
         },
         "keywords": []
@@ -1886,6 +1912,10 @@
       {
         "namespace": "bsdata",
         "id": "ccdc-5040-ff10-83b8"
+      },
+      {
+        "namespace": "mfm",
+        "id": "85eb06aa-dd5a-477b-9ccc-58eabf23d631"
       },
       {
         "namespace": "mfm",
@@ -3174,6 +3204,10 @@
       {
         "namespace": "mfm",
         "id": "062f369e-5b0c-4ae0-b4b3-84f2e9c17496"
+      },
+      {
+        "namespace": "mfm",
+        "id": "71497260-b9ea-417e-a079-cf3bb79f3873"
       }
     ],
     "name": "Pyrithite Spear",
@@ -3183,20 +3217,13 @@
         "name": "Pyrithite Spear",
         "range": "Melee",
         "stats": {
-          "A": 8,
+          "A": 6,
           "S": 8,
           "AP": -2,
           "D": 2,
           "WS": 2
         },
-        "keywords": [
-          {
-            "keyword_id": "cleave",
-            "parameters": {
-              "value": 1
-            }
-          }
-        ]
+        "keywords": []
       },
       {
         "name": "Pyrithite Spear",
@@ -3209,9 +3236,6 @@
           "BS": 2
         },
         "keywords": [
-          {
-            "keyword_id": "assault"
-          },
           {
             "keyword_id": "melta",
             "parameters": {
@@ -4727,6 +4751,324 @@
     "game_modes": [
       "matched-play",
       "combat-patrol"
+    ]
+  },
+  {
+    "id": "adrastus-bolt-caliver",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "223ef52b-c7f6-4040-a7e1-db9f001bc439"
+      }
+    ],
+    "name": "Adrastus Bolt Caliver",
+    "type": "ranged",
+    "profiles": [
+      {
+        "name": "Adrastus Bolt Caliver",
+        "range": 36,
+        "stats": {
+          "A": 3,
+          "S": 7,
+          "AP": -2,
+          "D": 2,
+          "BS": 2
+        },
+        "keywords": [
+          {
+            "keyword_id": "sustained-hits",
+            "parameters": {
+              "value": 1
+            }
+          }
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    }
+  },
+  {
+    "id": "kheres-pattern-assault-cannon",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "90e2aa87-c9b6-471e-8ea7-2925e7120dbb"
+      }
+    ],
+    "name": "Kheres-pattern Assault Cannon",
+    "type": "ranged",
+    "profiles": [
+      {
+        "name": "Kheres-pattern Assault Cannon",
+        "range": 24,
+        "stats": {
+          "A": 6,
+          "S": 7,
+          "AP": -2,
+          "D": 2,
+          "BS": 2
+        },
+        "keywords": [
+          {
+            "keyword_id": "sustained-hits",
+            "parameters": {
+              "value": 1
+            }
+          }
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    }
+  },
+  {
+    "id": "contemptor-fist",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "1d41a4cb-535c-4d89-8e28-0d144ac03e0a"
+      }
+    ],
+    "name": "Contemptor Fist",
+    "type": "melee",
+    "profiles": [
+      {
+        "name": "Contemptor Fist",
+        "range": "Melee",
+        "stats": {
+          "A": 5,
+          "S": 12,
+          "AP": -3,
+          "D": "D3+3",
+          "WS": 2
+        }
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    }
+  },
+  {
+    "id": "adrasite-spear",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "86cd020d-5c8e-414e-9063-5eac9068b860"
+      }
+    ],
+    "name": "Adrasite Spear",
+    "type": "melee",
+    "profiles": [
+      {
+        "name": "Adrasite Spear",
+        "range": "Melee",
+        "stats": {
+          "A": 6,
+          "S": 8,
+          "AP": -2,
+          "D": 2,
+          "WS": 2
+        }
+      },
+      {
+        "name": "Adrasite Spear",
+        "range": 18,
+        "stats": {
+          "A": 2,
+          "S": 8,
+          "AP": -2,
+          "D": 3,
+          "BS": 2
+        }
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    }
+  },
+  {
+    "id": "gnosis",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "1343998e-5f7c-475b-b19e-31d3b9ea1c4e"
+      }
+    ],
+    "name": "Gnosis",
+    "type": "ranged",
+    "profiles": [
+      {
+        "name": "Gnosis",
+        "range": 24,
+        "stats": {
+          "A": 3,
+          "S": 6,
+          "AP": -1,
+          "D": 2,
+          "BS": 2
+        },
+        "keywords": [
+          {
+            "keyword_id": "assault"
+          },
+          {
+            "keyword_id": "rapid-fire",
+            "parameters": {
+              "value": 2
+            }
+          }
+        ]
+      },
+      {
+        "name": "Gnosis",
+        "range": "Melee",
+        "stats": {
+          "A": 7,
+          "S": 8,
+          "AP": -3,
+          "D": 3,
+          "WS": 2
+        }
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    }
+  },
+  {
+    "id": "somnus",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "da614e07-b834-4fa8-8229-d35586b61636"
+      }
+    ],
+    "name": "Somnus",
+    "type": "melee",
+    "profiles": [
+      {
+        "name": "Somnus",
+        "range": "Melee",
+        "stats": {
+          "A": 4,
+          "S": 6,
+          "AP": -3,
+          "D": 3,
+          "WS": 2
+        },
+        "keywords": [
+          {
+            "keyword_id": "anti",
+            "parameters": {
+              "target_keyword": "Psyker",
+              "threshold": 5
+            }
+          },
+          {
+            "keyword_id": "devastating-wounds"
+          }
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    }
+  },
+  {
+    "id": "armoured-tracks-venerable-land-raider",
+    "name": "Armoured tracks",
+    "type": "melee",
+    "profiles": [
+      {
+        "name": "Armoured Tracks",
+        "range": "Melee",
+        "stats": {
+          "A": 6,
+          "S": 8,
+          "AP": 0,
+          "D": 1,
+          "WS": 4
+        },
+        "keywords": []
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "external_refs": [
+      {
+        "namespace": "bsdata",
+        "id": "6e83-f3e5-e2cf-922e"
+      },
+      {
+        "namespace": "mfm",
+        "id": "24b1f4cc-a519-40ce-b0d3-ecb4187ed0b0"
+      },
+      {
+        "namespace": "mfm",
+        "id": "88e8acdb-4902-4084-8f15-0b81e457b8d7"
+      },
+      {
+        "namespace": "mfm",
+        "id": "dbaf17ff-06fd-4215-be55-c02fcd3d293b"
+      }
+    ]
+  },
+  {
+    "id": "storm-bolter-venerable-land-raider",
+    "name": "Storm bolter",
+    "type": "ranged",
+    "profiles": [
+      {
+        "name": "Storm Bolter",
+        "range": 24,
+        "stats": {
+          "A": 2,
+          "S": 5,
+          "AP": -1,
+          "D": 1,
+          "BS": 2
+        },
+        "keywords": [
+          {
+            "keyword_id": "rapid-fire",
+            "parameters": {
+              "value": 2
+            }
+          }
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "external_refs": [
+      {
+        "namespace": "bsdata",
+        "id": "88c9-f670-c69c-1cdb"
+      },
+      {
+        "namespace": "mfm",
+        "id": "15cb7b56-d9d4-42c7-b6d0-d1864bb1539a"
+      },
+      {
+        "namespace": "mfm",
+        "id": "96cd512a-8c34-4aaa-9fbc-e3b18a73dc3a"
+      },
+      {
+        "namespace": "mfm",
+        "id": "c30bbc54-c465-47fe-b734-6089f35b347f"
+      }
     ]
   }
 ]

@@ -417,5 +417,56 @@
     "model_constraint": {
       "any_number": true
     }
+  },
+  {
+    "id": "venerable-contemptor-dreadnought-wgo-mfm-1",
+    "unit_id": "venerable-contemptor-dreadnought",
+    "faction_id": "adeptus-custodes",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_free": true,
+    "replaces": [
+      "multi-melta"
+    ],
+    "replacement": [
+      "kheres-pattern-assault-cannon"
+    ],
+    "model_constraint": {
+      "any_number": true
+    }
+  },
+  {
+    "id": "venerable-land-raider-wgo-mfm-1",
+    "unit_id": "venerable-land-raider",
+    "faction_id": "adeptus-custodes",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_free": true,
+    "replacement": [
+      "hunter-killer-missile"
+    ],
+    "model_constraint": {
+      "any_number": true
+    }
+  },
+  {
+    "id": "venerable-land-raider-wgo-mfm-2",
+    "unit_id": "venerable-land-raider",
+    "faction_id": "adeptus-custodes",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_free": true,
+    "replacement": [
+      "storm-bolter-venerable-land-raider"
+    ],
+    "model_constraint": {
+      "any_number": true
+    }
   }
 ]

@@ -45,7 +45,7 @@ import { nameToId } from "../converters/id-generator.js";
 import { MfmDump } from "./loader.js";
 import { CORE_DIR, readJsonArray } from "./repo-files.js";
 import type { StagedWrite } from "./apply.js";
-import { chapterReprints, type ChapterReprint } from "./chapter-reprints.js";
+import { chapterReprints, isShadowedLegend, type ChapterReprint } from "./chapter-reprints.js";
 
 const POOL_DIR = path.join(CORE_DIR, "adeptus-astartes");
 const UNITS_PATH = path.join(POOL_DIR, "units.json");
@@ -140,7 +140,7 @@ export function buildChapterScopeCanon(dump: MfmDump): Map<string, ChapterScope>
   const bySlug = new Map<string, Agg>();
   const slugOfDatasheet = new Map<string, string>();
   for (const ds of dump.table("datasheet")) {
-    if (!ds.id || ds.isLegends || reprints.has(ds.id)) continue;
+    if (!ds.id || isShadowedLegend(dump, ds) || reprints.has(ds.id)) continue;
     const kws = kwByDatasheet.get(ds.id);
     if (!kws || !kws.has(PARENT_KEYWORD)) continue; // SM-family only
     const name = dump.enName(ds);

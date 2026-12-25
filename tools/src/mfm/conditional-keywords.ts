@@ -8,7 +8,7 @@ import { repoDirs } from "./faction-map.js";
 import { factionKeywordLabel, keywordLabel } from "./keywords.js";
 import type { DatasheetRow } from "./dump.generated.js";
 import type { MfmDump } from "./loader.js";
-import { unitIdForDatasheet } from "./chapter-reprints.js";
+import { isShadowedLegend, unitIdForDatasheet } from "./chapter-reprints.js";
 import { currentGameVersion } from "./dataslate.js";
 
 interface ConditionalKeyword {
@@ -102,7 +102,7 @@ export function runConditionalKeywords(dump: MfmDump, onlyDir?: string): Conditi
   const dirs = repoDirs();
   const byDir = new Map<string, DatasheetRow[]>();
   for (const datasheet of dump.table("datasheet")) {
-    if (datasheet.isLegends) continue;
+    if (isShadowedLegend(dump, datasheet)) continue;
     for (const dir of candidateDirs(dump, datasheet)) {
       if (!dirs.has(dir)) continue;
       (byDir.get(dir) ?? byDir.set(dir, []).get(dir)!).push(datasheet);

@@ -16481,5 +16481,1965 @@
       "inferno-pistol",
       "crozius-arcanum-blood-angels-chaplain-with-jump-pack"
     ]
+  },
+  {
+    "id": "centurion-assault-squad",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "25e339e2-946e-45f3-bb89-742688562b3c"
+      }
+    ],
+    "name": "Centurion Assault Squad",
+    "faction_id": "adeptus-astartes",
+    "profiles": [
+      {
+        "name": "Assault Centurion",
+        "M": 4,
+        "T": 7,
+        "W": 4,
+        "Sv": 2,
+        "invuln_sv": null,
+        "Ld": 6,
+        "OC": 2
+      }
+    ],
+    "points": [
+      {
+        "models": 3,
+        "cost": 150
+      },
+      {
+        "models": 6,
+        "cost": 300
+      }
+    ],
+    "keywords": [
+      "Centurion",
+      "Imperium",
+      "Infantry",
+      "Centurion Assault Squad"
+    ],
+    "faction_keywords": [
+      "Adeptus Astartes"
+    ],
+    "base_size_mm": {
+      "shape": "round",
+      "diameter": 50
+    },
+    "model_count": {
+      "min": 3,
+      "max": 6
+    },
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_legend": true,
+    "points_provisional": false,
+    "ability_ids": [
+      "annihilator-protocols-adeptus-astartes",
+      {
+        "id": "centurion-assault-launcher-adeptus-astartes",
+        "wargear": "centurion-assault-launcher"
+      },
+      "combat-doctrines-adeptus-astartes"
+    ],
+    "weapon_ids": [
+      "centurion-bolters",
+      "twin-flamer",
+      "twin-meltagun",
+      "siege-drills"
+    ]
+  },
+  {
+    "id": "centurion-devastator-squad",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "7af2db9c-c3dd-4c62-98d9-d1c161b8c3c3"
+      }
+    ],
+    "name": "Centurion Devastator Squad",
+    "faction_id": "adeptus-astartes",
+    "profiles": [
+      {
+        "name": "Devastator Centurion",
+        "M": 4,
+        "T": 7,
+        "W": 4,
+        "Sv": 2,
+        "invuln_sv": null,
+        "Ld": 6,
+        "OC": 2
+      }
+    ],
+    "points": [
+      {
+        "models": 3,
+        "cost": 175
+      },
+      {
+        "models": 6,
+        "cost": 350
+      }
+    ],
+    "keywords": [
+      "Centurion",
+      "Imperium",
+      "Infantry",
+      "Centurion Devastator Squad"
+    ],
+    "faction_keywords": [
+      "Adeptus Astartes"
+    ],
+    "base_size_mm": {
+      "shape": "round",
+      "diameter": 50
+    },
+    "model_count": {
+      "min": 3,
+      "max": 6
+    },
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_legend": true,
+    "points_provisional": false,
+    "ability_ids": [
+      "combat-doctrines-adeptus-astartes",
+      "decimator-protocols-adeptus-astartes"
+    ],
+    "weapon_ids": [
+      "grav-cannon",
+      "twin-lascannon",
+      "twin-heavy-bolter",
+      "centurion-bolters",
+      "centurion-missile-launcher",
+      "centurion-fists"
+    ]
+  },
+  {
+    "id": "cerberus",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "6f08a6db-0c4e-4673-8e33-da2823b6c0a6"
+      }
+    ],
+    "name": "Cerberus",
+    "faction_id": "adeptus-astartes",
+    "profiles": [
+      {
+        "name": "Cerberus",
+        "M": 10,
+        "T": 12,
+        "W": 18,
+        "Sv": 2,
+        "invuln_sv": null,
+        "Ld": 6,
+        "OC": 6
+      }
+    ],
+    "points": [
+      {
+        "models": 1,
+        "cost": 270
+      }
+    ],
+    "keywords": [
+      "Frame",
+      "Imperium",
+      "Smoke",
+      "Vehicle",
+      "Cerberus"
+    ],
+    "faction_keywords": [
+      "Adeptus Astartes"
+    ],
+    "model_count": {
+      "min": 1,
+      "max": 1
+    },
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_legend": true,
+    "points_provisional": false,
+    "ability_ids": [
+      "atomantic-arc-reactor-adeptus-astartes",
+      "combat-doctrines-adeptus-astartes",
+      {
+        "id": "damaged",
+        "value": 6
+      },
+      {
+        "id": "deadly-demise",
+        "value": "D6"
+      }
+    ],
+    "weapon_ids": [
+      "lascannon",
+      "heavy-bolter-cerberus",
+      "multi-melta",
+      "storm-bolter",
+      "heavy-flamer-cerberus",
+      "armoured-tracks",
+      "cerberus-neutron-pulse-array"
+    ]
+  },
+  {
+    "id": "dreadnought",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "707c3861-353c-462a-9628-281e6048b9aa"
+      }
+    ],
+    "name": "Dreadnought",
+    "faction_id": "adeptus-astartes",
+    "profiles": [
+      {
+        "name": "Dreadnought",
+        "M": 6,
+        "T": 9,
+        "W": 8,
+        "Sv": 2,
+        "invuln_sv": null,
+        "Ld": 6,
+        "OC": 3
+      }
+    ],
+    "points": [
+      {
+        "models": 1,
+        "cost": 135
+      }
+    ],
+    "keywords": [
+      "Imperium",
+      "Smoke",
+      "Vehicle",
+      "Walker",
+      "Dreadnought"
+    ],
+    "faction_keywords": [
+      "Adeptus Astartes"
+    ],
+    "base_size_mm": {
+      "shape": "round",
+      "diameter": 60
+    },
+    "model_count": {
+      "min": 1,
+      "max": 1
+    },
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_legend": true,
+    "points_provisional": false,
+    "ability_ids": [
+      "combat-doctrines-adeptus-astartes",
+      {
+        "id": "deadly-demise",
+        "value": 1
+      },
+      "wisdom-of-the-ancients-adeptus-astartes"
+    ],
+    "weapon_ids": [
+      "assault-cannon",
+      "dreadnought-fist",
+      "storm-bolter",
+      "multi-melta",
+      "crushing-feet",
+      "missile-launcher",
+      "twin-lascannon",
+      "heavy-plasma-cannon",
+      "heavy-flamer-dreadnought"
+    ],
+    "conditional_keywords": [
+      {
+        "keyword": "Deathwing",
+        "required_faction_keyword": "Dark Angels"
+      }
+    ]
+  },
+  {
+    "id": "falchion",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "5a5bb862-0d0a-4216-9ed8-0bed4126b5a9"
+      }
+    ],
+    "name": "Falchion",
+    "faction_id": "adeptus-astartes",
+    "profiles": [
+      {
+        "name": "Falchion",
+        "M": 9,
+        "T": 13,
+        "W": 24,
+        "Sv": 2,
+        "invuln_sv": null,
+        "Ld": 6,
+        "OC": 8
+      }
+    ],
+    "points": [
+      {
+        "models": 1,
+        "cost": 420
+      }
+    ],
+    "keywords": [
+      "Frame",
+      "Imperium",
+      "Smoke",
+      "Titanic",
+      "Vehicle",
+      "Falchion"
+    ],
+    "faction_keywords": [
+      "Adeptus Astartes"
+    ],
+    "model_count": {
+      "min": 1,
+      "max": 1
+    },
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_legend": true,
+    "points_provisional": false,
+    "ability_ids": [
+      "combat-doctrines-adeptus-astartes",
+      {
+        "id": "damaged",
+        "value": 8
+      },
+      {
+        "id": "deadly-demise",
+        "value": "D6+2"
+      },
+      "titan-killer-adeptus-astartes"
+    ],
+    "weapon_ids": [
+      "heavy-flamer-falchion",
+      "storm-bolter",
+      "heavy-bolter-falchion",
+      "multi-melta",
+      "twin-heavy-bolter",
+      "twin-heavy-flamer",
+      "quad-lascannon",
+      "laser-destroyer",
+      "armoured-tracks",
+      "twin-falchion-volcano-cannon"
+    ]
+  },
+  {
+    "id": "hammerfall-bunker",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "77963911-be84-4852-8d43-6c6828e71f88"
+      }
+    ],
+    "name": "Hammerfall Bunker",
+    "faction_id": "adeptus-astartes",
+    "role": "fortification",
+    "profiles": [
+      {
+        "name": "Hammerfall Bunker",
+        "M": null,
+        "T": 12,
+        "W": 14,
+        "Sv": 2,
+        "invuln_sv": null,
+        "Ld": 6,
+        "OC": 0
+      }
+    ],
+    "points": [
+      {
+        "models": 1,
+        "cost": 175
+      }
+    ],
+    "keywords": [
+      "Fortification",
+      "Frame",
+      "Imperium",
+      "Vehicle",
+      "Hammerfall Bunker"
+    ],
+    "faction_keywords": [
+      "Adeptus Astartes"
+    ],
+    "model_count": {
+      "min": 1,
+      "max": 1
+    },
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_legend": true,
+    "points_provisional": false,
+    "ability_ids": [
+      "ceramite-cover-adeptus-astartes",
+      "combat-doctrines-adeptus-astartes",
+      {
+        "id": "damaged",
+        "value": 5
+      },
+      {
+        "id": "deadly-demise",
+        "value": "D6"
+      },
+      "defensive-array-adeptus-astartes",
+      "fortification-adeptus-astartes"
+    ],
+    "weapon_ids": [
+      "hammerfall-heavy-bolter-array",
+      "hammerfall-heavy-flamer-array",
+      "hammerfall-missile-launcher"
+    ]
+  },
+  {
+    "id": "kratos",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "1d42e77c-000d-4037-b6b9-811d8282b80c"
+      }
+    ],
+    "name": "Kratos",
+    "faction_id": "adeptus-astartes",
+    "profiles": [
+      {
+        "name": "Kratos",
+        "M": 10,
+        "T": 12,
+        "W": 18,
+        "Sv": 2,
+        "invuln_sv": null,
+        "Ld": 6,
+        "OC": 6
+      }
+    ],
+    "points": [
+      {
+        "models": 1,
+        "cost": 240
+      }
+    ],
+    "keywords": [
+      "Frame",
+      "Imperium",
+      "Smoke",
+      "Vehicle",
+      "Kratos"
+    ],
+    "faction_keywords": [
+      "Adeptus Astartes"
+    ],
+    "model_count": {
+      "min": 1,
+      "max": 1
+    },
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_legend": true,
+    "points_provisional": false,
+    "ability_ids": [
+      "combat-doctrines-adeptus-astartes",
+      {
+        "id": "damaged",
+        "value": 6
+      },
+      {
+        "id": "deadly-demise",
+        "value": "D6"
+      },
+      "line-breaker-adeptus-astartes"
+    ],
+    "weapon_ids": [
+      "hunter-killer-missile-kratos",
+      "kratos-battle-cannon",
+      "melta-blast-gun",
+      "volkite-cardanelle",
+      "autocannon",
+      "heavy-bolter-kratos",
+      "heavy-flamer-kratos",
+      "volkite-culverin",
+      "volkite-caliver",
+      "lascannon",
+      "havoc-launcher",
+      "combi-weapon-kratos",
+      "twin-boltgun",
+      "multi-melta",
+      "armoured-tracks"
+    ]
+  },
+  {
+    "id": "land-raider-excelsior",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "aaeffce5-0e64-487c-b8e2-b46b62c987d1"
+      }
+    ],
+    "name": "Land Raider Excelsior",
+    "faction_id": "adeptus-astartes",
+    "profiles": [
+      {
+        "name": "Land Raider Excelsior",
+        "M": 10,
+        "T": 12,
+        "W": 16,
+        "Sv": 2,
+        "invuln_sv": 5,
+        "Ld": 6,
+        "OC": 5
+      }
+    ],
+    "points": [
+      {
+        "models": 1,
+        "cost": 250
+      }
+    ],
+    "keywords": [
+      "Frame",
+      "Imperium",
+      "Smoke",
+      "Transport",
+      "Vehicle",
+      "Land Raider Excelsior"
+    ],
+    "faction_keywords": [
+      "Adeptus Astartes"
+    ],
+    "model_count": {
+      "min": 1,
+      "max": 1
+    },
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_legend": true,
+    "points_provisional": false,
+    "ability_ids": [
+      "combat-doctrines-adeptus-astartes",
+      {
+        "id": "damaged",
+        "value": 5
+      },
+      {
+        "id": "deadly-demise",
+        "value": "D6"
+      },
+      "rites-of-battle-adeptus-astartes"
+    ],
+    "weapon_ids": [
+      "storm-bolter",
+      "hunter-killer-missile-land-raider-excelsior",
+      "combi-weapon-land-raider-excelsior",
+      "multi-melta",
+      "armoured-tracks",
+      "godhammer-lascannon",
+      "grav-cannon"
+    ]
+  },
+  {
+    "id": "mastodon",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "a8e2a291-7933-4484-89e0-77fa32b03901"
+      }
+    ],
+    "name": "Mastodon",
+    "faction_id": "adeptus-astartes",
+    "profiles": [
+      {
+        "name": "Mastodon",
+        "M": 9,
+        "T": 14,
+        "W": 30,
+        "Sv": 2,
+        "invuln_sv": null,
+        "Ld": 6,
+        "OC": 12
+      }
+    ],
+    "points": [
+      {
+        "models": 1,
+        "cost": 540
+      }
+    ],
+    "keywords": [
+      "Frame",
+      "Imperium",
+      "Smoke",
+      "Titanic",
+      "Transport",
+      "Vehicle",
+      "Mastodon"
+    ],
+    "faction_keywords": [
+      "Adeptus Astartes"
+    ],
+    "model_count": {
+      "min": 1,
+      "max": 1
+    },
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_legend": true,
+    "points_provisional": false,
+    "ability_ids": [
+      "combat-doctrines-adeptus-astartes",
+      {
+        "id": "damaged",
+        "value": 10
+      },
+      {
+        "id": "deadly-demise",
+        "value": "2D6"
+      },
+      "inviolable-transport-adeptus-astartes"
+    ],
+    "weapon_ids": [
+      "lascannon",
+      "heavy-flamer-mastodon",
+      "heavy-bolter-mastodon",
+      "volkite-culverin",
+      "armoured-tracks",
+      "siege-melta-array",
+      "skyreaper-battery"
+    ]
+  },
+  {
+    "id": "predator-annihilator",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "d1981bef-c632-43d3-91cb-9994d3cda75c"
+      }
+    ],
+    "name": "Predator Annihilator",
+    "faction_id": "adeptus-astartes",
+    "profiles": [
+      {
+        "name": "Predator Annihilator",
+        "M": 10,
+        "T": 10,
+        "W": 11,
+        "Sv": 3,
+        "invuln_sv": null,
+        "Ld": 6,
+        "OC": 3
+      }
+    ],
+    "points": [
+      {
+        "models": 1,
+        "cost": 135,
+        "unit_count_min": 1,
+        "unit_count_max": 2
+      },
+      {
+        "models": 1,
+        "cost": 145,
+        "unit_count_min": 3,
+        "unit_count_max": null
+      }
+    ],
+    "keywords": [
+      "Frame",
+      "Imperium",
+      "Smoke",
+      "Vehicle",
+      "Predator Annihilator"
+    ],
+    "faction_keywords": [
+      "Adeptus Astartes"
+    ],
+    "model_count": {
+      "min": 1,
+      "max": 1
+    },
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_legend": true,
+    "points_provisional": false,
+    "ability_ids": [
+      "annihilator-adeptus-astartes",
+      "combat-doctrines-adeptus-astartes",
+      {
+        "id": "damaged",
+        "value": 4
+      },
+      {
+        "id": "deadly-demise",
+        "value": "D3"
+      }
+    ],
+    "weapon_ids": [
+      "storm-bolter",
+      "lascannon",
+      "heavy-bolter-predator-annihilator",
+      "hunter-killer-missile-predator-annihilator",
+      "armoured-tracks-predator-annihilator",
+      "predator-twin-lascannon"
+    ]
+  },
+  {
+    "id": "predator-destructor",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "3e841dc9-30de-48ce-9a44-3ea70d50a16e"
+      }
+    ],
+    "name": "Predator Destructor",
+    "faction_id": "adeptus-astartes",
+    "profiles": [
+      {
+        "name": "Predator Destructor",
+        "M": 10,
+        "T": 10,
+        "W": 11,
+        "Sv": 3,
+        "invuln_sv": null,
+        "Ld": 6,
+        "OC": 3
+      }
+    ],
+    "points": [
+      {
+        "models": 1,
+        "cost": 140,
+        "unit_count_min": 1,
+        "unit_count_max": 2
+      },
+      {
+        "models": 1,
+        "cost": 150,
+        "unit_count_min": 3,
+        "unit_count_max": null
+      }
+    ],
+    "keywords": [
+      "Frame",
+      "Imperium",
+      "Smoke",
+      "Vehicle",
+      "Predator Destructor"
+    ],
+    "faction_keywords": [
+      "Adeptus Astartes"
+    ],
+    "model_count": {
+      "min": 1,
+      "max": 1
+    },
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_legend": true,
+    "points_provisional": false,
+    "ability_ids": [
+      "combat-doctrines-adeptus-astartes",
+      {
+        "id": "damaged",
+        "value": 4
+      },
+      {
+        "id": "deadly-demise",
+        "value": "D3"
+      },
+      "destructor-adeptus-astartes"
+    ],
+    "weapon_ids": [
+      "lascannon",
+      "heavy-bolter-predator-destructor",
+      "storm-bolter",
+      "hunter-killer-missile-predator-destructor",
+      "armoured-tracks-predator-destructor",
+      "predator-autocannon"
+    ]
+  },
+  {
+    "id": "rapier-carrier",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "37b4b814-22b6-4fbf-a949-80c0f692b176"
+      }
+    ],
+    "name": "Rapier Carrier",
+    "faction_id": "adeptus-astartes",
+    "profiles": [
+      {
+        "name": "Rapier Carrier",
+        "M": 3,
+        "T": 6,
+        "W": 6,
+        "Sv": 2,
+        "invuln_sv": null,
+        "Ld": 6,
+        "OC": 2
+      }
+    ],
+    "points": [
+      {
+        "models": 1,
+        "cost": 90
+      }
+    ],
+    "keywords": [
+      "Artillery",
+      "Frame",
+      "Imperium",
+      "Vehicle",
+      "Rapier Carrier"
+    ],
+    "faction_keywords": [
+      "Adeptus Astartes"
+    ],
+    "model_count": {
+      "min": 1,
+      "max": 1
+    },
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_legend": true,
+    "points_provisional": false,
+    "ability_ids": [
+      "combat-doctrines-adeptus-astartes",
+      "powerful-volley-adeptus-astartes"
+    ],
+    "weapon_ids": [
+      "quad-heavy-bolter",
+      "graviton-cannon",
+      "quad-launcher",
+      "laser-destroyer",
+      "armoured-hull-rapier-carrier",
+      "boltgun"
+    ]
+  },
+  {
+    "id": "razorback",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "f2484f5b-bf0e-4aec-a1f6-cb1c06e4e54f"
+      }
+    ],
+    "name": "Razorback",
+    "faction_id": "adeptus-astartes",
+    "role": "dedicated-transport",
+    "profiles": [
+      {
+        "name": "Razorback",
+        "M": 12,
+        "T": 9,
+        "W": 10,
+        "Sv": 3,
+        "invuln_sv": null,
+        "Ld": 6,
+        "OC": 2
+      }
+    ],
+    "points": [
+      {
+        "models": 1,
+        "cost": 95
+      }
+    ],
+    "keywords": [
+      "Dedicated Transport",
+      "Frame",
+      "Imperium",
+      "Smoke",
+      "Transport",
+      "Vehicle",
+      "Razorback"
+    ],
+    "faction_keywords": [
+      "Adeptus Astartes"
+    ],
+    "model_count": {
+      "min": 1,
+      "max": 1
+    },
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_legend": true,
+    "points_provisional": false,
+    "ability_ids": [
+      "combat-doctrines-adeptus-astartes",
+      {
+        "id": "deadly-demise",
+        "value": "D3"
+      },
+      "fire-support-adeptus-astartes"
+    ],
+    "weapon_ids": [
+      "storm-bolter",
+      "twin-heavy-bolter",
+      "twin-lascannon",
+      "hunter-killer-missile-razorback",
+      "armoured-tracks-razorback"
+    ]
+  },
+  {
+    "id": "relic-razorback",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "91b32357-ed86-46f2-bcbe-5d12de1f16d2"
+      }
+    ],
+    "name": "Relic Razorback",
+    "faction_id": "adeptus-astartes",
+    "role": "dedicated-transport",
+    "profiles": [
+      {
+        "name": "Relic Razorback",
+        "M": 12,
+        "T": 9,
+        "W": 10,
+        "Sv": 3,
+        "invuln_sv": null,
+        "Ld": 6,
+        "OC": 2
+      }
+    ],
+    "points": [
+      {
+        "models": 1,
+        "cost": 105
+      }
+    ],
+    "keywords": [
+      "Dedicated Transport",
+      "Frame",
+      "Imperium",
+      "Smoke",
+      "Transport",
+      "Vehicle",
+      "Relic Razorback"
+    ],
+    "faction_keywords": [
+      "Adeptus Astartes"
+    ],
+    "model_count": {
+      "min": 1,
+      "max": 1
+    },
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_legend": true,
+    "points_provisional": false,
+    "ability_ids": [
+      "combat-doctrines-adeptus-astartes",
+      {
+        "id": "deadly-demise",
+        "value": "D3"
+      },
+      "fire-supprt-adeptus-astartes"
+    ],
+    "weapon_ids": [
+      "hunter-killer-missile-relic-razorback",
+      "twin-heavy-bolter",
+      "twin-assault-cannon",
+      "twin-lascannon",
+      "multi-melta",
+      "storm-bolter",
+      "armoured-tracks-relic-razorback"
+    ]
+  },
+  {
+    "id": "rhino-primaris",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "cbd1e3a7-7e9e-40d1-922d-440560a52d39"
+      }
+    ],
+    "name": "Rhino Primaris",
+    "faction_id": "adeptus-astartes",
+    "profiles": [
+      {
+        "name": "Rhino Primaris",
+        "M": 12,
+        "T": 9,
+        "W": 10,
+        "Sv": 3,
+        "invuln_sv": null,
+        "Ld": 6,
+        "OC": 3
+      }
+    ],
+    "points": [
+      {
+        "models": 1,
+        "cost": 95
+      }
+    ],
+    "keywords": [
+      "Frame",
+      "Imperium",
+      "Smoke",
+      "Transport",
+      "Vehicle",
+      "Rhino Primaris"
+    ],
+    "faction_keywords": [
+      "Adeptus Astartes"
+    ],
+    "model_count": {
+      "min": 1,
+      "max": 1
+    },
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_legend": true,
+    "points_provisional": false,
+    "ability_ids": [
+      "combat-doctrines-adeptus-astartes",
+      {
+        "id": "deadly-demise",
+        "value": "D3"
+      },
+      "orbital-comms-array-rhino-primaris-adeptus-astartes",
+      "self-repair-adeptus-astartes"
+    ],
+    "weapon_ids": [
+      "hunter-killer-missile-rhino-primaris",
+      "armoured-tracks-rhino-primaris",
+      "twin-plasma-gun"
+    ]
+  },
+  {
+    "id": "scout-bike-squad",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "bfa6ddfd-de2e-416d-b3ff-e2933681a7b4"
+      }
+    ],
+    "name": "Scout Bike Squad",
+    "faction_id": "adeptus-astartes",
+    "profiles": [
+      {
+        "name": "Scout Biker",
+        "M": 12,
+        "T": 5,
+        "W": 3,
+        "Sv": 4,
+        "invuln_sv": null,
+        "Ld": 6,
+        "OC": 2
+      }
+    ],
+    "points": [
+      {
+        "models": 3,
+        "cost": 75
+      },
+      {
+        "models": 6,
+        "cost": 150
+      }
+    ],
+    "keywords": [
+      "Explosives",
+      "Imperium",
+      "Mounted",
+      "Smoke",
+      "Scout Bike Squad"
+    ],
+    "faction_keywords": [
+      "Adeptus Astartes"
+    ],
+    "base_size_mm": {
+      "shape": "oval",
+      "width": 75,
+      "length": 25
+    },
+    "model_count": {
+      "min": 3,
+      "max": 6
+    },
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_legend": true,
+    "points_provisional": false,
+    "ability_ids": [
+      "combat-doctrines-adeptus-astartes",
+      "outflank-adeptus-astartes",
+      {
+        "id": "scouts",
+        "value": 9
+      }
+    ],
+    "weapon_ids": [
+      "twin-boltgun",
+      "grenade-launcher-scout-bike-squad",
+      "bolt-pistol",
+      "storm-bolter",
+      "combi-weapon-scout-bike-squad",
+      "grav-pistol",
+      "hand-flamer",
+      "power-weapon-scout-bike-squad",
+      "thunder-hammer-scout-bike-squad",
+      "plasma-pistol-scout-bike-squad",
+      "inferno-pistol-scout-bike-squad",
+      "power-fist-scout-bike-squad",
+      "chainsword-scout-bike-squad",
+      "combat-knife",
+      "shotgun"
+    ]
+  },
+  {
+    "id": "sicaran",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "6c205902-293e-480a-b098-b7f375e9c819"
+      }
+    ],
+    "name": "Sicaran",
+    "faction_id": "adeptus-astartes",
+    "profiles": [
+      {
+        "name": "Sicaran",
+        "M": 10,
+        "T": 11,
+        "W": 14,
+        "Sv": 2,
+        "invuln_sv": null,
+        "Ld": 6,
+        "OC": 4
+      }
+    ],
+    "points": [
+      {
+        "models": 1,
+        "cost": 180
+      }
+    ],
+    "keywords": [
+      "Frame",
+      "Imperium",
+      "Smoke",
+      "Vehicle",
+      "Sicaran"
+    ],
+    "faction_keywords": [
+      "Adeptus Astartes"
+    ],
+    "model_count": {
+      "min": 1,
+      "max": 1
+    },
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_legend": true,
+    "points_provisional": false,
+    "ability_ids": [
+      "armoured-spearhead-adeptus-astartes",
+      "combat-doctrines-adeptus-astartes",
+      {
+        "id": "damaged",
+        "value": 5
+      },
+      {
+        "id": "deadly-demise",
+        "value": "D3"
+      }
+    ],
+    "weapon_ids": [
+      "herakles-pattern-autocannon",
+      "omega-plasma-array",
+      "arcus-multi-launcher",
+      "punisher-rotary-cannon",
+      "venator-neutron-laser",
+      "heavy-bolter-sicaran",
+      "lascannon",
+      "storm-bolter",
+      "hunter-killer-missile-sicaran",
+      "armoured-tracks"
+    ]
+  },
+  {
+    "id": "stormhawk-interceptor",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "71781c4b-b1ea-40dc-9bf6-fc0404689ca0"
+      }
+    ],
+    "name": "Stormhawk Interceptor",
+    "faction_id": "adeptus-astartes",
+    "profiles": [
+      {
+        "name": "Stormhawk Interceptor",
+        "M": null,
+        "T": 9,
+        "W": 10,
+        "Sv": 3,
+        "invuln_sv": null,
+        "Ld": 6,
+        "OC": null
+      }
+    ],
+    "points": [
+      {
+        "models": 1,
+        "cost": 155
+      }
+    ],
+    "keywords": [
+      "Aircraft",
+      "Fly",
+      "Imperium",
+      "Smoke",
+      "Vehicle",
+      "Stormhawk Interceptor"
+    ],
+    "faction_keywords": [
+      "Adeptus Astartes"
+    ],
+    "base_size_mm": {
+      "shape": "oval",
+      "width": 120,
+      "length": 92
+    },
+    "model_count": {
+      "min": 1,
+      "max": 1
+    },
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_legend": true,
+    "points_provisional": false,
+    "ability_ids": [
+      "combat-doctrines-adeptus-astartes",
+      {
+        "id": "deadly-demise",
+        "value": "D3"
+      },
+      "interceptor-adeptus-astartes"
+    ],
+    "weapon_ids": [
+      "skyhammer-missile-launcher",
+      "twin-heavy-bolter",
+      "typhoon-missile-launcher",
+      "las-talon",
+      "icarus-stormcannon",
+      "armoured-hull",
+      "twin-assault-cannon"
+    ],
+    "conditional_keywords": [
+      {
+        "keyword": "Ravenwing",
+        "required_faction_keyword": "Dark Angels"
+      }
+    ]
+  },
+  {
+    "id": "stormraven-gunship",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "47e790b3-2abd-4230-b280-ae87e036dad8"
+      }
+    ],
+    "name": "Stormraven Gunship",
+    "faction_id": "adeptus-astartes",
+    "profiles": [
+      {
+        "name": "Stormraven Gunship",
+        "M": 14,
+        "T": 10,
+        "W": 14,
+        "Sv": 3,
+        "invuln_sv": null,
+        "Ld": 6,
+        "OC": 0
+      }
+    ],
+    "points": [
+      {
+        "models": 1,
+        "cost": 280,
+        "unit_count_min": 1,
+        "unit_count_max": 1
+      },
+      {
+        "models": 1,
+        "cost": 300,
+        "unit_count_min": 2,
+        "unit_count_max": null
+      }
+    ],
+    "keywords": [
+      "Fly",
+      "Imperium",
+      "Transport",
+      "Vehicle",
+      "Stormraven Gunship"
+    ],
+    "faction_keywords": [
+      "Adeptus Astartes"
+    ],
+    "base_size_mm": {
+      "shape": "oval",
+      "width": 120,
+      "length": 92
+    },
+    "model_count": {
+      "min": 1,
+      "max": 1
+    },
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_legend": true,
+    "points_provisional": false,
+    "ability_ids": [
+      "armoured-resilience-adeptus-astartes",
+      "combat-doctrines-adeptus-astartes",
+      {
+        "id": "damaged",
+        "value": 5
+      },
+      {
+        "id": "deadly-demise",
+        "value": "D6"
+      },
+      "hover"
+    ],
+    "weapon_ids": [
+      "twin-assault-cannon",
+      "twin-heavy-plasma-cannon",
+      "twin-lascannon",
+      "hurricane-bolter",
+      "typhoon-missile-launcher",
+      "twin-multi-melta",
+      "twin-heavy-bolter",
+      "armoured-hull-stormraven-gunship",
+      "stormstrike-missile-launcher"
+    ],
+    "conditional_keywords": [
+      {
+        "keyword": "Ravenwing",
+        "required_faction_keyword": "Dark Angels"
+      }
+    ]
+  },
+  {
+    "id": "stormtalon-gunship",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "5c6f75d3-4ad5-4042-9424-7e2a8eee08bf"
+      }
+    ],
+    "name": "Stormtalon Gunship",
+    "faction_id": "adeptus-astartes",
+    "profiles": [
+      {
+        "name": "Stormtalon Gunship",
+        "M": null,
+        "T": 8,
+        "W": 10,
+        "Sv": 3,
+        "invuln_sv": null,
+        "Ld": 6,
+        "OC": null
+      }
+    ],
+    "points": [
+      {
+        "models": 1,
+        "cost": 165
+      }
+    ],
+    "keywords": [
+      "Aircraft",
+      "Fly",
+      "Imperium",
+      "Vehicle",
+      "Stormtalon Gunship"
+    ],
+    "faction_keywords": [
+      "Adeptus Astartes"
+    ],
+    "base_size_mm": {
+      "shape": "oval",
+      "width": 120,
+      "length": 92
+    },
+    "model_count": {
+      "min": 1,
+      "max": 1
+    },
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_legend": true,
+    "points_provisional": false,
+    "ability_ids": [
+      "combat-doctrines-adeptus-astartes",
+      {
+        "id": "deadly-demise",
+        "value": "D3"
+      },
+      "strafing-run-adeptus-astartes"
+    ],
+    "weapon_ids": [
+      "skyhammer-missile-launcher-stormtalon-gunship",
+      "twin-heavy-bolter",
+      "typhoon-missile-launcher",
+      "twin-lascannon",
+      "armoured-hull",
+      "twin-assault-cannon"
+    ],
+    "conditional_keywords": [
+      {
+        "keyword": "Ravenwing",
+        "required_faction_keyword": "Dark Angels"
+      }
+    ]
+  },
+  {
+    "id": "tarantula-air-defence-battery",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "355fc1c7-f841-485a-a816-1f6cede725df"
+      }
+    ],
+    "name": "Tarantula Air Defence Battery",
+    "faction_id": "adeptus-astartes",
+    "profiles": [
+      {
+        "name": "Tarantula Air Defence Battery",
+        "M": null,
+        "T": 5,
+        "W": 4,
+        "Sv": 3,
+        "invuln_sv": null,
+        "Ld": 7,
+        "OC": 0
+      }
+    ],
+    "points": [
+      {
+        "models": 1,
+        "cost": 70
+      }
+    ],
+    "keywords": [
+      "Frame",
+      "Imperium",
+      "Vehicle",
+      "Tarantula Air Defence Battery"
+    ],
+    "faction_keywords": [
+      "Adeptus Astartes"
+    ],
+    "model_count": {
+      "min": 1,
+      "max": 1
+    },
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_legend": true,
+    "points_provisional": false,
+    "ability_ids": [
+      "combat-doctrines-adeptus-astartes",
+      {
+        "id": "deadly-demise",
+        "value": 1
+      },
+      "sentry-programming-adeptus-astartes"
+    ],
+    "weapon_ids": [
+      "armoured-hull-tarantula-air-defence-battery",
+      "tarantula-air-defence-missiles"
+    ]
+  },
+  {
+    "id": "tarantula-sentry-battery",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "e881e3b9-4abe-474b-af19-7fe6bbedd999"
+      }
+    ],
+    "name": "Tarantula Sentry Battery",
+    "faction_id": "adeptus-astartes",
+    "profiles": [
+      {
+        "name": "Tarantula Sentry Battery",
+        "M": null,
+        "T": 6,
+        "W": 4,
+        "Sv": 3,
+        "invuln_sv": null,
+        "Ld": 6,
+        "OC": 1
+      }
+    ],
+    "points": [
+      {
+        "models": 1,
+        "cost": 30
+      },
+      {
+        "models": 2,
+        "cost": 60
+      },
+      {
+        "models": 3,
+        "cost": 90
+      }
+    ],
+    "keywords": [
+      "Artillery",
+      "Frame",
+      "Imperium",
+      "Vehicle",
+      "Tarantula Sentry Battery"
+    ],
+    "faction_keywords": [
+      "Adeptus Astartes"
+    ],
+    "model_count": {
+      "min": 1,
+      "max": 3
+    },
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_legend": true,
+    "points_provisional": false,
+    "ability_ids": [
+      "combat-doctrines-adeptus-astartes",
+      "sentinel-protocols-tarantula-sentry-battery-adeptus-astartes"
+    ],
+    "weapon_ids": [
+      "twin-heavy-bolter-tarantula-sentry-battery",
+      "twin-lascannon",
+      "armoured-hull-tarantula-sentry-battery"
+    ]
+  },
+  {
+    "id": "terrax-pattern-termite",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "f2297498-1188-43b5-8689-f52df3e11ad1"
+      }
+    ],
+    "name": "Terrax-pattern Termite",
+    "faction_id": "adeptus-astartes",
+    "role": "dedicated-transport",
+    "profiles": [
+      {
+        "name": "Terrax-pattern Termite",
+        "M": 8,
+        "T": 10,
+        "W": 14,
+        "Sv": 3,
+        "invuln_sv": null,
+        "Ld": 6,
+        "OC": 2
+      }
+    ],
+    "points": [
+      {
+        "models": 1,
+        "cost": 200
+      }
+    ],
+    "keywords": [
+      "Dedicated Transport",
+      "Frame",
+      "Imperium",
+      "Transport",
+      "Vehicle",
+      "Terrax-pattern Termite"
+    ],
+    "faction_keywords": [
+      "Adeptus Astartes"
+    ],
+    "model_count": {
+      "min": 1,
+      "max": 1
+    },
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_legend": true,
+    "points_provisional": false,
+    "ability_ids": [
+      "combat-doctrines-adeptus-astartes",
+      {
+        "id": "damaged",
+        "value": 5
+      },
+      {
+        "id": "deadly-demise",
+        "value": "D3"
+      },
+      "deep-strike",
+      "termite-assault-adeptus-astartes"
+    ],
+    "weapon_ids": [
+      "combi-weapon-terrax-pattern-termite",
+      "twin-volkite-charger",
+      "heavy-flamer-terrax-pattern-termite",
+      "termite-drill",
+      "terrax-melta-cutter"
+    ]
+  },
+  {
+    "id": "typhon",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "a7e23f5b-78bb-41e2-993f-857ba5fe2f7e"
+      }
+    ],
+    "name": "Typhon",
+    "faction_id": "adeptus-astartes",
+    "profiles": [
+      {
+        "name": "Typhon",
+        "M": 10,
+        "T": 12,
+        "W": 18,
+        "Sv": 2,
+        "invuln_sv": null,
+        "Ld": 6,
+        "OC": 6
+      }
+    ],
+    "points": [
+      {
+        "models": 1,
+        "cost": 320
+      }
+    ],
+    "keywords": [
+      "Frame",
+      "Imperium",
+      "Smoke",
+      "Vehicle",
+      "Typhon"
+    ],
+    "faction_keywords": [
+      "Adeptus Astartes"
+    ],
+    "model_count": {
+      "min": 1,
+      "max": 1
+    },
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_legend": true,
+    "points_provisional": false,
+    "ability_ids": [
+      "combat-doctrines-adeptus-astartes",
+      {
+        "id": "damaged",
+        "value": 6
+      },
+      {
+        "id": "deadly-demise",
+        "value": "D6"
+      },
+      "sunderer-of-fortresses-adeptus-astartes"
+    ],
+    "weapon_ids": [
+      "heavy-bolter-typhon",
+      "heavy-flamer-typhon",
+      "multi-melta",
+      "storm-bolter",
+      "lascannon",
+      "armoured-tracks",
+      "dreadhammer-siege-cannon"
+    ]
+  },
+  {
+    "id": "vanguard-veteran-squad",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "dd136149-9233-41df-b942-2bd8bc14abe5"
+      }
+    ],
+    "name": "Vanguard Veteran Squad",
+    "faction_id": "adeptus-astartes",
+    "profiles": [
+      {
+        "name": "Vanguard Veteran",
+        "M": 6,
+        "T": 5,
+        "W": 2,
+        "Sv": 3,
+        "invuln_sv": null,
+        "Ld": 6,
+        "OC": 1
+      }
+    ],
+    "points": [
+      {
+        "models": 5,
+        "cost": 120
+      },
+      {
+        "models": 10,
+        "cost": 240
+      }
+    ],
+    "keywords": [
+      "Explosives",
+      "Imperium",
+      "Infantry",
+      "Vanguard Veteran Squad"
+    ],
+    "faction_keywords": [
+      "Adeptus Astartes"
+    ],
+    "base_size_mm": {
+      "shape": "round",
+      "diameter": 32
+    },
+    "model_count": {
+      "min": 5,
+      "max": 10
+    },
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_legend": true,
+    "points_provisional": false,
+    "ability_ids": [
+      "combat-doctrines-adeptus-astartes",
+      {
+        "id": "scouts",
+        "value": 6
+      },
+      {
+        "id": "storm-shield-adeptus-astartes",
+        "wargear": "storm-shield"
+      },
+      "vanguard-assault-vanguard-veteran-squad-adeptus-astartes"
+    ],
+    "weapon_ids": [
+      "bolt-pistol",
+      "plasma-pistol-vanguard-veteran-squad",
+      "hand-flamer",
+      "inferno-pistol-vanguard-veteran-squad",
+      "grav-pistol",
+      "heirloom-weapon"
+    ]
+  },
+  {
+    "id": "vindicator",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "f563e8ca-0a01-45ad-ae6f-d907dd31b56c"
+      }
+    ],
+    "name": "Vindicator",
+    "faction_id": "adeptus-astartes",
+    "profiles": [
+      {
+        "name": "Vindicator",
+        "M": 9,
+        "T": 11,
+        "W": 11,
+        "Sv": 2,
+        "invuln_sv": null,
+        "Ld": 6,
+        "OC": 3
+      }
+    ],
+    "points": [
+      {
+        "models": 1,
+        "cost": 185,
+        "unit_count_min": 1,
+        "unit_count_max": 2
+      },
+      {
+        "models": 1,
+        "cost": 200,
+        "unit_count_min": 3,
+        "unit_count_max": null
+      }
+    ],
+    "keywords": [
+      "Frame",
+      "Imperium",
+      "Smoke",
+      "Vehicle",
+      "Vindicator"
+    ],
+    "faction_keywords": [
+      "Adeptus Astartes"
+    ],
+    "model_count": {
+      "min": 1,
+      "max": 1
+    },
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_legend": true,
+    "points_provisional": false,
+    "ability_ids": [
+      "combat-doctrines-adeptus-astartes",
+      {
+        "id": "damaged",
+        "value": 4
+      },
+      {
+        "id": "deadly-demise",
+        "value": "D3"
+      },
+      "siege-shield-adeptus-astartes"
+    ],
+    "weapon_ids": [
+      "hunter-killer-missile-vindicator",
+      "storm-bolter",
+      "armoured-tracks-vindicator",
+      "demolisher-cannon"
+    ]
+  },
+  {
+    "id": "whirlwind",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "632bd3f6-4c24-4d96-aae5-34288ceb073b"
+      }
+    ],
+    "name": "Whirlwind",
+    "faction_id": "adeptus-astartes",
+    "profiles": [
+      {
+        "name": "Whirlwind",
+        "M": 10,
+        "T": 10,
+        "W": 11,
+        "Sv": 3,
+        "invuln_sv": null,
+        "Ld": 6,
+        "OC": 3
+      }
+    ],
+    "points": [
+      {
+        "models": 1,
+        "cost": 175,
+        "unit_count_min": 1,
+        "unit_count_max": 1
+      },
+      {
+        "models": 1,
+        "cost": 195,
+        "unit_count_min": 2,
+        "unit_count_max": null
+      }
+    ],
+    "keywords": [
+      "Frame",
+      "Imperium",
+      "Smoke",
+      "Vehicle",
+      "Whirlwind"
+    ],
+    "faction_keywords": [
+      "Adeptus Astartes"
+    ],
+    "model_count": {
+      "min": 1,
+      "max": 1
+    },
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_legend": true,
+    "points_provisional": false,
+    "ability_ids": [
+      "combat-doctrines-adeptus-astartes",
+      {
+        "id": "damaged",
+        "value": 4
+      },
+      {
+        "id": "deadly-demise",
+        "value": "D3"
+      },
+      "punishing-bombardment-adeptus-astartes"
+    ],
+    "weapon_ids": [
+      "hunter-killer-missile-whirlwind",
+      "storm-bolter",
+      "armoured-tracks-whirlwind",
+      "whirlwind-vengeance-launcher"
+    ]
   }
 ]

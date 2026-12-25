@@ -152,11 +152,63 @@
       },
       {
         "namespace": "mfm",
+        "id": "093212c1-1e97-4107-a77a-b4158f244205"
+      },
+      {
+        "namespace": "mfm",
         "id": "15cb7b56-d9d4-42c7-b6d0-d1864bb1539a"
       },
       {
         "namespace": "mfm",
+        "id": "28d2b91f-c32e-41cc-b2bc-e012a34fd7e8"
+      },
+      {
+        "namespace": "mfm",
+        "id": "364a6bc6-3561-434c-b1a7-a8d281658954"
+      },
+      {
+        "namespace": "mfm",
+        "id": "3dc01079-9597-4c1e-b219-1b2fa59e9bfd"
+      },
+      {
+        "namespace": "mfm",
+        "id": "43e28462-94c0-47fc-aea7-46fc0a963453"
+      },
+      {
+        "namespace": "mfm",
+        "id": "5328f8e7-6991-436a-a68f-55dfcb8961f1"
+      },
+      {
+        "namespace": "mfm",
+        "id": "5e231ff0-23d6-4e4f-a074-0b1fded5291f"
+      },
+      {
+        "namespace": "mfm",
         "id": "755f4b1b-8cdb-4a9e-927c-60852951cc37"
+      },
+      {
+        "namespace": "mfm",
+        "id": "a78edd20-f77d-4a8f-8a49-56f809047df5"
+      },
+      {
+        "namespace": "mfm",
+        "id": "b62b0d54-3f34-4614-9e39-2e8d96ba1282"
+      },
+      {
+        "namespace": "mfm",
+        "id": "ba42d3ff-0c86-42ed-8a80-148b852bc6ae"
+      },
+      {
+        "namespace": "mfm",
+        "id": "c0110149-9bf3-4184-8705-50d3afa85612"
+      },
+      {
+        "namespace": "mfm",
+        "id": "ce7048ed-2a51-4566-8b3d-407440c863d3"
+      },
+      {
+        "namespace": "mfm",
+        "id": "d52b888b-733b-40cf-87cc-22d52301ad87"
       }
     ]
   },
@@ -354,6 +406,14 @@
       },
       {
         "namespace": "mfm",
+        "id": "b52d41b3-71d6-4850-a6bd-28d7efc4d656"
+      },
+      {
+        "namespace": "mfm",
+        "id": "c6ca740a-ff03-47ea-9882-8bb671ed1754"
+      },
+      {
+        "namespace": "mfm",
         "id": "f1b5cf91-50eb-4667-97f5-99057599333e"
       }
     ]
@@ -407,6 +467,10 @@
       {
         "namespace": "bsdata",
         "id": "be34-7406-10cd-c6e2"
+      },
+      {
+        "namespace": "mfm",
+        "id": "1fded44d-8cd5-4779-830c-fc9b4fb0b8dd"
       },
       {
         "namespace": "mfm",
@@ -1399,7 +1463,15 @@
       },
       {
         "namespace": "mfm",
+        "id": "aae135d3-bf09-455b-8b58-83380c1d56cb"
+      },
+      {
+        "namespace": "mfm",
         "id": "bc9f1251-41a6-42e5-9eb7-adcb19967bb5"
+      },
+      {
+        "namespace": "mfm",
+        "id": "ca342cf2-4f56-42f9-9e5a-cbfda28fe701"
       },
       {
         "namespace": "mfm",
@@ -1839,7 +1911,23 @@
       },
       {
         "namespace": "mfm",
+        "id": "0b2aaadd-db3b-4c52-bdf3-838147de6460"
+      },
+      {
+        "namespace": "mfm",
+        "id": "8250e2ad-e021-4996-8291-d71d4ad2edd2"
+      },
+      {
+        "namespace": "mfm",
         "id": "8515a505-ffba-4f2a-b1e6-89c974a2a110"
+      },
+      {
+        "namespace": "mfm",
+        "id": "a55c2678-e1d0-45e0-8d9f-67f7c08b533a"
+      },
+      {
+        "namespace": "mfm",
+        "id": "e923ffb9-d0f6-4995-8cb2-e5f8f068b28f"
       }
     ]
   },
@@ -1891,6 +1979,10 @@
       {
         "namespace": "mfm",
         "id": "3c334083-8354-4918-941f-e1aaa4d6ab82"
+      },
+      {
+        "namespace": "mfm",
+        "id": "53b13e5c-b878-4bdd-9a37-c553d247c7d2"
       },
       {
         "namespace": "mfm",
@@ -1978,7 +2070,19 @@
       },
       {
         "namespace": "mfm",
+        "id": "380decea-3915-4a0e-b878-e96d6073b55f"
+      },
+      {
+        "namespace": "mfm",
+        "id": "53407bf7-cb00-40b7-b429-908daee48a31"
+      },
+      {
+        "namespace": "mfm",
         "id": "637035bb-ba47-4e5d-8487-f401b2eb8abd"
+      },
+      {
+        "namespace": "mfm",
+        "id": "718f9468-59fe-4244-b854-e606f77d6f1b"
       },
       {
         "namespace": "mfm",
@@ -1986,11 +2090,27 @@
       },
       {
         "namespace": "mfm",
+        "id": "9f5c3a77-dcdd-48a9-9504-777e0da4029a"
+      },
+      {
+        "namespace": "mfm",
         "id": "a66abe5e-d599-4e77-bdc7-c22222f75888"
       },
       {
         "namespace": "mfm",
+        "id": "b75a44d7-642f-4ba3-aa8c-c99253b89718"
+      },
+      {
+        "namespace": "mfm",
+        "id": "c356f064-4744-445c-9812-94f5ed8e742f"
+      },
+      {
+        "namespace": "mfm",
         "id": "caa23e54-63e1-46fe-97d0-e490a498b790"
+      },
+      {
+        "namespace": "mfm",
+        "id": "d413ee9e-a032-4086-8d55-e3645d9f32d2"
       },
       {
         "namespace": "mfm",
@@ -2039,11 +2159,35 @@
       },
       {
         "namespace": "mfm",
+        "id": "17145bae-41b1-429d-bc6d-40954d77afde"
+      },
+      {
+        "namespace": "mfm",
+        "id": "57ccf0e9-70b8-4e71-9aa6-f0ee7d657728"
+      },
+      {
+        "namespace": "mfm",
         "id": "680262b7-e9b7-40a6-8f5d-075a0fcfc076"
       },
       {
         "namespace": "mfm",
+        "id": "8dd1a086-16e2-4786-89ae-239a61ec2c25"
+      },
+      {
+        "namespace": "mfm",
+        "id": "8fea645b-6990-4ee6-a6d8-c735deb0c126"
+      },
+      {
+        "namespace": "mfm",
         "id": "97fadcc6-6a5c-4bd5-bd90-bd881abd5a39"
+      },
+      {
+        "namespace": "mfm",
+        "id": "a74254dd-b739-4445-8354-041f2b1a5360"
+      },
+      {
+        "namespace": "mfm",
+        "id": "c1055c81-3a9f-4916-9f02-8bc1eabd31a1"
       },
       {
         "namespace": "mfm",
@@ -2471,7 +2615,35 @@
       },
       {
         "namespace": "mfm",
+        "id": "1b64ab12-b51d-471d-9222-33ffe8756590"
+      },
+      {
+        "namespace": "mfm",
+        "id": "209a68bb-ec30-4460-8c66-9ea14b09032d"
+      },
+      {
+        "namespace": "mfm",
+        "id": "3d9fc741-abe4-403d-a352-169adece05aa"
+      },
+      {
+        "namespace": "mfm",
+        "id": "e3e90d83-4a21-41dc-96df-a6728b5f651a"
+      },
+      {
+        "namespace": "mfm",
+        "id": "e5ee03f3-7a3e-4fb8-89d0-b1b1a5edfcb3"
+      },
+      {
+        "namespace": "mfm",
+        "id": "e888c15f-03ed-48e0-b818-92a76d3e4612"
+      },
+      {
+        "namespace": "mfm",
         "id": "ef57f6a8-975c-468b-8cfa-3841a16ebf55"
+      },
+      {
+        "namespace": "mfm",
+        "id": "f67613ab-fd14-4b5d-a45f-481879fc2bca"
       },
       {
         "namespace": "mfm",
@@ -2684,13 +2856,13 @@
     "type": "ranged",
     "profiles": [
       {
-        "name": "Twin lascannon",
+        "name": "Twin Lascannon",
         "range": 48,
         "stats": {
           "A": 1,
           "S": 12,
           "AP": -3,
-          "D": "D6+1",
+          "D": "D3+3",
           "BS": 3
         },
         "keywords": [
@@ -2719,7 +2891,35 @@
       },
       {
         "namespace": "mfm",
+        "id": "02c3ffb0-bc3a-476e-8448-409992789ab3"
+      },
+      {
+        "namespace": "mfm",
+        "id": "56d2b7bf-4d5f-4c5e-b639-e4d5a6de14b0"
+      },
+      {
+        "namespace": "mfm",
         "id": "5a97b1c7-565a-4d6c-be51-5e8fe08d6c34"
+      },
+      {
+        "namespace": "mfm",
+        "id": "a1a963c3-8aa3-440f-9f7f-b37f937bc072"
+      },
+      {
+        "namespace": "mfm",
+        "id": "c91f218e-176f-4779-9dfb-fb12be9a586d"
+      },
+      {
+        "namespace": "mfm",
+        "id": "e14d2ae8-1f89-41f0-81aa-c1f818ec37bb"
+      },
+      {
+        "namespace": "mfm",
+        "id": "f143c135-c522-4cc8-9965-5f2ad90e0015"
+      },
+      {
+        "namespace": "mfm",
+        "id": "ff27a495-0cc2-49b7-be9f-3ceba6fb0be2"
       }
     ]
   },
@@ -2735,7 +2935,7 @@
           "A": 2,
           "S": 10,
           "AP": -3,
-          "D": "D6+1",
+          "D": "D3+3",
           "BS": 3
         },
         "keywords": []
@@ -2757,6 +2957,10 @@
       {
         "namespace": "mfm",
         "id": "283991cf-5712-4417-a973-5a8268608cea"
+      },
+      {
+        "namespace": "mfm",
+        "id": "7e6a278c-263b-4313-9450-cbec4ea7a61f"
       }
     ]
   },
@@ -2909,6 +3113,10 @@
       {
         "namespace": "mfm",
         "id": "d33331fd-a270-43ed-bb0e-779985e26732"
+      },
+      {
+        "namespace": "mfm",
+        "id": "eba85291-3c4b-401e-921d-08dbc1a65285"
       }
     ]
   },
@@ -3046,7 +3254,15 @@
       },
       {
         "namespace": "mfm",
+        "id": "1e19220c-fd02-4205-aeb1-99670cd6e34f"
+      },
+      {
+        "namespace": "mfm",
         "id": "3b7dbd2e-c488-4e28-be36-840366ccdef8"
+      },
+      {
+        "namespace": "mfm",
+        "id": "40a7cde5-166e-4bc0-abe1-e36bae86007c"
       },
       {
         "namespace": "mfm",
@@ -3761,10 +3977,10 @@
         "name": "Grav-pistol",
         "range": 12,
         "stats": {
-          "A": 1,
-          "S": 4,
+          "A": 2,
+          "S": 2,
           "AP": -1,
-          "D": 2,
+          "D": 3,
           "BS": 3
         },
         "keywords": [
@@ -3776,7 +3992,7 @@
             }
           },
           {
-            "keyword_id": "pistol"
+            "keyword_id": "close-quarters"
           }
         ]
       }
@@ -3793,6 +4009,14 @@
       {
         "namespace": "bsdata",
         "id": "5c5f-bb5a-eb8a-5460"
+      },
+      {
+        "namespace": "mfm",
+        "id": "0279668d-821d-4004-bb12-dbd1fb1a2fab"
+      },
+      {
+        "namespace": "mfm",
+        "id": "3481eb84-169a-4b50-b066-e5494778d536"
       },
       {
         "namespace": "mfm",
@@ -3848,7 +4072,15 @@
       },
       {
         "namespace": "mfm",
+        "id": "937b77f8-48a1-4ea4-8feb-283eab384e7f"
+      },
+      {
+        "namespace": "mfm",
         "id": "ceb137c0-c48d-4337-a49f-a527337bbfa2"
+      },
+      {
+        "namespace": "mfm",
+        "id": "dbeb8409-a455-4ba5-8588-c48f830d8b7f"
       }
     ]
   },
@@ -6141,6 +6373,10 @@
       },
       {
         "namespace": "mfm",
+        "id": "6f0b4d35-9a08-4c12-a1ce-824dbfa17992"
+      },
+      {
+        "namespace": "mfm",
         "id": "a2403922-3782-4b33-a2ff-6f938dca5b90"
       }
     ]
@@ -6462,6 +6698,10 @@
       {
         "namespace": "mfm",
         "id": "80e15a6a-aaa8-4022-8a2e-2098e88b260e"
+      },
+      {
+        "namespace": "mfm",
+        "id": "daa1f551-5578-47d4-b40f-88a106d0e197"
       }
     ]
   },
@@ -7744,15 +7984,21 @@
         "name": "Standard",
         "range": 36,
         "stats": {
-          "A": "D3",
-          "S": 7,
+          "A": 3,
+          "S": 9,
           "AP": -2,
           "D": 2,
           "BS": 3
         },
         "keywords": [
           {
-            "keyword_id": "blast"
+            "keyword_id": "blast",
+            "parameters": {
+              "value": 1
+            }
+          },
+          {
+            "keyword_id": "heavy"
           }
         ]
       },
@@ -7760,18 +8006,24 @@
         "name": "Supercharge",
         "range": 36,
         "stats": {
-          "A": "D3",
-          "S": 8,
+          "A": 3,
+          "S": 10,
           "AP": -3,
           "D": 3,
           "BS": 3
         },
         "keywords": [
           {
-            "keyword_id": "blast"
+            "keyword_id": "blast",
+            "parameters": {
+              "value": 1
+            }
           },
           {
             "keyword_id": "hazardous"
+          },
+          {
+            "keyword_id": "heavy"
           }
         ]
       }
@@ -7787,6 +8039,10 @@
       },
       {
         "namespace": "mfm",
+        "id": "2e3e176b-9f90-4905-bce9-4bd73916c2d1"
+      },
+      {
+        "namespace": "mfm",
         "id": "64e1930a-8415-4907-881c-ef0ec93f9040"
       }
     ]
@@ -7797,32 +8053,35 @@
     "type": "ranged",
     "profiles": [
       {
-        "name": "Krak",
-        "range": 48,
-        "stats": {
-          "A": 1,
-          "S": 9,
-          "AP": -2,
-          "D": "D6",
-          "BS": 3
-        },
-        "keywords": []
-      },
-      {
         "name": "Frag",
         "range": 48,
         "stats": {
-          "A": "D6",
+          "A": 4,
           "S": 4,
-          "AP": 0,
+          "AP": -1,
           "D": 1,
           "BS": 3
         },
         "keywords": [
           {
-            "keyword_id": "blast"
+            "keyword_id": "blast",
+            "parameters": {
+              "value": 1
+            }
           }
         ]
+      },
+      {
+        "name": "Krak",
+        "range": 48,
+        "stats": {
+          "A": 1,
+          "S": 10,
+          "AP": -2,
+          "D": "D3+3",
+          "BS": 3
+        },
+        "keywords": []
       }
     ],
     "game_version": {
@@ -7837,6 +8096,10 @@
       {
         "namespace": "mfm",
         "id": "0543d43e-530a-4291-aa16-9949deb0fcab"
+      },
+      {
+        "namespace": "mfm",
+        "id": "0a3c82fe-3f13-4a2f-8a74-3e457b27e2bc"
       }
     ]
   },
@@ -7913,6 +8176,10 @@
       },
       {
         "namespace": "mfm",
+        "id": "83704b39-c12e-4148-aa40-be668ef0e5d6"
+      },
+      {
+        "namespace": "mfm",
         "id": "fc5f30c9-83e0-413b-9f28-424eeb519b75"
       }
     ]
@@ -7950,11 +8217,39 @@
       },
       {
         "namespace": "mfm",
+        "id": "0d74c439-88f8-4970-9980-52861dcc93d4"
+      },
+      {
+        "namespace": "mfm",
+        "id": "1bd351b6-e4ae-4804-a0aa-500527aab2db"
+      },
+      {
+        "namespace": "mfm",
+        "id": "4fd15fd6-576b-4748-aba6-e8ad14ac1797"
+      },
+      {
+        "namespace": "mfm",
+        "id": "70369a69-333f-48f8-a93f-e1de7fd758b1"
+      },
+      {
+        "namespace": "mfm",
         "id": "b31ddd97-05ed-4d77-8fa4-82039b179e79"
       },
       {
         "namespace": "mfm",
         "id": "b5affb2f-b2b9-4524-bc91-69d41221d744"
+      },
+      {
+        "namespace": "mfm",
+        "id": "c11709ec-1d46-4ec2-976f-b17878e6e7fa"
+      },
+      {
+        "namespace": "mfm",
+        "id": "ea5d6d94-a072-413b-90fc-6d84af4566be"
+      },
+      {
+        "namespace": "mfm",
+        "id": "eca96636-4b70-4818-9971-420bc9c3575a"
       }
     ]
   },
@@ -9016,6 +9311,10 @@
       {
         "namespace": "mfm",
         "id": "7279cb98-c1f0-414d-93ce-ab15955408ad"
+      },
+      {
+        "namespace": "mfm",
+        "id": "8e844cbe-72cc-4795-aefa-2f26a2491d14"
       }
     ]
   },
@@ -9160,13 +9459,13 @@
     "type": "ranged",
     "profiles": [
       {
-        "name": "Skyhammer missile launcher",
+        "name": "Skyhammer Missile Launcher",
         "range": 48,
         "stats": {
           "A": 3,
           "S": 8,
           "AP": -1,
-          "D": "D3",
+          "D": 2,
           "BS": 3
         },
         "keywords": [
@@ -9176,9 +9475,6 @@
               "target_keyword": "Fly",
               "threshold": 2
             }
-          },
-          {
-            "keyword_id": "twin-linked"
           }
         ]
       }
@@ -9194,6 +9490,10 @@
       },
       {
         "namespace": "mfm",
+        "id": "1693907e-dca5-4c1e-93a0-7cce29a5b67b"
+      },
+      {
+        "namespace": "mfm",
         "id": "21029311-72f8-48ce-8c1a-5d7a8c4ee9c7"
       }
     ]
@@ -9204,32 +9504,35 @@
     "type": "ranged",
     "profiles": [
       {
-        "name": "Krak",
-        "range": 48,
-        "stats": {
-          "A": 2,
-          "S": 9,
-          "AP": -2,
-          "D": "D6",
-          "BS": 3
-        },
-        "keywords": []
-      },
-      {
         "name": "Frag",
         "range": 48,
         "stats": {
-          "A": "2D6",
+          "A": 6,
           "S": 4,
-          "AP": 0,
+          "AP": -1,
           "D": 1,
           "BS": 3
         },
         "keywords": [
           {
-            "keyword_id": "blast"
+            "keyword_id": "blast",
+            "parameters": {
+              "value": 2
+            }
           }
         ]
+      },
+      {
+        "name": "Krak",
+        "range": 48,
+        "stats": {
+          "A": 2,
+          "S": 10,
+          "AP": -2,
+          "D": "D3+3",
+          "BS": 3
+        },
+        "keywords": []
       }
     ],
     "game_version": {
@@ -9244,6 +9547,14 @@
       {
         "namespace": "mfm",
         "id": "14b5f012-f758-412b-97a9-d0375b9aecb2"
+      },
+      {
+        "namespace": "mfm",
+        "id": "c7e13cc3-2e06-4aba-a54a-e8d95cc0601c"
+      },
+      {
+        "namespace": "mfm",
+        "id": "e92e6eae-e00d-48bd-a995-acd2f7e089aa"
       }
     ]
   },
@@ -9367,13 +9678,13 @@
     "type": "ranged",
     "profiles": [
       {
-        "name": "Twin meltagun",
+        "name": "Twin Meltagun",
         "range": 12,
         "stats": {
           "A": 1,
           "S": 9,
-          "AP": -4,
-          "D": "D6",
+          "AP": -3,
+          "D": "D3+2",
           "BS": 3
         },
         "keywords": [
@@ -9401,6 +9712,10 @@
       {
         "namespace": "mfm",
         "id": "3564745a-8194-4779-9eb6-0f66678b6c2a"
+      },
+      {
+        "namespace": "mfm",
+        "id": "fa600d42-7e9a-4d58-9ad8-0028b240bbcc"
       }
     ]
   },
@@ -9410,18 +9725,21 @@
     "type": "ranged",
     "profiles": [
       {
-        "name": "Demolisher cannon",
+        "name": "Demolisher Cannon",
         "range": 24,
         "stats": {
-          "A": "D6+3",
+          "A": "D3+3",
           "S": 14,
           "AP": -3,
-          "D": "D6",
+          "D": 4,
           "BS": 3
         },
         "keywords": [
           {
-            "keyword_id": "blast"
+            "keyword_id": "blast",
+            "parameters": {
+              "value": 1
+            }
           }
         ]
       }
@@ -9434,6 +9752,10 @@
       {
         "namespace": "bsdata",
         "id": "e171-8cf5-5a3d-1a38"
+      },
+      {
+        "namespace": "mfm",
+        "id": "082a28f4-07de-42e9-9ff2-668a1d34aa8e"
       },
       {
         "namespace": "mfm",
@@ -10112,6 +10434,10 @@
       },
       {
         "namespace": "mfm",
+        "id": "1c12d7fc-aa2b-434a-bf5a-1b14325653c6"
+      },
+      {
+        "namespace": "mfm",
         "id": "ffe8d4f4-d233-4cc5-b373-9036eb4d1d82"
       }
     ]
@@ -10122,13 +10448,13 @@
     "type": "ranged",
     "profiles": [
       {
-        "name": "Predator twin lascannon",
+        "name": "Predator Twin Lascannon",
         "range": 48,
         "stats": {
           "A": 1,
           "S": 14,
           "AP": -3,
-          "D": "D6+1",
+          "D": "D3+3",
           "BS": 3
         },
         "keywords": [
@@ -10150,6 +10476,10 @@
       {
         "namespace": "mfm",
         "id": "05ec9994-32bd-4f5a-8bdb-11d5cd4d05a1"
+      },
+      {
+        "namespace": "mfm",
+        "id": "27b38195-32ab-4b7a-aa8a-4ef0434cdd2e"
       }
     ]
   },
@@ -10162,15 +10492,21 @@
         "name": "Standard",
         "range": 36,
         "stats": {
-          "A": "D3",
-          "S": 7,
+          "A": 3,
+          "S": 9,
           "AP": -2,
           "D": 2,
           "BS": 3
         },
         "keywords": [
           {
-            "keyword_id": "blast"
+            "keyword_id": "blast",
+            "parameters": {
+              "value": 1
+            }
+          },
+          {
+            "keyword_id": "heavy"
           },
           {
             "keyword_id": "twin-linked"
@@ -10181,18 +10517,24 @@
         "name": "Supercharge",
         "range": 36,
         "stats": {
-          "A": "D3",
-          "S": 8,
+          "A": 3,
+          "S": 10,
           "AP": -3,
           "D": 3,
           "BS": 3
         },
         "keywords": [
           {
-            "keyword_id": "blast"
+            "keyword_id": "blast",
+            "parameters": {
+              "value": 1
+            }
           },
           {
             "keyword_id": "hazardous"
+          },
+          {
+            "keyword_id": "heavy"
           },
           {
             "keyword_id": "twin-linked"
@@ -10208,6 +10550,10 @@
       {
         "namespace": "bsdata",
         "id": "9c79-fea0-a4a-bae9"
+      },
+      {
+        "namespace": "mfm",
+        "id": "ad0c9a04-d4ca-42dc-bae3-cf54c85a62d5"
       },
       {
         "namespace": "mfm",
@@ -10934,10 +11280,10 @@
     "type": "ranged",
     "profiles": [
       {
-        "name": "Twin heavy flamer",
+        "name": "Twin Heavy Flamer",
         "range": 12,
         "stats": {
-          "A": "D6",
+          "A": 3,
           "S": 5,
           "AP": -1,
           "D": 1,
@@ -10945,7 +11291,10 @@
         },
         "keywords": [
           {
-            "keyword_id": "ignores-cover"
+            "keyword_id": "blast",
+            "parameters": {
+              "value": 2
+            }
           },
           {
             "keyword_id": "torrent"
@@ -10958,8 +11307,14 @@
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "pre-launch-provisional"
-    }
+      "dataslate": "2026-12-09"
+    },
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "613a728a-99fb-41de-ba67-866888f69fdf"
+      }
+    ]
   },
   {
     "id": "conversion-beam-cannon",
@@ -11060,19 +11415,32 @@
         "name": "Autocannon",
         "range": 48,
         "stats": {
-          "A": 2,
+          "A": 4,
           "S": 9,
           "AP": -1,
           "D": 3,
           "BS": 3
         },
-        "keywords": []
+        "keywords": [
+          {
+            "keyword_id": "rapid-fire",
+            "parameters": {
+              "value": 2
+            }
+          }
+        ]
       }
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "pre-launch-provisional"
-    }
+      "dataslate": "2026-12-09"
+    },
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "76c803b7-5f4f-46d1-a0f1-9f5c8d7c9e62"
+      }
+    ]
   },
   {
     "id": "havoc-launcher",
@@ -11080,26 +11448,35 @@
     "type": "ranged",
     "profiles": [
       {
-        "name": "Havoc launcher",
+        "name": "Havoc Launcher",
         "range": 48,
         "stats": {
-          "A": "D6",
+          "A": 3,
           "S": 5,
-          "AP": 0,
+          "AP": -1,
           "D": 1,
           "BS": 3
         },
         "keywords": [
           {
-            "keyword_id": "blast"
+            "keyword_id": "blast",
+            "parameters": {
+              "value": 1
+            }
           }
         ]
       }
     ],
     "game_version": {
       "edition": "11th",
-      "dataslate": "pre-launch-provisional"
-    }
+      "dataslate": "2026-12-09"
+    },
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "a1196525-558c-4585-aeaf-401e8fcf3b56"
+      }
+    ]
   },
   {
     "id": "frostfang",
@@ -12495,6 +12872,10 @@
       {
         "namespace": "bsdata",
         "id": "d3da-d5f3-70a9-50ed"
+      },
+      {
+        "namespace": "mfm",
+        "id": "a35678f9-5122-4507-a54b-ca699bc6f5c2"
       },
       {
         "namespace": "mfm",
@@ -23738,6 +24119,14 @@
       {
         "namespace": "mfm",
         "id": "4caf5251-67f8-4dcd-be3d-f719a70d2363"
+      },
+      {
+        "namespace": "mfm",
+        "id": "990cd2d6-6a36-45b1-8319-4dd9f7527d4f"
+      },
+      {
+        "namespace": "mfm",
+        "id": "a35011f2-b08b-4c6d-bf3a-49b06ab0fedf"
       }
     ],
     "name": "Laser Destroyer",
@@ -23897,6 +24286,10 @@
   {
     "id": "shotgun",
     "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "1d07ffb4-b54d-49f8-9f32-917dcc90e7a3"
+      },
       {
         "namespace": "mfm",
         "id": "4e4dfe19-73c2-451e-9003-384ee06f017b"
@@ -24101,6 +24494,10 @@
       {
         "namespace": "mfm",
         "id": "354acf62-e081-4a0f-9869-de1bfb33cc55"
+      },
+      {
+        "namespace": "mfm",
+        "id": "bca2fe24-2216-4c19-918e-cb06104f8ccb"
       }
     ],
     "name": "Dreadnought Fist",
@@ -33820,6 +34217,4776 @@
       {
         "namespace": "mfm",
         "id": "df052dad-52c4-4f9e-a37d-8198b5ce28ea"
+      }
+    ]
+  },
+  {
+    "id": "centurion-bolters",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "1fad4dab-4f94-418c-a6e8-cb6a24fa15df"
+      },
+      {
+        "namespace": "mfm",
+        "id": "adc29ead-81a0-40d3-97bd-462849250cdb"
+      }
+    ],
+    "name": "Centurion Bolters",
+    "type": "ranged",
+    "profiles": [
+      {
+        "name": "Centurion Bolters",
+        "range": 24,
+        "stats": {
+          "A": 3,
+          "S": 5,
+          "AP": -1,
+          "D": 1,
+          "BS": 3
+        },
+        "keywords": [
+          {
+            "keyword_id": "rapid-fire",
+            "parameters": {
+              "value": 3
+            }
+          },
+          {
+            "keyword_id": "twin-linked"
+          }
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    }
+  },
+  {
+    "id": "siege-drills",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "a955ccdf-b9de-443f-8268-672bf7d9dac3"
+      }
+    ],
+    "name": "Siege Drills",
+    "type": "melee",
+    "profiles": [
+      {
+        "name": "Siege Drills",
+        "range": "Melee",
+        "stats": {
+          "A": 3,
+          "S": 10,
+          "AP": -2,
+          "D": 3,
+          "WS": 3
+        },
+        "keywords": [
+          {
+            "keyword_id": "twin-linked"
+          }
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    }
+  },
+  {
+    "id": "twin-flamer",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "7583bcf5-7484-41a3-bf93-840d8bff5088"
+      }
+    ],
+    "name": "Twin Flamer",
+    "type": "ranged",
+    "profiles": [
+      {
+        "name": "Twin Flamer",
+        "range": 12,
+        "stats": {
+          "A": 3,
+          "S": 4,
+          "AP": 0,
+          "D": 1,
+          "BS": null
+        },
+        "keywords": [
+          {
+            "keyword_id": "blast",
+            "parameters": {
+              "value": 1
+            }
+          },
+          {
+            "keyword_id": "torrent"
+          },
+          {
+            "keyword_id": "twin-linked"
+          }
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    }
+  },
+  {
+    "id": "whirlwind-vengeance-launcher",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "9a169c88-18e3-40c3-bbd0-baf1dba3f072"
+      }
+    ],
+    "name": "Whirlwind Vengeance Launcher",
+    "type": "ranged",
+    "profiles": [
+      {
+        "name": "Whirlwind Vengeance Launcher",
+        "range": 72,
+        "stats": {
+          "A": 6,
+          "S": 8,
+          "AP": -2,
+          "D": 2,
+          "BS": 3
+        },
+        "keywords": [
+          {
+            "keyword_id": "blast",
+            "parameters": {
+              "value": 2
+            }
+          },
+          {
+            "keyword_id": "indirect-fire"
+          }
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    }
+  },
+  {
+    "id": "crushing-feet",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "a6fb63fd-57d0-4d76-8121-2d4201190149"
+      }
+    ],
+    "name": "Crushing Feet",
+    "type": "melee",
+    "profiles": [
+      {
+        "name": "Crushing Feet",
+        "range": "Melee",
+        "stats": {
+          "A": 5,
+          "S": 6,
+          "AP": 0,
+          "D": 1,
+          "WS": 3
+        }
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    }
+  },
+  {
+    "id": "hammerfall-heavy-bolter-array",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "cf49b623-b351-4340-a970-4bc869eed22a"
+      }
+    ],
+    "name": "Hammerfall Heavy Bolter Array",
+    "type": "ranged",
+    "profiles": [
+      {
+        "name": "Hammerfall Heavy Bolter Array",
+        "range": 36,
+        "stats": {
+          "A": 6,
+          "S": 5,
+          "AP": -1,
+          "D": 2,
+          "BS": 4
+        },
+        "keywords": [
+          {
+            "keyword_id": "rapid-fire",
+            "parameters": {
+              "value": 2
+            }
+          },
+          {
+            "keyword_id": "sustained-hits",
+            "parameters": {
+              "value": 1
+            }
+          },
+          {
+            "keyword_id": "twin-linked"
+          }
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    }
+  },
+  {
+    "id": "hammerfall-missile-launcher",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "0320cf9e-395d-42de-9a2d-b1b0b54036d1"
+      }
+    ],
+    "name": "Hammerfall Missile Launcher",
+    "type": "ranged",
+    "profiles": [
+      {
+        "name": "Superfrag",
+        "range": 48,
+        "stats": {
+          "A": 7,
+          "S": 5,
+          "AP": -1,
+          "D": 1,
+          "BS": 4
+        },
+        "keywords": [
+          {
+            "keyword_id": "blast",
+            "parameters": {
+              "value": 1
+            }
+          }
+        ]
+      },
+      {
+        "name": "Superkrak",
+        "range": 48,
+        "stats": {
+          "A": 2,
+          "S": 10,
+          "AP": -2,
+          "D": "D3+3",
+          "BS": 4
+        }
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    }
+  },
+  {
+    "id": "hammerfall-heavy-flamer-array",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "b98558ae-c446-4f50-bf76-9e1da9f15297"
+      }
+    ],
+    "name": "Hammerfall Heavy Flamer Array",
+    "type": "ranged",
+    "profiles": [
+      {
+        "name": "Hammerfall Heavy Flamer Array",
+        "range": 12,
+        "stats": {
+          "A": 6,
+          "S": 5,
+          "AP": -1,
+          "D": 1,
+          "BS": null
+        },
+        "keywords": [
+          {
+            "keyword_id": "blast",
+            "parameters": {
+              "value": 2
+            }
+          },
+          {
+            "keyword_id": "torrent"
+          },
+          {
+            "keyword_id": "twin-linked"
+          }
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    }
+  },
+  {
+    "id": "siege-melta-array",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "276bc872-6daa-444c-8d6c-a427dca6a44f"
+      }
+    ],
+    "name": "Siege Melta Array",
+    "type": "ranged",
+    "profiles": [
+      {
+        "name": "Siege Melta Array",
+        "range": 24,
+        "stats": {
+          "A": 6,
+          "S": 10,
+          "AP": -3,
+          "D": "D3+2",
+          "BS": 3
+        },
+        "keywords": [
+          {
+            "keyword_id": "melta",
+            "parameters": {
+              "value": 3
+            }
+          }
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    }
+  },
+  {
+    "id": "skyreaper-battery",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "e062db1d-8510-4c8b-8287-9a51d2ff6e54"
+      }
+    ],
+    "name": "Skyreaper Battery",
+    "type": "ranged",
+    "profiles": [
+      {
+        "name": "Skyreaper Battery",
+        "range": 48,
+        "stats": {
+          "A": 8,
+          "S": 7,
+          "AP": -1,
+          "D": 2,
+          "BS": 3
+        },
+        "keywords": [
+          {
+            "keyword_id": "anti",
+            "parameters": {
+              "target_keyword": "Fly",
+              "threshold": 4
+            }
+          }
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    }
+  },
+  {
+    "id": "volkite-culverin",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "52c4b878-a120-4bfa-a6ad-0bf76e665d2f"
+      },
+      {
+        "namespace": "mfm",
+        "id": "bbe5582c-f106-4ba5-a0d0-9146a051f12f"
+      }
+    ],
+    "name": "Volkite Culverin",
+    "type": "ranged",
+    "profiles": [
+      {
+        "name": "Volkite Culverin",
+        "range": 36,
+        "stats": {
+          "A": 4,
+          "S": 6,
+          "AP": 0,
+          "D": 2,
+          "BS": 3
+        },
+        "keywords": [
+          {
+            "keyword_id": "devastating-wounds"
+          }
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    }
+  },
+  {
+    "id": "cerberus-neutron-pulse-array",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "c3cc611b-00a6-4005-885e-980f03569de6"
+      }
+    ],
+    "name": "Cerberus Neutron Pulse Array",
+    "type": "ranged",
+    "profiles": [
+      {
+        "name": "Cerberus Neutron Pulse Array",
+        "range": 48,
+        "stats": {
+          "A": 3,
+          "S": 16,
+          "AP": -3,
+          "D": "D3+6",
+          "BS": 3
+        },
+        "keywords": [
+          {
+            "keyword_id": "twin-linked"
+          }
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    }
+  },
+  {
+    "id": "quad-heavy-bolter",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "81fcb82e-98aa-40ab-ae67-e4cc7d3d28b3"
+      }
+    ],
+    "name": "Quad Heavy Bolter",
+    "type": "ranged",
+    "profiles": [
+      {
+        "name": "Quad Heavy Bolter",
+        "range": 36,
+        "stats": {
+          "A": 6,
+          "S": 5,
+          "AP": -1,
+          "D": 2,
+          "BS": 3
+        },
+        "keywords": [
+          {
+            "keyword_id": "heavy"
+          },
+          {
+            "keyword_id": "rapid-fire",
+            "parameters": {
+              "value": 2
+            }
+          },
+          {
+            "keyword_id": "sustained-hits",
+            "parameters": {
+              "value": 1
+            }
+          },
+          {
+            "keyword_id": "twin-linked"
+          }
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    }
+  },
+  {
+    "id": "graviton-cannon",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "94d03e0a-86b8-4f17-b7b2-eb005658204d"
+      }
+    ],
+    "name": "Graviton Cannon",
+    "type": "ranged",
+    "profiles": [
+      {
+        "name": "Graviton Cannon",
+        "range": 36,
+        "stats": {
+          "A": 3,
+          "S": 6,
+          "AP": -2,
+          "D": 2,
+          "BS": 3
+        },
+        "keywords": [
+          {
+            "keyword_id": "anti",
+            "parameters": {
+              "target_keyword": "Vehicle",
+              "threshold": 2
+            }
+          },
+          {
+            "keyword_id": "blast",
+            "parameters": {
+              "value": 2
+            }
+          },
+          {
+            "keyword_id": "heavy"
+          }
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    }
+  },
+  {
+    "id": "quad-launcher",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "f5a8e837-758c-4aba-9e5b-36e617cb72f8"
+      }
+    ],
+    "name": "Quad Launcher",
+    "type": "ranged",
+    "profiles": [
+      {
+        "name": "Shatter Shells",
+        "range": 24,
+        "stats": {
+          "A": 4,
+          "S": 9,
+          "AP": -2,
+          "D": 3,
+          "BS": 3
+        },
+        "keywords": [
+          {
+            "keyword_id": "heavy"
+          }
+        ]
+      },
+      {
+        "name": "Thunderfire Shells",
+        "range": 60,
+        "stats": {
+          "A": "D3+6",
+          "S": 5,
+          "AP": 0,
+          "D": 1,
+          "BS": 3
+        },
+        "keywords": [
+          {
+            "keyword_id": "blast",
+            "parameters": {
+              "value": 1
+            }
+          },
+          {
+            "keyword_id": "heavy"
+          },
+          {
+            "keyword_id": "indirect-fire"
+          }
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    }
+  },
+  {
+    "id": "twin-plasma-gun",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "7090566f-1299-42e9-95b5-2f96989885f8"
+      }
+    ],
+    "name": "Twin Plasma Gun",
+    "type": "ranged",
+    "profiles": [
+      {
+        "name": "Standard",
+        "range": 24,
+        "stats": {
+          "A": 1,
+          "S": 7,
+          "AP": -2,
+          "D": 1,
+          "BS": 3
+        },
+        "keywords": [
+          {
+            "keyword_id": "rapid-fire",
+            "parameters": {
+              "value": 1
+            }
+          },
+          {
+            "keyword_id": "twin-linked"
+          }
+        ]
+      },
+      {
+        "name": "Supercharge",
+        "range": 24,
+        "stats": {
+          "A": 1,
+          "S": 8,
+          "AP": -3,
+          "D": 2,
+          "BS": 3
+        },
+        "keywords": [
+          {
+            "keyword_id": "hazardous"
+          },
+          {
+            "keyword_id": "rapid-fire",
+            "parameters": {
+              "value": 1
+            }
+          },
+          {
+            "keyword_id": "twin-linked"
+          }
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    }
+  },
+  {
+    "id": "twin-boltgun",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "2187a566-c9e9-4346-844a-18d8e0fc12a7"
+      },
+      {
+        "namespace": "mfm",
+        "id": "6e8fb2c9-2c51-41f4-aaba-c1dfa93529b0"
+      }
+    ],
+    "name": "Twin Boltgun",
+    "type": "ranged",
+    "profiles": [
+      {
+        "name": "Twin Boltgun",
+        "range": 24,
+        "stats": {
+          "A": 2,
+          "S": 5,
+          "AP": -1,
+          "D": 1,
+          "BS": 3
+        },
+        "keywords": [
+          {
+            "keyword_id": "rapid-fire",
+            "parameters": {
+              "value": 1
+            }
+          },
+          {
+            "keyword_id": "twin-linked"
+          }
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    }
+  },
+  {
+    "id": "herakles-pattern-autocannon",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "2a51140c-b815-4362-b363-7f562d310c71"
+      }
+    ],
+    "name": "Herakles-pattern Autocannon",
+    "type": "ranged",
+    "profiles": [
+      {
+        "name": "Herakles-pattern Autocannon",
+        "range": 48,
+        "stats": {
+          "A": 6,
+          "S": 9,
+          "AP": -1,
+          "D": 3,
+          "BS": 3
+        },
+        "keywords": [
+          {
+            "keyword_id": "rapid-fire",
+            "parameters": {
+              "value": 2
+            }
+          }
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    }
+  },
+  {
+    "id": "arcus-multi-launcher",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "2fcf085d-cac4-4047-844a-ba7bbb015acd"
+      }
+    ],
+    "name": "Arcus Multi-launcher",
+    "type": "ranged",
+    "profiles": [
+      {
+        "name": "Arcus Multi-launcher",
+        "range": 48,
+        "stats": {
+          "A": 7,
+          "S": 6,
+          "AP": 0,
+          "D": 2,
+          "BS": 3
+        },
+        "keywords": [
+          {
+            "keyword_id": "indirect-fire"
+          }
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    }
+  },
+  {
+    "id": "omega-plasma-array",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "1874367d-f8e3-4ad6-980a-764548d68127"
+      }
+    ],
+    "name": "Omega Plasma Array",
+    "type": "ranged",
+    "profiles": [
+      {
+        "name": "Standard",
+        "range": 36,
+        "stats": {
+          "A": 6,
+          "S": 9,
+          "AP": -3,
+          "D": 2,
+          "BS": 3
+        }
+      },
+      {
+        "name": "Supercharge",
+        "range": 36,
+        "stats": {
+          "A": 6,
+          "S": 10,
+          "AP": -3,
+          "D": 3,
+          "BS": 3
+        },
+        "keywords": [
+          {
+            "keyword_id": "hazardous"
+          }
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    }
+  },
+  {
+    "id": "punisher-rotary-cannon",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "cf1ee9c2-06b6-473d-ac41-1e7e93a96e19"
+      }
+    ],
+    "name": "Punisher Rotary Cannon",
+    "type": "ranged",
+    "profiles": [
+      {
+        "name": "Punisher Rotary Cannon",
+        "range": 36,
+        "stats": {
+          "A": 18,
+          "S": 6,
+          "AP": 0,
+          "D": 1,
+          "BS": 3
+        },
+        "keywords": [
+          {
+            "keyword_id": "devastating-wounds"
+          }
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    }
+  },
+  {
+    "id": "venator-neutron-laser",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "d5bcf56c-dc1d-4d8a-955f-ec606609d1f7"
+      }
+    ],
+    "name": "Venator Neutron Laser",
+    "type": "ranged",
+    "profiles": [
+      {
+        "name": "Venator Neutron Laser",
+        "range": 48,
+        "stats": {
+          "A": 3,
+          "S": 16,
+          "AP": -3,
+          "D": "D3+3",
+          "BS": 3
+        },
+        "keywords": [
+          {
+            "keyword_id": "heavy"
+          }
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    }
+  },
+  {
+    "id": "quad-lascannon",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "593b5474-f8b0-44b7-814f-0546bf887f64"
+      }
+    ],
+    "name": "Quad Lascannon",
+    "type": "ranged",
+    "profiles": [
+      {
+        "name": "Quad Lascannon",
+        "range": 48,
+        "stats": {
+          "A": 4,
+          "S": 12,
+          "AP": -3,
+          "D": "D3+3",
+          "BS": 3
+        }
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    }
+  },
+  {
+    "id": "twin-falchion-volcano-cannon",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "01a01a61-c94b-4165-a4f3-88d01be57928"
+      }
+    ],
+    "name": "Twin Falchion Volcano Cannon",
+    "type": "ranged",
+    "profiles": [
+      {
+        "name": "Twin Falchion Volcano Cannon",
+        "range": 120,
+        "stats": {
+          "A": "D3+1",
+          "S": 24,
+          "AP": -4,
+          "D": 12,
+          "BS": 3
+        },
+        "keywords": [
+          {
+            "keyword_id": "blast",
+            "parameters": {
+              "value": 1
+            }
+          },
+          {
+            "keyword_id": "twin-linked"
+          }
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    }
+  },
+  {
+    "id": "centurion-fists",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "2c9cd2cd-051f-4547-beb2-2c828c3cb7f9"
+      }
+    ],
+    "name": "Centurion Fists",
+    "type": "melee",
+    "profiles": [
+      {
+        "name": "Centurion Fists",
+        "range": "Melee",
+        "stats": {
+          "A": 3,
+          "S": 5,
+          "AP": -1,
+          "D": 2,
+          "WS": 4
+        }
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    }
+  },
+  {
+    "id": "grav-cannon",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "21a5c8d5-4c66-4173-b740-0deb8e3e2888"
+      },
+      {
+        "namespace": "mfm",
+        "id": "cc80f956-2214-4c4f-9237-4bc35ab61b1e"
+      }
+    ],
+    "name": "Grav-cannon",
+    "type": "ranged",
+    "profiles": [
+      {
+        "name": "Grav-cannon",
+        "range": 24,
+        "stats": {
+          "A": 3,
+          "S": 6,
+          "AP": -1,
+          "D": 3,
+          "BS": 3
+        },
+        "keywords": [
+          {
+            "keyword_id": "anti",
+            "parameters": {
+              "target_keyword": "Vehicle",
+              "threshold": 2
+            }
+          }
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    }
+  },
+  {
+    "id": "centurion-missile-launcher",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "f228e014-9689-4f17-97a9-cf39a43265ff"
+      }
+    ],
+    "name": "Centurion Missile Launcher",
+    "type": "ranged",
+    "profiles": [
+      {
+        "name": "Centurion Missile Launcher",
+        "range": 36,
+        "stats": {
+          "A": 2,
+          "S": 9,
+          "AP": -2,
+          "D": 3,
+          "BS": 3
+        },
+        "keywords": [
+          {
+            "keyword_id": "blast",
+            "parameters": {
+              "value": 1
+            }
+          }
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    }
+  },
+  {
+    "id": "tarantula-air-defence-missiles",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "170e4978-9ff8-4dc5-a2a7-e3147c468957"
+      }
+    ],
+    "name": "Tarantula Air Defence Missiles",
+    "type": "ranged",
+    "profiles": [
+      {
+        "name": "Tarantula Air Defence Missiles",
+        "range": 48,
+        "stats": {
+          "A": 3,
+          "S": 7,
+          "AP": -1,
+          "D": 1,
+          "BS": 4
+        },
+        "keywords": [
+          {
+            "keyword_id": "anti",
+            "parameters": {
+              "target_keyword": "Fly",
+              "threshold": 2
+            }
+          },
+          {
+            "keyword_id": "blast",
+            "parameters": {
+              "value": 2
+            }
+          }
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    }
+  },
+  {
+    "id": "termite-drill",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "7170d06d-b05d-4380-bb98-bbacd5725f5f"
+      }
+    ],
+    "name": "Termite Drill",
+    "type": "melee",
+    "profiles": [
+      {
+        "name": "Termite Drill",
+        "range": "Melee",
+        "stats": {
+          "A": 6,
+          "S": 14,
+          "AP": -2,
+          "D": "D3+3",
+          "WS": 4
+        }
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    }
+  },
+  {
+    "id": "terrax-melta-cutter",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "56f298ec-fa1d-4ca5-a710-be25ea54c486"
+      }
+    ],
+    "name": "Terrax Melta Cutter",
+    "type": "ranged",
+    "profiles": [
+      {
+        "name": "Terrax Melta Cutter",
+        "range": 12,
+        "stats": {
+          "A": 5,
+          "S": 9,
+          "AP": -3,
+          "D": "D3+2",
+          "BS": 3
+        },
+        "keywords": [
+          {
+            "keyword_id": "melta",
+            "parameters": {
+              "value": 2
+            }
+          }
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    }
+  },
+  {
+    "id": "twin-volkite-charger",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "37860062-fadb-4b22-b4ad-f41f46dc2ee2"
+      }
+    ],
+    "name": "Twin Volkite Charger",
+    "type": "ranged",
+    "profiles": [
+      {
+        "name": "Twin Volkite Charger",
+        "range": 18,
+        "stats": {
+          "A": 2,
+          "S": 5,
+          "AP": 0,
+          "D": 2,
+          "BS": 3
+        },
+        "keywords": [
+          {
+            "keyword_id": "devastating-wounds"
+          },
+          {
+            "keyword_id": "twin-linked"
+          }
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    }
+  },
+  {
+    "id": "dreadhammer-siege-cannon",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "1043fb10-52a4-4854-9954-0bbb0eba98ee"
+      }
+    ],
+    "name": "Dreadhammer Siege Cannon",
+    "type": "ranged",
+    "profiles": [
+      {
+        "name": "Dreadhammer Siege Cannon",
+        "range": 24,
+        "stats": {
+          "A": "D6+6",
+          "S": 14,
+          "AP": -3,
+          "D": "D3+3",
+          "BS": 3
+        },
+        "keywords": [
+          {
+            "keyword_id": "blast",
+            "parameters": {
+              "value": 1
+            }
+          }
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    }
+  },
+  {
+    "id": "heirloom-weapon",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "43536da3-536f-4864-b79d-4620a511319a"
+      }
+    ],
+    "name": "Heirloom Weapon",
+    "type": "melee",
+    "profiles": [
+      {
+        "name": "Heirloom Weapon",
+        "range": "Melee",
+        "stats": {
+          "A": 4,
+          "S": 5,
+          "AP": -2,
+          "D": 1,
+          "WS": 3
+        }
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    }
+  },
+  {
+    "id": "volkite-caliver",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "15b80820-af65-48b1-bc7c-086b1dd502f6"
+      }
+    ],
+    "name": "Volkite Caliver",
+    "type": "ranged",
+    "profiles": [
+      {
+        "name": "Volkite Caliver",
+        "range": 24,
+        "stats": {
+          "A": 2,
+          "S": 5,
+          "AP": 0,
+          "D": 2,
+          "BS": 3
+        },
+        "keywords": [
+          {
+            "keyword_id": "devastating-wounds"
+          }
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    }
+  },
+  {
+    "id": "melta-blast-gun",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "7416b3bd-f14f-4101-9530-de984f650772"
+      }
+    ],
+    "name": "Melta Blast-gun",
+    "type": "ranged",
+    "profiles": [
+      {
+        "name": "Melta Blast-gun",
+        "range": 24,
+        "stats": {
+          "A": 4,
+          "S": 12,
+          "AP": -3,
+          "D": "D3+2",
+          "BS": 3
+        },
+        "keywords": [
+          {
+            "keyword_id": "melta",
+            "parameters": {
+              "value": 3
+            }
+          }
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    }
+  },
+  {
+    "id": "volkite-cardanelle",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "47ed4764-fc16-4776-bfca-b6cbb3b11c02"
+      }
+    ],
+    "name": "Volkite Cardanelle",
+    "type": "ranged",
+    "profiles": [
+      {
+        "name": "Volkite Cardanelle",
+        "range": 36,
+        "stats": {
+          "A": 9,
+          "S": 9,
+          "AP": 0,
+          "D": 3,
+          "BS": 3
+        },
+        "keywords": [
+          {
+            "keyword_id": "devastating-wounds"
+          }
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    }
+  },
+  {
+    "id": "kratos-battle-cannon",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "eccf440a-0c09-46f1-9a58-5e16a2732218"
+      }
+    ],
+    "name": "Kratos Battle Cannon",
+    "type": "ranged",
+    "profiles": [
+      {
+        "name": "Blast",
+        "range": 36,
+        "stats": {
+          "A": "D3+3",
+          "S": 10,
+          "AP": -1,
+          "D": 3,
+          "BS": 3
+        },
+        "keywords": [
+          {
+            "keyword_id": "blast",
+            "parameters": {
+              "value": 2
+            }
+          }
+        ]
+      },
+      {
+        "name": "Piercing",
+        "range": 36,
+        "stats": {
+          "A": 1,
+          "S": 18,
+          "AP": -4,
+          "D": "D3+6",
+          "BS": 3
+        },
+        "keywords": [
+          {
+            "keyword_id": "heavy"
+          }
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    }
+  },
+  {
+    "id": "armoured-hull-rapier-carrier",
+    "name": "Armoured hull",
+    "type": "melee",
+    "profiles": [
+      {
+        "name": "Armoured Hull",
+        "range": "Melee",
+        "stats": {
+          "A": 2,
+          "S": 4,
+          "AP": 0,
+          "D": 1,
+          "WS": 3
+        },
+        "keywords": []
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "external_refs": [
+      {
+        "namespace": "bsdata",
+        "id": "9a9f-9447-f5be-e51d"
+      },
+      {
+        "namespace": "bsdata",
+        "id": "a879-624d-42ab-2b43"
+      },
+      {
+        "namespace": "bsdata",
+        "id": "ac7-5c12-7450-c36d"
+      },
+      {
+        "namespace": "bsdata",
+        "id": "f483-c541-62c8-5a49"
+      },
+      {
+        "namespace": "mfm",
+        "id": "3fb8f047-b5d7-41cf-b4c8-26ddd50e3f86"
+      },
+      {
+        "namespace": "mfm",
+        "id": "44644bdd-157a-4ab3-8427-04832ffe0bde"
+      },
+      {
+        "namespace": "mfm",
+        "id": "47ce7e16-affe-4c0e-ae78-8f0d8ac99784"
+      },
+      {
+        "namespace": "mfm",
+        "id": "6fdec1e2-5f11-411d-85fc-cb5e1aca6dc2"
+      },
+      {
+        "namespace": "mfm",
+        "id": "86fa5e34-6199-4efa-a9c8-844feecc489a"
+      },
+      {
+        "namespace": "mfm",
+        "id": "a30bdfc4-b4e1-414c-b724-5ffdcb7ed674"
+      },
+      {
+        "namespace": "mfm",
+        "id": "b52d41b3-71d6-4850-a6bd-28d7efc4d656"
+      },
+      {
+        "namespace": "mfm",
+        "id": "c6ca740a-ff03-47ea-9882-8bb671ed1754"
+      },
+      {
+        "namespace": "mfm",
+        "id": "f1b5cf91-50eb-4667-97f5-99057599333e"
+      }
+    ]
+  },
+  {
+    "id": "armoured-hull-stormraven-gunship",
+    "name": "Armoured hull",
+    "type": "melee",
+    "profiles": [
+      {
+        "name": "Armoured Hull",
+        "range": "Melee",
+        "stats": {
+          "A": 6,
+          "S": 8,
+          "AP": 0,
+          "D": 1,
+          "WS": 4
+        },
+        "keywords": []
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "external_refs": [
+      {
+        "namespace": "bsdata",
+        "id": "9a9f-9447-f5be-e51d"
+      },
+      {
+        "namespace": "bsdata",
+        "id": "a879-624d-42ab-2b43"
+      },
+      {
+        "namespace": "bsdata",
+        "id": "ac7-5c12-7450-c36d"
+      },
+      {
+        "namespace": "bsdata",
+        "id": "f483-c541-62c8-5a49"
+      },
+      {
+        "namespace": "mfm",
+        "id": "3fb8f047-b5d7-41cf-b4c8-26ddd50e3f86"
+      },
+      {
+        "namespace": "mfm",
+        "id": "47ce7e16-affe-4c0e-ae78-8f0d8ac99784"
+      },
+      {
+        "namespace": "mfm",
+        "id": "4e91cb25-4fe7-4fe8-a677-7b9a5da85463"
+      },
+      {
+        "namespace": "mfm",
+        "id": "6fdec1e2-5f11-411d-85fc-cb5e1aca6dc2"
+      },
+      {
+        "namespace": "mfm",
+        "id": "86fa5e34-6199-4efa-a9c8-844feecc489a"
+      },
+      {
+        "namespace": "mfm",
+        "id": "a30bdfc4-b4e1-414c-b724-5ffdcb7ed674"
+      },
+      {
+        "namespace": "mfm",
+        "id": "b52d41b3-71d6-4850-a6bd-28d7efc4d656"
+      },
+      {
+        "namespace": "mfm",
+        "id": "c6ca740a-ff03-47ea-9882-8bb671ed1754"
+      },
+      {
+        "namespace": "mfm",
+        "id": "f1b5cf91-50eb-4667-97f5-99057599333e"
+      }
+    ]
+  },
+  {
+    "id": "armoured-hull-tarantula-air-defence-battery",
+    "name": "Armoured hull",
+    "type": "melee",
+    "profiles": [
+      {
+        "name": "Armoured Hull",
+        "range": "Melee",
+        "stats": {
+          "A": 1,
+          "S": 4,
+          "AP": 0,
+          "D": 1,
+          "WS": 4
+        },
+        "keywords": []
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "external_refs": [
+      {
+        "namespace": "bsdata",
+        "id": "9a9f-9447-f5be-e51d"
+      },
+      {
+        "namespace": "bsdata",
+        "id": "a879-624d-42ab-2b43"
+      },
+      {
+        "namespace": "bsdata",
+        "id": "ac7-5c12-7450-c36d"
+      },
+      {
+        "namespace": "bsdata",
+        "id": "f483-c541-62c8-5a49"
+      },
+      {
+        "namespace": "mfm",
+        "id": "3e242d10-b8a1-4e59-a8b7-b76d2374fe4d"
+      },
+      {
+        "namespace": "mfm",
+        "id": "3fb8f047-b5d7-41cf-b4c8-26ddd50e3f86"
+      },
+      {
+        "namespace": "mfm",
+        "id": "47ce7e16-affe-4c0e-ae78-8f0d8ac99784"
+      },
+      {
+        "namespace": "mfm",
+        "id": "6fdec1e2-5f11-411d-85fc-cb5e1aca6dc2"
+      },
+      {
+        "namespace": "mfm",
+        "id": "86fa5e34-6199-4efa-a9c8-844feecc489a"
+      },
+      {
+        "namespace": "mfm",
+        "id": "a30bdfc4-b4e1-414c-b724-5ffdcb7ed674"
+      },
+      {
+        "namespace": "mfm",
+        "id": "b52d41b3-71d6-4850-a6bd-28d7efc4d656"
+      },
+      {
+        "namespace": "mfm",
+        "id": "c6ca740a-ff03-47ea-9882-8bb671ed1754"
+      },
+      {
+        "namespace": "mfm",
+        "id": "f1b5cf91-50eb-4667-97f5-99057599333e"
+      }
+    ]
+  },
+  {
+    "id": "armoured-hull-tarantula-sentry-battery",
+    "name": "Armoured hull",
+    "type": "melee",
+    "profiles": [
+      {
+        "name": "Armoured Hull",
+        "range": "Melee",
+        "stats": {
+          "A": 1,
+          "S": 3,
+          "AP": 0,
+          "D": 1,
+          "WS": 6
+        },
+        "keywords": []
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "external_refs": [
+      {
+        "namespace": "bsdata",
+        "id": "9a9f-9447-f5be-e51d"
+      },
+      {
+        "namespace": "bsdata",
+        "id": "a879-624d-42ab-2b43"
+      },
+      {
+        "namespace": "bsdata",
+        "id": "ac7-5c12-7450-c36d"
+      },
+      {
+        "namespace": "bsdata",
+        "id": "f483-c541-62c8-5a49"
+      },
+      {
+        "namespace": "mfm",
+        "id": "3fb8f047-b5d7-41cf-b4c8-26ddd50e3f86"
+      },
+      {
+        "namespace": "mfm",
+        "id": "47ce7e16-affe-4c0e-ae78-8f0d8ac99784"
+      },
+      {
+        "namespace": "mfm",
+        "id": "6fdec1e2-5f11-411d-85fc-cb5e1aca6dc2"
+      },
+      {
+        "namespace": "mfm",
+        "id": "742b1485-a09e-4fc7-bcdb-f5dae4176658"
+      },
+      {
+        "namespace": "mfm",
+        "id": "86fa5e34-6199-4efa-a9c8-844feecc489a"
+      },
+      {
+        "namespace": "mfm",
+        "id": "a30bdfc4-b4e1-414c-b724-5ffdcb7ed674"
+      },
+      {
+        "namespace": "mfm",
+        "id": "b52d41b3-71d6-4850-a6bd-28d7efc4d656"
+      },
+      {
+        "namespace": "mfm",
+        "id": "c6ca740a-ff03-47ea-9882-8bb671ed1754"
+      },
+      {
+        "namespace": "mfm",
+        "id": "f1b5cf91-50eb-4667-97f5-99057599333e"
+      }
+    ]
+  },
+  {
+    "id": "armoured-tracks-predator-annihilator",
+    "name": "Armoured tracks",
+    "type": "melee",
+    "profiles": [
+      {
+        "name": "Armoured Tracks",
+        "range": "Melee",
+        "stats": {
+          "A": 3,
+          "S": 6,
+          "AP": 0,
+          "D": 1,
+          "WS": 4
+        },
+        "keywords": []
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "external_refs": [
+      {
+        "namespace": "bsdata",
+        "id": "eaa5-a41b-9e59-a5f3"
+      },
+      {
+        "namespace": "mfm",
+        "id": "04af305e-e6aa-4340-9081-804284d429b0"
+      },
+      {
+        "namespace": "mfm",
+        "id": "17145bae-41b1-429d-bc6d-40954d77afde"
+      },
+      {
+        "namespace": "mfm",
+        "id": "331131f0-bc5f-4c39-b857-8cbb8ccc56b7"
+      },
+      {
+        "namespace": "mfm",
+        "id": "57ccf0e9-70b8-4e71-9aa6-f0ee7d657728"
+      },
+      {
+        "namespace": "mfm",
+        "id": "680262b7-e9b7-40a6-8f5d-075a0fcfc076"
+      },
+      {
+        "namespace": "mfm",
+        "id": "8dd1a086-16e2-4786-89ae-239a61ec2c25"
+      },
+      {
+        "namespace": "mfm",
+        "id": "8fea645b-6990-4ee6-a6d8-c735deb0c126"
+      },
+      {
+        "namespace": "mfm",
+        "id": "97fadcc6-6a5c-4bd5-bd90-bd881abd5a39"
+      },
+      {
+        "namespace": "mfm",
+        "id": "a74254dd-b739-4445-8354-041f2b1a5360"
+      },
+      {
+        "namespace": "mfm",
+        "id": "c1055c81-3a9f-4916-9f02-8bc1eabd31a1"
+      },
+      {
+        "namespace": "mfm",
+        "id": "f8ea9db0-f744-4784-9d52-433b7d8da978"
+      }
+    ]
+  },
+  {
+    "id": "armoured-tracks-predator-destructor",
+    "name": "Armoured tracks",
+    "type": "melee",
+    "profiles": [
+      {
+        "name": "Armoured Tracks",
+        "range": "Melee",
+        "stats": {
+          "A": 3,
+          "S": 6,
+          "AP": 0,
+          "D": 1,
+          "WS": 4
+        },
+        "keywords": []
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "external_refs": [
+      {
+        "namespace": "bsdata",
+        "id": "eaa5-a41b-9e59-a5f3"
+      },
+      {
+        "namespace": "mfm",
+        "id": "04af305e-e6aa-4340-9081-804284d429b0"
+      },
+      {
+        "namespace": "mfm",
+        "id": "17145bae-41b1-429d-bc6d-40954d77afde"
+      },
+      {
+        "namespace": "mfm",
+        "id": "331131f0-bc5f-4c39-b857-8cbb8ccc56b7"
+      },
+      {
+        "namespace": "mfm",
+        "id": "57ccf0e9-70b8-4e71-9aa6-f0ee7d657728"
+      },
+      {
+        "namespace": "mfm",
+        "id": "680262b7-e9b7-40a6-8f5d-075a0fcfc076"
+      },
+      {
+        "namespace": "mfm",
+        "id": "8dd1a086-16e2-4786-89ae-239a61ec2c25"
+      },
+      {
+        "namespace": "mfm",
+        "id": "8fea645b-6990-4ee6-a6d8-c735deb0c126"
+      },
+      {
+        "namespace": "mfm",
+        "id": "97fadcc6-6a5c-4bd5-bd90-bd881abd5a39"
+      },
+      {
+        "namespace": "mfm",
+        "id": "a74254dd-b739-4445-8354-041f2b1a5360"
+      },
+      {
+        "namespace": "mfm",
+        "id": "abd2ab9e-bd61-4fad-b14e-79e2b9fab695"
+      },
+      {
+        "namespace": "mfm",
+        "id": "c1055c81-3a9f-4916-9f02-8bc1eabd31a1"
+      },
+      {
+        "namespace": "mfm",
+        "id": "f8ea9db0-f744-4784-9d52-433b7d8da978"
+      }
+    ]
+  },
+  {
+    "id": "armoured-tracks-relic-razorback",
+    "name": "Armoured tracks",
+    "type": "melee",
+    "profiles": [
+      {
+        "name": "Armoured Tracks",
+        "range": "Melee",
+        "stats": {
+          "A": 3,
+          "S": 6,
+          "AP": 0,
+          "D": 1,
+          "WS": 4
+        },
+        "keywords": []
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "external_refs": [
+      {
+        "namespace": "bsdata",
+        "id": "eaa5-a41b-9e59-a5f3"
+      },
+      {
+        "namespace": "mfm",
+        "id": "04af305e-e6aa-4340-9081-804284d429b0"
+      },
+      {
+        "namespace": "mfm",
+        "id": "17145bae-41b1-429d-bc6d-40954d77afde"
+      },
+      {
+        "namespace": "mfm",
+        "id": "331131f0-bc5f-4c39-b857-8cbb8ccc56b7"
+      },
+      {
+        "namespace": "mfm",
+        "id": "57ccf0e9-70b8-4e71-9aa6-f0ee7d657728"
+      },
+      {
+        "namespace": "mfm",
+        "id": "680262b7-e9b7-40a6-8f5d-075a0fcfc076"
+      },
+      {
+        "namespace": "mfm",
+        "id": "8dd1a086-16e2-4786-89ae-239a61ec2c25"
+      },
+      {
+        "namespace": "mfm",
+        "id": "8fea645b-6990-4ee6-a6d8-c735deb0c126"
+      },
+      {
+        "namespace": "mfm",
+        "id": "97fadcc6-6a5c-4bd5-bd90-bd881abd5a39"
+      },
+      {
+        "namespace": "mfm",
+        "id": "a74254dd-b739-4445-8354-041f2b1a5360"
+      },
+      {
+        "namespace": "mfm",
+        "id": "c1055c81-3a9f-4916-9f02-8bc1eabd31a1"
+      },
+      {
+        "namespace": "mfm",
+        "id": "c44285f0-314a-4df6-802a-42afedf45f1b"
+      },
+      {
+        "namespace": "mfm",
+        "id": "f8ea9db0-f744-4784-9d52-433b7d8da978"
+      }
+    ]
+  },
+  {
+    "id": "armoured-tracks-rhino-primaris",
+    "name": "Armoured tracks",
+    "type": "melee",
+    "profiles": [
+      {
+        "name": "Armoured Tracks",
+        "range": "Melee",
+        "stats": {
+          "A": 3,
+          "S": 6,
+          "AP": 0,
+          "D": 1,
+          "WS": 4
+        },
+        "keywords": []
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "external_refs": [
+      {
+        "namespace": "bsdata",
+        "id": "eaa5-a41b-9e59-a5f3"
+      },
+      {
+        "namespace": "mfm",
+        "id": "04af305e-e6aa-4340-9081-804284d429b0"
+      },
+      {
+        "namespace": "mfm",
+        "id": "17145bae-41b1-429d-bc6d-40954d77afde"
+      },
+      {
+        "namespace": "mfm",
+        "id": "331131f0-bc5f-4c39-b857-8cbb8ccc56b7"
+      },
+      {
+        "namespace": "mfm",
+        "id": "57ccf0e9-70b8-4e71-9aa6-f0ee7d657728"
+      },
+      {
+        "namespace": "mfm",
+        "id": "680262b7-e9b7-40a6-8f5d-075a0fcfc076"
+      },
+      {
+        "namespace": "mfm",
+        "id": "8dd1a086-16e2-4786-89ae-239a61ec2c25"
+      },
+      {
+        "namespace": "mfm",
+        "id": "8fea645b-6990-4ee6-a6d8-c735deb0c126"
+      },
+      {
+        "namespace": "mfm",
+        "id": "97fadcc6-6a5c-4bd5-bd90-bd881abd5a39"
+      },
+      {
+        "namespace": "mfm",
+        "id": "a74254dd-b739-4445-8354-041f2b1a5360"
+      },
+      {
+        "namespace": "mfm",
+        "id": "ae50dbe0-5061-4e08-964b-f337fdb8a69d"
+      },
+      {
+        "namespace": "mfm",
+        "id": "c1055c81-3a9f-4916-9f02-8bc1eabd31a1"
+      },
+      {
+        "namespace": "mfm",
+        "id": "f8ea9db0-f744-4784-9d52-433b7d8da978"
+      }
+    ]
+  },
+  {
+    "id": "armoured-tracks-vindicator",
+    "name": "Armoured tracks",
+    "type": "melee",
+    "profiles": [
+      {
+        "name": "Armoured Tracks",
+        "range": "Melee",
+        "stats": {
+          "A": 3,
+          "S": 6,
+          "AP": 0,
+          "D": 1,
+          "WS": 4
+        },
+        "keywords": []
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "external_refs": [
+      {
+        "namespace": "bsdata",
+        "id": "eaa5-a41b-9e59-a5f3"
+      },
+      {
+        "namespace": "mfm",
+        "id": "04af305e-e6aa-4340-9081-804284d429b0"
+      },
+      {
+        "namespace": "mfm",
+        "id": "17145bae-41b1-429d-bc6d-40954d77afde"
+      },
+      {
+        "namespace": "mfm",
+        "id": "331131f0-bc5f-4c39-b857-8cbb8ccc56b7"
+      },
+      {
+        "namespace": "mfm",
+        "id": "57ccf0e9-70b8-4e71-9aa6-f0ee7d657728"
+      },
+      {
+        "namespace": "mfm",
+        "id": "680262b7-e9b7-40a6-8f5d-075a0fcfc076"
+      },
+      {
+        "namespace": "mfm",
+        "id": "8dd1a086-16e2-4786-89ae-239a61ec2c25"
+      },
+      {
+        "namespace": "mfm",
+        "id": "8fea645b-6990-4ee6-a6d8-c735deb0c126"
+      },
+      {
+        "namespace": "mfm",
+        "id": "97fadcc6-6a5c-4bd5-bd90-bd881abd5a39"
+      },
+      {
+        "namespace": "mfm",
+        "id": "a74254dd-b739-4445-8354-041f2b1a5360"
+      },
+      {
+        "namespace": "mfm",
+        "id": "c1055c81-3a9f-4916-9f02-8bc1eabd31a1"
+      },
+      {
+        "namespace": "mfm",
+        "id": "e16deb88-dded-41a1-8eee-12a4402dd18d"
+      },
+      {
+        "namespace": "mfm",
+        "id": "f8ea9db0-f744-4784-9d52-433b7d8da978"
+      }
+    ]
+  },
+  {
+    "id": "armoured-tracks-whirlwind",
+    "name": "Armoured tracks",
+    "type": "melee",
+    "profiles": [
+      {
+        "name": "Armoured Tracks",
+        "range": "Melee",
+        "stats": {
+          "A": 3,
+          "S": 6,
+          "AP": 0,
+          "D": 1,
+          "WS": 4
+        },
+        "keywords": []
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "external_refs": [
+      {
+        "namespace": "bsdata",
+        "id": "eaa5-a41b-9e59-a5f3"
+      },
+      {
+        "namespace": "mfm",
+        "id": "04af305e-e6aa-4340-9081-804284d429b0"
+      },
+      {
+        "namespace": "mfm",
+        "id": "17145bae-41b1-429d-bc6d-40954d77afde"
+      },
+      {
+        "namespace": "mfm",
+        "id": "331131f0-bc5f-4c39-b857-8cbb8ccc56b7"
+      },
+      {
+        "namespace": "mfm",
+        "id": "57ccf0e9-70b8-4e71-9aa6-f0ee7d657728"
+      },
+      {
+        "namespace": "mfm",
+        "id": "680262b7-e9b7-40a6-8f5d-075a0fcfc076"
+      },
+      {
+        "namespace": "mfm",
+        "id": "8dd1a086-16e2-4786-89ae-239a61ec2c25"
+      },
+      {
+        "namespace": "mfm",
+        "id": "8fea645b-6990-4ee6-a6d8-c735deb0c126"
+      },
+      {
+        "namespace": "mfm",
+        "id": "97fadcc6-6a5c-4bd5-bd90-bd881abd5a39"
+      },
+      {
+        "namespace": "mfm",
+        "id": "a74254dd-b739-4445-8354-041f2b1a5360"
+      },
+      {
+        "namespace": "mfm",
+        "id": "bc943186-22bc-4ba7-bf82-259e2e4163a1"
+      },
+      {
+        "namespace": "mfm",
+        "id": "c1055c81-3a9f-4916-9f02-8bc1eabd31a1"
+      },
+      {
+        "namespace": "mfm",
+        "id": "f8ea9db0-f744-4784-9d52-433b7d8da978"
+      }
+    ]
+  },
+  {
+    "id": "chainsword-scout-bike-squad",
+    "name": "Chainsword",
+    "type": "melee",
+    "profiles": [
+      {
+        "name": "Chainsword",
+        "range": "Melee",
+        "stats": {
+          "A": 4,
+          "S": 4,
+          "AP": -1,
+          "D": 1,
+          "WS": 3
+        },
+        "keywords": []
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "36fdf11b-a32c-4339-8bee-918aa28d476e"
+      },
+      {
+        "namespace": "mfm",
+        "id": "52e10068-476d-42d2-8934-95c22bbdafc9"
+      },
+      {
+        "namespace": "mfm",
+        "id": "54533b13-8232-4eb3-9820-34881ab4fea2"
+      },
+      {
+        "namespace": "mfm",
+        "id": "6d579185-b4ab-40b9-8419-80c77498a2d9"
+      },
+      {
+        "namespace": "mfm",
+        "id": "7c42fe18-2233-4ae4-bf34-504232a1b61e"
+      },
+      {
+        "namespace": "mfm",
+        "id": "907f5e53-3aea-4588-b1c6-1abeff95a84d"
+      },
+      {
+        "namespace": "mfm",
+        "id": "9af7e4a1-e568-4012-b69a-7cc5af2a1972"
+      },
+      {
+        "namespace": "mfm",
+        "id": "c14b389b-80d8-48e9-a3e6-6133d23d06c1"
+      },
+      {
+        "namespace": "mfm",
+        "id": "c5c22cc0-ed09-487c-8b4a-2d6bcf85abad"
+      },
+      {
+        "namespace": "mfm",
+        "id": "e3641daa-426c-446c-a136-37bac3075200"
+      },
+      {
+        "namespace": "mfm",
+        "id": "e6620576-5f82-4aa5-8bdd-a9b24f76984b"
+      }
+    ]
+  },
+  {
+    "id": "combi-weapon-kratos",
+    "name": "Combi-weapon",
+    "type": "ranged",
+    "profiles": [
+      {
+        "name": "Damnatus",
+        "range": 12,
+        "stats": {
+          "A": 1,
+          "S": 9,
+          "AP": -3,
+          "D": "D3+2",
+          "BS": 3
+        },
+        "keywords": [
+          {
+            "keyword_id": "melta",
+            "parameters": {
+              "value": 2
+            }
+          }
+        ]
+      },
+      {
+        "name": "Infernus",
+        "range": 12,
+        "stats": {
+          "A": 3,
+          "S": 4,
+          "AP": 0,
+          "D": 1,
+          "BS": null
+        },
+        "keywords": [
+          {
+            "keyword_id": "blast",
+            "parameters": {
+              "value": 1
+            }
+          },
+          {
+            "keyword_id": "torrent"
+          }
+        ]
+      },
+      {
+        "name": "Purgatus",
+        "range": 24,
+        "stats": {
+          "A": 2,
+          "S": 7,
+          "AP": -2,
+          "D": 2,
+          "BS": 3
+        },
+        "keywords": []
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "external_refs": [
+      {
+        "namespace": "bsdata",
+        "id": "242a-5001-f4ff-cd49"
+      },
+      {
+        "namespace": "bsdata",
+        "id": "2c13-8cdd-f66b-bcae"
+      },
+      {
+        "namespace": "mfm",
+        "id": "36e0da98-7fbb-4c15-af27-b51383871e87"
+      },
+      {
+        "namespace": "mfm",
+        "id": "38bf7b31-186c-4e3e-8bcb-622d402fcf18"
+      },
+      {
+        "namespace": "mfm",
+        "id": "84151eb1-d578-4f1b-be00-4e94fc6e15ed"
+      },
+      {
+        "namespace": "mfm",
+        "id": "9c7c835e-2ad9-4c5f-a6fb-52f832398352"
+      },
+      {
+        "namespace": "mfm",
+        "id": "dfa9f17c-06a2-4a75-bcb7-338b96ff1c40"
+      }
+    ]
+  },
+  {
+    "id": "combi-weapon-land-raider-excelsior",
+    "name": "Combi-weapon",
+    "type": "ranged",
+    "profiles": [
+      {
+        "name": "Damnatus",
+        "range": 12,
+        "stats": {
+          "A": 1,
+          "S": 9,
+          "AP": -3,
+          "D": "D3+2",
+          "BS": 3
+        },
+        "keywords": [
+          {
+            "keyword_id": "melta",
+            "parameters": {
+              "value": 2
+            }
+          }
+        ]
+      },
+      {
+        "name": "Infernus",
+        "range": 12,
+        "stats": {
+          "A": 3,
+          "S": 4,
+          "AP": 0,
+          "D": 1,
+          "BS": null
+        },
+        "keywords": [
+          {
+            "keyword_id": "blast",
+            "parameters": {
+              "value": 1
+            }
+          },
+          {
+            "keyword_id": "torrent"
+          }
+        ]
+      },
+      {
+        "name": "Purgatus",
+        "range": 24,
+        "stats": {
+          "A": 2,
+          "S": 7,
+          "AP": -2,
+          "D": 2,
+          "BS": 3
+        },
+        "keywords": []
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "external_refs": [
+      {
+        "namespace": "bsdata",
+        "id": "242a-5001-f4ff-cd49"
+      },
+      {
+        "namespace": "bsdata",
+        "id": "2c13-8cdd-f66b-bcae"
+      },
+      {
+        "namespace": "mfm",
+        "id": "1170ce59-8757-44db-84f7-473f47630cb4"
+      },
+      {
+        "namespace": "mfm",
+        "id": "36e0da98-7fbb-4c15-af27-b51383871e87"
+      },
+      {
+        "namespace": "mfm",
+        "id": "38bf7b31-186c-4e3e-8bcb-622d402fcf18"
+      },
+      {
+        "namespace": "mfm",
+        "id": "84151eb1-d578-4f1b-be00-4e94fc6e15ed"
+      },
+      {
+        "namespace": "mfm",
+        "id": "9c7c835e-2ad9-4c5f-a6fb-52f832398352"
+      },
+      {
+        "namespace": "mfm",
+        "id": "dfa9f17c-06a2-4a75-bcb7-338b96ff1c40"
+      }
+    ]
+  },
+  {
+    "id": "combi-weapon-scout-bike-squad",
+    "name": "Combi-weapon",
+    "type": "ranged",
+    "profiles": [
+      {
+        "name": "Damnatus",
+        "range": 12,
+        "stats": {
+          "A": 1,
+          "S": 9,
+          "AP": -3,
+          "D": "D3+2",
+          "BS": 3
+        },
+        "keywords": [
+          {
+            "keyword_id": "melta",
+            "parameters": {
+              "value": 2
+            }
+          }
+        ]
+      },
+      {
+        "name": "Infernus",
+        "range": 12,
+        "stats": {
+          "A": 3,
+          "S": 4,
+          "AP": 0,
+          "D": 1,
+          "BS": null
+        },
+        "keywords": [
+          {
+            "keyword_id": "blast",
+            "parameters": {
+              "value": 1
+            }
+          },
+          {
+            "keyword_id": "torrent"
+          }
+        ]
+      },
+      {
+        "name": "Purgatus",
+        "range": 24,
+        "stats": {
+          "A": 2,
+          "S": 7,
+          "AP": -2,
+          "D": 2,
+          "BS": 3
+        },
+        "keywords": []
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "external_refs": [
+      {
+        "namespace": "bsdata",
+        "id": "242a-5001-f4ff-cd49"
+      },
+      {
+        "namespace": "bsdata",
+        "id": "2c13-8cdd-f66b-bcae"
+      },
+      {
+        "namespace": "mfm",
+        "id": "36e0da98-7fbb-4c15-af27-b51383871e87"
+      },
+      {
+        "namespace": "mfm",
+        "id": "38bf7b31-186c-4e3e-8bcb-622d402fcf18"
+      },
+      {
+        "namespace": "mfm",
+        "id": "84151eb1-d578-4f1b-be00-4e94fc6e15ed"
+      },
+      {
+        "namespace": "mfm",
+        "id": "87d48349-b445-4ed6-83f7-0718cc9cd8fa"
+      },
+      {
+        "namespace": "mfm",
+        "id": "9c7c835e-2ad9-4c5f-a6fb-52f832398352"
+      },
+      {
+        "namespace": "mfm",
+        "id": "dfa9f17c-06a2-4a75-bcb7-338b96ff1c40"
+      }
+    ]
+  },
+  {
+    "id": "combi-weapon-terrax-pattern-termite",
+    "name": "Combi-weapon",
+    "type": "ranged",
+    "profiles": [
+      {
+        "name": "Damnatus",
+        "range": 12,
+        "stats": {
+          "A": 1,
+          "S": 9,
+          "AP": -3,
+          "D": "D3+2",
+          "BS": 3
+        },
+        "keywords": [
+          {
+            "keyword_id": "melta",
+            "parameters": {
+              "value": 2
+            }
+          }
+        ]
+      },
+      {
+        "name": "Infernus",
+        "range": 12,
+        "stats": {
+          "A": 3,
+          "S": 4,
+          "AP": 0,
+          "D": 1,
+          "BS": null
+        },
+        "keywords": [
+          {
+            "keyword_id": "blast",
+            "parameters": {
+              "value": 1
+            }
+          },
+          {
+            "keyword_id": "torrent"
+          }
+        ]
+      },
+      {
+        "name": "Purgatus",
+        "range": 24,
+        "stats": {
+          "A": 2,
+          "S": 7,
+          "AP": -2,
+          "D": 2,
+          "BS": 3
+        },
+        "keywords": []
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "external_refs": [
+      {
+        "namespace": "bsdata",
+        "id": "242a-5001-f4ff-cd49"
+      },
+      {
+        "namespace": "bsdata",
+        "id": "2c13-8cdd-f66b-bcae"
+      },
+      {
+        "namespace": "mfm",
+        "id": "36e0da98-7fbb-4c15-af27-b51383871e87"
+      },
+      {
+        "namespace": "mfm",
+        "id": "38bf7b31-186c-4e3e-8bcb-622d402fcf18"
+      },
+      {
+        "namespace": "mfm",
+        "id": "84151eb1-d578-4f1b-be00-4e94fc6e15ed"
+      },
+      {
+        "namespace": "mfm",
+        "id": "885a5cfe-2d63-4cdf-bd3b-214e57395764"
+      },
+      {
+        "namespace": "mfm",
+        "id": "9c7c835e-2ad9-4c5f-a6fb-52f832398352"
+      },
+      {
+        "namespace": "mfm",
+        "id": "dfa9f17c-06a2-4a75-bcb7-338b96ff1c40"
+      }
+    ]
+  },
+  {
+    "id": "grenade-launcher-scout-bike-squad",
+    "name": "Grenade Launcher",
+    "type": "ranged",
+    "profiles": [
+      {
+        "name": "Frag",
+        "range": 24,
+        "stats": {
+          "A": 4,
+          "S": 4,
+          "AP": -1,
+          "D": 1,
+          "BS": 4
+        },
+        "keywords": [
+          {
+            "keyword_id": "blast",
+            "parameters": {
+              "value": 1
+            }
+          }
+        ]
+      },
+      {
+        "name": "Krak",
+        "range": 24,
+        "stats": {
+          "A": 1,
+          "S": 10,
+          "AP": -2,
+          "D": 3,
+          "BS": 4
+        },
+        "keywords": [
+          {
+            "keyword_id": "rapid-fire",
+            "parameters": {
+              "value": 1
+            }
+          }
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "1f277735-a3c3-4a02-b41e-e8deb2485827"
+      },
+      {
+        "namespace": "mfm",
+        "id": "282ddb27-2b35-4d4d-b585-16b8742247a4"
+      },
+      {
+        "namespace": "mfm",
+        "id": "5428b375-6708-4ad1-8c47-b1f60522a05d"
+      },
+      {
+        "namespace": "mfm",
+        "id": "ac9af46e-f32c-4bc7-bee3-b80981baeddf"
+      },
+      {
+        "namespace": "mfm",
+        "id": "ae61c7a1-2214-4ddc-9c34-8f66cd92816c"
+      },
+      {
+        "namespace": "mfm",
+        "id": "c36e2b08-4b87-49f1-ab2b-531c94a85aac"
+      },
+      {
+        "namespace": "mfm",
+        "id": "f82bd842-1698-4e1c-b36d-cd71ae282f6d"
+      }
+    ]
+  },
+  {
+    "id": "heavy-bolter-cerberus",
+    "name": "Heavy bolter",
+    "type": "ranged",
+    "profiles": [
+      {
+        "name": "Heavy Bolter",
+        "range": 36,
+        "stats": {
+          "A": 3,
+          "S": 5,
+          "AP": -1,
+          "D": 2,
+          "BS": 3
+        },
+        "keywords": [
+          {
+            "keyword_id": "rapid-fire",
+            "parameters": {
+              "value": 2
+            }
+          },
+          {
+            "keyword_id": "sustained-hits",
+            "parameters": {
+              "value": 1
+            }
+          }
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "211c6fe7-3d7c-45fc-9fe8-d6186eceb5eb"
+      },
+      {
+        "namespace": "mfm",
+        "id": "52b4d53c-f9b4-4830-908b-4ea572c6398d"
+      },
+      {
+        "namespace": "mfm",
+        "id": "f7e7466a-3c2f-403e-a712-074686e5a567"
+      }
+    ]
+  },
+  {
+    "id": "heavy-bolter-falchion",
+    "name": "Heavy bolter",
+    "type": "ranged",
+    "profiles": [
+      {
+        "name": "Heavy Bolter",
+        "range": 36,
+        "stats": {
+          "A": 3,
+          "S": 5,
+          "AP": -1,
+          "D": 2,
+          "BS": 3
+        },
+        "keywords": [
+          {
+            "keyword_id": "rapid-fire",
+            "parameters": {
+              "value": 2
+            }
+          },
+          {
+            "keyword_id": "sustained-hits",
+            "parameters": {
+              "value": 1
+            }
+          }
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "211c6fe7-3d7c-45fc-9fe8-d6186eceb5eb"
+      },
+      {
+        "namespace": "mfm",
+        "id": "52b4d53c-f9b4-4830-908b-4ea572c6398d"
+      },
+      {
+        "namespace": "mfm",
+        "id": "6e86cd66-f424-40d3-8f49-1b58436030ad"
+      },
+      {
+        "namespace": "mfm",
+        "id": "f7e7466a-3c2f-403e-a712-074686e5a567"
+      }
+    ]
+  },
+  {
+    "id": "heavy-bolter-kratos",
+    "name": "Heavy bolter",
+    "type": "ranged",
+    "profiles": [
+      {
+        "name": "Heavy Bolter",
+        "range": 36,
+        "stats": {
+          "A": 3,
+          "S": 5,
+          "AP": -1,
+          "D": 2,
+          "BS": 3
+        },
+        "keywords": [
+          {
+            "keyword_id": "rapid-fire",
+            "parameters": {
+              "value": 2
+            }
+          },
+          {
+            "keyword_id": "sustained-hits",
+            "parameters": {
+              "value": 1
+            }
+          }
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "211c6fe7-3d7c-45fc-9fe8-d6186eceb5eb"
+      },
+      {
+        "namespace": "mfm",
+        "id": "52b4d53c-f9b4-4830-908b-4ea572c6398d"
+      },
+      {
+        "namespace": "mfm",
+        "id": "bdeb5098-e42a-43bf-8215-fb761c451ab2"
+      },
+      {
+        "namespace": "mfm",
+        "id": "f7e7466a-3c2f-403e-a712-074686e5a567"
+      }
+    ]
+  },
+  {
+    "id": "heavy-bolter-mastodon",
+    "name": "Heavy bolter",
+    "type": "ranged",
+    "profiles": [
+      {
+        "name": "Heavy Bolter",
+        "range": 36,
+        "stats": {
+          "A": 3,
+          "S": 5,
+          "AP": -1,
+          "D": 2,
+          "BS": 3
+        },
+        "keywords": [
+          {
+            "keyword_id": "rapid-fire",
+            "parameters": {
+              "value": 2
+            }
+          },
+          {
+            "keyword_id": "sustained-hits",
+            "parameters": {
+              "value": 1
+            }
+          }
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "211c6fe7-3d7c-45fc-9fe8-d6186eceb5eb"
+      },
+      {
+        "namespace": "mfm",
+        "id": "52b4d53c-f9b4-4830-908b-4ea572c6398d"
+      },
+      {
+        "namespace": "mfm",
+        "id": "e65e2402-44c0-4be7-9297-7efacb55fb74"
+      },
+      {
+        "namespace": "mfm",
+        "id": "f7e7466a-3c2f-403e-a712-074686e5a567"
+      }
+    ]
+  },
+  {
+    "id": "heavy-bolter-predator-annihilator",
+    "name": "Heavy bolter",
+    "type": "ranged",
+    "profiles": [
+      {
+        "name": "Heavy Bolter",
+        "range": 36,
+        "stats": {
+          "A": 3,
+          "S": 5,
+          "AP": -1,
+          "D": 2,
+          "BS": 3
+        },
+        "keywords": [
+          {
+            "keyword_id": "rapid-fire",
+            "parameters": {
+              "value": 2
+            }
+          },
+          {
+            "keyword_id": "sustained-hits",
+            "parameters": {
+              "value": 1
+            }
+          }
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "211c6fe7-3d7c-45fc-9fe8-d6186eceb5eb"
+      },
+      {
+        "namespace": "mfm",
+        "id": "52b4d53c-f9b4-4830-908b-4ea572c6398d"
+      },
+      {
+        "namespace": "mfm",
+        "id": "5d845081-0cff-41bb-beee-e400ebc12ea5"
+      },
+      {
+        "namespace": "mfm",
+        "id": "f7e7466a-3c2f-403e-a712-074686e5a567"
+      }
+    ]
+  },
+  {
+    "id": "heavy-bolter-predator-destructor",
+    "name": "Heavy bolter",
+    "type": "ranged",
+    "profiles": [
+      {
+        "name": "Heavy Bolter",
+        "range": 36,
+        "stats": {
+          "A": 3,
+          "S": 5,
+          "AP": -1,
+          "D": 2,
+          "BS": 3
+        },
+        "keywords": [
+          {
+            "keyword_id": "rapid-fire",
+            "parameters": {
+              "value": 2
+            }
+          },
+          {
+            "keyword_id": "sustained-hits",
+            "parameters": {
+              "value": 1
+            }
+          }
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "211c6fe7-3d7c-45fc-9fe8-d6186eceb5eb"
+      },
+      {
+        "namespace": "mfm",
+        "id": "52b4d53c-f9b4-4830-908b-4ea572c6398d"
+      },
+      {
+        "namespace": "mfm",
+        "id": "53a409cb-4089-430b-90af-6bc531507fbe"
+      },
+      {
+        "namespace": "mfm",
+        "id": "f7e7466a-3c2f-403e-a712-074686e5a567"
+      }
+    ]
+  },
+  {
+    "id": "heavy-bolter-sicaran",
+    "name": "Heavy bolter",
+    "type": "ranged",
+    "profiles": [
+      {
+        "name": "Heavy Bolter",
+        "range": 36,
+        "stats": {
+          "A": 3,
+          "S": 5,
+          "AP": -1,
+          "D": 2,
+          "BS": 3
+        },
+        "keywords": [
+          {
+            "keyword_id": "rapid-fire",
+            "parameters": {
+              "value": 2
+            }
+          },
+          {
+            "keyword_id": "sustained-hits",
+            "parameters": {
+              "value": 1
+            }
+          }
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "211c6fe7-3d7c-45fc-9fe8-d6186eceb5eb"
+      },
+      {
+        "namespace": "mfm",
+        "id": "52b4d53c-f9b4-4830-908b-4ea572c6398d"
+      },
+      {
+        "namespace": "mfm",
+        "id": "e77b5bf4-dfcf-45ab-8f39-77b62604a463"
+      },
+      {
+        "namespace": "mfm",
+        "id": "f7e7466a-3c2f-403e-a712-074686e5a567"
+      }
+    ]
+  },
+  {
+    "id": "heavy-bolter-typhon",
+    "name": "Heavy bolter",
+    "type": "ranged",
+    "profiles": [
+      {
+        "name": "Heavy Bolter",
+        "range": 36,
+        "stats": {
+          "A": 3,
+          "S": 5,
+          "AP": -1,
+          "D": 2,
+          "BS": 3
+        },
+        "keywords": [
+          {
+            "keyword_id": "rapid-fire",
+            "parameters": {
+              "value": 2
+            }
+          },
+          {
+            "keyword_id": "sustained-hits",
+            "parameters": {
+              "value": 1
+            }
+          }
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "211c6fe7-3d7c-45fc-9fe8-d6186eceb5eb"
+      },
+      {
+        "namespace": "mfm",
+        "id": "52b4d53c-f9b4-4830-908b-4ea572c6398d"
+      },
+      {
+        "namespace": "mfm",
+        "id": "c18dc67e-122d-4d7e-88e0-e6456e60621a"
+      },
+      {
+        "namespace": "mfm",
+        "id": "f7e7466a-3c2f-403e-a712-074686e5a567"
+      }
+    ]
+  },
+  {
+    "id": "heavy-flamer-cerberus",
+    "name": "Heavy flamer",
+    "type": "ranged",
+    "profiles": [
+      {
+        "name": "Heavy Flamer",
+        "range": 12,
+        "stats": {
+          "A": 3,
+          "S": 5,
+          "AP": -1,
+          "D": 1,
+          "BS": null
+        },
+        "keywords": [
+          {
+            "keyword_id": "blast",
+            "parameters": {
+              "value": 2
+            }
+          },
+          {
+            "keyword_id": "torrent"
+          }
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "external_refs": [
+      {
+        "namespace": "bsdata",
+        "id": "51cd-b22d-18eb-0d18"
+      },
+      {
+        "namespace": "bsdata",
+        "id": "b3e6-f7a7-8357-2055"
+      },
+      {
+        "namespace": "bsdata",
+        "id": "f705-bc58-183b-767"
+      },
+      {
+        "namespace": "mfm",
+        "id": "1ab9e8d4-9866-4c63-a21e-aa6acbe22302"
+      },
+      {
+        "namespace": "mfm",
+        "id": "3f556022-c6a9-470c-b982-38dc7f5f8641"
+      },
+      {
+        "namespace": "mfm",
+        "id": "82923e47-95c5-4487-b9ff-00a430a068c4"
+      }
+    ]
+  },
+  {
+    "id": "heavy-flamer-dreadnought",
+    "name": "Heavy flamer",
+    "type": "ranged",
+    "profiles": [
+      {
+        "name": "Heavy Flamer",
+        "range": 12,
+        "stats": {
+          "A": 3,
+          "S": 5,
+          "AP": -1,
+          "D": 1,
+          "BS": null
+        },
+        "keywords": [
+          {
+            "keyword_id": "blast",
+            "parameters": {
+              "value": 2
+            }
+          },
+          {
+            "keyword_id": "torrent"
+          }
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "external_refs": [
+      {
+        "namespace": "bsdata",
+        "id": "51cd-b22d-18eb-0d18"
+      },
+      {
+        "namespace": "bsdata",
+        "id": "b3e6-f7a7-8357-2055"
+      },
+      {
+        "namespace": "bsdata",
+        "id": "f705-bc58-183b-767"
+      },
+      {
+        "namespace": "mfm",
+        "id": "1ab9e8d4-9866-4c63-a21e-aa6acbe22302"
+      },
+      {
+        "namespace": "mfm",
+        "id": "22b79f4d-f864-4a76-8654-191e41f7fa17"
+      },
+      {
+        "namespace": "mfm",
+        "id": "3f556022-c6a9-470c-b982-38dc7f5f8641"
+      },
+      {
+        "namespace": "mfm",
+        "id": "82923e47-95c5-4487-b9ff-00a430a068c4"
+      }
+    ]
+  },
+  {
+    "id": "heavy-flamer-falchion",
+    "name": "Heavy flamer",
+    "type": "ranged",
+    "profiles": [
+      {
+        "name": "Heavy Flamer",
+        "range": 12,
+        "stats": {
+          "A": 3,
+          "S": 5,
+          "AP": -1,
+          "D": 1,
+          "BS": null
+        },
+        "keywords": [
+          {
+            "keyword_id": "blast",
+            "parameters": {
+              "value": 2
+            }
+          },
+          {
+            "keyword_id": "torrent"
+          }
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "external_refs": [
+      {
+        "namespace": "bsdata",
+        "id": "51cd-b22d-18eb-0d18"
+      },
+      {
+        "namespace": "bsdata",
+        "id": "b3e6-f7a7-8357-2055"
+      },
+      {
+        "namespace": "bsdata",
+        "id": "f705-bc58-183b-767"
+      },
+      {
+        "namespace": "mfm",
+        "id": "1ab9e8d4-9866-4c63-a21e-aa6acbe22302"
+      },
+      {
+        "namespace": "mfm",
+        "id": "3f556022-c6a9-470c-b982-38dc7f5f8641"
+      },
+      {
+        "namespace": "mfm",
+        "id": "82923e47-95c5-4487-b9ff-00a430a068c4"
+      },
+      {
+        "namespace": "mfm",
+        "id": "a5aa26ab-79de-4b0e-975c-553cb08ee4c6"
+      }
+    ]
+  },
+  {
+    "id": "heavy-flamer-kratos",
+    "name": "Heavy flamer",
+    "type": "ranged",
+    "profiles": [
+      {
+        "name": "Heavy Flamer",
+        "range": 12,
+        "stats": {
+          "A": 3,
+          "S": 5,
+          "AP": -1,
+          "D": 1,
+          "BS": null
+        },
+        "keywords": [
+          {
+            "keyword_id": "blast",
+            "parameters": {
+              "value": 2
+            }
+          },
+          {
+            "keyword_id": "torrent"
+          }
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "external_refs": [
+      {
+        "namespace": "bsdata",
+        "id": "51cd-b22d-18eb-0d18"
+      },
+      {
+        "namespace": "bsdata",
+        "id": "b3e6-f7a7-8357-2055"
+      },
+      {
+        "namespace": "bsdata",
+        "id": "f705-bc58-183b-767"
+      },
+      {
+        "namespace": "mfm",
+        "id": "1ab9e8d4-9866-4c63-a21e-aa6acbe22302"
+      },
+      {
+        "namespace": "mfm",
+        "id": "3f556022-c6a9-470c-b982-38dc7f5f8641"
+      },
+      {
+        "namespace": "mfm",
+        "id": "7c86f973-4e45-464b-a863-ccedc5fe1cd0"
+      },
+      {
+        "namespace": "mfm",
+        "id": "82923e47-95c5-4487-b9ff-00a430a068c4"
+      }
+    ]
+  },
+  {
+    "id": "heavy-flamer-mastodon",
+    "name": "Heavy flamer",
+    "type": "ranged",
+    "profiles": [
+      {
+        "name": "Heavy Flamer",
+        "range": 12,
+        "stats": {
+          "A": 3,
+          "S": 5,
+          "AP": -1,
+          "D": 1,
+          "BS": null
+        },
+        "keywords": [
+          {
+            "keyword_id": "blast",
+            "parameters": {
+              "value": 2
+            }
+          },
+          {
+            "keyword_id": "torrent"
+          }
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "external_refs": [
+      {
+        "namespace": "bsdata",
+        "id": "51cd-b22d-18eb-0d18"
+      },
+      {
+        "namespace": "bsdata",
+        "id": "b3e6-f7a7-8357-2055"
+      },
+      {
+        "namespace": "bsdata",
+        "id": "f705-bc58-183b-767"
+      },
+      {
+        "namespace": "mfm",
+        "id": "1ab9e8d4-9866-4c63-a21e-aa6acbe22302"
+      },
+      {
+        "namespace": "mfm",
+        "id": "3f556022-c6a9-470c-b982-38dc7f5f8641"
+      },
+      {
+        "namespace": "mfm",
+        "id": "82923e47-95c5-4487-b9ff-00a430a068c4"
+      },
+      {
+        "namespace": "mfm",
+        "id": "b28bb88b-6372-43b1-8051-9b9312e447fa"
+      }
+    ]
+  },
+  {
+    "id": "heavy-flamer-terrax-pattern-termite",
+    "name": "Heavy flamer",
+    "type": "ranged",
+    "profiles": [
+      {
+        "name": "Heavy Flamer",
+        "range": 12,
+        "stats": {
+          "A": 3,
+          "S": 5,
+          "AP": -1,
+          "D": 1,
+          "BS": null
+        },
+        "keywords": [
+          {
+            "keyword_id": "blast",
+            "parameters": {
+              "value": 2
+            }
+          },
+          {
+            "keyword_id": "torrent"
+          }
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "external_refs": [
+      {
+        "namespace": "bsdata",
+        "id": "51cd-b22d-18eb-0d18"
+      },
+      {
+        "namespace": "bsdata",
+        "id": "b3e6-f7a7-8357-2055"
+      },
+      {
+        "namespace": "bsdata",
+        "id": "f705-bc58-183b-767"
+      },
+      {
+        "namespace": "mfm",
+        "id": "1ab9e8d4-9866-4c63-a21e-aa6acbe22302"
+      },
+      {
+        "namespace": "mfm",
+        "id": "3f556022-c6a9-470c-b982-38dc7f5f8641"
+      },
+      {
+        "namespace": "mfm",
+        "id": "82923e47-95c5-4487-b9ff-00a430a068c4"
+      },
+      {
+        "namespace": "mfm",
+        "id": "89b4f551-79ca-4f6c-9ed0-30cee04780cd"
+      }
+    ]
+  },
+  {
+    "id": "heavy-flamer-typhon",
+    "name": "Heavy flamer",
+    "type": "ranged",
+    "profiles": [
+      {
+        "name": "Heavy Flamer",
+        "range": 12,
+        "stats": {
+          "A": 3,
+          "S": 5,
+          "AP": -1,
+          "D": 1,
+          "BS": null
+        },
+        "keywords": [
+          {
+            "keyword_id": "blast",
+            "parameters": {
+              "value": 2
+            }
+          },
+          {
+            "keyword_id": "torrent"
+          }
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "external_refs": [
+      {
+        "namespace": "bsdata",
+        "id": "51cd-b22d-18eb-0d18"
+      },
+      {
+        "namespace": "bsdata",
+        "id": "b3e6-f7a7-8357-2055"
+      },
+      {
+        "namespace": "bsdata",
+        "id": "f705-bc58-183b-767"
+      },
+      {
+        "namespace": "mfm",
+        "id": "1ab9e8d4-9866-4c63-a21e-aa6acbe22302"
+      },
+      {
+        "namespace": "mfm",
+        "id": "3f556022-c6a9-470c-b982-38dc7f5f8641"
+      },
+      {
+        "namespace": "mfm",
+        "id": "588a0e53-32a3-4b23-8406-8ac670415c70"
+      },
+      {
+        "namespace": "mfm",
+        "id": "82923e47-95c5-4487-b9ff-00a430a068c4"
+      }
+    ]
+  },
+  {
+    "id": "hunter-killer-missile-kratos",
+    "name": "Hunter-killer missile",
+    "type": "ranged",
+    "profiles": [
+      {
+        "name": "Hunter-killer Missile",
+        "range": 48,
+        "stats": {
+          "A": 1,
+          "S": 14,
+          "AP": -3,
+          "D": "D3+3",
+          "BS": 2
+        },
+        "keywords": [
+          {
+            "keyword_id": "one-shot"
+          }
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "external_refs": [
+      {
+        "namespace": "bsdata",
+        "id": "2523-36d-531f-9910"
+      },
+      {
+        "namespace": "mfm",
+        "id": "164e50c0-6c4c-4193-b075-81fccdc2238d"
+      },
+      {
+        "namespace": "mfm",
+        "id": "4b8b97d5-aa03-43c8-ba84-f591e3e27992"
+      },
+      {
+        "namespace": "mfm",
+        "id": "9d5be008-f576-4a31-bf62-a6af2bbba412"
+      }
+    ]
+  },
+  {
+    "id": "hunter-killer-missile-land-raider-excelsior",
+    "name": "Hunter-killer missile",
+    "type": "ranged",
+    "profiles": [
+      {
+        "name": "Hunter-killer Missile",
+        "range": 48,
+        "stats": {
+          "A": 1,
+          "S": 14,
+          "AP": -3,
+          "D": "D3+3",
+          "BS": 2
+        },
+        "keywords": [
+          {
+            "keyword_id": "one-shot"
+          }
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "external_refs": [
+      {
+        "namespace": "bsdata",
+        "id": "2523-36d-531f-9910"
+      },
+      {
+        "namespace": "mfm",
+        "id": "164e50c0-6c4c-4193-b075-81fccdc2238d"
+      },
+      {
+        "namespace": "mfm",
+        "id": "4b8b97d5-aa03-43c8-ba84-f591e3e27992"
+      },
+      {
+        "namespace": "mfm",
+        "id": "6a4a2bc8-3fbc-4628-8ccd-4665f9f678e0"
+      },
+      {
+        "namespace": "mfm",
+        "id": "9d5be008-f576-4a31-bf62-a6af2bbba412"
+      }
+    ]
+  },
+  {
+    "id": "hunter-killer-missile-predator-annihilator",
+    "name": "Hunter-killer missile",
+    "type": "ranged",
+    "profiles": [
+      {
+        "name": "Hunter-killer Missile",
+        "range": 48,
+        "stats": {
+          "A": 1,
+          "S": 14,
+          "AP": -3,
+          "D": "D3+3",
+          "BS": 2
+        },
+        "keywords": [
+          {
+            "keyword_id": "one-shot"
+          }
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "external_refs": [
+      {
+        "namespace": "bsdata",
+        "id": "2523-36d-531f-9910"
+      },
+      {
+        "namespace": "mfm",
+        "id": "164e50c0-6c4c-4193-b075-81fccdc2238d"
+      },
+      {
+        "namespace": "mfm",
+        "id": "4b8b97d5-aa03-43c8-ba84-f591e3e27992"
+      },
+      {
+        "namespace": "mfm",
+        "id": "5633cc17-a901-432d-a473-ba97e77ea493"
+      },
+      {
+        "namespace": "mfm",
+        "id": "9d5be008-f576-4a31-bf62-a6af2bbba412"
+      }
+    ]
+  },
+  {
+    "id": "hunter-killer-missile-predator-destructor",
+    "name": "Hunter-killer missile",
+    "type": "ranged",
+    "profiles": [
+      {
+        "name": "Hunter-killer Missile",
+        "range": 48,
+        "stats": {
+          "A": 1,
+          "S": 14,
+          "AP": -3,
+          "D": "D3+3",
+          "BS": 2
+        },
+        "keywords": [
+          {
+            "keyword_id": "one-shot"
+          }
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "external_refs": [
+      {
+        "namespace": "bsdata",
+        "id": "2523-36d-531f-9910"
+      },
+      {
+        "namespace": "mfm",
+        "id": "164e50c0-6c4c-4193-b075-81fccdc2238d"
+      },
+      {
+        "namespace": "mfm",
+        "id": "4b8b97d5-aa03-43c8-ba84-f591e3e27992"
+      },
+      {
+        "namespace": "mfm",
+        "id": "9d5be008-f576-4a31-bf62-a6af2bbba412"
+      },
+      {
+        "namespace": "mfm",
+        "id": "eadcf0a0-e290-45ba-95ea-961b57a51ac1"
+      }
+    ]
+  },
+  {
+    "id": "hunter-killer-missile-razorback",
+    "name": "Hunter-killer missile",
+    "type": "ranged",
+    "profiles": [
+      {
+        "name": "Hunter-killer Missile",
+        "range": 48,
+        "stats": {
+          "A": 1,
+          "S": 14,
+          "AP": -3,
+          "D": "D3+3",
+          "BS": 2
+        },
+        "keywords": [
+          {
+            "keyword_id": "one-shot"
+          }
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "external_refs": [
+      {
+        "namespace": "bsdata",
+        "id": "2523-36d-531f-9910"
+      },
+      {
+        "namespace": "mfm",
+        "id": "164e50c0-6c4c-4193-b075-81fccdc2238d"
+      },
+      {
+        "namespace": "mfm",
+        "id": "4b8b97d5-aa03-43c8-ba84-f591e3e27992"
+      },
+      {
+        "namespace": "mfm",
+        "id": "59c7a588-90e5-4d85-ad9c-bc5a613ddd5a"
+      },
+      {
+        "namespace": "mfm",
+        "id": "9d5be008-f576-4a31-bf62-a6af2bbba412"
+      }
+    ]
+  },
+  {
+    "id": "hunter-killer-missile-relic-razorback",
+    "name": "Hunter-killer missile",
+    "type": "ranged",
+    "profiles": [
+      {
+        "name": "Hunter-killer Missile",
+        "range": 48,
+        "stats": {
+          "A": 1,
+          "S": 14,
+          "AP": -3,
+          "D": "D3+3",
+          "BS": 2
+        },
+        "keywords": [
+          {
+            "keyword_id": "one-shot"
+          }
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "external_refs": [
+      {
+        "namespace": "bsdata",
+        "id": "2523-36d-531f-9910"
+      },
+      {
+        "namespace": "mfm",
+        "id": "164e50c0-6c4c-4193-b075-81fccdc2238d"
+      },
+      {
+        "namespace": "mfm",
+        "id": "1f9d9d5b-ef38-4db7-b736-7595e9118959"
+      },
+      {
+        "namespace": "mfm",
+        "id": "4b8b97d5-aa03-43c8-ba84-f591e3e27992"
+      },
+      {
+        "namespace": "mfm",
+        "id": "9d5be008-f576-4a31-bf62-a6af2bbba412"
+      }
+    ]
+  },
+  {
+    "id": "hunter-killer-missile-rhino-primaris",
+    "name": "Hunter-killer missile",
+    "type": "ranged",
+    "profiles": [
+      {
+        "name": "Hunter-killer Missile",
+        "range": 48,
+        "stats": {
+          "A": 1,
+          "S": 14,
+          "AP": -3,
+          "D": "D3+3",
+          "BS": 2
+        },
+        "keywords": [
+          {
+            "keyword_id": "one-shot"
+          }
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "external_refs": [
+      {
+        "namespace": "bsdata",
+        "id": "2523-36d-531f-9910"
+      },
+      {
+        "namespace": "mfm",
+        "id": "164e50c0-6c4c-4193-b075-81fccdc2238d"
+      },
+      {
+        "namespace": "mfm",
+        "id": "4b8b97d5-aa03-43c8-ba84-f591e3e27992"
+      },
+      {
+        "namespace": "mfm",
+        "id": "9d5be008-f576-4a31-bf62-a6af2bbba412"
+      },
+      {
+        "namespace": "mfm",
+        "id": "b05fa9dd-fb03-472d-a7bf-748914a0146f"
+      }
+    ]
+  },
+  {
+    "id": "hunter-killer-missile-vindicator",
+    "name": "Hunter-killer missile",
+    "type": "ranged",
+    "profiles": [
+      {
+        "name": "Hunter-killer Missile",
+        "range": 48,
+        "stats": {
+          "A": 1,
+          "S": 14,
+          "AP": -3,
+          "D": "D3+3",
+          "BS": 2
+        },
+        "keywords": [
+          {
+            "keyword_id": "one-shot"
+          }
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "external_refs": [
+      {
+        "namespace": "bsdata",
+        "id": "2523-36d-531f-9910"
+      },
+      {
+        "namespace": "mfm",
+        "id": "164e50c0-6c4c-4193-b075-81fccdc2238d"
+      },
+      {
+        "namespace": "mfm",
+        "id": "4b8b97d5-aa03-43c8-ba84-f591e3e27992"
+      },
+      {
+        "namespace": "mfm",
+        "id": "69f7860e-5af1-43e6-bbbe-802428b89bb1"
+      },
+      {
+        "namespace": "mfm",
+        "id": "9d5be008-f576-4a31-bf62-a6af2bbba412"
+      }
+    ]
+  },
+  {
+    "id": "hunter-killer-missile-whirlwind",
+    "name": "Hunter-killer missile",
+    "type": "ranged",
+    "profiles": [
+      {
+        "name": "Hunter-killer Missile",
+        "range": 48,
+        "stats": {
+          "A": 1,
+          "S": 14,
+          "AP": -3,
+          "D": "D3+3",
+          "BS": 2
+        },
+        "keywords": [
+          {
+            "keyword_id": "one-shot"
+          }
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "external_refs": [
+      {
+        "namespace": "bsdata",
+        "id": "2523-36d-531f-9910"
+      },
+      {
+        "namespace": "mfm",
+        "id": "1413c67f-e4bc-48b9-9b9b-46bb3a19d760"
+      },
+      {
+        "namespace": "mfm",
+        "id": "164e50c0-6c4c-4193-b075-81fccdc2238d"
+      },
+      {
+        "namespace": "mfm",
+        "id": "4b8b97d5-aa03-43c8-ba84-f591e3e27992"
+      },
+      {
+        "namespace": "mfm",
+        "id": "9d5be008-f576-4a31-bf62-a6af2bbba412"
+      }
+    ]
+  },
+  {
+    "id": "hunter-killer-missile-sicaran",
+    "name": "Hunter-killer missile",
+    "type": "ranged",
+    "profiles": [
+      {
+        "name": "Hunter-killer Missile",
+        "range": 48,
+        "stats": {
+          "A": 1,
+          "S": 14,
+          "AP": -3,
+          "D": "D3+3",
+          "BS": 3
+        },
+        "keywords": [
+          {
+            "keyword_id": "one-shot"
+          }
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "external_refs": [
+      {
+        "namespace": "bsdata",
+        "id": "2523-36d-531f-9910"
+      },
+      {
+        "namespace": "mfm",
+        "id": "175aa30a-2630-4304-9a06-90c285f2ec1f"
+      },
+      {
+        "namespace": "mfm",
+        "id": "4b8b97d5-aa03-43c8-ba84-f591e3e27992"
+      },
+      {
+        "namespace": "mfm",
+        "id": "9d5be008-f576-4a31-bf62-a6af2bbba412"
+      }
+    ]
+  },
+  {
+    "id": "inferno-pistol-scout-bike-squad",
+    "name": "Inferno pistol",
+    "type": "ranged",
+    "profiles": [
+      {
+        "name": "Inferno Pistol",
+        "range": 9,
+        "stats": {
+          "A": 1,
+          "S": 8,
+          "AP": -3,
+          "D": "D3+2",
+          "BS": 3
+        },
+        "keywords": [
+          {
+            "keyword_id": "close-quarters"
+          },
+          {
+            "keyword_id": "melta",
+            "parameters": {
+              "value": 2
+            }
+          }
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "external_refs": [
+      {
+        "namespace": "bsdata",
+        "id": "d8bf-e17f-d6fa-b7e8"
+      },
+      {
+        "namespace": "mfm",
+        "id": "04ae405c-8904-481f-8594-60f0d890e12a"
+      },
+      {
+        "namespace": "mfm",
+        "id": "7a23b089-1d37-4c2f-9f17-45b4e5a38ec5"
+      },
+      {
+        "namespace": "mfm",
+        "id": "d7d8e6b6-e36c-42ee-ae1c-f11fc13c1b47"
+      },
+      {
+        "namespace": "mfm",
+        "id": "fa229b5a-f90f-4675-9e2d-6b5bcfc2aa7b"
+      },
+      {
+        "namespace": "mfm",
+        "id": "fe243ee3-5e41-4791-93ba-e8ad22a6201d"
+      }
+    ]
+  },
+  {
+    "id": "inferno-pistol-vanguard-veteran-squad",
+    "name": "Inferno pistol",
+    "type": "ranged",
+    "profiles": [
+      {
+        "name": "Inferno Pistol",
+        "range": 9,
+        "stats": {
+          "A": 1,
+          "S": 8,
+          "AP": -3,
+          "D": "D3+2",
+          "BS": 3
+        },
+        "keywords": [
+          {
+            "keyword_id": "melta",
+            "parameters": {
+              "value": 2
+            }
+          }
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "external_refs": [
+      {
+        "namespace": "bsdata",
+        "id": "d8bf-e17f-d6fa-b7e8"
+      },
+      {
+        "namespace": "mfm",
+        "id": "7a23b089-1d37-4c2f-9f17-45b4e5a38ec5"
+      },
+      {
+        "namespace": "mfm",
+        "id": "a9d1de37-f59e-4307-9bc7-a60b7b6fd5a0"
+      },
+      {
+        "namespace": "mfm",
+        "id": "d7d8e6b6-e36c-42ee-ae1c-f11fc13c1b47"
+      },
+      {
+        "namespace": "mfm",
+        "id": "fa229b5a-f90f-4675-9e2d-6b5bcfc2aa7b"
+      },
+      {
+        "namespace": "mfm",
+        "id": "fe243ee3-5e41-4791-93ba-e8ad22a6201d"
+      }
+    ]
+  },
+  {
+    "id": "plasma-pistol-scout-bike-squad",
+    "name": "Plasma pistol",
+    "type": "ranged",
+    "profiles": [
+      {
+        "name": "Standard",
+        "range": 12,
+        "stats": {
+          "A": 1,
+          "S": 7,
+          "AP": -2,
+          "D": 1,
+          "BS": 3
+        },
+        "keywords": [
+          {
+            "keyword_id": "close-quarters"
+          }
+        ]
+      },
+      {
+        "name": "Supercharge",
+        "range": 12,
+        "stats": {
+          "A": 1,
+          "S": 8,
+          "AP": -3,
+          "D": 2,
+          "BS": 3
+        },
+        "keywords": [
+          {
+            "keyword_id": "close-quarters"
+          },
+          {
+            "keyword_id": "hazardous"
+          }
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "external_refs": [
+      {
+        "namespace": "bsdata",
+        "id": "25c2-104f-fa0c-809e"
+      },
+      {
+        "namespace": "bsdata",
+        "id": "46b8-4c51-85a1-29a0"
+      },
+      {
+        "namespace": "bsdata",
+        "id": "72c9-4b92-5aed-2fbe"
+      },
+      {
+        "namespace": "bsdata",
+        "id": "9ffe-ab57-8e84-55aa"
+      },
+      {
+        "namespace": "bsdata",
+        "id": "db9c-4473-424a-a0a"
+      },
+      {
+        "namespace": "mfm",
+        "id": "00b2d39e-4732-426a-a037-b05743d74e33"
+      },
+      {
+        "namespace": "mfm",
+        "id": "3066b049-18d0-436d-8478-6808c6c2e5be"
+      },
+      {
+        "namespace": "mfm",
+        "id": "4aefd56f-533e-4b1c-9eab-1c32828fae7e"
+      },
+      {
+        "namespace": "mfm",
+        "id": "56c65acf-df57-43bb-a34a-25356a0952f7"
+      },
+      {
+        "namespace": "mfm",
+        "id": "79adf34c-bccb-4320-9db4-34c42b0dd669"
+      },
+      {
+        "namespace": "mfm",
+        "id": "d5ad3235-5523-450b-a03e-d8156a081dd5"
+      }
+    ]
+  },
+  {
+    "id": "plasma-pistol-vanguard-veteran-squad",
+    "name": "Plasma pistol",
+    "type": "ranged",
+    "profiles": [
+      {
+        "name": "Standard",
+        "range": 12,
+        "stats": {
+          "A": 1,
+          "S": 7,
+          "AP": -2,
+          "D": 1,
+          "BS": 3
+        },
+        "keywords": [
+          {
+            "keyword_id": "close-quarters"
+          }
+        ]
+      },
+      {
+        "name": "Supercharge",
+        "range": 12,
+        "stats": {
+          "A": 1,
+          "S": 8,
+          "AP": -3,
+          "D": 2,
+          "BS": 3
+        },
+        "keywords": [
+          {
+            "keyword_id": "close-quarters"
+          },
+          {
+            "keyword_id": "hazardous"
+          }
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "external_refs": [
+      {
+        "namespace": "bsdata",
+        "id": "25c2-104f-fa0c-809e"
+      },
+      {
+        "namespace": "bsdata",
+        "id": "46b8-4c51-85a1-29a0"
+      },
+      {
+        "namespace": "bsdata",
+        "id": "72c9-4b92-5aed-2fbe"
+      },
+      {
+        "namespace": "bsdata",
+        "id": "9ffe-ab57-8e84-55aa"
+      },
+      {
+        "namespace": "bsdata",
+        "id": "db9c-4473-424a-a0a"
+      },
+      {
+        "namespace": "mfm",
+        "id": "00b2d39e-4732-426a-a037-b05743d74e33"
+      },
+      {
+        "namespace": "mfm",
+        "id": "0a5d5516-0128-41da-9f6e-e8428dcd3560"
+      },
+      {
+        "namespace": "mfm",
+        "id": "3066b049-18d0-436d-8478-6808c6c2e5be"
+      },
+      {
+        "namespace": "mfm",
+        "id": "4aefd56f-533e-4b1c-9eab-1c32828fae7e"
+      },
+      {
+        "namespace": "mfm",
+        "id": "56c65acf-df57-43bb-a34a-25356a0952f7"
+      },
+      {
+        "namespace": "mfm",
+        "id": "79adf34c-bccb-4320-9db4-34c42b0dd669"
+      },
+      {
+        "namespace": "mfm",
+        "id": "d5ad3235-5523-450b-a03e-d8156a081dd5"
+      }
+    ]
+  },
+  {
+    "id": "power-fist-scout-bike-squad",
+    "name": "Power fist",
+    "type": "melee",
+    "profiles": [
+      {
+        "name": "Power Fist",
+        "range": "Melee",
+        "stats": {
+          "A": 2,
+          "S": 8,
+          "AP": -2,
+          "D": 2,
+          "WS": 3
+        },
+        "keywords": []
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "external_refs": [
+      {
+        "namespace": "bsdata",
+        "id": "2091-913a-2894-0d9f"
+      },
+      {
+        "namespace": "bsdata",
+        "id": "bef-1df5-dd8b-93fe"
+      },
+      {
+        "namespace": "bsdata",
+        "id": "c716-bdaf-a92a-4093"
+      },
+      {
+        "namespace": "bsdata",
+        "id": "eb70-5918-e9a-5a3f"
+      },
+      {
+        "namespace": "bsdata",
+        "id": "f8d8-7e77-4b71-faac"
+      },
+      {
+        "namespace": "bsdata",
+        "id": "ffb8-5ade-9772-59a7"
+      },
+      {
+        "namespace": "mfm",
+        "id": "068a3202-65f1-447c-bad0-62ef1a5e27dd"
+      },
+      {
+        "namespace": "mfm",
+        "id": "165a6981-874b-4916-bdee-844ab9eb39fd"
+      },
+      {
+        "namespace": "mfm",
+        "id": "208df04b-3f8a-4f76-a432-568eafa9062b"
+      },
+      {
+        "namespace": "mfm",
+        "id": "3ff433ad-a4a8-453f-8dfd-16fda24f4bff"
+      },
+      {
+        "namespace": "mfm",
+        "id": "4b51b372-f6ee-4cea-b494-364d50b1f095"
+      },
+      {
+        "namespace": "mfm",
+        "id": "4f83171d-0ab2-43a9-8c24-f8a05bc82224"
+      },
+      {
+        "namespace": "mfm",
+        "id": "89cccca8-2639-4549-a084-f358b05c05f5"
+      },
+      {
+        "namespace": "mfm",
+        "id": "b2898983-5316-47f8-b756-88b12c871a71"
+      },
+      {
+        "namespace": "mfm",
+        "id": "b59aede2-9e4c-404c-baab-e5cca4af4e7b"
+      },
+      {
+        "namespace": "mfm",
+        "id": "d4688ec1-ae19-4477-baa2-db6fe1f7771a"
+      },
+      {
+        "namespace": "mfm",
+        "id": "db2b169a-c6aa-48f4-98fb-6c0326911d54"
+      },
+      {
+        "namespace": "mfm",
+        "id": "f16f73ae-9ece-4a41-ab74-b17656ddf189"
+      }
+    ]
+  },
+  {
+    "id": "power-weapon-scout-bike-squad",
+    "name": "Power weapon",
+    "type": "melee",
+    "profiles": [
+      {
+        "name": "Power Weapon",
+        "range": "Melee",
+        "stats": {
+          "A": 4,
+          "S": 4,
+          "AP": -2,
+          "D": 1,
+          "WS": 3
+        },
+        "keywords": []
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "external_refs": [
+      {
+        "namespace": "bsdata",
+        "id": "0a0e-85c7-20e7-3031"
+      },
+      {
+        "namespace": "bsdata",
+        "id": "4c25-8015-9ae1-fbed"
+      },
+      {
+        "namespace": "bsdata",
+        "id": "50dd-3e76-d993-4d1a"
+      },
+      {
+        "namespace": "bsdata",
+        "id": "b588-73d0-7498-de2"
+      },
+      {
+        "namespace": "bsdata",
+        "id": "c4b5-68e-2266-f459"
+      },
+      {
+        "namespace": "bsdata",
+        "id": "e94e-ea43-a3a3-7c18"
+      },
+      {
+        "namespace": "bsdata",
+        "id": "eca6-624b-8c87-5d69"
+      },
+      {
+        "namespace": "mfm",
+        "id": "1bf58ea6-96d7-41a4-bac1-27a289bd00f5"
+      },
+      {
+        "namespace": "mfm",
+        "id": "24eb8579-da3e-42b0-93e3-36c84d9a68d2"
+      },
+      {
+        "namespace": "mfm",
+        "id": "4babda6a-da4a-4697-9814-40d9822ebac0"
+      },
+      {
+        "namespace": "mfm",
+        "id": "5d5a339c-4e0d-4888-a361-455d66b4d5a3"
+      },
+      {
+        "namespace": "mfm",
+        "id": "62b4ef92-e5f6-4823-8a47-994ccc7564d5"
+      },
+      {
+        "namespace": "mfm",
+        "id": "abc84d52-c8c4-4edb-984e-696dedccf853"
+      },
+      {
+        "namespace": "mfm",
+        "id": "d27db9a5-db39-4a98-a619-bc7f0af40d1f"
+      },
+      {
+        "namespace": "mfm",
+        "id": "d57723bf-4061-4bd1-adc7-e70c8b6f7add"
+      },
+      {
+        "namespace": "mfm",
+        "id": "f7b81e29-e04c-4c96-b5de-3f014b17afb4"
+      },
+      {
+        "namespace": "mfm",
+        "id": "faf3f952-2f98-41be-ab67-087899f2737b"
+      }
+    ]
+  },
+  {
+    "id": "skyhammer-missile-launcher-stormtalon-gunship",
+    "name": "Skyhammer missile launcher",
+    "type": "ranged",
+    "profiles": [
+      {
+        "name": "Skyhammer Missile Launcher",
+        "range": 48,
+        "stats": {
+          "A": 3,
+          "S": 8,
+          "AP": -1,
+          "D": 2,
+          "BS": 3
+        },
+        "keywords": [
+          {
+            "keyword_id": "anti",
+            "parameters": {
+              "target_keyword": "Fly",
+              "threshold": 2
+            }
+          },
+          {
+            "keyword_id": "twin-linked"
+          }
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "external_refs": [
+      {
+        "namespace": "bsdata",
+        "id": "a1d5-fc81-d4ef-d6c3"
+      },
+      {
+        "namespace": "mfm",
+        "id": "1693907e-dca5-4c1e-93a0-7cce29a5b67b"
+      },
+      {
+        "namespace": "mfm",
+        "id": "21029311-72f8-48ce-8c1a-5d7a8c4ee9c7"
+      },
+      {
+        "namespace": "mfm",
+        "id": "8d6cf13f-de7e-4d49-9bd9-915ab9e6dfd4"
+      }
+    ]
+  },
+  {
+    "id": "thunder-hammer-scout-bike-squad",
+    "name": "Thunder hammer",
+    "type": "melee",
+    "profiles": [
+      {
+        "name": "Thunder Hammer",
+        "range": "Melee",
+        "stats": {
+          "A": 3,
+          "S": 8,
+          "AP": -2,
+          "D": 3,
+          "WS": 4
+        },
+        "keywords": [
+          {
+            "keyword_id": "devastating-wounds"
+          }
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "external_refs": [
+      {
+        "namespace": "bsdata",
+        "id": "4321-1934-6bc1-71ae"
+      },
+      {
+        "namespace": "bsdata",
+        "id": "902b-d9c3-cd69-e057"
+      },
+      {
+        "namespace": "bsdata",
+        "id": "a4ba-650f-f99a-afcd"
+      },
+      {
+        "namespace": "mfm",
+        "id": "3cb037e3-9419-4874-95e6-970cef18892e"
+      },
+      {
+        "namespace": "mfm",
+        "id": "422fa174-9a2a-4eb9-b0aa-64e697ba5f0a"
+      },
+      {
+        "namespace": "mfm",
+        "id": "af7e6324-715d-4a1e-b81c-bb32e085b93c"
+      }
+    ]
+  },
+  {
+    "id": "twin-heavy-bolter-tarantula-sentry-battery",
+    "name": "Twin heavy bolter",
+    "type": "ranged",
+    "profiles": [
+      {
+        "name": "Twin Heavy Bolter",
+        "range": 36,
+        "stats": {
+          "A": 3,
+          "S": 5,
+          "AP": -1,
+          "D": 2,
+          "BS": 3
+        },
+        "keywords": [
+          {
+            "keyword_id": "rapid-fire",
+            "parameters": {
+              "value": 2
+            }
+          },
+          {
+            "keyword_id": "sustained-hits",
+            "parameters": {
+              "value": 1
+            }
+          }
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "external_refs": [
+      {
+        "namespace": "bsdata",
+        "id": "1a17-51e4-81e0-2614"
+      },
+      {
+        "namespace": "bsdata",
+        "id": "d107-1e89-9d3f-c9c7"
+      },
+      {
+        "namespace": "bsdata",
+        "id": "f1a6-b394-5bc5-a3cb"
+      },
+      {
+        "namespace": "mfm",
+        "id": "1b64ab12-b51d-471d-9222-33ffe8756590"
+      },
+      {
+        "namespace": "mfm",
+        "id": "209a68bb-ec30-4460-8c66-9ea14b09032d"
+      },
+      {
+        "namespace": "mfm",
+        "id": "3d9fc741-abe4-403d-a352-169adece05aa"
+      },
+      {
+        "namespace": "mfm",
+        "id": "6295adab-e0ae-402b-8c34-b92de8cf8536"
+      },
+      {
+        "namespace": "mfm",
+        "id": "e3e90d83-4a21-41dc-96df-a6728b5f651a"
+      },
+      {
+        "namespace": "mfm",
+        "id": "e5ee03f3-7a3e-4fb8-89d0-b1b1a5edfcb3"
+      },
+      {
+        "namespace": "mfm",
+        "id": "e888c15f-03ed-48e0-b818-92a76d3e4612"
+      },
+      {
+        "namespace": "mfm",
+        "id": "ef57f6a8-975c-468b-8cfa-3841a16ebf55"
+      },
+      {
+        "namespace": "mfm",
+        "id": "f67613ab-fd14-4b5d-a45f-481879fc2bca"
+      },
+      {
+        "namespace": "mfm",
+        "id": "fdb4232b-c30e-45ad-a4c6-b46758e98a73"
       }
     ]
   }

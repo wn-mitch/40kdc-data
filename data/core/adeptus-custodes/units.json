@@ -3166,5 +3166,475 @@
       "kinetic-destroyer",
       "tarsus-buckler"
     ]
+  },
+  {
+    "id": "aleya",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "bf3e8f52-2e65-4ad8-9131-72184cf9548b"
+      }
+    ],
+    "name": "Aleya",
+    "faction_id": "adeptus-custodes",
+    "role": "epic-hero",
+    "profiles": [
+      {
+        "name": "Aleya",
+        "M": 7,
+        "T": 3,
+        "W": 4,
+        "Sv": 3,
+        "invuln_sv": 5,
+        "Ld": 6,
+        "OC": 1
+      }
+    ],
+    "points": [
+      {
+        "models": 1,
+        "cost": 55
+      }
+    ],
+    "keywords": [
+      "Anathema Psykana",
+      "Character",
+      "Epic Hero",
+      "Imperium",
+      "Infantry",
+      "Aleya"
+    ],
+    "faction_keywords": [
+      "Adeptus Custodes"
+    ],
+    "base_size_mm": {
+      "shape": "round",
+      "diameter": 32
+    },
+    "model_count": {
+      "min": 1,
+      "max": 1
+    },
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_legend": true,
+    "points_provisional": false,
+    "attachment_role": "leader",
+    "ability_ids": [
+      "daughters-of-the-abyss-adeptus-custodes",
+      {
+        "id": "feel-no-pain",
+        "value": 5
+      },
+      "leader",
+      {
+        "id": "scouts",
+        "value": 6
+      },
+      "tactical-perception-adeptus-custodes",
+      "tenacious-spirit-adeptus-custodes"
+    ],
+    "weapon_ids": [
+      "somnus"
+    ]
+  },
+  {
+    "id": "custodian-guard-sodality-with-adrasite-spears",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "6e20e60e-55d3-479f-98b0-196957b8291e"
+      }
+    ],
+    "name": "Custodian Guard Sodality with Adrasite Spears",
+    "faction_id": "adeptus-custodes",
+    "profiles": [
+      {
+        "name": "Custodian Guard",
+        "M": 8,
+        "T": 7,
+        "W": 5,
+        "Sv": 2,
+        "invuln_sv": 4,
+        "Ld": 5,
+        "OC": 3
+      }
+    ],
+    "points": [
+      {
+        "models": 3,
+        "cost": 200
+      }
+    ],
+    "keywords": [
+      "Imperium",
+      "Infantry",
+      "Trusted Sentinel",
+      "Custodian Guard Sodality with Adrasite Spears"
+    ],
+    "faction_keywords": [
+      "Adeptus Custodes"
+    ],
+    "base_size_mm": {
+      "shape": "round",
+      "diameter": 40
+    },
+    "model_count": {
+      "min": 3,
+      "max": 3
+    },
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_legend": true,
+    "points_provisional": false,
+    "ability_ids": [
+      "aegis-of-the-emperor-adeptus-custodes",
+      "deep-strike",
+      "martial-katah-adeptus-custodes",
+      "stand-vigil-custodian-guard-sodality-with-adrasite-spears-adeptus-custodes"
+    ],
+    "weapon_ids": [
+      "adrasite-spear"
+    ]
+  },
+  {
+    "id": "custodian-guard-sodality-with-pyrithite-spears",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "d50f02e3-d016-40aa-ab71-639736eaac6a"
+      }
+    ],
+    "name": "Custodian Guard Sodality with Pyrithite Spears",
+    "faction_id": "adeptus-custodes",
+    "profiles": [
+      {
+        "name": "Custodian Guard",
+        "M": 8,
+        "T": 7,
+        "W": 5,
+        "Sv": 2,
+        "invuln_sv": 4,
+        "Ld": 5,
+        "OC": 3
+      }
+    ],
+    "points": [
+      {
+        "models": 3,
+        "cost": 215
+      }
+    ],
+    "keywords": [
+      "Imperium",
+      "Infantry",
+      "Trusted Sentinel",
+      "Custodian Guard Sodality with Pyrithite Spears"
+    ],
+    "faction_keywords": [
+      "Adeptus Custodes"
+    ],
+    "base_size_mm": {
+      "shape": "round",
+      "diameter": 40
+    },
+    "model_count": {
+      "min": 3,
+      "max": 3
+    },
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_legend": true,
+    "points_provisional": false,
+    "ability_ids": [
+      "aegis-of-the-emperor-adeptus-custodes",
+      "deep-strike",
+      "martial-katah-adeptus-custodes",
+      "no-foe-shall-stand-adeptus-custodes"
+    ],
+    "weapon_ids": [
+      "pyrithite-spear"
+    ]
+  },
+  {
+    "id": "sagittarum-custodians-sodality",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "e2076df2-2db5-4a75-b6fe-62bdcba57587"
+      }
+    ],
+    "name": "Sagittarum Custodians Sodality",
+    "faction_id": "adeptus-custodes",
+    "profiles": [
+      {
+        "name": "Sagittarum Custodian",
+        "M": 8,
+        "T": 7,
+        "W": 5,
+        "Sv": 2,
+        "invuln_sv": 4,
+        "Ld": 5,
+        "OC": 3
+      }
+    ],
+    "points": [
+      {
+        "models": 3,
+        "cost": 185
+      }
+    ],
+    "keywords": [
+      "Imperium",
+      "Infantry",
+      "Trusted Sentinel",
+      "Sagittarum Custodians Sodality"
+    ],
+    "faction_keywords": [
+      "Adeptus Custodes"
+    ],
+    "base_size_mm": {
+      "shape": "round",
+      "diameter": 40
+    },
+    "model_count": {
+      "min": 3,
+      "max": 3
+    },
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_legend": true,
+    "points_provisional": false,
+    "ability_ids": [
+      "aegis-of-the-emperor-adeptus-custodes",
+      "deep-strike",
+      "disintegration-beams-adeptus-custodes",
+      "martial-katah-adeptus-custodes",
+      "saturation-volleys-adeptus-custodes"
+    ],
+    "weapon_ids": [
+      "adrastus-bolt-caliver",
+      "misericordia"
+    ]
+  },
+  {
+    "id": "valerian",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "bac43b52-54eb-41b0-bff0-3b4c6bab9cfc"
+      }
+    ],
+    "name": "Valerian",
+    "faction_id": "adeptus-custodes",
+    "role": "epic-hero",
+    "profiles": [
+      {
+        "name": "Valerian",
+        "M": 8,
+        "T": 7,
+        "W": 8,
+        "Sv": 2,
+        "invuln_sv": 4,
+        "Ld": 5,
+        "OC": 2
+      }
+    ],
+    "points": [
+      {
+        "models": 1,
+        "cost": 130
+      }
+    ],
+    "keywords": [
+      "Character",
+      "Epic Hero",
+      "Imperium",
+      "Infantry",
+      "Shield-Captain",
+      "Valerian"
+    ],
+    "faction_keywords": [
+      "Adeptus Custodes"
+    ],
+    "base_size_mm": {
+      "shape": "round",
+      "diameter": 40
+    },
+    "model_count": {
+      "min": 1,
+      "max": 1
+    },
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_legend": true,
+    "points_provisional": false,
+    "attachment_role": "leader",
+    "ability_ids": [
+      "aegis-of-the-emperor-adeptus-custodes",
+      "aquila-commander-adeptus-custodes",
+      "deep-strike",
+      {
+        "id": "feel-no-pain",
+        "value": 6
+      },
+      "golden-laurels-adeptus-custodes",
+      "hero-of-lions-gate-adeptus-custodes",
+      "leader",
+      "martial-katah-adeptus-custodes"
+    ],
+    "weapon_ids": [
+      "gnosis"
+    ]
+  },
+  {
+    "id": "venerable-contemptor-dreadnought",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "69d0337d-97aa-427f-843f-f39dc8aa2954"
+      }
+    ],
+    "name": "Venerable Contemptor Dreadnought",
+    "faction_id": "adeptus-custodes",
+    "profiles": [
+      {
+        "name": "Venerable Contemptor Dreadnought",
+        "M": 9,
+        "T": 10,
+        "W": 12,
+        "Sv": 2,
+        "invuln_sv": 4,
+        "Ld": 5,
+        "OC": 3
+      }
+    ],
+    "points": [
+      {
+        "models": 1,
+        "cost": 220
+      }
+    ],
+    "keywords": [
+      "Imperium",
+      "Vehicle",
+      "Walker",
+      "Venerable Contemptor Dreadnought"
+    ],
+    "faction_keywords": [
+      "Adeptus Custodes"
+    ],
+    "base_size_mm": {
+      "shape": "round",
+      "diameter": 60
+    },
+    "model_count": {
+      "min": 1,
+      "max": 1
+    },
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_legend": true,
+    "points_provisional": false,
+    "ability_ids": [
+      "aegis-of-the-emperor-adeptus-custodes",
+      {
+        "id": "damaged",
+        "value": 4
+      },
+      {
+        "id": "deadly-demise",
+        "value": "D3"
+      },
+      "martial-katah-adeptus-custodes",
+      "unyielding-ancient-venerable-contemptor-dreadnought-adeptus-custodes"
+    ],
+    "weapon_ids": [
+      "multi-melta",
+      "kheres-pattern-assault-cannon",
+      "combi-bolter",
+      "contemptor-fist"
+    ]
+  },
+  {
+    "id": "venerable-land-raider",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "9ad38e41-8435-45c5-8bca-4baaa19fa084"
+      }
+    ],
+    "name": "Venerable Land Raider",
+    "faction_id": "adeptus-custodes",
+    "profiles": [
+      {
+        "name": "Venerable Land Raider",
+        "M": 10,
+        "T": 12,
+        "W": 16,
+        "Sv": 2,
+        "invuln_sv": null,
+        "Ld": 7,
+        "OC": 1
+      }
+    ],
+    "points": [
+      {
+        "models": 1,
+        "cost": 230
+      }
+    ],
+    "keywords": [
+      "Frame",
+      "Imperium",
+      "Smoke",
+      "Transport",
+      "Vehicle",
+      "Venerable Land Raider"
+    ],
+    "faction_keywords": [
+      "Adeptus Custodes"
+    ],
+    "model_count": {
+      "min": 1,
+      "max": 1
+    },
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_legend": true,
+    "points_provisional": false,
+    "ability_ids": [
+      "aegis-of-the-emperor-adeptus-custodes",
+      "assault-ramp-adeptus-custodes",
+      {
+        "id": "damaged",
+        "value": 5
+      },
+      {
+        "id": "deadly-demise",
+        "value": "D6"
+      }
+    ],
+    "weapon_ids": [
+      "hunter-killer-missile",
+      "storm-bolter-venerable-land-raider",
+      "armoured-tracks-venerable-land-raider",
+      "godhammer-lascannon",
+      "twin-heavy-bolter"
+    ]
   }
 ]

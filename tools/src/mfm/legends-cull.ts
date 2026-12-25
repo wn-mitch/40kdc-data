@@ -2,13 +2,14 @@
  * legends-cull.ts — drop dump-absent Legends/Forge-World units from the repo and
  * prune every reference to them.
  *
- * The MFM dump is the authoritative live roster. A repo unit whose name resolves
- * to NO live (non-isLegends) dump datasheet is a Legends/Forge-World holdover the
- * live game no longer carries. This is exactly the coverage "repo-only" signal.
+ * The MFM dump is the authoritative roster. A repo unit that resolves to no dump
+ * datasheet is a Legends/Forge-World holdover the game no longer prints. This is
+ * exactly the coverage "repo-only" signal. A Legends datasheet the dump still
+ * prints keeps its `is_legend` unit; one a live datasheet shadows
+ * (`isShadowedLegend`) counts as absent.
  *
- * Drop criterion: unit id ∉ the global set of live datasheet name-slugs. The set
- * is global (routing-agnostic), so a culled unit matches no live datasheet
- * anywhere by construction. Two safety nets:
+ * Drop criterion: the unit links no ingested dump datasheet and none routed to
+ * its dir has its name (`liveInDir`). Two safety nets:
  *   - a sanity tripwire aborts --write if the cull is implausibly large (a future
  *     dump/matching regression), and
  *   - an advisory near-match check flags any culled unit whose slug is a prefix of
@@ -38,7 +39,7 @@ import * as fs from "fs";
 import * as path from "path";
 import { nameToId } from "../converters/id-generator.js";
 import { MfmDump, type DatasheetRow } from "./loader.js";
-import { unitIdForDatasheet } from "./chapter-reprints.js";
+import { isShadowedLegend, unitIdForDatasheet } from "./chapter-reprints.js";
 import { readJsonArray, CORE_DIR } from "./repo-files.js";
 import { repoDirForFactionName, repoDirs } from "./faction-map.js";
 import { effectiveDir } from "./seed-units.js";
@@ -109,9 +110,9 @@ export interface CullReport {
   staged: StagedWrite[];
 }
 
-/** Build the global live + Legends datasheet name-slug sets from the dump, the live slugs routed
- *  to each repo dir (a supplement's datasheets file under its parent roster's dir), and the live
- *  datasheet ids. */
+/** Build the global live + Legends datasheet name-slug sets from the dump, and, over the
+ *  datasheets the ingest keeps (live, or Legends no live datasheet shadows), the slugs routed to
+ *  each repo dir (a supplement's datasheets file under its parent roster's dir) and their ids. */
 export function dumpSlugSets(dump: MfmDump): { live: Set<string>; legends: Set<string>; liveByDir: Map<string, Set<string>>; liveIds: Set<string> } {
   const live = new Set<string>();
   const legends = new Set<string>();
@@ -122,7 +123,7 @@ export function dumpSlugSets(dump: MfmDump): { live: Set<string>; legends: Set<s
     const id = unitIdForDatasheet(dump, ds);
     if (!id) continue;
     (ds.isLegends ? legends : live).add(id);
-    if (ds.isLegends) continue;
+    if (isShadowedLegend(dump, ds)) continue;
     liveIds.add(ds.id);
     const fk = dump.factionKeywordOfDatasheet(ds.id);
     const routed = fk ? repoDirForFactionName(dump.enName(fkNames.get(fk))) : null;
@@ -147,9 +148,9 @@ function nearLiveSlug(droppedId: string, live: Set<string>, repoUnitIds: Set<str
 }
 
 /**
- * Live in THIS dir: the unit links a live datasheet, or a live datasheet its dir's books print has
- * its name. A same-named datasheet in another faction's book (the Grey Knights Razorback) does not
- * keep a Space Marine copy that only Legends still prints.
+ * Printed in THIS dir: the unit links a datasheet the ingest keeps, or one its dir's books print
+ * has its name. A same-named datasheet in another faction's book (the Grey Knights Razorback) does
+ * not keep a Space Marine copy the dump no longer prints.
  */
 export function liveInDir(
   unit: { id: string; external_refs?: { namespace?: string; id?: string }[] },

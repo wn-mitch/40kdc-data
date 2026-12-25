@@ -276,5 +276,19 @@
       "edition": "11th",
       "dataslate": "2026-12-09"
     }
+  },
+  {
+    "id": "centurion-assault-launcher",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "9e4e6ed8-5bfb-4a0c-9d43-815237c98acb"
+      }
+    ],
+    "name": "Centurion Assault Launcher",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    }
   }
 ]

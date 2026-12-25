@@ -1374,7 +1374,7 @@ const ALLOCATION_ATTACHED_CASES: Array<{ name: string; groups: AttachedGroupCase
     // Blast counts the whole attached unit: ten models, so two more attacks a firer, not one.
     name: "frag missile x2 [BLAST] into intercessors x9 led by a captain, ten models for Blast",
     groups: [squad("intercessor-squad", 9), leader("captain")],
-    lines: [line("missile-launcher", 1, 2, { ...shooting, targetModelCount: 10 } as EngineInput["context"])],
+    lines: [line("missile-launcher", 0, 2, { ...shooting, targetModelCount: 10 } as EngineInput["context"])],
   },
   {
     // A Wounds modifier on the CHARACTER group only: two D3 hits no longer kill its model.
@@ -3812,8 +3812,9 @@ function genEffectTranslation(): void {
     ["tyranids", ["domination-of-the-hive-mind-tyranids"]],
     ["world-eaters", ["idols-of-khorne-world-eaters", "rage-eternal-world-eaters"]],
   );
-  // Pins whose ability has left the dataset (its datasheet was removed by an MFM release) keep
-  // their frozen DSL here, so the describer shape they pin stays covered.
+  // Pins whose ability has left the dataset (its datasheet was removed by an MFM release), or is
+  // back only as an unauthored stub (its datasheet returned as a Legends unit), keep their frozen
+  // DSL here, so the describer shape they pin stays covered.
   const retiredFidelityAbilities: Record<string, Record<string, unknown>> = {
     // The Dreadnought datasheet left the dump at MFM data version 963.
     "adeptus-astartes/wisdom-of-the-ancients-adeptus-astartes": {
@@ -3918,7 +3919,8 @@ function genEffectTranslation(): void {
   for (const [faction, ids] of fidelityWorklists) {
     const abilities = JSON.parse(readFileSync(join(REPO_ROOT, `data/enrichment/${faction}/abilities.json`), "utf8")) as Array<Record<string, unknown>>;
     for (const id of ids) {
-      const raw = abilities.find((ability) => ability.ability_id === id) ?? retiredFidelityAbilities[`${faction}/${id}`];
+      const record = abilities.find((ability) => ability.ability_id === id);
+      const raw = (record?.stub === true ? undefined : record) ?? retiredFidelityAbilities[`${faction}/${id}`] ?? record;
       if (!raw) throw new Error(`Missing fidelity case ability: ${faction}/${id}`);
       cases.push({
         caseId: `${faction}-fidelity/${id}`,
