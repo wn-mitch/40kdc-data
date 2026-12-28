@@ -2330,8 +2330,14 @@
     ],
     "transport_capacity": {
       "capacity": 12,
+      "keyword_restrictions": [
+        "Adeptus Mechanicus",
+        "Infantry"
+      ],
       "exclusion_keywords": [
-        "Jump Pack"
+        "Jump Pack",
+        "Kataphron",
+        "Sydonian Skatros"
       ]
     },
     "game_version": {
@@ -3008,7 +3014,7 @@
         "T": 4,
         "W": 4,
         "Sv": 2,
-        "invuln_sv": null,
+        "invuln_sv": 5,
         "Ld": 7,
         "OC": 1
       }
@@ -3076,7 +3082,7 @@
         "T": 4,
         "W": 2,
         "Sv": 4,
-        "invuln_sv": null,
+        "invuln_sv": 5,
         "Ld": 7,
         "OC": 1
       }
@@ -3144,7 +3150,7 @@
         "T": 4,
         "W": 2,
         "Sv": 4,
-        "invuln_sv": null,
+        "invuln_sv": 5,
         "Ld": 7,
         "OC": 2
       }
@@ -3220,7 +3226,7 @@
         "T": 3,
         "W": 1,
         "Sv": 4,
-        "invuln_sv": null,
+        "invuln_sv": 5,
         "Ld": 7,
         "OC": 2
       }

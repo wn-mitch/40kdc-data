@@ -3782,7 +3782,7 @@ This unit's Heroic Intervention ability has no limit on its number of uses, and 
             <characteristic name="W" typeId="750a-a2ec-90d3-21fe">14</characteristic>
             <characteristic name="LD" typeId="58d2-b879-49c7-43bc">7+</characteristic>
             <characteristic name="OC" typeId="bef7-942a-1a23-59f8">6</characteristic>
-            <characteristic name="InSv" typeId="55a7-5b54-c60d-11dc">5+</characteristic>
+            <characteristic name="InSv" typeId="55a7-5b54-c60d-11dc"></characteristic>
             <characteristic name="Base" typeId="nr-base-size">100mm</characteristic>
           </characteristics>
         </profile>

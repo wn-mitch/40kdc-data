@@ -2820,7 +2820,22 @@
       }
     ],
     "transport_capacity": {
-      "capacity": 40
+      "capacity": 40,
+      "keyword_restrictions": [
+        "Astra Militarum",
+        "Infantry"
+      ],
+      "exclusion_keywords": [
+        "Artillery"
+      ],
+      "space_costs": [
+        {
+          "keywords": [
+            "Ogryn"
+          ],
+          "spaces": 3
+        }
+      ]
     },
     "game_version": {
       "edition": "11th",
@@ -3395,7 +3410,22 @@
       }
     ],
     "transport_capacity": {
-      "capacity": 26
+      "capacity": 26,
+      "keyword_restrictions": [
+        "Astra Militarum",
+        "Infantry"
+      ],
+      "exclusion_keywords": [
+        "Artillery"
+      ],
+      "space_costs": [
+        {
+          "keywords": [
+            "Ogryn"
+          ],
+          "spaces": 3
+        }
+      ]
     },
     "game_version": {
       "edition": "11th",
@@ -4542,7 +4572,22 @@
       }
     ],
     "transport_capacity": {
-      "capacity": 12
+      "capacity": 12,
+      "keyword_restrictions": [
+        "Astra Militarum",
+        "Infantry"
+      ],
+      "exclusion_keywords": [
+        "Artillery"
+      ],
+      "space_costs": [
+        {
+          "keywords": [
+            "Ogryn"
+          ],
+          "spaces": 3
+        }
+      ]
     },
     "game_version": {
       "edition": "11th",
@@ -4873,7 +4918,22 @@
       }
     ],
     "transport_capacity": {
-      "capacity": 26
+      "capacity": 26,
+      "keyword_restrictions": [
+        "Astra Militarum",
+        "Infantry"
+      ],
+      "exclusion_keywords": [
+        "Artillery"
+      ],
+      "space_costs": [
+        {
+          "keywords": [
+            "Ogryn"
+          ],
+          "spaces": 3
+        }
+      ]
     },
     "game_version": {
       "edition": "11th",
@@ -5180,7 +5240,22 @@
       }
     ],
     "transport_capacity": {
-      "capacity": 12
+      "capacity": 12,
+      "keyword_restrictions": [
+        "Astra Militarum",
+        "Infantry"
+      ],
+      "exclusion_keywords": [
+        "Artillery"
+      ],
+      "space_costs": [
+        {
+          "keywords": [
+            "Ogryn"
+          ],
+          "spaces": 3
+        }
+      ]
     },
     "game_version": {
       "edition": "11th",
@@ -5537,7 +5612,22 @@
       }
     ],
     "transport_capacity": {
-      "capacity": 12
+      "capacity": 12,
+      "keyword_restrictions": [
+        "Astra Militarum",
+        "Infantry"
+      ],
+      "exclusion_keywords": [
+        "Artillery"
+      ],
+      "space_costs": [
+        {
+          "keywords": [
+            "Ogryn"
+          ],
+          "spaces": 3
+        }
+      ]
     },
     "game_version": {
       "edition": "11th",
@@ -6437,7 +6527,25 @@
         "value": 12
       },
       "rapid-strike-vehicle-astra-militarum"
-    ]
+    ],
+    "transport_capacity": {
+      "capacity": 12,
+      "keyword_restrictions": [
+        "Astra Militarum",
+        "Infantry"
+      ],
+      "exclusion_keywords": [
+        "Artillery"
+      ],
+      "space_costs": [
+        {
+          "keywords": [
+            "Ogryn"
+          ],
+          "spaces": 3
+        }
+      ]
+    }
   },
   {
     "id": "commissar-graves",

@@ -2090,11 +2090,13 @@
         "Use only rows for the current datasheet and only whole-unit or safely normalizable scopes; seed a destination only when its profile field is null, except that a recognized scoped source clears a stale unconditional value."
       ],
       "precedence": [
-        "Recognized scoped sources clear stale unconditional values; otherwise existing non-null profile values win. Conflicting universal source values fail."
+        "Recognized scoped sources clear stale unconditional values; otherwise existing non-null profile values win. Conflicting universal source values fail.",
+        "unit-stats replaces any authored value with the datasheet's whole-unit row; a datasheet without one keeps its authored value."
       ],
       "consumers": [
         "tools/src/mfm/project-loadout.ts#projectUnit",
-        "tools/src/mfm/project-loadout.ts#main"
+        "tools/src/mfm/project-loadout.ts#main",
+        "tools/src/mfm/unit-stats.ts#runUnitStats"
       ],
       "reason": "Coverage is partial: this pass seeds representable whole-unit profile fields, while model-specific rows and prose-only caveats remain unprojected warnings."
     },
@@ -2121,11 +2123,13 @@
         "Use only rows for the current datasheet and only whole-unit or safely normalizable scopes; seed a destination only when its profile field is null."
       ],
       "precedence": [
-        "Existing non-null scoped profile values win; conflicting universal source values fail."
+        "Existing non-null scoped profile values win; conflicting universal source values fail.",
+        "unit-stats replaces any authored value with the datasheet's whole-unit row; a datasheet without one keeps its authored value."
       ],
       "consumers": [
         "tools/src/mfm/project-loadout.ts#projectUnit",
-        "tools/src/mfm/project-loadout.ts#main"
+        "tools/src/mfm/project-loadout.ts#main",
+        "tools/src/mfm/unit-stats.ts#runUnitStats"
       ],
       "reason": "Coverage is partial: this pass seeds representable whole-unit profile fields, while model-specific rows and prose-only caveats remain unprojected warnings."
     },
@@ -2152,11 +2156,13 @@
         "Use only rows for the current datasheet and only whole-unit or safely normalizable scopes; seed a destination only when its profile field is null."
       ],
       "precedence": [
-        "Existing non-null scoped profile values win; conflicting universal source values fail."
+        "Existing non-null scoped profile values win; conflicting universal source values fail.",
+        "unit-stats replaces any authored value with the datasheet's whole-unit row; a datasheet without one keeps its authored value."
       ],
       "consumers": [
         "tools/src/mfm/project-loadout.ts#projectUnit",
-        "tools/src/mfm/project-loadout.ts#main"
+        "tools/src/mfm/project-loadout.ts#main",
+        "tools/src/mfm/unit-stats.ts#runUnitStats"
       ],
       "reason": "Coverage is partial: this pass seeds representable whole-unit profile fields, while model-specific rows and prose-only caveats remain unprojected warnings."
     },
@@ -2228,70 +2234,184 @@
       "reason": "Role is derived from the datasheet miniature keyword vocabulary."
     },
     "/transport_capacity": {
-      "provenance": "not-in-mfm",
-      "coverage": "unimplemented",
-      "sources": [],
-      "joins": [],
-      "transforms": [],
-      "filters": [],
-      "precedence": [],
-      "consumers": [],
-      "reason": "No reviewed structured MFM source represents the repository transport-capacity contract."
+      "provenance": "derived",
+      "coverage": "partial",
+      "sources": [
+        "data.datasheet_rule.localisations.*.rules"
+      ],
+      "joins": [
+        {
+          "relation": "datasheet_rule.datasheetId",
+          "direction": "children",
+          "purpose": "general"
+        }
+      ],
+      "transforms": [
+        {
+          "symbol": "tools/src/mfm/transport-capacity.ts#parseTransportRule",
+          "operation": "Read the datasheet's transport paragraph against the closed sentence set; null when the datasheet prints none."
+        }
+      ],
+      "filters": [
+        "Only the paragraph of the current datasheet's rules that opens with the capacity sentence; a paragraph with any sentence outside the closed set is left unprojected."
+      ],
+      "precedence": [
+        "The dump's transport paragraph is authoritative; an unprojected paragraph keeps the authored value."
+      ],
+      "consumers": [
+        "tools/src/mfm/transport-capacity.ts#runTransportCapacity"
+      ],
+      "reason": "Coverage is partial: alternative or compound capacities, unit-count capacities and Wounds-based space costs have no field in the schema and stay authored."
     },
     "/transport_capacity/capacity": {
-      "provenance": "not-in-mfm",
-      "coverage": "unimplemented",
-      "sources": [],
-      "joins": [],
-      "transforms": [],
-      "filters": [],
-      "precedence": [],
-      "consumers": [],
-      "reason": "No reviewed structured MFM source represents the repository transport-capacity contract."
+      "provenance": "derived",
+      "coverage": "partial",
+      "sources": [
+        "data.datasheet_rule.localisations.*.rules"
+      ],
+      "joins": [
+        {
+          "relation": "datasheet_rule.datasheetId",
+          "direction": "children",
+          "purpose": "general"
+        }
+      ],
+      "transforms": [
+        {
+          "symbol": "tools/src/mfm/transport-capacity.ts#parseTransportRule",
+          "operation": "The number in the capacity sentence."
+        }
+      ],
+      "filters": [
+        "Only the paragraph of the current datasheet's rules that opens with the capacity sentence; a paragraph with any sentence outside the closed set is left unprojected."
+      ],
+      "precedence": [
+        "The dump's transport paragraph is authoritative; an unprojected paragraph keeps the authored value."
+      ],
+      "consumers": [
+        "tools/src/mfm/transport-capacity.ts#runTransportCapacity"
+      ],
+      "reason": "Coverage is partial: alternative or compound capacities, unit-count capacities and Wounds-based space costs have no field in the schema and stay authored."
     },
     "/transport_capacity/exclusion_keywords": {
-      "provenance": "not-in-mfm",
-      "coverage": "unimplemented",
-      "sources": [],
-      "joins": [],
-      "transforms": [],
-      "filters": [],
-      "precedence": [],
-      "consumers": [],
-      "reason": "No reviewed structured MFM source represents the repository transport-capacity contract."
+      "provenance": "derived",
+      "coverage": "partial",
+      "sources": [
+        "data.datasheet_rule.localisations.*.rules"
+      ],
+      "joins": [
+        {
+          "relation": "datasheet_rule.datasheetId",
+          "direction": "children",
+          "purpose": "general"
+        }
+      ],
+      "transforms": [
+        {
+          "symbol": "tools/src/mfm/transport-capacity.ts#parseTransportRule",
+          "operation": "Union the capacity sentence's excluding list and the cannot-transport lists as dump keyword labels, any of which excludes a model."
+        }
+      ],
+      "filters": [
+        "Only the paragraph of the current datasheet's rules that opens with the capacity sentence; a paragraph with any sentence outside the closed set is left unprojected."
+      ],
+      "precedence": [
+        "The dump's transport paragraph is authoritative; an unprojected paragraph keeps the authored value."
+      ],
+      "consumers": [
+        "tools/src/mfm/transport-capacity.ts#runTransportCapacity"
+      ],
+      "reason": "Coverage is partial: alternative or compound capacities, unit-count capacities and Wounds-based space costs have no field in the schema and stay authored."
     },
     "/transport_capacity/exclusion_keywords/*": {
-      "provenance": "not-in-mfm",
-      "coverage": "unimplemented",
-      "sources": [],
-      "joins": [],
-      "transforms": [],
-      "filters": [],
-      "precedence": [],
-      "consumers": [],
-      "reason": "No reviewed structured MFM source represents the repository transport-capacity contract."
+      "provenance": "derived",
+      "coverage": "partial",
+      "sources": [
+        "data.datasheet_rule.localisations.*.rules"
+      ],
+      "joins": [
+        {
+          "relation": "datasheet_rule.datasheetId",
+          "direction": "children",
+          "purpose": "general"
+        }
+      ],
+      "transforms": [
+        {
+          "symbol": "tools/src/mfm/transport-capacity.ts#parseTransportRule",
+          "operation": "One dump keyword or datasheet-name label from an excluding or cannot-transport list."
+        }
+      ],
+      "filters": [
+        "Only the paragraph of the current datasheet's rules that opens with the capacity sentence; a paragraph with any sentence outside the closed set is left unprojected."
+      ],
+      "precedence": [
+        "The dump's transport paragraph is authoritative; an unprojected paragraph keeps the authored value."
+      ],
+      "consumers": [
+        "tools/src/mfm/transport-capacity.ts#runTransportCapacity"
+      ],
+      "reason": "Coverage is partial: alternative or compound capacities, unit-count capacities and Wounds-based space costs have no field in the schema and stay authored."
     },
     "/transport_capacity/keyword_restrictions": {
-      "provenance": "not-in-mfm",
-      "coverage": "unimplemented",
-      "sources": [],
-      "joins": [],
-      "transforms": [],
-      "filters": [],
-      "precedence": [],
-      "consumers": [],
-      "reason": "No reviewed structured MFM source represents the repository transport-capacity contract."
+      "provenance": "derived",
+      "coverage": "partial",
+      "sources": [
+        "data.datasheet_rule.localisations.*.rules"
+      ],
+      "joins": [
+        {
+          "relation": "datasheet_rule.datasheetId",
+          "direction": "children",
+          "purpose": "general"
+        }
+      ],
+      "transforms": [
+        {
+          "symbol": "tools/src/mfm/transport-capacity.ts#parseTransportRule",
+          "operation": "Segment the capacity sentence's keyword group into dump keyword labels, all of which an embarking model needs."
+        }
+      ],
+      "filters": [
+        "Only the paragraph of the current datasheet's rules that opens with the capacity sentence; a paragraph with any sentence outside the closed set is left unprojected."
+      ],
+      "precedence": [
+        "The dump's transport paragraph is authoritative; an unprojected paragraph keeps the authored value."
+      ],
+      "consumers": [
+        "tools/src/mfm/transport-capacity.ts#runTransportCapacity"
+      ],
+      "reason": "Coverage is partial: alternative or compound capacities, unit-count capacities and Wounds-based space costs have no field in the schema and stay authored."
     },
     "/transport_capacity/keyword_restrictions/*": {
-      "provenance": "not-in-mfm",
-      "coverage": "unimplemented",
-      "sources": [],
-      "joins": [],
-      "transforms": [],
-      "filters": [],
-      "precedence": [],
-      "consumers": [],
-      "reason": "No reviewed structured MFM source represents the repository transport-capacity contract."
+      "provenance": "derived",
+      "coverage": "partial",
+      "sources": [
+        "data.datasheet_rule.localisations.*.rules"
+      ],
+      "joins": [
+        {
+          "relation": "datasheet_rule.datasheetId",
+          "direction": "children",
+          "purpose": "general"
+        }
+      ],
+      "transforms": [
+        {
+          "symbol": "tools/src/mfm/transport-capacity.ts#parseTransportRule",
+          "operation": "One dump keyword label from the capacity sentence's keyword group."
+        }
+      ],
+      "filters": [
+        "Only the paragraph of the current datasheet's rules that opens with the capacity sentence; a paragraph with any sentence outside the closed set is left unprojected."
+      ],
+      "precedence": [
+        "The dump's transport paragraph is authoritative; an unprojected paragraph keeps the authored value."
+      ],
+      "consumers": [
+        "tools/src/mfm/transport-capacity.ts#runTransportCapacity"
+      ],
+      "reason": "Coverage is partial: alternative or compound capacities, unit-count capacities and Wounds-based space costs have no field in the schema and stay authored."
     },
     "/wargear_budgets": {
       "provenance": "derived",
@@ -3056,6 +3176,156 @@
         "tools/src/mfm/points.ts#runPoints"
       ],
       "reason": "Per-army-ordinal band ceiling."
+    },
+    "/transport_capacity/space_costs": {
+      "provenance": "derived",
+      "coverage": "partial",
+      "sources": [
+        "data.datasheet_rule.localisations.*.rules"
+      ],
+      "joins": [
+        {
+          "relation": "datasheet_rule.datasheetId",
+          "direction": "children",
+          "purpose": "general"
+        }
+      ],
+      "transforms": [
+        {
+          "symbol": "tools/src/mfm/transport-capacity.ts#parseTransportRule",
+          "operation": "One entry per space-cost sentence of the transport paragraph, in printed order."
+        }
+      ],
+      "filters": [
+        "Only the paragraph of the current datasheet's rules that opens with the capacity sentence; a paragraph with any sentence outside the closed set is left unprojected."
+      ],
+      "precedence": [
+        "The dump's transport paragraph is authoritative; an unprojected paragraph keeps the authored value."
+      ],
+      "consumers": [
+        "tools/src/mfm/transport-capacity.ts#runTransportCapacity"
+      ],
+      "reason": "Coverage is partial: alternative or compound capacities, unit-count capacities and Wounds-based space costs have no field in the schema and stay authored."
+    },
+    "/transport_capacity/space_costs/*": {
+      "provenance": "derived",
+      "coverage": "partial",
+      "sources": [
+        "data.datasheet_rule.localisations.*.rules"
+      ],
+      "joins": [
+        {
+          "relation": "datasheet_rule.datasheetId",
+          "direction": "children",
+          "purpose": "general"
+        }
+      ],
+      "transforms": [
+        {
+          "symbol": "tools/src/mfm/transport-capacity.ts#parseTransportRule",
+          "operation": "One space-cost sentence: its keyword list and its number of spaces."
+        }
+      ],
+      "filters": [
+        "Only the paragraph of the current datasheet's rules that opens with the capacity sentence; a paragraph with any sentence outside the closed set is left unprojected."
+      ],
+      "precedence": [
+        "The dump's transport paragraph is authoritative; an unprojected paragraph keeps the authored value."
+      ],
+      "consumers": [
+        "tools/src/mfm/transport-capacity.ts#runTransportCapacity"
+      ],
+      "reason": "Coverage is partial: alternative or compound capacities, unit-count capacities and Wounds-based space costs have no field in the schema and stay authored."
+    },
+    "/transport_capacity/space_costs/*/keywords": {
+      "provenance": "derived",
+      "coverage": "partial",
+      "sources": [
+        "data.datasheet_rule.localisations.*.rules"
+      ],
+      "joins": [
+        {
+          "relation": "datasheet_rule.datasheetId",
+          "direction": "children",
+          "purpose": "general"
+        }
+      ],
+      "transforms": [
+        {
+          "symbol": "tools/src/mfm/transport-capacity.ts#parseTransportRule",
+          "operation": "The space-cost sentence's keyword list as dump keyword or datasheet-name labels, any of which applies the cost."
+        }
+      ],
+      "filters": [
+        "Only the paragraph of the current datasheet's rules that opens with the capacity sentence; a paragraph with any sentence outside the closed set is left unprojected."
+      ],
+      "precedence": [
+        "The dump's transport paragraph is authoritative; an unprojected paragraph keeps the authored value."
+      ],
+      "consumers": [
+        "tools/src/mfm/transport-capacity.ts#runTransportCapacity"
+      ],
+      "reason": "Coverage is partial: alternative or compound capacities, unit-count capacities and Wounds-based space costs have no field in the schema and stay authored."
+    },
+    "/transport_capacity/space_costs/*/keywords/*": {
+      "provenance": "derived",
+      "coverage": "partial",
+      "sources": [
+        "data.datasheet_rule.localisations.*.rules"
+      ],
+      "joins": [
+        {
+          "relation": "datasheet_rule.datasheetId",
+          "direction": "children",
+          "purpose": "general"
+        }
+      ],
+      "transforms": [
+        {
+          "symbol": "tools/src/mfm/transport-capacity.ts#parseTransportRule",
+          "operation": "One dump keyword or datasheet-name label from a space-cost sentence."
+        }
+      ],
+      "filters": [
+        "Only the paragraph of the current datasheet's rules that opens with the capacity sentence; a paragraph with any sentence outside the closed set is left unprojected."
+      ],
+      "precedence": [
+        "The dump's transport paragraph is authoritative; an unprojected paragraph keeps the authored value."
+      ],
+      "consumers": [
+        "tools/src/mfm/transport-capacity.ts#runTransportCapacity"
+      ],
+      "reason": "Coverage is partial: alternative or compound capacities, unit-count capacities and Wounds-based space costs have no field in the schema and stay authored."
+    },
+    "/transport_capacity/space_costs/*/spaces": {
+      "provenance": "derived",
+      "coverage": "partial",
+      "sources": [
+        "data.datasheet_rule.localisations.*.rules"
+      ],
+      "joins": [
+        {
+          "relation": "datasheet_rule.datasheetId",
+          "direction": "children",
+          "purpose": "general"
+        }
+      ],
+      "transforms": [
+        {
+          "symbol": "tools/src/mfm/transport-capacity.ts#parseTransportRule",
+          "operation": "The number of spaces in the space-cost sentence."
+        }
+      ],
+      "filters": [
+        "Only the paragraph of the current datasheet's rules that opens with the capacity sentence; a paragraph with any sentence outside the closed set is left unprojected."
+      ],
+      "precedence": [
+        "The dump's transport paragraph is authoritative; an unprojected paragraph keeps the authored value."
+      ],
+      "consumers": [
+        "tools/src/mfm/transport-capacity.ts#runTransportCapacity"
+      ],
+      "reason": "Coverage is partial: alternative or compound capacities, unit-count capacities and Wounds-based space costs have no field in the schema and stay authored."
     }
   },
   "unmapped_mfm_fields": [

@@ -40,7 +40,10 @@
  *                 datasheets disagree keeps the majority line and the rest get
  *                 per-unit variants. Refuses rather than drop repo-authored detail.
  *   unit-stats    Reconcile each unit profile's M, T, W, Sv, Ld and OC with the
- *                 dump miniature statline of its name; a "-" keeps the authored value
+ *                 dump miniature statline of its name; a "-" keeps the authored value.
+ *                 Also sets invuln_sv/_ranged/_melee from the whole-unit invulnerable_save row.
+ *   transport-capacity  Reconcile each TRANSPORT unit's transport_capacity (capacity,
+ *                 keyword restrictions, exclusions, space costs) with its datasheet's transport rule.
  *
  * Every mutating subcommand is DRY RUN by default; pass --write to apply.
  *
@@ -121,6 +124,7 @@ import {
 } from "./mfm/weapon-variants.js";
 import { buildWeaponStatsReport, runWeaponStats } from "./mfm/weapon-stats.js";
 import { buildUnitStatsReport, runUnitStats } from "./mfm/unit-stats.js";
+import { buildTransportCapacityReport, runTransportCapacity } from "./mfm/transport-capacity.js";
 import {
   runConditionalKeywords,
   buildConditionalKeywordReport,
@@ -1591,6 +1595,16 @@ async function runUnitStatsCmd(dump: MfmDump, write: boolean): Promise<void> {
   if (!write) console.log("DRY RUN — no files written. Re-run with --write to apply.");
 }
 
+async function runTransportCapacityCmd(dump: MfmDump, write: boolean): Promise<void> {
+  const report = runTransportCapacity(dump);
+  const reportPath = mfmReportPath("mfm-transport-capacity.md", write);
+  fs.writeFileSync(reportPath, buildTransportCapacityReport(report, write));
+  console.log(`Transport-capacity report → ${path.relative(REPO_ROOT, reportPath)}`);
+  console.log(`Corrected ${report.corrected.length}, confirmed ${report.confirmed}, unparsed ${report.unparsed.length}, no rule ${report.noRule.length}.`);
+  await applyWrites(report.staged, { write, label: "transport-capacity" });
+  if (!write) console.log("DRY RUN — no files written. Re-run with --write to apply.");
+}
+
 /**
  * Append the weapons of inline profiles (enhancement and drone wargear) to each faction's
  * weapons.json. A weapon whose id already exists with other values is refused, not replaced.
@@ -1719,6 +1733,7 @@ export const INGEST_MFM_COMMANDS = [
   "weapon-variants",
   "weapon-stats",
   "unit-stats",
+  "transport-capacity",
   "weapons",
   "external-refs",
   "dataslates",
@@ -1811,6 +1826,7 @@ export async function runIngestMfmCommand(
   else if (command === "weapon-stats")
     await runWeaponStatsCmd(dump, options.write, options.onlyDir);
   else if (command === "unit-stats") await runUnitStatsCmd(dump, options.write);
+  else if (command === "transport-capacity") await runTransportCapacityCmd(dump, options.write);
   else if (command === "weapons") await runWeaponsCmd(dump, options.write);
   else if (command === "dataslates")
     await runDataslatesCmd(dump, options.write, options.dumpPath);

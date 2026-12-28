@@ -526,7 +526,7 @@
             <characteristic name="W" typeId="750a-a2ec-90d3-21fe">30</characteristic>
             <characteristic name="LD" typeId="58d2-b879-49c7-43bc">6+</characteristic>
             <characteristic name="OC" typeId="bef7-942a-1a23-59f8">16</characteristic>
-            <characteristic name="InSv" typeId="55a7-5b54-c60d-11dc">4+</characteristic>
+            <characteristic name="InSv" typeId="55a7-5b54-c60d-11dc"></characteristic>
             <characteristic name="Base" typeId="nr-base-size">Hull</characteristic>
           </characteristics>
         </profile>
@@ -5802,7 +5802,7 @@ If your army includes an EPIC HERO unit (excluding YNNARI units), your army cann
             <characteristic name="W" typeId="750a-a2ec-90d3-21fe">55</characteristic>
             <characteristic name="LD" typeId="58d2-b879-49c7-43bc">6+</characteristic>
             <characteristic name="OC" typeId="bef7-942a-1a23-59f8">20</characteristic>
-            <characteristic name="InSv" typeId="55a7-5b54-c60d-11dc">4+</characteristic>
+            <characteristic name="InSv" typeId="55a7-5b54-c60d-11dc"></characteristic>
             <characteristic name="Base" typeId="nr-base-size">Hull</characteristic>
           </characteristics>
         </profile>

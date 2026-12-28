@@ -1342,9 +1342,10 @@
         "T": 9,
         "W": 14,
         "Sv": 3,
-        "invuln_sv": 5,
+        "invuln_sv": null,
         "Ld": 7,
-        "OC": 6
+        "OC": 6,
+        "invuln_sv_ranged": 5
       }
     ],
     "points": [

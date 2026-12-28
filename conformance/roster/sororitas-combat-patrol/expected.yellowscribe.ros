@@ -15,6 +15,11 @@
                 <characteristic name="OC">1</characteristic>
               </characteristics>
             </profile>
+            <profile name="Invulnerable Save" typeName="Abilities">
+              <characteristics>
+                <characteristic name="Description">4+ invulnerable save</characteristic>
+              </characteristics>
+            </profile>
             <profile name="Divine Guidance (Once per turn per unit)" typeName="Abilities">
               <characteristics>
                 <characteristic name="Description">When a friendly SANCTUARY GUARDIANS unit is selected to shoot or fight, you can use this ability, once per turn per unit, you can re-roll Hit rolls for attacks made by that unit.</characteristic>
@@ -88,6 +93,11 @@
                 <characteristic name="W">1</characteristic>
                 <characteristic name="LD">7+</characteristic>
                 <characteristic name="OC">2</characteristic>
+              </characteristics>
+            </profile>
+            <profile name="Invulnerable Save" typeName="Abilities">
+              <characteristics>
+                <characteristic name="Description">6+ invulnerable save</characteristic>
               </characteristics>
             </profile>
             <profile name="Cherub (Once per battle per unit)" typeName="Abilities">

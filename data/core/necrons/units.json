@@ -4308,7 +4308,7 @@
         "T": 8,
         "W": 12,
         "Sv": 3,
-        "invuln_sv": null,
+        "invuln_sv": 4,
         "Ld": 8,
         "OC": 4
       }
@@ -4563,7 +4563,7 @@
         "T": 5,
         "W": 6,
         "Sv": 2,
-        "invuln_sv": null,
+        "invuln_sv": 4,
         "Ld": 6,
         "OC": 1
       }

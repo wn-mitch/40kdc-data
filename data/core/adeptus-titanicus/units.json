@@ -18,7 +18,8 @@
         "Sv": 2,
         "invuln_sv": null,
         "Ld": 6,
-        "OC": 20
+        "OC": 20,
+        "invuln_sv_ranged": 5
       }
     ],
     "points": [
@@ -95,7 +96,8 @@
         "Sv": 2,
         "invuln_sv": null,
         "Ld": 6,
-        "OC": 20
+        "OC": 20,
+        "invuln_sv_ranged": 5
       }
     ],
     "points": [
@@ -174,7 +176,8 @@
         "Sv": 2,
         "invuln_sv": null,
         "Ld": 6,
-        "OC": 16
+        "OC": 16,
+        "invuln_sv_ranged": 5
       }
     ],
     "points": [
@@ -249,7 +252,8 @@
         "Sv": 2,
         "invuln_sv": null,
         "Ld": 6,
-        "OC": 30
+        "OC": 30,
+        "invuln_sv_ranged": 5
       }
     ],
     "points": [
