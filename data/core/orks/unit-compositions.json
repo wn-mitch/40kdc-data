@@ -10035,10 +10035,14 @@
         "min": 1,
         "max": 1,
         "is_leader_model": false,
+        "base_size_mm": {
+          "shape": "hull"
+        },
         "default_weapon_ids": [
           "crushin-bulk",
           "lifta-droppa"
-        ]
+        ],
+        "hull_shape_id": "battlewagon"
       }
     ],
     "game_version": {
@@ -10324,12 +10328,16 @@
         "min": 1,
         "max": 1,
         "is_leader_model": false,
+        "base_size_mm": {
+          "shape": "hull"
+        },
         "default_weapon_ids": [
           "crushin-bulk-kill-tank",
           "dual-big-shoota",
           "skorcha",
           "tank-kannon"
-        ]
+        ],
+        "hull_shape_id": "kill-tank"
       }
     ],
     "game_version": {
@@ -11588,12 +11596,16 @@
         "min": 1,
         "max": 1,
         "is_leader_model": false,
+        "base_size_mm": {
+          "shape": "hull"
+        },
         "default_weapon_ids": [
           "armoured-hull-grot-mega-tank",
           "dual-big-shoota-grot-mega-tank",
           "dual-grotzooka",
           "mega-tank-weapons"
-        ]
+        ],
+        "hull_shape_id": "grot-mega-tank"
       }
     ],
     "game_version": {
@@ -11903,7 +11915,11 @@
         "name": "Mekboy Workshop",
         "min": 1,
         "max": 1,
-        "is_leader_model": false
+        "is_leader_model": false,
+        "base_size_mm": {
+          "shape": "hull",
+          "draft": true
+        }
       }
     ],
     "game_version": {
@@ -11950,10 +11966,14 @@
         "min": 4,
         "max": 8,
         "is_leader_model": false,
+        "base_size_mm": {
+          "shape": "hull"
+        },
         "default_weapon_ids": [
           "grot-tank-shoota",
           "ramshackle-hull"
-        ]
+        ],
+        "hull_shape_id": "grot-tank"
       }
     ],
     "game_version": {
@@ -12374,11 +12394,15 @@
         "min": 1,
         "max": 1,
         "is_leader_model": false,
+        "base_size_mm": {
+          "shape": "hull"
+        },
         "default_weapon_ids": [
           "armoured-hull",
           "big-shoota",
           "big-shoota"
-        ]
+        ],
+        "hull_shape_id": "big-trakk"
       }
     ],
     "game_version": {

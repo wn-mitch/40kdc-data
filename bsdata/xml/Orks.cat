@@ -9205,7 +9205,7 @@ Ranged weapons equipped by models in this unit gain [IGNORES COVER].</characteri
             <characteristic name="LD" typeId="58d2-b879-49c7-43bc">7+</characteristic>
             <characteristic name="OC" typeId="bef7-942a-1a23-59f8">3</characteristic>
             <characteristic name="InSv" typeId="55a7-5b54-c60d-11dc">6+</characteristic>
-            <characteristic name="Base" typeId="nr-base-size"></characteristic>
+            <characteristic name="Base" typeId="nr-base-size">Hull</characteristic>
           </characteristics>
         </profile>
         <profile name="Damaged" id="a203-a667-9824-5a60" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
@@ -9704,7 +9704,7 @@ Ranged weapons equipped by models in this unit gain [IGNORES COVER].</characteri
             <characteristic name="LD" typeId="58d2-b879-49c7-43bc">8+</characteristic>
             <characteristic name="OC" typeId="bef7-942a-1a23-59f8">4</characteristic>
             <characteristic name="InSv" typeId="55a7-5b54-c60d-11dc"></characteristic>
-            <characteristic name="Base" typeId="nr-base-size"></characteristic>
+            <characteristic name="Base" typeId="nr-base-size">Hull</characteristic>
           </characteristics>
         </profile>
         <profile name="Bizarrely Resilient" id="539b-be42-5a50-2599" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
@@ -10172,7 +10172,7 @@ Ranged weapons equipped by models in this unit gain [IGNORES COVER].</characteri
                     <characteristic name="LD" typeId="58d2-b879-49c7-43bc">8+</characteristic>
                     <characteristic name="OC" typeId="bef7-942a-1a23-59f8">2</characteristic>
                     <characteristic name="InSv" typeId="55a7-5b54-c60d-11dc"></characteristic>
-                    <characteristic name="Base" typeId="nr-base-size"></characteristic>
+                    <characteristic name="Base" typeId="nr-base-size">Hull</characteristic>
                   </characteristics>
                 </profile>
               </profiles>
@@ -10747,7 +10747,7 @@ Ranged weapons equipped by models in this unit gain [IGNORES COVER].</characteri
             <characteristic name="LD" typeId="58d2-b879-49c7-43bc">6+</characteristic>
             <characteristic name="OC" typeId="bef7-942a-1a23-59f8">10</characteristic>
             <characteristic name="InSv" typeId="55a7-5b54-c60d-11dc"></characteristic>
-            <characteristic name="Base" typeId="nr-base-size"></characteristic>
+            <characteristic name="Base" typeId="nr-base-size">Hull</characteristic>
           </characteristics>
         </profile>
         <profile name="Da Biggest Boom" id="474c-5050-8e3c-9e4d" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
@@ -12944,7 +12944,7 @@ Ranged weapons equipped by models in this unit gain [IGNORES COVER].</characteri
             <characteristic name="LD" typeId="58d2-b879-49c7-43bc">7+</characteristic>
             <characteristic name="OC" typeId="bef7-942a-1a23-59f8">5</characteristic>
             <characteristic name="InSv" typeId="55a7-5b54-c60d-11dc">6+</characteristic>
-            <characteristic name="Base" typeId="nr-base-size"></characteristic>
+            <characteristic name="Base" typeId="nr-base-size">Hull</characteristic>
           </characteristics>
         </profile>
         <profile name="Da Bigger Dey Are, Da Better Dey Drop" id="e690-0c96-ab6e-14f9" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
@@ -13527,7 +13527,7 @@ Ranged weapons equipped by models in this unit gain [IGNORES COVER].</characteri
             <characteristic name="LD" typeId="58d2-b879-49c7-43bc">7+</characteristic>
             <characteristic name="OC" typeId="bef7-942a-1a23-59f8">0</characteristic>
             <characteristic name="InSv" typeId="55a7-5b54-c60d-11dc"></characteristic>
-            <characteristic name="Base" typeId="nr-base-size"></characteristic>
+            <characteristic name="Base" typeId="nr-base-size">Hull</characteristic>
           </characteristics>
         </profile>
         <profile name="Deadly Demise" id="9886-f258-3054-00ab" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">

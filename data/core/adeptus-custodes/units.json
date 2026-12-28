@@ -3607,6 +3607,9 @@
     "faction_keywords": [
       "Adeptus Custodes"
     ],
+    "base_size_mm": {
+      "shape": "hull"
+    },
     "model_count": {
       "min": 1,
       "max": 1

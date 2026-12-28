@@ -8,7 +8,8 @@
       "grey-knights/rhino",
       "agents-of-the-imperium/imperial-rhino",
       "adeptus-custodes/anathema-psykana-rhino",
-      "adepta-sororitas/sororitas-rhino"
+      "adepta-sororitas/sororitas-rhino",
+      "adeptus-astartes/rhino-primaris"
     ]
   },
   {
@@ -28,7 +29,9 @@
     "name": "Razorback",
     "match": "^razorback",
     "units": [
-      "grey-knights/razorback"
+      "grey-knights/razorback",
+      "adeptus-astartes/razorback",
+      "adeptus-astartes/relic-razorback"
     ]
   },
   {
@@ -43,7 +46,9 @@
       "thousand-sons/chaos-predator-annihilator",
       "thousand-sons/chaos-predator-destructor",
       "world-eaters/chaos-predator-annihilator",
-      "world-eaters/chaos-predator-destructor"
+      "world-eaters/chaos-predator-destructor",
+      "adeptus-astartes/predator-annihilator",
+      "adeptus-astartes/predator-destructor"
     ]
   },
   {
@@ -60,7 +65,8 @@
     "match": "^(chaos |[a-z ]+ )?vindicator$",
     "units": [
       "chaos-space-marines/chaos-vindicator",
-      "thousand-sons/chaos-vindicator"
+      "thousand-sons/chaos-vindicator",
+      "adeptus-astartes/vindicator"
     ]
   },
   {
@@ -99,7 +105,9 @@
       "death-guard/chaos-land-raider",
       "emperors-children/chaos-land-raider",
       "thousand-sons/chaos-land-raider",
-      "world-eaters/chaos-land-raider"
+      "world-eaters/chaos-land-raider",
+      "adeptus-astartes/land-raider-excelsior",
+      "adeptus-custodes/venerable-land-raider"
     ]
   },
   {
@@ -412,7 +420,8 @@
     "name": "Battlewagon",
     "match": "^battlewagon( \\(16/16\\))?$",
     "units": [
-      "orks/battlewagon"
+      "orks/battlewagon",
+      "orks/lifta-wagon"
     ]
   },
   {
@@ -494,5 +503,142 @@
     "units": [
       "tyranids/sporocyst"
     ]
+  },
+  {
+    "id": "whirlwind",
+    "name": "Whirlwind",
+    "match": "^([a-z ]+ )?whirlwind( \\(camo\\)| 3/3)?$",
+    "units": [
+      "adeptus-astartes/whirlwind"
+    ]
+  },
+  {
+    "id": "hammerfall-bunker",
+    "name": "Hammerfall Bunker",
+    "match": "^hammerfall bunker",
+    "units": [
+      "adeptus-astartes/hammerfall-bunker"
+    ]
+  },
+  {
+    "id": "kratos",
+    "name": "Kratos",
+    "match": "^kratos with",
+    "units": [
+      "adeptus-astartes/kratos"
+    ]
+  },
+  {
+    "id": "sicaran",
+    "name": "Sicaran",
+    "match": "^sicaran( battle tank| with .*)?$",
+    "units": [
+      "adeptus-astartes/sicaran"
+    ]
+  },
+  {
+    "id": "typhon",
+    "name": "Typhon",
+    "match": "^(hellforged )?typhon( heavy siege tank| with .*)?$",
+    "units": [
+      "adeptus-astartes/typhon"
+    ]
+  },
+  {
+    "id": "cerberus",
+    "name": "Cerberus",
+    "match": "^cerberus$",
+    "units": [
+      "adeptus-astartes/cerberus"
+    ]
+  },
+  {
+    "id": "falchion",
+    "name": "Falchion",
+    "match": "^falchion$",
+    "units": [
+      "adeptus-astartes/falchion"
+    ]
+  },
+  {
+    "id": "mastodon",
+    "name": "Mastodon",
+    "match": "mastodon",
+    "units": [
+      "adeptus-astartes/mastodon"
+    ]
+  },
+  {
+    "id": "rapier-carrier",
+    "name": "Rapier Carrier",
+    "match": "^rapier carrier$",
+    "units": [
+      "adeptus-astartes/rapier-carrier"
+    ]
+  },
+  {
+    "id": "tarantula-sentry-gun",
+    "name": "Tarantula Sentry Gun",
+    "match": "tarantula sentry gun",
+    "units": [
+      "adeptus-astartes/tarantula-sentry-battery"
+    ]
+  },
+  {
+    "id": "tarantula-air-defence-battery",
+    "name": "Tarantula Air Defence Battery",
+    "match": "tarantula air defence battery",
+    "units": [
+      "adeptus-astartes/tarantula-air-defence-battery"
+    ]
+  },
+  {
+    "id": "terrax-pattern-termite",
+    "name": "Terrax-pattern Termite",
+    "match": "terrax.pattern termite",
+    "units": [
+      "adeptus-astartes/terrax-pattern-termite"
+    ]
+  },
+  {
+    "id": "kill-tank",
+    "name": "Kill Tank",
+    "match": "^kill tank",
+    "units": [
+      "orks/kill-tank"
+    ]
+  },
+  {
+    "id": "big-trakk",
+    "name": "Big Trakk",
+    "match": "^big trakk",
+    "units": [
+      "orks/big-trakk"
+    ]
+  },
+  {
+    "id": "grot-mega-tank",
+    "name": "Grot Mega-tank",
+    "match": "^grot mega.tank",
+    "units": [
+      "orks/grot-mega-tank"
+    ]
+  },
+  {
+    "id": "grot-tank",
+    "name": "Grot Tank",
+    "match": "^grot tank( \\(4/4\\)| \\d)$",
+    "units": [
+      "orks/grot-tanks"
+    ]
+  },
+  {
+    "id": "mekboy-workshop",
+    "name": "Mekboy Workshop",
+    "match": "(?!)",
+    "units": [
+      "orks/mekboy-workshop"
+    ],
+    "note": "Six separate scenery pieces the player arranges, not one footprint."
   }
 ]

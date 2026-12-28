@@ -36941,12 +36941,16 @@
         "min": 1,
         "max": 1,
         "is_leader_model": false,
+        "base_size_mm": {
+          "shape": "hull"
+        },
         "default_weapon_ids": [
           "armoured-tracks-predator-destructor",
           "lascannon",
           "lascannon",
           "predator-autocannon"
-        ]
+        ],
+        "hull_shape_id": "predator"
       }
     ],
     "game_version": {
@@ -37555,10 +37559,14 @@
         "min": 1,
         "max": 1,
         "is_leader_model": false,
+        "base_size_mm": {
+          "shape": "hull"
+        },
         "default_weapon_ids": [
           "armoured-tracks-whirlwind",
           "whirlwind-vengeance-launcher"
-        ]
+        ],
+        "hull_shape_id": "whirlwind"
       }
     ],
     "game_version": {
@@ -38223,10 +38231,14 @@
         "min": 1,
         "max": 1,
         "is_leader_model": false,
+        "base_size_mm": {
+          "shape": "hull"
+        },
         "default_weapon_ids": [
           "hammerfall-heavy-bolter-array",
           "hammerfall-missile-launcher"
-        ]
+        ],
+        "hull_shape_id": "hammerfall-bunker"
       }
     ],
     "game_version": {
@@ -38345,12 +38357,16 @@
         "min": 1,
         "max": 1,
         "is_leader_model": false,
+        "base_size_mm": {
+          "shape": "hull"
+        },
         "default_weapon_ids": [
           "armoured-tracks-predator-annihilator",
           "lascannon",
           "lascannon",
           "predator-twin-lascannon"
-        ]
+        ],
+        "hull_shape_id": "predator"
       }
     ],
     "game_version": {
@@ -38529,10 +38545,14 @@
         "min": 1,
         "max": 1,
         "is_leader_model": false,
+        "base_size_mm": {
+          "shape": "hull"
+        },
         "default_weapon_ids": [
           "armoured-tracks-vindicator",
           "demolisher-cannon"
-        ]
+        ],
+        "hull_shape_id": "vindicator"
       }
     ],
     "game_version": {
@@ -38671,10 +38691,14 @@
         "min": 1,
         "max": 1,
         "is_leader_model": false,
+        "base_size_mm": {
+          "shape": "hull"
+        },
         "default_weapon_ids": [
           "armoured-tracks-razorback",
           "twin-heavy-bolter"
-        ]
+        ],
+        "hull_shape_id": "razorback"
       }
     ],
     "game_version": {
@@ -38835,6 +38859,9 @@
         "min": 1,
         "max": 1,
         "is_leader_model": false,
+        "base_size_mm": {
+          "shape": "hull"
+        },
         "default_weapon_ids": [
           "armoured-tracks",
           "heavy-flamer-mastodon",
@@ -38843,7 +38870,8 @@
           "lascannon",
           "siege-melta-array",
           "skyreaper-battery"
-        ]
+        ],
+        "hull_shape_id": "mastodon"
       }
     ],
     "game_version": {
@@ -39114,10 +39142,14 @@
         "min": 1,
         "max": 1,
         "is_leader_model": false,
+        "base_size_mm": {
+          "shape": "hull"
+        },
         "default_weapon_ids": [
           "armoured-tracks",
           "cerberus-neutron-pulse-array"
-        ]
+        ],
+        "hull_shape_id": "cerberus"
       }
     ],
     "game_version": {
@@ -39304,11 +39336,15 @@
         "min": 1,
         "max": 1,
         "is_leader_model": false,
+        "base_size_mm": {
+          "shape": "hull"
+        },
         "default_weapon_ids": [
           "armoured-hull-rapier-carrier",
           "boltgun",
           "quad-heavy-bolter"
-        ]
+        ],
+        "hull_shape_id": "rapier-carrier"
       }
     ],
     "game_version": {
@@ -39469,10 +39505,14 @@
         "min": 1,
         "max": 1,
         "is_leader_model": false,
+        "base_size_mm": {
+          "shape": "hull"
+        },
         "default_weapon_ids": [
           "armoured-tracks-relic-razorback",
           "twin-heavy-bolter"
-        ]
+        ],
+        "hull_shape_id": "razorback"
       }
     ],
     "game_version": {
@@ -39657,10 +39697,14 @@
         "min": 1,
         "max": 1,
         "is_leader_model": false,
+        "base_size_mm": {
+          "shape": "hull"
+        },
         "default_weapon_ids": [
           "armoured-tracks-rhino-primaris",
           "twin-plasma-gun"
-        ]
+        ],
+        "hull_shape_id": "rhino"
       }
     ],
     "game_version": {
@@ -40236,11 +40280,15 @@
         "min": 1,
         "max": 1,
         "is_leader_model": false,
+        "base_size_mm": {
+          "shape": "hull"
+        },
         "default_weapon_ids": [
           "armoured-tracks",
           "heavy-bolter-sicaran",
           "herakles-pattern-autocannon"
-        ]
+        ],
+        "hull_shape_id": "sicaran"
       }
     ],
     "game_version": {
@@ -40488,13 +40536,17 @@
         "min": 1,
         "max": 1,
         "is_leader_model": false,
+        "base_size_mm": {
+          "shape": "hull"
+        },
         "default_weapon_ids": [
           "armoured-tracks",
           "quad-lascannon",
           "quad-lascannon",
           "twin-falchion-volcano-cannon",
           "twin-heavy-bolter"
-        ]
+        ],
+        "hull_shape_id": "falchion"
       }
     ],
     "game_version": {
@@ -41056,10 +41108,14 @@
         "min": 1,
         "max": 1,
         "is_leader_model": false,
+        "base_size_mm": {
+          "shape": "hull"
+        },
         "default_weapon_ids": [
           "armoured-hull-tarantula-air-defence-battery",
           "tarantula-air-defence-missiles"
-        ]
+        ],
+        "hull_shape_id": "tarantula-air-defence-battery"
       }
     ],
     "game_version": {
@@ -41156,10 +41212,14 @@
         "min": 1,
         "max": 3,
         "is_leader_model": false,
+        "base_size_mm": {
+          "shape": "hull"
+        },
         "default_weapon_ids": [
           "armoured-hull-tarantula-sentry-battery",
           "twin-heavy-bolter-tarantula-sentry-battery"
-        ]
+        ],
+        "hull_shape_id": "tarantula-sentry-gun"
       }
     ],
     "game_version": {
@@ -41296,12 +41356,16 @@
         "min": 1,
         "max": 1,
         "is_leader_model": false,
+        "base_size_mm": {
+          "shape": "hull"
+        },
         "default_weapon_ids": [
           "combi-weapon-terrax-pattern-termite",
           "combi-weapon-terrax-pattern-termite",
           "termite-drill",
           "terrax-melta-cutter"
-        ]
+        ],
+        "hull_shape_id": "terrax-pattern-termite"
       }
     ],
     "game_version": {
@@ -41450,10 +41514,14 @@
         "min": 1,
         "max": 1,
         "is_leader_model": false,
+        "base_size_mm": {
+          "shape": "hull"
+        },
         "default_weapon_ids": [
           "armoured-tracks",
           "dreadhammer-siege-cannon"
-        ]
+        ],
+        "hull_shape_id": "typhon"
       }
     ],
     "game_version": {
@@ -41974,6 +42042,9 @@
         "min": 1,
         "max": 1,
         "is_leader_model": false,
+        "base_size_mm": {
+          "shape": "hull"
+        },
         "default_weapon_ids": [
           "armoured-tracks",
           "autocannon",
@@ -41982,7 +42053,8 @@
           "heavy-bolter-kratos",
           "heavy-bolter-kratos",
           "kratos-battle-cannon"
-        ]
+        ],
+        "hull_shape_id": "kratos"
       }
     ],
     "game_version": {
@@ -42433,12 +42505,16 @@
         "min": 1,
         "max": 1,
         "is_leader_model": false,
+        "base_size_mm": {
+          "shape": "hull"
+        },
         "default_weapon_ids": [
           "armoured-tracks",
           "godhammer-lascannon",
           "godhammer-lascannon",
           "grav-cannon"
-        ]
+        ],
+        "hull_shape_id": "land-raider"
       }
     ],
     "game_version": {

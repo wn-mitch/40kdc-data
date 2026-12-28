@@ -16658,6 +16658,9 @@
     "faction_keywords": [
       "Adeptus Astartes"
     ],
+    "base_size_mm": {
+      "shape": "hull"
+    },
     "model_count": {
       "min": 1,
       "max": 1
@@ -16807,6 +16810,9 @@
     "faction_keywords": [
       "Adeptus Astartes"
     ],
+    "base_size_mm": {
+      "shape": "hull"
+    },
     "model_count": {
       "min": 1,
       "max": 1
@@ -16881,6 +16887,9 @@
     "faction_keywords": [
       "Adeptus Astartes"
     ],
+    "base_size_mm": {
+      "shape": "hull"
+    },
     "model_count": {
       "min": 1,
       "max": 1
@@ -16949,6 +16958,9 @@
     "faction_keywords": [
       "Adeptus Astartes"
     ],
+    "base_size_mm": {
+      "shape": "hull"
+    },
     "model_count": {
       "min": 1,
       "max": 1
@@ -17028,6 +17040,9 @@
     "faction_keywords": [
       "Adeptus Astartes"
     ],
+    "base_size_mm": {
+      "shape": "hull"
+    },
     "model_count": {
       "min": 1,
       "max": 1
@@ -17100,6 +17115,9 @@
     "faction_keywords": [
       "Adeptus Astartes"
     ],
+    "base_size_mm": {
+      "shape": "hull"
+    },
     "model_count": {
       "min": 1,
       "max": 1
@@ -17178,6 +17196,9 @@
     "faction_keywords": [
       "Adeptus Astartes"
     ],
+    "base_size_mm": {
+      "shape": "hull"
+    },
     "model_count": {
       "min": 1,
       "max": 1
@@ -17255,6 +17276,9 @@
     "faction_keywords": [
       "Adeptus Astartes"
     ],
+    "base_size_mm": {
+      "shape": "hull"
+    },
     "model_count": {
       "min": 1,
       "max": 1
@@ -17324,6 +17348,9 @@
     "faction_keywords": [
       "Adeptus Astartes"
     ],
+    "base_size_mm": {
+      "shape": "hull"
+    },
     "model_count": {
       "min": 1,
       "max": 1
@@ -17388,6 +17415,9 @@
     "faction_keywords": [
       "Adeptus Astartes"
     ],
+    "base_size_mm": {
+      "shape": "hull"
+    },
     "model_count": {
       "min": 1,
       "max": 1
@@ -17455,6 +17485,9 @@
     "faction_keywords": [
       "Adeptus Astartes"
     ],
+    "base_size_mm": {
+      "shape": "hull"
+    },
     "model_count": {
       "min": 1,
       "max": 1
@@ -17522,6 +17555,9 @@
     "faction_keywords": [
       "Adeptus Astartes"
     ],
+    "base_size_mm": {
+      "shape": "hull"
+    },
     "model_count": {
       "min": 1,
       "max": 1
@@ -17668,6 +17704,9 @@
     "faction_keywords": [
       "Adeptus Astartes"
     ],
+    "base_size_mm": {
+      "shape": "hull"
+    },
     "model_count": {
       "min": 1,
       "max": 1
@@ -17986,6 +18025,9 @@
     "faction_keywords": [
       "Adeptus Astartes"
     ],
+    "base_size_mm": {
+      "shape": "hull"
+    },
     "model_count": {
       "min": 1,
       "max": 1
@@ -18055,6 +18097,9 @@
     "faction_keywords": [
       "Adeptus Astartes"
     ],
+    "base_size_mm": {
+      "shape": "hull"
+    },
     "model_count": {
       "min": 1,
       "max": 3
@@ -18115,6 +18160,9 @@
     "faction_keywords": [
       "Adeptus Astartes"
     ],
+    "base_size_mm": {
+      "shape": "hull"
+    },
     "model_count": {
       "min": 1,
       "max": 1
@@ -18184,6 +18232,9 @@
     "faction_keywords": [
       "Adeptus Astartes"
     ],
+    "base_size_mm": {
+      "shape": "hull"
+    },
     "model_count": {
       "min": 1,
       "max": 1
@@ -18338,6 +18389,9 @@
     "faction_keywords": [
       "Adeptus Astartes"
     ],
+    "base_size_mm": {
+      "shape": "hull"
+    },
     "model_count": {
       "min": 1,
       "max": 1
@@ -18413,6 +18467,9 @@
     "faction_keywords": [
       "Adeptus Astartes"
     ],
+    "base_size_mm": {
+      "shape": "hull"
+    },
     "model_count": {
       "min": 1,
       "max": 1

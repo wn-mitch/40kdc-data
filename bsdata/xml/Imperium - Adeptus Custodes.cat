@@ -5728,7 +5728,7 @@ You can re-roll the Advance roll.</characteristic>
             <characteristic name="LD" typeId="58d2-b879-49c7-43bc">7+</characteristic>
             <characteristic name="OC" typeId="bef7-942a-1a23-59f8">1</characteristic>
             <characteristic name="InSv" typeId="55a7-5b54-c60d-11dc"></characteristic>
-            <characteristic name="Base" typeId="nr-base-size"></characteristic>
+            <characteristic name="Base" typeId="nr-base-size">Hull</characteristic>
           </characteristics>
         </profile>
         <profile name="Assault Ramp" id="7620-545e-548c-f160" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
