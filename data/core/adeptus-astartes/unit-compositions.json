@@ -36610,5 +36610,6022 @@
       ],
       "uniform": []
     }
+  },
+  {
+    "unit_id": "centurion-assault-squad",
+    "faction_id": "adeptus-astartes",
+    "models": [
+      {
+        "name": "Assault Centurion Sergeant",
+        "min": 1,
+        "max": 1,
+        "is_leader_model": true,
+        "base_size_mm": {
+          "shape": "round",
+          "diameter": 50
+        },
+        "default_weapon_ids": [
+          "centurion-bolters",
+          "siege-drills",
+          "twin-flamer"
+        ],
+        "profile_name": "Assault Centurion"
+      },
+      {
+        "name": "Assault Centurion",
+        "min": 2,
+        "max": 5,
+        "is_leader_model": false,
+        "base_size_mm": {
+          "shape": "round",
+          "diameter": 50
+        },
+        "default_weapon_ids": [
+          "centurion-bolters",
+          "siege-drills",
+          "twin-flamer"
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "tiers": [
+      {
+        "models": [
+          {
+            "name": "Assault Centurion Sergeant",
+            "min": 1,
+            "max": 1
+          },
+          {
+            "name": "Assault Centurion",
+            "min": 2,
+            "max": 2
+          }
+        ]
+      },
+      {
+        "models": [
+          {
+            "name": "Assault Centurion Sergeant",
+            "min": 1,
+            "max": 1
+          },
+          {
+            "name": "Assault Centurion",
+            "min": 5,
+            "max": 5
+          }
+        ]
+      }
+    ],
+    "loadout": {
+      "stock": [
+        {
+          "model": "Assault Centurion Sergeant",
+          "models": 1,
+          "items": [
+            {
+              "id": "centurion-bolters",
+              "count": 1
+            },
+            {
+              "id": "siege-drills",
+              "count": 1
+            },
+            {
+              "id": "twin-flamer",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "model": "Assault Centurion",
+          "models": 2,
+          "items": [
+            {
+              "id": "centurion-bolters",
+              "count": 2
+            },
+            {
+              "id": "siege-drills",
+              "count": 2
+            },
+            {
+              "id": "twin-flamer",
+              "count": 2
+            }
+          ]
+        }
+      ],
+      "templates": [
+        {
+          "model": "Assault Centurion Sergeant",
+          "items": [
+            {
+              "id": "centurion-bolters",
+              "count": 1
+            },
+            {
+              "id": "siege-drills",
+              "count": 1
+            },
+            {
+              "id": "twin-flamer",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "model": "Assault Centurion",
+          "items": [
+            {
+              "id": "centurion-bolters",
+              "count": 1
+            },
+            {
+              "id": "siege-drills",
+              "count": 1
+            },
+            {
+              "id": "twin-flamer",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "slots": [
+        {
+          "model": "Assault Centurion Sergeant",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [
+              {
+                "id": "centurion-assault-launcher",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "centurion-bolters",
+                "count": 1
+              }
+            ]
+          ]
+        },
+        {
+          "model": "Assault Centurion Sergeant",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [
+              {
+                "id": "siege-drills",
+                "count": 1
+              }
+            ]
+          ]
+        },
+        {
+          "model": "Assault Centurion Sergeant",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [
+              {
+                "id": "twin-flamer",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "twin-meltagun",
+                "count": 1
+              }
+            ]
+          ]
+        },
+        {
+          "model": "Assault Centurion",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [
+              {
+                "id": "centurion-assault-launcher",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "centurion-bolters",
+                "count": 1
+              }
+            ]
+          ]
+        },
+        {
+          "model": "Assault Centurion",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [
+              {
+                "id": "siege-drills",
+                "count": 1
+              }
+            ]
+          ]
+        },
+        {
+          "model": "Assault Centurion",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [
+              {
+                "id": "twin-flamer",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "twin-meltagun",
+                "count": 1
+              }
+            ]
+          ]
+        }
+      ],
+      "limits": [],
+      "options": [
+        {
+          "model": "Assault Centurion Sergeant",
+          "id": "centurion-assault-launcher",
+          "input": "checkbox",
+          "default": 0
+        },
+        {
+          "model": "Assault Centurion Sergeant",
+          "id": "centurion-bolters",
+          "input": "checkbox",
+          "default": 1
+        },
+        {
+          "model": "Assault Centurion Sergeant",
+          "id": "siege-drills",
+          "input": "checkbox",
+          "default": 1
+        },
+        {
+          "model": "Assault Centurion Sergeant",
+          "id": "twin-flamer",
+          "input": "checkbox",
+          "default": 1
+        },
+        {
+          "model": "Assault Centurion Sergeant",
+          "id": "twin-meltagun",
+          "input": "checkbox",
+          "default": 0
+        },
+        {
+          "model": "Assault Centurion",
+          "id": "centurion-assault-launcher",
+          "input": "stepper",
+          "default": 0
+        },
+        {
+          "model": "Assault Centurion",
+          "id": "centurion-bolters",
+          "input": "stepper",
+          "default": 2
+        },
+        {
+          "model": "Assault Centurion",
+          "id": "siege-drills",
+          "input": "stepper",
+          "default": 2
+        },
+        {
+          "model": "Assault Centurion",
+          "id": "twin-flamer",
+          "input": "stepper",
+          "default": 2
+        },
+        {
+          "model": "Assault Centurion",
+          "id": "twin-meltagun",
+          "input": "stepper",
+          "default": 0
+        }
+      ],
+      "uniform": []
+    }
+  },
+  {
+    "unit_id": "predator-destructor",
+    "faction_id": "adeptus-astartes",
+    "models": [
+      {
+        "name": "Predator Destructor",
+        "min": 1,
+        "max": 1,
+        "is_leader_model": false,
+        "default_weapon_ids": [
+          "armoured-tracks-predator-destructor",
+          "lascannon",
+          "lascannon",
+          "predator-autocannon"
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "tiers": [
+      {
+        "models": [
+          {
+            "name": "Predator Destructor",
+            "min": 1,
+            "max": 1
+          }
+        ]
+      }
+    ],
+    "loadout": {
+      "stock": [
+        {
+          "model": "Predator Destructor",
+          "models": 1,
+          "items": [
+            {
+              "id": "armoured-tracks-predator-destructor",
+              "count": 1
+            },
+            {
+              "id": "lascannon",
+              "count": 2
+            },
+            {
+              "id": "predator-autocannon",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "templates": [
+        {
+          "model": "Predator Destructor",
+          "items": [
+            {
+              "id": "armoured-tracks-predator-destructor",
+              "count": 1
+            },
+            {
+              "id": "lascannon",
+              "count": 2
+            },
+            {
+              "id": "predator-autocannon",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "slots": [
+        {
+          "model": "Predator Destructor",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [],
+            [
+              {
+                "id": "hunter-killer-missile-predator-destructor",
+                "count": 1
+              }
+            ]
+          ]
+        },
+        {
+          "model": "Predator Destructor",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [],
+            [
+              {
+                "id": "storm-bolter",
+                "count": 1
+              }
+            ]
+          ]
+        },
+        {
+          "model": "Predator Destructor",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [
+              {
+                "id": "armoured-tracks-predator-destructor",
+                "count": 1
+              },
+              {
+                "id": "predator-autocannon",
+                "count": 1
+              }
+            ]
+          ]
+        },
+        {
+          "model": "Predator Destructor",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [
+              {
+                "id": "heavy-bolter-predator-destructor",
+                "count": 2
+              }
+            ],
+            [
+              {
+                "id": "lascannon",
+                "count": 2
+              }
+            ]
+          ]
+        }
+      ],
+      "limits": [],
+      "options": [
+        {
+          "model": "Predator Destructor",
+          "id": "armoured-tracks-predator-destructor",
+          "input": "checkbox",
+          "default": 1
+        },
+        {
+          "model": "Predator Destructor",
+          "id": "heavy-bolter-predator-destructor",
+          "input": "stepper",
+          "default": 0
+        },
+        {
+          "model": "Predator Destructor",
+          "id": "hunter-killer-missile-predator-destructor",
+          "input": "checkbox",
+          "default": 0
+        },
+        {
+          "model": "Predator Destructor",
+          "id": "lascannon",
+          "input": "stepper",
+          "default": 2
+        },
+        {
+          "model": "Predator Destructor",
+          "id": "predator-autocannon",
+          "input": "checkbox",
+          "default": 1
+        },
+        {
+          "model": "Predator Destructor",
+          "id": "storm-bolter",
+          "input": "checkbox",
+          "default": 0
+        }
+      ],
+      "uniform": []
+    }
+  },
+  {
+    "unit_id": "stormraven-gunship",
+    "faction_id": "adeptus-astartes",
+    "models": [
+      {
+        "name": "Stormraven Gunship",
+        "min": 1,
+        "max": 1,
+        "is_leader_model": false,
+        "base_size_mm": {
+          "shape": "oval",
+          "width": 120,
+          "length": 92
+        },
+        "default_weapon_ids": [
+          "armoured-hull-stormraven-gunship",
+          "stormstrike-missile-launcher",
+          "stormstrike-missile-launcher",
+          "twin-assault-cannon",
+          "typhoon-missile-launcher"
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "tiers": [
+      {
+        "models": [
+          {
+            "name": "Stormraven Gunship",
+            "min": 1,
+            "max": 1
+          }
+        ]
+      }
+    ],
+    "loadout": {
+      "stock": [
+        {
+          "model": "Stormraven Gunship",
+          "models": 1,
+          "items": [
+            {
+              "id": "armoured-hull-stormraven-gunship",
+              "count": 1
+            },
+            {
+              "id": "stormstrike-missile-launcher",
+              "count": 2
+            },
+            {
+              "id": "twin-assault-cannon",
+              "count": 1
+            },
+            {
+              "id": "typhoon-missile-launcher",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "templates": [
+        {
+          "model": "Stormraven Gunship",
+          "items": [
+            {
+              "id": "armoured-hull-stormraven-gunship",
+              "count": 1
+            },
+            {
+              "id": "stormstrike-missile-launcher",
+              "count": 2
+            },
+            {
+              "id": "twin-assault-cannon",
+              "count": 1
+            },
+            {
+              "id": "typhoon-missile-launcher",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "slots": [
+        {
+          "model": "Stormraven Gunship",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [],
+            [
+              {
+                "id": "hurricane-bolter",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "hurricane-bolter",
+                "count": 2
+              }
+            ]
+          ]
+        },
+        {
+          "model": "Stormraven Gunship",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [],
+            [
+              {
+                "id": "twin-heavy-plasma-cannon",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "twin-lascannon",
+                "count": 1
+              }
+            ]
+          ]
+        },
+        {
+          "model": "Stormraven Gunship",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [
+              {
+                "id": "armoured-hull-stormraven-gunship",
+                "count": 1
+              },
+              {
+                "id": "stormstrike-missile-launcher",
+                "count": 2
+              }
+            ]
+          ]
+        },
+        {
+          "model": "Stormraven Gunship",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [
+              {
+                "id": "twin-assault-cannon",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "twin-heavy-plasma-cannon",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "twin-lascannon",
+                "count": 1
+              }
+            ]
+          ]
+        },
+        {
+          "model": "Stormraven Gunship",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [
+              {
+                "id": "twin-heavy-bolter",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "twin-multi-melta",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "typhoon-missile-launcher",
+                "count": 1
+              }
+            ]
+          ]
+        }
+      ],
+      "limits": [],
+      "options": [
+        {
+          "model": "Stormraven Gunship",
+          "id": "armoured-hull-stormraven-gunship",
+          "input": "checkbox",
+          "default": 1
+        },
+        {
+          "model": "Stormraven Gunship",
+          "id": "hurricane-bolter",
+          "input": "stepper",
+          "default": 0
+        },
+        {
+          "model": "Stormraven Gunship",
+          "id": "stormstrike-missile-launcher",
+          "input": "stepper",
+          "default": 2
+        },
+        {
+          "model": "Stormraven Gunship",
+          "id": "twin-assault-cannon",
+          "input": "checkbox",
+          "default": 1
+        },
+        {
+          "model": "Stormraven Gunship",
+          "id": "twin-heavy-bolter",
+          "input": "checkbox",
+          "default": 0
+        },
+        {
+          "model": "Stormraven Gunship",
+          "id": "twin-heavy-plasma-cannon",
+          "input": "checkbox",
+          "default": 0
+        },
+        {
+          "model": "Stormraven Gunship",
+          "id": "twin-lascannon",
+          "input": "checkbox",
+          "default": 0
+        },
+        {
+          "model": "Stormraven Gunship",
+          "id": "twin-multi-melta",
+          "input": "checkbox",
+          "default": 0
+        },
+        {
+          "model": "Stormraven Gunship",
+          "id": "typhoon-missile-launcher",
+          "input": "checkbox",
+          "default": 1
+        }
+      ],
+      "uniform": []
+    }
+  },
+  {
+    "unit_id": "stormtalon-gunship",
+    "faction_id": "adeptus-astartes",
+    "models": [
+      {
+        "name": "Stormtalon Gunship",
+        "min": 1,
+        "max": 1,
+        "is_leader_model": false,
+        "base_size_mm": {
+          "shape": "oval",
+          "width": 120,
+          "length": 92
+        },
+        "default_weapon_ids": [
+          "armoured-hull",
+          "skyhammer-missile-launcher-stormtalon-gunship",
+          "twin-assault-cannon"
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "tiers": [
+      {
+        "models": [
+          {
+            "name": "Stormtalon Gunship",
+            "min": 1,
+            "max": 1
+          }
+        ]
+      }
+    ],
+    "loadout": {
+      "stock": [
+        {
+          "model": "Stormtalon Gunship",
+          "models": 1,
+          "items": [
+            {
+              "id": "armoured-hull",
+              "count": 1
+            },
+            {
+              "id": "skyhammer-missile-launcher-stormtalon-gunship",
+              "count": 1
+            },
+            {
+              "id": "twin-assault-cannon",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "templates": [
+        {
+          "model": "Stormtalon Gunship",
+          "items": [
+            {
+              "id": "armoured-hull",
+              "count": 1
+            },
+            {
+              "id": "skyhammer-missile-launcher-stormtalon-gunship",
+              "count": 1
+            },
+            {
+              "id": "twin-assault-cannon",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "slots": [
+        {
+          "model": "Stormtalon Gunship",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [
+              {
+                "id": "armoured-hull",
+                "count": 1
+              },
+              {
+                "id": "twin-assault-cannon",
+                "count": 1
+              }
+            ]
+          ]
+        },
+        {
+          "model": "Stormtalon Gunship",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [
+              {
+                "id": "skyhammer-missile-launcher-stormtalon-gunship",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "twin-heavy-bolter",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "twin-lascannon",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "typhoon-missile-launcher",
+                "count": 1
+              }
+            ]
+          ]
+        }
+      ],
+      "limits": [],
+      "options": [
+        {
+          "model": "Stormtalon Gunship",
+          "id": "armoured-hull",
+          "input": "checkbox",
+          "default": 1
+        },
+        {
+          "model": "Stormtalon Gunship",
+          "id": "skyhammer-missile-launcher-stormtalon-gunship",
+          "input": "checkbox",
+          "default": 1
+        },
+        {
+          "model": "Stormtalon Gunship",
+          "id": "twin-assault-cannon",
+          "input": "checkbox",
+          "default": 1
+        },
+        {
+          "model": "Stormtalon Gunship",
+          "id": "twin-heavy-bolter",
+          "input": "checkbox",
+          "default": 0
+        },
+        {
+          "model": "Stormtalon Gunship",
+          "id": "twin-lascannon",
+          "input": "checkbox",
+          "default": 0
+        },
+        {
+          "model": "Stormtalon Gunship",
+          "id": "typhoon-missile-launcher",
+          "input": "checkbox",
+          "default": 0
+        }
+      ],
+      "uniform": []
+    }
+  },
+  {
+    "unit_id": "whirlwind",
+    "faction_id": "adeptus-astartes",
+    "models": [
+      {
+        "name": "Whirlwind",
+        "min": 1,
+        "max": 1,
+        "is_leader_model": false,
+        "default_weapon_ids": [
+          "armoured-tracks-whirlwind",
+          "whirlwind-vengeance-launcher"
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "tiers": [
+      {
+        "models": [
+          {
+            "name": "Whirlwind",
+            "min": 1,
+            "max": 1
+          }
+        ]
+      }
+    ],
+    "loadout": {
+      "stock": [
+        {
+          "model": "Whirlwind",
+          "models": 1,
+          "items": [
+            {
+              "id": "armoured-tracks-whirlwind",
+              "count": 1
+            },
+            {
+              "id": "whirlwind-vengeance-launcher",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "templates": [
+        {
+          "model": "Whirlwind",
+          "items": [
+            {
+              "id": "armoured-tracks-whirlwind",
+              "count": 1
+            },
+            {
+              "id": "whirlwind-vengeance-launcher",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "slots": [
+        {
+          "model": "Whirlwind",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [],
+            [
+              {
+                "id": "hunter-killer-missile-whirlwind",
+                "count": 1
+              }
+            ]
+          ]
+        },
+        {
+          "model": "Whirlwind",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [],
+            [
+              {
+                "id": "storm-bolter",
+                "count": 1
+              }
+            ]
+          ]
+        },
+        {
+          "model": "Whirlwind",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [
+              {
+                "id": "armoured-tracks-whirlwind",
+                "count": 1
+              },
+              {
+                "id": "whirlwind-vengeance-launcher",
+                "count": 1
+              }
+            ]
+          ]
+        }
+      ],
+      "limits": [],
+      "options": [
+        {
+          "model": "Whirlwind",
+          "id": "armoured-tracks-whirlwind",
+          "input": "checkbox",
+          "default": 1
+        },
+        {
+          "model": "Whirlwind",
+          "id": "hunter-killer-missile-whirlwind",
+          "input": "checkbox",
+          "default": 0
+        },
+        {
+          "model": "Whirlwind",
+          "id": "storm-bolter",
+          "input": "checkbox",
+          "default": 0
+        },
+        {
+          "model": "Whirlwind",
+          "id": "whirlwind-vengeance-launcher",
+          "input": "checkbox",
+          "default": 1
+        }
+      ],
+      "uniform": []
+    }
+  },
+  {
+    "unit_id": "dreadnought",
+    "faction_id": "adeptus-astartes",
+    "models": [
+      {
+        "name": "Dreadnought",
+        "min": 1,
+        "max": 1,
+        "is_leader_model": false,
+        "base_size_mm": {
+          "shape": "round",
+          "diameter": 60
+        },
+        "default_weapon_ids": [
+          "assault-cannon",
+          "dreadnought-fist",
+          "storm-bolter"
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "tiers": [
+      {
+        "models": [
+          {
+            "name": "Dreadnought",
+            "min": 1,
+            "max": 1
+          }
+        ]
+      }
+    ],
+    "loadout": {
+      "stock": [
+        {
+          "model": "Dreadnought",
+          "models": 1,
+          "items": [
+            {
+              "id": "assault-cannon",
+              "count": 1
+            },
+            {
+              "id": "dreadnought-fist",
+              "count": 1
+            },
+            {
+              "id": "storm-bolter",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "templates": [
+        {
+          "model": "Dreadnought",
+          "items": [
+            {
+              "id": "assault-cannon",
+              "count": 1
+            },
+            {
+              "id": "dreadnought-fist",
+              "count": 1
+            },
+            {
+              "id": "storm-bolter",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "slots": [
+        {
+          "model": "Dreadnought",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [
+              {
+                "id": "assault-cannon",
+                "count": 1
+              },
+              {
+                "id": "crushing-feet",
+                "count": 1
+              },
+              {
+                "id": "missile-launcher",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "assault-cannon",
+                "count": 1
+              },
+              {
+                "id": "dreadnought-fist",
+                "count": 1
+              },
+              {
+                "id": "heavy-flamer-dreadnought",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "assault-cannon",
+                "count": 1
+              },
+              {
+                "id": "dreadnought-fist",
+                "count": 1
+              },
+              {
+                "id": "storm-bolter",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "crushing-feet",
+                "count": 1
+              },
+              {
+                "id": "heavy-plasma-cannon",
+                "count": 1
+              },
+              {
+                "id": "missile-launcher",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "crushing-feet",
+                "count": 1
+              },
+              {
+                "id": "missile-launcher",
+                "count": 1
+              },
+              {
+                "id": "multi-melta",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "crushing-feet",
+                "count": 1
+              },
+              {
+                "id": "missile-launcher",
+                "count": 1
+              },
+              {
+                "id": "multi-melta",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "crushing-feet",
+                "count": 1
+              },
+              {
+                "id": "missile-launcher",
+                "count": 1
+              },
+              {
+                "id": "twin-lascannon",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "dreadnought-fist",
+                "count": 1
+              },
+              {
+                "id": "heavy-flamer-dreadnought",
+                "count": 1
+              },
+              {
+                "id": "heavy-plasma-cannon",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "dreadnought-fist",
+                "count": 1
+              },
+              {
+                "id": "heavy-flamer-dreadnought",
+                "count": 1
+              },
+              {
+                "id": "multi-melta",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "dreadnought-fist",
+                "count": 1
+              },
+              {
+                "id": "heavy-flamer-dreadnought",
+                "count": 1
+              },
+              {
+                "id": "twin-lascannon",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "dreadnought-fist",
+                "count": 1
+              },
+              {
+                "id": "heavy-plasma-cannon",
+                "count": 1
+              },
+              {
+                "id": "storm-bolter",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "dreadnought-fist",
+                "count": 1
+              },
+              {
+                "id": "multi-melta",
+                "count": 1
+              },
+              {
+                "id": "storm-bolter",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "dreadnought-fist",
+                "count": 1
+              },
+              {
+                "id": "storm-bolter",
+                "count": 1
+              },
+              {
+                "id": "twin-lascannon",
+                "count": 1
+              }
+            ]
+          ]
+        }
+      ],
+      "limits": [],
+      "options": [
+        {
+          "model": "Dreadnought",
+          "id": "assault-cannon",
+          "input": "checkbox",
+          "default": 1
+        },
+        {
+          "model": "Dreadnought",
+          "id": "crushing-feet",
+          "input": "checkbox",
+          "default": 0
+        },
+        {
+          "model": "Dreadnought",
+          "id": "dreadnought-fist",
+          "input": "checkbox",
+          "default": 1
+        },
+        {
+          "model": "Dreadnought",
+          "id": "heavy-flamer-dreadnought",
+          "input": "checkbox",
+          "default": 0
+        },
+        {
+          "model": "Dreadnought",
+          "id": "heavy-plasma-cannon",
+          "input": "checkbox",
+          "default": 0
+        },
+        {
+          "model": "Dreadnought",
+          "id": "missile-launcher",
+          "input": "checkbox",
+          "default": 0
+        },
+        {
+          "model": "Dreadnought",
+          "id": "multi-melta",
+          "input": "checkbox",
+          "default": 0
+        },
+        {
+          "model": "Dreadnought",
+          "id": "storm-bolter",
+          "input": "checkbox",
+          "default": 1
+        },
+        {
+          "model": "Dreadnought",
+          "id": "twin-lascannon",
+          "input": "checkbox",
+          "default": 0
+        }
+      ],
+      "uniform": []
+    }
+  },
+  {
+    "unit_id": "stormhawk-interceptor",
+    "faction_id": "adeptus-astartes",
+    "models": [
+      {
+        "name": "Stormhawk Interceptor",
+        "min": 1,
+        "max": 1,
+        "is_leader_model": false,
+        "base_size_mm": {
+          "shape": "oval",
+          "width": 120,
+          "length": 92
+        },
+        "default_weapon_ids": [
+          "armoured-hull",
+          "las-talon",
+          "skyhammer-missile-launcher",
+          "twin-assault-cannon"
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "tiers": [
+      {
+        "models": [
+          {
+            "name": "Stormhawk Interceptor",
+            "min": 1,
+            "max": 1
+          }
+        ]
+      }
+    ],
+    "loadout": {
+      "stock": [
+        {
+          "model": "Stormhawk Interceptor",
+          "models": 1,
+          "items": [
+            {
+              "id": "armoured-hull",
+              "count": 1
+            },
+            {
+              "id": "las-talon",
+              "count": 1
+            },
+            {
+              "id": "skyhammer-missile-launcher",
+              "count": 1
+            },
+            {
+              "id": "twin-assault-cannon",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "templates": [
+        {
+          "model": "Stormhawk Interceptor",
+          "items": [
+            {
+              "id": "armoured-hull",
+              "count": 1
+            },
+            {
+              "id": "las-talon",
+              "count": 1
+            },
+            {
+              "id": "skyhammer-missile-launcher",
+              "count": 1
+            },
+            {
+              "id": "twin-assault-cannon",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "slots": [
+        {
+          "model": "Stormhawk Interceptor",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [
+              {
+                "id": "armoured-hull",
+                "count": 1
+              },
+              {
+                "id": "twin-assault-cannon",
+                "count": 1
+              }
+            ]
+          ]
+        },
+        {
+          "model": "Stormhawk Interceptor",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [
+              {
+                "id": "icarus-stormcannon",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "las-talon",
+                "count": 1
+              }
+            ]
+          ]
+        },
+        {
+          "model": "Stormhawk Interceptor",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [
+              {
+                "id": "skyhammer-missile-launcher",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "twin-heavy-bolter",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "typhoon-missile-launcher",
+                "count": 1
+              }
+            ]
+          ]
+        }
+      ],
+      "limits": [],
+      "options": [
+        {
+          "model": "Stormhawk Interceptor",
+          "id": "armoured-hull",
+          "input": "checkbox",
+          "default": 1
+        },
+        {
+          "model": "Stormhawk Interceptor",
+          "id": "icarus-stormcannon",
+          "input": "checkbox",
+          "default": 0
+        },
+        {
+          "model": "Stormhawk Interceptor",
+          "id": "las-talon",
+          "input": "checkbox",
+          "default": 1
+        },
+        {
+          "model": "Stormhawk Interceptor",
+          "id": "skyhammer-missile-launcher",
+          "input": "checkbox",
+          "default": 1
+        },
+        {
+          "model": "Stormhawk Interceptor",
+          "id": "twin-assault-cannon",
+          "input": "checkbox",
+          "default": 1
+        },
+        {
+          "model": "Stormhawk Interceptor",
+          "id": "twin-heavy-bolter",
+          "input": "checkbox",
+          "default": 0
+        },
+        {
+          "model": "Stormhawk Interceptor",
+          "id": "typhoon-missile-launcher",
+          "input": "checkbox",
+          "default": 0
+        }
+      ],
+      "uniform": []
+    }
+  },
+  {
+    "unit_id": "hammerfall-bunker",
+    "faction_id": "adeptus-astartes",
+    "models": [
+      {
+        "name": "Hammerfall Bunker",
+        "min": 1,
+        "max": 1,
+        "is_leader_model": false,
+        "default_weapon_ids": [
+          "hammerfall-heavy-bolter-array",
+          "hammerfall-missile-launcher"
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "tiers": [
+      {
+        "models": [
+          {
+            "name": "Hammerfall Bunker",
+            "min": 1,
+            "max": 1
+          }
+        ]
+      }
+    ],
+    "loadout": {
+      "stock": [
+        {
+          "model": "Hammerfall Bunker",
+          "models": 1,
+          "items": [
+            {
+              "id": "hammerfall-heavy-bolter-array",
+              "count": 1
+            },
+            {
+              "id": "hammerfall-missile-launcher",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "templates": [
+        {
+          "model": "Hammerfall Bunker",
+          "items": [
+            {
+              "id": "hammerfall-heavy-bolter-array",
+              "count": 1
+            },
+            {
+              "id": "hammerfall-missile-launcher",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "slots": [
+        {
+          "model": "Hammerfall Bunker",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [
+              {
+                "id": "hammerfall-heavy-bolter-array",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "hammerfall-heavy-flamer-array",
+                "count": 1
+              }
+            ]
+          ]
+        },
+        {
+          "model": "Hammerfall Bunker",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [
+              {
+                "id": "hammerfall-missile-launcher",
+                "count": 1
+              }
+            ]
+          ]
+        }
+      ],
+      "limits": [],
+      "options": [
+        {
+          "model": "Hammerfall Bunker",
+          "id": "hammerfall-heavy-bolter-array",
+          "input": "checkbox",
+          "default": 1
+        },
+        {
+          "model": "Hammerfall Bunker",
+          "id": "hammerfall-heavy-flamer-array",
+          "input": "checkbox",
+          "default": 0
+        },
+        {
+          "model": "Hammerfall Bunker",
+          "id": "hammerfall-missile-launcher",
+          "input": "checkbox",
+          "default": 1
+        }
+      ],
+      "uniform": []
+    }
+  },
+  {
+    "unit_id": "predator-annihilator",
+    "faction_id": "adeptus-astartes",
+    "models": [
+      {
+        "name": "Predator Annihilator",
+        "min": 1,
+        "max": 1,
+        "is_leader_model": false,
+        "default_weapon_ids": [
+          "armoured-tracks-predator-annihilator",
+          "lascannon",
+          "lascannon",
+          "predator-twin-lascannon"
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "tiers": [
+      {
+        "models": [
+          {
+            "name": "Predator Annihilator",
+            "min": 1,
+            "max": 1
+          }
+        ]
+      }
+    ],
+    "loadout": {
+      "stock": [
+        {
+          "model": "Predator Annihilator",
+          "models": 1,
+          "items": [
+            {
+              "id": "armoured-tracks-predator-annihilator",
+              "count": 1
+            },
+            {
+              "id": "lascannon",
+              "count": 2
+            },
+            {
+              "id": "predator-twin-lascannon",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "templates": [
+        {
+          "model": "Predator Annihilator",
+          "items": [
+            {
+              "id": "armoured-tracks-predator-annihilator",
+              "count": 1
+            },
+            {
+              "id": "lascannon",
+              "count": 2
+            },
+            {
+              "id": "predator-twin-lascannon",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "slots": [
+        {
+          "model": "Predator Annihilator",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [],
+            [
+              {
+                "id": "hunter-killer-missile-predator-annihilator",
+                "count": 1
+              }
+            ]
+          ]
+        },
+        {
+          "model": "Predator Annihilator",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [],
+            [
+              {
+                "id": "storm-bolter",
+                "count": 1
+              }
+            ]
+          ]
+        },
+        {
+          "model": "Predator Annihilator",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [
+              {
+                "id": "armoured-tracks-predator-annihilator",
+                "count": 1
+              },
+              {
+                "id": "predator-twin-lascannon",
+                "count": 1
+              }
+            ]
+          ]
+        },
+        {
+          "model": "Predator Annihilator",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [
+              {
+                "id": "heavy-bolter-predator-annihilator",
+                "count": 2
+              }
+            ],
+            [
+              {
+                "id": "lascannon",
+                "count": 2
+              }
+            ]
+          ]
+        }
+      ],
+      "limits": [],
+      "options": [
+        {
+          "model": "Predator Annihilator",
+          "id": "armoured-tracks-predator-annihilator",
+          "input": "checkbox",
+          "default": 1
+        },
+        {
+          "model": "Predator Annihilator",
+          "id": "heavy-bolter-predator-annihilator",
+          "input": "stepper",
+          "default": 0
+        },
+        {
+          "model": "Predator Annihilator",
+          "id": "hunter-killer-missile-predator-annihilator",
+          "input": "checkbox",
+          "default": 0
+        },
+        {
+          "model": "Predator Annihilator",
+          "id": "lascannon",
+          "input": "stepper",
+          "default": 2
+        },
+        {
+          "model": "Predator Annihilator",
+          "id": "predator-twin-lascannon",
+          "input": "checkbox",
+          "default": 1
+        },
+        {
+          "model": "Predator Annihilator",
+          "id": "storm-bolter",
+          "input": "checkbox",
+          "default": 0
+        }
+      ],
+      "uniform": []
+    }
+  },
+  {
+    "unit_id": "vindicator",
+    "faction_id": "adeptus-astartes",
+    "models": [
+      {
+        "name": "Vindicator",
+        "min": 1,
+        "max": 1,
+        "is_leader_model": false,
+        "default_weapon_ids": [
+          "armoured-tracks-vindicator",
+          "demolisher-cannon"
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "tiers": [
+      {
+        "models": [
+          {
+            "name": "Vindicator",
+            "min": 1,
+            "max": 1
+          }
+        ]
+      }
+    ],
+    "loadout": {
+      "stock": [
+        {
+          "model": "Vindicator",
+          "models": 1,
+          "items": [
+            {
+              "id": "armoured-tracks-vindicator",
+              "count": 1
+            },
+            {
+              "id": "demolisher-cannon",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "templates": [
+        {
+          "model": "Vindicator",
+          "items": [
+            {
+              "id": "armoured-tracks-vindicator",
+              "count": 1
+            },
+            {
+              "id": "demolisher-cannon",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "slots": [
+        {
+          "model": "Vindicator",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [],
+            [
+              {
+                "id": "hunter-killer-missile-vindicator",
+                "count": 1
+              }
+            ]
+          ]
+        },
+        {
+          "model": "Vindicator",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [],
+            [
+              {
+                "id": "storm-bolter",
+                "count": 1
+              }
+            ]
+          ]
+        },
+        {
+          "model": "Vindicator",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [
+              {
+                "id": "armoured-tracks-vindicator",
+                "count": 1
+              },
+              {
+                "id": "demolisher-cannon",
+                "count": 1
+              }
+            ]
+          ]
+        }
+      ],
+      "limits": [],
+      "options": [
+        {
+          "model": "Vindicator",
+          "id": "armoured-tracks-vindicator",
+          "input": "checkbox",
+          "default": 1
+        },
+        {
+          "model": "Vindicator",
+          "id": "demolisher-cannon",
+          "input": "checkbox",
+          "default": 1
+        },
+        {
+          "model": "Vindicator",
+          "id": "hunter-killer-missile-vindicator",
+          "input": "checkbox",
+          "default": 0
+        },
+        {
+          "model": "Vindicator",
+          "id": "storm-bolter",
+          "input": "checkbox",
+          "default": 0
+        }
+      ],
+      "uniform": []
+    }
+  },
+  {
+    "unit_id": "razorback",
+    "faction_id": "adeptus-astartes",
+    "models": [
+      {
+        "name": "Razorback",
+        "min": 1,
+        "max": 1,
+        "is_leader_model": false,
+        "default_weapon_ids": [
+          "armoured-tracks-razorback",
+          "twin-heavy-bolter"
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "tiers": [
+      {
+        "models": [
+          {
+            "name": "Razorback",
+            "min": 1,
+            "max": 1
+          }
+        ]
+      }
+    ],
+    "loadout": {
+      "stock": [
+        {
+          "model": "Razorback",
+          "models": 1,
+          "items": [
+            {
+              "id": "armoured-tracks-razorback",
+              "count": 1
+            },
+            {
+              "id": "twin-heavy-bolter",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "templates": [
+        {
+          "model": "Razorback",
+          "items": [
+            {
+              "id": "armoured-tracks-razorback",
+              "count": 1
+            },
+            {
+              "id": "twin-heavy-bolter",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "slots": [
+        {
+          "model": "Razorback",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [],
+            [
+              {
+                "id": "hunter-killer-missile-razorback",
+                "count": 1
+              }
+            ]
+          ]
+        },
+        {
+          "model": "Razorback",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [],
+            [
+              {
+                "id": "storm-bolter",
+                "count": 1
+              }
+            ]
+          ]
+        },
+        {
+          "model": "Razorback",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [
+              {
+                "id": "armoured-tracks-razorback",
+                "count": 1
+              }
+            ]
+          ]
+        },
+        {
+          "model": "Razorback",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [
+              {
+                "id": "twin-heavy-bolter",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "twin-lascannon",
+                "count": 1
+              }
+            ]
+          ]
+        }
+      ],
+      "limits": [],
+      "options": [
+        {
+          "model": "Razorback",
+          "id": "armoured-tracks-razorback",
+          "input": "checkbox",
+          "default": 1
+        },
+        {
+          "model": "Razorback",
+          "id": "hunter-killer-missile-razorback",
+          "input": "checkbox",
+          "default": 0
+        },
+        {
+          "model": "Razorback",
+          "id": "storm-bolter",
+          "input": "checkbox",
+          "default": 0
+        },
+        {
+          "model": "Razorback",
+          "id": "twin-heavy-bolter",
+          "input": "checkbox",
+          "default": 1
+        },
+        {
+          "model": "Razorback",
+          "id": "twin-lascannon",
+          "input": "checkbox",
+          "default": 0
+        }
+      ],
+      "uniform": []
+    }
+  },
+  {
+    "unit_id": "mastodon",
+    "faction_id": "adeptus-astartes",
+    "models": [
+      {
+        "name": "Mastodon",
+        "min": 1,
+        "max": 1,
+        "is_leader_model": false,
+        "default_weapon_ids": [
+          "armoured-tracks",
+          "heavy-flamer-mastodon",
+          "heavy-flamer-mastodon",
+          "lascannon",
+          "lascannon",
+          "siege-melta-array",
+          "skyreaper-battery"
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "tiers": [
+      {
+        "models": [
+          {
+            "name": "Mastodon",
+            "min": 1,
+            "max": 1
+          }
+        ]
+      }
+    ],
+    "loadout": {
+      "stock": [
+        {
+          "model": "Mastodon",
+          "models": 1,
+          "items": [
+            {
+              "id": "armoured-tracks",
+              "count": 1
+            },
+            {
+              "id": "heavy-flamer-mastodon",
+              "count": 2
+            },
+            {
+              "id": "lascannon",
+              "count": 2
+            },
+            {
+              "id": "siege-melta-array",
+              "count": 1
+            },
+            {
+              "id": "skyreaper-battery",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "templates": [
+        {
+          "model": "Mastodon",
+          "items": [
+            {
+              "id": "armoured-tracks",
+              "count": 1
+            },
+            {
+              "id": "heavy-flamer-mastodon",
+              "count": 2
+            },
+            {
+              "id": "lascannon",
+              "count": 2
+            },
+            {
+              "id": "siege-melta-array",
+              "count": 1
+            },
+            {
+              "id": "skyreaper-battery",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "slots": [
+        {
+          "model": "Mastodon",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [
+              {
+                "id": "armoured-tracks",
+                "count": 1
+              },
+              {
+                "id": "siege-melta-array",
+                "count": 1
+              },
+              {
+                "id": "skyreaper-battery",
+                "count": 1
+              }
+            ]
+          ]
+        },
+        {
+          "model": "Mastodon",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [
+              {
+                "id": "heavy-bolter-mastodon",
+                "count": 2
+              },
+              {
+                "id": "heavy-flamer-mastodon",
+                "count": 2
+              }
+            ],
+            [
+              {
+                "id": "heavy-bolter-mastodon",
+                "count": 2
+              },
+              {
+                "id": "lascannon",
+                "count": 2
+              }
+            ],
+            [
+              {
+                "id": "heavy-bolter-mastodon",
+                "count": 2
+              },
+              {
+                "id": "volkite-culverin",
+                "count": 2
+              }
+            ],
+            [
+              {
+                "id": "heavy-bolter-mastodon",
+                "count": 4
+              }
+            ],
+            [
+              {
+                "id": "heavy-flamer-mastodon",
+                "count": 2
+              },
+              {
+                "id": "lascannon",
+                "count": 2
+              }
+            ],
+            [
+              {
+                "id": "heavy-flamer-mastodon",
+                "count": 2
+              },
+              {
+                "id": "volkite-culverin",
+                "count": 2
+              }
+            ],
+            [
+              {
+                "id": "heavy-flamer-mastodon",
+                "count": 4
+              }
+            ],
+            [
+              {
+                "id": "lascannon",
+                "count": 2
+              },
+              {
+                "id": "volkite-culverin",
+                "count": 2
+              }
+            ],
+            [
+              {
+                "id": "lascannon",
+                "count": 4
+              }
+            ],
+            [
+              {
+                "id": "volkite-culverin",
+                "count": 4
+              }
+            ]
+          ]
+        }
+      ],
+      "limits": [],
+      "options": [
+        {
+          "model": "Mastodon",
+          "id": "armoured-tracks",
+          "input": "checkbox",
+          "default": 1
+        },
+        {
+          "model": "Mastodon",
+          "id": "heavy-bolter-mastodon",
+          "input": "stepper",
+          "default": 0
+        },
+        {
+          "model": "Mastodon",
+          "id": "heavy-bolter-mastodon",
+          "input": "stepper",
+          "default": 0
+        },
+        {
+          "model": "Mastodon",
+          "id": "heavy-flamer-mastodon",
+          "input": "stepper",
+          "default": 0
+        },
+        {
+          "model": "Mastodon",
+          "id": "heavy-flamer-mastodon",
+          "input": "stepper",
+          "default": 2
+        },
+        {
+          "model": "Mastodon",
+          "id": "lascannon",
+          "input": "stepper",
+          "default": 0
+        },
+        {
+          "model": "Mastodon",
+          "id": "lascannon",
+          "input": "stepper",
+          "default": 2
+        },
+        {
+          "model": "Mastodon",
+          "id": "siege-melta-array",
+          "input": "checkbox",
+          "default": 1
+        },
+        {
+          "model": "Mastodon",
+          "id": "skyreaper-battery",
+          "input": "checkbox",
+          "default": 1
+        },
+        {
+          "model": "Mastodon",
+          "id": "volkite-culverin",
+          "input": "stepper",
+          "default": 0
+        },
+        {
+          "model": "Mastodon",
+          "id": "volkite-culverin",
+          "input": "stepper",
+          "default": 0
+        }
+      ],
+      "uniform": []
+    }
+  },
+  {
+    "unit_id": "cerberus",
+    "faction_id": "adeptus-astartes",
+    "models": [
+      {
+        "name": "Cerberus",
+        "min": 1,
+        "max": 1,
+        "is_leader_model": false,
+        "default_weapon_ids": [
+          "armoured-tracks",
+          "cerberus-neutron-pulse-array"
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "tiers": [
+      {
+        "models": [
+          {
+            "name": "Cerberus",
+            "min": 1,
+            "max": 1
+          }
+        ]
+      }
+    ],
+    "loadout": {
+      "stock": [
+        {
+          "model": "Cerberus",
+          "models": 1,
+          "items": [
+            {
+              "id": "armoured-tracks",
+              "count": 1
+            },
+            {
+              "id": "cerberus-neutron-pulse-array",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "templates": [
+        {
+          "model": "Cerberus",
+          "items": [
+            {
+              "id": "armoured-tracks",
+              "count": 1
+            },
+            {
+              "id": "cerberus-neutron-pulse-array",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "slots": [
+        {
+          "model": "Cerberus",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [],
+            [
+              {
+                "id": "heavy-bolter-cerberus",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "heavy-flamer-cerberus",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "multi-melta",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "storm-bolter",
+                "count": 1
+              }
+            ]
+          ]
+        },
+        {
+          "model": "Cerberus",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [],
+            [
+              {
+                "id": "heavy-bolter-cerberus",
+                "count": 2
+              }
+            ],
+            [
+              {
+                "id": "lascannon",
+                "count": 2
+              }
+            ]
+          ]
+        },
+        {
+          "model": "Cerberus",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [
+              {
+                "id": "armoured-tracks",
+                "count": 1
+              },
+              {
+                "id": "cerberus-neutron-pulse-array",
+                "count": 1
+              }
+            ]
+          ]
+        }
+      ],
+      "limits": [],
+      "options": [
+        {
+          "model": "Cerberus",
+          "id": "armoured-tracks",
+          "input": "checkbox",
+          "default": 1
+        },
+        {
+          "model": "Cerberus",
+          "id": "cerberus-neutron-pulse-array",
+          "input": "checkbox",
+          "default": 1
+        },
+        {
+          "model": "Cerberus",
+          "id": "heavy-bolter-cerberus",
+          "input": "checkbox",
+          "default": 0
+        },
+        {
+          "model": "Cerberus",
+          "id": "heavy-bolter-cerberus",
+          "input": "stepper",
+          "default": 0
+        },
+        {
+          "model": "Cerberus",
+          "id": "heavy-flamer-cerberus",
+          "input": "checkbox",
+          "default": 0
+        },
+        {
+          "model": "Cerberus",
+          "id": "lascannon",
+          "input": "stepper",
+          "default": 0
+        },
+        {
+          "model": "Cerberus",
+          "id": "multi-melta",
+          "input": "checkbox",
+          "default": 0
+        },
+        {
+          "model": "Cerberus",
+          "id": "storm-bolter",
+          "input": "checkbox",
+          "default": 0
+        }
+      ],
+      "uniform": []
+    }
+  },
+  {
+    "unit_id": "rapier-carrier",
+    "faction_id": "adeptus-astartes",
+    "models": [
+      {
+        "name": "Rapier Carrier",
+        "min": 1,
+        "max": 1,
+        "is_leader_model": false,
+        "default_weapon_ids": [
+          "armoured-hull-rapier-carrier",
+          "boltgun",
+          "quad-heavy-bolter"
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "tiers": [
+      {
+        "models": [
+          {
+            "name": "Rapier Carrier",
+            "min": 1,
+            "max": 1
+          }
+        ]
+      }
+    ],
+    "loadout": {
+      "stock": [
+        {
+          "model": "Rapier Carrier",
+          "models": 1,
+          "items": [
+            {
+              "id": "armoured-hull-rapier-carrier",
+              "count": 1
+            },
+            {
+              "id": "boltgun",
+              "count": 1
+            },
+            {
+              "id": "quad-heavy-bolter",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "templates": [
+        {
+          "model": "Rapier Carrier",
+          "items": [
+            {
+              "id": "armoured-hull-rapier-carrier",
+              "count": 1
+            },
+            {
+              "id": "boltgun",
+              "count": 1
+            },
+            {
+              "id": "quad-heavy-bolter",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "slots": [
+        {
+          "model": "Rapier Carrier",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [
+              {
+                "id": "armoured-hull-rapier-carrier",
+                "count": 1
+              },
+              {
+                "id": "boltgun",
+                "count": 1
+              }
+            ]
+          ]
+        },
+        {
+          "model": "Rapier Carrier",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [
+              {
+                "id": "graviton-cannon",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "laser-destroyer",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "quad-heavy-bolter",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "quad-launcher",
+                "count": 1
+              }
+            ]
+          ]
+        }
+      ],
+      "limits": [],
+      "options": [
+        {
+          "model": "Rapier Carrier",
+          "id": "armoured-hull-rapier-carrier",
+          "input": "checkbox",
+          "default": 1
+        },
+        {
+          "model": "Rapier Carrier",
+          "id": "boltgun",
+          "input": "checkbox",
+          "default": 1
+        },
+        {
+          "model": "Rapier Carrier",
+          "id": "graviton-cannon",
+          "input": "checkbox",
+          "default": 0
+        },
+        {
+          "model": "Rapier Carrier",
+          "id": "laser-destroyer",
+          "input": "checkbox",
+          "default": 0
+        },
+        {
+          "model": "Rapier Carrier",
+          "id": "quad-heavy-bolter",
+          "input": "checkbox",
+          "default": 1
+        },
+        {
+          "model": "Rapier Carrier",
+          "id": "quad-launcher",
+          "input": "checkbox",
+          "default": 0
+        }
+      ],
+      "uniform": []
+    }
+  },
+  {
+    "unit_id": "relic-razorback",
+    "faction_id": "adeptus-astartes",
+    "models": [
+      {
+        "name": "Relic Razorback",
+        "min": 1,
+        "max": 1,
+        "is_leader_model": false,
+        "default_weapon_ids": [
+          "armoured-tracks-relic-razorback",
+          "twin-heavy-bolter"
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "tiers": [
+      {
+        "models": [
+          {
+            "name": "Relic Razorback",
+            "min": 1,
+            "max": 1
+          }
+        ]
+      }
+    ],
+    "loadout": {
+      "stock": [
+        {
+          "model": "Relic Razorback",
+          "models": 1,
+          "items": [
+            {
+              "id": "armoured-tracks-relic-razorback",
+              "count": 1
+            },
+            {
+              "id": "twin-heavy-bolter",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "templates": [
+        {
+          "model": "Relic Razorback",
+          "items": [
+            {
+              "id": "armoured-tracks-relic-razorback",
+              "count": 1
+            },
+            {
+              "id": "twin-heavy-bolter",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "slots": [
+        {
+          "model": "Relic Razorback",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [],
+            [
+              {
+                "id": "hunter-killer-missile-relic-razorback",
+                "count": 1
+              }
+            ]
+          ]
+        },
+        {
+          "model": "Relic Razorback",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [],
+            [
+              {
+                "id": "storm-bolter",
+                "count": 1
+              }
+            ]
+          ]
+        },
+        {
+          "model": "Relic Razorback",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [
+              {
+                "id": "armoured-tracks-relic-razorback",
+                "count": 1
+              }
+            ]
+          ]
+        },
+        {
+          "model": "Relic Razorback",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [
+              {
+                "id": "multi-melta",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "twin-assault-cannon",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "twin-heavy-bolter",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "twin-lascannon",
+                "count": 1
+              }
+            ]
+          ]
+        }
+      ],
+      "limits": [],
+      "options": [
+        {
+          "model": "Relic Razorback",
+          "id": "armoured-tracks-relic-razorback",
+          "input": "checkbox",
+          "default": 1
+        },
+        {
+          "model": "Relic Razorback",
+          "id": "hunter-killer-missile-relic-razorback",
+          "input": "checkbox",
+          "default": 0
+        },
+        {
+          "model": "Relic Razorback",
+          "id": "multi-melta",
+          "input": "checkbox",
+          "default": 0
+        },
+        {
+          "model": "Relic Razorback",
+          "id": "storm-bolter",
+          "input": "checkbox",
+          "default": 0
+        },
+        {
+          "model": "Relic Razorback",
+          "id": "twin-assault-cannon",
+          "input": "checkbox",
+          "default": 0
+        },
+        {
+          "model": "Relic Razorback",
+          "id": "twin-heavy-bolter",
+          "input": "checkbox",
+          "default": 1
+        },
+        {
+          "model": "Relic Razorback",
+          "id": "twin-lascannon",
+          "input": "checkbox",
+          "default": 0
+        }
+      ],
+      "uniform": []
+    }
+  },
+  {
+    "unit_id": "rhino-primaris",
+    "faction_id": "adeptus-astartes",
+    "models": [
+      {
+        "name": "Rhino Primaris",
+        "min": 1,
+        "max": 1,
+        "is_leader_model": false,
+        "default_weapon_ids": [
+          "armoured-tracks-rhino-primaris",
+          "twin-plasma-gun"
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "tiers": [
+      {
+        "models": [
+          {
+            "name": "Rhino Primaris",
+            "min": 1,
+            "max": 1
+          }
+        ]
+      }
+    ],
+    "loadout": {
+      "stock": [
+        {
+          "model": "Rhino Primaris",
+          "models": 1,
+          "items": [
+            {
+              "id": "armoured-tracks-rhino-primaris",
+              "count": 1
+            },
+            {
+              "id": "twin-plasma-gun",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "templates": [
+        {
+          "model": "Rhino Primaris",
+          "items": [
+            {
+              "id": "armoured-tracks-rhino-primaris",
+              "count": 1
+            },
+            {
+              "id": "twin-plasma-gun",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "slots": [
+        {
+          "model": "Rhino Primaris",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [],
+            [
+              {
+                "id": "hunter-killer-missile-rhino-primaris",
+                "count": 1
+              }
+            ]
+          ]
+        },
+        {
+          "model": "Rhino Primaris",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [
+              {
+                "id": "armoured-tracks-rhino-primaris",
+                "count": 1
+              },
+              {
+                "id": "twin-plasma-gun",
+                "count": 1
+              }
+            ]
+          ]
+        }
+      ],
+      "limits": [],
+      "options": [
+        {
+          "model": "Rhino Primaris",
+          "id": "armoured-tracks-rhino-primaris",
+          "input": "checkbox",
+          "default": 1
+        },
+        {
+          "model": "Rhino Primaris",
+          "id": "hunter-killer-missile-rhino-primaris",
+          "input": "checkbox",
+          "default": 0
+        },
+        {
+          "model": "Rhino Primaris",
+          "id": "twin-plasma-gun",
+          "input": "checkbox",
+          "default": 1
+        }
+      ],
+      "uniform": []
+    }
+  },
+  {
+    "unit_id": "scout-bike-squad",
+    "faction_id": "adeptus-astartes",
+    "models": [
+      {
+        "name": "Scout Biker",
+        "min": 2,
+        "max": 5,
+        "is_leader_model": false,
+        "base_size_mm": {
+          "shape": "oval",
+          "width": 75,
+          "length": 25
+        },
+        "default_weapon_ids": [
+          "bolt-pistol",
+          "combat-knife",
+          "shotgun",
+          "twin-boltgun"
+        ]
+      },
+      {
+        "name": "Scout Biker Sergeant",
+        "min": 1,
+        "max": 1,
+        "is_leader_model": true,
+        "base_size_mm": {
+          "shape": "oval",
+          "width": 75,
+          "length": 25
+        },
+        "default_weapon_ids": [
+          "bolt-pistol",
+          "combat-knife",
+          "shotgun",
+          "twin-boltgun"
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "tiers": [
+      {
+        "models": [
+          {
+            "name": "Scout Biker",
+            "min": 2,
+            "max": 2
+          },
+          {
+            "name": "Scout Biker Sergeant",
+            "min": 1,
+            "max": 1
+          }
+        ]
+      },
+      {
+        "models": [
+          {
+            "name": "Scout Biker",
+            "min": 5,
+            "max": 5
+          },
+          {
+            "name": "Scout Biker Sergeant",
+            "min": 1,
+            "max": 1
+          }
+        ]
+      }
+    ],
+    "loadout": {
+      "stock": [
+        {
+          "model": "Scout Biker Sergeant",
+          "models": 1,
+          "items": [
+            {
+              "id": "bolt-pistol",
+              "count": 1
+            },
+            {
+              "id": "combat-knife",
+              "count": 1
+            },
+            {
+              "id": "shotgun",
+              "count": 1
+            },
+            {
+              "id": "twin-boltgun",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "model": "Scout Biker",
+          "models": 2,
+          "items": [
+            {
+              "id": "bolt-pistol",
+              "count": 2
+            },
+            {
+              "id": "combat-knife",
+              "count": 2
+            },
+            {
+              "id": "shotgun",
+              "count": 2
+            },
+            {
+              "id": "twin-boltgun",
+              "count": 2
+            }
+          ]
+        }
+      ],
+      "templates": [
+        {
+          "model": "Scout Biker Sergeant",
+          "items": [
+            {
+              "id": "bolt-pistol",
+              "count": 1
+            },
+            {
+              "id": "combat-knife",
+              "count": 1
+            },
+            {
+              "id": "shotgun",
+              "count": 1
+            },
+            {
+              "id": "twin-boltgun",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "model": "Scout Biker",
+          "items": [
+            {
+              "id": "bolt-pistol",
+              "count": 1
+            },
+            {
+              "id": "combat-knife",
+              "count": 1
+            },
+            {
+              "id": "shotgun",
+              "count": 1
+            },
+            {
+              "id": "twin-boltgun",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "slots": [
+        {
+          "model": "Scout Biker Sergeant",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [
+              {
+                "id": "bolt-pistol",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "chainsword-scout-bike-squad",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "combi-weapon-scout-bike-squad",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "grav-pistol",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "hand-flamer",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "inferno-pistol-scout-bike-squad",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "plasma-pistol-scout-bike-squad",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "power-fist-scout-bike-squad",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "power-weapon-scout-bike-squad",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "storm-bolter",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "thunder-hammer-scout-bike-squad",
+                "count": 1
+              }
+            ]
+          ]
+        },
+        {
+          "model": "Scout Biker Sergeant",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [
+              {
+                "id": "combat-knife",
+                "count": 1
+              },
+              {
+                "id": "shotgun",
+                "count": 1
+              }
+            ]
+          ]
+        },
+        {
+          "model": "Scout Biker Sergeant",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [
+              {
+                "id": "grenade-launcher-scout-bike-squad",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "twin-boltgun",
+                "count": 1
+              }
+            ]
+          ]
+        },
+        {
+          "model": "Scout Biker",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [
+              {
+                "id": "bolt-pistol",
+                "count": 1
+              },
+              {
+                "id": "combat-knife",
+                "count": 1
+              },
+              {
+                "id": "shotgun",
+                "count": 1
+              }
+            ]
+          ]
+        },
+        {
+          "model": "Scout Biker",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [
+              {
+                "id": "grenade-launcher-scout-bike-squad",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "twin-boltgun",
+                "count": 1
+              }
+            ]
+          ]
+        }
+      ],
+      "limits": [],
+      "options": [
+        {
+          "model": "Scout Biker Sergeant",
+          "id": "bolt-pistol",
+          "input": "checkbox",
+          "default": 1
+        },
+        {
+          "model": "Scout Biker Sergeant",
+          "id": "bolt-pistol",
+          "input": "stepper",
+          "default": 0
+        },
+        {
+          "model": "Scout Biker Sergeant",
+          "id": "boltgun",
+          "input": "stepper",
+          "default": 0
+        },
+        {
+          "model": "Scout Biker Sergeant",
+          "id": "chainsword-scout-bike-squad",
+          "input": "stepper",
+          "default": 0
+        },
+        {
+          "model": "Scout Biker Sergeant",
+          "id": "combat-knife",
+          "input": "checkbox",
+          "default": 1
+        },
+        {
+          "model": "Scout Biker Sergeant",
+          "id": "combi-weapon-scout-bike-squad",
+          "input": "stepper",
+          "default": 0
+        },
+        {
+          "model": "Scout Biker Sergeant",
+          "id": "grav-pistol",
+          "input": "stepper",
+          "default": 0
+        },
+        {
+          "model": "Scout Biker Sergeant",
+          "id": "grenade-launcher-scout-bike-squad",
+          "input": "checkbox",
+          "default": 0
+        },
+        {
+          "model": "Scout Biker Sergeant",
+          "id": "hand-flamer",
+          "input": "stepper",
+          "default": 0
+        },
+        {
+          "model": "Scout Biker Sergeant",
+          "id": "inferno-pistol-scout-bike-squad",
+          "input": "stepper",
+          "default": 0
+        },
+        {
+          "model": "Scout Biker Sergeant",
+          "id": "plasma-pistol-scout-bike-squad",
+          "input": "stepper",
+          "default": 0
+        },
+        {
+          "model": "Scout Biker Sergeant",
+          "id": "power-fist-scout-bike-squad",
+          "input": "stepper",
+          "default": 0
+        },
+        {
+          "model": "Scout Biker Sergeant",
+          "id": "power-weapon-scout-bike-squad",
+          "input": "stepper",
+          "default": 0
+        },
+        {
+          "model": "Scout Biker Sergeant",
+          "id": "shotgun",
+          "input": "checkbox",
+          "default": 1
+        },
+        {
+          "model": "Scout Biker Sergeant",
+          "id": "storm-bolter",
+          "input": "stepper",
+          "default": 0
+        },
+        {
+          "model": "Scout Biker Sergeant",
+          "id": "thunder-hammer-scout-bike-squad",
+          "input": "stepper",
+          "default": 0
+        },
+        {
+          "model": "Scout Biker Sergeant",
+          "id": "twin-boltgun",
+          "input": "checkbox",
+          "default": 1
+        },
+        {
+          "model": "Scout Biker",
+          "id": "bolt-pistol",
+          "input": "stepper",
+          "default": 2
+        },
+        {
+          "model": "Scout Biker",
+          "id": "combat-knife",
+          "input": "stepper",
+          "default": 2
+        },
+        {
+          "model": "Scout Biker",
+          "id": "grenade-launcher-scout-bike-squad",
+          "input": "stepper",
+          "default": 0
+        },
+        {
+          "model": "Scout Biker",
+          "id": "shotgun",
+          "input": "stepper",
+          "default": 2
+        },
+        {
+          "model": "Scout Biker",
+          "id": "twin-boltgun",
+          "input": "stepper",
+          "default": 2
+        }
+      ],
+      "uniform": []
+    }
+  },
+  {
+    "unit_id": "sicaran",
+    "faction_id": "adeptus-astartes",
+    "models": [
+      {
+        "name": "Sicaran",
+        "min": 1,
+        "max": 1,
+        "is_leader_model": false,
+        "default_weapon_ids": [
+          "armoured-tracks",
+          "heavy-bolter-sicaran",
+          "herakles-pattern-autocannon"
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "tiers": [
+      {
+        "models": [
+          {
+            "name": "Sicaran",
+            "min": 1,
+            "max": 1
+          }
+        ]
+      }
+    ],
+    "loadout": {
+      "stock": [
+        {
+          "model": "Sicaran",
+          "models": 1,
+          "items": [
+            {
+              "id": "armoured-tracks",
+              "count": 1
+            },
+            {
+              "id": "heavy-bolter-sicaran",
+              "count": 1
+            },
+            {
+              "id": "herakles-pattern-autocannon",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "templates": [
+        {
+          "model": "Sicaran",
+          "items": [
+            {
+              "id": "armoured-tracks",
+              "count": 1
+            },
+            {
+              "id": "heavy-bolter-sicaran",
+              "count": 1
+            },
+            {
+              "id": "herakles-pattern-autocannon",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "slots": [
+        {
+          "model": "Sicaran",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [],
+            [
+              {
+                "id": "heavy-bolter-sicaran",
+                "count": 2
+              }
+            ],
+            [
+              {
+                "id": "lascannon",
+                "count": 2
+              }
+            ]
+          ]
+        },
+        {
+          "model": "Sicaran",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [],
+            [
+              {
+                "id": "hunter-killer-missile-sicaran",
+                "count": 1
+              }
+            ]
+          ]
+        },
+        {
+          "model": "Sicaran",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [],
+            [
+              {
+                "id": "storm-bolter",
+                "count": 1
+              }
+            ]
+          ]
+        },
+        {
+          "model": "Sicaran",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [
+              {
+                "id": "arcus-multi-launcher",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "herakles-pattern-autocannon",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "omega-plasma-array",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "punisher-rotary-cannon",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "venator-neutron-laser",
+                "count": 1
+              }
+            ]
+          ]
+        },
+        {
+          "model": "Sicaran",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [
+              {
+                "id": "armoured-tracks",
+                "count": 1
+              },
+              {
+                "id": "heavy-bolter-sicaran",
+                "count": 1
+              }
+            ]
+          ]
+        }
+      ],
+      "limits": [],
+      "options": [
+        {
+          "model": "Sicaran",
+          "id": "arcus-multi-launcher",
+          "input": "checkbox",
+          "default": 0
+        },
+        {
+          "model": "Sicaran",
+          "id": "armoured-tracks",
+          "input": "checkbox",
+          "default": 1
+        },
+        {
+          "model": "Sicaran",
+          "id": "heavy-bolter-sicaran",
+          "input": "checkbox",
+          "default": 1
+        },
+        {
+          "model": "Sicaran",
+          "id": "heavy-bolter-sicaran",
+          "input": "stepper",
+          "default": 0
+        },
+        {
+          "model": "Sicaran",
+          "id": "herakles-pattern-autocannon",
+          "input": "checkbox",
+          "default": 1
+        },
+        {
+          "model": "Sicaran",
+          "id": "hunter-killer-missile-sicaran",
+          "input": "checkbox",
+          "default": 0
+        },
+        {
+          "model": "Sicaran",
+          "id": "lascannon",
+          "input": "stepper",
+          "default": 0
+        },
+        {
+          "model": "Sicaran",
+          "id": "omega-plasma-array",
+          "input": "checkbox",
+          "default": 0
+        },
+        {
+          "model": "Sicaran",
+          "id": "punisher-rotary-cannon",
+          "input": "checkbox",
+          "default": 0
+        },
+        {
+          "model": "Sicaran",
+          "id": "storm-bolter",
+          "input": "checkbox",
+          "default": 0
+        },
+        {
+          "model": "Sicaran",
+          "id": "venator-neutron-laser",
+          "input": "checkbox",
+          "default": 0
+        }
+      ],
+      "uniform": []
+    }
+  },
+  {
+    "unit_id": "falchion",
+    "faction_id": "adeptus-astartes",
+    "models": [
+      {
+        "name": "Falchion",
+        "min": 1,
+        "max": 1,
+        "is_leader_model": false,
+        "default_weapon_ids": [
+          "armoured-tracks",
+          "quad-lascannon",
+          "quad-lascannon",
+          "twin-falchion-volcano-cannon",
+          "twin-heavy-bolter"
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "tiers": [
+      {
+        "models": [
+          {
+            "name": "Falchion",
+            "min": 1,
+            "max": 1
+          }
+        ]
+      }
+    ],
+    "loadout": {
+      "stock": [
+        {
+          "model": "Falchion",
+          "models": 1,
+          "items": [
+            {
+              "id": "armoured-tracks",
+              "count": 1
+            },
+            {
+              "id": "quad-lascannon",
+              "count": 2
+            },
+            {
+              "id": "twin-falchion-volcano-cannon",
+              "count": 1
+            },
+            {
+              "id": "twin-heavy-bolter",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "templates": [
+        {
+          "model": "Falchion",
+          "items": []
+        }
+      ],
+      "slots": [
+        {
+          "model": "Falchion",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [],
+            [
+              {
+                "id": "heavy-bolter-falchion",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "heavy-flamer-falchion",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "multi-melta",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "storm-bolter",
+                "count": 1
+              }
+            ]
+          ]
+        },
+        {
+          "model": "Falchion",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [
+              {
+                "id": "armoured-tracks",
+                "count": 1
+              },
+              {
+                "id": "twin-falchion-volcano-cannon",
+                "count": 1
+              }
+            ]
+          ]
+        },
+        {
+          "model": "Falchion",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [
+              {
+                "id": "laser-destroyer",
+                "count": 2
+              }
+            ],
+            [
+              {
+                "id": "quad-lascannon",
+                "count": 2
+              }
+            ]
+          ]
+        },
+        {
+          "model": "Falchion",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [
+              {
+                "id": "twin-heavy-bolter",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "twin-heavy-flamer",
+                "count": 1
+              }
+            ]
+          ]
+        }
+      ],
+      "limits": [],
+      "options": [
+        {
+          "model": "Falchion",
+          "id": "armoured-tracks",
+          "input": "checkbox",
+          "default": 1
+        },
+        {
+          "model": "Falchion",
+          "id": "heavy-bolter-falchion",
+          "input": "checkbox",
+          "default": 0
+        },
+        {
+          "model": "Falchion",
+          "id": "heavy-flamer-falchion",
+          "input": "checkbox",
+          "default": 0
+        },
+        {
+          "model": "Falchion",
+          "id": "laser-destroyer",
+          "input": "stepper",
+          "default": 0
+        },
+        {
+          "model": "Falchion",
+          "id": "multi-melta",
+          "input": "checkbox",
+          "default": 0
+        },
+        {
+          "model": "Falchion",
+          "id": "quad-lascannon",
+          "input": "stepper",
+          "default": 2
+        },
+        {
+          "model": "Falchion",
+          "id": "storm-bolter",
+          "input": "checkbox",
+          "default": 0
+        },
+        {
+          "model": "Falchion",
+          "id": "twin-falchion-volcano-cannon",
+          "input": "checkbox",
+          "default": 1
+        },
+        {
+          "model": "Falchion",
+          "id": "twin-heavy-bolter",
+          "input": "checkbox",
+          "default": 1
+        },
+        {
+          "model": "Falchion",
+          "id": "twin-heavy-flamer",
+          "input": "checkbox",
+          "default": 0
+        }
+      ],
+      "uniform": []
+    }
+  },
+  {
+    "unit_id": "centurion-devastator-squad",
+    "faction_id": "adeptus-astartes",
+    "models": [
+      {
+        "name": "Devastator Centurion Sergeant",
+        "min": 1,
+        "max": 1,
+        "is_leader_model": true,
+        "base_size_mm": {
+          "shape": "round",
+          "diameter": 50
+        },
+        "default_weapon_ids": [
+          "centurion-bolters",
+          "centurion-fists",
+          "grav-cannon"
+        ],
+        "profile_name": "Devastator Centurion"
+      },
+      {
+        "name": "Devastator Centurion",
+        "min": 2,
+        "max": 5,
+        "is_leader_model": false,
+        "base_size_mm": {
+          "shape": "round",
+          "diameter": 50
+        },
+        "default_weapon_ids": [
+          "centurion-bolters",
+          "centurion-fists",
+          "grav-cannon"
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "tiers": [
+      {
+        "models": [
+          {
+            "name": "Devastator Centurion Sergeant",
+            "min": 1,
+            "max": 1
+          },
+          {
+            "name": "Devastator Centurion",
+            "min": 2,
+            "max": 2
+          }
+        ]
+      },
+      {
+        "models": [
+          {
+            "name": "Devastator Centurion Sergeant",
+            "min": 1,
+            "max": 1
+          },
+          {
+            "name": "Devastator Centurion",
+            "min": 5,
+            "max": 5
+          }
+        ]
+      }
+    ],
+    "loadout": {
+      "stock": [
+        {
+          "model": "Devastator Centurion Sergeant",
+          "models": 1,
+          "items": [
+            {
+              "id": "centurion-bolters",
+              "count": 1
+            },
+            {
+              "id": "centurion-fists",
+              "count": 1
+            },
+            {
+              "id": "grav-cannon",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "model": "Devastator Centurion",
+          "models": 2,
+          "items": [
+            {
+              "id": "centurion-bolters",
+              "count": 2
+            },
+            {
+              "id": "centurion-fists",
+              "count": 2
+            },
+            {
+              "id": "grav-cannon",
+              "count": 2
+            }
+          ]
+        }
+      ],
+      "templates": [
+        {
+          "model": "Devastator Centurion Sergeant",
+          "items": [
+            {
+              "id": "centurion-bolters",
+              "count": 1
+            },
+            {
+              "id": "centurion-fists",
+              "count": 1
+            },
+            {
+              "id": "grav-cannon",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "model": "Devastator Centurion",
+          "items": [
+            {
+              "id": "centurion-bolters",
+              "count": 1
+            },
+            {
+              "id": "centurion-fists",
+              "count": 1
+            },
+            {
+              "id": "grav-cannon",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "slots": [
+        {
+          "model": "Devastator Centurion Sergeant",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [
+              {
+                "id": "centurion-bolters",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "centurion-missile-launcher",
+                "count": 1
+              }
+            ]
+          ]
+        },
+        {
+          "model": "Devastator Centurion Sergeant",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [
+              {
+                "id": "centurion-fists",
+                "count": 1
+              }
+            ]
+          ]
+        },
+        {
+          "model": "Devastator Centurion Sergeant",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [
+              {
+                "id": "grav-cannon",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "twin-heavy-bolter",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "twin-lascannon",
+                "count": 1
+              }
+            ]
+          ]
+        },
+        {
+          "model": "Devastator Centurion",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [
+              {
+                "id": "centurion-bolters",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "centurion-missile-launcher",
+                "count": 1
+              }
+            ]
+          ]
+        },
+        {
+          "model": "Devastator Centurion",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [
+              {
+                "id": "centurion-fists",
+                "count": 1
+              }
+            ]
+          ]
+        },
+        {
+          "model": "Devastator Centurion",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [
+              {
+                "id": "grav-cannon",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "twin-heavy-bolter",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "twin-lascannon",
+                "count": 1
+              }
+            ]
+          ]
+        }
+      ],
+      "limits": [],
+      "options": [
+        {
+          "model": "Devastator Centurion Sergeant",
+          "id": "centurion-bolters",
+          "input": "checkbox",
+          "default": 1
+        },
+        {
+          "model": "Devastator Centurion Sergeant",
+          "id": "centurion-fists",
+          "input": "checkbox",
+          "default": 1
+        },
+        {
+          "model": "Devastator Centurion Sergeant",
+          "id": "centurion-missile-launcher",
+          "input": "checkbox",
+          "default": 0
+        },
+        {
+          "model": "Devastator Centurion Sergeant",
+          "id": "grav-cannon",
+          "input": "checkbox",
+          "default": 1
+        },
+        {
+          "model": "Devastator Centurion Sergeant",
+          "id": "twin-heavy-bolter",
+          "input": "checkbox",
+          "default": 0
+        },
+        {
+          "model": "Devastator Centurion Sergeant",
+          "id": "twin-lascannon",
+          "input": "checkbox",
+          "default": 0
+        },
+        {
+          "model": "Devastator Centurion",
+          "id": "centurion-bolters",
+          "input": "stepper",
+          "default": 2
+        },
+        {
+          "model": "Devastator Centurion",
+          "id": "centurion-fists",
+          "input": "stepper",
+          "default": 2
+        },
+        {
+          "model": "Devastator Centurion",
+          "id": "centurion-missile-launcher",
+          "input": "stepper",
+          "default": 0
+        },
+        {
+          "model": "Devastator Centurion",
+          "id": "grav-cannon",
+          "input": "stepper",
+          "default": 2
+        },
+        {
+          "model": "Devastator Centurion",
+          "id": "twin-heavy-bolter",
+          "input": "stepper",
+          "default": 0
+        },
+        {
+          "model": "Devastator Centurion",
+          "id": "twin-lascannon",
+          "input": "stepper",
+          "default": 0
+        }
+      ],
+      "uniform": []
+    }
+  },
+  {
+    "unit_id": "tarantula-air-defence-battery",
+    "faction_id": "adeptus-astartes",
+    "models": [
+      {
+        "name": "Tarantula Air Defence Battery",
+        "min": 1,
+        "max": 1,
+        "is_leader_model": false,
+        "default_weapon_ids": [
+          "armoured-hull-tarantula-air-defence-battery",
+          "tarantula-air-defence-missiles"
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "tiers": [
+      {
+        "models": [
+          {
+            "name": "Tarantula Air Defence Battery",
+            "min": 1,
+            "max": 1
+          }
+        ]
+      }
+    ],
+    "loadout": {
+      "stock": [
+        {
+          "model": "Tarantula Air Defence Battery",
+          "models": 1,
+          "items": [
+            {
+              "id": "armoured-hull-tarantula-air-defence-battery",
+              "count": 1
+            },
+            {
+              "id": "tarantula-air-defence-missiles",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "templates": [
+        {
+          "model": "Tarantula Air Defence Battery",
+          "items": [
+            {
+              "id": "armoured-hull-tarantula-air-defence-battery",
+              "count": 1
+            },
+            {
+              "id": "tarantula-air-defence-missiles",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "slots": [
+        {
+          "model": "Tarantula Air Defence Battery",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [
+              {
+                "id": "armoured-hull-tarantula-air-defence-battery",
+                "count": 1
+              },
+              {
+                "id": "tarantula-air-defence-missiles",
+                "count": 1
+              }
+            ]
+          ]
+        }
+      ],
+      "limits": [],
+      "options": [
+        {
+          "model": "Tarantula Air Defence Battery",
+          "id": "armoured-hull-tarantula-air-defence-battery",
+          "input": "checkbox",
+          "default": 1
+        },
+        {
+          "model": "Tarantula Air Defence Battery",
+          "id": "tarantula-air-defence-missiles",
+          "input": "checkbox",
+          "default": 1
+        }
+      ],
+      "uniform": []
+    }
+  },
+  {
+    "unit_id": "tarantula-sentry-battery",
+    "faction_id": "adeptus-astartes",
+    "models": [
+      {
+        "name": "Tarantula Sentry Battery",
+        "min": 1,
+        "max": 3,
+        "is_leader_model": false,
+        "default_weapon_ids": [
+          "armoured-hull-tarantula-sentry-battery",
+          "twin-heavy-bolter-tarantula-sentry-battery"
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "tiers": [
+      {
+        "models": [
+          {
+            "name": "Tarantula Sentry Battery",
+            "min": 1,
+            "max": 1
+          }
+        ]
+      },
+      {
+        "models": [
+          {
+            "name": "Tarantula Sentry Battery",
+            "min": 2,
+            "max": 2
+          }
+        ]
+      },
+      {
+        "models": [
+          {
+            "name": "Tarantula Sentry Battery",
+            "min": 3,
+            "max": 3
+          }
+        ]
+      }
+    ],
+    "loadout": {
+      "stock": [
+        {
+          "model": "Tarantula Sentry Battery",
+          "models": 1,
+          "items": [
+            {
+              "id": "armoured-hull-tarantula-sentry-battery",
+              "count": 1
+            },
+            {
+              "id": "twin-heavy-bolter-tarantula-sentry-battery",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "templates": [
+        {
+          "model": "Tarantula Sentry Battery",
+          "items": [
+            {
+              "id": "armoured-hull-tarantula-sentry-battery",
+              "count": 1
+            },
+            {
+              "id": "twin-heavy-bolter-tarantula-sentry-battery",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "slots": [
+        {
+          "model": "Tarantula Sentry Battery",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [
+              {
+                "id": "armoured-hull-tarantula-sentry-battery",
+                "count": 1
+              }
+            ]
+          ]
+        },
+        {
+          "model": "Tarantula Sentry Battery",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [
+              {
+                "id": "twin-heavy-bolter-tarantula-sentry-battery",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "twin-lascannon",
+                "count": 1
+              }
+            ]
+          ]
+        }
+      ],
+      "limits": [],
+      "options": [
+        {
+          "model": "Tarantula Sentry Battery",
+          "id": "armoured-hull-tarantula-sentry-battery",
+          "input": "stepper",
+          "default": 1
+        },
+        {
+          "model": "Tarantula Sentry Battery",
+          "id": "twin-heavy-bolter-tarantula-sentry-battery",
+          "input": "stepper",
+          "default": 1
+        },
+        {
+          "model": "Tarantula Sentry Battery",
+          "id": "twin-lascannon",
+          "input": "stepper",
+          "default": 0
+        }
+      ],
+      "uniform": []
+    }
+  },
+  {
+    "unit_id": "terrax-pattern-termite",
+    "faction_id": "adeptus-astartes",
+    "models": [
+      {
+        "name": "Terrax-pattern Termite",
+        "min": 1,
+        "max": 1,
+        "is_leader_model": false,
+        "default_weapon_ids": [
+          "combi-weapon-terrax-pattern-termite",
+          "combi-weapon-terrax-pattern-termite",
+          "termite-drill",
+          "terrax-melta-cutter"
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "tiers": [
+      {
+        "models": [
+          {
+            "name": "Terrax-pattern Termite",
+            "min": 1,
+            "max": 1
+          }
+        ]
+      }
+    ],
+    "loadout": {
+      "stock": [
+        {
+          "model": "Terrax-pattern Termite",
+          "models": 1,
+          "items": [
+            {
+              "id": "combi-weapon-terrax-pattern-termite",
+              "count": 2
+            },
+            {
+              "id": "termite-drill",
+              "count": 1
+            },
+            {
+              "id": "terrax-melta-cutter",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "templates": [
+        {
+          "model": "Terrax-pattern Termite",
+          "items": [
+            {
+              "id": "combi-weapon-terrax-pattern-termite",
+              "count": 2
+            },
+            {
+              "id": "termite-drill",
+              "count": 1
+            },
+            {
+              "id": "terrax-melta-cutter",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "slots": [
+        {
+          "model": "Terrax-pattern Termite",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [
+              {
+                "id": "combi-weapon-terrax-pattern-termite",
+                "count": 2
+              }
+            ],
+            [
+              {
+                "id": "heavy-flamer-terrax-pattern-termite",
+                "count": 2
+              }
+            ],
+            [
+              {
+                "id": "twin-volkite-charger",
+                "count": 2
+              }
+            ]
+          ]
+        },
+        {
+          "model": "Terrax-pattern Termite",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [
+              {
+                "id": "termite-drill",
+                "count": 1
+              },
+              {
+                "id": "terrax-melta-cutter",
+                "count": 1
+              }
+            ]
+          ]
+        }
+      ],
+      "limits": [],
+      "options": [
+        {
+          "model": "Terrax-pattern Termite",
+          "id": "combi-weapon-terrax-pattern-termite",
+          "input": "stepper",
+          "default": 2
+        },
+        {
+          "model": "Terrax-pattern Termite",
+          "id": "heavy-flamer-terrax-pattern-termite",
+          "input": "stepper",
+          "default": 0
+        },
+        {
+          "model": "Terrax-pattern Termite",
+          "id": "termite-drill",
+          "input": "checkbox",
+          "default": 1
+        },
+        {
+          "model": "Terrax-pattern Termite",
+          "id": "terrax-melta-cutter",
+          "input": "checkbox",
+          "default": 1
+        },
+        {
+          "model": "Terrax-pattern Termite",
+          "id": "twin-volkite-charger",
+          "input": "stepper",
+          "default": 0
+        }
+      ],
+      "uniform": []
+    }
+  },
+  {
+    "unit_id": "typhon",
+    "faction_id": "adeptus-astartes",
+    "models": [
+      {
+        "name": "Typhon",
+        "min": 1,
+        "max": 1,
+        "is_leader_model": false,
+        "default_weapon_ids": [
+          "armoured-tracks",
+          "dreadhammer-siege-cannon"
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "tiers": [
+      {
+        "models": [
+          {
+            "name": "Typhon",
+            "min": 1,
+            "max": 1
+          }
+        ]
+      }
+    ],
+    "loadout": {
+      "stock": [
+        {
+          "model": "Typhon",
+          "models": 1,
+          "items": [
+            {
+              "id": "armoured-tracks",
+              "count": 1
+            },
+            {
+              "id": "dreadhammer-siege-cannon",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "templates": [
+        {
+          "model": "Typhon",
+          "items": [
+            {
+              "id": "armoured-tracks",
+              "count": 1
+            },
+            {
+              "id": "dreadhammer-siege-cannon",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "slots": [
+        {
+          "model": "Typhon",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [],
+            [
+              {
+                "id": "heavy-bolter-typhon",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "heavy-flamer-typhon",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "multi-melta",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "storm-bolter",
+                "count": 1
+              }
+            ]
+          ]
+        },
+        {
+          "model": "Typhon",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [],
+            [
+              {
+                "id": "heavy-bolter-typhon",
+                "count": 2
+              }
+            ],
+            [
+              {
+                "id": "lascannon",
+                "count": 2
+              }
+            ]
+          ]
+        },
+        {
+          "model": "Typhon",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [
+              {
+                "id": "armoured-tracks",
+                "count": 1
+              },
+              {
+                "id": "dreadhammer-siege-cannon",
+                "count": 1
+              }
+            ]
+          ]
+        }
+      ],
+      "limits": [],
+      "options": [
+        {
+          "model": "Typhon",
+          "id": "armoured-tracks",
+          "input": "checkbox",
+          "default": 1
+        },
+        {
+          "model": "Typhon",
+          "id": "dreadhammer-siege-cannon",
+          "input": "checkbox",
+          "default": 1
+        },
+        {
+          "model": "Typhon",
+          "id": "heavy-bolter-typhon",
+          "input": "checkbox",
+          "default": 0
+        },
+        {
+          "model": "Typhon",
+          "id": "heavy-bolter-typhon",
+          "input": "stepper",
+          "default": 0
+        },
+        {
+          "model": "Typhon",
+          "id": "heavy-flamer-typhon",
+          "input": "checkbox",
+          "default": 0
+        },
+        {
+          "model": "Typhon",
+          "id": "lascannon",
+          "input": "stepper",
+          "default": 0
+        },
+        {
+          "model": "Typhon",
+          "id": "multi-melta",
+          "input": "checkbox",
+          "default": 0
+        },
+        {
+          "model": "Typhon",
+          "id": "storm-bolter",
+          "input": "checkbox",
+          "default": 0
+        }
+      ],
+      "uniform": []
+    }
+  },
+  {
+    "unit_id": "vanguard-veteran-squad",
+    "faction_id": "adeptus-astartes",
+    "models": [
+      {
+        "name": "Vanguard Veteran",
+        "min": 4,
+        "max": 9,
+        "is_leader_model": false,
+        "base_size_mm": {
+          "shape": "round",
+          "diameter": 32
+        },
+        "default_weapon_ids": [
+          "bolt-pistol",
+          "heirloom-weapon"
+        ]
+      },
+      {
+        "name": "Vanguard Veteran Sergeant",
+        "min": 1,
+        "max": 1,
+        "is_leader_model": true,
+        "base_size_mm": {
+          "shape": "round",
+          "diameter": 32
+        },
+        "default_weapon_ids": [
+          "bolt-pistol",
+          "heirloom-weapon"
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "tiers": [
+      {
+        "models": [
+          {
+            "name": "Vanguard Veteran",
+            "min": 4,
+            "max": 4
+          },
+          {
+            "name": "Vanguard Veteran Sergeant",
+            "min": 1,
+            "max": 1
+          }
+        ]
+      },
+      {
+        "models": [
+          {
+            "name": "Vanguard Veteran",
+            "min": 9,
+            "max": 9
+          },
+          {
+            "name": "Vanguard Veteran Sergeant",
+            "min": 1,
+            "max": 1
+          }
+        ]
+      }
+    ],
+    "loadout": {
+      "stock": [
+        {
+          "model": "Vanguard Veteran Sergeant",
+          "models": 1,
+          "items": [
+            {
+              "id": "bolt-pistol",
+              "count": 1
+            },
+            {
+              "id": "heirloom-weapon",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "model": "Vanguard Veteran",
+          "models": 4,
+          "items": [
+            {
+              "id": "bolt-pistol",
+              "count": 4
+            },
+            {
+              "id": "heirloom-weapon",
+              "count": 4
+            }
+          ]
+        }
+      ],
+      "templates": [
+        {
+          "model": "Vanguard Veteran Sergeant",
+          "items": [
+            {
+              "id": "bolt-pistol",
+              "count": 1
+            },
+            {
+              "id": "heirloom-weapon",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "model": "Vanguard Veteran",
+          "items": [
+            {
+              "id": "bolt-pistol",
+              "count": 1
+            },
+            {
+              "id": "heirloom-weapon",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "slots": [
+        {
+          "model": "Vanguard Veteran Sergeant",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [
+              {
+                "id": "bolt-pistol",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "grav-pistol",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "hand-flamer",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "inferno-pistol-vanguard-veteran-squad",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "plasma-pistol-vanguard-veteran-squad",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "storm-shield",
+                "count": 1
+              }
+            ]
+          ]
+        },
+        {
+          "model": "Vanguard Veteran Sergeant",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [
+              {
+                "id": "heirloom-weapon",
+                "count": 1
+              }
+            ]
+          ]
+        },
+        {
+          "model": "Vanguard Veteran",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [
+              {
+                "id": "bolt-pistol",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "grav-pistol",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "hand-flamer",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "inferno-pistol-vanguard-veteran-squad",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "plasma-pistol-vanguard-veteran-squad",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "storm-shield",
+                "count": 1
+              }
+            ]
+          ]
+        },
+        {
+          "model": "Vanguard Veteran",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [
+              {
+                "id": "heirloom-weapon",
+                "count": 1
+              }
+            ]
+          ]
+        }
+      ],
+      "limits": [],
+      "options": [
+        {
+          "model": "Vanguard Veteran Sergeant",
+          "id": "bolt-pistol",
+          "input": "checkbox",
+          "default": 1
+        },
+        {
+          "model": "Vanguard Veteran Sergeant",
+          "id": "grav-pistol",
+          "input": "checkbox",
+          "default": 0
+        },
+        {
+          "model": "Vanguard Veteran Sergeant",
+          "id": "hand-flamer",
+          "input": "checkbox",
+          "default": 0
+        },
+        {
+          "model": "Vanguard Veteran Sergeant",
+          "id": "heirloom-weapon",
+          "input": "checkbox",
+          "default": 1
+        },
+        {
+          "model": "Vanguard Veteran Sergeant",
+          "id": "inferno-pistol-vanguard-veteran-squad",
+          "input": "checkbox",
+          "default": 0
+        },
+        {
+          "model": "Vanguard Veteran Sergeant",
+          "id": "plasma-pistol-vanguard-veteran-squad",
+          "input": "checkbox",
+          "default": 0
+        },
+        {
+          "model": "Vanguard Veteran Sergeant",
+          "id": "storm-shield",
+          "input": "checkbox",
+          "default": 0
+        },
+        {
+          "model": "Vanguard Veteran",
+          "id": "bolt-pistol",
+          "input": "stepper",
+          "default": 4
+        },
+        {
+          "model": "Vanguard Veteran",
+          "id": "grav-pistol",
+          "input": "stepper",
+          "default": 0
+        },
+        {
+          "model": "Vanguard Veteran",
+          "id": "hand-flamer",
+          "input": "stepper",
+          "default": 0
+        },
+        {
+          "model": "Vanguard Veteran",
+          "id": "heirloom-weapon",
+          "input": "stepper",
+          "default": 4
+        },
+        {
+          "model": "Vanguard Veteran",
+          "id": "inferno-pistol-vanguard-veteran-squad",
+          "input": "stepper",
+          "default": 0
+        },
+        {
+          "model": "Vanguard Veteran",
+          "id": "plasma-pistol-vanguard-veteran-squad",
+          "input": "stepper",
+          "default": 0
+        },
+        {
+          "model": "Vanguard Veteran",
+          "id": "storm-shield",
+          "input": "stepper",
+          "default": 0
+        }
+      ],
+      "uniform": []
+    }
+  },
+  {
+    "unit_id": "kratos",
+    "faction_id": "adeptus-astartes",
+    "models": [
+      {
+        "name": "Kratos",
+        "min": 1,
+        "max": 1,
+        "is_leader_model": false,
+        "default_weapon_ids": [
+          "armoured-tracks",
+          "autocannon",
+          "heavy-bolter-kratos",
+          "heavy-bolter-kratos",
+          "heavy-bolter-kratos",
+          "heavy-bolter-kratos",
+          "kratos-battle-cannon"
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "tiers": [
+      {
+        "models": [
+          {
+            "name": "Kratos",
+            "min": 1,
+            "max": 1
+          }
+        ]
+      }
+    ],
+    "loadout": {
+      "stock": [
+        {
+          "model": "Kratos",
+          "models": 1,
+          "items": [
+            {
+              "id": "armoured-tracks",
+              "count": 1
+            },
+            {
+              "id": "autocannon",
+              "count": 1
+            },
+            {
+              "id": "heavy-bolter-kratos",
+              "count": 4
+            },
+            {
+              "id": "kratos-battle-cannon",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "templates": [
+        {
+          "model": "Kratos",
+          "items": [
+            {
+              "id": "armoured-tracks",
+              "count": 1
+            },
+            {
+              "id": "autocannon",
+              "count": 1
+            },
+            {
+              "id": "heavy-bolter-kratos",
+              "count": 4
+            },
+            {
+              "id": "kratos-battle-cannon",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "slots": [
+        {
+          "model": "Kratos",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [],
+            [
+              {
+                "id": "combi-weapon-kratos",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "havoc-launcher",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "heavy-bolter-kratos",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "heavy-flamer-kratos",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "multi-melta",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "twin-boltgun",
+                "count": 1
+              }
+            ]
+          ]
+        },
+        {
+          "model": "Kratos",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [],
+            [
+              {
+                "id": "hunter-killer-missile-kratos",
+                "count": 1
+              }
+            ]
+          ]
+        },
+        {
+          "model": "Kratos",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [
+              {
+                "id": "armoured-tracks",
+                "count": 1
+              },
+              {
+                "id": "autocannon",
+                "count": 1
+              }
+            ]
+          ]
+        },
+        {
+          "model": "Kratos",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [
+              {
+                "id": "autocannon",
+                "count": 2
+              },
+              {
+                "id": "heavy-bolter-kratos",
+                "count": 2
+              }
+            ],
+            [
+              {
+                "id": "autocannon",
+                "count": 2
+              },
+              {
+                "id": "heavy-flamer-kratos",
+                "count": 2
+              }
+            ],
+            [
+              {
+                "id": "autocannon",
+                "count": 2
+              },
+              {
+                "id": "lascannon",
+                "count": 2
+              }
+            ],
+            [
+              {
+                "id": "autocannon",
+                "count": 2
+              },
+              {
+                "id": "volkite-culverin",
+                "count": 2
+              }
+            ],
+            [
+              {
+                "id": "heavy-bolter-kratos",
+                "count": 2
+              },
+              {
+                "id": "heavy-flamer-kratos",
+                "count": 2
+              }
+            ],
+            [
+              {
+                "id": "heavy-bolter-kratos",
+                "count": 2
+              },
+              {
+                "id": "lascannon",
+                "count": 2
+              }
+            ],
+            [
+              {
+                "id": "heavy-bolter-kratos",
+                "count": 2
+              },
+              {
+                "id": "volkite-caliver",
+                "count": 2
+              }
+            ],
+            [
+              {
+                "id": "heavy-bolter-kratos",
+                "count": 2
+              },
+              {
+                "id": "volkite-culverin",
+                "count": 2
+              }
+            ],
+            [
+              {
+                "id": "heavy-bolter-kratos",
+                "count": 4
+              }
+            ],
+            [
+              {
+                "id": "heavy-flamer-kratos",
+                "count": 2
+              },
+              {
+                "id": "volkite-caliver",
+                "count": 2
+              }
+            ],
+            [
+              {
+                "id": "heavy-flamer-kratos",
+                "count": 2
+              },
+              {
+                "id": "volkite-culverin",
+                "count": 2
+              }
+            ],
+            [
+              {
+                "id": "lascannon",
+                "count": 2
+              },
+              {
+                "id": "volkite-caliver",
+                "count": 2
+              }
+            ],
+            [
+              {
+                "id": "lascannon",
+                "count": 2
+              },
+              {
+                "id": "volkite-culverin",
+                "count": 2
+              }
+            ],
+            [
+              {
+                "id": "lascannon",
+                "count": 4
+              }
+            ],
+            [
+              {
+                "id": "volkite-caliver",
+                "count": 2
+              },
+              {
+                "id": "volkite-culverin",
+                "count": 2
+              }
+            ]
+          ]
+        },
+        {
+          "model": "Kratos",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [
+              {
+                "id": "kratos-battle-cannon",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "melta-blast-gun",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "volkite-cardanelle",
+                "count": 1
+              }
+            ]
+          ]
+        }
+      ],
+      "limits": [],
+      "options": [
+        {
+          "model": "Kratos",
+          "id": "armoured-tracks",
+          "input": "checkbox",
+          "default": 1
+        },
+        {
+          "model": "Kratos",
+          "id": "autocannon",
+          "input": "checkbox",
+          "default": 1
+        },
+        {
+          "model": "Kratos",
+          "id": "autocannon",
+          "input": "stepper",
+          "default": 0
+        },
+        {
+          "model": "Kratos",
+          "id": "combi-weapon-kratos",
+          "input": "checkbox",
+          "default": 0
+        },
+        {
+          "model": "Kratos",
+          "id": "havoc-launcher",
+          "input": "checkbox",
+          "default": 0
+        },
+        {
+          "model": "Kratos",
+          "id": "heavy-bolter-kratos",
+          "input": "checkbox",
+          "default": 0
+        },
+        {
+          "model": "Kratos",
+          "id": "heavy-bolter-kratos",
+          "input": "stepper",
+          "default": 4
+        },
+        {
+          "model": "Kratos",
+          "id": "heavy-flamer-kratos",
+          "input": "checkbox",
+          "default": 0
+        },
+        {
+          "model": "Kratos",
+          "id": "heavy-flamer-kratos",
+          "input": "stepper",
+          "default": 0
+        },
+        {
+          "model": "Kratos",
+          "id": "hunter-killer-missile-kratos",
+          "input": "checkbox",
+          "default": 0
+        },
+        {
+          "model": "Kratos",
+          "id": "kratos-battle-cannon",
+          "input": "checkbox",
+          "default": 1
+        },
+        {
+          "model": "Kratos",
+          "id": "lascannon",
+          "input": "stepper",
+          "default": 0
+        },
+        {
+          "model": "Kratos",
+          "id": "lascannon",
+          "input": "stepper",
+          "default": 0
+        },
+        {
+          "model": "Kratos",
+          "id": "melta-blast-gun",
+          "input": "checkbox",
+          "default": 0
+        },
+        {
+          "model": "Kratos",
+          "id": "multi-melta",
+          "input": "checkbox",
+          "default": 0
+        },
+        {
+          "model": "Kratos",
+          "id": "twin-boltgun",
+          "input": "checkbox",
+          "default": 0
+        },
+        {
+          "model": "Kratos",
+          "id": "volkite-caliver",
+          "input": "stepper",
+          "default": 0
+        },
+        {
+          "model": "Kratos",
+          "id": "volkite-cardanelle",
+          "input": "checkbox",
+          "default": 0
+        },
+        {
+          "model": "Kratos",
+          "id": "volkite-culverin",
+          "input": "stepper",
+          "default": 0
+        }
+      ],
+      "uniform": []
+    }
+  },
+  {
+    "unit_id": "land-raider-excelsior",
+    "faction_id": "adeptus-astartes",
+    "models": [
+      {
+        "name": "Land Raider Excelsior",
+        "min": 1,
+        "max": 1,
+        "is_leader_model": false,
+        "default_weapon_ids": [
+          "armoured-tracks",
+          "godhammer-lascannon",
+          "godhammer-lascannon",
+          "grav-cannon"
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "tiers": [
+      {
+        "models": [
+          {
+            "name": "Land Raider Excelsior",
+            "min": 1,
+            "max": 1
+          }
+        ]
+      }
+    ],
+    "loadout": {
+      "stock": [
+        {
+          "model": "Land Raider Excelsior",
+          "models": 1,
+          "items": [
+            {
+              "id": "armoured-tracks",
+              "count": 1
+            },
+            {
+              "id": "godhammer-lascannon",
+              "count": 2
+            },
+            {
+              "id": "grav-cannon",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "templates": [
+        {
+          "model": "Land Raider Excelsior",
+          "items": [
+            {
+              "id": "armoured-tracks",
+              "count": 1
+            },
+            {
+              "id": "godhammer-lascannon",
+              "count": 2
+            },
+            {
+              "id": "grav-cannon",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "slots": [
+        {
+          "model": "Land Raider Excelsior",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [],
+            [
+              {
+                "id": "combi-weapon-land-raider-excelsior",
+                "count": 1
+              }
+            ]
+          ]
+        },
+        {
+          "model": "Land Raider Excelsior",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [],
+            [
+              {
+                "id": "hunter-killer-missile-land-raider-excelsior",
+                "count": 1
+              }
+            ]
+          ]
+        },
+        {
+          "model": "Land Raider Excelsior",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [],
+            [
+              {
+                "id": "multi-melta",
+                "count": 1
+              }
+            ]
+          ]
+        },
+        {
+          "model": "Land Raider Excelsior",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [],
+            [
+              {
+                "id": "storm-bolter",
+                "count": 1
+              }
+            ]
+          ]
+        },
+        {
+          "model": "Land Raider Excelsior",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [
+              {
+                "id": "armoured-tracks",
+                "count": 1
+              },
+              {
+                "id": "godhammer-lascannon",
+                "count": 2
+              },
+              {
+                "id": "grav-cannon",
+                "count": 1
+              }
+            ]
+          ]
+        }
+      ],
+      "limits": [],
+      "options": [
+        {
+          "model": "Land Raider Excelsior",
+          "id": "armoured-tracks",
+          "input": "checkbox",
+          "default": 1
+        },
+        {
+          "model": "Land Raider Excelsior",
+          "id": "combi-weapon-land-raider-excelsior",
+          "input": "checkbox",
+          "default": 0
+        },
+        {
+          "model": "Land Raider Excelsior",
+          "id": "godhammer-lascannon",
+          "input": "stepper",
+          "default": 2
+        },
+        {
+          "model": "Land Raider Excelsior",
+          "id": "grav-cannon",
+          "input": "checkbox",
+          "default": 1
+        },
+        {
+          "model": "Land Raider Excelsior",
+          "id": "hunter-killer-missile-land-raider-excelsior",
+          "input": "checkbox",
+          "default": 0
+        },
+        {
+          "model": "Land Raider Excelsior",
+          "id": "multi-melta",
+          "input": "checkbox",
+          "default": 0
+        },
+        {
+          "model": "Land Raider Excelsior",
+          "id": "storm-bolter",
+          "input": "checkbox",
+          "default": 0
+        }
+      ],
+      "uniform": []
+    }
   }
 ]

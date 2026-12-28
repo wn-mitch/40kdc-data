@@ -5445,6 +5445,240 @@
     ]
   },
   {
+    "name": "adeptus-astartes/centurion-assault-squad default",
+    "args": {
+      "unitId": "centurion-assault-squad",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Assault Centurion": 2,
+        "Assault Centurion Sergeant": 1
+      },
+      "counts": {
+        "centurion-bolters": 3,
+        "siege-drills": 3,
+        "twin-flamer": 3
+      }
+    },
+    "expected": []
+  },
+  {
+    "name": "adeptus-astartes/centurion-assault-squad centurion-bolters+1",
+    "args": {
+      "unitId": "centurion-assault-squad",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Assault Centurion": 2,
+        "Assault Centurion Sergeant": 1
+      },
+      "counts": {
+        "centurion-bolters": 4,
+        "siege-drills": 3,
+        "twin-flamer": 3
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts within the unit's limits"
+      }
+    ]
+  },
+  {
+    "name": "adeptus-astartes/centurion-assault-squad centurion-bolters-1",
+    "args": {
+      "unitId": "centurion-assault-squad",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Assault Centurion": 2,
+        "Assault Centurion Sergeant": 1
+      },
+      "counts": {
+        "centurion-bolters": 2,
+        "siege-drills": 3,
+        "twin-flamer": 3
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts within the unit's limits"
+      }
+    ]
+  },
+  {
+    "name": "adeptus-astartes/centurion-assault-squad centurion-bolters->centurion-assault-launcher",
+    "args": {
+      "unitId": "centurion-assault-squad",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Assault Centurion": 2,
+        "Assault Centurion Sergeant": 1
+      },
+      "counts": {
+        "centurion-assault-launcher": 1,
+        "centurion-bolters": 2,
+        "siege-drills": 3,
+        "twin-flamer": 3
+      }
+    },
+    "expected": []
+  },
+  {
+    "name": "adeptus-astartes/centurion-devastator-squad default",
+    "args": {
+      "unitId": "centurion-devastator-squad",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Devastator Centurion": 2,
+        "Devastator Centurion Sergeant": 1
+      },
+      "counts": {
+        "centurion-bolters": 3,
+        "centurion-fists": 3,
+        "grav-cannon": 3
+      }
+    },
+    "expected": []
+  },
+  {
+    "name": "adeptus-astartes/centurion-devastator-squad centurion-bolters+1",
+    "args": {
+      "unitId": "centurion-devastator-squad",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Devastator Centurion": 2,
+        "Devastator Centurion Sergeant": 1
+      },
+      "counts": {
+        "centurion-bolters": 4,
+        "centurion-fists": 3,
+        "grav-cannon": 3
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts within the unit's limits"
+      }
+    ]
+  },
+  {
+    "name": "adeptus-astartes/centurion-devastator-squad centurion-bolters-1",
+    "args": {
+      "unitId": "centurion-devastator-squad",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Devastator Centurion": 2,
+        "Devastator Centurion Sergeant": 1
+      },
+      "counts": {
+        "centurion-bolters": 2,
+        "centurion-fists": 3,
+        "grav-cannon": 3
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts within the unit's limits"
+      }
+    ]
+  },
+  {
+    "name": "adeptus-astartes/centurion-devastator-squad centurion-bolters->centurion-missile-launcher",
+    "args": {
+      "unitId": "centurion-devastator-squad",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Devastator Centurion": 2,
+        "Devastator Centurion Sergeant": 1
+      },
+      "counts": {
+        "centurion-bolters": 2,
+        "centurion-fists": 3,
+        "centurion-missile-launcher": 1,
+        "grav-cannon": 3
+      }
+    },
+    "expected": []
+  },
+  {
+    "name": "adeptus-astartes/cerberus default",
+    "args": {
+      "unitId": "cerberus",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Cerberus": 1
+      },
+      "counts": {
+        "armoured-tracks": 1,
+        "cerberus-neutron-pulse-array": 1
+      }
+    },
+    "expected": []
+  },
+  {
+    "name": "adeptus-astartes/cerberus armoured-tracks+1",
+    "args": {
+      "unitId": "cerberus",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Cerberus": 1
+      },
+      "counts": {
+        "armoured-tracks": 2,
+        "cerberus-neutron-pulse-array": 1
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts within the unit's limits"
+      }
+    ]
+  },
+  {
+    "name": "adeptus-astartes/cerberus armoured-tracks-1",
+    "args": {
+      "unitId": "cerberus",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Cerberus": 1
+      },
+      "counts": {
+        "armoured-tracks": 0,
+        "cerberus-neutron-pulse-array": 1
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts"
+      }
+    ]
+  },
+  {
+    "name": "adeptus-astartes/cerberus armoured-tracks->heavy-bolter-cerberus",
+    "args": {
+      "unitId": "cerberus",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Cerberus": 1
+      },
+      "counts": {
+        "armoured-tracks": 0,
+        "cerberus-neutron-pulse-array": 1,
+        "heavy-bolter-cerberus": 1
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts"
+      }
+    ]
+  },
+  {
     "name": "adeptus-astartes/chaplain default",
     "args": {
       "unitId": "chaplain",
@@ -7283,6 +7517,86 @@
     ]
   },
   {
+    "name": "adeptus-astartes/dreadnought default",
+    "args": {
+      "unitId": "dreadnought",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Dreadnought": 1
+      },
+      "counts": {
+        "assault-cannon": 1,
+        "dreadnought-fist": 1,
+        "storm-bolter": 1
+      }
+    },
+    "expected": []
+  },
+  {
+    "name": "adeptus-astartes/dreadnought assault-cannon+1",
+    "args": {
+      "unitId": "dreadnought",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Dreadnought": 1
+      },
+      "counts": {
+        "assault-cannon": 2,
+        "dreadnought-fist": 1,
+        "storm-bolter": 1
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts within the unit's limits"
+      }
+    ]
+  },
+  {
+    "name": "adeptus-astartes/dreadnought assault-cannon-1",
+    "args": {
+      "unitId": "dreadnought",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Dreadnought": 1
+      },
+      "counts": {
+        "assault-cannon": 0,
+        "dreadnought-fist": 1,
+        "storm-bolter": 1
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts"
+      }
+    ]
+  },
+  {
+    "name": "adeptus-astartes/dreadnought assault-cannon->crushing-feet",
+    "args": {
+      "unitId": "dreadnought",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Dreadnought": 1
+      },
+      "counts": {
+        "assault-cannon": 0,
+        "crushing-feet": 1,
+        "dreadnought-fist": 1,
+        "storm-bolter": 1
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts"
+      }
+    ]
+  },
+  {
     "name": "adeptus-astartes/drop-pod default",
     "args": {
       "unitId": "drop-pod",
@@ -7753,6 +8067,90 @@
         "mind-wipe": 0,
         "the-deliverer": 1,
         "traitors-bane": 1
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts"
+      }
+    ]
+  },
+  {
+    "name": "adeptus-astartes/falchion default",
+    "args": {
+      "unitId": "falchion",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Falchion": 1
+      },
+      "counts": {
+        "armoured-tracks": 1,
+        "quad-lascannon": 2,
+        "twin-falchion-volcano-cannon": 1,
+        "twin-heavy-bolter": 1
+      }
+    },
+    "expected": []
+  },
+  {
+    "name": "adeptus-astartes/falchion armoured-tracks+1",
+    "args": {
+      "unitId": "falchion",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Falchion": 1
+      },
+      "counts": {
+        "armoured-tracks": 2,
+        "quad-lascannon": 2,
+        "twin-falchion-volcano-cannon": 1,
+        "twin-heavy-bolter": 1
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts within the unit's limits"
+      }
+    ]
+  },
+  {
+    "name": "adeptus-astartes/falchion armoured-tracks-1",
+    "args": {
+      "unitId": "falchion",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Falchion": 1
+      },
+      "counts": {
+        "armoured-tracks": 0,
+        "quad-lascannon": 2,
+        "twin-falchion-volcano-cannon": 1,
+        "twin-heavy-bolter": 1
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts"
+      }
+    ]
+  },
+  {
+    "name": "adeptus-astartes/falchion armoured-tracks->heavy-bolter-falchion",
+    "args": {
+      "unitId": "falchion",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Falchion": 1
+      },
+      "counts": {
+        "armoured-tracks": 0,
+        "heavy-bolter-falchion": 1,
+        "quad-lascannon": 2,
+        "twin-falchion-volcano-cannon": 1,
+        "twin-heavy-bolter": 1
       }
     },
     "expected": [
@@ -8547,6 +8945,77 @@
         "message": "no assignment of wargear choices to models gives these counts within the unit's limits"
       }
     ]
+  },
+  {
+    "name": "adeptus-astartes/hammerfall-bunker default",
+    "args": {
+      "unitId": "hammerfall-bunker",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Hammerfall Bunker": 1
+      },
+      "counts": {
+        "hammerfall-heavy-bolter-array": 1,
+        "hammerfall-missile-launcher": 1
+      }
+    },
+    "expected": []
+  },
+  {
+    "name": "adeptus-astartes/hammerfall-bunker hammerfall-heavy-bolter-array+1",
+    "args": {
+      "unitId": "hammerfall-bunker",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Hammerfall Bunker": 1
+      },
+      "counts": {
+        "hammerfall-heavy-bolter-array": 2,
+        "hammerfall-missile-launcher": 1
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts within the unit's limits"
+      }
+    ]
+  },
+  {
+    "name": "adeptus-astartes/hammerfall-bunker hammerfall-heavy-bolter-array-1",
+    "args": {
+      "unitId": "hammerfall-bunker",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Hammerfall Bunker": 1
+      },
+      "counts": {
+        "hammerfall-heavy-bolter-array": 0,
+        "hammerfall-missile-launcher": 1
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts"
+      }
+    ]
+  },
+  {
+    "name": "adeptus-astartes/hammerfall-bunker hammerfall-heavy-bolter-array->hammerfall-heavy-flamer-array",
+    "args": {
+      "unitId": "hammerfall-bunker",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Hammerfall Bunker": 1
+      },
+      "counts": {
+        "hammerfall-heavy-bolter-array": 0,
+        "hammerfall-heavy-flamer-array": 1,
+        "hammerfall-missile-launcher": 1
+      }
+    },
+    "expected": []
   },
   {
     "name": "adeptus-astartes/heavy-intercessor-squad default",
@@ -9955,6 +10424,90 @@
     ]
   },
   {
+    "name": "adeptus-astartes/kratos default",
+    "args": {
+      "unitId": "kratos",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Kratos": 1
+      },
+      "counts": {
+        "armoured-tracks": 1,
+        "autocannon": 1,
+        "heavy-bolter-kratos": 4,
+        "kratos-battle-cannon": 1
+      }
+    },
+    "expected": []
+  },
+  {
+    "name": "adeptus-astartes/kratos armoured-tracks+1",
+    "args": {
+      "unitId": "kratos",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Kratos": 1
+      },
+      "counts": {
+        "armoured-tracks": 2,
+        "autocannon": 1,
+        "heavy-bolter-kratos": 4,
+        "kratos-battle-cannon": 1
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts within the unit's limits"
+      }
+    ]
+  },
+  {
+    "name": "adeptus-astartes/kratos armoured-tracks-1",
+    "args": {
+      "unitId": "kratos",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Kratos": 1
+      },
+      "counts": {
+        "armoured-tracks": 0,
+        "autocannon": 1,
+        "heavy-bolter-kratos": 4,
+        "kratos-battle-cannon": 1
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts"
+      }
+    ]
+  },
+  {
+    "name": "adeptus-astartes/kratos armoured-tracks->combi-weapon-kratos",
+    "args": {
+      "unitId": "kratos",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Kratos": 1
+      },
+      "counts": {
+        "armoured-tracks": 0,
+        "autocannon": 1,
+        "combi-weapon-kratos": 1,
+        "heavy-bolter-kratos": 4,
+        "kratos-battle-cannon": 1
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts"
+      }
+    ]
+  },
+  {
     "name": "adeptus-astartes/land-raider default",
     "args": {
       "unitId": "land-raider",
@@ -10105,6 +10658,86 @@
         "hunter-killer-missile-land-raider-crusader": 1,
         "hurricane-bolter-land-raider-crusader": 2,
         "twin-assault-cannon-land-raider-crusader": 1
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts"
+      }
+    ]
+  },
+  {
+    "name": "adeptus-astartes/land-raider-excelsior default",
+    "args": {
+      "unitId": "land-raider-excelsior",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Land Raider Excelsior": 1
+      },
+      "counts": {
+        "armoured-tracks": 1,
+        "godhammer-lascannon": 2,
+        "grav-cannon": 1
+      }
+    },
+    "expected": []
+  },
+  {
+    "name": "adeptus-astartes/land-raider-excelsior armoured-tracks+1",
+    "args": {
+      "unitId": "land-raider-excelsior",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Land Raider Excelsior": 1
+      },
+      "counts": {
+        "armoured-tracks": 2,
+        "godhammer-lascannon": 2,
+        "grav-cannon": 1
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts within the unit's limits"
+      }
+    ]
+  },
+  {
+    "name": "adeptus-astartes/land-raider-excelsior armoured-tracks-1",
+    "args": {
+      "unitId": "land-raider-excelsior",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Land Raider Excelsior": 1
+      },
+      "counts": {
+        "armoured-tracks": 0,
+        "godhammer-lascannon": 2,
+        "grav-cannon": 1
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts"
+      }
+    ]
+  },
+  {
+    "name": "adeptus-astartes/land-raider-excelsior armoured-tracks->combi-weapon-land-raider-excelsior",
+    "args": {
+      "unitId": "land-raider-excelsior",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Land Raider Excelsior": 1
+      },
+      "counts": {
+        "armoured-tracks": 0,
+        "combi-weapon-land-raider-excelsior": 1,
+        "godhammer-lascannon": 2,
+        "grav-cannon": 1
       }
     },
     "expected": [
@@ -11148,6 +11781,94 @@
     ]
   },
   {
+    "name": "adeptus-astartes/mastodon default",
+    "args": {
+      "unitId": "mastodon",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Mastodon": 1
+      },
+      "counts": {
+        "armoured-tracks": 1,
+        "heavy-flamer-mastodon": 2,
+        "lascannon": 2,
+        "siege-melta-array": 1,
+        "skyreaper-battery": 1
+      }
+    },
+    "expected": []
+  },
+  {
+    "name": "adeptus-astartes/mastodon armoured-tracks+1",
+    "args": {
+      "unitId": "mastodon",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Mastodon": 1
+      },
+      "counts": {
+        "armoured-tracks": 2,
+        "heavy-flamer-mastodon": 2,
+        "lascannon": 2,
+        "siege-melta-array": 1,
+        "skyreaper-battery": 1
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts within the unit's limits"
+      }
+    ]
+  },
+  {
+    "name": "adeptus-astartes/mastodon armoured-tracks-1",
+    "args": {
+      "unitId": "mastodon",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Mastodon": 1
+      },
+      "counts": {
+        "armoured-tracks": 0,
+        "heavy-flamer-mastodon": 2,
+        "lascannon": 2,
+        "siege-melta-array": 1,
+        "skyreaper-battery": 1
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts"
+      }
+    ]
+  },
+  {
+    "name": "adeptus-astartes/mastodon armoured-tracks->heavy-bolter-mastodon",
+    "args": {
+      "unitId": "mastodon",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Mastodon": 1
+      },
+      "counts": {
+        "armoured-tracks": 0,
+        "heavy-bolter-mastodon": 1,
+        "heavy-flamer-mastodon": 2,
+        "lascannon": 2,
+        "siege-melta-array": 1,
+        "skyreaper-battery": 1
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts"
+      }
+    ]
+  },
+  {
     "name": "adeptus-astartes/murderfang default",
     "args": {
       "unitId": "murderfang",
@@ -11432,6 +12153,166 @@
     ]
   },
   {
+    "name": "adeptus-astartes/predator-annihilator default",
+    "args": {
+      "unitId": "predator-annihilator",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Predator Annihilator": 1
+      },
+      "counts": {
+        "armoured-tracks-predator-annihilator": 1,
+        "lascannon": 2,
+        "predator-twin-lascannon": 1
+      }
+    },
+    "expected": []
+  },
+  {
+    "name": "adeptus-astartes/predator-annihilator armoured-tracks-predator-annihilator+1",
+    "args": {
+      "unitId": "predator-annihilator",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Predator Annihilator": 1
+      },
+      "counts": {
+        "armoured-tracks-predator-annihilator": 2,
+        "lascannon": 2,
+        "predator-twin-lascannon": 1
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts within the unit's limits"
+      }
+    ]
+  },
+  {
+    "name": "adeptus-astartes/predator-annihilator armoured-tracks-predator-annihilator-1",
+    "args": {
+      "unitId": "predator-annihilator",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Predator Annihilator": 1
+      },
+      "counts": {
+        "armoured-tracks-predator-annihilator": 0,
+        "lascannon": 2,
+        "predator-twin-lascannon": 1
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts"
+      }
+    ]
+  },
+  {
+    "name": "adeptus-astartes/predator-annihilator armoured-tracks-predator-annihilator->heavy-bolter-predator-annihilator",
+    "args": {
+      "unitId": "predator-annihilator",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Predator Annihilator": 1
+      },
+      "counts": {
+        "armoured-tracks-predator-annihilator": 0,
+        "heavy-bolter-predator-annihilator": 1,
+        "lascannon": 2,
+        "predator-twin-lascannon": 1
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts"
+      }
+    ]
+  },
+  {
+    "name": "adeptus-astartes/predator-destructor default",
+    "args": {
+      "unitId": "predator-destructor",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Predator Destructor": 1
+      },
+      "counts": {
+        "armoured-tracks-predator-destructor": 1,
+        "lascannon": 2,
+        "predator-autocannon": 1
+      }
+    },
+    "expected": []
+  },
+  {
+    "name": "adeptus-astartes/predator-destructor armoured-tracks-predator-destructor+1",
+    "args": {
+      "unitId": "predator-destructor",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Predator Destructor": 1
+      },
+      "counts": {
+        "armoured-tracks-predator-destructor": 2,
+        "lascannon": 2,
+        "predator-autocannon": 1
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts within the unit's limits"
+      }
+    ]
+  },
+  {
+    "name": "adeptus-astartes/predator-destructor armoured-tracks-predator-destructor-1",
+    "args": {
+      "unitId": "predator-destructor",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Predator Destructor": 1
+      },
+      "counts": {
+        "armoured-tracks-predator-destructor": 0,
+        "lascannon": 2,
+        "predator-autocannon": 1
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts"
+      }
+    ]
+  },
+  {
+    "name": "adeptus-astartes/predator-destructor armoured-tracks-predator-destructor->heavy-bolter-predator-destructor",
+    "args": {
+      "unitId": "predator-destructor",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Predator Destructor": 1
+      },
+      "counts": {
+        "armoured-tracks-predator-destructor": 0,
+        "heavy-bolter-predator-destructor": 1,
+        "lascannon": 2,
+        "predator-autocannon": 1
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts"
+      }
+    ]
+  },
+  {
     "name": "adeptus-astartes/ragnar-blackmane default",
     "args": {
       "unitId": "ragnar-blackmane",
@@ -11477,6 +12358,86 @@
       "counts": {
         "bolt-pistol-ragnar-blackmane": 0,
         "frostfang": 1
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts"
+      }
+    ]
+  },
+  {
+    "name": "adeptus-astartes/rapier-carrier default",
+    "args": {
+      "unitId": "rapier-carrier",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Rapier Carrier": 1
+      },
+      "counts": {
+        "armoured-hull-rapier-carrier": 1,
+        "boltgun": 1,
+        "quad-heavy-bolter": 1
+      }
+    },
+    "expected": []
+  },
+  {
+    "name": "adeptus-astartes/rapier-carrier armoured-hull-rapier-carrier+1",
+    "args": {
+      "unitId": "rapier-carrier",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Rapier Carrier": 1
+      },
+      "counts": {
+        "armoured-hull-rapier-carrier": 2,
+        "boltgun": 1,
+        "quad-heavy-bolter": 1
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts within the unit's limits"
+      }
+    ]
+  },
+  {
+    "name": "adeptus-astartes/rapier-carrier armoured-hull-rapier-carrier-1",
+    "args": {
+      "unitId": "rapier-carrier",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Rapier Carrier": 1
+      },
+      "counts": {
+        "armoured-hull-rapier-carrier": 0,
+        "boltgun": 1,
+        "quad-heavy-bolter": 1
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts"
+      }
+    ]
+  },
+  {
+    "name": "adeptus-astartes/rapier-carrier armoured-hull-rapier-carrier->graviton-cannon",
+    "args": {
+      "unitId": "rapier-carrier",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Rapier Carrier": 1
+      },
+      "counts": {
+        "armoured-hull-rapier-carrier": 0,
+        "boltgun": 1,
+        "graviton-cannon": 1,
+        "quad-heavy-bolter": 1
       }
     },
     "expected": [
@@ -11797,6 +12758,82 @@
     ]
   },
   {
+    "name": "adeptus-astartes/razorback default",
+    "args": {
+      "unitId": "razorback",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Razorback": 1
+      },
+      "counts": {
+        "armoured-tracks-razorback": 1,
+        "twin-heavy-bolter": 1
+      }
+    },
+    "expected": []
+  },
+  {
+    "name": "adeptus-astartes/razorback armoured-tracks-razorback+1",
+    "args": {
+      "unitId": "razorback",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Razorback": 1
+      },
+      "counts": {
+        "armoured-tracks-razorback": 2,
+        "twin-heavy-bolter": 1
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts within the unit's limits"
+      }
+    ]
+  },
+  {
+    "name": "adeptus-astartes/razorback armoured-tracks-razorback-1",
+    "args": {
+      "unitId": "razorback",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Razorback": 1
+      },
+      "counts": {
+        "armoured-tracks-razorback": 0,
+        "twin-heavy-bolter": 1
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts"
+      }
+    ]
+  },
+  {
+    "name": "adeptus-astartes/razorback armoured-tracks-razorback->hunter-killer-missile-razorback",
+    "args": {
+      "unitId": "razorback",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Razorback": 1
+      },
+      "counts": {
+        "armoured-tracks-razorback": 0,
+        "hunter-killer-missile-razorback": 1,
+        "twin-heavy-bolter": 1
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts"
+      }
+    ]
+  },
+  {
     "name": "adeptus-astartes/redemptor-dreadnought default",
     "args": {
       "unitId": "redemptor-dreadnought",
@@ -11961,6 +12998,82 @@
       {
         "code": "no-assignment",
         "message": "no assignment of wargear choices to models gives these counts within the unit's limits"
+      }
+    ]
+  },
+  {
+    "name": "adeptus-astartes/relic-razorback default",
+    "args": {
+      "unitId": "relic-razorback",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Relic Razorback": 1
+      },
+      "counts": {
+        "armoured-tracks-relic-razorback": 1,
+        "twin-heavy-bolter": 1
+      }
+    },
+    "expected": []
+  },
+  {
+    "name": "adeptus-astartes/relic-razorback armoured-tracks-relic-razorback+1",
+    "args": {
+      "unitId": "relic-razorback",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Relic Razorback": 1
+      },
+      "counts": {
+        "armoured-tracks-relic-razorback": 2,
+        "twin-heavy-bolter": 1
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts within the unit's limits"
+      }
+    ]
+  },
+  {
+    "name": "adeptus-astartes/relic-razorback armoured-tracks-relic-razorback-1",
+    "args": {
+      "unitId": "relic-razorback",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Relic Razorback": 1
+      },
+      "counts": {
+        "armoured-tracks-relic-razorback": 0,
+        "twin-heavy-bolter": 1
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts"
+      }
+    ]
+  },
+  {
+    "name": "adeptus-astartes/relic-razorback armoured-tracks-relic-razorback->hunter-killer-missile-relic-razorback",
+    "args": {
+      "unitId": "relic-razorback",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Relic Razorback": 1
+      },
+      "counts": {
+        "armoured-tracks-relic-razorback": 0,
+        "hunter-killer-missile-relic-razorback": 1,
+        "twin-heavy-bolter": 1
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts"
       }
     ]
   },
@@ -12393,6 +13506,82 @@
     ]
   },
   {
+    "name": "adeptus-astartes/rhino-primaris default",
+    "args": {
+      "unitId": "rhino-primaris",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Rhino Primaris": 1
+      },
+      "counts": {
+        "armoured-tracks-rhino-primaris": 1,
+        "twin-plasma-gun": 1
+      }
+    },
+    "expected": []
+  },
+  {
+    "name": "adeptus-astartes/rhino-primaris armoured-tracks-rhino-primaris+1",
+    "args": {
+      "unitId": "rhino-primaris",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Rhino Primaris": 1
+      },
+      "counts": {
+        "armoured-tracks-rhino-primaris": 2,
+        "twin-plasma-gun": 1
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts within the unit's limits"
+      }
+    ]
+  },
+  {
+    "name": "adeptus-astartes/rhino-primaris armoured-tracks-rhino-primaris-1",
+    "args": {
+      "unitId": "rhino-primaris",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Rhino Primaris": 1
+      },
+      "counts": {
+        "armoured-tracks-rhino-primaris": 0,
+        "twin-plasma-gun": 1
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts"
+      }
+    ]
+  },
+  {
+    "name": "adeptus-astartes/rhino-primaris armoured-tracks-rhino-primaris->hunter-killer-missile-rhino-primaris",
+    "args": {
+      "unitId": "rhino-primaris",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Rhino Primaris": 1
+      },
+      "counts": {
+        "armoured-tracks-rhino-primaris": 0,
+        "hunter-killer-missile-rhino-primaris": 1,
+        "twin-plasma-gun": 1
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts"
+      }
+    ]
+  },
+  {
     "name": "adeptus-astartes/roboute-guilliman default",
     "args": {
       "unitId": "roboute-guilliman",
@@ -12757,6 +13946,89 @@
     ]
   },
   {
+    "name": "adeptus-astartes/scout-bike-squad default",
+    "args": {
+      "unitId": "scout-bike-squad",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Scout Biker": 2,
+        "Scout Biker Sergeant": 1
+      },
+      "counts": {
+        "bolt-pistol": 3,
+        "combat-knife": 3,
+        "shotgun": 3,
+        "twin-boltgun": 3
+      }
+    },
+    "expected": []
+  },
+  {
+    "name": "adeptus-astartes/scout-bike-squad bolt-pistol+1",
+    "args": {
+      "unitId": "scout-bike-squad",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Scout Biker": 2,
+        "Scout Biker Sergeant": 1
+      },
+      "counts": {
+        "bolt-pistol": 4,
+        "combat-knife": 3,
+        "shotgun": 3,
+        "twin-boltgun": 3
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts within the unit's limits"
+      }
+    ]
+  },
+  {
+    "name": "adeptus-astartes/scout-bike-squad bolt-pistol-1",
+    "args": {
+      "unitId": "scout-bike-squad",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Scout Biker": 2,
+        "Scout Biker Sergeant": 1
+      },
+      "counts": {
+        "bolt-pistol": 2,
+        "combat-knife": 3,
+        "shotgun": 3,
+        "twin-boltgun": 3
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts within the unit's limits"
+      }
+    ]
+  },
+  {
+    "name": "adeptus-astartes/scout-bike-squad bolt-pistol->chainsword-scout-bike-squad",
+    "args": {
+      "unitId": "scout-bike-squad",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Scout Biker": 2,
+        "Scout Biker Sergeant": 1
+      },
+      "counts": {
+        "bolt-pistol": 2,
+        "chainsword-scout-bike-squad": 1,
+        "combat-knife": 3,
+        "shotgun": 3,
+        "twin-boltgun": 3
+      }
+    },
+    "expected": []
+  },
+  {
     "name": "adeptus-astartes/scout-squad default",
     "args": {
       "unitId": "scout-squad",
@@ -12837,6 +14109,86 @@
       {
         "code": "no-assignment",
         "message": "no assignment of wargear choices to models gives these counts within the unit's limits"
+      }
+    ]
+  },
+  {
+    "name": "adeptus-astartes/sicaran default",
+    "args": {
+      "unitId": "sicaran",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Sicaran": 1
+      },
+      "counts": {
+        "armoured-tracks": 1,
+        "heavy-bolter-sicaran": 1,
+        "herakles-pattern-autocannon": 1
+      }
+    },
+    "expected": []
+  },
+  {
+    "name": "adeptus-astartes/sicaran armoured-tracks+1",
+    "args": {
+      "unitId": "sicaran",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Sicaran": 1
+      },
+      "counts": {
+        "armoured-tracks": 2,
+        "heavy-bolter-sicaran": 1,
+        "herakles-pattern-autocannon": 1
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts within the unit's limits"
+      }
+    ]
+  },
+  {
+    "name": "adeptus-astartes/sicaran armoured-tracks-1",
+    "args": {
+      "unitId": "sicaran",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Sicaran": 1
+      },
+      "counts": {
+        "armoured-tracks": 0,
+        "heavy-bolter-sicaran": 1,
+        "herakles-pattern-autocannon": 1
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts"
+      }
+    ]
+  },
+  {
+    "name": "adeptus-astartes/sicaran armoured-tracks->arcus-multi-launcher",
+    "args": {
+      "unitId": "sicaran",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Sicaran": 1
+      },
+      "counts": {
+        "arcus-multi-launcher": 1,
+        "armoured-tracks": 0,
+        "heavy-bolter-sicaran": 1,
+        "herakles-pattern-autocannon": 1
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts"
       }
     ]
   },
@@ -13219,6 +14571,254 @@
     ]
   },
   {
+    "name": "adeptus-astartes/stormhawk-interceptor default",
+    "args": {
+      "unitId": "stormhawk-interceptor",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Stormhawk Interceptor": 1
+      },
+      "counts": {
+        "armoured-hull": 1,
+        "las-talon": 1,
+        "skyhammer-missile-launcher": 1,
+        "twin-assault-cannon": 1
+      }
+    },
+    "expected": []
+  },
+  {
+    "name": "adeptus-astartes/stormhawk-interceptor armoured-hull+1",
+    "args": {
+      "unitId": "stormhawk-interceptor",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Stormhawk Interceptor": 1
+      },
+      "counts": {
+        "armoured-hull": 2,
+        "las-talon": 1,
+        "skyhammer-missile-launcher": 1,
+        "twin-assault-cannon": 1
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts within the unit's limits"
+      }
+    ]
+  },
+  {
+    "name": "adeptus-astartes/stormhawk-interceptor armoured-hull-1",
+    "args": {
+      "unitId": "stormhawk-interceptor",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Stormhawk Interceptor": 1
+      },
+      "counts": {
+        "armoured-hull": 0,
+        "las-talon": 1,
+        "skyhammer-missile-launcher": 1,
+        "twin-assault-cannon": 1
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts"
+      }
+    ]
+  },
+  {
+    "name": "adeptus-astartes/stormhawk-interceptor armoured-hull->icarus-stormcannon",
+    "args": {
+      "unitId": "stormhawk-interceptor",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Stormhawk Interceptor": 1
+      },
+      "counts": {
+        "armoured-hull": 0,
+        "icarus-stormcannon": 1,
+        "las-talon": 1,
+        "skyhammer-missile-launcher": 1,
+        "twin-assault-cannon": 1
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts"
+      }
+    ]
+  },
+  {
+    "name": "adeptus-astartes/stormraven-gunship default",
+    "args": {
+      "unitId": "stormraven-gunship",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Stormraven Gunship": 1
+      },
+      "counts": {
+        "armoured-hull-stormraven-gunship": 1,
+        "stormstrike-missile-launcher": 2,
+        "twin-assault-cannon": 1,
+        "typhoon-missile-launcher": 1
+      }
+    },
+    "expected": []
+  },
+  {
+    "name": "adeptus-astartes/stormraven-gunship armoured-hull-stormraven-gunship+1",
+    "args": {
+      "unitId": "stormraven-gunship",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Stormraven Gunship": 1
+      },
+      "counts": {
+        "armoured-hull-stormraven-gunship": 2,
+        "stormstrike-missile-launcher": 2,
+        "twin-assault-cannon": 1,
+        "typhoon-missile-launcher": 1
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts within the unit's limits"
+      }
+    ]
+  },
+  {
+    "name": "adeptus-astartes/stormraven-gunship armoured-hull-stormraven-gunship-1",
+    "args": {
+      "unitId": "stormraven-gunship",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Stormraven Gunship": 1
+      },
+      "counts": {
+        "armoured-hull-stormraven-gunship": 0,
+        "stormstrike-missile-launcher": 2,
+        "twin-assault-cannon": 1,
+        "typhoon-missile-launcher": 1
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts"
+      }
+    ]
+  },
+  {
+    "name": "adeptus-astartes/stormraven-gunship armoured-hull-stormraven-gunship->hurricane-bolter",
+    "args": {
+      "unitId": "stormraven-gunship",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Stormraven Gunship": 1
+      },
+      "counts": {
+        "armoured-hull-stormraven-gunship": 0,
+        "hurricane-bolter": 1,
+        "stormstrike-missile-launcher": 2,
+        "twin-assault-cannon": 1,
+        "typhoon-missile-launcher": 1
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts"
+      }
+    ]
+  },
+  {
+    "name": "adeptus-astartes/stormtalon-gunship default",
+    "args": {
+      "unitId": "stormtalon-gunship",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Stormtalon Gunship": 1
+      },
+      "counts": {
+        "armoured-hull": 1,
+        "skyhammer-missile-launcher-stormtalon-gunship": 1,
+        "twin-assault-cannon": 1
+      }
+    },
+    "expected": []
+  },
+  {
+    "name": "adeptus-astartes/stormtalon-gunship armoured-hull+1",
+    "args": {
+      "unitId": "stormtalon-gunship",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Stormtalon Gunship": 1
+      },
+      "counts": {
+        "armoured-hull": 2,
+        "skyhammer-missile-launcher-stormtalon-gunship": 1,
+        "twin-assault-cannon": 1
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts within the unit's limits"
+      }
+    ]
+  },
+  {
+    "name": "adeptus-astartes/stormtalon-gunship armoured-hull-1",
+    "args": {
+      "unitId": "stormtalon-gunship",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Stormtalon Gunship": 1
+      },
+      "counts": {
+        "armoured-hull": 0,
+        "skyhammer-missile-launcher-stormtalon-gunship": 1,
+        "twin-assault-cannon": 1
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts"
+      }
+    ]
+  },
+  {
+    "name": "adeptus-astartes/stormtalon-gunship armoured-hull->twin-heavy-bolter",
+    "args": {
+      "unitId": "stormtalon-gunship",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Stormtalon Gunship": 1
+      },
+      "counts": {
+        "armoured-hull": 0,
+        "skyhammer-missile-launcher-stormtalon-gunship": 1,
+        "twin-assault-cannon": 1,
+        "twin-heavy-bolter": 1
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts"
+      }
+    ]
+  },
+  {
     "name": "adeptus-astartes/suboden-khan default",
     "args": {
       "unitId": "suboden-khan",
@@ -13448,6 +15048,137 @@
     ]
   },
   {
+    "name": "adeptus-astartes/tarantula-air-defence-battery default",
+    "args": {
+      "unitId": "tarantula-air-defence-battery",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Tarantula Air Defence Battery": 1
+      },
+      "counts": {
+        "armoured-hull-tarantula-air-defence-battery": 1,
+        "tarantula-air-defence-missiles": 1
+      }
+    },
+    "expected": []
+  },
+  {
+    "name": "adeptus-astartes/tarantula-air-defence-battery armoured-hull-tarantula-air-defence-battery+1",
+    "args": {
+      "unitId": "tarantula-air-defence-battery",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Tarantula Air Defence Battery": 1
+      },
+      "counts": {
+        "armoured-hull-tarantula-air-defence-battery": 2,
+        "tarantula-air-defence-missiles": 1
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts within the unit's limits"
+      }
+    ]
+  },
+  {
+    "name": "adeptus-astartes/tarantula-air-defence-battery armoured-hull-tarantula-air-defence-battery-1",
+    "args": {
+      "unitId": "tarantula-air-defence-battery",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Tarantula Air Defence Battery": 1
+      },
+      "counts": {
+        "armoured-hull-tarantula-air-defence-battery": 0,
+        "tarantula-air-defence-missiles": 1
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts"
+      }
+    ]
+  },
+  {
+    "name": "adeptus-astartes/tarantula-sentry-battery default",
+    "args": {
+      "unitId": "tarantula-sentry-battery",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Tarantula Sentry Battery": 1
+      },
+      "counts": {
+        "armoured-hull-tarantula-sentry-battery": 1,
+        "twin-heavy-bolter-tarantula-sentry-battery": 1
+      }
+    },
+    "expected": []
+  },
+  {
+    "name": "adeptus-astartes/tarantula-sentry-battery armoured-hull-tarantula-sentry-battery+1",
+    "args": {
+      "unitId": "tarantula-sentry-battery",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Tarantula Sentry Battery": 1
+      },
+      "counts": {
+        "armoured-hull-tarantula-sentry-battery": 2,
+        "twin-heavy-bolter-tarantula-sentry-battery": 1
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts within the unit's limits"
+      }
+    ]
+  },
+  {
+    "name": "adeptus-astartes/tarantula-sentry-battery armoured-hull-tarantula-sentry-battery-1",
+    "args": {
+      "unitId": "tarantula-sentry-battery",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Tarantula Sentry Battery": 1
+      },
+      "counts": {
+        "armoured-hull-tarantula-sentry-battery": 0,
+        "twin-heavy-bolter-tarantula-sentry-battery": 1
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts"
+      }
+    ]
+  },
+  {
+    "name": "adeptus-astartes/tarantula-sentry-battery armoured-hull-tarantula-sentry-battery->twin-lascannon",
+    "args": {
+      "unitId": "tarantula-sentry-battery",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Tarantula Sentry Battery": 1
+      },
+      "counts": {
+        "armoured-hull-tarantula-sentry-battery": 0,
+        "twin-heavy-bolter-tarantula-sentry-battery": 1,
+        "twin-lascannon": 1
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts"
+      }
+    ]
+  },
+  {
     "name": "adeptus-astartes/techmarine default",
     "args": {
       "unitId": "techmarine",
@@ -13658,6 +15389,86 @@
       {
         "code": "no-assignment",
         "message": "no assignment of wargear choices to models gives these counts within the unit's limits"
+      }
+    ]
+  },
+  {
+    "name": "adeptus-astartes/terrax-pattern-termite default",
+    "args": {
+      "unitId": "terrax-pattern-termite",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Terrax-pattern Termite": 1
+      },
+      "counts": {
+        "combi-weapon-terrax-pattern-termite": 2,
+        "termite-drill": 1,
+        "terrax-melta-cutter": 1
+      }
+    },
+    "expected": []
+  },
+  {
+    "name": "adeptus-astartes/terrax-pattern-termite combi-weapon-terrax-pattern-termite+1",
+    "args": {
+      "unitId": "terrax-pattern-termite",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Terrax-pattern Termite": 1
+      },
+      "counts": {
+        "combi-weapon-terrax-pattern-termite": 3,
+        "termite-drill": 1,
+        "terrax-melta-cutter": 1
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts within the unit's limits"
+      }
+    ]
+  },
+  {
+    "name": "adeptus-astartes/terrax-pattern-termite combi-weapon-terrax-pattern-termite-1",
+    "args": {
+      "unitId": "terrax-pattern-termite",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Terrax-pattern Termite": 1
+      },
+      "counts": {
+        "combi-weapon-terrax-pattern-termite": 1,
+        "termite-drill": 1,
+        "terrax-melta-cutter": 1
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts"
+      }
+    ]
+  },
+  {
+    "name": "adeptus-astartes/terrax-pattern-termite combi-weapon-terrax-pattern-termite->heavy-flamer-terrax-pattern-termite",
+    "args": {
+      "unitId": "terrax-pattern-termite",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Terrax-pattern Termite": 1
+      },
+      "counts": {
+        "combi-weapon-terrax-pattern-termite": 1,
+        "heavy-flamer-terrax-pattern-termite": 1,
+        "termite-drill": 1,
+        "terrax-melta-cutter": 1
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts"
       }
     ]
   },
@@ -13941,6 +15752,82 @@
     ]
   },
   {
+    "name": "adeptus-astartes/typhon default",
+    "args": {
+      "unitId": "typhon",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Typhon": 1
+      },
+      "counts": {
+        "armoured-tracks": 1,
+        "dreadhammer-siege-cannon": 1
+      }
+    },
+    "expected": []
+  },
+  {
+    "name": "adeptus-astartes/typhon armoured-tracks+1",
+    "args": {
+      "unitId": "typhon",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Typhon": 1
+      },
+      "counts": {
+        "armoured-tracks": 2,
+        "dreadhammer-siege-cannon": 1
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts within the unit's limits"
+      }
+    ]
+  },
+  {
+    "name": "adeptus-astartes/typhon armoured-tracks-1",
+    "args": {
+      "unitId": "typhon",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Typhon": 1
+      },
+      "counts": {
+        "armoured-tracks": 0,
+        "dreadhammer-siege-cannon": 1
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts"
+      }
+    ]
+  },
+  {
+    "name": "adeptus-astartes/typhon armoured-tracks->heavy-bolter-typhon",
+    "args": {
+      "unitId": "typhon",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Typhon": 1
+      },
+      "counts": {
+        "armoured-tracks": 0,
+        "dreadhammer-siege-cannon": 1,
+        "heavy-bolter-typhon": 1
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts"
+      }
+    ]
+  },
+  {
     "name": "adeptus-astartes/ulrik-the-slayer default",
     "args": {
       "unitId": "ulrik-the-slayer",
@@ -13994,6 +15881,81 @@
         "message": "no assignment of wargear choices to models gives these counts"
       }
     ]
+  },
+  {
+    "name": "adeptus-astartes/vanguard-veteran-squad default",
+    "args": {
+      "unitId": "vanguard-veteran-squad",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Vanguard Veteran": 4,
+        "Vanguard Veteran Sergeant": 1
+      },
+      "counts": {
+        "bolt-pistol": 5,
+        "heirloom-weapon": 5
+      }
+    },
+    "expected": []
+  },
+  {
+    "name": "adeptus-astartes/vanguard-veteran-squad bolt-pistol+1",
+    "args": {
+      "unitId": "vanguard-veteran-squad",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Vanguard Veteran": 4,
+        "Vanguard Veteran Sergeant": 1
+      },
+      "counts": {
+        "bolt-pistol": 6,
+        "heirloom-weapon": 5
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts within the unit's limits"
+      }
+    ]
+  },
+  {
+    "name": "adeptus-astartes/vanguard-veteran-squad bolt-pistol-1",
+    "args": {
+      "unitId": "vanguard-veteran-squad",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Vanguard Veteran": 4,
+        "Vanguard Veteran Sergeant": 1
+      },
+      "counts": {
+        "bolt-pistol": 4,
+        "heirloom-weapon": 5
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts within the unit's limits"
+      }
+    ]
+  },
+  {
+    "name": "adeptus-astartes/vanguard-veteran-squad bolt-pistol->grav-pistol",
+    "args": {
+      "unitId": "vanguard-veteran-squad",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Vanguard Veteran": 4,
+        "Vanguard Veteran Sergeant": 1
+      },
+      "counts": {
+        "bolt-pistol": 4,
+        "grav-pistol": 1,
+        "heirloom-weapon": 5
+      }
+    },
+    "expected": []
   },
   {
     "name": "adeptus-astartes/vanguard-veteran-squad-with-jump-packs default",
@@ -14424,6 +16386,82 @@
       {
         "code": "unknown-item",
         "message": "no model of this unit can carry banner-of-macragge"
+      }
+    ]
+  },
+  {
+    "name": "adeptus-astartes/vindicator default",
+    "args": {
+      "unitId": "vindicator",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Vindicator": 1
+      },
+      "counts": {
+        "armoured-tracks-vindicator": 1,
+        "demolisher-cannon": 1
+      }
+    },
+    "expected": []
+  },
+  {
+    "name": "adeptus-astartes/vindicator armoured-tracks-vindicator+1",
+    "args": {
+      "unitId": "vindicator",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Vindicator": 1
+      },
+      "counts": {
+        "armoured-tracks-vindicator": 2,
+        "demolisher-cannon": 1
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts within the unit's limits"
+      }
+    ]
+  },
+  {
+    "name": "adeptus-astartes/vindicator armoured-tracks-vindicator-1",
+    "args": {
+      "unitId": "vindicator",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Vindicator": 1
+      },
+      "counts": {
+        "armoured-tracks-vindicator": 0,
+        "demolisher-cannon": 1
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts"
+      }
+    ]
+  },
+  {
+    "name": "adeptus-astartes/vindicator armoured-tracks-vindicator->hunter-killer-missile-vindicator",
+    "args": {
+      "unitId": "vindicator",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Vindicator": 1
+      },
+      "counts": {
+        "armoured-tracks-vindicator": 0,
+        "demolisher-cannon": 1,
+        "hunter-killer-missile-vindicator": 1
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts"
       }
     ]
   },
@@ -14911,6 +16949,82 @@
       {
         "code": "no-assignment",
         "message": "no assignment of wargear choices to models gives these counts within the unit's limits"
+      }
+    ]
+  },
+  {
+    "name": "adeptus-astartes/whirlwind default",
+    "args": {
+      "unitId": "whirlwind",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Whirlwind": 1
+      },
+      "counts": {
+        "armoured-tracks-whirlwind": 1,
+        "whirlwind-vengeance-launcher": 1
+      }
+    },
+    "expected": []
+  },
+  {
+    "name": "adeptus-astartes/whirlwind armoured-tracks-whirlwind+1",
+    "args": {
+      "unitId": "whirlwind",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Whirlwind": 1
+      },
+      "counts": {
+        "armoured-tracks-whirlwind": 2,
+        "whirlwind-vengeance-launcher": 1
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts within the unit's limits"
+      }
+    ]
+  },
+  {
+    "name": "adeptus-astartes/whirlwind armoured-tracks-whirlwind-1",
+    "args": {
+      "unitId": "whirlwind",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Whirlwind": 1
+      },
+      "counts": {
+        "armoured-tracks-whirlwind": 0,
+        "whirlwind-vengeance-launcher": 1
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts"
+      }
+    ]
+  },
+  {
+    "name": "adeptus-astartes/whirlwind armoured-tracks-whirlwind->hunter-killer-missile-whirlwind",
+    "args": {
+      "unitId": "whirlwind",
+      "factionId": "adeptus-astartes",
+      "models": {
+        "Whirlwind": 1
+      },
+      "counts": {
+        "armoured-tracks-whirlwind": 0,
+        "hunter-killer-missile-whirlwind": 1,
+        "whirlwind-vengeance-launcher": 1
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts"
       }
     ]
   },
@@ -15513,6 +17627,58 @@
       }
     },
     "expected": []
+  },
+  {
+    "name": "adeptus-custodes/aleya default",
+    "args": {
+      "unitId": "aleya",
+      "factionId": "adeptus-custodes",
+      "models": {
+        "Aleya": 1
+      },
+      "counts": {
+        "somnus": 1
+      }
+    },
+    "expected": []
+  },
+  {
+    "name": "adeptus-custodes/aleya somnus+1",
+    "args": {
+      "unitId": "aleya",
+      "factionId": "adeptus-custodes",
+      "models": {
+        "Aleya": 1
+      },
+      "counts": {
+        "somnus": 2
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts within the unit's limits"
+      }
+    ]
+  },
+  {
+    "name": "adeptus-custodes/aleya somnus-1",
+    "args": {
+      "unitId": "aleya",
+      "factionId": "adeptus-custodes",
+      "models": {
+        "Aleya": 1
+      },
+      "counts": {
+        "somnus": 0
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts within the unit's limits"
+      }
+    ]
   },
   {
     "name": "adeptus-custodes/allarus-custodians default",
@@ -16672,6 +18838,110 @@
     ]
   },
   {
+    "name": "adeptus-custodes/custodian-guard-sodality-with-adrasite-spears default",
+    "args": {
+      "unitId": "custodian-guard-sodality-with-adrasite-spears",
+      "factionId": "adeptus-custodes",
+      "models": {
+        "Custodian Guard": 3
+      },
+      "counts": {
+        "adrasite-spear": 3
+      }
+    },
+    "expected": []
+  },
+  {
+    "name": "adeptus-custodes/custodian-guard-sodality-with-adrasite-spears adrasite-spear+1",
+    "args": {
+      "unitId": "custodian-guard-sodality-with-adrasite-spears",
+      "factionId": "adeptus-custodes",
+      "models": {
+        "Custodian Guard": 3
+      },
+      "counts": {
+        "adrasite-spear": 4
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts within the unit's limits"
+      }
+    ]
+  },
+  {
+    "name": "adeptus-custodes/custodian-guard-sodality-with-adrasite-spears adrasite-spear-1",
+    "args": {
+      "unitId": "custodian-guard-sodality-with-adrasite-spears",
+      "factionId": "adeptus-custodes",
+      "models": {
+        "Custodian Guard": 3
+      },
+      "counts": {
+        "adrasite-spear": 2
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts within the unit's limits"
+      }
+    ]
+  },
+  {
+    "name": "adeptus-custodes/custodian-guard-sodality-with-pyrithite-spears default",
+    "args": {
+      "unitId": "custodian-guard-sodality-with-pyrithite-spears",
+      "factionId": "adeptus-custodes",
+      "models": {
+        "Custodian Guard": 3
+      },
+      "counts": {
+        "pyrithite-spear": 3
+      }
+    },
+    "expected": []
+  },
+  {
+    "name": "adeptus-custodes/custodian-guard-sodality-with-pyrithite-spears pyrithite-spear+1",
+    "args": {
+      "unitId": "custodian-guard-sodality-with-pyrithite-spears",
+      "factionId": "adeptus-custodes",
+      "models": {
+        "Custodian Guard": 3
+      },
+      "counts": {
+        "pyrithite-spear": 4
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts within the unit's limits"
+      }
+    ]
+  },
+  {
+    "name": "adeptus-custodes/custodian-guard-sodality-with-pyrithite-spears pyrithite-spear-1",
+    "args": {
+      "unitId": "custodian-guard-sodality-with-pyrithite-spears",
+      "factionId": "adeptus-custodes",
+      "models": {
+        "Custodian Guard": 3
+      },
+      "counts": {
+        "pyrithite-spear": 2
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts within the unit's limits"
+      }
+    ]
+  },
+  {
     "name": "adeptus-custodes/custodian-wardens default",
     "args": {
       "unitId": "custodian-wardens",
@@ -17252,6 +19522,61 @@
     ]
   },
   {
+    "name": "adeptus-custodes/sagittarum-custodians-sodality default",
+    "args": {
+      "unitId": "sagittarum-custodians-sodality",
+      "factionId": "adeptus-custodes",
+      "models": {
+        "Sagittarum Custodian": 3
+      },
+      "counts": {
+        "adrastus-bolt-caliver": 3,
+        "misericordia": 3
+      }
+    },
+    "expected": []
+  },
+  {
+    "name": "adeptus-custodes/sagittarum-custodians-sodality adrastus-bolt-caliver+1",
+    "args": {
+      "unitId": "sagittarum-custodians-sodality",
+      "factionId": "adeptus-custodes",
+      "models": {
+        "Sagittarum Custodian": 3
+      },
+      "counts": {
+        "adrastus-bolt-caliver": 4,
+        "misericordia": 3
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts within the unit's limits"
+      }
+    ]
+  },
+  {
+    "name": "adeptus-custodes/sagittarum-custodians-sodality adrastus-bolt-caliver-1",
+    "args": {
+      "unitId": "sagittarum-custodians-sodality",
+      "factionId": "adeptus-custodes",
+      "models": {
+        "Sagittarum Custodian": 3
+      },
+      "counts": {
+        "adrastus-bolt-caliver": 2,
+        "misericordia": 3
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts within the unit's limits"
+      }
+    ]
+  },
+  {
     "name": "adeptus-custodes/sentinel-guard-sodality default",
     "args": {
       "unitId": "sentinel-guard-sodality",
@@ -17743,6 +20068,58 @@
     ]
   },
   {
+    "name": "adeptus-custodes/valerian default",
+    "args": {
+      "unitId": "valerian",
+      "factionId": "adeptus-custodes",
+      "models": {
+        "Valerian": 1
+      },
+      "counts": {
+        "gnosis": 1
+      }
+    },
+    "expected": []
+  },
+  {
+    "name": "adeptus-custodes/valerian gnosis+1",
+    "args": {
+      "unitId": "valerian",
+      "factionId": "adeptus-custodes",
+      "models": {
+        "Valerian": 1
+      },
+      "counts": {
+        "gnosis": 2
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts within the unit's limits"
+      }
+    ]
+  },
+  {
+    "name": "adeptus-custodes/valerian gnosis-1",
+    "args": {
+      "unitId": "valerian",
+      "factionId": "adeptus-custodes",
+      "models": {
+        "Valerian": 1
+      },
+      "counts": {
+        "gnosis": 0
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts within the unit's limits"
+      }
+    ]
+  },
+  {
     "name": "adeptus-custodes/venatari-with-kinetic-destroyers default",
     "args": {
       "unitId": "venatari-with-kinetic-destroyers",
@@ -17846,6 +20223,166 @@
       {
         "code": "no-assignment",
         "message": "no assignment of wargear choices to models gives these counts within the unit's limits"
+      }
+    ]
+  },
+  {
+    "name": "adeptus-custodes/venerable-contemptor-dreadnought default",
+    "args": {
+      "unitId": "venerable-contemptor-dreadnought",
+      "factionId": "adeptus-custodes",
+      "models": {
+        "Venerable Contemptor Dreadnought": 1
+      },
+      "counts": {
+        "combi-bolter": 1,
+        "contemptor-fist": 1,
+        "multi-melta": 1
+      }
+    },
+    "expected": []
+  },
+  {
+    "name": "adeptus-custodes/venerable-contemptor-dreadnought combi-bolter+1",
+    "args": {
+      "unitId": "venerable-contemptor-dreadnought",
+      "factionId": "adeptus-custodes",
+      "models": {
+        "Venerable Contemptor Dreadnought": 1
+      },
+      "counts": {
+        "combi-bolter": 2,
+        "contemptor-fist": 1,
+        "multi-melta": 1
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts within the unit's limits"
+      }
+    ]
+  },
+  {
+    "name": "adeptus-custodes/venerable-contemptor-dreadnought combi-bolter-1",
+    "args": {
+      "unitId": "venerable-contemptor-dreadnought",
+      "factionId": "adeptus-custodes",
+      "models": {
+        "Venerable Contemptor Dreadnought": 1
+      },
+      "counts": {
+        "combi-bolter": 0,
+        "contemptor-fist": 1,
+        "multi-melta": 1
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts"
+      }
+    ]
+  },
+  {
+    "name": "adeptus-custodes/venerable-contemptor-dreadnought combi-bolter->kheres-pattern-assault-cannon",
+    "args": {
+      "unitId": "venerable-contemptor-dreadnought",
+      "factionId": "adeptus-custodes",
+      "models": {
+        "Venerable Contemptor Dreadnought": 1
+      },
+      "counts": {
+        "combi-bolter": 0,
+        "contemptor-fist": 1,
+        "kheres-pattern-assault-cannon": 1,
+        "multi-melta": 1
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts"
+      }
+    ]
+  },
+  {
+    "name": "adeptus-custodes/venerable-land-raider default",
+    "args": {
+      "unitId": "venerable-land-raider",
+      "factionId": "adeptus-custodes",
+      "models": {
+        "Venerable Land Raider": 1
+      },
+      "counts": {
+        "armoured-tracks-venerable-land-raider": 1,
+        "godhammer-lascannon": 2,
+        "twin-heavy-bolter": 1
+      }
+    },
+    "expected": []
+  },
+  {
+    "name": "adeptus-custodes/venerable-land-raider armoured-tracks-venerable-land-raider+1",
+    "args": {
+      "unitId": "venerable-land-raider",
+      "factionId": "adeptus-custodes",
+      "models": {
+        "Venerable Land Raider": 1
+      },
+      "counts": {
+        "armoured-tracks-venerable-land-raider": 2,
+        "godhammer-lascannon": 2,
+        "twin-heavy-bolter": 1
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts within the unit's limits"
+      }
+    ]
+  },
+  {
+    "name": "adeptus-custodes/venerable-land-raider armoured-tracks-venerable-land-raider-1",
+    "args": {
+      "unitId": "venerable-land-raider",
+      "factionId": "adeptus-custodes",
+      "models": {
+        "Venerable Land Raider": 1
+      },
+      "counts": {
+        "armoured-tracks-venerable-land-raider": 0,
+        "godhammer-lascannon": 2,
+        "twin-heavy-bolter": 1
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts"
+      }
+    ]
+  },
+  {
+    "name": "adeptus-custodes/venerable-land-raider armoured-tracks-venerable-land-raider->hunter-killer-missile",
+    "args": {
+      "unitId": "venerable-land-raider",
+      "factionId": "adeptus-custodes",
+      "models": {
+        "Venerable Land Raider": 1
+      },
+      "counts": {
+        "armoured-tracks-venerable-land-raider": 0,
+        "godhammer-lascannon": 2,
+        "hunter-killer-missile": 1,
+        "twin-heavy-bolter": 1
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts"
       }
     ]
   },
@@ -61561,6 +64098,82 @@
     ]
   },
   {
+    "name": "orks/big-trakk default",
+    "args": {
+      "unitId": "big-trakk",
+      "factionId": "orks",
+      "models": {
+        "Big Trakk": 1
+      },
+      "counts": {
+        "armoured-hull": 1,
+        "big-shoota": 2
+      }
+    },
+    "expected": []
+  },
+  {
+    "name": "orks/big-trakk armoured-hull+1",
+    "args": {
+      "unitId": "big-trakk",
+      "factionId": "orks",
+      "models": {
+        "Big Trakk": 1
+      },
+      "counts": {
+        "armoured-hull": 2,
+        "big-shoota": 2
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts within the unit's limits"
+      }
+    ]
+  },
+  {
+    "name": "orks/big-trakk armoured-hull-1",
+    "args": {
+      "unitId": "big-trakk",
+      "factionId": "orks",
+      "models": {
+        "Big Trakk": 1
+      },
+      "counts": {
+        "armoured-hull": 0,
+        "big-shoota": 2
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts"
+      }
+    ]
+  },
+  {
+    "name": "orks/big-trakk armoured-hull->kannon-big-trakk",
+    "args": {
+      "unitId": "big-trakk",
+      "factionId": "orks",
+      "models": {
+        "Big Trakk": 1
+      },
+      "counts": {
+        "armoured-hull": 0,
+        "big-shoota": 2,
+        "kannon-big-trakk": 1
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts"
+      }
+    ]
+  },
+  {
     "name": "orks/bigboss default",
     "args": {
       "unitId": "bigboss",
@@ -61769,6 +64382,61 @@
       "counts": {
         "morks-teef": 0,
         "slugga-boss-snikrot": 1
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts"
+      }
+    ]
+  },
+  {
+    "name": "orks/boss-zagstruk default",
+    "args": {
+      "unitId": "boss-zagstruk",
+      "factionId": "orks",
+      "models": {
+        "Boss Zagstruk": 1
+      },
+      "counts": {
+        "da-vulchas-klaws-and-choppa": 1,
+        "slugga": 1
+      }
+    },
+    "expected": []
+  },
+  {
+    "name": "orks/boss-zagstruk da-vulchas-klaws-and-choppa+1",
+    "args": {
+      "unitId": "boss-zagstruk",
+      "factionId": "orks",
+      "models": {
+        "Boss Zagstruk": 1
+      },
+      "counts": {
+        "da-vulchas-klaws-and-choppa": 2,
+        "slugga": 1
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts within the unit's limits"
+      }
+    ]
+  },
+  {
+    "name": "orks/boss-zagstruk da-vulchas-klaws-and-choppa-1",
+    "args": {
+      "unitId": "boss-zagstruk",
+      "factionId": "orks",
+      "models": {
+        "Boss Zagstruk": 1
+      },
+      "counts": {
+        "da-vulchas-klaws-and-choppa": 0,
+        "slugga": 1
       }
     },
     "expected": [
@@ -62033,6 +64701,89 @@
         "message": "no assignment of wargear choices to models gives these counts"
       }
     ]
+  },
+  {
+    "name": "orks/burna-boyz default",
+    "args": {
+      "unitId": "burna-boyz",
+      "factionId": "orks",
+      "models": {
+        "Burna Boy": 4,
+        "Spanner": 1
+      },
+      "counts": {
+        "big-shoota": 1,
+        "burna": 4,
+        "cuttin-flames": 4,
+        "gun-stock-and-fists": 1
+      }
+    },
+    "expected": []
+  },
+  {
+    "name": "orks/burna-boyz big-shoota+1",
+    "args": {
+      "unitId": "burna-boyz",
+      "factionId": "orks",
+      "models": {
+        "Burna Boy": 4,
+        "Spanner": 1
+      },
+      "counts": {
+        "big-shoota": 2,
+        "burna": 4,
+        "cuttin-flames": 4,
+        "gun-stock-and-fists": 1
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts within the unit's limits"
+      }
+    ]
+  },
+  {
+    "name": "orks/burna-boyz big-shoota-1",
+    "args": {
+      "unitId": "burna-boyz",
+      "factionId": "orks",
+      "models": {
+        "Burna Boy": 4,
+        "Spanner": 1
+      },
+      "counts": {
+        "big-shoota": 0,
+        "burna": 4,
+        "cuttin-flames": 4,
+        "gun-stock-and-fists": 1
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts"
+      }
+    ]
+  },
+  {
+    "name": "orks/burna-boyz big-shoota->kustom-mega-blasta-burna-boyz",
+    "args": {
+      "unitId": "burna-boyz",
+      "factionId": "orks",
+      "models": {
+        "Burna Boy": 4,
+        "Spanner": 1
+      },
+      "counts": {
+        "big-shoota": 0,
+        "burna": 4,
+        "cuttin-flames": 4,
+        "gun-stock-and-fists": 1,
+        "kustom-mega-blasta-burna-boyz": 1
+      }
+    },
+    "expected": []
   },
   {
     "name": "orks/dakkajet default",
@@ -62618,6 +65369,156 @@
     ]
   },
   {
+    "name": "orks/grot-mega-tank default",
+    "args": {
+      "unitId": "grot-mega-tank",
+      "factionId": "orks",
+      "models": {
+        "Grot Mega-tank": 1
+      },
+      "counts": {
+        "armoured-hull-grot-mega-tank": 1,
+        "dual-big-shoota-grot-mega-tank": 1,
+        "dual-grotzooka": 1,
+        "mega-tank-weapons": 1
+      }
+    },
+    "expected": []
+  },
+  {
+    "name": "orks/grot-mega-tank armoured-hull-grot-mega-tank+1",
+    "args": {
+      "unitId": "grot-mega-tank",
+      "factionId": "orks",
+      "models": {
+        "Grot Mega-tank": 1
+      },
+      "counts": {
+        "armoured-hull-grot-mega-tank": 2,
+        "dual-big-shoota-grot-mega-tank": 1,
+        "dual-grotzooka": 1,
+        "mega-tank-weapons": 1
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts within the unit's limits"
+      }
+    ]
+  },
+  {
+    "name": "orks/grot-mega-tank armoured-hull-grot-mega-tank-1",
+    "args": {
+      "unitId": "grot-mega-tank",
+      "factionId": "orks",
+      "models": {
+        "Grot Mega-tank": 1
+      },
+      "counts": {
+        "armoured-hull-grot-mega-tank": 0,
+        "dual-big-shoota-grot-mega-tank": 1,
+        "dual-grotzooka": 1,
+        "mega-tank-weapons": 1
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts"
+      }
+    ]
+  },
+  {
+    "name": "orks/grot-mega-tank armoured-hull-grot-mega-tank->dual-kustom-mega-blasta",
+    "args": {
+      "unitId": "grot-mega-tank",
+      "factionId": "orks",
+      "models": {
+        "Grot Mega-tank": 1
+      },
+      "counts": {
+        "armoured-hull-grot-mega-tank": 0,
+        "dual-big-shoota-grot-mega-tank": 1,
+        "dual-grotzooka": 1,
+        "dual-kustom-mega-blasta": 1,
+        "mega-tank-weapons": 1
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts"
+      }
+    ]
+  },
+  {
+    "name": "orks/grot-tanks default",
+    "args": {
+      "unitId": "grot-tanks",
+      "factionId": "orks",
+      "models": {
+        "Grot Tank": 4
+      },
+      "counts": {
+        "grot-tank-shoota": 4,
+        "ramshackle-hull": 4
+      }
+    },
+    "expected": []
+  },
+  {
+    "name": "orks/grot-tanks grot-tank-shoota+1",
+    "args": {
+      "unitId": "grot-tanks",
+      "factionId": "orks",
+      "models": {
+        "Grot Tank": 4
+      },
+      "counts": {
+        "grot-tank-shoota": 5,
+        "ramshackle-hull": 4
+      }
+    },
+    "expected": []
+  },
+  {
+    "name": "orks/grot-tanks grot-tank-shoota-1",
+    "args": {
+      "unitId": "grot-tanks",
+      "factionId": "orks",
+      "models": {
+        "Grot Tank": 4
+      },
+      "counts": {
+        "grot-tank-shoota": 3,
+        "ramshackle-hull": 4
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts within the unit's limits"
+      }
+    ]
+  },
+  {
+    "name": "orks/grot-tanks grot-tank-shoota->grotzooka",
+    "args": {
+      "unitId": "grot-tanks",
+      "factionId": "orks",
+      "models": {
+        "Grot Tank": 4
+      },
+      "counts": {
+        "grot-tank-shoota": 3,
+        "grotzooka": 1,
+        "ramshackle-hull": 4
+      }
+    },
+    "expected": []
+  },
+  {
     "name": "orks/gunwagon default",
     "args": {
       "unitId": "gunwagon",
@@ -62758,6 +65659,64 @@
     ]
   },
   {
+    "name": "orks/kaptin-badrukk default",
+    "args": {
+      "unitId": "kaptin-badrukk",
+      "factionId": "orks",
+      "models": {
+        "Kaptin Badrukk": 1
+      },
+      "counts": {
+        "choppa-kaptin-badrukk": 1,
+        "da-rippa": 1,
+        "slugga": 1
+      }
+    },
+    "expected": []
+  },
+  {
+    "name": "orks/kaptin-badrukk choppa-kaptin-badrukk+1",
+    "args": {
+      "unitId": "kaptin-badrukk",
+      "factionId": "orks",
+      "models": {
+        "Kaptin Badrukk": 1
+      },
+      "counts": {
+        "choppa-kaptin-badrukk": 2,
+        "da-rippa": 1,
+        "slugga": 1
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts within the unit's limits"
+      }
+    ]
+  },
+  {
+    "name": "orks/kaptin-badrukk choppa-kaptin-badrukk-1",
+    "args": {
+      "unitId": "kaptin-badrukk",
+      "factionId": "orks",
+      "models": {
+        "Kaptin Badrukk": 1
+      },
+      "counts": {
+        "choppa-kaptin-badrukk": 0,
+        "da-rippa": 1,
+        "slugga": 1
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts"
+      }
+    ]
+  },
+  {
     "name": "orks/kill-rig default",
     "args": {
       "unitId": "kill-rig",
@@ -62815,6 +65774,90 @@
         "saw-blades-kill-rig": 1,
         "stikka-kannon": 1,
         "wurrtower": 1
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts"
+      }
+    ]
+  },
+  {
+    "name": "orks/kill-tank default",
+    "args": {
+      "unitId": "kill-tank",
+      "factionId": "orks",
+      "models": {
+        "Kill Tank": 1
+      },
+      "counts": {
+        "crushin-bulk-kill-tank": 1,
+        "dual-big-shoota": 1,
+        "skorcha": 1,
+        "tank-kannon": 1
+      }
+    },
+    "expected": []
+  },
+  {
+    "name": "orks/kill-tank crushin-bulk-kill-tank+1",
+    "args": {
+      "unitId": "kill-tank",
+      "factionId": "orks",
+      "models": {
+        "Kill Tank": 1
+      },
+      "counts": {
+        "crushin-bulk-kill-tank": 2,
+        "dual-big-shoota": 1,
+        "skorcha": 1,
+        "tank-kannon": 1
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts within the unit's limits"
+      }
+    ]
+  },
+  {
+    "name": "orks/kill-tank crushin-bulk-kill-tank-1",
+    "args": {
+      "unitId": "kill-tank",
+      "factionId": "orks",
+      "models": {
+        "Kill Tank": 1
+      },
+      "counts": {
+        "crushin-bulk-kill-tank": 0,
+        "dual-big-shoota": 1,
+        "skorcha": 1,
+        "tank-kannon": 1
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts"
+      }
+    ]
+  },
+  {
+    "name": "orks/kill-tank crushin-bulk-kill-tank->big-shoota",
+    "args": {
+      "unitId": "kill-tank",
+      "factionId": "orks",
+      "models": {
+        "Kill Tank": 1
+      },
+      "counts": {
+        "big-shoota": 1,
+        "crushin-bulk-kill-tank": 0,
+        "dual-big-shoota": 1,
+        "skorcha": 1,
+        "tank-kannon": 1
       }
     },
     "expected": [
@@ -62953,6 +65996,219 @@
       }
     },
     "expected": []
+  },
+  {
+    "name": "orks/lifta-wagon default",
+    "args": {
+      "unitId": "lifta-wagon",
+      "factionId": "orks",
+      "models": {
+        "Lifta Wagon": 1
+      },
+      "counts": {
+        "crushin-bulk": 1,
+        "lifta-droppa": 1
+      }
+    },
+    "expected": []
+  },
+  {
+    "name": "orks/lifta-wagon crushin-bulk+1",
+    "args": {
+      "unitId": "lifta-wagon",
+      "factionId": "orks",
+      "models": {
+        "Lifta Wagon": 1
+      },
+      "counts": {
+        "crushin-bulk": 2,
+        "lifta-droppa": 1
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts within the unit's limits"
+      }
+    ]
+  },
+  {
+    "name": "orks/lifta-wagon crushin-bulk-1",
+    "args": {
+      "unitId": "lifta-wagon",
+      "factionId": "orks",
+      "models": {
+        "Lifta Wagon": 1
+      },
+      "counts": {
+        "crushin-bulk": 0,
+        "lifta-droppa": 1
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts"
+      }
+    ]
+  },
+  {
+    "name": "orks/lifta-wagon crushin-bulk->big-shoota",
+    "args": {
+      "unitId": "lifta-wagon",
+      "factionId": "orks",
+      "models": {
+        "Lifta Wagon": 1
+      },
+      "counts": {
+        "big-shoota": 1,
+        "crushin-bulk": 0,
+        "lifta-droppa": 1
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts"
+      }
+    ]
+  },
+  {
+    "name": "orks/lootas default",
+    "args": {
+      "unitId": "lootas",
+      "factionId": "orks",
+      "models": {
+        "Loota": 4,
+        "Spanner": 1
+      },
+      "counts": {
+        "big-shoota": 1,
+        "deffgun": 4,
+        "gun-stock-and-fists": 5
+      }
+    },
+    "expected": []
+  },
+  {
+    "name": "orks/lootas big-shoota+1",
+    "args": {
+      "unitId": "lootas",
+      "factionId": "orks",
+      "models": {
+        "Loota": 4,
+        "Spanner": 1
+      },
+      "counts": {
+        "big-shoota": 2,
+        "deffgun": 4,
+        "gun-stock-and-fists": 5
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts within the unit's limits"
+      }
+    ]
+  },
+  {
+    "name": "orks/lootas big-shoota-1",
+    "args": {
+      "unitId": "lootas",
+      "factionId": "orks",
+      "models": {
+        "Loota": 4,
+        "Spanner": 1
+      },
+      "counts": {
+        "big-shoota": 0,
+        "deffgun": 4,
+        "gun-stock-and-fists": 5
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts within the unit's limits"
+      }
+    ]
+  },
+  {
+    "name": "orks/lootas big-shoota->kustom-mega-blasta-lootas",
+    "args": {
+      "unitId": "lootas",
+      "factionId": "orks",
+      "models": {
+        "Loota": 4,
+        "Spanner": 1
+      },
+      "counts": {
+        "big-shoota": 0,
+        "deffgun": 4,
+        "gun-stock-and-fists": 5,
+        "kustom-mega-blasta-lootas": 1
+      }
+    },
+    "expected": []
+  },
+  {
+    "name": "orks/mad-dok-grotsnik default",
+    "args": {
+      "unitId": "mad-dok-grotsnik",
+      "factionId": "orks",
+      "models": {
+        "Mad Dok Grotsnik": 1
+      },
+      "counts": {
+        "power-klaw-mad-dok-grotsnik": 1,
+        "slugga": 1,
+        "urty-syringe-mad-dok-grotsnik": 1
+      }
+    },
+    "expected": []
+  },
+  {
+    "name": "orks/mad-dok-grotsnik power-klaw-mad-dok-grotsnik+1",
+    "args": {
+      "unitId": "mad-dok-grotsnik",
+      "factionId": "orks",
+      "models": {
+        "Mad Dok Grotsnik": 1
+      },
+      "counts": {
+        "power-klaw-mad-dok-grotsnik": 2,
+        "slugga": 1,
+        "urty-syringe-mad-dok-grotsnik": 1
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts within the unit's limits"
+      }
+    ]
+  },
+  {
+    "name": "orks/mad-dok-grotsnik power-klaw-mad-dok-grotsnik-1",
+    "args": {
+      "unitId": "mad-dok-grotsnik",
+      "factionId": "orks",
+      "models": {
+        "Mad Dok Grotsnik": 1
+      },
+      "counts": {
+        "power-klaw-mad-dok-grotsnik": 0,
+        "slugga": 1,
+        "urty-syringe-mad-dok-grotsnik": 1
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts"
+      }
+    ]
   },
   {
     "name": "orks/meganobz default",
@@ -63160,6 +66416,18 @@
         "message": "no assignment of wargear choices to models gives these counts"
       }
     ]
+  },
+  {
+    "name": "orks/mekboy-workshop default",
+    "args": {
+      "unitId": "mekboy-workshop",
+      "factionId": "orks",
+      "models": {
+        "Mekboy Workshop": 1
+      },
+      "counts": {}
+    },
+    "expected": []
   },
   {
     "name": "orks/morkanaut default",
@@ -64194,6 +67462,82 @@
       "counts": {
         "big-shoota-warboss-in-mega-armour": 0,
         "uge-choppa": 1
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts"
+      }
+    ]
+  },
+  {
+    "name": "orks/warboss-on-warbike default",
+    "args": {
+      "unitId": "warboss-on-warbike",
+      "factionId": "orks",
+      "models": {
+        "Warboss on Warbike": 1
+      },
+      "counts": {
+        "dual-dakkagun": 1,
+        "killsaw-warboss-on-warbike": 1
+      }
+    },
+    "expected": []
+  },
+  {
+    "name": "orks/warboss-on-warbike dual-dakkagun+1",
+    "args": {
+      "unitId": "warboss-on-warbike",
+      "factionId": "orks",
+      "models": {
+        "Warboss on Warbike": 1
+      },
+      "counts": {
+        "dual-dakkagun": 2,
+        "killsaw-warboss-on-warbike": 1
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts within the unit's limits"
+      }
+    ]
+  },
+  {
+    "name": "orks/warboss-on-warbike dual-dakkagun-1",
+    "args": {
+      "unitId": "warboss-on-warbike",
+      "factionId": "orks",
+      "models": {
+        "Warboss on Warbike": 1
+      },
+      "counts": {
+        "dual-dakkagun": 0,
+        "killsaw-warboss-on-warbike": 1
+      }
+    },
+    "expected": [
+      {
+        "code": "no-assignment",
+        "message": "no assignment of wargear choices to models gives these counts"
+      }
+    ]
+  },
+  {
+    "name": "orks/warboss-on-warbike dual-dakkagun->big-choppa-warboss-on-warbike",
+    "args": {
+      "unitId": "warboss-on-warbike",
+      "factionId": "orks",
+      "models": {
+        "Warboss on Warbike": 1
+      },
+      "counts": {
+        "big-choppa-warboss-on-warbike": 1,
+        "dual-dakkagun": 0,
+        "killsaw-warboss-on-warbike": 1
       }
     },
     "expected": [

@@ -36,7 +36,7 @@ import {
   type UnitCompositionMiniatureRow,
 } from "./loader.js";
 import { CORE_DIR, readJsonArray } from "./repo-files.js";
-import { chapterReprints, unitIdForDatasheet } from "./chapter-reprints.js";
+import { chapterReprints, isShadowedLegend, unitIdForDatasheet } from "./chapter-reprints.js";
 import {
   repoDirForFactionName,
   repoDirs,
@@ -58,13 +58,13 @@ const COMBAT_PATROL_ONLY: readonly GoldenMode[] = ["combat-patrol"];
 
 interface Profile {
   name?: string;
-  M: number;
+  M: number | null;
   T: number;
   W: number;
   Sv: number;
   invuln_sv: number | null;
   Ld: number;
-  OC: number;
+  OC: number | null;
 }
 interface SeedUnit {
   id: string;
@@ -107,6 +107,11 @@ function statInt(raw: string | undefined, field: string, name: string): number {
   return parseInt(s, 10);
 }
 
+/** Move or Objective Control, which the schema records as null where the datasheet prints "-" (an aircraft, a fortification). */
+function statIntOrDash(raw: string | undefined, field: string, name: string): number | null {
+  return String(raw ?? "").trim() === "-" ? null : statInt(raw, field, name);
+}
+
 /**
  * One profile per distinct VISIBLE statline. Hidden-statline miniatures
  * (`statlineHidden`, e.g. a sergeant sharing the trooper line) introduce no new
@@ -128,12 +133,12 @@ function buildProfiles(
   const seen = new Set<string>();
   const profiles: Profile[] = [];
   for (const m of src) {
-    const M = statInt(m.movement, "M", unitName);
+    const M = statIntOrDash(m.movement, "M", unitName);
     const T = statInt(m.toughness, "T", unitName);
     const W = statInt(m.wounds, "W", unitName);
     const Sv = statInt(m.save, "Sv", unitName);
     const Ld = statInt(m.leadership, "Ld", unitName);
-    const OC = statInt(m.objectiveControl, "OC", unitName);
+    const OC = statIntOrDash(m.objectiveControl, "OC", unitName);
     const key = `${M}:${T}:${W}:${Sv}:${Ld}:${OC}`;
     if (seen.has(key)) continue;
     seen.add(key);
@@ -337,7 +342,7 @@ export function buildSeedUnit(
     model_count,
     game_version: currentGameVersion(dump),
     ...(cp ? { game_modes: [...COMBAT_PATROL_ONLY] } : {}),
-    is_legend: false,
+    is_legend: ds.isLegends === true,
     points_provisional: !priced && !patrolPoints,
   };
   return unit;
@@ -394,11 +399,11 @@ export function runSeedUnits(
   const pub = dump.byId("publication");
   const fkName = dump.byId("faction_keyword");
 
-  // Bucket live (non-Legends) datasheets by source dir (publication faction
-  // keyword → repo dir) — the same routing coverage/points use.
+  // Bucket datasheets by source dir (publication faction keyword → repo dir) — the
+  // same routing coverage/points use. A Legends datasheet seeds an `is_legend` unit.
   const byDir = new Map<string, DatasheetRow[]>();
   for (const ds of dump.table("datasheet")) {
-    if (ds.isLegends) continue;
+    if (isShadowedLegend(dump, ds)) continue;
     const fkId = pub.get(ds.publicationId)?.factionKeywordId ?? null;
     const dir = repoDirForFactionName(
       fkId ? dump.enName(fkName.get(fkId)) : undefined,

@@ -9640,5 +9640,3321 @@
       ],
       "uniform": []
     }
+  },
+  {
+    "unit_id": "mad-dok-grotsnik",
+    "faction_id": "orks",
+    "models": [
+      {
+        "name": "Mad Dok Grotsnik",
+        "min": 1,
+        "max": 1,
+        "is_leader_model": false,
+        "base_size_mm": {
+          "shape": "round",
+          "diameter": 32
+        },
+        "default_weapon_ids": [
+          "power-klaw-mad-dok-grotsnik",
+          "slugga",
+          "urty-syringe-mad-dok-grotsnik"
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "tiers": [
+      {
+        "models": [
+          {
+            "name": "Mad Dok Grotsnik",
+            "min": 1,
+            "max": 1
+          }
+        ]
+      }
+    ],
+    "loadout": {
+      "stock": [
+        {
+          "model": "Mad Dok Grotsnik",
+          "models": 1,
+          "items": [
+            {
+              "id": "power-klaw-mad-dok-grotsnik",
+              "count": 1
+            },
+            {
+              "id": "slugga",
+              "count": 1
+            },
+            {
+              "id": "urty-syringe-mad-dok-grotsnik",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "templates": [
+        {
+          "model": "Mad Dok Grotsnik",
+          "items": [
+            {
+              "id": "power-klaw-mad-dok-grotsnik",
+              "count": 1
+            },
+            {
+              "id": "slugga",
+              "count": 1
+            },
+            {
+              "id": "urty-syringe-mad-dok-grotsnik",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "slots": [
+        {
+          "model": "Mad Dok Grotsnik",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [
+              {
+                "id": "power-klaw-mad-dok-grotsnik",
+                "count": 1
+              },
+              {
+                "id": "slugga",
+                "count": 1
+              },
+              {
+                "id": "urty-syringe-mad-dok-grotsnik",
+                "count": 1
+              }
+            ]
+          ]
+        }
+      ],
+      "limits": [],
+      "options": [
+        {
+          "model": "Mad Dok Grotsnik",
+          "id": "power-klaw-mad-dok-grotsnik",
+          "input": "checkbox",
+          "default": 1
+        },
+        {
+          "model": "Mad Dok Grotsnik",
+          "id": "slugga",
+          "input": "checkbox",
+          "default": 1
+        },
+        {
+          "model": "Mad Dok Grotsnik",
+          "id": "urty-syringe-mad-dok-grotsnik",
+          "input": "checkbox",
+          "default": 1
+        }
+      ],
+      "uniform": []
+    }
+  },
+  {
+    "unit_id": "kaptin-badrukk",
+    "faction_id": "orks",
+    "models": [
+      {
+        "name": "Kaptin Badrukk",
+        "min": 1,
+        "max": 1,
+        "is_leader_model": false,
+        "base_size_mm": {
+          "shape": "round",
+          "diameter": 40
+        },
+        "default_weapon_ids": [
+          "choppa-kaptin-badrukk",
+          "da-rippa",
+          "slugga"
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "tiers": [
+      {
+        "models": [
+          {
+            "name": "Kaptin Badrukk",
+            "min": 1,
+            "max": 1
+          }
+        ]
+      }
+    ],
+    "loadout": {
+      "stock": [
+        {
+          "model": "Kaptin Badrukk",
+          "models": 1,
+          "items": [
+            {
+              "id": "choppa-kaptin-badrukk",
+              "count": 1
+            },
+            {
+              "id": "da-rippa",
+              "count": 1
+            },
+            {
+              "id": "slugga",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "templates": [
+        {
+          "model": "Kaptin Badrukk",
+          "items": [
+            {
+              "id": "choppa-kaptin-badrukk",
+              "count": 1
+            },
+            {
+              "id": "da-rippa",
+              "count": 1
+            },
+            {
+              "id": "slugga",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "slots": [
+        {
+          "model": "Kaptin Badrukk",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [
+              {
+                "id": "choppa-kaptin-badrukk",
+                "count": 1
+              },
+              {
+                "id": "da-rippa",
+                "count": 1
+              },
+              {
+                "id": "slugga",
+                "count": 1
+              }
+            ]
+          ]
+        }
+      ],
+      "limits": [],
+      "options": [
+        {
+          "model": "Kaptin Badrukk",
+          "id": "choppa-kaptin-badrukk",
+          "input": "checkbox",
+          "default": 1
+        },
+        {
+          "model": "Kaptin Badrukk",
+          "id": "da-rippa",
+          "input": "checkbox",
+          "default": 1
+        },
+        {
+          "model": "Kaptin Badrukk",
+          "id": "slugga",
+          "input": "checkbox",
+          "default": 1
+        }
+      ],
+      "uniform": []
+    }
+  },
+  {
+    "unit_id": "warboss-on-warbike",
+    "faction_id": "orks",
+    "models": [
+      {
+        "name": "Warboss on Warbike",
+        "min": 1,
+        "max": 1,
+        "is_leader_model": false,
+        "base_size_mm": {
+          "shape": "oval",
+          "width": 100,
+          "length": 40
+        },
+        "default_weapon_ids": [
+          "killsaw-warboss-on-warbike",
+          "dual-dakkagun"
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "tiers": [
+      {
+        "models": [
+          {
+            "name": "Warboss on Warbike",
+            "min": 1,
+            "max": 1
+          }
+        ]
+      }
+    ],
+    "loadout": {
+      "stock": [
+        {
+          "model": "Warboss on Warbike",
+          "models": 1,
+          "items": [
+            {
+              "id": "dual-dakkagun",
+              "count": 1
+            },
+            {
+              "id": "killsaw-warboss-on-warbike",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "templates": [
+        {
+          "model": "Warboss on Warbike",
+          "items": [
+            {
+              "id": "dual-dakkagun",
+              "count": 1
+            },
+            {
+              "id": "killsaw-warboss-on-warbike",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "slots": [
+        {
+          "model": "Warboss on Warbike",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [
+              {
+                "id": "big-choppa-warboss-on-warbike",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "killsaw-warboss-on-warbike",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "power-klaw-warboss-on-warbike",
+                "count": 1
+              }
+            ]
+          ]
+        },
+        {
+          "model": "Warboss on Warbike",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [
+              {
+                "id": "dual-dakkagun",
+                "count": 1
+              }
+            ]
+          ]
+        }
+      ],
+      "limits": [],
+      "options": [
+        {
+          "model": "Warboss on Warbike",
+          "id": "big-choppa-warboss-on-warbike",
+          "input": "checkbox",
+          "default": 0
+        },
+        {
+          "model": "Warboss on Warbike",
+          "id": "dual-dakkagun",
+          "input": "checkbox",
+          "default": 1
+        },
+        {
+          "model": "Warboss on Warbike",
+          "id": "killsaw-warboss-on-warbike",
+          "input": "checkbox",
+          "default": 1
+        },
+        {
+          "model": "Warboss on Warbike",
+          "id": "power-klaw-warboss-on-warbike",
+          "input": "checkbox",
+          "default": 0
+        }
+      ],
+      "uniform": []
+    }
+  },
+  {
+    "unit_id": "lifta-wagon",
+    "faction_id": "orks",
+    "models": [
+      {
+        "name": "Lifta Wagon",
+        "min": 1,
+        "max": 1,
+        "is_leader_model": false,
+        "default_weapon_ids": [
+          "crushin-bulk",
+          "lifta-droppa"
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "tiers": [
+      {
+        "models": [
+          {
+            "name": "Lifta Wagon",
+            "min": 1,
+            "max": 1
+          }
+        ]
+      }
+    ],
+    "loadout": {
+      "stock": [
+        {
+          "model": "Lifta Wagon",
+          "models": 1,
+          "items": [
+            {
+              "id": "crushin-bulk",
+              "count": 1
+            },
+            {
+              "id": "lifta-droppa",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "templates": [
+        {
+          "model": "Lifta Wagon",
+          "items": [
+            {
+              "id": "crushin-bulk",
+              "count": 1
+            },
+            {
+              "id": "lifta-droppa",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "slots": [
+        {
+          "model": "Lifta Wagon",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [],
+            [
+              {
+                "id": "big-shoota",
+                "count": 1
+              },
+              {
+                "id": "rokkit-launcha-lifta-wagon",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "big-shoota",
+                "count": 2
+              }
+            ],
+            [
+              {
+                "id": "rokkit-launcha-lifta-wagon",
+                "count": 2
+              }
+            ]
+          ]
+        },
+        {
+          "model": "Lifta Wagon",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [],
+            [
+              {
+                "id": "grabbin-klaw",
+                "count": 1
+              }
+            ]
+          ]
+        },
+        {
+          "model": "Lifta Wagon",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [],
+            [
+              {
+                "id": "wreckin-ball",
+                "count": 1
+              }
+            ]
+          ]
+        },
+        {
+          "model": "Lifta Wagon",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [
+              {
+                "id": "crushin-bulk",
+                "count": 1
+              },
+              {
+                "id": "lifta-droppa",
+                "count": 1
+              }
+            ]
+          ]
+        }
+      ],
+      "limits": [],
+      "options": [
+        {
+          "model": "Lifta Wagon",
+          "id": "big-shoota",
+          "input": "stepper",
+          "default": 0
+        },
+        {
+          "model": "Lifta Wagon",
+          "id": "crushin-bulk",
+          "input": "checkbox",
+          "default": 1
+        },
+        {
+          "model": "Lifta Wagon",
+          "id": "grabbin-klaw",
+          "input": "checkbox",
+          "default": 0
+        },
+        {
+          "model": "Lifta Wagon",
+          "id": "lifta-droppa",
+          "input": "checkbox",
+          "default": 1
+        },
+        {
+          "model": "Lifta Wagon",
+          "id": "rokkit-launcha-lifta-wagon",
+          "input": "stepper",
+          "default": 0
+        },
+        {
+          "model": "Lifta Wagon",
+          "id": "wreckin-ball",
+          "input": "checkbox",
+          "default": 0
+        }
+      ],
+      "uniform": []
+    }
+  },
+  {
+    "unit_id": "boss-zagstruk",
+    "faction_id": "orks",
+    "models": [
+      {
+        "name": "Boss Zagstruk",
+        "min": 1,
+        "max": 1,
+        "is_leader_model": false,
+        "base_size_mm": {
+          "shape": "round",
+          "diameter": 40
+        },
+        "default_weapon_ids": [
+          "da-vulchas-klaws-and-choppa",
+          "slugga"
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "tiers": [
+      {
+        "models": [
+          {
+            "name": "Boss Zagstruk",
+            "min": 1,
+            "max": 1
+          }
+        ]
+      }
+    ],
+    "loadout": {
+      "stock": [
+        {
+          "model": "Boss Zagstruk",
+          "models": 1,
+          "items": [
+            {
+              "id": "da-vulchas-klaws-and-choppa",
+              "count": 1
+            },
+            {
+              "id": "slugga",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "templates": [
+        {
+          "model": "Boss Zagstruk",
+          "items": [
+            {
+              "id": "da-vulchas-klaws-and-choppa",
+              "count": 1
+            },
+            {
+              "id": "slugga",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "slots": [
+        {
+          "model": "Boss Zagstruk",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [
+              {
+                "id": "da-vulchas-klaws-and-choppa",
+                "count": 1
+              },
+              {
+                "id": "slugga",
+                "count": 1
+              }
+            ]
+          ]
+        }
+      ],
+      "limits": [],
+      "options": [
+        {
+          "model": "Boss Zagstruk",
+          "id": "da-vulchas-klaws-and-choppa",
+          "input": "checkbox",
+          "default": 1
+        },
+        {
+          "model": "Boss Zagstruk",
+          "id": "slugga",
+          "input": "checkbox",
+          "default": 1
+        }
+      ],
+      "uniform": []
+    }
+  },
+  {
+    "unit_id": "kill-tank",
+    "faction_id": "orks",
+    "models": [
+      {
+        "name": "Kill Tank",
+        "min": 1,
+        "max": 1,
+        "is_leader_model": false,
+        "default_weapon_ids": [
+          "crushin-bulk-kill-tank",
+          "dual-big-shoota",
+          "skorcha",
+          "tank-kannon"
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "tiers": [
+      {
+        "models": [
+          {
+            "name": "Kill Tank",
+            "min": 1,
+            "max": 1
+          }
+        ]
+      }
+    ],
+    "loadout": {
+      "stock": [
+        {
+          "model": "Kill Tank",
+          "models": 1,
+          "items": [
+            {
+              "id": "crushin-bulk-kill-tank",
+              "count": 1
+            },
+            {
+              "id": "dual-big-shoota",
+              "count": 1
+            },
+            {
+              "id": "skorcha",
+              "count": 1
+            },
+            {
+              "id": "tank-kannon",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "templates": [
+        {
+          "model": "Kill Tank",
+          "items": [
+            {
+              "id": "crushin-bulk-kill-tank",
+              "count": 1
+            },
+            {
+              "id": "dual-big-shoota",
+              "count": 1
+            },
+            {
+              "id": "skorcha",
+              "count": 1
+            },
+            {
+              "id": "tank-kannon",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "slots": [
+        {
+          "model": "Kill Tank",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [
+              {
+                "id": "big-shoota",
+                "count": 1
+              },
+              {
+                "id": "deff-rolla",
+                "count": 1
+              },
+              {
+                "id": "kannon-kill-tank",
+                "count": 1
+              },
+              {
+                "id": "lobba-kill-tank",
+                "count": 1
+              },
+              {
+                "id": "zzap-gun-kill-tank",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "big-shoota",
+                "count": 1
+              },
+              {
+                "id": "deff-rolla",
+                "count": 1
+              },
+              {
+                "id": "kannon-kill-tank",
+                "count": 1
+              },
+              {
+                "id": "lobba-kill-tank",
+                "count": 2
+              }
+            ],
+            [
+              {
+                "id": "big-shoota",
+                "count": 1
+              },
+              {
+                "id": "deff-rolla",
+                "count": 1
+              },
+              {
+                "id": "kannon-kill-tank",
+                "count": 1
+              },
+              {
+                "id": "zzap-gun-kill-tank",
+                "count": 2
+              }
+            ],
+            [
+              {
+                "id": "big-shoota",
+                "count": 1
+              },
+              {
+                "id": "deff-rolla",
+                "count": 1
+              },
+              {
+                "id": "kannon-kill-tank",
+                "count": 2
+              },
+              {
+                "id": "lobba-kill-tank",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "big-shoota",
+                "count": 1
+              },
+              {
+                "id": "deff-rolla",
+                "count": 1
+              },
+              {
+                "id": "kannon-kill-tank",
+                "count": 2
+              },
+              {
+                "id": "zzap-gun-kill-tank",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "big-shoota",
+                "count": 1
+              },
+              {
+                "id": "deff-rolla",
+                "count": 1
+              },
+              {
+                "id": "kannon-kill-tank",
+                "count": 3
+              }
+            ],
+            [
+              {
+                "id": "big-shoota",
+                "count": 1
+              },
+              {
+                "id": "deff-rolla",
+                "count": 1
+              },
+              {
+                "id": "lobba-kill-tank",
+                "count": 1
+              },
+              {
+                "id": "zzap-gun-kill-tank",
+                "count": 2
+              }
+            ],
+            [
+              {
+                "id": "big-shoota",
+                "count": 1
+              },
+              {
+                "id": "deff-rolla",
+                "count": 1
+              },
+              {
+                "id": "lobba-kill-tank",
+                "count": 2
+              },
+              {
+                "id": "zzap-gun-kill-tank",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "big-shoota",
+                "count": 1
+              },
+              {
+                "id": "deff-rolla",
+                "count": 1
+              },
+              {
+                "id": "lobba-kill-tank",
+                "count": 3
+              }
+            ],
+            [
+              {
+                "id": "big-shoota",
+                "count": 1
+              },
+              {
+                "id": "deff-rolla",
+                "count": 1
+              },
+              {
+                "id": "zzap-gun-kill-tank",
+                "count": 3
+              }
+            ],
+            [
+              {
+                "id": "big-shoota",
+                "count": 2
+              },
+              {
+                "id": "deff-rolla",
+                "count": 1
+              },
+              {
+                "id": "kannon-kill-tank",
+                "count": 1
+              },
+              {
+                "id": "lobba-kill-tank",
+                "count": 1
+              },
+              {
+                "id": "zzap-gun-kill-tank",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "big-shoota",
+                "count": 2
+              },
+              {
+                "id": "deff-rolla",
+                "count": 1
+              },
+              {
+                "id": "kannon-kill-tank",
+                "count": 1
+              },
+              {
+                "id": "lobba-kill-tank",
+                "count": 2
+              }
+            ],
+            [
+              {
+                "id": "big-shoota",
+                "count": 2
+              },
+              {
+                "id": "deff-rolla",
+                "count": 1
+              },
+              {
+                "id": "kannon-kill-tank",
+                "count": 1
+              },
+              {
+                "id": "zzap-gun-kill-tank",
+                "count": 2
+              }
+            ],
+            [
+              {
+                "id": "big-shoota",
+                "count": 2
+              },
+              {
+                "id": "deff-rolla",
+                "count": 1
+              },
+              {
+                "id": "kannon-kill-tank",
+                "count": 2
+              },
+              {
+                "id": "lobba-kill-tank",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "big-shoota",
+                "count": 2
+              },
+              {
+                "id": "deff-rolla",
+                "count": 1
+              },
+              {
+                "id": "kannon-kill-tank",
+                "count": 2
+              },
+              {
+                "id": "zzap-gun-kill-tank",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "big-shoota",
+                "count": 2
+              },
+              {
+                "id": "deff-rolla",
+                "count": 1
+              },
+              {
+                "id": "kannon-kill-tank",
+                "count": 3
+              }
+            ],
+            [
+              {
+                "id": "big-shoota",
+                "count": 2
+              },
+              {
+                "id": "deff-rolla",
+                "count": 1
+              },
+              {
+                "id": "lobba-kill-tank",
+                "count": 1
+              },
+              {
+                "id": "zzap-gun-kill-tank",
+                "count": 2
+              }
+            ],
+            [
+              {
+                "id": "big-shoota",
+                "count": 2
+              },
+              {
+                "id": "deff-rolla",
+                "count": 1
+              },
+              {
+                "id": "lobba-kill-tank",
+                "count": 2
+              },
+              {
+                "id": "zzap-gun-kill-tank",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "big-shoota",
+                "count": 2
+              },
+              {
+                "id": "deff-rolla",
+                "count": 1
+              },
+              {
+                "id": "lobba-kill-tank",
+                "count": 3
+              }
+            ],
+            [
+              {
+                "id": "big-shoota",
+                "count": 2
+              },
+              {
+                "id": "deff-rolla",
+                "count": 1
+              },
+              {
+                "id": "zzap-gun-kill-tank",
+                "count": 3
+              }
+            ],
+            [
+              {
+                "id": "big-shoota",
+                "count": 3
+              },
+              {
+                "id": "deff-rolla",
+                "count": 1
+              },
+              {
+                "id": "kannon-kill-tank",
+                "count": 1
+              },
+              {
+                "id": "lobba-kill-tank",
+                "count": 1
+              },
+              {
+                "id": "zzap-gun-kill-tank",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "big-shoota",
+                "count": 3
+              },
+              {
+                "id": "deff-rolla",
+                "count": 1
+              },
+              {
+                "id": "kannon-kill-tank",
+                "count": 1
+              },
+              {
+                "id": "lobba-kill-tank",
+                "count": 2
+              }
+            ],
+            [
+              {
+                "id": "big-shoota",
+                "count": 3
+              },
+              {
+                "id": "deff-rolla",
+                "count": 1
+              },
+              {
+                "id": "kannon-kill-tank",
+                "count": 1
+              },
+              {
+                "id": "zzap-gun-kill-tank",
+                "count": 2
+              }
+            ],
+            [
+              {
+                "id": "big-shoota",
+                "count": 3
+              },
+              {
+                "id": "deff-rolla",
+                "count": 1
+              },
+              {
+                "id": "kannon-kill-tank",
+                "count": 2
+              },
+              {
+                "id": "lobba-kill-tank",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "big-shoota",
+                "count": 3
+              },
+              {
+                "id": "deff-rolla",
+                "count": 1
+              },
+              {
+                "id": "kannon-kill-tank",
+                "count": 2
+              },
+              {
+                "id": "zzap-gun-kill-tank",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "big-shoota",
+                "count": 3
+              },
+              {
+                "id": "deff-rolla",
+                "count": 1
+              },
+              {
+                "id": "kannon-kill-tank",
+                "count": 3
+              }
+            ],
+            [
+              {
+                "id": "big-shoota",
+                "count": 3
+              },
+              {
+                "id": "deff-rolla",
+                "count": 1
+              },
+              {
+                "id": "lobba-kill-tank",
+                "count": 1
+              },
+              {
+                "id": "zzap-gun-kill-tank",
+                "count": 2
+              }
+            ],
+            [
+              {
+                "id": "big-shoota",
+                "count": 3
+              },
+              {
+                "id": "deff-rolla",
+                "count": 1
+              },
+              {
+                "id": "lobba-kill-tank",
+                "count": 2
+              },
+              {
+                "id": "zzap-gun-kill-tank",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "big-shoota",
+                "count": 3
+              },
+              {
+                "id": "deff-rolla",
+                "count": 1
+              },
+              {
+                "id": "lobba-kill-tank",
+                "count": 3
+              }
+            ],
+            [
+              {
+                "id": "big-shoota",
+                "count": 3
+              },
+              {
+                "id": "deff-rolla",
+                "count": 1
+              },
+              {
+                "id": "zzap-gun-kill-tank",
+                "count": 3
+              }
+            ],
+            [
+              {
+                "id": "big-shoota",
+                "count": 4
+              },
+              {
+                "id": "deff-rolla",
+                "count": 1
+              },
+              {
+                "id": "kannon-kill-tank",
+                "count": 1
+              },
+              {
+                "id": "lobba-kill-tank",
+                "count": 1
+              },
+              {
+                "id": "zzap-gun-kill-tank",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "big-shoota",
+                "count": 4
+              },
+              {
+                "id": "deff-rolla",
+                "count": 1
+              },
+              {
+                "id": "kannon-kill-tank",
+                "count": 1
+              },
+              {
+                "id": "lobba-kill-tank",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "big-shoota",
+                "count": 4
+              },
+              {
+                "id": "deff-rolla",
+                "count": 1
+              },
+              {
+                "id": "kannon-kill-tank",
+                "count": 1
+              },
+              {
+                "id": "zzap-gun-kill-tank",
+                "count": 2
+              }
+            ],
+            [
+              {
+                "id": "big-shoota",
+                "count": 4
+              },
+              {
+                "id": "deff-rolla",
+                "count": 1
+              },
+              {
+                "id": "kannon-kill-tank",
+                "count": 2
+              },
+              {
+                "id": "lobba-kill-tank",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "big-shoota",
+                "count": 4
+              },
+              {
+                "id": "deff-rolla",
+                "count": 1
+              },
+              {
+                "id": "kannon-kill-tank",
+                "count": 2
+              },
+              {
+                "id": "zzap-gun-kill-tank",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "big-shoota",
+                "count": 4
+              },
+              {
+                "id": "deff-rolla",
+                "count": 1
+              },
+              {
+                "id": "kannon-kill-tank",
+                "count": 3
+              }
+            ],
+            [
+              {
+                "id": "big-shoota",
+                "count": 4
+              },
+              {
+                "id": "deff-rolla",
+                "count": 1
+              },
+              {
+                "id": "lobba-kill-tank",
+                "count": 1
+              },
+              {
+                "id": "zzap-gun-kill-tank",
+                "count": 2
+              }
+            ],
+            [
+              {
+                "id": "big-shoota",
+                "count": 4
+              },
+              {
+                "id": "deff-rolla",
+                "count": 1
+              },
+              {
+                "id": "lobba-kill-tank",
+                "count": 2
+              },
+              {
+                "id": "zzap-gun-kill-tank",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "big-shoota",
+                "count": 4
+              },
+              {
+                "id": "deff-rolla",
+                "count": 1
+              },
+              {
+                "id": "lobba-kill-tank",
+                "count": 2
+              },
+              {
+                "id": "zzap-gun-kill-tank",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "big-shoota",
+                "count": 4
+              },
+              {
+                "id": "deff-rolla",
+                "count": 1
+              },
+              {
+                "id": "lobba-kill-tank",
+                "count": 3
+              }
+            ],
+            [
+              {
+                "id": "big-shoota",
+                "count": 4
+              },
+              {
+                "id": "deff-rolla",
+                "count": 1
+              },
+              {
+                "id": "lobba-kill-tank",
+                "count": 3
+              }
+            ],
+            [
+              {
+                "id": "big-shoota",
+                "count": 4
+              },
+              {
+                "id": "deff-rolla",
+                "count": 1
+              },
+              {
+                "id": "zzap-gun-kill-tank",
+                "count": 3
+              }
+            ],
+            [
+              {
+                "id": "big-shoota",
+                "count": 5
+              },
+              {
+                "id": "deff-rolla",
+                "count": 1
+              },
+              {
+                "id": "kannon-kill-tank",
+                "count": 1
+              },
+              {
+                "id": "lobba-kill-tank",
+                "count": 1
+              },
+              {
+                "id": "zzap-gun-kill-tank",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "big-shoota",
+                "count": 5
+              },
+              {
+                "id": "deff-rolla",
+                "count": 1
+              },
+              {
+                "id": "kannon-kill-tank",
+                "count": 1
+              },
+              {
+                "id": "lobba-kill-tank",
+                "count": 2
+              }
+            ],
+            [
+              {
+                "id": "big-shoota",
+                "count": 5
+              },
+              {
+                "id": "deff-rolla",
+                "count": 1
+              },
+              {
+                "id": "kannon-kill-tank",
+                "count": 1
+              },
+              {
+                "id": "zzap-gun-kill-tank",
+                "count": 2
+              }
+            ],
+            [
+              {
+                "id": "big-shoota",
+                "count": 5
+              },
+              {
+                "id": "deff-rolla",
+                "count": 1
+              },
+              {
+                "id": "kannon-kill-tank",
+                "count": 2
+              },
+              {
+                "id": "lobba-kill-tank",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "big-shoota",
+                "count": 5
+              },
+              {
+                "id": "deff-rolla",
+                "count": 1
+              },
+              {
+                "id": "kannon-kill-tank",
+                "count": 2
+              },
+              {
+                "id": "zzap-gun-kill-tank",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "big-shoota",
+                "count": 5
+              },
+              {
+                "id": "deff-rolla",
+                "count": 1
+              },
+              {
+                "id": "kannon-kill-tank",
+                "count": 3
+              }
+            ],
+            [
+              {
+                "id": "big-shoota",
+                "count": 5
+              },
+              {
+                "id": "deff-rolla",
+                "count": 1
+              },
+              {
+                "id": "lobba-kill-tank",
+                "count": 1
+              },
+              {
+                "id": "zzap-gun-kill-tank",
+                "count": 2
+              }
+            ],
+            [
+              {
+                "id": "big-shoota",
+                "count": 5
+              },
+              {
+                "id": "deff-rolla",
+                "count": 1
+              },
+              {
+                "id": "lobba-kill-tank",
+                "count": 2
+              },
+              {
+                "id": "zzap-gun-kill-tank",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "big-shoota",
+                "count": 5
+              },
+              {
+                "id": "deff-rolla",
+                "count": 1
+              },
+              {
+                "id": "lobba-kill-tank",
+                "count": 3
+              }
+            ],
+            [
+              {
+                "id": "big-shoota",
+                "count": 5
+              },
+              {
+                "id": "deff-rolla",
+                "count": 1
+              },
+              {
+                "id": "zzap-gun-kill-tank",
+                "count": 3
+              }
+            ],
+            [
+              {
+                "id": "crushin-bulk-kill-tank",
+                "count": 1
+              },
+              {
+                "id": "tank-kannon",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "deff-rolla",
+                "count": 1
+              },
+              {
+                "id": "kannon-kill-tank",
+                "count": 1
+              },
+              {
+                "id": "lobba-kill-tank",
+                "count": 1
+              },
+              {
+                "id": "zzap-gun-kill-tank",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "deff-rolla",
+                "count": 1
+              },
+              {
+                "id": "kannon-kill-tank",
+                "count": 1
+              },
+              {
+                "id": "lobba-kill-tank",
+                "count": 2
+              }
+            ],
+            [
+              {
+                "id": "deff-rolla",
+                "count": 1
+              },
+              {
+                "id": "kannon-kill-tank",
+                "count": 1
+              },
+              {
+                "id": "zzap-gun-kill-tank",
+                "count": 2
+              }
+            ],
+            [
+              {
+                "id": "deff-rolla",
+                "count": 1
+              },
+              {
+                "id": "kannon-kill-tank",
+                "count": 2
+              },
+              {
+                "id": "lobba-kill-tank",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "deff-rolla",
+                "count": 1
+              },
+              {
+                "id": "kannon-kill-tank",
+                "count": 2
+              },
+              {
+                "id": "zzap-gun-kill-tank",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "deff-rolla",
+                "count": 1
+              },
+              {
+                "id": "kannon-kill-tank",
+                "count": 3
+              }
+            ],
+            [
+              {
+                "id": "deff-rolla",
+                "count": 1
+              },
+              {
+                "id": "lobba-kill-tank",
+                "count": 1
+              },
+              {
+                "id": "zzap-gun-kill-tank",
+                "count": 2
+              }
+            ],
+            [
+              {
+                "id": "deff-rolla",
+                "count": 1
+              },
+              {
+                "id": "lobba-kill-tank",
+                "count": 2
+              },
+              {
+                "id": "zzap-gun-kill-tank",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "deff-rolla",
+                "count": 1
+              },
+              {
+                "id": "lobba-kill-tank",
+                "count": 3
+              }
+            ],
+            [
+              {
+                "id": "deff-rolla",
+                "count": 1
+              },
+              {
+                "id": "zzap-gun-kill-tank",
+                "count": 3
+              }
+            ]
+          ]
+        },
+        {
+          "model": "Kill Tank",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [
+              {
+                "id": "dual-big-shoota",
+                "count": 1
+              },
+              {
+                "id": "rokkit-launcha-kill-tank",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "dual-big-shoota",
+                "count": 1
+              },
+              {
+                "id": "skorcha",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "dual-big-shoota",
+                "count": 2
+              }
+            ],
+            [
+              {
+                "id": "rokkit-launcha-kill-tank",
+                "count": 1
+              },
+              {
+                "id": "skorcha",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "rokkit-launcha-kill-tank",
+                "count": 2
+              }
+            ],
+            [
+              {
+                "id": "skorcha",
+                "count": 2
+              }
+            ]
+          ]
+        }
+      ],
+      "limits": [],
+      "options": [
+        {
+          "model": "Kill Tank",
+          "id": "big-shoota",
+          "input": "stepper",
+          "default": 0
+        },
+        {
+          "model": "Kill Tank",
+          "id": "crushin-bulk-kill-tank",
+          "input": "checkbox",
+          "default": 1
+        },
+        {
+          "model": "Kill Tank",
+          "id": "deff-rolla",
+          "input": "checkbox",
+          "default": 0
+        },
+        {
+          "model": "Kill Tank",
+          "id": "dual-big-shoota",
+          "input": "checkbox",
+          "default": 0
+        },
+        {
+          "model": "Kill Tank",
+          "id": "dual-big-shoota",
+          "input": "checkbox",
+          "default": 1
+        },
+        {
+          "model": "Kill Tank",
+          "id": "kannon-kill-tank",
+          "input": "stepper",
+          "default": 0
+        },
+        {
+          "model": "Kill Tank",
+          "id": "lobba-kill-tank",
+          "input": "stepper",
+          "default": 0
+        },
+        {
+          "model": "Kill Tank",
+          "id": "rokkit-launcha-kill-tank",
+          "input": "checkbox",
+          "default": 0
+        },
+        {
+          "model": "Kill Tank",
+          "id": "rokkit-launcha-kill-tank",
+          "input": "checkbox",
+          "default": 0
+        },
+        {
+          "model": "Kill Tank",
+          "id": "skorcha",
+          "input": "checkbox",
+          "default": 0
+        },
+        {
+          "model": "Kill Tank",
+          "id": "skorcha",
+          "input": "checkbox",
+          "default": 1
+        },
+        {
+          "model": "Kill Tank",
+          "id": "tank-kannon",
+          "input": "checkbox",
+          "default": 1
+        },
+        {
+          "model": "Kill Tank",
+          "id": "zzap-gun-kill-tank",
+          "input": "stepper",
+          "default": 0
+        }
+      ],
+      "uniform": []
+    }
+  },
+  {
+    "unit_id": "grot-mega-tank",
+    "faction_id": "orks",
+    "models": [
+      {
+        "name": "Grot Mega-tank",
+        "min": 1,
+        "max": 1,
+        "is_leader_model": false,
+        "default_weapon_ids": [
+          "armoured-hull-grot-mega-tank",
+          "dual-big-shoota-grot-mega-tank",
+          "dual-grotzooka",
+          "mega-tank-weapons"
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "tiers": [
+      {
+        "models": [
+          {
+            "name": "Grot Mega-tank",
+            "min": 1,
+            "max": 1
+          }
+        ]
+      }
+    ],
+    "loadout": {
+      "stock": [
+        {
+          "model": "Grot Mega-tank",
+          "models": 1,
+          "items": [
+            {
+              "id": "armoured-hull-grot-mega-tank",
+              "count": 1
+            },
+            {
+              "id": "dual-big-shoota-grot-mega-tank",
+              "count": 1
+            },
+            {
+              "id": "dual-grotzooka",
+              "count": 1
+            },
+            {
+              "id": "mega-tank-weapons",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "templates": [
+        {
+          "model": "Grot Mega-tank",
+          "items": [
+            {
+              "id": "armoured-hull-grot-mega-tank",
+              "count": 1
+            },
+            {
+              "id": "dual-big-shoota-grot-mega-tank",
+              "count": 1
+            },
+            {
+              "id": "dual-grotzooka",
+              "count": 1
+            },
+            {
+              "id": "mega-tank-weapons",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "slots": [
+        {
+          "model": "Grot Mega-tank",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [
+              {
+                "id": "armoured-hull-grot-mega-tank",
+                "count": 1
+              },
+              {
+                "id": "mega-tank-weapons",
+                "count": 1
+              }
+            ]
+          ]
+        },
+        {
+          "model": "Grot Mega-tank",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [
+              {
+                "id": "dual-big-shoota-grot-mega-tank",
+                "count": 1
+              },
+              {
+                "id": "dual-grotzooka",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "dual-big-shoota-grot-mega-tank",
+                "count": 1
+              },
+              {
+                "id": "dual-kustom-mega-blasta",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "dual-big-shoota-grot-mega-tank",
+                "count": 1
+              },
+              {
+                "id": "dual-rokkit-launcha",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "dual-big-shoota-grot-mega-tank",
+                "count": 1
+              },
+              {
+                "id": "dual-skorcha",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "dual-big-shoota-grot-mega-tank",
+                "count": 2
+              }
+            ],
+            [
+              {
+                "id": "dual-grotzooka",
+                "count": 1
+              },
+              {
+                "id": "dual-kustom-mega-blasta",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "dual-grotzooka",
+                "count": 1
+              },
+              {
+                "id": "dual-rokkit-launcha",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "dual-grotzooka",
+                "count": 1
+              },
+              {
+                "id": "dual-skorcha",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "dual-grotzooka",
+                "count": 2
+              }
+            ],
+            [
+              {
+                "id": "dual-kustom-mega-blasta",
+                "count": 1
+              },
+              {
+                "id": "dual-rokkit-launcha",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "dual-kustom-mega-blasta",
+                "count": 1
+              },
+              {
+                "id": "dual-skorcha",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "dual-kustom-mega-blasta",
+                "count": 2
+              }
+            ],
+            [
+              {
+                "id": "dual-rokkit-launcha",
+                "count": 1
+              },
+              {
+                "id": "dual-skorcha",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "dual-rokkit-launcha",
+                "count": 2
+              }
+            ],
+            [
+              {
+                "id": "dual-skorcha",
+                "count": 2
+              }
+            ]
+          ]
+        }
+      ],
+      "limits": [],
+      "options": [
+        {
+          "model": "Grot Mega-tank",
+          "id": "armoured-hull-grot-mega-tank",
+          "input": "checkbox",
+          "default": 1
+        },
+        {
+          "model": "Grot Mega-tank",
+          "id": "dual-big-shoota-grot-mega-tank",
+          "input": "checkbox",
+          "default": 0
+        },
+        {
+          "model": "Grot Mega-tank",
+          "id": "dual-big-shoota-grot-mega-tank",
+          "input": "checkbox",
+          "default": 1
+        },
+        {
+          "model": "Grot Mega-tank",
+          "id": "dual-grotzooka",
+          "input": "checkbox",
+          "default": 0
+        },
+        {
+          "model": "Grot Mega-tank",
+          "id": "dual-grotzooka",
+          "input": "checkbox",
+          "default": 1
+        },
+        {
+          "model": "Grot Mega-tank",
+          "id": "dual-kustom-mega-blasta",
+          "input": "checkbox",
+          "default": 0
+        },
+        {
+          "model": "Grot Mega-tank",
+          "id": "dual-kustom-mega-blasta",
+          "input": "checkbox",
+          "default": 0
+        },
+        {
+          "model": "Grot Mega-tank",
+          "id": "dual-rokkit-launcha",
+          "input": "checkbox",
+          "default": 0
+        },
+        {
+          "model": "Grot Mega-tank",
+          "id": "dual-rokkit-launcha",
+          "input": "checkbox",
+          "default": 0
+        },
+        {
+          "model": "Grot Mega-tank",
+          "id": "dual-skorcha",
+          "input": "checkbox",
+          "default": 0
+        },
+        {
+          "model": "Grot Mega-tank",
+          "id": "dual-skorcha",
+          "input": "checkbox",
+          "default": 0
+        },
+        {
+          "model": "Grot Mega-tank",
+          "id": "mega-tank-weapons",
+          "input": "checkbox",
+          "default": 1
+        }
+      ],
+      "uniform": []
+    }
+  },
+  {
+    "unit_id": "mekboy-workshop",
+    "faction_id": "orks",
+    "models": [
+      {
+        "name": "Mekboy Workshop",
+        "min": 1,
+        "max": 1,
+        "is_leader_model": false
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "tiers": [
+      {
+        "models": [
+          {
+            "name": "Mekboy Workshop",
+            "min": 1,
+            "max": 1
+          }
+        ]
+      }
+    ],
+    "loadout": {
+      "stock": [
+        {
+          "model": "Mekboy Workshop",
+          "models": 1,
+          "items": []
+        }
+      ],
+      "templates": [
+        {
+          "model": "Mekboy Workshop",
+          "items": []
+        }
+      ],
+      "slots": [],
+      "limits": [],
+      "options": [],
+      "uniform": []
+    }
+  },
+  {
+    "unit_id": "grot-tanks",
+    "faction_id": "orks",
+    "models": [
+      {
+        "name": "Grot Tank",
+        "min": 4,
+        "max": 8,
+        "is_leader_model": false,
+        "default_weapon_ids": [
+          "grot-tank-shoota",
+          "ramshackle-hull"
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "tiers": [
+      {
+        "models": [
+          {
+            "name": "Grot Tank",
+            "min": 4,
+            "max": 4
+          }
+        ]
+      },
+      {
+        "models": [
+          {
+            "name": "Grot Tank",
+            "min": 8,
+            "max": 8
+          }
+        ]
+      }
+    ],
+    "loadout": {
+      "stock": [
+        {
+          "model": "Grot Tank",
+          "models": 4,
+          "items": [
+            {
+              "id": "grot-tank-shoota",
+              "count": 4
+            },
+            {
+              "id": "ramshackle-hull",
+              "count": 4
+            }
+          ]
+        }
+      ],
+      "templates": [
+        {
+          "model": "Grot Tank",
+          "items": [
+            {
+              "id": "grot-tank-shoota",
+              "count": 1
+            },
+            {
+              "id": "ramshackle-hull",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "slots": [
+        {
+          "model": "Grot Tank",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [
+              {
+                "id": "grot-tank-shoota",
+                "count": 1
+              },
+              {
+                "id": "grotzooka",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "grot-tank-shoota",
+                "count": 1
+              },
+              {
+                "id": "kustom-mega-blasta",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "grot-tank-shoota",
+                "count": 1
+              },
+              {
+                "id": "rokkit-launcha-grot-tanks",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "grot-tank-shoota",
+                "count": 1
+              },
+              {
+                "id": "skorcha",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "grot-tank-shoota",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "grot-tank-shoota",
+                "count": 2
+              }
+            ],
+            [
+              {
+                "id": "grot-tank-shoota",
+                "count": 2
+              }
+            ],
+            [
+              {
+                "id": "grotzooka",
+                "count": 1
+              },
+              {
+                "id": "kustom-mega-blasta",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "grotzooka",
+                "count": 1
+              },
+              {
+                "id": "rokkit-launcha-grot-tanks",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "grotzooka",
+                "count": 1
+              },
+              {
+                "id": "skorcha",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "grotzooka",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "grotzooka",
+                "count": 2
+              }
+            ],
+            [
+              {
+                "id": "kustom-mega-blasta",
+                "count": 1
+              },
+              {
+                "id": "rokkit-launcha-grot-tanks",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "kustom-mega-blasta",
+                "count": 1
+              },
+              {
+                "id": "skorcha",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "kustom-mega-blasta",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "kustom-mega-blasta",
+                "count": 2
+              }
+            ],
+            [
+              {
+                "id": "rokkit-launcha-grot-tanks",
+                "count": 1
+              },
+              {
+                "id": "skorcha",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "rokkit-launcha-grot-tanks",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "rokkit-launcha-grot-tanks",
+                "count": 2
+              }
+            ],
+            [
+              {
+                "id": "skorcha",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "skorcha",
+                "count": 2
+              }
+            ]
+          ]
+        },
+        {
+          "model": "Grot Tank",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [
+              {
+                "id": "ramshackle-hull",
+                "count": 1
+              }
+            ]
+          ]
+        }
+      ],
+      "limits": [
+        {
+          "model": "Grot Tank",
+          "breakpoints": [
+            {
+              "models": 4,
+              "choices": 1
+            },
+            {
+              "models": 8,
+              "choices": 2
+            }
+          ],
+          "choices": [
+            [
+              {
+                "id": "grot-tank-shoota",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "grotzooka",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "kustom-mega-blasta",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "rokkit-launcha-grot-tanks",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "skorcha",
+                "count": 1
+              }
+            ]
+          ]
+        },
+        {
+          "model": "Grot Tank",
+          "breakpoints": [
+            {
+              "models": 4,
+              "choices": 4
+            },
+            {
+              "models": 8,
+              "choices": 8
+            }
+          ],
+          "choices": [
+            [
+              {
+                "id": "grot-tank-shoota",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "grotzooka",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "kustom-mega-blasta",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "rokkit-launcha-grot-tanks",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "skorcha",
+                "count": 1
+              }
+            ]
+          ]
+        }
+      ],
+      "options": [
+        {
+          "model": "Grot Tank",
+          "id": "grot-tank-shoota",
+          "input": "stepper",
+          "default": 0
+        },
+        {
+          "model": "Grot Tank",
+          "id": "grot-tank-shoota",
+          "input": "stepper",
+          "default": 4
+        },
+        {
+          "model": "Grot Tank",
+          "id": "grotzooka",
+          "input": "stepper",
+          "default": 0
+        },
+        {
+          "model": "Grot Tank",
+          "id": "grotzooka",
+          "input": "stepper",
+          "default": 0
+        },
+        {
+          "model": "Grot Tank",
+          "id": "kustom-mega-blasta",
+          "input": "stepper",
+          "default": 0
+        },
+        {
+          "model": "Grot Tank",
+          "id": "kustom-mega-blasta",
+          "input": "stepper",
+          "default": 0
+        },
+        {
+          "model": "Grot Tank",
+          "id": "ramshackle-hull",
+          "input": "stepper",
+          "default": 4
+        },
+        {
+          "model": "Grot Tank",
+          "id": "rokkit-launcha-grot-tanks",
+          "input": "stepper",
+          "default": 0
+        },
+        {
+          "model": "Grot Tank",
+          "id": "rokkit-launcha-grot-tanks",
+          "input": "stepper",
+          "default": 0
+        },
+        {
+          "model": "Grot Tank",
+          "id": "skorcha",
+          "input": "stepper",
+          "default": 0
+        },
+        {
+          "model": "Grot Tank",
+          "id": "skorcha",
+          "input": "stepper",
+          "default": 0
+        }
+      ],
+      "uniform": []
+    }
+  },
+  {
+    "unit_id": "big-trakk",
+    "faction_id": "orks",
+    "models": [
+      {
+        "name": "Big Trakk",
+        "min": 1,
+        "max": 1,
+        "is_leader_model": false,
+        "default_weapon_ids": [
+          "armoured-hull",
+          "big-shoota",
+          "big-shoota"
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "tiers": [
+      {
+        "models": [
+          {
+            "name": "Big Trakk",
+            "min": 1,
+            "max": 1
+          }
+        ]
+      }
+    ],
+    "loadout": {
+      "stock": [
+        {
+          "model": "Big Trakk",
+          "models": 1,
+          "items": [
+            {
+              "id": "armoured-hull",
+              "count": 1
+            },
+            {
+              "id": "big-shoota",
+              "count": 2
+            }
+          ]
+        }
+      ],
+      "templates": [
+        {
+          "model": "Big Trakk",
+          "items": [
+            {
+              "id": "armoured-hull",
+              "count": 1
+            },
+            {
+              "id": "big-shoota",
+              "count": 2
+            }
+          ]
+        }
+      ],
+      "slots": [
+        {
+          "model": "Big Trakk",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [],
+            [
+              {
+                "id": "kannon-big-trakk",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "supa-kannon-big-trakk",
+                "count": 1
+              }
+            ]
+          ]
+        },
+        {
+          "model": "Big Trakk",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [
+              {
+                "id": "armoured-hull",
+                "count": 1
+              },
+              {
+                "id": "big-shoota",
+                "count": 2
+              }
+            ]
+          ]
+        }
+      ],
+      "limits": [],
+      "options": [
+        {
+          "model": "Big Trakk",
+          "id": "armoured-hull",
+          "input": "checkbox",
+          "default": 1
+        },
+        {
+          "model": "Big Trakk",
+          "id": "big-shoota",
+          "input": "stepper",
+          "default": 2
+        },
+        {
+          "model": "Big Trakk",
+          "id": "kannon-big-trakk",
+          "input": "checkbox",
+          "default": 0
+        },
+        {
+          "model": "Big Trakk",
+          "id": "supa-kannon-big-trakk",
+          "input": "checkbox",
+          "default": 0
+        }
+      ],
+      "uniform": []
+    }
+  },
+  {
+    "unit_id": "lootas",
+    "faction_id": "orks",
+    "models": [
+      {
+        "name": "Spanner",
+        "min": 1,
+        "max": 2,
+        "is_leader_model": false,
+        "base_size_mm": {
+          "shape": "round",
+          "diameter": 32
+        },
+        "default_weapon_ids": [
+          "big-shoota",
+          "gun-stock-and-fists"
+        ],
+        "profile_name": "Loota"
+      },
+      {
+        "name": "Loota",
+        "min": 4,
+        "max": 8,
+        "is_leader_model": false,
+        "base_size_mm": {
+          "shape": "round",
+          "diameter": 32
+        },
+        "default_weapon_ids": [
+          "deffgun",
+          "gun-stock-and-fists"
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "tiers": [
+      {
+        "models": [
+          {
+            "name": "Spanner",
+            "min": 1,
+            "max": 1
+          },
+          {
+            "name": "Loota",
+            "min": 4,
+            "max": 4
+          }
+        ]
+      },
+      {
+        "models": [
+          {
+            "name": "Spanner",
+            "min": 2,
+            "max": 2
+          },
+          {
+            "name": "Loota",
+            "min": 8,
+            "max": 8
+          }
+        ]
+      }
+    ],
+    "loadout": {
+      "stock": [
+        {
+          "model": "Loota",
+          "models": 4,
+          "items": [
+            {
+              "id": "deffgun",
+              "count": 4
+            },
+            {
+              "id": "gun-stock-and-fists",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "model": "Spanner",
+          "models": 1,
+          "items": [
+            {
+              "id": "big-shoota",
+              "count": 1
+            },
+            {
+              "id": "gun-stock-and-fists",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "templates": [
+        {
+          "model": "Loota",
+          "items": [
+            {
+              "id": "deffgun",
+              "count": 1
+            },
+            {
+              "id": "gun-stock-and-fists",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "model": "Spanner",
+          "items": [
+            {
+              "id": "big-shoota",
+              "count": 1
+            },
+            {
+              "id": "gun-stock-and-fists",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "slots": [
+        {
+          "model": "Loota",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [
+              {
+                "id": "deffgun",
+                "count": 1
+              },
+              {
+                "id": "gun-stock-and-fists",
+                "count": 1
+              }
+            ]
+          ]
+        },
+        {
+          "model": "Spanner",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [
+              {
+                "id": "big-shoota",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "kustom-mega-blasta-lootas",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "rokkit-launcha-lootas",
+                "count": 1
+              }
+            ]
+          ]
+        },
+        {
+          "model": "Spanner",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [
+              {
+                "id": "gun-stock-and-fists",
+                "count": 1
+              }
+            ]
+          ]
+        }
+      ],
+      "limits": [],
+      "options": [
+        {
+          "model": "Loota",
+          "id": "deffgun",
+          "input": "stepper",
+          "default": 4
+        },
+        {
+          "model": "Loota",
+          "id": "gun-stock-and-fists",
+          "input": "stepper",
+          "default": 4
+        },
+        {
+          "model": "Spanner",
+          "id": "big-shoota",
+          "input": "stepper",
+          "default": 1
+        },
+        {
+          "model": "Spanner",
+          "id": "gun-stock-and-fists",
+          "input": "stepper",
+          "default": 1
+        },
+        {
+          "model": "Spanner",
+          "id": "kustom-mega-blasta-lootas",
+          "input": "stepper",
+          "default": 0
+        },
+        {
+          "model": "Spanner",
+          "id": "rokkit-launcha-lootas",
+          "input": "stepper",
+          "default": 0
+        }
+      ],
+      "uniform": []
+    }
+  },
+  {
+    "unit_id": "burna-boyz",
+    "faction_id": "orks",
+    "models": [
+      {
+        "name": "Spanner",
+        "min": 1,
+        "max": 2,
+        "is_leader_model": false,
+        "base_size_mm": {
+          "shape": "round",
+          "diameter": 32
+        },
+        "default_weapon_ids": [
+          "big-shoota",
+          "gun-stock-and-fists"
+        ],
+        "profile_name": "Burna Boy"
+      },
+      {
+        "name": "Burna Boy",
+        "min": 4,
+        "max": 8,
+        "is_leader_model": false,
+        "base_size_mm": {
+          "shape": "round",
+          "diameter": 32
+        },
+        "default_weapon_ids": [
+          "burna",
+          "cuttin-flames"
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "tiers": [
+      {
+        "models": [
+          {
+            "name": "Spanner",
+            "min": 1,
+            "max": 1
+          },
+          {
+            "name": "Burna Boy",
+            "min": 4,
+            "max": 4
+          }
+        ]
+      },
+      {
+        "models": [
+          {
+            "name": "Spanner",
+            "min": 2,
+            "max": 2
+          },
+          {
+            "name": "Burna Boy",
+            "min": 8,
+            "max": 8
+          }
+        ]
+      }
+    ],
+    "loadout": {
+      "stock": [
+        {
+          "model": "Burna Boy",
+          "models": 4,
+          "items": [
+            {
+              "id": "burna",
+              "count": 4
+            },
+            {
+              "id": "cuttin-flames",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "model": "Spanner",
+          "models": 1,
+          "items": [
+            {
+              "id": "big-shoota",
+              "count": 1
+            },
+            {
+              "id": "gun-stock-and-fists",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "templates": [
+        {
+          "model": "Burna Boy",
+          "items": [
+            {
+              "id": "burna",
+              "count": 1
+            },
+            {
+              "id": "cuttin-flames",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "model": "Spanner",
+          "items": [
+            {
+              "id": "big-shoota",
+              "count": 1
+            },
+            {
+              "id": "gun-stock-and-fists",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "slots": [
+        {
+          "model": "Burna Boy",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [
+              {
+                "id": "burna",
+                "count": 1
+              },
+              {
+                "id": "cuttin-flames",
+                "count": 1
+              }
+            ]
+          ]
+        },
+        {
+          "model": "Spanner",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [
+              {
+                "id": "big-shoota",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "kustom-mega-blasta-burna-boyz",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "rokkit-launcha-burna-boyz",
+                "count": 1
+              }
+            ]
+          ]
+        },
+        {
+          "model": "Spanner",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [
+              {
+                "id": "gun-stock-and-fists",
+                "count": 1
+              }
+            ]
+          ]
+        }
+      ],
+      "limits": [],
+      "options": [
+        {
+          "model": "Burna Boy",
+          "id": "burna",
+          "input": "stepper",
+          "default": 4
+        },
+        {
+          "model": "Burna Boy",
+          "id": "cuttin-flames",
+          "input": "stepper",
+          "default": 4
+        },
+        {
+          "model": "Spanner",
+          "id": "big-shoota",
+          "input": "stepper",
+          "default": 1
+        },
+        {
+          "model": "Spanner",
+          "id": "gun-stock-and-fists",
+          "input": "stepper",
+          "default": 1
+        },
+        {
+          "model": "Spanner",
+          "id": "kustom-mega-blasta-burna-boyz",
+          "input": "stepper",
+          "default": 0
+        },
+        {
+          "model": "Spanner",
+          "id": "rokkit-launcha-burna-boyz",
+          "input": "stepper",
+          "default": 0
+        }
+      ],
+      "uniform": []
+    }
   }
 ]

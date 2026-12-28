@@ -6430,6 +6430,9 @@
       "captain-titus",
       "captain-with-jump-pack",
       "cato-sicarius",
+      "centurion-assault-squad",
+      "centurion-devastator-squad",
+      "cerberus",
       "chaplain",
       "chaplain-in-terminator-armour",
       "chaplain-on-bike",
@@ -6438,10 +6441,12 @@
       "company-heroes",
       "darnath-lysander",
       "desolation-squad",
+      "dreadnought",
       "drop-pod",
       "eliminator-squad",
       "eradicator-squad-with-heavy-bolters",
       "eradicator-squad-with-melta-rifles",
+      "falchion",
       "firestrike-servo-turrets",
       "gladiator-lancer",
       "gladiator-lancer-black-templars",
@@ -6449,6 +6454,7 @@
       "gladiator-reaper-black-templars",
       "gladiator-valiant",
       "gladiator-valiant-black-templars",
+      "hammerfall-bunker",
       "heavy-intercessor-squad",
       "hellblaster-squad",
       "impulsor",
@@ -6465,8 +6471,10 @@
       "kaius-konorius",
       "kayvaan-shrike",
       "korsarro-khan",
+      "kratos",
       "land-raider",
       "land-raider-crusader",
+      "land-raider-excelsior",
       "land-raider-redeemer",
       "land-speeder",
       "librarian",
@@ -6476,30 +6484,49 @@
       "lieutenant-in-phobos-armour",
       "lieutenant-with-combi-weapon",
       "marneus-calgar",
+      "mastodon",
       "outrider-squad",
+      "predator-annihilator",
+      "predator-destructor",
+      "rapier-carrier",
+      "razorback",
       "redemptor-dreadnought",
       "reiver-squad",
+      "relic-razorback",
       "repulsor",
       "repulsor-black-templars",
       "repulsor-executioner",
       "repulsor-executioner-black-templars",
       "rhino",
+      "rhino-primaris",
       "roboute-guilliman",
+      "scout-bike-squad",
       "scout-squad",
+      "sicaran",
       "sternguard-veteran-squad",
       "storm-speeder-hailstrike",
       "storm-speeder-hammerstrike",
       "storm-speeder-thunderstrike",
+      "stormhawk-interceptor",
+      "stormraven-gunship",
+      "stormtalon-gunship",
       "suboden-khan",
+      "tarantula-air-defence-battery",
+      "tarantula-sentry-battery",
       "techmarine",
       "terminator-assault-squad",
       "terminator-squad",
+      "terrax-pattern-termite",
       "thunderhawk-gunship",
       "tor-garadon",
+      "typhon",
+      "vanguard-veteran-squad",
       "vanguard-veteran-squad-with-jump-packs",
       "victrix-honour-guard",
+      "vindicator",
       "vulkan-hestan",
-      "wardens-of-ultramar"
+      "wardens-of-ultramar",
+      "whirlwind"
     ],
     "faction_id": "adeptus-astartes",
     "detachment_id": null,
@@ -7267,7 +7294,8 @@
       "dataslate": "2026-12-09"
     },
     "unit_ids": [
-      "lieutenant"
+      "lieutenant",
+      "vanguard-veteran-squad"
     ],
     "faction_id": "adeptus-astartes",
     "detachment_id": null,
@@ -16718,6 +16746,688 @@
     "stub": true,
     "unit_ids": [
       "damned-legionnaires"
+    ],
+    "faction_id": "adeptus-astartes",
+    "detachment_id": null,
+    "ability_type": "unit",
+    "effect": {
+      "type": "no-effect"
+    },
+    "scope": {
+      "duration": "permanent"
+    }
+  },
+  {
+    "ability_id": "annihilator-adeptus-astartes",
+    "name": "Annihilator",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "stub": true,
+    "unit_ids": [
+      "predator-annihilator"
+    ],
+    "faction_id": "adeptus-astartes",
+    "detachment_id": null,
+    "ability_type": "unit",
+    "effect": {
+      "type": "no-effect"
+    },
+    "scope": {
+      "duration": "permanent"
+    }
+  },
+  {
+    "ability_id": "annihilator-protocols-adeptus-astartes",
+    "name": "Annihilator Protocols",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "stub": true,
+    "unit_ids": [
+      "centurion-assault-squad"
+    ],
+    "faction_id": "adeptus-astartes",
+    "detachment_id": null,
+    "ability_type": "unit",
+    "effect": {
+      "type": "no-effect"
+    },
+    "scope": {
+      "duration": "permanent"
+    }
+  },
+  {
+    "ability_id": "armoured-resilience-adeptus-astartes",
+    "name": "Armoured Resilience",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "stub": true,
+    "unit_ids": [
+      "stormraven-gunship"
+    ],
+    "faction_id": "adeptus-astartes",
+    "detachment_id": null,
+    "ability_type": "unit",
+    "effect": {
+      "type": "no-effect"
+    },
+    "scope": {
+      "duration": "permanent"
+    }
+  },
+  {
+    "ability_id": "armoured-spearhead-adeptus-astartes",
+    "name": "Armoured Spearhead",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "stub": true,
+    "unit_ids": [
+      "sicaran"
+    ],
+    "faction_id": "adeptus-astartes",
+    "detachment_id": null,
+    "ability_type": "unit",
+    "effect": {
+      "type": "no-effect"
+    },
+    "scope": {
+      "duration": "permanent"
+    }
+  },
+  {
+    "ability_id": "atomantic-arc-reactor-adeptus-astartes",
+    "name": "Atomantic Arc-reactor",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "stub": true,
+    "unit_ids": [
+      "cerberus"
+    ],
+    "faction_id": "adeptus-astartes",
+    "detachment_id": null,
+    "ability_type": "unit",
+    "effect": {
+      "type": "no-effect"
+    },
+    "scope": {
+      "duration": "permanent"
+    }
+  },
+  {
+    "ability_id": "centurion-assault-launcher-adeptus-astartes",
+    "name": "Centurion Assault Launcher",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "stub": true,
+    "unit_ids": [
+      "centurion-assault-squad"
+    ],
+    "faction_id": "adeptus-astartes",
+    "detachment_id": null,
+    "ability_type": "unit",
+    "effect": {
+      "type": "no-effect"
+    },
+    "scope": {
+      "duration": "permanent"
+    }
+  },
+  {
+    "ability_id": "ceramite-cover-adeptus-astartes",
+    "name": "Ceramite Cover",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "stub": true,
+    "unit_ids": [
+      "hammerfall-bunker"
+    ],
+    "faction_id": "adeptus-astartes",
+    "detachment_id": null,
+    "ability_type": "unit",
+    "effect": {
+      "type": "no-effect"
+    },
+    "scope": {
+      "duration": "permanent"
+    }
+  },
+  {
+    "ability_id": "decimator-protocols-adeptus-astartes",
+    "name": "Decimator Protocols",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "stub": true,
+    "unit_ids": [
+      "centurion-devastator-squad"
+    ],
+    "faction_id": "adeptus-astartes",
+    "detachment_id": null,
+    "ability_type": "unit",
+    "effect": {
+      "type": "no-effect"
+    },
+    "scope": {
+      "duration": "permanent"
+    }
+  },
+  {
+    "ability_id": "defensive-array-adeptus-astartes",
+    "name": "Defensive Array (Once per phase, per unit)",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "stub": true,
+    "unit_ids": [
+      "hammerfall-bunker"
+    ],
+    "faction_id": "adeptus-astartes",
+    "detachment_id": null,
+    "ability_type": "unit",
+    "effect": {
+      "type": "no-effect"
+    },
+    "scope": {
+      "duration": "permanent"
+    }
+  },
+  {
+    "ability_id": "destructor-adeptus-astartes",
+    "name": "Destructor",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "stub": true,
+    "unit_ids": [
+      "predator-destructor"
+    ],
+    "faction_id": "adeptus-astartes",
+    "detachment_id": null,
+    "ability_type": "unit",
+    "effect": {
+      "type": "no-effect"
+    },
+    "scope": {
+      "duration": "permanent"
+    }
+  },
+  {
+    "ability_id": "fire-support-adeptus-astartes",
+    "name": "Fire Support",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "stub": true,
+    "unit_ids": [
+      "razorback"
+    ],
+    "faction_id": "adeptus-astartes",
+    "detachment_id": null,
+    "ability_type": "unit",
+    "effect": {
+      "type": "no-effect"
+    },
+    "scope": {
+      "duration": "permanent"
+    }
+  },
+  {
+    "ability_id": "fire-supprt-adeptus-astartes",
+    "name": "Fire Supprt",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "stub": true,
+    "unit_ids": [
+      "relic-razorback"
+    ],
+    "faction_id": "adeptus-astartes",
+    "detachment_id": null,
+    "ability_type": "unit",
+    "effect": {
+      "type": "no-effect"
+    },
+    "scope": {
+      "duration": "permanent"
+    }
+  },
+  {
+    "ability_id": "fortification-adeptus-astartes",
+    "name": "Fortification",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "stub": true,
+    "unit_ids": [
+      "hammerfall-bunker"
+    ],
+    "faction_id": "adeptus-astartes",
+    "detachment_id": null,
+    "ability_type": "unit",
+    "effect": {
+      "type": "no-effect"
+    },
+    "scope": {
+      "duration": "permanent"
+    }
+  },
+  {
+    "ability_id": "interceptor-adeptus-astartes",
+    "name": "Interceptor",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "stub": true,
+    "unit_ids": [
+      "stormhawk-interceptor"
+    ],
+    "faction_id": "adeptus-astartes",
+    "detachment_id": null,
+    "ability_type": "unit",
+    "effect": {
+      "type": "no-effect"
+    },
+    "scope": {
+      "duration": "permanent"
+    }
+  },
+  {
+    "ability_id": "inviolable-transport-adeptus-astartes",
+    "name": "Inviolable Transport",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "stub": true,
+    "unit_ids": [
+      "mastodon"
+    ],
+    "faction_id": "adeptus-astartes",
+    "detachment_id": null,
+    "ability_type": "unit",
+    "effect": {
+      "type": "no-effect"
+    },
+    "scope": {
+      "duration": "permanent"
+    }
+  },
+  {
+    "ability_id": "line-breaker-adeptus-astartes",
+    "name": "Line-breaker",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "stub": true,
+    "unit_ids": [
+      "kratos"
+    ],
+    "faction_id": "adeptus-astartes",
+    "detachment_id": null,
+    "ability_type": "unit",
+    "effect": {
+      "type": "no-effect"
+    },
+    "scope": {
+      "duration": "permanent"
+    }
+  },
+  {
+    "ability_id": "orbital-comms-array-rhino-primaris-adeptus-astartes",
+    "name": "Orbital Comms Array",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "stub": true,
+    "unit_ids": [
+      "rhino-primaris"
+    ],
+    "faction_id": "adeptus-astartes",
+    "detachment_id": null,
+    "ability_type": "unit",
+    "effect": {
+      "type": "no-effect"
+    },
+    "scope": {
+      "duration": "permanent"
+    }
+  },
+  {
+    "ability_id": "outflank-adeptus-astartes",
+    "name": "Outflank",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "stub": true,
+    "unit_ids": [
+      "scout-bike-squad"
+    ],
+    "faction_id": "adeptus-astartes",
+    "detachment_id": null,
+    "ability_type": "unit",
+    "effect": {
+      "type": "no-effect"
+    },
+    "scope": {
+      "duration": "permanent"
+    }
+  },
+  {
+    "ability_id": "powerful-volley-adeptus-astartes",
+    "name": "Powerful Volley",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "stub": true,
+    "unit_ids": [
+      "rapier-carrier"
+    ],
+    "faction_id": "adeptus-astartes",
+    "detachment_id": null,
+    "ability_type": "unit",
+    "effect": {
+      "type": "no-effect"
+    },
+    "scope": {
+      "duration": "permanent"
+    }
+  },
+  {
+    "ability_id": "punishing-bombardment-adeptus-astartes",
+    "name": "Punishing Bombardment",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "stub": true,
+    "unit_ids": [
+      "whirlwind"
+    ],
+    "faction_id": "adeptus-astartes",
+    "detachment_id": null,
+    "ability_type": "unit",
+    "effect": {
+      "type": "no-effect"
+    },
+    "scope": {
+      "duration": "permanent"
+    }
+  },
+  {
+    "ability_id": "rites-of-battle-adeptus-astartes",
+    "name": "Rites of Battle",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "stub": true,
+    "unit_ids": [
+      "land-raider-excelsior"
+    ],
+    "faction_id": "adeptus-astartes",
+    "detachment_id": null,
+    "ability_type": "unit",
+    "effect": {
+      "type": "no-effect"
+    },
+    "scope": {
+      "duration": "permanent"
+    }
+  },
+  {
+    "ability_id": "self-repair-adeptus-astartes",
+    "name": "Self-repair",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "stub": true,
+    "unit_ids": [
+      "rhino-primaris"
+    ],
+    "faction_id": "adeptus-astartes",
+    "detachment_id": null,
+    "ability_type": "unit",
+    "effect": {
+      "type": "no-effect"
+    },
+    "scope": {
+      "duration": "permanent"
+    }
+  },
+  {
+    "ability_id": "sentinel-protocols-tarantula-sentry-battery-adeptus-astartes",
+    "name": "Sentinel Protocols (Once per phase, per unit)",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "stub": true,
+    "unit_ids": [
+      "tarantula-sentry-battery"
+    ],
+    "faction_id": "adeptus-astartes",
+    "detachment_id": null,
+    "ability_type": "unit",
+    "effect": {
+      "type": "no-effect"
+    },
+    "scope": {
+      "duration": "permanent"
+    }
+  },
+  {
+    "ability_id": "sentry-programming-adeptus-astartes",
+    "name": "Sentry Programming (Once per phase, per unit)",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "stub": true,
+    "unit_ids": [
+      "tarantula-air-defence-battery"
+    ],
+    "faction_id": "adeptus-astartes",
+    "detachment_id": null,
+    "ability_type": "unit",
+    "effect": {
+      "type": "no-effect"
+    },
+    "scope": {
+      "duration": "permanent"
+    }
+  },
+  {
+    "ability_id": "siege-shield-adeptus-astartes",
+    "name": "Siege Shield",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "stub": true,
+    "unit_ids": [
+      "vindicator"
+    ],
+    "faction_id": "adeptus-astartes",
+    "detachment_id": null,
+    "ability_type": "unit",
+    "effect": {
+      "type": "no-effect"
+    },
+    "scope": {
+      "duration": "permanent"
+    }
+  },
+  {
+    "ability_id": "strafing-run-adeptus-astartes",
+    "name": "Strafing Run",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "stub": true,
+    "unit_ids": [
+      "stormtalon-gunship"
+    ],
+    "faction_id": "adeptus-astartes",
+    "detachment_id": null,
+    "ability_type": "unit",
+    "effect": {
+      "type": "no-effect"
+    },
+    "scope": {
+      "duration": "permanent"
+    }
+  },
+  {
+    "ability_id": "sunderer-of-fortresses-adeptus-astartes",
+    "name": "Sunderer of Fortresses",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "stub": true,
+    "unit_ids": [
+      "typhon"
+    ],
+    "faction_id": "adeptus-astartes",
+    "detachment_id": null,
+    "ability_type": "unit",
+    "effect": {
+      "type": "no-effect"
+    },
+    "scope": {
+      "duration": "permanent"
+    }
+  },
+  {
+    "ability_id": "termite-assault-adeptus-astartes",
+    "name": "Termite Assault",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "stub": true,
+    "unit_ids": [
+      "terrax-pattern-termite"
+    ],
+    "faction_id": "adeptus-astartes",
+    "detachment_id": null,
+    "ability_type": "unit",
+    "effect": {
+      "type": "no-effect"
+    },
+    "scope": {
+      "duration": "permanent"
+    }
+  },
+  {
+    "ability_id": "titan-killer-adeptus-astartes",
+    "name": "Titan-killer",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "stub": true,
+    "unit_ids": [
+      "falchion"
+    ],
+    "faction_id": "adeptus-astartes",
+    "detachment_id": null,
+    "ability_type": "unit",
+    "effect": {
+      "type": "no-effect"
+    },
+    "scope": {
+      "duration": "permanent"
+    }
+  },
+  {
+    "ability_id": "vanguard-assault-vanguard-veteran-squad-adeptus-astartes",
+    "name": "Vanguard Assault",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "stub": true,
+    "unit_ids": [
+      "vanguard-veteran-squad"
+    ],
+    "faction_id": "adeptus-astartes",
+    "detachment_id": null,
+    "ability_type": "unit",
+    "effect": {
+      "type": "no-effect"
+    },
+    "scope": {
+      "duration": "permanent"
+    }
+  },
+  {
+    "ability_id": "wisdom-of-the-ancients-adeptus-astartes",
+    "name": "Wisdom of the Ancients",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "stub": true,
+    "unit_ids": [
+      "dreadnought"
     ],
     "faction_id": "adeptus-astartes",
     "detachment_id": null,

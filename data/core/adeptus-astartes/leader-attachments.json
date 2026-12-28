@@ -7,7 +7,8 @@
       "company-heroes",
       "infernus-squad",
       "intercessor-squad",
-      "sternguard-veteran-squad"
+      "sternguard-veteran-squad",
+      "vanguard-veteran-squad"
     ],
     "game_version": {
       "edition": "11th",
@@ -66,7 +67,8 @@
       "inner-circle-companions",
       "intercessor-squad",
       "sternguard-veteran-squad",
-      "sword-brethren-squad"
+      "sword-brethren-squad",
+      "vanguard-veteran-squad"
     ],
     "game_version": {
       "edition": "11th",
@@ -219,6 +221,7 @@
       "intercessor-squad",
       "sternguard-veteran-squad",
       "sword-brethren-squad",
+      "vanguard-veteran-squad",
       "victrix-honour-guard"
     ],
     "game_version": {
@@ -290,7 +293,8 @@
       "hellblaster-squad",
       "infernus-squad",
       "intercessor-squad",
-      "sternguard-veteran-squad"
+      "sternguard-veteran-squad",
+      "vanguard-veteran-squad"
     ],
     "game_version": {
       "edition": "11th",
@@ -370,7 +374,8 @@
       "inner-circle-companions",
       "intercessor-squad",
       "sternguard-veteran-squad",
-      "sword-brethren-squad"
+      "sword-brethren-squad",
+      "vanguard-veteran-squad"
     ],
     "game_version": {
       "edition": "11th",
@@ -438,7 +443,8 @@
       "desolation-squad",
       "infernus-squad",
       "intercessor-squad",
-      "sternguard-veteran-squad"
+      "sternguard-veteran-squad",
+      "vanguard-veteran-squad"
     ],
     "game_version": {
       "edition": "11th",
@@ -608,6 +614,7 @@
       "assault-intercessor-squad",
       "bladeguard-veteran-squad",
       "sternguard-veteran-squad",
+      "vanguard-veteran-squad",
       "victrix-honour-guard"
     ],
     "game_version": {
@@ -633,7 +640,8 @@
       "bladeguard-veteran-squad",
       "company-heroes",
       "intercessor-squad",
-      "sternguard-veteran-squad"
+      "sternguard-veteran-squad",
+      "vanguard-veteran-squad"
     ],
     "game_version": {
       "edition": "11th",
@@ -678,7 +686,8 @@
       "infernus-squad",
       "inner-circle-companions",
       "intercessor-squad",
-      "sternguard-veteran-squad"
+      "sternguard-veteran-squad",
+      "vanguard-veteran-squad"
     ],
     "game_version": {
       "edition": "11th",
@@ -781,6 +790,7 @@
       "sternguard-veteran-squad",
       "terminator-assault-squad",
       "terminator-squad",
+      "vanguard-veteran-squad",
       "victrix-honour-guard"
     ],
     "game_version": {
@@ -888,7 +898,8 @@
       "desolation-squad",
       "fortis-kill-team",
       "intercessor-squad",
-      "sword-brethren-squad"
+      "sword-brethren-squad",
+      "vanguard-veteran-squad"
     ],
     "game_version": {
       "edition": "11th",
@@ -931,7 +942,8 @@
       "company-heroes",
       "eradicator-squad-with-melta-rifles",
       "infernus-squad",
-      "sternguard-veteran-squad"
+      "sternguard-veteran-squad",
+      "vanguard-veteran-squad"
     ],
     "game_version": {
       "edition": "11th",
@@ -944,7 +956,8 @@
       "assault-intercessor-squad",
       "bladeguard-veteran-squad",
       "intercessor-squad",
-      "sternguard-veteran-squad"
+      "sternguard-veteran-squad",
+      "vanguard-veteran-squad"
     ],
     "game_version": {
       "edition": "11th",

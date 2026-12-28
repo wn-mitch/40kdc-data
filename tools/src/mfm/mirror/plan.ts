@@ -5,8 +5,9 @@
  * entities follow; and each unit's printed `ability_ids`. `resolve` answers "what does this old id
  * become in this dir" for every reference rewrite.
  */
-import type { AbilityRowSet } from "../dump-prose-rows.js";
+import type { AbilityRow, AbilityRowSet } from "../dump-prose-rows.js";
 import { CORE_FACTION } from "../dump-prose-rows.js";
+import { isShadowedLegend } from "../chapter-reprints.js";
 import type { MfmDump } from "../loader.js";
 import { buildIdentities, type Identity, type IdentitySet, SEEDING_KINDS, suffixed } from "./identity.js";
 import { createMatcher, familyOf, indexRepo, type MatchResult, recKey, recordDirFor, type RemovalReason, type RepoIndex } from "./match.js";
@@ -113,6 +114,14 @@ export function buildPlan(dump: MfmDump, set: AbilityRowSet, snap: RepoSnapshot,
   const undecided: Undecided[] = ids.undecided.map((u) => ({ kind: "identity", where: u.id, detail: u.reason }));
   const matcher = createMatcher(snap, set, ids);
   const repoIndex = indexRepo(snap);
+  // A Legends print counts only on the datasheet of a Legends unit the repo carries; a Legends
+  // book's other prints (its copy of an army rule, a datasheet a live one shadows) never seed or
+  // keep a record.
+  const legendsUnit = (datasheetId: string): boolean => {
+    const ds = dump.tables.datasheet ? dump.byId("datasheet").get(datasheetId) : undefined;
+    return repoIndex.repoDatasheets.has(datasheetId) && !!ds && !isShadowedLegend(dump, ds);
+  };
+  const inPlay = (r: AbilityRow): boolean => (!r.legends && !r.publication?.legends) || (r.owner.kind === "datasheet" && legendsUnit(r.owner.id));
 
   // 1. Records → identities.
   const decisions: (RecordDecision & { record: AbilityRecord })[] = [];
@@ -120,8 +129,8 @@ export function buildPlan(dump: MfmDump, set: AbilityRowSet, snap: RepoSnapshot,
     f.records.forEach((record, index) => {
       const m: MatchResult = matcher.match({ dir: f.dir, file: f.rel, index, record });
       const base = { dir: f.dir, file: f.rel, index, oldId: record.ability_id, record, survivor: false };
-      // Only a Legends book prints it, and the Legends cull removed every unit that could carry it.
-      if (m.kind === "match" && ids.byId.get(m.id)?.rows.every((r) => r.legends || r.publication?.legends))
+      // Only a Legends book prints it, and the repo carries none of the units that print it.
+      if (m.kind === "match" && !ids.byId.get(m.id)?.rows.some(inPlay))
         decisions.push({ ...base, newId: null, reason: "legends-only" });
       else if (m.kind === "match") decisions.push({ ...base, newId: m.id, via: m.via, ...(m.note ? { note: m.note } : {}) });
       else decisions.push({ ...base, newId: null, reason: m.reason, ...(m.detail ? { detail: m.detail } : {}) });
@@ -210,7 +219,7 @@ export function buildPlan(dump: MfmDump, set: AbilityRowSet, snap: RepoSnapshot,
       }
     });
   const stubs = ids.identities.filter(
-    (i) => !survivors.has(i.id) && i.seeds && ownerInRepo(i) && i.rows.some((r) => !r.legends && !r.publication?.legends),
+    (i) => !survivors.has(i.id) && i.seeds && ownerInRepo(i) && i.rows.some(inPlay),
   );
   const recordIds = new Set([...survivors.keys(), ...stubs.map((s) => s.id)]);
   const hasRecord = (id: string): boolean => recordIds.has(id);

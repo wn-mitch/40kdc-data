@@ -2182,13 +2182,16 @@
       "big-mek-dakkarig",
       "big-mek-in-mega-armour",
       "big-mek-with-shokk-attack-gun",
+      "big-trakk",
       "bigboss",
       "biged-bossbunka",
       "blitza-bommer",
       "boss-snikrot",
+      "boss-zagstruk",
       "boyz",
       "breaka-boyz",
       "burna-bommer",
+      "burna-boyz",
       "dakkajet",
       "deff-dread",
       "deffkilla-wartrike",
@@ -2198,14 +2201,22 @@
       "ghazghkull-thraka",
       "gorkanaut",
       "gretchin",
+      "grot-mega-tank",
+      "grot-tanks",
       "gunwagon",
       "hunta-rig",
+      "kaptin-badrukk",
       "kill-rig",
+      "kill-tank",
       "killa-kans",
       "kommandos",
+      "lifta-wagon",
+      "lootas",
+      "mad-dok-grotsnik",
       "meganobz",
       "mek",
       "mek-gunz",
+      "mekboy-workshop",
       "morkanaut",
       "mozrog-skragbad",
       "nazdreg",
@@ -2222,6 +2233,7 @@
       "warbikers",
       "warboss",
       "warboss-in-mega-armour",
+      "warboss-on-warbike",
       "warbuggies",
       "wartrakks",
       "wazbom-blastajet",
@@ -2271,7 +2283,8 @@
       "duration": "attack-sequence"
     },
     "unit_ids": [
-      "biged-bossbunka"
+      "biged-bossbunka",
+      "mekboy-workshop"
     ],
     "ability_type": "unit",
     "behavior": "reactive",
@@ -13298,7 +13311,8 @@
       "ghazghkull-thraka",
       "nazdreg",
       "warboss",
-      "warboss-in-mega-armour"
+      "warboss-in-mega-armour",
+      "warboss-on-warbike"
     ],
     "faction_id": "orks",
     "detachment_id": null,
@@ -15403,5 +15417,401 @@
     },
     "optional": true,
     "source_digest": "6f6cee831f12586850976ccab0cbf7dc9c510f33b1c2c6b7458b4de7ad1da315"
+  },
+  {
+    "ability_id": "bizarrely-resilient-orks",
+    "name": "Bizarrely Resilient",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "stub": true,
+    "unit_ids": [
+      "grot-mega-tank"
+    ],
+    "faction_id": "orks",
+    "detachment_id": null,
+    "ability_type": "unit",
+    "effect": {
+      "type": "no-effect"
+    },
+    "scope": {
+      "duration": "permanent"
+    }
+  },
+  {
+    "ability_id": "da-bigger-dey-are-da-better-dey-drop-orks",
+    "name": "Da Bigger Dey Are, Da Better Dey Drop",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "stub": true,
+    "unit_ids": [
+      "lifta-wagon"
+    ],
+    "faction_id": "orks",
+    "detachment_id": null,
+    "ability_type": "unit",
+    "effect": {
+      "type": "no-effect"
+    },
+    "scope": {
+      "duration": "permanent"
+    }
+  },
+  {
+    "ability_id": "da-biggest-boom-orks",
+    "name": "Da Biggest Boom",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "stub": true,
+    "unit_ids": [
+      "kill-tank"
+    ],
+    "faction_id": "orks",
+    "detachment_id": null,
+    "ability_type": "unit",
+    "effect": {
+      "type": "no-effect"
+    },
+    "scope": {
+      "duration": "permanent"
+    }
+  },
+  {
+    "ability_id": "dats-our-loot-orks",
+    "name": "Dat's Our Loot",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "stub": true,
+    "unit_ids": [
+      "lootas"
+    ],
+    "faction_id": "orks",
+    "detachment_id": null,
+    "ability_type": "unit",
+    "effect": {
+      "type": "no-effect"
+    },
+    "scope": {
+      "duration": "permanent"
+    }
+  },
+  {
+    "ability_id": "ded-glowy-ammo-orks",
+    "name": "Ded Glowy Ammo",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "stub": true,
+    "unit_ids": [
+      "kaptin-badrukk"
+    ],
+    "faction_id": "orks",
+    "detachment_id": null,
+    "ability_type": "unit",
+    "effect": {
+      "type": "no-effect"
+    },
+    "scope": {
+      "duration": "permanent"
+    }
+  },
+  {
+    "ability_id": "drill-boss-orks",
+    "name": "Drill Boss",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "stub": true,
+    "unit_ids": [
+      "boss-zagstruk"
+    ],
+    "faction_id": "orks",
+    "detachment_id": null,
+    "ability_type": "unit",
+    "effect": {
+      "type": "no-effect"
+    },
+    "scope": {
+      "duration": "permanent"
+    }
+  },
+  {
+    "ability_id": "flashiest-gitz-orks",
+    "name": "Flashiest Gitz",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "stub": true,
+    "unit_ids": [
+      "kaptin-badrukk"
+    ],
+    "faction_id": "orks",
+    "detachment_id": null,
+    "ability_type": "unit",
+    "effect": {
+      "type": "no-effect"
+    },
+    "scope": {
+      "duration": "permanent"
+    }
+  },
+  {
+    "ability_id": "fortification-mekboy-workshop-orks",
+    "name": "Fortification",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "stub": true,
+    "unit_ids": [
+      "mekboy-workshop"
+    ],
+    "faction_id": "orks",
+    "detachment_id": null,
+    "ability_type": "unit",
+    "effect": {
+      "type": "no-effect"
+    },
+    "scope": {
+      "duration": "permanent"
+    }
+  },
+  {
+    "ability_id": "get-back-in-da-race-warboss-on-warbike-orks",
+    "name": "Get Back in Da Race",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "stub": true,
+    "unit_ids": [
+      "warboss-on-warbike"
+    ],
+    "faction_id": "orks",
+    "detachment_id": null,
+    "ability_type": "unit",
+    "effect": {
+      "type": "no-effect"
+    },
+    "scope": {
+      "duration": "permanent"
+    }
+  },
+  {
+    "ability_id": "mad-dok-orks",
+    "name": "Mad Dok",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "stub": true,
+    "unit_ids": [
+      "mad-dok-grotsnik"
+    ],
+    "faction_id": "orks",
+    "detachment_id": null,
+    "ability_type": "unit",
+    "effect": {
+      "type": "no-effect"
+    },
+    "scope": {
+      "duration": "permanent"
+    }
+  },
+  {
+    "ability_id": "one-scalpel-short-of-a-medpack-orks",
+    "name": "One Scalpel Short of a Medpack",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "stub": true,
+    "unit_ids": [
+      "mad-dok-grotsnik"
+    ],
+    "faction_id": "orks",
+    "detachment_id": null,
+    "ability_type": "unit",
+    "effect": {
+      "type": "no-effect"
+    },
+    "scope": {
+      "duration": "permanent"
+    }
+  },
+  {
+    "ability_id": "plummeting-descent-orks",
+    "name": "Plummeting Descent",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "stub": true,
+    "unit_ids": [
+      "boss-zagstruk"
+    ],
+    "faction_id": "orks",
+    "detachment_id": null,
+    "ability_type": "unit",
+    "effect": {
+      "type": "no-effect"
+    },
+    "scope": {
+      "duration": "permanent"
+    }
+  },
+  {
+    "ability_id": "pyromaniaks-orks",
+    "name": "Pyromaniaks",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "stub": true,
+    "unit_ids": [
+      "burna-boyz"
+    ],
+    "faction_id": "orks",
+    "detachment_id": null,
+    "ability_type": "unit",
+    "effect": {
+      "type": "no-effect"
+    },
+    "scope": {
+      "duration": "permanent"
+    }
+  },
+  {
+    "ability_id": "rolling-fortress-orks",
+    "name": "Rolling Fortress",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "stub": true,
+    "unit_ids": [
+      "kill-tank"
+    ],
+    "faction_id": "orks",
+    "detachment_id": null,
+    "ability_type": "unit",
+    "effect": {
+      "type": "no-effect"
+    },
+    "scope": {
+      "duration": "permanent"
+    }
+  },
+  {
+    "ability_id": "scatter-orks",
+    "name": "Scatter! (Once per phase, per unit)",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "stub": true,
+    "unit_ids": [
+      "grot-tanks"
+    ],
+    "faction_id": "orks",
+    "detachment_id": null,
+    "ability_type": "unit",
+    "effect": {
+      "type": "no-effect"
+    },
+    "scope": {
+      "duration": "permanent"
+    }
+  },
+  {
+    "ability_id": "speedboss-orks",
+    "name": "Speedboss",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "stub": true,
+    "unit_ids": [
+      "warboss-on-warbike"
+    ],
+    "faction_id": "orks",
+    "detachment_id": null,
+    "ability_type": "unit",
+    "effect": {
+      "type": "no-effect"
+    },
+    "scope": {
+      "duration": "permanent"
+    }
+  },
+  {
+    "ability_id": "spiked-ram-orks",
+    "name": "Spiked Ram",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "stub": true,
+    "unit_ids": [
+      "big-trakk"
+    ],
+    "faction_id": "orks",
+    "detachment_id": null,
+    "ability_type": "unit",
+    "effect": {
+      "type": "no-effect"
+    },
+    "scope": {
+      "duration": "permanent"
+    }
+  },
+  {
+    "ability_id": "workshop-orks",
+    "name": "Workshop",
+    "authored_by": "40kdc-community",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "pre-launch-provisional"
+    },
+    "stub": true,
+    "unit_ids": [
+      "mekboy-workshop"
+    ],
+    "faction_id": "orks",
+    "detachment_id": null,
+    "ability_type": "unit",
+    "effect": {
+      "type": "no-effect"
+    },
+    "scope": {
+      "duration": "permanent"
+    }
   }
 ]

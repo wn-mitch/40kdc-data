@@ -292,7 +292,7 @@ describe("BSData export per-model wargear agrees with the MFM loadout checker", 
     if (process.env.MW_DEBUG) console.log([...unencodedUnits].sort().join(" "));
     // A rise here means a rule kind the export stopped encoding.
     expect(unencodedUnits.size).toBeGreaterThan(0);
-    expect(unencodedUnits.size).toBeLessThanOrEqual(13);
+    expect(unencodedUnits.size).toBeLessThanOrEqual(14);
   });
 
   it("allows only loadouts the package accepts", () => {

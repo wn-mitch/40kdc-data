@@ -33,7 +33,7 @@
 import * as fs from "fs";
 import * as path from "path";
 import { nameToId } from "../converters/id-generator.js";
-import { unitIdForDatasheet } from "./chapter-reprints.js";
+import { isShadowedLegend, unitIdForDatasheet } from "./chapter-reprints.js";
 import {
   MfmDump,
   type DatasheetRow,
@@ -147,7 +147,7 @@ export function runAttachmentRoles(dump: MfmDump, onlyDir?: string): AttachmentR
   // Bucket non-Legends datasheets by candidate repo dir (home + shared-roster parents).
   const byDir = new Map<string, DatasheetRow[]>();
   for (const ds of dump.table("datasheet")) {
-    if (ds.isLegends) continue;
+    if (isShadowedLegend(dump, ds)) continue;
     for (const dir of candidateDirs(dump, ds)) {
       if (!dirs.has(dir)) continue;
       (byDir.get(dir) ?? byDir.set(dir, []).get(dir)!).push(ds);

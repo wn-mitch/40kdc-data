@@ -328,7 +328,12 @@
     "keyword_restrictions": [
       "Dreadnought"
     ],
-    "equipable_by_non_character": true
+    "equipable_by_non_character": true,
+    "datasheet_restriction_groups": [
+      {
+        "unit_id": "dreadnought"
+      }
+    ]
   },
   {
     "id": "execute-and-redeploy-phobos-shadow-force-adeptus-astartes",
@@ -890,6 +895,11 @@
     "keyword_restrictions": [
       "Dreadnought"
     ],
-    "equipable_by_non_character": true
+    "equipable_by_non_character": true,
+    "datasheet_restriction_groups": [
+      {
+        "unit_id": "dreadnought"
+      }
+    ]
   }
 ]

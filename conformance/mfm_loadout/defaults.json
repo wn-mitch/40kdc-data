@@ -1371,6 +1371,58 @@
     }
   },
   {
+    "name": "adeptus-astartes/centurion-assault-squad",
+    "args": {
+      "unitId": "centurion-assault-squad",
+      "factionId": "adeptus-astartes"
+    },
+    "expected": {
+      "models": {
+        "Assault Centurion": 2,
+        "Assault Centurion Sergeant": 1
+      },
+      "counts": {
+        "centurion-bolters": 3,
+        "siege-drills": 3,
+        "twin-flamer": 3
+      }
+    }
+  },
+  {
+    "name": "adeptus-astartes/centurion-devastator-squad",
+    "args": {
+      "unitId": "centurion-devastator-squad",
+      "factionId": "adeptus-astartes"
+    },
+    "expected": {
+      "models": {
+        "Devastator Centurion": 2,
+        "Devastator Centurion Sergeant": 1
+      },
+      "counts": {
+        "centurion-bolters": 3,
+        "centurion-fists": 3,
+        "grav-cannon": 3
+      }
+    }
+  },
+  {
+    "name": "adeptus-astartes/cerberus",
+    "args": {
+      "unitId": "cerberus",
+      "factionId": "adeptus-astartes"
+    },
+    "expected": {
+      "models": {
+        "Cerberus": 1
+      },
+      "counts": {
+        "armoured-tracks": 1,
+        "cerberus-neutron-pulse-array": 1
+      }
+    }
+  },
+  {
     "name": "adeptus-astartes/chaplain",
     "args": {
       "unitId": "chaplain",
@@ -1813,6 +1865,23 @@
     }
   },
   {
+    "name": "adeptus-astartes/dreadnought",
+    "args": {
+      "unitId": "dreadnought",
+      "factionId": "adeptus-astartes"
+    },
+    "expected": {
+      "models": {
+        "Dreadnought": 1
+      },
+      "counts": {
+        "assault-cannon": 1,
+        "dreadnought-fist": 1,
+        "storm-bolter": 1
+      }
+    }
+  },
+  {
     "name": "adeptus-astartes/drop-pod",
     "args": {
       "unitId": "drop-pod",
@@ -1941,6 +2010,24 @@
         "mind-wipe": 1,
         "the-deliverer": 1,
         "traitors-bane": 1
+      }
+    }
+  },
+  {
+    "name": "adeptus-astartes/falchion",
+    "args": {
+      "unitId": "falchion",
+      "factionId": "adeptus-astartes"
+    },
+    "expected": {
+      "models": {
+        "Falchion": 1
+      },
+      "counts": {
+        "armoured-tracks": 1,
+        "quad-lascannon": 2,
+        "twin-falchion-volcano-cannon": 1,
+        "twin-heavy-bolter": 1
       }
     }
   },
@@ -2137,6 +2224,22 @@
         "bolt-carbine-grey-hunters": 10,
         "bolt-pistol": 10,
         "chainsword": 10
+      }
+    }
+  },
+  {
+    "name": "adeptus-astartes/hammerfall-bunker",
+    "args": {
+      "unitId": "hammerfall-bunker",
+      "factionId": "adeptus-astartes"
+    },
+    "expected": {
+      "models": {
+        "Hammerfall Bunker": 1
+      },
+      "counts": {
+        "hammerfall-heavy-bolter-array": 1,
+        "hammerfall-missile-launcher": 1
       }
     }
   },
@@ -2488,6 +2591,24 @@
     }
   },
   {
+    "name": "adeptus-astartes/kratos",
+    "args": {
+      "unitId": "kratos",
+      "factionId": "adeptus-astartes"
+    },
+    "expected": {
+      "models": {
+        "Kratos": 1
+      },
+      "counts": {
+        "armoured-tracks": 1,
+        "autocannon": 1,
+        "heavy-bolter-kratos": 4,
+        "kratos-battle-cannon": 1
+      }
+    }
+  },
+  {
     "name": "adeptus-astartes/land-raider",
     "args": {
       "unitId": "land-raider",
@@ -2518,6 +2639,23 @@
         "armoured-tracks": 1,
         "hurricane-bolter-land-raider-crusader": 2,
         "twin-assault-cannon-land-raider-crusader": 1
+      }
+    }
+  },
+  {
+    "name": "adeptus-astartes/land-raider-excelsior",
+    "args": {
+      "unitId": "land-raider-excelsior",
+      "factionId": "adeptus-astartes"
+    },
+    "expected": {
+      "models": {
+        "Land Raider Excelsior": 1
+      },
+      "counts": {
+        "armoured-tracks": 1,
+        "godhammer-lascannon": 2,
+        "grav-cannon": 1
       }
     }
   },
@@ -2787,6 +2925,25 @@
     }
   },
   {
+    "name": "adeptus-astartes/mastodon",
+    "args": {
+      "unitId": "mastodon",
+      "factionId": "adeptus-astartes"
+    },
+    "expected": {
+      "models": {
+        "Mastodon": 1
+      },
+      "counts": {
+        "armoured-tracks": 1,
+        "heavy-flamer-mastodon": 2,
+        "lascannon": 2,
+        "siege-melta-array": 1,
+        "skyreaper-battery": 1
+      }
+    }
+  },
+  {
     "name": "adeptus-astartes/murderfang",
     "args": {
       "unitId": "murderfang",
@@ -2857,6 +3014,40 @@
     }
   },
   {
+    "name": "adeptus-astartes/predator-annihilator",
+    "args": {
+      "unitId": "predator-annihilator",
+      "factionId": "adeptus-astartes"
+    },
+    "expected": {
+      "models": {
+        "Predator Annihilator": 1
+      },
+      "counts": {
+        "armoured-tracks-predator-annihilator": 1,
+        "lascannon": 2,
+        "predator-twin-lascannon": 1
+      }
+    }
+  },
+  {
+    "name": "adeptus-astartes/predator-destructor",
+    "args": {
+      "unitId": "predator-destructor",
+      "factionId": "adeptus-astartes"
+    },
+    "expected": {
+      "models": {
+        "Predator Destructor": 1
+      },
+      "counts": {
+        "armoured-tracks-predator-destructor": 1,
+        "lascannon": 2,
+        "predator-autocannon": 1
+      }
+    }
+  },
+  {
     "name": "adeptus-astartes/ragnar-blackmane",
     "args": {
       "unitId": "ragnar-blackmane",
@@ -2869,6 +3060,23 @@
       "counts": {
         "bolt-pistol-ragnar-blackmane": 1,
         "frostfang": 1
+      }
+    }
+  },
+  {
+    "name": "adeptus-astartes/rapier-carrier",
+    "args": {
+      "unitId": "rapier-carrier",
+      "factionId": "adeptus-astartes"
+    },
+    "expected": {
+      "models": {
+        "Rapier Carrier": 1
+      },
+      "counts": {
+        "armoured-hull-rapier-carrier": 1,
+        "boltgun": 1,
+        "quad-heavy-bolter": 1
       }
     }
   },
@@ -2944,6 +3152,22 @@
     }
   },
   {
+    "name": "adeptus-astartes/razorback",
+    "args": {
+      "unitId": "razorback",
+      "factionId": "adeptus-astartes"
+    },
+    "expected": {
+      "models": {
+        "Razorback": 1
+      },
+      "counts": {
+        "armoured-tracks-razorback": 1,
+        "twin-heavy-bolter": 1
+      }
+    }
+  },
+  {
     "name": "adeptus-astartes/redemptor-dreadnought",
     "args": {
       "unitId": "redemptor-dreadnought",
@@ -2976,6 +3200,22 @@
         "bolt-carbine": 5,
         "monomolecular-combat-knife": 5,
         "special-issue-bolt-pistol-reiver-squad": 5
+      }
+    }
+  },
+  {
+    "name": "adeptus-astartes/relic-razorback",
+    "args": {
+      "unitId": "relic-razorback",
+      "factionId": "adeptus-astartes"
+    },
+    "expected": {
+      "models": {
+        "Relic Razorback": 1
+      },
+      "counts": {
+        "armoured-tracks-relic-razorback": 1,
+        "twin-heavy-bolter": 1
       }
     }
   },
@@ -3068,6 +3308,22 @@
       "counts": {
         "armoured-tracks-rhino": 1,
         "storm-bolter-rhino": 1
+      }
+    }
+  },
+  {
+    "name": "adeptus-astartes/rhino-primaris",
+    "args": {
+      "unitId": "rhino-primaris",
+      "factionId": "adeptus-astartes"
+    },
+    "expected": {
+      "models": {
+        "Rhino Primaris": 1
+      },
+      "counts": {
+        "armoured-tracks-rhino-primaris": 1,
+        "twin-plasma-gun": 1
       }
     }
   },
@@ -3174,6 +3430,25 @@
     }
   },
   {
+    "name": "adeptus-astartes/scout-bike-squad",
+    "args": {
+      "unitId": "scout-bike-squad",
+      "factionId": "adeptus-astartes"
+    },
+    "expected": {
+      "models": {
+        "Scout Biker": 2,
+        "Scout Biker Sergeant": 1
+      },
+      "counts": {
+        "bolt-pistol": 3,
+        "combat-knife": 3,
+        "shotgun": 3,
+        "twin-boltgun": 3
+      }
+    }
+  },
+  {
     "name": "adeptus-astartes/scout-squad",
     "args": {
       "unitId": "scout-squad",
@@ -3188,6 +3463,23 @@
         "bolt-pistol-scout-squad": 5,
         "boltgun-scout-squad": 5,
         "combat-knife-scout-squad": 5
+      }
+    }
+  },
+  {
+    "name": "adeptus-astartes/sicaran",
+    "args": {
+      "unitId": "sicaran",
+      "factionId": "adeptus-astartes"
+    },
+    "expected": {
+      "models": {
+        "Sicaran": 1
+      },
+      "counts": {
+        "armoured-tracks": 1,
+        "heavy-bolter-sicaran": 1,
+        "herakles-pattern-autocannon": 1
       }
     }
   },
@@ -3290,6 +3582,59 @@
     }
   },
   {
+    "name": "adeptus-astartes/stormhawk-interceptor",
+    "args": {
+      "unitId": "stormhawk-interceptor",
+      "factionId": "adeptus-astartes"
+    },
+    "expected": {
+      "models": {
+        "Stormhawk Interceptor": 1
+      },
+      "counts": {
+        "armoured-hull": 1,
+        "las-talon": 1,
+        "skyhammer-missile-launcher": 1,
+        "twin-assault-cannon": 1
+      }
+    }
+  },
+  {
+    "name": "adeptus-astartes/stormraven-gunship",
+    "args": {
+      "unitId": "stormraven-gunship",
+      "factionId": "adeptus-astartes"
+    },
+    "expected": {
+      "models": {
+        "Stormraven Gunship": 1
+      },
+      "counts": {
+        "armoured-hull-stormraven-gunship": 1,
+        "stormstrike-missile-launcher": 2,
+        "twin-assault-cannon": 1,
+        "typhoon-missile-launcher": 1
+      }
+    }
+  },
+  {
+    "name": "adeptus-astartes/stormtalon-gunship",
+    "args": {
+      "unitId": "stormtalon-gunship",
+      "factionId": "adeptus-astartes"
+    },
+    "expected": {
+      "models": {
+        "Stormtalon Gunship": 1
+      },
+      "counts": {
+        "armoured-hull": 1,
+        "skyhammer-missile-launcher-stormtalon-gunship": 1,
+        "twin-assault-cannon": 1
+      }
+    }
+  },
+  {
     "name": "adeptus-astartes/suboden-khan",
     "args": {
       "unitId": "suboden-khan",
@@ -3344,6 +3689,38 @@
     }
   },
   {
+    "name": "adeptus-astartes/tarantula-air-defence-battery",
+    "args": {
+      "unitId": "tarantula-air-defence-battery",
+      "factionId": "adeptus-astartes"
+    },
+    "expected": {
+      "models": {
+        "Tarantula Air Defence Battery": 1
+      },
+      "counts": {
+        "armoured-hull-tarantula-air-defence-battery": 1,
+        "tarantula-air-defence-missiles": 1
+      }
+    }
+  },
+  {
+    "name": "adeptus-astartes/tarantula-sentry-battery",
+    "args": {
+      "unitId": "tarantula-sentry-battery",
+      "factionId": "adeptus-astartes"
+    },
+    "expected": {
+      "models": {
+        "Tarantula Sentry Battery": 1
+      },
+      "counts": {
+        "armoured-hull-tarantula-sentry-battery": 1,
+        "twin-heavy-bolter-tarantula-sentry-battery": 1
+      }
+    }
+  },
+  {
     "name": "adeptus-astartes/techmarine",
     "args": {
       "unitId": "techmarine",
@@ -3390,6 +3767,23 @@
       "counts": {
         "power-fist-terminator-squad": 5,
         "storm-bolter-terminator-squad": 5
+      }
+    }
+  },
+  {
+    "name": "adeptus-astartes/terrax-pattern-termite",
+    "args": {
+      "unitId": "terrax-pattern-termite",
+      "factionId": "adeptus-astartes"
+    },
+    "expected": {
+      "models": {
+        "Terrax-pattern Termite": 1
+      },
+      "counts": {
+        "combi-weapon-terrax-pattern-termite": 2,
+        "termite-drill": 1,
+        "terrax-melta-cutter": 1
       }
     }
   },
@@ -3462,6 +3856,22 @@
     }
   },
   {
+    "name": "adeptus-astartes/typhon",
+    "args": {
+      "unitId": "typhon",
+      "factionId": "adeptus-astartes"
+    },
+    "expected": {
+      "models": {
+        "Typhon": 1
+      },
+      "counts": {
+        "armoured-tracks": 1,
+        "dreadhammer-siege-cannon": 1
+      }
+    }
+  },
+  {
     "name": "adeptus-astartes/ulrik-the-slayer",
     "args": {
       "unitId": "ulrik-the-slayer",
@@ -3474,6 +3884,23 @@
       "counts": {
         "artificer-crozius-arcanum": 1,
         "plasma-pistol": 1
+      }
+    }
+  },
+  {
+    "name": "adeptus-astartes/vanguard-veteran-squad",
+    "args": {
+      "unitId": "vanguard-veteran-squad",
+      "factionId": "adeptus-astartes"
+    },
+    "expected": {
+      "models": {
+        "Vanguard Veteran": 4,
+        "Vanguard Veteran Sergeant": 1
+      },
+      "counts": {
+        "bolt-pistol": 5,
+        "heirloom-weapon": 5
       }
     }
   },
@@ -3581,6 +4008,22 @@
         "blades-of-honour": 1,
         "master-crafted-bolt-carbine": 2,
         "master-crafted-power-weapon-victrix-honour-guard": 2
+      }
+    }
+  },
+  {
+    "name": "adeptus-astartes/vindicator",
+    "args": {
+      "unitId": "vindicator",
+      "factionId": "adeptus-astartes"
+    },
+    "expected": {
+      "models": {
+        "Vindicator": 1
+      },
+      "counts": {
+        "armoured-tracks-vindicator": 1,
+        "demolisher-cannon": 1
       }
     }
   },
@@ -3731,6 +4174,22 @@
     }
   },
   {
+    "name": "adeptus-astartes/whirlwind",
+    "args": {
+      "unitId": "whirlwind",
+      "factionId": "adeptus-astartes"
+    },
+    "expected": {
+      "models": {
+        "Whirlwind": 1
+      },
+      "counts": {
+        "armoured-tracks-whirlwind": 1,
+        "whirlwind-vengeance-launcher": 1
+      }
+    }
+  },
+  {
     "name": "adeptus-astartes/wolf-guard-battle-leader",
     "args": {
       "unitId": "wolf-guard-battle-leader",
@@ -3862,6 +4321,21 @@
       "counts": {
         "stormfrag-auto-launcher": 5,
         "thunder-hammer-wulfen-with-storm-shields": 5
+      }
+    }
+  },
+  {
+    "name": "adeptus-custodes/aleya",
+    "args": {
+      "unitId": "aleya",
+      "factionId": "adeptus-custodes"
+    },
+    "expected": {
+      "models": {
+        "Aleya": 1
+      },
+      "counts": {
+        "somnus": 1
       }
     }
   },
@@ -4153,6 +4627,36 @@
     }
   },
   {
+    "name": "adeptus-custodes/custodian-guard-sodality-with-adrasite-spears",
+    "args": {
+      "unitId": "custodian-guard-sodality-with-adrasite-spears",
+      "factionId": "adeptus-custodes"
+    },
+    "expected": {
+      "models": {
+        "Custodian Guard": 3
+      },
+      "counts": {
+        "adrasite-spear": 3
+      }
+    }
+  },
+  {
+    "name": "adeptus-custodes/custodian-guard-sodality-with-pyrithite-spears",
+    "args": {
+      "unitId": "custodian-guard-sodality-with-pyrithite-spears",
+      "factionId": "adeptus-custodes"
+    },
+    "expected": {
+      "models": {
+        "Custodian Guard": 3
+      },
+      "counts": {
+        "pyrithite-spear": 3
+      }
+    }
+  },
+  {
     "name": "adeptus-custodes/custodian-wardens",
     "args": {
       "unitId": "custodian-wardens",
@@ -4298,6 +4802,22 @@
     }
   },
   {
+    "name": "adeptus-custodes/sagittarum-custodians-sodality",
+    "args": {
+      "unitId": "sagittarum-custodians-sodality",
+      "factionId": "adeptus-custodes"
+    },
+    "expected": {
+      "models": {
+        "Sagittarum Custodian": 3
+      },
+      "counts": {
+        "adrastus-bolt-caliver": 3,
+        "misericordia": 3
+      }
+    }
+  },
+  {
     "name": "adeptus-custodes/sentinel-guard-sodality",
     "args": {
       "unitId": "sentinel-guard-sodality",
@@ -4410,6 +4930,21 @@
     }
   },
   {
+    "name": "adeptus-custodes/valerian",
+    "args": {
+      "unitId": "valerian",
+      "factionId": "adeptus-custodes"
+    },
+    "expected": {
+      "models": {
+        "Valerian": 1
+      },
+      "counts": {
+        "gnosis": 1
+      }
+    }
+  },
+  {
     "name": "adeptus-custodes/venatari-with-kinetic-destroyers",
     "args": {
       "unitId": "venatari-with-kinetic-destroyers",
@@ -4437,6 +4972,40 @@
       },
       "counts": {
         "verutum-lance": 3
+      }
+    }
+  },
+  {
+    "name": "adeptus-custodes/venerable-contemptor-dreadnought",
+    "args": {
+      "unitId": "venerable-contemptor-dreadnought",
+      "factionId": "adeptus-custodes"
+    },
+    "expected": {
+      "models": {
+        "Venerable Contemptor Dreadnought": 1
+      },
+      "counts": {
+        "combi-bolter": 1,
+        "contemptor-fist": 1,
+        "multi-melta": 1
+      }
+    }
+  },
+  {
+    "name": "adeptus-custodes/venerable-land-raider",
+    "args": {
+      "unitId": "venerable-land-raider",
+      "factionId": "adeptus-custodes"
+    },
+    "expected": {
+      "models": {
+        "Venerable Land Raider": 1
+      },
+      "counts": {
+        "armoured-tracks-venerable-land-raider": 1,
+        "godhammer-lascannon": 2,
+        "twin-heavy-bolter": 1
       }
     }
   },
@@ -15344,6 +15913,22 @@
     }
   },
   {
+    "name": "orks/big-trakk",
+    "args": {
+      "unitId": "big-trakk",
+      "factionId": "orks"
+    },
+    "expected": {
+      "models": {
+        "Big Trakk": 1
+      },
+      "counts": {
+        "armoured-hull": 1,
+        "big-shoota": 2
+      }
+    }
+  },
+  {
     "name": "orks/bigboss",
     "args": {
       "unitId": "bigboss",
@@ -15409,6 +15994,22 @@
     }
   },
   {
+    "name": "orks/boss-zagstruk",
+    "args": {
+      "unitId": "boss-zagstruk",
+      "factionId": "orks"
+    },
+    "expected": {
+      "models": {
+        "Boss Zagstruk": 1
+      },
+      "counts": {
+        "da-vulchas-klaws-and-choppa": 1,
+        "slugga": 1
+      }
+    }
+  },
+  {
     "name": "orks/boyz",
     "args": {
       "unitId": "boyz",
@@ -15460,6 +16061,25 @@
         "armoured-impact": 1,
         "dual-big-shoota": 1,
         "dual-supa-shoota-burna-bommer": 1
+      }
+    }
+  },
+  {
+    "name": "orks/burna-boyz",
+    "args": {
+      "unitId": "burna-boyz",
+      "factionId": "orks"
+    },
+    "expected": {
+      "models": {
+        "Burna Boy": 4,
+        "Spanner": 1
+      },
+      "counts": {
+        "big-shoota": 1,
+        "burna": 4,
+        "cuttin-flames": 4,
+        "gun-stock-and-fists": 1
       }
     }
   },
@@ -15617,6 +16237,40 @@
     }
   },
   {
+    "name": "orks/grot-mega-tank",
+    "args": {
+      "unitId": "grot-mega-tank",
+      "factionId": "orks"
+    },
+    "expected": {
+      "models": {
+        "Grot Mega-tank": 1
+      },
+      "counts": {
+        "armoured-hull-grot-mega-tank": 1,
+        "dual-big-shoota-grot-mega-tank": 1,
+        "dual-grotzooka": 1,
+        "mega-tank-weapons": 1
+      }
+    }
+  },
+  {
+    "name": "orks/grot-tanks",
+    "args": {
+      "unitId": "grot-tanks",
+      "factionId": "orks"
+    },
+    "expected": {
+      "models": {
+        "Grot Tank": 4
+      },
+      "counts": {
+        "grot-tank-shoota": 4,
+        "ramshackle-hull": 4
+      }
+    }
+  },
+  {
     "name": "orks/gunwagon",
     "args": {
       "unitId": "gunwagon",
@@ -15652,6 +16306,23 @@
     }
   },
   {
+    "name": "orks/kaptin-badrukk",
+    "args": {
+      "unitId": "kaptin-badrukk",
+      "factionId": "orks"
+    },
+    "expected": {
+      "models": {
+        "Kaptin Badrukk": 1
+      },
+      "counts": {
+        "choppa-kaptin-badrukk": 1,
+        "da-rippa": 1,
+        "slugga": 1
+      }
+    }
+  },
+  {
     "name": "orks/kill-rig",
     "args": {
       "unitId": "kill-rig",
@@ -15668,6 +16339,24 @@
         "saw-blades-kill-rig": 1,
         "stikka-kannon": 1,
         "wurrtower": 1
+      }
+    }
+  },
+  {
+    "name": "orks/kill-tank",
+    "args": {
+      "unitId": "kill-tank",
+      "factionId": "orks"
+    },
+    "expected": {
+      "models": {
+        "Kill Tank": 1
+      },
+      "counts": {
+        "crushin-bulk-kill-tank": 1,
+        "dual-big-shoota": 1,
+        "skorcha": 1,
+        "tank-kannon": 1
       }
     }
   },
@@ -15701,6 +16390,57 @@
       "counts": {
         "choppa-kommandos": 10,
         "slugga": 10
+      }
+    }
+  },
+  {
+    "name": "orks/lifta-wagon",
+    "args": {
+      "unitId": "lifta-wagon",
+      "factionId": "orks"
+    },
+    "expected": {
+      "models": {
+        "Lifta Wagon": 1
+      },
+      "counts": {
+        "crushin-bulk": 1,
+        "lifta-droppa": 1
+      }
+    }
+  },
+  {
+    "name": "orks/lootas",
+    "args": {
+      "unitId": "lootas",
+      "factionId": "orks"
+    },
+    "expected": {
+      "models": {
+        "Loota": 4,
+        "Spanner": 1
+      },
+      "counts": {
+        "big-shoota": 1,
+        "deffgun": 4,
+        "gun-stock-and-fists": 5
+      }
+    }
+  },
+  {
+    "name": "orks/mad-dok-grotsnik",
+    "args": {
+      "unitId": "mad-dok-grotsnik",
+      "factionId": "orks"
+    },
+    "expected": {
+      "models": {
+        "Mad Dok Grotsnik": 1
+      },
+      "counts": {
+        "power-klaw-mad-dok-grotsnik": 1,
+        "slugga": 1,
+        "urty-syringe-mad-dok-grotsnik": 1
       }
     }
   },
@@ -15750,6 +16490,19 @@
         "scavenged-shivs-mek-gunz": 1,
         "smasha-gun-mek-gunz": 1
       }
+    }
+  },
+  {
+    "name": "orks/mekboy-workshop",
+    "args": {
+      "unitId": "mekboy-workshop",
+      "factionId": "orks"
+    },
+    "expected": {
+      "models": {
+        "Mekboy Workshop": 1
+      },
+      "counts": {}
     }
   },
   {
@@ -16024,6 +16777,22 @@
       "counts": {
         "big-shoota-warboss-in-mega-armour": 1,
         "uge-choppa": 1
+      }
+    }
+  },
+  {
+    "name": "orks/warboss-on-warbike",
+    "args": {
+      "unitId": "warboss-on-warbike",
+      "factionId": "orks"
+    },
+    "expected": {
+      "models": {
+        "Warboss on Warbike": 1
+      },
+      "counts": {
+        "dual-dakkagun": 1,
+        "killsaw-warboss-on-warbike": 1
       }
     }
   },

@@ -3,8 +3,8 @@
     "name": "Warhammer 40,000 11th Edition",
     "id": "sys-352e-adc2-7639-d610",
     "battleScribeVersion": 2.03,
-    "readme": "Generated from @alpaca-software/40kdc-data 1.6.2. Stat lines and points are numerical facts; ability descriptions are 40kdc's own plain-English summaries, not rules text.",
-    "revision": 10602,
+    "readme": "Generated from @alpaca-software/40kdc-data 1.6.3. Stat lines and points are numerical facts; ability descriptions are 40kdc's own plain-English summaries, not rules text.",
+    "revision": 10603,
     "type": "gameSystem",
     "xmlns": "http://www.battlescribe.net/schema/gameSystemSchema",
     "categoryEntries": [
@@ -452,6 +452,14 @@
         "hidden": false,
         "import": true,
         "targetId": "2f69-9148-45b4-86a8",
+        "type": "selectionEntry"
+      },
+      {
+        "name": "Show Legends",
+        "id": "d382-3263-9c24-2861",
+        "hidden": false,
+        "import": true,
+        "targetId": "9ed-cbf4-bfe5-90bf",
         "type": "selectionEntry"
       }
     ],
@@ -941,6 +949,41 @@
             "import": true,
             "targetId": "eece-6d68-6710-7a7f",
             "type": "selectionEntryGroup"
+          }
+        ]
+      },
+      {
+        "name": "Show Legends",
+        "id": "9ed-cbf4-bfe5-90bf",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "categoryLinks": [
+          {
+            "name": "Configuration",
+            "id": "daf8-4acd-a602-f6cd",
+            "hidden": false,
+            "primary": true,
+            "targetId": "4ac9-fd30-1e3d-b249"
+          }
+        ],
+        "constraints": [
+          {
+            "id": "d8dc-7f26-4264-6487",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "costs": [
+          {
+            "name": "pts",
+            "typeId": "51b2-306e-1021-d207",
+            "value": 0
           }
         ]
       }

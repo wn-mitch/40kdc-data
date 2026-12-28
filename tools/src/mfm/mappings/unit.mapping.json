@@ -1191,8 +1191,12 @@
       ],
       "transforms": [
         {
-          "symbol": "tools/src/mfm/legends-cull.ts#runLegendsCull",
-          "operation": "Cull or stamp Legends entities according to datasheet and publication state."
+          "symbol": "tools/src/mfm/seed-units.ts#buildSeedUnit",
+          "operation": "Stamp a seeded unit with its datasheet's Legends state."
+        },
+        {
+          "symbol": "tools/src/mfm/legends-cull.ts#runCull",
+          "operation": "Cull units no dump datasheet prints, counting a Legends datasheet a live one shadows as absent."
         }
       ],
       "filters": [],

@@ -14,17 +14,17 @@
       }
     },
     "unit": {
-      "entities": 1122,
-      "with_external_refs": 1122,
+      "entities": 1168,
+      "with_external_refs": 1168,
       "covered_entities_by_namespace": {
         "bsdata": 961,
         "game-datacards": 961,
-        "mfm": 1122
+        "mfm": 1168
       },
       "references_by_namespace": {
         "bsdata": 1018,
         "game-datacards": 961,
-        "mfm": 1127
+        "mfm": 1173
       }
     },
     "detachment": {
@@ -62,25 +62,25 @@
       }
     },
     "weapon": {
-      "entities": 3705,
-      "with_external_refs": 3626,
+      "entities": 3835,
+      "with_external_refs": 3759,
       "covered_entities_by_namespace": {
-        "bsdata": 2928,
-        "mfm": 3609
+        "bsdata": 2985,
+        "mfm": 3742
       },
       "references_by_namespace": {
-        "bsdata": 3791,
-        "mfm": 5356
+        "bsdata": 3931,
+        "mfm": 5913
       }
     },
     "wargear": {
-      "entities": 203,
-      "with_external_refs": 150,
+      "entities": 204,
+      "with_external_refs": 151,
       "covered_entities_by_namespace": {
-        "mfm": 150
+        "mfm": 151
       },
       "references_by_namespace": {
-        "mfm": 180
+        "mfm": 181
       }
     }
   },
@@ -118,6 +118,11 @@
         {
           "entity_type": "weapon",
           "id": "power-weapon-deathwing-terminator-squad",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "power-weapon-scout-bike-squad",
           "faction_id": "adeptus-astartes"
         }
       ]
@@ -209,6 +214,22 @@
     },
     {
       "namespace": "bsdata",
+      "id": "14e-7f95-331e-8d6c",
+      "targets": [
+        {
+          "entity_type": "weapon",
+          "id": "urty-syringe",
+          "faction_id": "orks"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "urty-syringe-mad-dok-grotsnik",
+          "faction_id": "orks"
+        }
+      ]
+    },
+    {
+      "namespace": "bsdata",
       "id": "1504-4096-b992-65c3",
       "targets": [
         {
@@ -271,6 +292,22 @@
           "entity_type": "weapon",
           "id": "bolt-pistol-vow-sworn-crusader-squad",
           "faction_id": "adeptus-astartes"
+        }
+      ]
+    },
+    {
+      "namespace": "bsdata",
+      "id": "16b8-c9e4-cf9-cf5",
+      "targets": [
+        {
+          "entity_type": "weapon",
+          "id": "lobba",
+          "faction_id": "orks"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "lobba-kill-tank",
+          "faction_id": "orks"
         }
       ]
     },
@@ -434,6 +471,11 @@
         },
         {
           "entity_type": "weapon",
+          "id": "twin-heavy-bolter-tarantula-sentry-battery",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
           "id": "twin-heavy-bolter-thunderhawk-gunship",
           "faction_id": "adeptus-astartes"
         }
@@ -547,6 +589,22 @@
     },
     {
       "namespace": "bsdata",
+      "id": "1ebb-4e0a-9896-734f",
+      "targets": [
+        {
+          "entity_type": "weapon",
+          "id": "armoured-hull",
+          "faction_id": "orks"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-hull-grot-mega-tank",
+          "faction_id": "orks"
+        }
+      ]
+    },
+    {
+      "namespace": "bsdata",
       "id": "1f41-c120-4d44-a3ae",
       "targets": [
         {
@@ -605,6 +663,43 @@
     },
     {
       "namespace": "bsdata",
+      "id": "1fcb-dc8b-d7f0-8867",
+      "targets": [
+        {
+          "entity_type": "weapon",
+          "id": "killsaw",
+          "faction_id": "orks"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "killsaw-warboss-on-warbike",
+          "faction_id": "orks"
+        }
+      ]
+    },
+    {
+      "namespace": "bsdata",
+      "id": "1fcf-a839-4b11-5177",
+      "targets": [
+        {
+          "entity_type": "weapon",
+          "id": "kannon",
+          "faction_id": "orks"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "kannon-big-trakk",
+          "faction_id": "orks"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "kannon-kill-tank",
+          "faction_id": "orks"
+        }
+      ]
+    },
+    {
+      "namespace": "bsdata",
       "id": "2091-913a-2894-0d9f",
       "targets": [
         {
@@ -615,6 +710,11 @@
         {
           "entity_type": "weapon",
           "id": "power-fist-master-zacharial",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "power-fist-scout-bike-squad",
           "faction_id": "adeptus-astartes"
         }
       ]
@@ -648,6 +748,22 @@
           "entity_type": "weapon",
           "id": "power-weapon-claw-of-ascension-atalan-jackals",
           "faction_id": "genestealer-cults"
+        }
+      ]
+    },
+    {
+      "namespace": "bsdata",
+      "id": "2201-5df6-eea7-e216",
+      "targets": [
+        {
+          "entity_type": "weapon",
+          "id": "lobba",
+          "faction_id": "orks"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "lobba-kill-tank",
+          "faction_id": "orks"
         }
       ]
     },
@@ -699,6 +815,26 @@
         },
         {
           "entity_type": "weapon",
+          "id": "combi-weapon-kratos",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "combi-weapon-land-raider-excelsior",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "combi-weapon-scout-bike-squad",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "combi-weapon-terrax-pattern-termite",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
           "id": "combi-weapon-vow-sworn-sword-brethren-squad",
           "faction_id": "adeptus-astartes"
         }
@@ -727,6 +863,67 @@
           "entity_type": "weapon",
           "id": "plasma-pistol-warpsmith",
           "faction_id": "chaos-space-marines"
+        }
+      ]
+    },
+    {
+      "namespace": "bsdata",
+      "id": "2523-36d-531f-9910",
+      "targets": [
+        {
+          "entity_type": "weapon",
+          "id": "hunter-killer-missile",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "hunter-killer-missile-kratos",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "hunter-killer-missile-land-raider-excelsior",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "hunter-killer-missile-predator-annihilator",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "hunter-killer-missile-predator-destructor",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "hunter-killer-missile-razorback",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "hunter-killer-missile-relic-razorback",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "hunter-killer-missile-rhino-primaris",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "hunter-killer-missile-sicaran",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "hunter-killer-missile-vindicator",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "hunter-killer-missile-whirlwind",
+          "faction_id": "adeptus-astartes"
         }
       ]
     },
@@ -848,7 +1045,17 @@
         },
         {
           "entity_type": "weapon",
+          "id": "plasma-pistol-scout-bike-squad",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
           "id": "plasma-pistol-sword-brethren-squad",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "plasma-pistol-vanguard-veteran-squad",
           "faction_id": "adeptus-astartes"
         },
         {
@@ -1171,6 +1378,26 @@
         },
         {
           "entity_type": "weapon",
+          "id": "combi-weapon-kratos",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "combi-weapon-land-raider-excelsior",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "combi-weapon-scout-bike-squad",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "combi-weapon-terrax-pattern-termite",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
           "id": "combi-weapon-vow-sworn-sword-brethren-squad",
           "faction_id": "adeptus-astartes"
         }
@@ -1230,6 +1457,22 @@
           "entity_type": "weapon",
           "id": "assault-cannon-ravenwing-darkshroud",
           "faction_id": "adeptus-astartes"
+        }
+      ]
+    },
+    {
+      "namespace": "bsdata",
+      "id": "2e1d-6e80-e77d-69d9",
+      "targets": [
+        {
+          "entity_type": "weapon",
+          "id": "zzap-gun",
+          "faction_id": "orks"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "zzap-gun-kill-tank",
+          "faction_id": "orks"
         }
       ]
     },
@@ -1827,12 +2070,22 @@
         },
         {
           "entity_type": "weapon",
+          "id": "kustom-mega-blasta-burna-boyz",
+          "faction_id": "orks"
+        },
+        {
+          "entity_type": "weapon",
           "id": "kustom-mega-blasta-deff-dread",
           "faction_id": "orks"
         },
         {
           "entity_type": "weapon",
           "id": "kustom-mega-blasta-deffkoptas",
+          "faction_id": "orks"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "kustom-mega-blasta-lootas",
           "faction_id": "orks"
         }
       ]
@@ -2120,7 +2373,32 @@
         },
         {
           "entity_type": "weapon",
+          "id": "rokkit-launcha-burna-boyz",
+          "faction_id": "orks"
+        },
+        {
+          "entity_type": "weapon",
           "id": "rokkit-launcha-deffkoptas",
+          "faction_id": "orks"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "rokkit-launcha-grot-tanks",
+          "faction_id": "orks"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "rokkit-launcha-kill-tank",
+          "faction_id": "orks"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "rokkit-launcha-lifta-wagon",
+          "faction_id": "orks"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "rokkit-launcha-lootas",
           "faction_id": "orks"
         },
         {
@@ -2236,6 +2514,11 @@
         },
         {
           "entity_type": "weapon",
+          "id": "thunder-hammer-scout-bike-squad",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
           "id": "thunder-hammer-sword-brethren-squad",
           "faction_id": "adeptus-astartes"
         }
@@ -2337,7 +2620,32 @@
         },
         {
           "entity_type": "weapon",
+          "id": "rokkit-launcha-burna-boyz",
+          "faction_id": "orks"
+        },
+        {
+          "entity_type": "weapon",
           "id": "rokkit-launcha-deffkoptas",
+          "faction_id": "orks"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "rokkit-launcha-grot-tanks",
+          "faction_id": "orks"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "rokkit-launcha-kill-tank",
+          "faction_id": "orks"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "rokkit-launcha-lifta-wagon",
+          "faction_id": "orks"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "rokkit-launcha-lootas",
           "faction_id": "orks"
         },
         {
@@ -2405,6 +2713,16 @@
         {
           "entity_type": "weapon",
           "id": "plasma-pistol-sanguinary-spearhead-assault-intercessor-squad",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "plasma-pistol-scout-bike-squad",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "plasma-pistol-vanguard-veteran-squad",
           "faction_id": "adeptus-astartes"
         },
         {
@@ -2484,6 +2802,11 @@
         {
           "entity_type": "weapon",
           "id": "power-weapon-deathwing-terminator-squad",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "power-weapon-scout-bike-squad",
           "faction_id": "adeptus-astartes"
         }
       ]
@@ -2670,6 +2993,11 @@
           "entity_type": "weapon",
           "id": "power-weapon-deathwing-terminator-squad",
           "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "power-weapon-scout-bike-squad",
+          "faction_id": "adeptus-astartes"
         }
       ]
     },
@@ -2746,6 +3074,11 @@
         },
         {
           "entity_type": "weapon",
+          "id": "heavy-flamer-cerberus",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
           "id": "heavy-flamer-damned-legionnaires",
           "faction_id": "adeptus-astartes"
         },
@@ -2761,7 +3094,37 @@
         },
         {
           "entity_type": "weapon",
+          "id": "heavy-flamer-dreadnought",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "heavy-flamer-falchion",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "heavy-flamer-kratos",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "heavy-flamer-mastodon",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
           "id": "heavy-flamer-murderfang",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "heavy-flamer-terrax-pattern-termite",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "heavy-flamer-typhon",
           "faction_id": "adeptus-astartes"
         },
         {
@@ -3660,6 +4023,22 @@
     },
     {
       "namespace": "bsdata",
+      "id": "6e83-f3e5-e2cf-922e",
+      "targets": [
+        {
+          "entity_type": "weapon",
+          "id": "armoured-tracks",
+          "faction_id": "adeptus-custodes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-tracks-venerable-land-raider",
+          "faction_id": "adeptus-custodes"
+        }
+      ]
+    },
+    {
+      "namespace": "bsdata",
       "id": "6f4d-ecbf-e3e2-4252",
       "targets": [
         {
@@ -3842,12 +4221,22 @@
         },
         {
           "entity_type": "weapon",
+          "id": "kustom-mega-blasta-burna-boyz",
+          "faction_id": "orks"
+        },
+        {
+          "entity_type": "weapon",
           "id": "kustom-mega-blasta-deff-dread",
           "faction_id": "orks"
         },
         {
           "entity_type": "weapon",
           "id": "kustom-mega-blasta-deffkoptas",
+          "faction_id": "orks"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "kustom-mega-blasta-lootas",
           "faction_id": "orks"
         }
       ]
@@ -3921,6 +4310,16 @@
         {
           "entity_type": "weapon",
           "id": "plasma-pistol-sanguinary-spearhead-assault-intercessor-squad",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "plasma-pistol-scout-bike-squad",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "plasma-pistol-vanguard-veteran-squad",
           "faction_id": "adeptus-astartes"
         },
         {
@@ -4138,6 +4537,22 @@
     },
     {
       "namespace": "bsdata",
+      "id": "7da1-5006-14ad-879",
+      "targets": [
+        {
+          "entity_type": "weapon",
+          "id": "killsaw",
+          "faction_id": "orks"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "killsaw-warboss-on-warbike",
+          "faction_id": "orks"
+        }
+      ]
+    },
+    {
+      "namespace": "bsdata",
       "id": "7dac-8874-cc2a-0773",
       "targets": [
         {
@@ -4219,6 +4634,11 @@
         },
         {
           "entity_type": "weapon",
+          "id": "rokkit-launcha-burna-boyz",
+          "faction_id": "orks"
+        },
+        {
+          "entity_type": "weapon",
           "id": "rokkit-launcha-deff-dread",
           "faction_id": "orks"
         },
@@ -4234,7 +4654,27 @@
         },
         {
           "entity_type": "weapon",
+          "id": "rokkit-launcha-grot-tanks",
+          "faction_id": "orks"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "rokkit-launcha-kill-tank",
+          "faction_id": "orks"
+        },
+        {
+          "entity_type": "weapon",
           "id": "rokkit-launcha-kommandos",
+          "faction_id": "orks"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "rokkit-launcha-lifta-wagon",
+          "faction_id": "orks"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "rokkit-launcha-lootas",
           "faction_id": "orks"
         },
         {
@@ -4583,6 +5023,43 @@
     },
     {
       "namespace": "bsdata",
+      "id": "88c9-f670-c69c-1cdb",
+      "targets": [
+        {
+          "entity_type": "weapon",
+          "id": "storm-bolter",
+          "faction_id": "adeptus-custodes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "storm-bolter-venerable-land-raider",
+          "faction_id": "adeptus-custodes"
+        }
+      ]
+    },
+    {
+      "namespace": "bsdata",
+      "id": "89b2-c3b0-388b-e03a",
+      "targets": [
+        {
+          "entity_type": "weapon",
+          "id": "kannon",
+          "faction_id": "orks"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "kannon-big-trakk",
+          "faction_id": "orks"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "kannon-kill-tank",
+          "faction_id": "orks"
+        }
+      ]
+    },
+    {
+      "namespace": "bsdata",
       "id": "8a20-8c22-9f1a-bfdc",
       "targets": [
         {
@@ -4618,7 +5095,32 @@
         },
         {
           "entity_type": "weapon",
+          "id": "rokkit-launcha-burna-boyz",
+          "faction_id": "orks"
+        },
+        {
+          "entity_type": "weapon",
           "id": "rokkit-launcha-deffkoptas",
+          "faction_id": "orks"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "rokkit-launcha-grot-tanks",
+          "faction_id": "orks"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "rokkit-launcha-kill-tank",
+          "faction_id": "orks"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "rokkit-launcha-lifta-wagon",
+          "faction_id": "orks"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "rokkit-launcha-lootas",
           "faction_id": "orks"
         },
         {
@@ -4692,6 +5194,27 @@
         {
           "entity_type": "weapon",
           "id": "killsaw-mek",
+          "faction_id": "orks"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "killsaw-warboss-on-warbike",
+          "faction_id": "orks"
+        }
+      ]
+    },
+    {
+      "namespace": "bsdata",
+      "id": "8d14-e9c0-ad28-fa20",
+      "targets": [
+        {
+          "entity_type": "weapon",
+          "id": "supa-kannon",
+          "faction_id": "orks"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "supa-kannon-big-trakk",
           "faction_id": "orks"
         }
       ]
@@ -4891,6 +5414,11 @@
         {
           "entity_type": "weapon",
           "id": "thunder-hammer",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "thunder-hammer-scout-bike-squad",
           "faction_id": "adeptus-astartes"
         },
         {
@@ -5144,6 +5672,37 @@
     },
     {
       "namespace": "bsdata",
+      "id": "9a9f-9447-f5be-e51d",
+      "targets": [
+        {
+          "entity_type": "weapon",
+          "id": "armoured-hull",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-hull-rapier-carrier",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-hull-stormraven-gunship",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-hull-tarantula-air-defence-battery",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-hull-tarantula-sentry-battery",
+          "faction_id": "adeptus-astartes"
+        }
+      ]
+    },
+    {
+      "namespace": "bsdata",
       "id": "9b84-fb40-64b2-6738",
       "targets": [
         {
@@ -5316,6 +5875,16 @@
         },
         {
           "entity_type": "weapon",
+          "id": "plasma-pistol-scout-bike-squad",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "plasma-pistol-vanguard-veteran-squad",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
           "id": "plasma-pistol-vow-sworn-sword-brethren-squad",
           "faction_id": "adeptus-astartes"
         }
@@ -5371,6 +5940,22 @@
           "entity_type": "weapon",
           "id": "bolt-pistol-red-corsairs-reave-captain",
           "faction_id": "chaos-space-marines"
+        }
+      ]
+    },
+    {
+      "namespace": "bsdata",
+      "id": "a1d5-fc81-d4ef-d6c3",
+      "targets": [
+        {
+          "entity_type": "weapon",
+          "id": "skyhammer-missile-launcher",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "skyhammer-missile-launcher-stormtalon-gunship",
+          "faction_id": "adeptus-astartes"
         }
       ]
     },
@@ -5512,6 +6097,11 @@
           "entity_type": "weapon",
           "id": "killsaw-meganobz",
           "faction_id": "orks"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "killsaw-warboss-on-warbike",
+          "faction_id": "orks"
         }
       ]
     },
@@ -5557,6 +6147,11 @@
         },
         {
           "entity_type": "weapon",
+          "id": "thunder-hammer-scout-bike-squad",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
           "id": "thunder-hammer-sword-brethren-squad",
           "faction_id": "adeptus-astartes"
         }
@@ -5591,6 +6186,37 @@
           "entity_type": "weapon",
           "id": "sulphur-breath-purge-corps-serberys-sulphurhounds",
           "faction_id": "adeptus-mechanicus"
+        }
+      ]
+    },
+    {
+      "namespace": "bsdata",
+      "id": "a879-624d-42ab-2b43",
+      "targets": [
+        {
+          "entity_type": "weapon",
+          "id": "armoured-hull",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-hull-rapier-carrier",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-hull-stormraven-gunship",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-hull-tarantula-air-defence-battery",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-hull-tarantula-sentry-battery",
+          "faction_id": "adeptus-astartes"
         }
       ]
     },
@@ -5754,6 +6380,37 @@
           "entity_type": "weapon",
           "id": "kombi-weapon-big-mek-in-mega-armour",
           "faction_id": "orks"
+        }
+      ]
+    },
+    {
+      "namespace": "bsdata",
+      "id": "ac7-5c12-7450-c36d",
+      "targets": [
+        {
+          "entity_type": "weapon",
+          "id": "armoured-hull",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-hull-rapier-carrier",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-hull-stormraven-gunship",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-hull-tarantula-air-defence-battery",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-hull-tarantula-sentry-battery",
+          "faction_id": "adeptus-astartes"
         }
       ]
     },
@@ -6164,6 +6821,11 @@
         },
         {
           "entity_type": "weapon",
+          "id": "heavy-flamer-cerberus",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
           "id": "heavy-flamer-damned-legionnaires",
           "faction_id": "adeptus-astartes"
         },
@@ -6179,7 +6841,37 @@
         },
         {
           "entity_type": "weapon",
+          "id": "heavy-flamer-dreadnought",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "heavy-flamer-falchion",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "heavy-flamer-kratos",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "heavy-flamer-mastodon",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
           "id": "heavy-flamer-murderfang",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "heavy-flamer-terrax-pattern-termite",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "heavy-flamer-typhon",
           "faction_id": "adeptus-astartes"
         },
         {
@@ -6260,6 +6952,11 @@
           "entity_type": "weapon",
           "id": "power-weapon-deathwing-terminator-squad",
           "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "power-weapon-scout-bike-squad",
+          "faction_id": "adeptus-astartes"
         }
       ]
     },
@@ -6290,7 +6987,17 @@
         },
         {
           "entity_type": "weapon",
+          "id": "kannon-big-trakk",
+          "faction_id": "orks"
+        },
+        {
+          "entity_type": "weapon",
           "id": "kannon-gargantuan-squiggoth",
+          "faction_id": "orks"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "kannon-kill-tank",
           "faction_id": "orks"
         }
       ]
@@ -6617,6 +7324,11 @@
           "entity_type": "weapon",
           "id": "power-fist-master-zacharial",
           "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "power-fist-scout-bike-squad",
+          "faction_id": "adeptus-astartes"
         }
       ]
     },
@@ -6649,6 +7361,22 @@
           "entity_type": "weapon",
           "id": "armoured-hull-sudden-dawn-cadre-devilfish",
           "faction_id": "tau-empire"
+        }
+      ]
+    },
+    {
+      "namespace": "bsdata",
+      "id": "c20a-6327-4743-4114",
+      "targets": [
+        {
+          "entity_type": "weapon",
+          "id": "armoured-hull",
+          "faction_id": "orks"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-hull-grot-mega-tank",
+          "faction_id": "orks"
         }
       ]
     },
@@ -6796,6 +7524,11 @@
           "entity_type": "weapon",
           "id": "power-weapon-deathwing-terminator-squad",
           "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "power-weapon-scout-bike-squad",
+          "faction_id": "adeptus-astartes"
         }
       ]
     },
@@ -6863,6 +7596,11 @@
         {
           "entity_type": "weapon",
           "id": "power-fist-master-zacharial",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "power-fist-scout-bike-squad",
           "faction_id": "adeptus-astartes"
         }
       ]
@@ -7192,6 +7930,11 @@
         },
         {
           "entity_type": "weapon",
+          "id": "twin-heavy-bolter-tarantula-sentry-battery",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
           "id": "twin-heavy-bolter-thunderhawk-gunship",
           "faction_id": "adeptus-astartes"
         }
@@ -7382,6 +8125,16 @@
           "entity_type": "weapon",
           "id": "inferno-pistol-sanguinary-guard",
           "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "inferno-pistol-scout-bike-squad",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "inferno-pistol-vanguard-veteran-squad",
+          "faction_id": "adeptus-astartes"
         }
       ]
     },
@@ -7443,6 +8196,16 @@
         {
           "entity_type": "weapon",
           "id": "plasma-pistol-sanguinary-spearhead-assault-intercessor-squad",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "plasma-pistol-scout-bike-squad",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "plasma-pistol-vanguard-veteran-squad",
           "faction_id": "adeptus-astartes"
         },
         {
@@ -7581,6 +8344,22 @@
           "entity_type": "weapon",
           "id": "plasma-pistol-tormentors",
           "faction_id": "emperors-children"
+        }
+      ]
+    },
+    {
+      "namespace": "bsdata",
+      "id": "e2e9-d6e3-7d7d-76ae",
+      "targets": [
+        {
+          "entity_type": "weapon",
+          "id": "supa-kannon",
+          "faction_id": "orks"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "supa-kannon-big-trakk",
+          "faction_id": "orks"
         }
       ]
     },
@@ -7800,6 +8579,11 @@
           "entity_type": "weapon",
           "id": "power-weapon-deathwing-terminator-squad",
           "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "power-weapon-scout-bike-squad",
+          "faction_id": "adeptus-astartes"
         }
       ]
     },
@@ -7832,6 +8616,47 @@
           "entity_type": "weapon",
           "id": "power-sword-tormentors",
           "faction_id": "emperors-children"
+        }
+      ]
+    },
+    {
+      "namespace": "bsdata",
+      "id": "eaa5-a41b-9e59-a5f3",
+      "targets": [
+        {
+          "entity_type": "weapon",
+          "id": "armoured-tracks",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-tracks-predator-annihilator",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-tracks-predator-destructor",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-tracks-relic-razorback",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-tracks-rhino-primaris",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-tracks-vindicator",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-tracks-whirlwind",
+          "faction_id": "adeptus-astartes"
         }
       ]
     },
@@ -7913,6 +8738,11 @@
         {
           "entity_type": "weapon",
           "id": "power-fist-master-zacharial",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "power-fist-scout-bike-squad",
           "faction_id": "adeptus-astartes"
         }
       ]
@@ -8018,6 +8848,11 @@
         {
           "entity_type": "weapon",
           "id": "power-weapon-deathwing-terminator-squad",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "power-weapon-scout-bike-squad",
           "faction_id": "adeptus-astartes"
         }
       ]
@@ -8169,6 +9004,11 @@
         },
         {
           "entity_type": "weapon",
+          "id": "twin-heavy-bolter-tarantula-sentry-battery",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
           "id": "twin-heavy-bolter-thunderhawk-gunship",
           "faction_id": "adeptus-astartes"
         }
@@ -8187,6 +9027,22 @@
           "entity_type": "weapon",
           "id": "hideous-mutations-possessed",
           "faction_id": "chaos-space-marines"
+        }
+      ]
+    },
+    {
+      "namespace": "bsdata",
+      "id": "f2b6-081e-9852-f9b9",
+      "targets": [
+        {
+          "entity_type": "weapon",
+          "id": "killsaw",
+          "faction_id": "orks"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "killsaw-warboss-on-warbike",
+          "faction_id": "orks"
         }
       ]
     },
@@ -8233,6 +9089,37 @@
     },
     {
       "namespace": "bsdata",
+      "id": "f483-c541-62c8-5a49",
+      "targets": [
+        {
+          "entity_type": "weapon",
+          "id": "armoured-hull",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-hull-rapier-carrier",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-hull-stormraven-gunship",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-hull-tarantula-air-defence-battery",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-hull-tarantula-sentry-battery",
+          "faction_id": "adeptus-astartes"
+        }
+      ]
+    },
+    {
+      "namespace": "bsdata",
       "id": "f550-9922-c96a-805f",
       "targets": [
         {
@@ -8249,6 +9136,22 @@
           "entity_type": "weapon",
           "id": "shuriken-pistol-spiritseer",
           "faction_id": "aeldari"
+        }
+      ]
+    },
+    {
+      "namespace": "bsdata",
+      "id": "f587-96e-8972-71a2",
+      "targets": [
+        {
+          "entity_type": "weapon",
+          "id": "zzap-gun",
+          "faction_id": "orks"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "zzap-gun-kill-tank",
+          "faction_id": "orks"
         }
       ]
     },
@@ -8352,6 +9255,11 @@
         },
         {
           "entity_type": "weapon",
+          "id": "heavy-flamer-cerberus",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
           "id": "heavy-flamer-damned-legionnaires",
           "faction_id": "adeptus-astartes"
         },
@@ -8367,7 +9275,37 @@
         },
         {
           "entity_type": "weapon",
+          "id": "heavy-flamer-dreadnought",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "heavy-flamer-falchion",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "heavy-flamer-kratos",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "heavy-flamer-mastodon",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
           "id": "heavy-flamer-murderfang",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "heavy-flamer-terrax-pattern-termite",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "heavy-flamer-typhon",
           "faction_id": "adeptus-astartes"
         },
         {
@@ -8448,6 +9386,11 @@
           "entity_type": "weapon",
           "id": "power-fist-master-zacharial",
           "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "power-fist-scout-bike-squad",
+          "faction_id": "adeptus-astartes"
         }
       ]
     },
@@ -8517,6 +9460,22 @@
           "entity_type": "weapon",
           "id": "autoch-pattern-bolt-pistol-bane-slayers-bulwark-hearthkyn-warriors",
           "faction_id": "leagues-of-votann"
+        }
+      ]
+    },
+    {
+      "namespace": "bsdata",
+      "id": "fda-8994-d709-20ff",
+      "targets": [
+        {
+          "entity_type": "weapon",
+          "id": "zzap-gun",
+          "faction_id": "orks"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "zzap-gun-kill-tank",
+          "faction_id": "orks"
         }
       ]
     },
@@ -8631,6 +9590,11 @@
         {
           "entity_type": "weapon",
           "id": "power-fist-master-zacharial",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "power-fist-scout-bike-squad",
           "faction_id": "adeptus-astartes"
         }
       ]
@@ -9359,6 +10323,16 @@
         },
         {
           "entity_type": "weapon",
+          "id": "plasma-pistol-scout-bike-squad",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "plasma-pistol-vanguard-veteran-squad",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
           "id": "plasma-pistol-vow-sworn-sword-brethren-squad",
           "faction_id": "adeptus-astartes"
         }
@@ -9382,6 +10356,38 @@
           "entity_type": "weapon",
           "id": "twin-assault-cannon",
           "faction_id": "grey-knights"
+        }
+      ]
+    },
+    {
+      "namespace": "mfm",
+      "id": "0141da71-8e71-44ae-93b9-054b978f8e7d",
+      "targets": [
+        {
+          "entity_type": "weapon",
+          "id": "zzap-gun",
+          "faction_id": "orks"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "zzap-gun-kill-tank",
+          "faction_id": "orks"
+        }
+      ]
+    },
+    {
+      "namespace": "mfm",
+      "id": "01c49bf1-12c3-475a-9ee1-6dd3dcd04df1",
+      "targets": [
+        {
+          "entity_type": "weapon",
+          "id": "lobba",
+          "faction_id": "orks"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "lobba-kill-tank",
+          "faction_id": "orks"
         }
       ]
     },
@@ -9518,6 +10524,47 @@
           "entity_type": "weapon",
           "id": "hexrifle-coven-of-agonies-wracks",
           "faction_id": "drukhari"
+        }
+      ]
+    },
+    {
+      "namespace": "mfm",
+      "id": "04af305e-e6aa-4340-9081-804284d429b0",
+      "targets": [
+        {
+          "entity_type": "weapon",
+          "id": "armoured-tracks",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-tracks-predator-annihilator",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-tracks-predator-destructor",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-tracks-relic-razorback",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-tracks-rhino-primaris",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-tracks-vindicator",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-tracks-whirlwind",
+          "faction_id": "adeptus-astartes"
         }
       ]
     },
@@ -9778,6 +10825,11 @@
         {
           "entity_type": "weapon",
           "id": "power-fist-master-zacharial",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "power-fist-scout-bike-squad",
           "faction_id": "adeptus-astartes"
         }
       ]
@@ -11100,6 +12152,27 @@
     },
     {
       "namespace": "mfm",
+      "id": "147252ec-4614-4d8f-8038-628f2a78cd0a",
+      "targets": [
+        {
+          "entity_type": "weapon",
+          "id": "kustom-mega-blasta",
+          "faction_id": "orks"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "kustom-mega-blasta-burna-boyz",
+          "faction_id": "orks"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "kustom-mega-blasta-lootas",
+          "faction_id": "orks"
+        }
+      ]
+    },
+    {
+      "namespace": "mfm",
       "id": "14b5f012-f758-412b-97a9-d0375b9aecb2",
       "targets": [
         {
@@ -11297,7 +12370,63 @@
         },
         {
           "entity_type": "weapon",
+          "id": "storm-bolter-venerable-land-raider",
+          "faction_id": "adeptus-custodes"
+        },
+        {
+          "entity_type": "weapon",
           "id": "storm-bolter-wulfen-dreadnought",
+          "faction_id": "adeptus-astartes"
+        }
+      ]
+    },
+    {
+      "namespace": "mfm",
+      "id": "164e50c0-6c4c-4193-b075-81fccdc2238d",
+      "targets": [
+        {
+          "entity_type": "weapon",
+          "id": "hunter-killer-missile-kratos",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "hunter-killer-missile-land-raider-excelsior",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "hunter-killer-missile-predator-annihilator",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "hunter-killer-missile-predator-destructor",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "hunter-killer-missile-razorback",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "hunter-killer-missile-relic-razorback",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "hunter-killer-missile-rhino-primaris",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "hunter-killer-missile-vindicator",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "hunter-killer-missile-whirlwind",
           "faction_id": "adeptus-astartes"
         }
       ]
@@ -11335,6 +12464,11 @@
           "entity_type": "weapon",
           "id": "power-fist-master-zacharial",
           "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "power-fist-scout-bike-squad",
+          "faction_id": "adeptus-astartes"
         }
       ]
     },
@@ -11351,6 +12485,22 @@
           "entity_type": "weapon",
           "id": "baleful-devolution-kaaskrek",
           "faction_id": "thousand-sons"
+        }
+      ]
+    },
+    {
+      "namespace": "mfm",
+      "id": "1693907e-dca5-4c1e-93a0-7cce29a5b67b",
+      "targets": [
+        {
+          "entity_type": "weapon",
+          "id": "skyhammer-missile-launcher",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "skyhammer-missile-launcher-stormtalon-gunship",
+          "faction_id": "adeptus-astartes"
         }
       ]
     },
@@ -11433,6 +12583,47 @@
           "entity_type": "weapon",
           "id": "close-combat-weapon-helbrute",
           "faction_id": "death-guard"
+        }
+      ]
+    },
+    {
+      "namespace": "mfm",
+      "id": "17145bae-41b1-429d-bc6d-40954d77afde",
+      "targets": [
+        {
+          "entity_type": "weapon",
+          "id": "armoured-tracks",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-tracks-predator-annihilator",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-tracks-predator-destructor",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-tracks-relic-razorback",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-tracks-rhino-primaris",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-tracks-vindicator",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-tracks-whirlwind",
+          "faction_id": "adeptus-astartes"
         }
       ]
     },
@@ -11735,6 +12926,47 @@
     },
     {
       "namespace": "mfm",
+      "id": "1ab9e8d4-9866-4c63-a21e-aa6acbe22302",
+      "targets": [
+        {
+          "entity_type": "weapon",
+          "id": "heavy-flamer-cerberus",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "heavy-flamer-dreadnought",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "heavy-flamer-falchion",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "heavy-flamer-kratos",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "heavy-flamer-mastodon",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "heavy-flamer-terrax-pattern-termite",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "heavy-flamer-typhon",
+          "faction_id": "adeptus-astartes"
+        }
+      ]
+    },
+    {
+      "namespace": "mfm",
       "id": "1ae96bcf-e738-4a39-8a53-6c37b81980ce",
       "targets": [
         {
@@ -11762,6 +12994,22 @@
           "entity_type": "weapon",
           "id": "magma-cutters-defiler",
           "faction_id": "emperors-children"
+        }
+      ]
+    },
+    {
+      "namespace": "mfm",
+      "id": "1b64ab12-b51d-471d-9222-33ffe8756590",
+      "targets": [
+        {
+          "entity_type": "weapon",
+          "id": "twin-heavy-bolter",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "twin-heavy-bolter-tarantula-sentry-battery",
+          "faction_id": "adeptus-astartes"
         }
       ]
     },
@@ -11825,6 +13073,11 @@
           "entity_type": "weapon",
           "id": "power-weapon-deathwing-terminator-squad",
           "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "power-weapon-scout-bike-squad",
+          "faction_id": "adeptus-astartes"
         }
       ]
     },
@@ -11883,6 +13136,43 @@
     },
     {
       "namespace": "mfm",
+      "id": "1d34880f-76a2-42b7-81a4-97818f5474e4",
+      "targets": [
+        {
+          "entity_type": "weapon",
+          "id": "kannon",
+          "faction_id": "orks"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "kannon-big-trakk",
+          "faction_id": "orks"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "kannon-kill-tank",
+          "faction_id": "orks"
+        }
+      ]
+    },
+    {
+      "namespace": "mfm",
+      "id": "1e3647d5-d65e-45b3-8677-cc997c76ca5d",
+      "targets": [
+        {
+          "entity_type": "weapon",
+          "id": "crushin-bulk",
+          "faction_id": "orks"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "crushin-bulk-kill-tank",
+          "faction_id": "orks"
+        }
+      ]
+    },
+    {
+      "namespace": "mfm",
       "id": "1e9a7039-df38-4623-a37f-28883ad0dd70",
       "targets": [
         {
@@ -11924,6 +13214,11 @@
         {
           "entity_type": "weapon",
           "id": "grenade-launcher-assault-force-intercessor-squad",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "grenade-launcher-scout-bike-squad",
           "faction_id": "adeptus-astartes"
         }
       ]
@@ -12097,6 +13392,27 @@
           "entity_type": "weapon",
           "id": "power-fist-master-zacharial",
           "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "power-fist-scout-bike-squad",
+          "faction_id": "adeptus-astartes"
+        }
+      ]
+    },
+    {
+      "namespace": "mfm",
+      "id": "209a68bb-ec30-4460-8c66-9ea14b09032d",
+      "targets": [
+        {
+          "entity_type": "weapon",
+          "id": "twin-heavy-bolter",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "twin-heavy-bolter-tarantula-sentry-battery",
+          "faction_id": "adeptus-astartes"
         }
       ]
     },
@@ -12207,6 +13523,68 @@
           "entity_type": "weapon",
           "id": "hades-battle-cannon",
           "faction_id": "thousand-sons"
+        }
+      ]
+    },
+    {
+      "namespace": "mfm",
+      "id": "21029311-72f8-48ce-8c1a-5d7a8c4ee9c7",
+      "targets": [
+        {
+          "entity_type": "weapon",
+          "id": "skyhammer-missile-launcher",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "skyhammer-missile-launcher-stormtalon-gunship",
+          "faction_id": "adeptus-astartes"
+        }
+      ]
+    },
+    {
+      "namespace": "mfm",
+      "id": "211c6fe7-3d7c-45fc-9fe8-d6186eceb5eb",
+      "targets": [
+        {
+          "entity_type": "weapon",
+          "id": "heavy-bolter-cerberus",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "heavy-bolter-falchion",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "heavy-bolter-kratos",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "heavy-bolter-mastodon",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "heavy-bolter-predator-annihilator",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "heavy-bolter-predator-destructor",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "heavy-bolter-sicaran",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "heavy-bolter-typhon",
+          "faction_id": "adeptus-astartes"
         }
       ]
     },
@@ -12386,6 +13764,22 @@
     },
     {
       "namespace": "mfm",
+      "id": "24b1f4cc-a519-40ce-b0d3-ecb4187ed0b0",
+      "targets": [
+        {
+          "entity_type": "weapon",
+          "id": "armoured-tracks",
+          "faction_id": "adeptus-custodes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-tracks-venerable-land-raider",
+          "faction_id": "adeptus-custodes"
+        }
+      ]
+    },
+    {
+      "namespace": "mfm",
       "id": "24eb8579-da3e-42b0-93e3-36c84d9a68d2",
       "targets": [
         {
@@ -12401,6 +13795,11 @@
         {
           "entity_type": "weapon",
           "id": "power-weapon-deathwing-terminator-squad",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "power-weapon-scout-bike-squad",
           "faction_id": "adeptus-astartes"
         }
       ]
@@ -12673,6 +14072,11 @@
         {
           "entity_type": "weapon",
           "id": "grenade-launcher-death-company-marines",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "grenade-launcher-scout-bike-squad",
           "faction_id": "adeptus-astartes"
         }
       ]
@@ -13522,6 +14926,16 @@
         },
         {
           "entity_type": "weapon",
+          "id": "plasma-pistol-scout-bike-squad",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "plasma-pistol-vanguard-veteran-squad",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
           "id": "plasma-pistol-vow-sworn-sword-brethren-squad",
           "faction_id": "adeptus-astartes"
         }
@@ -13879,6 +15293,42 @@
     },
     {
       "namespace": "mfm",
+      "id": "331131f0-bc5f-4c39-b857-8cbb8ccc56b7",
+      "targets": [
+        {
+          "entity_type": "weapon",
+          "id": "armoured-tracks-predator-annihilator",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-tracks-predator-destructor",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-tracks-relic-razorback",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-tracks-rhino-primaris",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-tracks-vindicator",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-tracks-whirlwind",
+          "faction_id": "adeptus-astartes"
+        }
+      ]
+    },
+    {
+      "namespace": "mfm",
       "id": "335c1041-3961-4fe2-bd31-a8002b1ca0f0",
       "targets": [
         {
@@ -14097,6 +15547,26 @@
         },
         {
           "entity_type": "weapon",
+          "id": "combi-weapon-kratos",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "combi-weapon-land-raider-excelsior",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "combi-weapon-scout-bike-squad",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "combi-weapon-terrax-pattern-termite",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
           "id": "combi-weapon-vow-sworn-sword-brethren-squad",
           "faction_id": "adeptus-astartes"
         }
@@ -14189,6 +15659,11 @@
         },
         {
           "entity_type": "weapon",
+          "id": "chainsword-scout-bike-squad",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
           "id": "chainsword-vow-sworn-crusader-squad",
           "faction_id": "adeptus-astartes"
         },
@@ -14227,6 +15702,22 @@
     },
     {
       "namespace": "mfm",
+      "id": "37e0e430-fed1-4f67-a2be-d5473cec93fb",
+      "targets": [
+        {
+          "entity_type": "weapon",
+          "id": "supa-kannon",
+          "faction_id": "orks"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "supa-kannon-big-trakk",
+          "faction_id": "orks"
+        }
+      ]
+    },
+    {
+      "namespace": "mfm",
       "id": "386eff79-b35f-43e3-bf06-cf7844452127",
       "targets": [
         {
@@ -14238,6 +15729,48 @@
           "entity_type": "weapon",
           "id": "plasma-pistol-inquisitors-hand-inquisitorial-agents",
           "faction_id": "agents-of-the-imperium"
+        }
+      ]
+    },
+    {
+      "namespace": "mfm",
+      "id": "3876d6a3-bdbe-49c3-b487-39139a82695e",
+      "targets": [
+        {
+          "entity_type": "weapon",
+          "id": "urty-syringe",
+          "faction_id": "orks"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "urty-syringe-mad-dok-grotsnik",
+          "faction_id": "orks"
+        }
+      ]
+    },
+    {
+      "namespace": "mfm",
+      "id": "38bf7b31-186c-4e3e-8bcb-622d402fcf18",
+      "targets": [
+        {
+          "entity_type": "weapon",
+          "id": "combi-weapon-kratos",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "combi-weapon-land-raider-excelsior",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "combi-weapon-scout-bike-squad",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "combi-weapon-terrax-pattern-termite",
+          "faction_id": "adeptus-astartes"
         }
       ]
     },
@@ -14494,11 +16027,37 @@
     },
     {
       "namespace": "mfm",
+      "id": "3c578164-aced-477e-9bf0-a37b157a43c2",
+      "targets": [
+        {
+          "entity_type": "weapon",
+          "id": "power-klaw",
+          "faction_id": "orks"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "power-klaw-mad-dok-grotsnik",
+          "faction_id": "orks"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "power-klaw-warboss-on-warbike",
+          "faction_id": "orks"
+        }
+      ]
+    },
+    {
+      "namespace": "mfm",
       "id": "3cb037e3-9419-4874-95e6-970cef18892e",
       "targets": [
         {
           "entity_type": "weapon",
           "id": "thunder-hammer",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "thunder-hammer-scout-bike-squad",
           "faction_id": "adeptus-astartes"
         },
         {
@@ -14536,6 +16095,22 @@
         {
           "entity_type": "weapon",
           "id": "relic-fist-captain-in-terminator-armour",
+          "faction_id": "adeptus-astartes"
+        }
+      ]
+    },
+    {
+      "namespace": "mfm",
+      "id": "3d9fc741-abe4-403d-a352-169adece05aa",
+      "targets": [
+        {
+          "entity_type": "weapon",
+          "id": "twin-heavy-bolter",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "twin-heavy-bolter-tarantula-sentry-battery",
           "faction_id": "adeptus-astartes"
         }
       ]
@@ -14715,6 +16290,11 @@
         },
         {
           "entity_type": "weapon",
+          "id": "heavy-flamer-cerberus",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
           "id": "heavy-flamer-damned-legionnaires",
           "faction_id": "adeptus-astartes"
         },
@@ -14730,7 +16310,37 @@
         },
         {
           "entity_type": "weapon",
+          "id": "heavy-flamer-dreadnought",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "heavy-flamer-falchion",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "heavy-flamer-kratos",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "heavy-flamer-mastodon",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
           "id": "heavy-flamer-murderfang",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "heavy-flamer-terrax-pattern-termite",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "heavy-flamer-typhon",
           "faction_id": "adeptus-astartes"
         },
         {
@@ -14817,8 +16427,18 @@
         },
         {
           "entity_type": "weapon",
+          "id": "armoured-hull-grot-mega-tank",
+          "faction_id": "orks"
+        },
+        {
+          "entity_type": "weapon",
           "id": "armoured-hull-pallas-grav-attack",
           "faction_id": "adeptus-custodes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-hull-rapier-carrier",
+          "faction_id": "adeptus-astartes"
         },
         {
           "entity_type": "weapon",
@@ -14827,8 +16447,23 @@
         },
         {
           "entity_type": "weapon",
+          "id": "armoured-hull-stormraven-gunship",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
           "id": "armoured-hull-stormtalon-gunship",
           "faction_id": "grey-knights"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-hull-tarantula-air-defence-battery",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-hull-tarantula-sentry-battery",
+          "faction_id": "adeptus-astartes"
         }
       ]
     },
@@ -14844,6 +16479,11 @@
         {
           "entity_type": "weapon",
           "id": "power-fist-master-zacharial",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "power-fist-scout-bike-squad",
           "faction_id": "adeptus-astartes"
         }
       ]
@@ -15557,6 +17197,37 @@
     },
     {
       "namespace": "mfm",
+      "id": "47ce7e16-affe-4c0e-ae78-8f0d8ac99784",
+      "targets": [
+        {
+          "entity_type": "weapon",
+          "id": "armoured-hull",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-hull-rapier-carrier",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-hull-stormraven-gunship",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-hull-tarantula-air-defence-battery",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-hull-tarantula-sentry-battery",
+          "faction_id": "adeptus-astartes"
+        }
+      ]
+    },
+    {
+      "namespace": "mfm",
       "id": "47d9c9f0-5a4c-4719-87a4-2f25e080473b",
       "targets": [
         {
@@ -15799,6 +17470,16 @@
         },
         {
           "entity_type": "weapon",
+          "id": "plasma-pistol-scout-bike-squad",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "plasma-pistol-vanguard-veteran-squad",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
           "id": "plasma-pistol-vow-sworn-sword-brethren-squad",
           "faction_id": "adeptus-astartes"
         }
@@ -15859,6 +17540,11 @@
           "entity_type": "weapon",
           "id": "power-fist-master-zacharial",
           "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "power-fist-scout-bike-squad",
+          "faction_id": "adeptus-astartes"
         }
       ]
     },
@@ -15893,8 +17579,58 @@
         },
         {
           "entity_type": "weapon",
+          "id": "hunter-killer-missile-kratos",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "hunter-killer-missile-land-raider-excelsior",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "hunter-killer-missile-predator-annihilator",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "hunter-killer-missile-predator-destructor",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "hunter-killer-missile-razorback",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "hunter-killer-missile-relic-razorback",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "hunter-killer-missile-rhino-primaris",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "hunter-killer-missile-sicaran",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
           "id": "hunter-killer-missile-sisters-of-battle-immolator",
           "faction_id": "agents-of-the-imperium"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "hunter-killer-missile-vindicator",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "hunter-killer-missile-whirlwind",
+          "faction_id": "adeptus-astartes"
         }
       ]
     },
@@ -15915,6 +17651,11 @@
         {
           "entity_type": "weapon",
           "id": "power-weapon-deathwing-terminator-squad",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "power-weapon-scout-bike-squad",
           "faction_id": "adeptus-astartes"
         }
       ]
@@ -16042,6 +17783,11 @@
         {
           "entity_type": "weapon",
           "id": "power-fist-master-zacharial",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "power-fist-scout-bike-squad",
           "faction_id": "adeptus-astartes"
         }
       ]
@@ -16228,7 +17974,47 @@
         },
         {
           "entity_type": "weapon",
+          "id": "heavy-bolter-cerberus",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "heavy-bolter-falchion",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "heavy-bolter-kratos",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "heavy-bolter-mastodon",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "heavy-bolter-predator-annihilator",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "heavy-bolter-predator-destructor",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "heavy-bolter-sicaran",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
           "id": "heavy-bolter-sternguard-veteran-squad",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "heavy-bolter-typhon",
           "faction_id": "adeptus-astartes"
         }
       ]
@@ -16276,6 +18062,11 @@
         {
           "entity_type": "weapon",
           "id": "chainsword-sanguinary-spearhead-assault-intercessor-squad",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "chainsword-scout-bike-squad",
           "faction_id": "adeptus-astartes"
         },
         {
@@ -16451,6 +18242,11 @@
         {
           "entity_type": "weapon",
           "id": "chainsword-sanguinary-spearhead-assault-intercessor-squad",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "chainsword-scout-bike-squad",
           "faction_id": "adeptus-astartes"
         },
         {
@@ -16712,6 +18508,16 @@
         },
         {
           "entity_type": "weapon",
+          "id": "plasma-pistol-scout-bike-squad",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "plasma-pistol-vanguard-veteran-squad",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
           "id": "plasma-pistol-vow-sworn-sword-brethren-squad",
           "faction_id": "adeptus-astartes"
         }
@@ -16730,6 +18536,47 @@
           "entity_type": "weapon",
           "id": "blight-launcher-maggot-lords-plague-marines",
           "faction_id": "death-guard"
+        }
+      ]
+    },
+    {
+      "namespace": "mfm",
+      "id": "57ccf0e9-70b8-4e71-9aa6-f0ee7d657728",
+      "targets": [
+        {
+          "entity_type": "weapon",
+          "id": "armoured-tracks",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-tracks-predator-annihilator",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-tracks-predator-destructor",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-tracks-relic-razorback",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-tracks-rhino-primaris",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-tracks-vindicator",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-tracks-whirlwind",
+          "faction_id": "adeptus-astartes"
         }
       ]
     },
@@ -16924,6 +18771,11 @@
           "entity_type": "weapon",
           "id": "power-weapon-deathwing-terminator-squad",
           "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "power-weapon-scout-bike-squad",
+          "faction_id": "adeptus-astartes"
         }
       ]
     },
@@ -17030,6 +18882,27 @@
           "entity_type": "weapon",
           "id": "ectoplasma-cannon",
           "faction_id": "thousand-sons"
+        }
+      ]
+    },
+    {
+      "namespace": "mfm",
+      "id": "5ebb148a-8035-481c-b85d-2c4d9062c7b2",
+      "targets": [
+        {
+          "entity_type": "weapon",
+          "id": "kustom-mega-blasta",
+          "faction_id": "orks"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "kustom-mega-blasta-burna-boyz",
+          "faction_id": "orks"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "kustom-mega-blasta-lootas",
+          "faction_id": "orks"
         }
       ]
     },
@@ -17328,6 +19201,11 @@
           "entity_type": "weapon",
           "id": "power-weapon-deathwing-terminator-squad",
           "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "power-weapon-scout-bike-squad",
+          "faction_id": "adeptus-astartes"
         }
       ]
     },
@@ -17381,6 +19259,38 @@
           "entity_type": "weapon",
           "id": "heavy-plasma-cannon",
           "faction_id": "grey-knights"
+        }
+      ]
+    },
+    {
+      "namespace": "mfm",
+      "id": "657458ab-fd4b-4bc2-ada6-f059387fb3b7",
+      "targets": [
+        {
+          "entity_type": "weapon",
+          "id": "choppa",
+          "faction_id": "orks"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "choppa-kaptin-badrukk",
+          "faction_id": "orks"
+        }
+      ]
+    },
+    {
+      "namespace": "mfm",
+      "id": "65a34ea0-9de2-4aee-ba0b-e000ec821038",
+      "targets": [
+        {
+          "entity_type": "weapon",
+          "id": "big-choppa",
+          "faction_id": "orks"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "big-choppa-warboss-on-warbike",
+          "faction_id": "orks"
         }
       ]
     },
@@ -17481,6 +19391,63 @@
           "entity_type": "weapon",
           "id": "combi-bolter",
           "faction_id": "emperors-children"
+        }
+      ]
+    },
+    {
+      "namespace": "mfm",
+      "id": "679cc29c-2a9f-4c8a-bbe5-7ee47b66209c",
+      "targets": [
+        {
+          "entity_type": "weapon",
+          "id": "zzap-gun",
+          "faction_id": "orks"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "zzap-gun-kill-tank",
+          "faction_id": "orks"
+        }
+      ]
+    },
+    {
+      "namespace": "mfm",
+      "id": "680262b7-e9b7-40a6-8f5d-075a0fcfc076",
+      "targets": [
+        {
+          "entity_type": "weapon",
+          "id": "armoured-tracks",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-tracks-predator-annihilator",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-tracks-predator-destructor",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-tracks-relic-razorback",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-tracks-rhino-primaris",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-tracks-vindicator",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-tracks-whirlwind",
+          "faction_id": "adeptus-astartes"
         }
       ]
     },
@@ -17808,6 +19775,11 @@
         },
         {
           "entity_type": "weapon",
+          "id": "chainsword-scout-bike-squad",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
           "id": "chainsword-vow-sworn-crusader-squad",
           "faction_id": "adeptus-astartes"
         },
@@ -17932,6 +19904,37 @@
     },
     {
       "namespace": "mfm",
+      "id": "6fdec1e2-5f11-411d-85fc-cb5e1aca6dc2",
+      "targets": [
+        {
+          "entity_type": "weapon",
+          "id": "armoured-hull",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-hull-rapier-carrier",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-hull-stormraven-gunship",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-hull-tarantula-air-defence-battery",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-hull-tarantula-sentry-battery",
+          "faction_id": "adeptus-astartes"
+        }
+      ]
+    },
+    {
+      "namespace": "mfm",
       "id": "6fdf0767-996d-438e-b3c6-fd5b8d612f79",
       "targets": [
         {
@@ -18009,6 +20012,22 @@
           "entity_type": "detachment",
           "id": "assault-brethren",
           "faction_id": "white-scars"
+        }
+      ]
+    },
+    {
+      "namespace": "mfm",
+      "id": "703ec7fa-4349-4bd9-ba66-5972c48a4217",
+      "targets": [
+        {
+          "entity_type": "weapon",
+          "id": "choppa",
+          "faction_id": "orks"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "choppa-kaptin-badrukk",
+          "faction_id": "orks"
         }
       ]
     },
@@ -18178,6 +20197,22 @@
           "entity_type": "weapon",
           "id": "witchblade-farseer-skyrunner",
           "faction_id": "aeldari"
+        }
+      ]
+    },
+    {
+      "namespace": "mfm",
+      "id": "76ee1e1c-ec99-40a4-8fb3-8d51c4588a31",
+      "targets": [
+        {
+          "entity_type": "weapon",
+          "id": "kustom-mega-blasta-burna-boyz",
+          "faction_id": "orks"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "kustom-mega-blasta-lootas",
+          "faction_id": "orks"
         }
       ]
     },
@@ -18415,8 +20450,18 @@
         },
         {
           "entity_type": "weapon",
+          "id": "plasma-pistol-scout-bike-squad",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
           "id": "plasma-pistol-septimol-fulg-maggot-lords-tallyman",
           "faction_id": "death-guard"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "plasma-pistol-vanguard-veteran-squad",
+          "faction_id": "adeptus-astartes"
         },
         {
           "entity_type": "weapon",
@@ -18453,6 +20498,16 @@
           "entity_type": "weapon",
           "id": "inferno-pistol-sanguinary-guard",
           "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "inferno-pistol-scout-bike-squad",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "inferno-pistol-vanguard-veteran-squad",
+          "faction_id": "adeptus-astartes"
         }
       ]
     },
@@ -18469,6 +20524,22 @@
           "entity_type": "weapon",
           "id": "ministorum-heavy-flamer",
           "faction_id": "agents-of-the-imperium"
+        }
+      ]
+    },
+    {
+      "namespace": "mfm",
+      "id": "7b115539-38eb-4991-9a17-1b3b9f68fc1f",
+      "targets": [
+        {
+          "entity_type": "weapon",
+          "id": "supa-kannon",
+          "faction_id": "orks"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "supa-kannon-big-trakk",
+          "faction_id": "orks"
         }
       ]
     },
@@ -18560,6 +20631,11 @@
         {
           "entity_type": "weapon",
           "id": "chainsword-sanguinary-spearhead-assault-intercessor-squad",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "chainsword-scout-bike-squad",
           "faction_id": "adeptus-astartes"
         },
         {
@@ -19152,6 +21228,11 @@
         },
         {
           "entity_type": "weapon",
+          "id": "heavy-flamer-cerberus",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
           "id": "heavy-flamer-damned-legionnaires",
           "faction_id": "adeptus-astartes"
         },
@@ -19167,7 +21248,37 @@
         },
         {
           "entity_type": "weapon",
+          "id": "heavy-flamer-dreadnought",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "heavy-flamer-falchion",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "heavy-flamer-kratos",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "heavy-flamer-mastodon",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
           "id": "heavy-flamer-murderfang",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "heavy-flamer-terrax-pattern-termite",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "heavy-flamer-typhon",
           "faction_id": "adeptus-astartes"
         },
         {
@@ -19189,6 +21300,26 @@
         {
           "entity_type": "weapon",
           "id": "combi-weapon",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "combi-weapon-kratos",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "combi-weapon-land-raider-excelsior",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "combi-weapon-scout-bike-squad",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "combi-weapon-terrax-pattern-termite",
           "faction_id": "adeptus-astartes"
         },
         {
@@ -19326,6 +21457,37 @@
           "entity_type": "weapon",
           "id": "plasma-rifle-commander-cloudspear",
           "faction_id": "tau-empire"
+        }
+      ]
+    },
+    {
+      "namespace": "mfm",
+      "id": "86fa5e34-6199-4efa-a9c8-844feecc489a",
+      "targets": [
+        {
+          "entity_type": "weapon",
+          "id": "armoured-hull",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-hull-rapier-carrier",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-hull-stormraven-gunship",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-hull-tarantula-air-defence-battery",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-hull-tarantula-sentry-battery",
+          "faction_id": "adeptus-astartes"
         }
       ]
     },
@@ -19487,6 +21649,11 @@
           "entity_type": "weapon",
           "id": "power-fist-master-zacharial",
           "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "power-fist-scout-bike-squad",
+          "faction_id": "adeptus-astartes"
         }
       ]
     },
@@ -19535,6 +21702,22 @@
           "entity_type": "weapon",
           "id": "exoarmour-grenade-launcher-bane-slayers-bulwark-einhyr-hearthguard",
           "faction_id": "leagues-of-votann"
+        }
+      ]
+    },
+    {
+      "namespace": "mfm",
+      "id": "8abcd5a3-d51f-4b1d-8ded-9c6cbd3a3e7f",
+      "targets": [
+        {
+          "entity_type": "weapon",
+          "id": "urty-syringe",
+          "faction_id": "orks"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "urty-syringe-mad-dok-grotsnik",
+          "faction_id": "orks"
         }
       ]
     },
@@ -19657,6 +21840,47 @@
           "entity_type": "weapon",
           "id": "accursed-weapon",
           "faction_id": "world-eaters"
+        }
+      ]
+    },
+    {
+      "namespace": "mfm",
+      "id": "8dd1a086-16e2-4786-89ae-239a61ec2c25",
+      "targets": [
+        {
+          "entity_type": "weapon",
+          "id": "armoured-tracks",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-tracks-predator-annihilator",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-tracks-predator-destructor",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-tracks-relic-razorback",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-tracks-rhino-primaris",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-tracks-vindicator",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-tracks-whirlwind",
+          "faction_id": "adeptus-astartes"
         }
       ]
     },
@@ -19836,6 +22060,47 @@
     },
     {
       "namespace": "mfm",
+      "id": "8fea645b-6990-4ee6-a6d8-c735deb0c126",
+      "targets": [
+        {
+          "entity_type": "weapon",
+          "id": "armoured-tracks",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-tracks-predator-annihilator",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-tracks-predator-destructor",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-tracks-relic-razorback",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-tracks-rhino-primaris",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-tracks-vindicator",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-tracks-whirlwind",
+          "faction_id": "adeptus-astartes"
+        }
+      ]
+    },
+    {
+      "namespace": "mfm",
       "id": "907f5e53-3aea-4588-b1c6-1abeff95a84d",
       "targets": [
         {
@@ -19861,6 +22126,11 @@
         {
           "entity_type": "weapon",
           "id": "chainsword-sanguinary-spearhead-assault-intercessor-squad",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "chainsword-scout-bike-squad",
           "faction_id": "adeptus-astartes"
         },
         {
@@ -19972,6 +22242,22 @@
           "entity_type": "weapon",
           "id": "reaper-autocannon",
           "faction_id": "emperors-children"
+        }
+      ]
+    },
+    {
+      "namespace": "mfm",
+      "id": "9182041a-6322-4530-92b3-aa95c6c5829e",
+      "targets": [
+        {
+          "entity_type": "weapon",
+          "id": "big-choppa",
+          "faction_id": "orks"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "big-choppa-warboss-on-warbike",
+          "faction_id": "orks"
         }
       ]
     },
@@ -20183,6 +22469,22 @@
     },
     {
       "namespace": "mfm",
+      "id": "96cd512a-8c34-4aaa-9fbc-e3b18a73dc3a",
+      "targets": [
+        {
+          "entity_type": "weapon",
+          "id": "storm-bolter",
+          "faction_id": "adeptus-custodes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "storm-bolter-venerable-land-raider",
+          "faction_id": "adeptus-custodes"
+        }
+      ]
+    },
+    {
+      "namespace": "mfm",
       "id": "975bd5ef-0de5-490e-8081-20845fef41e4",
       "targets": [
         {
@@ -20332,6 +22634,26 @@
         },
         {
           "entity_type": "weapon",
+          "id": "armoured-tracks-predator-annihilator",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-tracks-predator-destructor",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-tracks-relic-razorback",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-tracks-rhino-primaris",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
           "id": "armoured-tracks-shadowsword",
           "faction_id": "astra-militarum"
         },
@@ -20344,6 +22666,16 @@
           "entity_type": "weapon",
           "id": "armoured-tracks-stormsword",
           "faction_id": "astra-militarum"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-tracks-vindicator",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-tracks-whirlwind",
+          "faction_id": "adeptus-astartes"
         }
       ]
     },
@@ -20386,6 +22718,27 @@
           "entity_type": "weapon",
           "id": "chainsword-sanguinary-spearhead-assault-intercessor-squad",
           "faction_id": "adeptus-astartes"
+        }
+      ]
+    },
+    {
+      "namespace": "mfm",
+      "id": "98da6f28-42af-42c8-9949-15f2957520e0",
+      "targets": [
+        {
+          "entity_type": "weapon",
+          "id": "kannon",
+          "faction_id": "orks"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "kannon-big-trakk",
+          "faction_id": "orks"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "kannon-kill-tank",
+          "faction_id": "orks"
         }
       ]
     },
@@ -20594,6 +22947,26 @@
         },
         {
           "entity_type": "weapon",
+          "id": "combi-weapon-kratos",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "combi-weapon-land-raider-excelsior",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "combi-weapon-scout-bike-squad",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "combi-weapon-terrax-pattern-termite",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
           "id": "combi-weapon-vow-sworn-sword-brethren-squad",
           "faction_id": "adeptus-astartes"
         }
@@ -20626,8 +22999,74 @@
         },
         {
           "entity_type": "weapon",
+          "id": "dual-big-shoota-grot-mega-tank",
+          "faction_id": "orks"
+        },
+        {
+          "entity_type": "weapon",
           "id": "dual-big-shoota-morkanaut",
           "faction_id": "orks"
+        }
+      ]
+    },
+    {
+      "namespace": "mfm",
+      "id": "9d5be008-f576-4a31-bf62-a6af2bbba412",
+      "targets": [
+        {
+          "entity_type": "weapon",
+          "id": "hunter-killer-missile",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "hunter-killer-missile-kratos",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "hunter-killer-missile-land-raider-excelsior",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "hunter-killer-missile-predator-annihilator",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "hunter-killer-missile-predator-destructor",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "hunter-killer-missile-razorback",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "hunter-killer-missile-relic-razorback",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "hunter-killer-missile-rhino-primaris",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "hunter-killer-missile-sicaran",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "hunter-killer-missile-vindicator",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "hunter-killer-missile-whirlwind",
+          "faction_id": "adeptus-astartes"
         }
       ]
     },
@@ -20891,6 +23330,37 @@
     },
     {
       "namespace": "mfm",
+      "id": "a30bdfc4-b4e1-414c-b724-5ffdcb7ed674",
+      "targets": [
+        {
+          "entity_type": "weapon",
+          "id": "armoured-hull",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-hull-rapier-carrier",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-hull-stormraven-gunship",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-hull-tarantula-air-defence-battery",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-hull-tarantula-sentry-battery",
+          "faction_id": "adeptus-astartes"
+        }
+      ]
+    },
+    {
+      "namespace": "mfm",
       "id": "a4ff364f-c84e-49c5-b70d-b346c17a4d77",
       "targets": [
         {
@@ -20901,6 +23371,11 @@
         {
           "entity_type": "weapon",
           "id": "crushin-bulk-gunwagon",
+          "faction_id": "orks"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "crushin-bulk-kill-tank",
           "faction_id": "orks"
         }
       ]
@@ -20986,6 +23461,47 @@
           "entity_type": "weapon",
           "id": "shuriken-pistol-spiritseer-kygharil",
           "faction_id": "aeldari"
+        }
+      ]
+    },
+    {
+      "namespace": "mfm",
+      "id": "a74254dd-b739-4445-8354-041f2b1a5360",
+      "targets": [
+        {
+          "entity_type": "weapon",
+          "id": "armoured-tracks",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-tracks-predator-annihilator",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-tracks-predator-destructor",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-tracks-relic-razorback",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-tracks-rhino-primaris",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-tracks-vindicator",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-tracks-whirlwind",
+          "faction_id": "adeptus-astartes"
         }
       ]
     },
@@ -21473,6 +23989,32 @@
     },
     {
       "namespace": "mfm",
+      "id": "ac5eb098-af95-4ce4-a5a9-d6f0d281a6c7",
+      "targets": [
+        {
+          "entity_type": "weapon",
+          "id": "rokkit-launcha-burna-boyz",
+          "faction_id": "orks"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "rokkit-launcha-kill-tank",
+          "faction_id": "orks"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "rokkit-launcha-lifta-wagon",
+          "faction_id": "orks"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "rokkit-launcha-lootas",
+          "faction_id": "orks"
+        }
+      ]
+    },
+    {
+      "namespace": "mfm",
       "id": "ac6fed81-a247-416c-9951-b91333f74aec",
       "targets": [
         {
@@ -21546,6 +24088,11 @@
         {
           "entity_type": "weapon",
           "id": "grenade-launcher-assault-force-intercessor-squad",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "grenade-launcher-scout-bike-squad",
           "faction_id": "adeptus-astartes"
         }
       ]
@@ -21764,6 +24311,11 @@
           "entity_type": "weapon",
           "id": "grenade-launcher-assault-force-intercessor-squad",
           "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "grenade-launcher-scout-bike-squad",
+          "faction_id": "adeptus-astartes"
         }
       ]
     },
@@ -21790,6 +24342,11 @@
         {
           "entity_type": "weapon",
           "id": "thunder-hammer",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "thunder-hammer-scout-bike-squad",
           "faction_id": "adeptus-astartes"
         },
         {
@@ -21917,6 +24474,11 @@
           "entity_type": "weapon",
           "id": "crushin-bulk-gunwagon",
           "faction_id": "orks"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "crushin-bulk-kill-tank",
+          "faction_id": "orks"
         }
       ]
     },
@@ -21964,6 +24526,11 @@
         {
           "entity_type": "weapon",
           "id": "power-fist-master-zacharial",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "power-fist-scout-bike-squad",
           "faction_id": "adeptus-astartes"
         }
       ]
@@ -22193,6 +24760,37 @@
     },
     {
       "namespace": "mfm",
+      "id": "b52d41b3-71d6-4850-a6bd-28d7efc4d656",
+      "targets": [
+        {
+          "entity_type": "weapon",
+          "id": "armoured-hull",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-hull-rapier-carrier",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-hull-stormraven-gunship",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-hull-tarantula-air-defence-battery",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-hull-tarantula-sentry-battery",
+          "faction_id": "adeptus-astartes"
+        }
+      ]
+    },
+    {
+      "namespace": "mfm",
       "id": "b59aede2-9e4c-404c-baab-e5cca4af4e7b",
       "targets": [
         {
@@ -22204,6 +24802,32 @@
           "entity_type": "weapon",
           "id": "power-fist-master-zacharial",
           "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "power-fist-scout-bike-squad",
+          "faction_id": "adeptus-astartes"
+        }
+      ]
+    },
+    {
+      "namespace": "mfm",
+      "id": "b5e7c71d-f4e6-48be-965b-0f52fb8aadaf",
+      "targets": [
+        {
+          "entity_type": "weapon",
+          "id": "kannon",
+          "faction_id": "orks"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "kannon-big-trakk",
+          "faction_id": "orks"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "kannon-kill-tank",
+          "faction_id": "orks"
         }
       ]
     },
@@ -22568,6 +25192,22 @@
     },
     {
       "namespace": "mfm",
+      "id": "ba1e9823-9bcb-4ed6-920c-e2c202c476f8",
+      "targets": [
+        {
+          "entity_type": "weapon",
+          "id": "armoured-hull",
+          "faction_id": "orks"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-hull-grot-mega-tank",
+          "faction_id": "orks"
+        }
+      ]
+    },
+    {
+      "namespace": "mfm",
       "id": "ba3cd3b1-e73b-4921-8112-59ee95ddbd64",
       "targets": [
         {
@@ -22877,6 +25517,11 @@
         },
         {
           "entity_type": "weapon",
+          "id": "dual-big-shoota-grot-mega-tank",
+          "faction_id": "orks"
+        },
+        {
+          "entity_type": "weapon",
           "id": "dual-big-shoota-morkanaut",
           "faction_id": "orks"
         }
@@ -23004,6 +25649,47 @@
     },
     {
       "namespace": "mfm",
+      "id": "c1055c81-3a9f-4916-9f02-8bc1eabd31a1",
+      "targets": [
+        {
+          "entity_type": "weapon",
+          "id": "armoured-tracks",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-tracks-predator-annihilator",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-tracks-predator-destructor",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-tracks-relic-razorback",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-tracks-rhino-primaris",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-tracks-vindicator",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-tracks-whirlwind",
+          "faction_id": "adeptus-astartes"
+        }
+      ]
+    },
+    {
+      "namespace": "mfm",
       "id": "c14b389b-80d8-48e9-a3e6-6133d23d06c1",
       "targets": [
         {
@@ -23029,6 +25715,11 @@
         {
           "entity_type": "weapon",
           "id": "chainsword-sanguinary-spearhead-assault-intercessor-squad",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "chainsword-scout-bike-squad",
           "faction_id": "adeptus-astartes"
         },
         {
@@ -23061,6 +25752,22 @@
           "entity_type": "weapon",
           "id": "boltgun-plague-marines",
           "faction_id": "death-guard"
+        }
+      ]
+    },
+    {
+      "namespace": "mfm",
+      "id": "c228a400-0efc-4783-9ef9-022e0276a37c",
+      "targets": [
+        {
+          "entity_type": "weapon",
+          "id": "dual-big-shoota",
+          "faction_id": "orks"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "dual-big-shoota-grot-mega-tank",
+          "faction_id": "orks"
         }
       ]
     },
@@ -23242,6 +25949,11 @@
         {
           "entity_type": "weapon",
           "id": "grenade-launcher-death-company-marines",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "grenade-launcher-scout-bike-squad",
           "faction_id": "adeptus-astartes"
         }
       ]
@@ -23468,6 +26180,11 @@
         },
         {
           "entity_type": "weapon",
+          "id": "chainsword-scout-bike-squad",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
           "id": "chainsword-vow-sworn-crusader-squad",
           "faction_id": "adeptus-astartes"
         },
@@ -23556,6 +26273,37 @@
         {
           "entity_type": "weapon",
           "id": "bolt-pistol-vow-sworn-crusader-squad",
+          "faction_id": "adeptus-astartes"
+        }
+      ]
+    },
+    {
+      "namespace": "mfm",
+      "id": "c6ca740a-ff03-47ea-9882-8bb671ed1754",
+      "targets": [
+        {
+          "entity_type": "weapon",
+          "id": "armoured-hull",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-hull-rapier-carrier",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-hull-stormraven-gunship",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-hull-tarantula-air-defence-battery",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-hull-tarantula-sentry-battery",
           "faction_id": "adeptus-astartes"
         }
       ]
@@ -23914,6 +26662,11 @@
         },
         {
           "entity_type": "weapon",
+          "id": "dual-big-shoota-grot-mega-tank",
+          "faction_id": "orks"
+        },
+        {
+          "entity_type": "weapon",
           "id": "dual-big-shoota-morkanaut",
           "faction_id": "orks"
         }
@@ -24181,6 +26934,11 @@
           "entity_type": "weapon",
           "id": "power-weapon-deathwing-terminator-squad",
           "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "power-weapon-scout-bike-squad",
+          "faction_id": "adeptus-astartes"
         }
       ]
     },
@@ -24213,6 +26971,27 @@
           "entity_type": "weapon",
           "id": "stolen-blade-claw-of-ascension-atalan-jackals",
           "faction_id": "genestealer-cults"
+        }
+      ]
+    },
+    {
+      "namespace": "mfm",
+      "id": "d2e3a336-107b-4d7f-bdab-4e0d7e160f35",
+      "targets": [
+        {
+          "entity_type": "weapon",
+          "id": "power-klaw",
+          "faction_id": "orks"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "power-klaw-mad-dok-grotsnik",
+          "faction_id": "orks"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "power-klaw-warboss-on-warbike",
+          "faction_id": "orks"
         }
       ]
     },
@@ -24385,6 +27164,27 @@
           "entity_type": "weapon",
           "id": "power-weapon-deathwing-terminator-squad",
           "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "power-weapon-scout-bike-squad",
+          "faction_id": "adeptus-astartes"
+        }
+      ]
+    },
+    {
+      "namespace": "mfm",
+      "id": "d5ad3235-5523-450b-a03e-d8156a081dd5",
+      "targets": [
+        {
+          "entity_type": "weapon",
+          "id": "plasma-pistol-scout-bike-squad",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "plasma-pistol-vanguard-veteran-squad",
+          "faction_id": "adeptus-astartes"
         }
       ]
     },
@@ -24475,6 +27275,27 @@
           "entity_type": "weapon",
           "id": "taser-goad-pteraxii-sterylizors",
           "faction_id": "adeptus-mechanicus"
+        }
+      ]
+    },
+    {
+      "namespace": "mfm",
+      "id": "d7d8e6b6-e36c-42ee-ae1c-f11fc13c1b47",
+      "targets": [
+        {
+          "entity_type": "weapon",
+          "id": "inferno-pistol",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "inferno-pistol-scout-bike-squad",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "inferno-pistol-vanguard-veteran-squad",
+          "faction_id": "adeptus-astartes"
         }
       ]
     },
@@ -24644,6 +27465,11 @@
           "entity_type": "weapon",
           "id": "power-fist-master-zacharial",
           "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "power-fist-scout-bike-squad",
+          "faction_id": "adeptus-astartes"
         }
       ]
     },
@@ -24812,6 +27638,11 @@
           "entity_type": "weapon",
           "id": "armoured-tracks-taurox-prime",
           "faction_id": "astra-militarum"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-tracks-venerable-land-raider",
+          "faction_id": "adeptus-custodes"
         },
         {
           "entity_type": "weapon",
@@ -25046,7 +27877,32 @@
         },
         {
           "entity_type": "weapon",
+          "id": "rokkit-launcha-burna-boyz",
+          "faction_id": "orks"
+        },
+        {
+          "entity_type": "weapon",
           "id": "rokkit-launcha-deffkoptas",
+          "faction_id": "orks"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "rokkit-launcha-grot-tanks",
+          "faction_id": "orks"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "rokkit-launcha-kill-tank",
+          "faction_id": "orks"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "rokkit-launcha-lifta-wagon",
+          "faction_id": "orks"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "rokkit-launcha-lootas",
           "faction_id": "orks"
         },
         {
@@ -25063,6 +27919,26 @@
         {
           "entity_type": "weapon",
           "id": "combi-weapon",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "combi-weapon-kratos",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "combi-weapon-land-raider-excelsior",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "combi-weapon-scout-bike-squad",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "combi-weapon-terrax-pattern-termite",
           "faction_id": "adeptus-astartes"
         },
         {
@@ -25359,6 +28235,11 @@
         },
         {
           "entity_type": "weapon",
+          "id": "chainsword-scout-bike-squad",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
           "id": "chainsword-vow-sworn-crusader-squad",
           "faction_id": "adeptus-astartes"
         },
@@ -25439,6 +28320,22 @@
           "entity_type": "weapon",
           "id": "warhound-feet",
           "faction_id": "titanicus-traitoris"
+        }
+      ]
+    },
+    {
+      "namespace": "mfm",
+      "id": "e3e90d83-4a21-41dc-96df-a6728b5f651a",
+      "targets": [
+        {
+          "entity_type": "weapon",
+          "id": "twin-heavy-bolter",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "twin-heavy-bolter-tarantula-sentry-battery",
+          "faction_id": "adeptus-astartes"
         }
       ]
     },
@@ -25617,6 +28514,22 @@
     },
     {
       "namespace": "mfm",
+      "id": "e5ee03f3-7a3e-4fb8-89d0-b1b1a5edfcb3",
+      "targets": [
+        {
+          "entity_type": "weapon",
+          "id": "twin-heavy-bolter",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "twin-heavy-bolter-tarantula-sentry-battery",
+          "faction_id": "adeptus-astartes"
+        }
+      ]
+    },
+    {
+      "namespace": "mfm",
       "id": "e63aac10-6f51-4d7d-afff-4ef394b32978",
       "targets": [
         {
@@ -25657,6 +28570,11 @@
         {
           "entity_type": "weapon",
           "id": "chainsword-sanguinary-spearhead-assault-intercessor-squad",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "chainsword-scout-bike-squad",
           "faction_id": "adeptus-astartes"
         },
         {
@@ -25826,6 +28744,22 @@
           "entity_type": "weapon",
           "id": "bright-lance-war-walkers",
           "faction_id": "aeldari"
+        }
+      ]
+    },
+    {
+      "namespace": "mfm",
+      "id": "e888c15f-03ed-48e0-b818-92a76d3e4612",
+      "targets": [
+        {
+          "entity_type": "weapon",
+          "id": "twin-heavy-bolter",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "twin-heavy-bolter-tarantula-sentry-battery",
+          "faction_id": "adeptus-astartes"
         }
       ]
     },
@@ -26015,6 +28949,22 @@
           "entity_type": "weapon",
           "id": "twin-heavy-venom-cannon",
           "faction_id": "tyranids"
+        }
+      ]
+    },
+    {
+      "namespace": "mfm",
+      "id": "ecde311b-aa4c-480d-879d-21f1e3f4d30d",
+      "targets": [
+        {
+          "entity_type": "weapon",
+          "id": "lobba",
+          "faction_id": "orks"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "lobba-kill-tank",
+          "faction_id": "orks"
         }
       ]
     },
@@ -26258,6 +29208,11 @@
         },
         {
           "entity_type": "weapon",
+          "id": "twin-heavy-bolter-tarantula-sentry-battery",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
           "id": "twin-heavy-bolter-thunderhawk-gunship",
           "faction_id": "adeptus-astartes"
         }
@@ -26312,6 +29267,27 @@
           "entity_type": "weapon",
           "id": "chainsword-tzaangors",
           "faction_id": "thousand-sons"
+        }
+      ]
+    },
+    {
+      "namespace": "mfm",
+      "id": "efc42c75-6e74-4ced-b6a4-a9170e2f4a3a",
+      "targets": [
+        {
+          "entity_type": "weapon",
+          "id": "kustom-mega-blasta",
+          "faction_id": "orks"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "kustom-mega-blasta-burna-boyz",
+          "faction_id": "orks"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "kustom-mega-blasta-lootas",
+          "faction_id": "orks"
         }
       ]
     },
@@ -26381,6 +29357,11 @@
           "entity_type": "weapon",
           "id": "power-fist-master-zacharial",
           "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "power-fist-scout-bike-squad",
+          "faction_id": "adeptus-astartes"
         }
       ]
     },
@@ -26397,6 +29378,26 @@
           "entity_type": "weapon",
           "id": "armoured-hull",
           "faction_id": "agents-of-the-imperium"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-hull-rapier-carrier",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-hull-stormraven-gunship",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-hull-tarantula-air-defence-battery",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-hull-tarantula-sentry-battery",
+          "faction_id": "adeptus-astartes"
         }
       ]
     },
@@ -26587,6 +29588,38 @@
     },
     {
       "namespace": "mfm",
+      "id": "f53283a4-2670-421c-af16-4eb1b6404afa",
+      "targets": [
+        {
+          "entity_type": "weapon",
+          "id": "killsaw",
+          "faction_id": "orks"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "killsaw-warboss-on-warbike",
+          "faction_id": "orks"
+        }
+      ]
+    },
+    {
+      "namespace": "mfm",
+      "id": "f67613ab-fd14-4b5d-a45f-481879fc2bca",
+      "targets": [
+        {
+          "entity_type": "weapon",
+          "id": "twin-heavy-bolter",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "twin-heavy-bolter-tarantula-sentry-battery",
+          "faction_id": "adeptus-astartes"
+        }
+      ]
+    },
+    {
+      "namespace": "mfm",
       "id": "f69e8587-8231-4bcd-b342-6dde51fd2004",
       "targets": [
         {
@@ -26715,6 +29748,11 @@
           "entity_type": "weapon",
           "id": "power-weapon-deathwing-terminator-squad",
           "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "power-weapon-scout-bike-squad",
+          "faction_id": "adeptus-astartes"
         }
       ]
     },
@@ -26750,7 +29788,47 @@
         },
         {
           "entity_type": "weapon",
+          "id": "heavy-bolter-cerberus",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "heavy-bolter-falchion",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "heavy-bolter-kratos",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "heavy-bolter-mastodon",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "heavy-bolter-predator-annihilator",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "heavy-bolter-predator-destructor",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "heavy-bolter-sicaran",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
           "id": "heavy-bolter-sternguard-veteran-squad",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "heavy-bolter-typhon",
           "faction_id": "adeptus-astartes"
         }
       ]
@@ -26768,6 +29846,11 @@
           "entity_type": "weapon",
           "id": "grenade-launcher-assault-force-intercessor-squad",
           "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "grenade-launcher-scout-bike-squad",
+          "faction_id": "adeptus-astartes"
         }
       ]
     },
@@ -26782,12 +29865,22 @@
         },
         {
           "entity_type": "weapon",
+          "id": "kustom-mega-blasta-burna-boyz",
+          "faction_id": "orks"
+        },
+        {
+          "entity_type": "weapon",
           "id": "kustom-mega-blasta-deff-dread",
           "faction_id": "orks"
         },
         {
           "entity_type": "weapon",
           "id": "kustom-mega-blasta-deffkoptas",
+          "faction_id": "orks"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "kustom-mega-blasta-lootas",
           "faction_id": "orks"
         }
       ]
@@ -26805,6 +29898,47 @@
           "entity_type": "weapon",
           "id": "duelling-sabre-infractors",
           "faction_id": "emperors-children"
+        }
+      ]
+    },
+    {
+      "namespace": "mfm",
+      "id": "f8ea9db0-f744-4784-9d52-433b7d8da978",
+      "targets": [
+        {
+          "entity_type": "weapon",
+          "id": "armoured-tracks",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-tracks-predator-annihilator",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-tracks-predator-destructor",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-tracks-relic-razorback",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-tracks-rhino-primaris",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-tracks-vindicator",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "armoured-tracks-whirlwind",
+          "faction_id": "adeptus-astartes"
         }
       ]
     },
@@ -26857,6 +29991,16 @@
         {
           "entity_type": "weapon",
           "id": "inferno-pistol-sanguinary-guard",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "inferno-pistol-scout-bike-squad",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "inferno-pistol-vanguard-veteran-squad",
           "faction_id": "adeptus-astartes"
         }
       ]
@@ -26926,6 +30070,11 @@
         {
           "entity_type": "weapon",
           "id": "power-weapon-deathwing-terminator-squad",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "power-weapon-scout-bike-squad",
           "faction_id": "adeptus-astartes"
         }
       ]
@@ -27201,6 +30350,11 @@
         },
         {
           "entity_type": "weapon",
+          "id": "twin-heavy-bolter-tarantula-sentry-battery",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
           "id": "twin-heavy-bolter-thunderhawk-gunship",
           "faction_id": "adeptus-astartes"
         }
@@ -27315,6 +30469,16 @@
         {
           "entity_type": "weapon",
           "id": "inferno-pistol-captain-raldeo",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "inferno-pistol-scout-bike-squad",
+          "faction_id": "adeptus-astartes"
+        },
+        {
+          "entity_type": "weapon",
+          "id": "inferno-pistol-vanguard-veteran-squad",
           "faction_id": "adeptus-astartes"
         }
       ]

@@ -4850,5 +4850,756 @@
       ],
       "uniform": []
     }
+  },
+  {
+    "unit_id": "sagittarum-custodians-sodality",
+    "faction_id": "adeptus-custodes",
+    "models": [
+      {
+        "name": "Sagittarum Custodian",
+        "min": 3,
+        "max": 3,
+        "is_leader_model": false,
+        "base_size_mm": {
+          "shape": "round",
+          "diameter": 40
+        },
+        "default_weapon_ids": [
+          "adrastus-bolt-caliver",
+          "misericordia"
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "tiers": [
+      {
+        "models": [
+          {
+            "name": "Sagittarum Custodian",
+            "min": 3,
+            "max": 3
+          }
+        ]
+      }
+    ],
+    "loadout": {
+      "stock": [
+        {
+          "model": "Sagittarum Custodian",
+          "models": 3,
+          "items": [
+            {
+              "id": "adrastus-bolt-caliver",
+              "count": 3
+            },
+            {
+              "id": "misericordia",
+              "count": 3
+            }
+          ]
+        }
+      ],
+      "templates": [
+        {
+          "model": "Sagittarum Custodian",
+          "items": [
+            {
+              "id": "adrastus-bolt-caliver",
+              "count": 1
+            },
+            {
+              "id": "misericordia",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "slots": [
+        {
+          "model": "Sagittarum Custodian",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [
+              {
+                "id": "adrastus-bolt-caliver",
+                "count": 1
+              },
+              {
+                "id": "misericordia",
+                "count": 1
+              }
+            ]
+          ]
+        }
+      ],
+      "limits": [],
+      "options": [
+        {
+          "model": "Sagittarum Custodian",
+          "id": "adrastus-bolt-caliver",
+          "input": "stepper",
+          "default": 3
+        },
+        {
+          "model": "Sagittarum Custodian",
+          "id": "misericordia",
+          "input": "stepper",
+          "default": 3
+        }
+      ],
+      "uniform": []
+    }
+  },
+  {
+    "unit_id": "venerable-contemptor-dreadnought",
+    "faction_id": "adeptus-custodes",
+    "models": [
+      {
+        "name": "Venerable Contemptor Dreadnought",
+        "min": 1,
+        "max": 1,
+        "is_leader_model": false,
+        "base_size_mm": {
+          "shape": "round",
+          "diameter": 60
+        },
+        "default_weapon_ids": [
+          "combi-bolter",
+          "contemptor-fist",
+          "multi-melta"
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "tiers": [
+      {
+        "models": [
+          {
+            "name": "Venerable Contemptor Dreadnought",
+            "min": 1,
+            "max": 1
+          }
+        ]
+      }
+    ],
+    "loadout": {
+      "stock": [
+        {
+          "model": "Venerable Contemptor Dreadnought",
+          "models": 1,
+          "items": [
+            {
+              "id": "combi-bolter",
+              "count": 1
+            },
+            {
+              "id": "contemptor-fist",
+              "count": 1
+            },
+            {
+              "id": "multi-melta",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "templates": [
+        {
+          "model": "Venerable Contemptor Dreadnought",
+          "items": [
+            {
+              "id": "combi-bolter",
+              "count": 1
+            },
+            {
+              "id": "contemptor-fist",
+              "count": 1
+            },
+            {
+              "id": "multi-melta",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "slots": [
+        {
+          "model": "Venerable Contemptor Dreadnought",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [
+              {
+                "id": "combi-bolter",
+                "count": 1
+              },
+              {
+                "id": "contemptor-fist",
+                "count": 1
+              }
+            ]
+          ]
+        },
+        {
+          "model": "Venerable Contemptor Dreadnought",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [
+              {
+                "id": "kheres-pattern-assault-cannon",
+                "count": 1
+              }
+            ],
+            [
+              {
+                "id": "multi-melta",
+                "count": 1
+              }
+            ]
+          ]
+        }
+      ],
+      "limits": [],
+      "options": [
+        {
+          "model": "Venerable Contemptor Dreadnought",
+          "id": "combi-bolter",
+          "input": "checkbox",
+          "default": 1
+        },
+        {
+          "model": "Venerable Contemptor Dreadnought",
+          "id": "contemptor-fist",
+          "input": "checkbox",
+          "default": 1
+        },
+        {
+          "model": "Venerable Contemptor Dreadnought",
+          "id": "kheres-pattern-assault-cannon",
+          "input": "checkbox",
+          "default": 0
+        },
+        {
+          "model": "Venerable Contemptor Dreadnought",
+          "id": "multi-melta",
+          "input": "checkbox",
+          "default": 1
+        }
+      ],
+      "uniform": []
+    }
+  },
+  {
+    "unit_id": "custodian-guard-sodality-with-adrasite-spears",
+    "faction_id": "adeptus-custodes",
+    "models": [
+      {
+        "name": "Custodian Guard",
+        "min": 3,
+        "max": 3,
+        "is_leader_model": false,
+        "base_size_mm": {
+          "shape": "round",
+          "diameter": 40
+        },
+        "default_weapon_ids": [
+          "adrasite-spear"
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "tiers": [
+      {
+        "models": [
+          {
+            "name": "Custodian Guard",
+            "min": 3,
+            "max": 3
+          }
+        ]
+      }
+    ],
+    "loadout": {
+      "stock": [
+        {
+          "model": "Custodian Guard",
+          "models": 3,
+          "items": [
+            {
+              "id": "adrasite-spear",
+              "count": 3
+            }
+          ]
+        }
+      ],
+      "templates": [
+        {
+          "model": "Custodian Guard",
+          "items": [
+            {
+              "id": "adrasite-spear",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "slots": [
+        {
+          "model": "Custodian Guard",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [
+              {
+                "id": "adrasite-spear",
+                "count": 1
+              }
+            ]
+          ]
+        }
+      ],
+      "limits": [],
+      "options": [
+        {
+          "model": "Custodian Guard",
+          "id": "adrasite-spear",
+          "input": "stepper",
+          "default": 3
+        }
+      ],
+      "uniform": []
+    }
+  },
+  {
+    "unit_id": "custodian-guard-sodality-with-pyrithite-spears",
+    "faction_id": "adeptus-custodes",
+    "models": [
+      {
+        "name": "Custodian Guard",
+        "min": 3,
+        "max": 3,
+        "is_leader_model": false,
+        "base_size_mm": {
+          "shape": "round",
+          "diameter": 40
+        },
+        "default_weapon_ids": [
+          "pyrithite-spear"
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "tiers": [
+      {
+        "models": [
+          {
+            "name": "Custodian Guard",
+            "min": 3,
+            "max": 3
+          }
+        ]
+      }
+    ],
+    "loadout": {
+      "stock": [
+        {
+          "model": "Custodian Guard",
+          "models": 3,
+          "items": [
+            {
+              "id": "pyrithite-spear",
+              "count": 3
+            }
+          ]
+        }
+      ],
+      "templates": [
+        {
+          "model": "Custodian Guard",
+          "items": [
+            {
+              "id": "pyrithite-spear",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "slots": [
+        {
+          "model": "Custodian Guard",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [
+              {
+                "id": "pyrithite-spear",
+                "count": 1
+              }
+            ]
+          ]
+        }
+      ],
+      "limits": [],
+      "options": [
+        {
+          "model": "Custodian Guard",
+          "id": "pyrithite-spear",
+          "input": "stepper",
+          "default": 3
+        }
+      ],
+      "uniform": []
+    }
+  },
+  {
+    "unit_id": "venerable-land-raider",
+    "faction_id": "adeptus-custodes",
+    "models": [
+      {
+        "name": "Venerable Land Raider",
+        "min": 1,
+        "max": 1,
+        "is_leader_model": false,
+        "default_weapon_ids": [
+          "armoured-tracks-venerable-land-raider",
+          "godhammer-lascannon",
+          "godhammer-lascannon",
+          "twin-heavy-bolter"
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "tiers": [
+      {
+        "models": [
+          {
+            "name": "Venerable Land Raider",
+            "min": 1,
+            "max": 1
+          }
+        ]
+      }
+    ],
+    "loadout": {
+      "stock": [
+        {
+          "model": "Venerable Land Raider",
+          "models": 1,
+          "items": [
+            {
+              "id": "armoured-tracks-venerable-land-raider",
+              "count": 1
+            },
+            {
+              "id": "godhammer-lascannon",
+              "count": 2
+            },
+            {
+              "id": "twin-heavy-bolter",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "templates": [
+        {
+          "model": "Venerable Land Raider",
+          "items": [
+            {
+              "id": "armoured-tracks-venerable-land-raider",
+              "count": 1
+            },
+            {
+              "id": "godhammer-lascannon",
+              "count": 2
+            },
+            {
+              "id": "twin-heavy-bolter",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "slots": [
+        {
+          "model": "Venerable Land Raider",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [],
+            [
+              {
+                "id": "hunter-killer-missile",
+                "count": 1
+              }
+            ]
+          ]
+        },
+        {
+          "model": "Venerable Land Raider",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [],
+            [
+              {
+                "id": "storm-bolter-venerable-land-raider",
+                "count": 1
+              }
+            ]
+          ]
+        },
+        {
+          "model": "Venerable Land Raider",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [
+              {
+                "id": "armoured-tracks-venerable-land-raider",
+                "count": 1
+              },
+              {
+                "id": "godhammer-lascannon",
+                "count": 2
+              },
+              {
+                "id": "twin-heavy-bolter",
+                "count": 1
+              }
+            ]
+          ]
+        }
+      ],
+      "limits": [],
+      "options": [
+        {
+          "model": "Venerable Land Raider",
+          "id": "armoured-tracks-venerable-land-raider",
+          "input": "checkbox",
+          "default": 1
+        },
+        {
+          "model": "Venerable Land Raider",
+          "id": "godhammer-lascannon",
+          "input": "stepper",
+          "default": 2
+        },
+        {
+          "model": "Venerable Land Raider",
+          "id": "hunter-killer-missile",
+          "input": "checkbox",
+          "default": 0
+        },
+        {
+          "model": "Venerable Land Raider",
+          "id": "storm-bolter-venerable-land-raider",
+          "input": "stepper",
+          "default": 0
+        },
+        {
+          "model": "Venerable Land Raider",
+          "id": "twin-heavy-bolter",
+          "input": "checkbox",
+          "default": 1
+        }
+      ],
+      "uniform": []
+    }
+  },
+  {
+    "unit_id": "valerian",
+    "faction_id": "adeptus-custodes",
+    "models": [
+      {
+        "name": "Valerian",
+        "min": 1,
+        "max": 1,
+        "is_leader_model": false,
+        "base_size_mm": {
+          "shape": "round",
+          "diameter": 40
+        },
+        "default_weapon_ids": [
+          "gnosis"
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "tiers": [
+      {
+        "models": [
+          {
+            "name": "Valerian",
+            "min": 1,
+            "max": 1
+          }
+        ]
+      }
+    ],
+    "loadout": {
+      "stock": [
+        {
+          "model": "Valerian",
+          "models": 1,
+          "items": [
+            {
+              "id": "gnosis",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "templates": [
+        {
+          "model": "Valerian",
+          "items": [
+            {
+              "id": "gnosis",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "slots": [
+        {
+          "model": "Valerian",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [
+              {
+                "id": "gnosis",
+                "count": 1
+              }
+            ]
+          ]
+        }
+      ],
+      "limits": [],
+      "options": [
+        {
+          "model": "Valerian",
+          "id": "gnosis",
+          "input": "checkbox",
+          "default": 1
+        }
+      ],
+      "uniform": []
+    }
+  },
+  {
+    "unit_id": "aleya",
+    "faction_id": "adeptus-custodes",
+    "models": [
+      {
+        "name": "Aleya",
+        "min": 1,
+        "max": 1,
+        "is_leader_model": false,
+        "base_size_mm": {
+          "shape": "round",
+          "diameter": 32
+        },
+        "default_weapon_ids": [
+          "somnus"
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "tiers": [
+      {
+        "models": [
+          {
+            "name": "Aleya",
+            "min": 1,
+            "max": 1
+          }
+        ]
+      }
+    ],
+    "loadout": {
+      "stock": [
+        {
+          "model": "Aleya",
+          "models": 1,
+          "items": [
+            {
+              "id": "somnus",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "templates": [
+        {
+          "model": "Aleya",
+          "items": [
+            {
+              "id": "somnus",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "slots": [
+        {
+          "model": "Aleya",
+          "picks": 1,
+          "repeats": false,
+          "alternate": false,
+          "choices": [
+            [
+              {
+                "id": "somnus",
+                "count": 1
+              }
+            ]
+          ]
+        }
+      ],
+      "limits": [],
+      "options": [
+        {
+          "model": "Aleya",
+          "id": "somnus",
+          "input": "checkbox",
+          "default": 1
+        }
+      ],
+      "uniform": []
+    }
   }
 ]

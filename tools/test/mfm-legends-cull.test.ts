@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
 
+import { isShadowedLegend } from "../src/mfm/chapter-reprints.js";
 import { dumpSlugSets, liveInDir } from "../src/mfm/legends-cull.js";
 import { MfmDump } from "../src/mfm/loader.js";
 
@@ -22,6 +23,7 @@ function dump(): MfmDump {
         { id: "ds-tank-leg", publicationId: "p-sm-leg", isLegends: true, ...loc("Siege Tank") },
         { id: "ds-tank-gk", publicationId: "p-gk", isLegends: false, ...loc("Siege Tank") },
         { id: "ds-walker-sw", publicationId: "p-sw", isLegends: false, ...loc("Old Walker") },
+        { id: "ds-walker-leg", publicationId: "p-sm-leg", isLegends: true, ...loc("Old Walker") },
       ],
     } as never,
   });
@@ -29,9 +31,23 @@ function dump(): MfmDump {
 
 describe("Legends cull liveness", () => {
   const sets = dumpSlugSets(dump());
-  it("drops a copy only Legends prints for its dir, even when another faction prints the name", () => {
-    expect(liveInDir({ id: "siege-tank", external_refs: [{ namespace: "mfm", id: "ds-tank-leg" }] }, "adeptus-astartes", sets)).toBe(false);
+  it("keeps a Legends unit, apart from another faction's live datasheet of the same name", () => {
+    expect(liveInDir({ id: "siege-tank", external_refs: [{ namespace: "mfm", id: "ds-tank-leg" }] }, "adeptus-astartes", sets)).toBe(true);
+    expect(liveInDir({ id: "siege-tank" }, "adeptus-astartes", sets)).toBe(true);
     expect(liveInDir({ id: "siege-tank" }, "grey-knights", sets)).toBe(true);
+  });
+
+  it("drops a unit the dump prints in no book of its dir, even when another faction prints the name", () => {
+    expect(liveInDir({ id: "siege-tank" }, "space-wolves", sets)).toBe(false);
+    expect(liveInDir({ id: "gone-tank", external_refs: [{ namespace: "mfm", id: "ds-gone" }] }, "adeptus-astartes", sets)).toBe(false);
+  });
+
+  it("leaves out a Legends datasheet a live one in the same roster shadows", () => {
+    const d = dump();
+    expect(isShadowedLegend(d, d.byId("datasheet").get("ds-walker-leg")!)).toBe(true);
+    expect(isShadowedLegend(d, d.byId("datasheet").get("ds-tank-leg")!)).toBe(false);
+    expect(isShadowedLegend(d, d.byId("datasheet").get("ds-walker-sw")!)).toBe(false);
+    expect(liveInDir({ id: "renamed-walker", external_refs: [{ namespace: "mfm", id: "ds-walker-leg" }] }, "adeptus-astartes", sets)).toBe(false);
   });
 
   it("keeps a supplement's unit filed under its parent roster's dir, by name or by live ref", () => {

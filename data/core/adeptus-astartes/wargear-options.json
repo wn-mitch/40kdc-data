@@ -4585,5 +4585,1654 @@
       "model_name": "Legionnaire Sergeant",
       "any_number": true
     }
+  },
+  {
+    "id": "centurion-assault-squad-wgo-mfm-1",
+    "unit_id": "centurion-assault-squad",
+    "faction_id": "adeptus-astartes",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_free": true,
+    "replaces": [
+      "centurion-bolters"
+    ],
+    "replacement": [
+      "centurion-assault-launcher"
+    ],
+    "model_constraint": {
+      "model_name": "Assault Centurion",
+      "any_number": true
+    }
+  },
+  {
+    "id": "centurion-assault-squad-wgo-mfm-2",
+    "unit_id": "centurion-assault-squad",
+    "faction_id": "adeptus-astartes",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_free": true,
+    "replaces": [
+      "twin-flamer"
+    ],
+    "replacement": [
+      "twin-meltagun"
+    ],
+    "model_constraint": {
+      "model_name": "Assault Centurion",
+      "any_number": true
+    }
+  },
+  {
+    "id": "centurion-assault-squad-wgo-mfm-3",
+    "unit_id": "centurion-assault-squad",
+    "faction_id": "adeptus-astartes",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_free": true,
+    "replaces": [
+      "twin-flamer"
+    ],
+    "replacement": [
+      "twin-meltagun"
+    ],
+    "model_constraint": {
+      "model_name": "Assault Centurion Sergeant",
+      "any_number": true
+    }
+  },
+  {
+    "id": "centurion-assault-squad-wgo-mfm-4",
+    "unit_id": "centurion-assault-squad",
+    "faction_id": "adeptus-astartes",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_free": true,
+    "replaces": [
+      "centurion-bolters"
+    ],
+    "replacement": [
+      "centurion-assault-launcher"
+    ],
+    "model_constraint": {
+      "model_name": "Assault Centurion Sergeant",
+      "any_number": true
+    }
+  },
+  {
+    "id": "centurion-devastator-squad-wgo-mfm-1",
+    "unit_id": "centurion-devastator-squad",
+    "faction_id": "adeptus-astartes",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_free": true,
+    "replaces": [
+      "grav-cannon"
+    ],
+    "replacement_choice": [
+      [
+        "twin-lascannon"
+      ],
+      [
+        "twin-heavy-bolter"
+      ]
+    ],
+    "model_constraint": {
+      "model_name": "Devastator Centurion",
+      "any_number": true
+    }
+  },
+  {
+    "id": "centurion-devastator-squad-wgo-mfm-2",
+    "unit_id": "centurion-devastator-squad",
+    "faction_id": "adeptus-astartes",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_free": true,
+    "replaces": [
+      "grav-cannon"
+    ],
+    "replacement_choice": [
+      [
+        "twin-heavy-bolter"
+      ],
+      [
+        "twin-lascannon"
+      ]
+    ],
+    "model_constraint": {
+      "model_name": "Devastator Centurion Sergeant",
+      "any_number": true
+    }
+  },
+  {
+    "id": "centurion-devastator-squad-wgo-mfm-3",
+    "unit_id": "centurion-devastator-squad",
+    "faction_id": "adeptus-astartes",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_free": true,
+    "replaces": [
+      "centurion-bolters"
+    ],
+    "replacement": [
+      "centurion-missile-launcher"
+    ],
+    "model_constraint": {
+      "model_name": "Devastator Centurion",
+      "any_number": true
+    }
+  },
+  {
+    "id": "centurion-devastator-squad-wgo-mfm-4",
+    "unit_id": "centurion-devastator-squad",
+    "faction_id": "adeptus-astartes",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_free": true,
+    "replaces": [
+      "centurion-bolters"
+    ],
+    "replacement": [
+      "centurion-missile-launcher"
+    ],
+    "model_constraint": {
+      "model_name": "Devastator Centurion Sergeant",
+      "any_number": true
+    }
+  },
+  {
+    "id": "cerberus-wgo-mfm-1",
+    "unit_id": "cerberus",
+    "faction_id": "adeptus-astartes",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_free": true,
+    "replacement_choice": [
+      [
+        "lascannon",
+        "lascannon"
+      ],
+      [
+        "heavy-bolter-cerberus",
+        "heavy-bolter-cerberus"
+      ]
+    ],
+    "model_constraint": {
+      "any_number": true
+    }
+  },
+  {
+    "id": "cerberus-wgo-mfm-2",
+    "unit_id": "cerberus",
+    "faction_id": "adeptus-astartes",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_free": true,
+    "replacement_choice": [
+      [
+        "multi-melta"
+      ],
+      [
+        "storm-bolter"
+      ],
+      [
+        "heavy-bolter-cerberus"
+      ],
+      [
+        "heavy-flamer-cerberus"
+      ]
+    ],
+    "model_constraint": {
+      "any_number": true
+    }
+  },
+  {
+    "id": "dreadnought-wgo-mfm-1",
+    "unit_id": "dreadnought",
+    "faction_id": "adeptus-astartes",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_free": true,
+    "replaces": [
+      "assault-cannon",
+      "dreadnought-fist",
+      "storm-bolter"
+    ],
+    "replacement_choice": [
+      [
+        "multi-melta",
+        "crushing-feet",
+        "missile-launcher"
+      ],
+      [
+        "twin-lascannon",
+        "missile-launcher",
+        "crushing-feet"
+      ],
+      [
+        "heavy-plasma-cannon",
+        "missile-launcher",
+        "crushing-feet"
+      ]
+    ],
+    "model_constraint": {
+      "any_number": true
+    }
+  },
+  {
+    "id": "dreadnought-wgo-mfm-2",
+    "unit_id": "dreadnought",
+    "faction_id": "adeptus-astartes",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_free": true,
+    "replaces": [
+      "assault-cannon",
+      "storm-bolter"
+    ],
+    "replacement_choice": [
+      [
+        "heavy-flamer-dreadnought",
+        "multi-melta"
+      ],
+      [
+        "heavy-flamer-dreadnought",
+        "twin-lascannon"
+      ],
+      [
+        "heavy-flamer-dreadnought",
+        "heavy-plasma-cannon"
+      ]
+    ],
+    "model_constraint": {
+      "any_number": true
+    }
+  },
+  {
+    "id": "dreadnought-wgo-mfm-3",
+    "unit_id": "dreadnought",
+    "faction_id": "adeptus-astartes",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_free": true,
+    "replaces": [
+      "assault-cannon"
+    ],
+    "replacement_choice": [
+      [
+        "multi-melta"
+      ],
+      [
+        "twin-lascannon"
+      ],
+      [
+        "heavy-plasma-cannon"
+      ]
+    ],
+    "model_constraint": {
+      "any_number": true
+    }
+  },
+  {
+    "id": "dreadnought-wgo-mfm-4",
+    "unit_id": "dreadnought",
+    "faction_id": "adeptus-astartes",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_free": true,
+    "replaces": [
+      "storm-bolter"
+    ],
+    "replacement": [
+      "heavy-flamer-dreadnought"
+    ],
+    "model_constraint": {
+      "any_number": true
+    }
+  },
+  {
+    "id": "dreadnought-wgo-mfm-5",
+    "unit_id": "dreadnought",
+    "faction_id": "adeptus-astartes",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_free": true,
+    "replaces": [
+      "dreadnought-fist",
+      "storm-bolter"
+    ],
+    "replacement": [
+      "missile-launcher",
+      "crushing-feet"
+    ],
+    "model_constraint": {
+      "any_number": true
+    }
+  },
+  {
+    "id": "falchion-wgo-mfm-1",
+    "unit_id": "falchion",
+    "faction_id": "adeptus-astartes",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_free": true,
+    "replacement_choice": [
+      [
+        "heavy-flamer-falchion"
+      ],
+      [
+        "storm-bolter"
+      ],
+      [
+        "heavy-bolter-falchion"
+      ],
+      [
+        "multi-melta"
+      ]
+    ],
+    "model_constraint": {
+      "any_number": true
+    }
+  },
+  {
+    "id": "falchion-wgo-mfm-2",
+    "unit_id": "falchion",
+    "faction_id": "adeptus-astartes",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_free": true,
+    "replaces": [
+      "twin-heavy-bolter"
+    ],
+    "replacement": [
+      "twin-heavy-flamer"
+    ],
+    "model_constraint": {
+      "any_number": true
+    }
+  },
+  {
+    "id": "falchion-wgo-mfm-3",
+    "unit_id": "falchion",
+    "faction_id": "adeptus-astartes",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_free": true,
+    "replaces": [
+      "quad-lascannon",
+      "quad-lascannon"
+    ],
+    "replacement": [
+      "laser-destroyer",
+      "laser-destroyer"
+    ],
+    "model_constraint": {
+      "any_number": true
+    }
+  },
+  {
+    "id": "hammerfall-bunker-wgo-mfm-1",
+    "unit_id": "hammerfall-bunker",
+    "faction_id": "adeptus-astartes",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_free": true,
+    "replaces": [
+      "hammerfall-heavy-bolter-array"
+    ],
+    "replacement": [
+      "hammerfall-heavy-flamer-array"
+    ],
+    "model_constraint": {
+      "any_number": true
+    }
+  },
+  {
+    "id": "kratos-wgo-mfm-1",
+    "unit_id": "kratos",
+    "faction_id": "adeptus-astartes",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_free": true,
+    "replacement": [
+      "hunter-killer-missile-kratos"
+    ],
+    "model_constraint": {
+      "any_number": true
+    }
+  },
+  {
+    "id": "kratos-wgo-mfm-2",
+    "unit_id": "kratos",
+    "faction_id": "adeptus-astartes",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_free": true,
+    "replaces": [
+      "kratos-battle-cannon"
+    ],
+    "replacement_choice": [
+      [
+        "melta-blast-gun"
+      ],
+      [
+        "volkite-cardanelle"
+      ]
+    ],
+    "model_constraint": {
+      "any_number": true
+    }
+  },
+  {
+    "id": "kratos-wgo-mfm-3",
+    "unit_id": "kratos",
+    "faction_id": "adeptus-astartes",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_free": true,
+    "replaces": [
+      "autocannon",
+      "heavy-bolter-kratos",
+      "heavy-bolter-kratos"
+    ],
+    "replacement_choice": [
+      [
+        "heavy-flamer-kratos",
+        "heavy-flamer-kratos"
+      ],
+      [
+        "volkite-culverin",
+        "volkite-culverin"
+      ],
+      [
+        "volkite-caliver",
+        "volkite-caliver"
+      ],
+      [
+        "lascannon",
+        "lascannon"
+      ]
+    ],
+    "model_constraint": {
+      "any_number": true
+    }
+  },
+  {
+    "id": "kratos-wgo-mfm-4",
+    "unit_id": "kratos",
+    "faction_id": "adeptus-astartes",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_free": true,
+    "replaces": [
+      "autocannon",
+      "heavy-bolter-kratos",
+      "heavy-bolter-kratos",
+      "heavy-bolter-kratos",
+      "heavy-bolter-kratos"
+    ],
+    "replacement_choice": [
+      [
+        "lascannon",
+        "lascannon",
+        "volkite-culverin",
+        "volkite-culverin"
+      ],
+      [
+        "volkite-culverin",
+        "volkite-culverin",
+        "heavy-flamer-kratos",
+        "heavy-flamer-kratos"
+      ],
+      [
+        "volkite-caliver",
+        "volkite-caliver",
+        "lascannon",
+        "lascannon"
+      ],
+      [
+        "lascannon",
+        "lascannon",
+        "lascannon",
+        "lascannon"
+      ],
+      [
+        "volkite-caliver",
+        "volkite-caliver",
+        "heavy-flamer-kratos",
+        "heavy-flamer-kratos"
+      ],
+      [
+        "volkite-culverin",
+        "volkite-culverin",
+        "volkite-caliver",
+        "volkite-caliver"
+      ]
+    ],
+    "model_constraint": {
+      "any_number": true
+    }
+  },
+  {
+    "id": "kratos-wgo-mfm-5",
+    "unit_id": "kratos",
+    "faction_id": "adeptus-astartes",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_free": true,
+    "replaces": [
+      "heavy-bolter-kratos",
+      "heavy-bolter-kratos",
+      "heavy-bolter-kratos",
+      "heavy-bolter-kratos"
+    ],
+    "replacement_choice": [
+      [
+        "autocannon",
+        "volkite-culverin",
+        "volkite-culverin"
+      ],
+      [
+        "autocannon",
+        "heavy-flamer-kratos",
+        "heavy-flamer-kratos"
+      ],
+      [
+        "autocannon",
+        "lascannon",
+        "lascannon"
+      ]
+    ],
+    "model_constraint": {
+      "any_number": true
+    }
+  },
+  {
+    "id": "kratos-wgo-mfm-6",
+    "unit_id": "kratos",
+    "faction_id": "adeptus-astartes",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_free": true,
+    "replaces": [
+      "heavy-bolter-kratos",
+      "heavy-bolter-kratos"
+    ],
+    "replacement": [
+      "autocannon"
+    ],
+    "model_constraint": {
+      "any_number": true
+    }
+  },
+  {
+    "id": "kratos-wgo-mfm-7",
+    "unit_id": "kratos",
+    "faction_id": "adeptus-astartes",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_free": true,
+    "replacement_choice": [
+      [
+        "havoc-launcher"
+      ],
+      [
+        "combi-weapon-kratos"
+      ],
+      [
+        "twin-boltgun"
+      ],
+      [
+        "heavy-bolter-kratos"
+      ],
+      [
+        "heavy-flamer-kratos"
+      ],
+      [
+        "multi-melta"
+      ]
+    ],
+    "model_constraint": {
+      "any_number": true
+    }
+  },
+  {
+    "id": "land-raider-excelsior-wgo-mfm-1",
+    "unit_id": "land-raider-excelsior",
+    "faction_id": "adeptus-astartes",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_free": true,
+    "replacement": [
+      "storm-bolter"
+    ],
+    "model_constraint": {
+      "any_number": true
+    }
+  },
+  {
+    "id": "land-raider-excelsior-wgo-mfm-2",
+    "unit_id": "land-raider-excelsior",
+    "faction_id": "adeptus-astartes",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_free": true,
+    "replacement": [
+      "hunter-killer-missile-land-raider-excelsior"
+    ],
+    "model_constraint": {
+      "any_number": true
+    }
+  },
+  {
+    "id": "land-raider-excelsior-wgo-mfm-3",
+    "unit_id": "land-raider-excelsior",
+    "faction_id": "adeptus-astartes",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_free": true,
+    "replacement": [
+      "combi-weapon-land-raider-excelsior"
+    ],
+    "model_constraint": {
+      "any_number": true
+    }
+  },
+  {
+    "id": "land-raider-excelsior-wgo-mfm-4",
+    "unit_id": "land-raider-excelsior",
+    "faction_id": "adeptus-astartes",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_free": true,
+    "replacement": [
+      "multi-melta"
+    ],
+    "model_constraint": {
+      "any_number": true
+    }
+  },
+  {
+    "id": "mastodon-wgo-mfm-1",
+    "unit_id": "mastodon",
+    "faction_id": "adeptus-astartes",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_free": true,
+    "replaces": [
+      "lascannon",
+      "lascannon"
+    ],
+    "replacement_choice": [
+      [
+        "heavy-flamer-mastodon",
+        "heavy-flamer-mastodon"
+      ],
+      [
+        "heavy-bolter-mastodon",
+        "heavy-bolter-mastodon"
+      ],
+      [
+        "volkite-culverin",
+        "volkite-culverin"
+      ]
+    ],
+    "model_constraint": {
+      "any_number": true
+    }
+  },
+  {
+    "id": "mastodon-wgo-mfm-2",
+    "unit_id": "mastodon",
+    "faction_id": "adeptus-astartes",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_free": true,
+    "replaces": [
+      "heavy-flamer-mastodon",
+      "heavy-flamer-mastodon",
+      "lascannon",
+      "lascannon"
+    ],
+    "replacement_choice": [
+      [
+        "heavy-bolter-mastodon",
+        "heavy-bolter-mastodon",
+        "heavy-bolter-mastodon",
+        "heavy-bolter-mastodon"
+      ],
+      [
+        "volkite-culverin",
+        "volkite-culverin",
+        "volkite-culverin",
+        "volkite-culverin"
+      ],
+      [
+        "heavy-bolter-mastodon",
+        "heavy-bolter-mastodon",
+        "volkite-culverin",
+        "volkite-culverin"
+      ]
+    ],
+    "model_constraint": {
+      "any_number": true
+    }
+  },
+  {
+    "id": "mastodon-wgo-mfm-3",
+    "unit_id": "mastodon",
+    "faction_id": "adeptus-astartes",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_free": true,
+    "replaces": [
+      "heavy-flamer-mastodon",
+      "heavy-flamer-mastodon"
+    ],
+    "replacement_choice": [
+      [
+        "volkite-culverin",
+        "volkite-culverin"
+      ],
+      [
+        "lascannon",
+        "lascannon"
+      ],
+      [
+        "heavy-bolter-mastodon",
+        "heavy-bolter-mastodon"
+      ]
+    ],
+    "model_constraint": {
+      "any_number": true
+    }
+  },
+  {
+    "id": "predator-annihilator-wgo-mfm-1",
+    "unit_id": "predator-annihilator",
+    "faction_id": "adeptus-astartes",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_free": true,
+    "replacement": [
+      "storm-bolter"
+    ],
+    "model_constraint": {
+      "any_number": true
+    }
+  },
+  {
+    "id": "predator-annihilator-wgo-mfm-2",
+    "unit_id": "predator-annihilator",
+    "faction_id": "adeptus-astartes",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_free": true,
+    "replaces": [
+      "lascannon",
+      "lascannon"
+    ],
+    "replacement": [
+      "heavy-bolter-predator-annihilator",
+      "heavy-bolter-predator-annihilator"
+    ],
+    "model_constraint": {
+      "any_number": true
+    }
+  },
+  {
+    "id": "predator-annihilator-wgo-mfm-3",
+    "unit_id": "predator-annihilator",
+    "faction_id": "adeptus-astartes",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_free": true,
+    "replacement": [
+      "hunter-killer-missile-predator-annihilator"
+    ],
+    "model_constraint": {
+      "any_number": true
+    }
+  },
+  {
+    "id": "predator-destructor-wgo-mfm-1",
+    "unit_id": "predator-destructor",
+    "faction_id": "adeptus-astartes",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_free": true,
+    "replaces": [
+      "lascannon",
+      "lascannon"
+    ],
+    "replacement": [
+      "heavy-bolter-predator-destructor",
+      "heavy-bolter-predator-destructor"
+    ],
+    "model_constraint": {
+      "any_number": true
+    }
+  },
+  {
+    "id": "predator-destructor-wgo-mfm-2",
+    "unit_id": "predator-destructor",
+    "faction_id": "adeptus-astartes",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_free": true,
+    "replacement": [
+      "storm-bolter"
+    ],
+    "model_constraint": {
+      "any_number": true
+    }
+  },
+  {
+    "id": "predator-destructor-wgo-mfm-3",
+    "unit_id": "predator-destructor",
+    "faction_id": "adeptus-astartes",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_free": true,
+    "replacement": [
+      "hunter-killer-missile-predator-destructor"
+    ],
+    "model_constraint": {
+      "any_number": true
+    }
+  },
+  {
+    "id": "rapier-carrier-wgo-mfm-1",
+    "unit_id": "rapier-carrier",
+    "faction_id": "adeptus-astartes",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_free": true,
+    "replaces": [
+      "quad-heavy-bolter"
+    ],
+    "replacement_choice": [
+      [
+        "graviton-cannon"
+      ],
+      [
+        "quad-launcher"
+      ],
+      [
+        "laser-destroyer"
+      ]
+    ],
+    "model_constraint": {
+      "any_number": true
+    }
+  },
+  {
+    "id": "razorback-wgo-mfm-1",
+    "unit_id": "razorback",
+    "faction_id": "adeptus-astartes",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_free": true,
+    "replacement": [
+      "storm-bolter"
+    ],
+    "model_constraint": {
+      "any_number": true
+    }
+  },
+  {
+    "id": "razorback-wgo-mfm-2",
+    "unit_id": "razorback",
+    "faction_id": "adeptus-astartes",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_free": true,
+    "replaces": [
+      "twin-heavy-bolter"
+    ],
+    "replacement": [
+      "twin-lascannon"
+    ],
+    "model_constraint": {
+      "any_number": true
+    }
+  },
+  {
+    "id": "razorback-wgo-mfm-3",
+    "unit_id": "razorback",
+    "faction_id": "adeptus-astartes",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_free": true,
+    "replacement": [
+      "hunter-killer-missile-razorback"
+    ],
+    "model_constraint": {
+      "any_number": true
+    }
+  },
+  {
+    "id": "relic-razorback-wgo-mfm-1",
+    "unit_id": "relic-razorback",
+    "faction_id": "adeptus-astartes",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_free": true,
+    "replacement": [
+      "hunter-killer-missile-relic-razorback"
+    ],
+    "model_constraint": {
+      "any_number": true
+    }
+  },
+  {
+    "id": "relic-razorback-wgo-mfm-2",
+    "unit_id": "relic-razorback",
+    "faction_id": "adeptus-astartes",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_free": true,
+    "replaces": [
+      "twin-heavy-bolter"
+    ],
+    "replacement_choice": [
+      [
+        "twin-assault-cannon"
+      ],
+      [
+        "twin-lascannon"
+      ],
+      [
+        "multi-melta"
+      ]
+    ],
+    "model_constraint": {
+      "any_number": true
+    }
+  },
+  {
+    "id": "relic-razorback-wgo-mfm-3",
+    "unit_id": "relic-razorback",
+    "faction_id": "adeptus-astartes",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_free": true,
+    "replacement": [
+      "storm-bolter"
+    ],
+    "model_constraint": {
+      "any_number": true
+    }
+  },
+  {
+    "id": "rhino-primaris-wgo-mfm-1",
+    "unit_id": "rhino-primaris",
+    "faction_id": "adeptus-astartes",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_free": true,
+    "replacement": [
+      "hunter-killer-missile-rhino-primaris"
+    ],
+    "model_constraint": {
+      "any_number": true
+    }
+  },
+  {
+    "id": "scout-bike-squad-wgo-mfm-1",
+    "unit_id": "scout-bike-squad",
+    "faction_id": "adeptus-astartes",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_free": true,
+    "replaces": [
+      "twin-boltgun"
+    ],
+    "replacement": [
+      "grenade-launcher-scout-bike-squad"
+    ],
+    "model_constraint": {
+      "model_name": "Scout Biker",
+      "any_number": true
+    }
+  },
+  {
+    "id": "scout-bike-squad-wgo-mfm-2",
+    "unit_id": "scout-bike-squad",
+    "faction_id": "adeptus-astartes",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_free": true,
+    "replaces": [
+      "twin-boltgun"
+    ],
+    "replacement": [
+      "grenade-launcher-scout-bike-squad"
+    ],
+    "model_constraint": {
+      "model_name": "Scout Biker Sergeant",
+      "any_number": true
+    }
+  },
+  {
+    "id": "scout-bike-squad-wgo-mfm-3",
+    "unit_id": "scout-bike-squad",
+    "faction_id": "adeptus-astartes",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_free": true,
+    "replaces": [
+      "bolt-pistol"
+    ],
+    "replacement_choice": [
+      [
+        "storm-bolter"
+      ],
+      [
+        "combi-weapon-scout-bike-squad"
+      ],
+      [
+        "grav-pistol"
+      ],
+      [
+        "hand-flamer"
+      ],
+      [
+        "power-weapon-scout-bike-squad"
+      ],
+      [
+        "thunder-hammer-scout-bike-squad"
+      ],
+      [
+        "plasma-pistol-scout-bike-squad"
+      ],
+      [
+        "inferno-pistol-scout-bike-squad"
+      ],
+      [
+        "power-fist-scout-bike-squad"
+      ],
+      [
+        "chainsword-scout-bike-squad"
+      ]
+    ],
+    "model_constraint": {
+      "model_name": "Scout Biker Sergeant",
+      "any_number": true
+    }
+  },
+  {
+    "id": "sicaran-wgo-mfm-1",
+    "unit_id": "sicaran",
+    "faction_id": "adeptus-astartes",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_free": true,
+    "replaces": [
+      "herakles-pattern-autocannon"
+    ],
+    "replacement_choice": [
+      [
+        "omega-plasma-array"
+      ],
+      [
+        "arcus-multi-launcher"
+      ],
+      [
+        "punisher-rotary-cannon"
+      ],
+      [
+        "venator-neutron-laser"
+      ]
+    ],
+    "model_constraint": {
+      "any_number": true
+    }
+  },
+  {
+    "id": "sicaran-wgo-mfm-2",
+    "unit_id": "sicaran",
+    "faction_id": "adeptus-astartes",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_free": true,
+    "replacement_choice": [
+      [
+        "heavy-bolter-sicaran",
+        "heavy-bolter-sicaran"
+      ],
+      [
+        "lascannon",
+        "lascannon"
+      ]
+    ],
+    "model_constraint": {
+      "any_number": true
+    }
+  },
+  {
+    "id": "sicaran-wgo-mfm-3",
+    "unit_id": "sicaran",
+    "faction_id": "adeptus-astartes",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_free": true,
+    "replacement": [
+      "storm-bolter"
+    ],
+    "model_constraint": {
+      "any_number": true
+    }
+  },
+  {
+    "id": "sicaran-wgo-mfm-4",
+    "unit_id": "sicaran",
+    "faction_id": "adeptus-astartes",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_free": true,
+    "replacement": [
+      "hunter-killer-missile-sicaran"
+    ],
+    "model_constraint": {
+      "any_number": true
+    }
+  },
+  {
+    "id": "stormhawk-interceptor-wgo-mfm-1",
+    "unit_id": "stormhawk-interceptor",
+    "faction_id": "adeptus-astartes",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_free": true,
+    "replaces": [
+      "skyhammer-missile-launcher"
+    ],
+    "replacement_choice": [
+      [
+        "twin-heavy-bolter"
+      ],
+      [
+        "typhoon-missile-launcher"
+      ]
+    ],
+    "model_constraint": {
+      "any_number": true
+    }
+  },
+  {
+    "id": "stormhawk-interceptor-wgo-mfm-2",
+    "unit_id": "stormhawk-interceptor",
+    "faction_id": "adeptus-astartes",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_free": true,
+    "replaces": [
+      "las-talon"
+    ],
+    "replacement": [
+      "icarus-stormcannon"
+    ],
+    "model_constraint": {
+      "any_number": true
+    }
+  },
+  {
+    "id": "stormraven-gunship-wgo-mfm-1",
+    "unit_id": "stormraven-gunship",
+    "faction_id": "adeptus-astartes",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_free": true,
+    "replaces": [
+      "twin-assault-cannon"
+    ],
+    "replacement_choice": [
+      [
+        "twin-heavy-plasma-cannon"
+      ],
+      [
+        "twin-lascannon"
+      ]
+    ],
+    "model_constraint": {
+      "any_number": true
+    }
+  },
+  {
+    "id": "stormraven-gunship-wgo-mfm-2",
+    "unit_id": "stormraven-gunship",
+    "faction_id": "adeptus-astartes",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_free": true,
+    "replacement_choice": [
+      [
+        "hurricane-bolter",
+        "hurricane-bolter"
+      ],
+      [
+        "hurricane-bolter"
+      ]
+    ],
+    "model_constraint": {
+      "any_number": true
+    }
+  },
+  {
+    "id": "stormraven-gunship-wgo-mfm-3",
+    "unit_id": "stormraven-gunship",
+    "faction_id": "adeptus-astartes",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_free": true,
+    "replaces": [
+      "typhoon-missile-launcher"
+    ],
+    "replacement_choice": [
+      [
+        "twin-multi-melta"
+      ],
+      [
+        "twin-heavy-bolter"
+      ]
+    ],
+    "model_constraint": {
+      "any_number": true
+    }
+  },
+  {
+    "id": "stormraven-gunship-wgo-mfm-4",
+    "unit_id": "stormraven-gunship",
+    "faction_id": "adeptus-astartes",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_free": true,
+    "replacement_choice": [
+      [
+        "twin-heavy-plasma-cannon"
+      ],
+      [
+        "twin-lascannon"
+      ]
+    ],
+    "model_constraint": {
+      "any_number": true
+    }
+  },
+  {
+    "id": "stormtalon-gunship-wgo-mfm-1",
+    "unit_id": "stormtalon-gunship",
+    "faction_id": "adeptus-astartes",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_free": true,
+    "replaces": [
+      "skyhammer-missile-launcher-stormtalon-gunship"
+    ],
+    "replacement_choice": [
+      [
+        "twin-heavy-bolter"
+      ],
+      [
+        "typhoon-missile-launcher"
+      ],
+      [
+        "twin-lascannon"
+      ]
+    ],
+    "model_constraint": {
+      "any_number": true
+    }
+  },
+  {
+    "id": "tarantula-sentry-battery-wgo-mfm-1",
+    "unit_id": "tarantula-sentry-battery",
+    "faction_id": "adeptus-astartes",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_free": true,
+    "replaces": [
+      "twin-heavy-bolter-tarantula-sentry-battery"
+    ],
+    "replacement": [
+      "twin-lascannon"
+    ],
+    "model_constraint": {
+      "any_number": true
+    }
+  },
+  {
+    "id": "terrax-pattern-termite-wgo-mfm-1",
+    "unit_id": "terrax-pattern-termite",
+    "faction_id": "adeptus-astartes",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_free": true,
+    "replaces": [
+      "combi-weapon-terrax-pattern-termite",
+      "combi-weapon-terrax-pattern-termite"
+    ],
+    "replacement_choice": [
+      [
+        "twin-volkite-charger",
+        "twin-volkite-charger"
+      ],
+      [
+        "heavy-flamer-terrax-pattern-termite",
+        "heavy-flamer-terrax-pattern-termite"
+      ]
+    ],
+    "model_constraint": {
+      "any_number": true
+    }
+  },
+  {
+    "id": "typhon-wgo-mfm-1",
+    "unit_id": "typhon",
+    "faction_id": "adeptus-astartes",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_free": true,
+    "replacement_choice": [
+      [
+        "heavy-bolter-typhon"
+      ],
+      [
+        "heavy-flamer-typhon"
+      ],
+      [
+        "multi-melta"
+      ],
+      [
+        "storm-bolter"
+      ]
+    ],
+    "model_constraint": {
+      "any_number": true
+    }
+  },
+  {
+    "id": "typhon-wgo-mfm-2",
+    "unit_id": "typhon",
+    "faction_id": "adeptus-astartes",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_free": true,
+    "replacement_choice": [
+      [
+        "lascannon",
+        "lascannon"
+      ],
+      [
+        "heavy-bolter-typhon",
+        "heavy-bolter-typhon"
+      ]
+    ],
+    "model_constraint": {
+      "any_number": true
+    }
+  },
+  {
+    "id": "vanguard-veteran-squad-wgo-mfm-1",
+    "unit_id": "vanguard-veteran-squad",
+    "faction_id": "adeptus-astartes",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_free": true,
+    "replaces": [
+      "bolt-pistol"
+    ],
+    "replacement_choice": [
+      [
+        "plasma-pistol-vanguard-veteran-squad"
+      ],
+      [
+        "hand-flamer"
+      ],
+      [
+        "storm-shield"
+      ],
+      [
+        "inferno-pistol-vanguard-veteran-squad"
+      ],
+      [
+        "grav-pistol"
+      ]
+    ],
+    "model_constraint": {
+      "model_name": "Vanguard Veteran Sergeant",
+      "any_number": true
+    }
+  },
+  {
+    "id": "vanguard-veteran-squad-wgo-mfm-2",
+    "unit_id": "vanguard-veteran-squad",
+    "faction_id": "adeptus-astartes",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_free": true,
+    "replaces": [
+      "bolt-pistol"
+    ],
+    "replacement_choice": [
+      [
+        "storm-shield"
+      ],
+      [
+        "plasma-pistol-vanguard-veteran-squad"
+      ],
+      [
+        "grav-pistol"
+      ],
+      [
+        "inferno-pistol-vanguard-veteran-squad"
+      ],
+      [
+        "hand-flamer"
+      ]
+    ],
+    "model_constraint": {
+      "model_name": "Vanguard Veteran",
+      "any_number": true
+    }
+  },
+  {
+    "id": "vindicator-wgo-mfm-1",
+    "unit_id": "vindicator",
+    "faction_id": "adeptus-astartes",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_free": true,
+    "replacement": [
+      "hunter-killer-missile-vindicator"
+    ],
+    "model_constraint": {
+      "any_number": true
+    }
+  },
+  {
+    "id": "vindicator-wgo-mfm-2",
+    "unit_id": "vindicator",
+    "faction_id": "adeptus-astartes",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_free": true,
+    "replacement": [
+      "storm-bolter"
+    ],
+    "model_constraint": {
+      "any_number": true
+    }
+  },
+  {
+    "id": "whirlwind-wgo-mfm-1",
+    "unit_id": "whirlwind",
+    "faction_id": "adeptus-astartes",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_free": true,
+    "replacement": [
+      "hunter-killer-missile-whirlwind"
+    ],
+    "model_constraint": {
+      "any_number": true
+    }
+  },
+  {
+    "id": "whirlwind-wgo-mfm-2",
+    "unit_id": "whirlwind",
+    "faction_id": "adeptus-astartes",
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_free": true,
+    "replacement": [
+      "storm-bolter"
+    ],
+    "model_constraint": {
+      "any_number": true
+    }
   }
 ]

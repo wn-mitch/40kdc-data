@@ -36,6 +36,7 @@
       "boyz",
       "breaka-boyz",
       "flash-gitz",
+      "lootas",
       "mek-gunz",
       "nobz",
       "tankbustas"
@@ -60,6 +61,7 @@
     "leader_id": "big-mek-with-shokk-attack-gun",
     "eligible_bodyguard_ids": [
       "boyz",
+      "lootas",
       "mek-gunz",
       "nobz",
       "tankbustas"
@@ -92,6 +94,16 @@
     }
   },
   {
+    "leader_id": "boss-zagstruk",
+    "eligible_bodyguard_ids": [
+      "stormboyz"
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    }
+  },
+  {
     "leader_id": "deffkilla-wartrike",
     "eligible_bodyguard_ids": [
       "warbikers"
@@ -115,10 +127,35 @@
     }
   },
   {
+    "leader_id": "kaptin-badrukk",
+    "eligible_bodyguard_ids": [
+      "flash-gitz"
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    }
+  },
+  {
+    "leader_id": "mad-dok-grotsnik",
+    "eligible_bodyguard_ids": [
+      "boyz",
+      "burna-boyz",
+      "lootas",
+      "nobz",
+      "tankbustas"
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    }
+  },
+  {
     "leader_id": "mek",
     "eligible_bodyguard_ids": [
       "boyz",
       "flash-gitz",
+      "lootas",
       "mek-gunz",
       "nobz",
       "tankbustas"
@@ -164,7 +201,9 @@
     "eligible_bodyguard_ids": [
       "boyz",
       "breaka-boyz",
+      "burna-boyz",
       "flash-gitz",
+      "lootas",
       "nobz",
       "tankbustas"
     ],
@@ -199,6 +238,16 @@
     "leader_id": "warboss-in-mega-armour",
     "eligible_bodyguard_ids": [
       "meganobz"
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    }
+  },
+  {
+    "leader_id": "warboss-on-warbike",
+    "eligible_bodyguard_ids": [
+      "warbikers"
     ],
     "game_version": {
       "edition": "11th",

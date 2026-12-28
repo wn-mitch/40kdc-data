@@ -96,6 +96,46 @@ export function unitIdForDatasheet(dump: MfmDump, ds: DatasheetRow | undefined):
   return routed?.unitId ?? slugOf(dump.enName(ds));
 }
 
+const shadowedCache = new WeakMap<MfmDump, Set<string>>();
+
+/**
+ * True for a Legends datasheet the ingest leaves out: a live datasheet filed in the same roster
+ * already has its unit id (the Space Wolves Venerable Dreadnought, in the pool Legends: Space
+ * Marines files its own under). Every other Legends datasheet is a unit of its own, flagged
+ * `is_legend`.
+ */
+export function isShadowedLegend(dump: MfmDump, ds: DatasheetRow): boolean {
+  if (!ds.isLegends || !ds.id) return false;
+  let shadowed = shadowedCache.get(dump);
+  if (!shadowed) {
+    shadowed = new Set<string>();
+    shadowedCache.set(dump, shadowed);
+    // A partial dump (a focused fixture) without the routing tables files nothing in a roster.
+    if (dump.tables.faction_keyword && dump.tables.publication) {
+      const fkById = dump.byId("faction_keyword");
+      const rostersOf = (row: DatasheetRow): string[] => {
+        const fk = dump.factionKeywordOfDatasheet(row.id!);
+        const home = repoDirForFactionName(fk ? dump.enName(fkById.get(fk)) : undefined);
+        return home ? [home, ...(SHARED_ROSTERS[home] ?? [])] : [];
+      };
+      const liveRosters = new Map<string, Set<string>>();
+      for (const row of dump.table("datasheet")) {
+        if (!row.id || row.isLegends) continue;
+        const id = unitIdForDatasheet(dump, row);
+        if (!id) continue;
+        const rosters = liveRosters.get(id) ?? liveRosters.set(id, new Set()).get(id)!;
+        for (const roster of rostersOf(row)) rosters.add(roster);
+      }
+      for (const row of dump.table("datasheet")) {
+        if (!row.id || !row.isLegends) continue;
+        const live = liveRosters.get(unitIdForDatasheet(dump, row) ?? "");
+        if (live && rostersOf(row).some((roster) => live.has(roster))) shadowed.add(row.id);
+      }
+    }
+  }
+  return shadowed.has(ds.id);
+}
+
 /**
  * The unit id whose per-unit weapon variants (`<weapon>-<unit>`) a unit uses: a chapter reprint
  * shares its generic unit's weapon records, so it resolves variants under the generic slug.

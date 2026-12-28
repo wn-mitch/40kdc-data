@@ -31,7 +31,7 @@ import { datasheetEquipment } from "./equipment.js";
 import * as fs from "fs";
 import * as path from "path";
 import { nameToId } from "../converters/id-generator.js";
-import { chapterReprints, unitIdForDatasheet, weaponOwnerId } from "./chapter-reprints.js";
+import { chapterReprints, isShadowedLegend, unitIdForDatasheet, weaponOwnerId } from "./chapter-reprints.js";
 import { datasheetTwins } from "./datasheet-twins.js";
 import { MfmDump, type DatasheetRow,
 type PublicationRow,
@@ -1987,7 +1987,7 @@ export function runWargear(dump: MfmDump, write: boolean, onlyDir?: string): War
   // Bucket datasheets by candidate repo dir.
   const byDir = new Map<string, DatasheetRow[]>();
   for (const ds of dump.table("datasheet")) {
-    if (ds.isLegends) continue;
+    if (isShadowedLegend(dump, ds)) continue;
     for (const dir of candidateDirs(dump, ds)) {
       if (!dirs.has(dir)) continue;
       (byDir.get(dir) ?? byDir.set(dir, []).get(dir)!).push(ds);
@@ -2446,7 +2446,7 @@ export function forEachDirDatasheet(dump: MfmDump, cb: (ctx: DirDatasheetCtx) =>
   const dirs = repoDirs();
   const byDir = new Map<string, DatasheetRow[]>();
   for (const ds of dump.table("datasheet")) {
-    if (ds.isLegends) continue;
+    if (isShadowedLegend(dump, ds)) continue;
     for (const dir of candidateDirs(dump, ds)) {
       if (!dirs.has(dir)) continue;
       (byDir.get(dir) ?? byDir.set(dir, []).get(dir)!).push(ds);
@@ -2552,7 +2552,7 @@ export function runWargearBudgets(dump: MfmDump, onlyDir?: string): BudgetReport
   const dirs = repoDirs();
   const byDir = new Map<string, DatasheetRow[]>();
   for (const ds of dump.table("datasheet")) {
-    if (ds.isLegends) continue;
+    if (isShadowedLegend(dump, ds)) continue;
     for (const dir of candidateDirs(dump, ds)) {
       if (!dirs.has(dir)) continue;
       (byDir.get(dir) ?? byDir.set(dir, []).get(dir)!).push(ds);
@@ -2702,7 +2702,7 @@ export function runWargearCosts(dump: MfmDump, onlyDir?: string): WargearCostsRe
   const dirs = repoDirs();
   const byDir = new Map<string, DatasheetRow[]>();
   for (const ds of dump.table("datasheet")) {
-    if (ds.isLegends) continue;
+    if (isShadowedLegend(dump, ds)) continue;
     for (const dir of candidateDirs(dump, ds)) {
       if (!dirs.has(dir)) continue;
       (byDir.get(dir) ?? byDir.set(dir, []).get(dir)!).push(ds);
@@ -2849,7 +2849,7 @@ export function runCompositionNames(dump: MfmDump, onlyDir?: string): CompNamesR
   const dirs = repoDirs();
   const byDir = new Map<string, DatasheetRow[]>();
   for (const ds of dump.table("datasheet")) {
-    if (ds.isLegends) continue;
+    if (isShadowedLegend(dump, ds)) continue;
     for (const dir of candidateDirs(dump, ds)) {
       if (!dirs.has(dir)) continue;
       (byDir.get(dir) ?? byDir.set(dir, []).get(dir)!).push(ds);
@@ -3205,7 +3205,7 @@ export function runCompositionTiers(dump: MfmDump, onlyDir?: string): CompTiersR
   const dirs = repoDirs();
   const byDir = new Map<string, DatasheetRow[]>();
   for (const ds of dump.table("datasheet")) {
-    if (ds.isLegends) continue;
+    if (isShadowedLegend(dump, ds)) continue;
     for (const dir of candidateDirs(dump, ds)) {
       if (!dirs.has(dir)) continue;
       (byDir.get(dir) ?? byDir.set(dir, []).get(dir)!).push(ds);

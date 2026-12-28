@@ -219,6 +219,10 @@
       {
         "namespace": "mfm",
         "id": "3fb8f047-b5d7-41cf-b4c8-26ddd50e3f86"
+      },
+      {
+        "namespace": "mfm",
+        "id": "ba1e9823-9bcb-4ed6-920c-e2c202c476f8"
       }
     ]
   },
@@ -777,11 +781,31 @@
       },
       {
         "namespace": "mfm",
+        "id": "29654dc6-746b-49ed-a919-20f6f598892a"
+      },
+      {
+        "namespace": "mfm",
         "id": "2df092a9-a024-44f2-9d82-1e1e02447c4a"
       },
       {
         "namespace": "mfm",
+        "id": "3378ddc6-fa78-4e4f-99ec-91abfe80d70d"
+      },
+      {
+        "namespace": "mfm",
+        "id": "39d88b04-359f-4236-af03-c0e633380283"
+      },
+      {
+        "namespace": "mfm",
         "id": "40e69e46-ce1d-4329-a091-fccd8ccf0f42"
+      },
+      {
+        "namespace": "mfm",
+        "id": "6fcaa0ce-a794-43e9-a3c0-b95d1613045d"
+      },
+      {
+        "namespace": "mfm",
+        "id": "7e603a91-36fc-4272-91fc-63a61eb869db"
       },
       {
         "namespace": "mfm",
@@ -1607,13 +1631,13 @@
     "type": "melee",
     "profiles": [
       {
-        "name": "Deff rolla",
+        "name": "Deff Rolla",
         "range": "Melee",
         "stats": {
           "A": 6,
-          "S": 9,
-          "AP": -1,
-          "D": 2,
+          "S": 10,
+          "AP": -2,
+          "D": 3,
           "WS": 3
         },
         "keywords": []
@@ -1627,6 +1651,10 @@
       {
         "namespace": "bsdata",
         "id": "de9b-6229-5f85-bdbe"
+      },
+      {
+        "namespace": "mfm",
+        "id": "197aa4f2-1255-40db-ba9e-e89492f4e9f9"
       },
       {
         "namespace": "mfm",
@@ -2109,6 +2137,10 @@
       {
         "namespace": "bsdata",
         "id": "13e7-e408-69ab-5aef"
+      },
+      {
+        "namespace": "mfm",
+        "id": "0ef05195-0600-4949-b750-6d3944cea20d"
       },
       {
         "namespace": "mfm",
@@ -3046,6 +3078,10 @@
       {
         "namespace": "mfm",
         "id": "5ebb148a-8035-481c-b85d-2c4d9062c7b2"
+      },
+      {
+        "namespace": "mfm",
+        "id": "efc42c75-6e74-4ced-b6a4-a9170e2f4a3a"
       },
       {
         "namespace": "mfm",
@@ -4685,11 +4721,19 @@
       },
       {
         "namespace": "mfm",
+        "id": "1993bd72-fff3-4a18-9c6e-03bbb677a2a5"
+      },
+      {
+        "namespace": "mfm",
         "id": "35e4d773-1c11-4635-9091-2c7ee5dc1a02"
       },
       {
         "namespace": "mfm",
         "id": "4bf0bb8d-958e-46ce-b1f7-9c0819306065"
+      },
+      {
+        "namespace": "mfm",
+        "id": "68a37848-805d-4124-8f16-e41b64429be5"
       },
       {
         "namespace": "mfm",
@@ -4782,6 +4826,10 @@
     "external_refs": [
       {
         "namespace": "mfm",
+        "id": "147e39b3-dda2-41f4-8525-03cd021fd251"
+      },
+      {
+        "namespace": "mfm",
         "id": "446c40e0-97d1-4e9f-8cb4-4053d4be8a87"
       },
       {
@@ -4803,6 +4851,14 @@
       {
         "namespace": "mfm",
         "id": "9278c5b2-c0c8-4d9d-afca-cc7ebbe46ce8"
+      },
+      {
+        "namespace": "mfm",
+        "id": "939662f3-7d8d-442c-bc65-14451f1a28b8"
+      },
+      {
+        "namespace": "mfm",
+        "id": "bd528d77-5ec7-4421-8bc9-88937cf2ea8f"
       },
       {
         "namespace": "mfm",
@@ -6682,6 +6738,10 @@
       },
       {
         "namespace": "mfm",
+        "id": "80a42adc-6efc-4a0d-9edb-014f2bbd4fe0"
+      },
+      {
+        "namespace": "mfm",
         "id": "a8348f7b-75b5-47a4-af98-85bcd0741553"
       },
       {
@@ -6961,7 +7021,10 @@
             "keyword_id": "ignores-cover"
           },
           {
-            "keyword_id": "blast"
+            "keyword_id": "blast",
+            "parameters": {
+              "value": 1
+            }
           }
         ]
       }
@@ -6974,6 +7037,10 @@
       {
         "namespace": "bsdata",
         "id": "d8de-b5ae-eece-da84"
+      },
+      {
+        "namespace": "mfm",
+        "id": "15ce873f-aeba-43aa-9dd0-318545856fc9"
       },
       {
         "namespace": "mfm",
@@ -7287,6 +7354,10 @@
       {
         "namespace": "mfm",
         "id": "b8f4df3a-1c25-4165-9be8-aac5f34684a3"
+      },
+      {
+        "namespace": "mfm",
+        "id": "df188d80-0ac6-47ff-b371-b681b8cd4233"
       },
       {
         "namespace": "mfm",
@@ -7824,6 +7895,10 @@
     "external_refs": [
       {
         "namespace": "mfm",
+        "id": "1e3647d5-d65e-45b3-8677-cc997c76ca5d"
+      },
+      {
+        "namespace": "mfm",
         "id": "a4ff364f-c84e-49c5-b70d-b346c17a4d77"
       },
       {
@@ -7923,6 +7998,10 @@
       {
         "namespace": "mfm",
         "id": "9ec96b9c-2dae-4d43-a6eb-dad40fab3d63"
+      },
+      {
+        "namespace": "mfm",
+        "id": "a47ab132-ec02-4950-a1c7-a83722d115c6"
       }
     ],
     "name": "Dual Dakkagun",
@@ -8212,6 +8291,10 @@
       {
         "namespace": "mfm",
         "id": "becd3248-6ec9-4370-bb7c-4548fa52cfec"
+      },
+      {
+        "namespace": "mfm",
+        "id": "c228a400-0efc-4783-9ef9-022e0276a37c"
       },
       {
         "namespace": "mfm",
@@ -11409,6 +11492,1811 @@
     ],
     "game_modes": [
       "combat-patrol"
+    ]
+  },
+  {
+    "id": "da-rippa",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "009fb647-2b0c-47b3-9078-53da59a12d19"
+      }
+    ],
+    "name": "Da Rippa",
+    "type": "ranged",
+    "profiles": [
+      {
+        "name": "Standard",
+        "range": 24,
+        "stats": {
+          "A": 3,
+          "S": 7,
+          "AP": -2,
+          "D": 2,
+          "BS": 5
+        },
+        "keywords": [
+          {
+            "keyword_id": "heavy"
+          },
+          {
+            "keyword_id": "sustained-hits",
+            "parameters": {
+              "value": 1
+            }
+          }
+        ]
+      },
+      {
+        "name": "Supercharge",
+        "range": 24,
+        "stats": {
+          "A": 3,
+          "S": 8,
+          "AP": -3,
+          "D": 3,
+          "BS": 5
+        },
+        "keywords": [
+          {
+            "keyword_id": "sustained-hits",
+            "parameters": {
+              "value": 1
+            }
+          },
+          {
+            "keyword_id": "heavy"
+          },
+          {
+            "keyword_id": "hazardous"
+          }
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    }
+  },
+  {
+    "id": "lifta-droppa",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "ba060788-6f22-41d2-858f-ce80aa9b7673"
+      }
+    ],
+    "name": "Lifta-droppa",
+    "type": "ranged",
+    "profiles": [
+      {
+        "name": "Lifta-droppa",
+        "range": 36,
+        "stats": {
+          "A": 4,
+          "S": 6,
+          "AP": -3,
+          "D": "D6+1",
+          "BS": 5
+        },
+        "keywords": [
+          {
+            "keyword_id": "anti",
+            "parameters": {
+              "target_keyword": "Vehicle",
+              "threshold": 3
+            }
+          }
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    }
+  },
+  {
+    "id": "da-vulchas-klaws-and-choppa",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "a9e9e91c-84b2-4092-884c-6647f4217ff0"
+      }
+    ],
+    "name": "Da Vulcha's Klaws and Choppa",
+    "type": "melee",
+    "profiles": [
+      {
+        "name": "Da Vulcha's Klaws and Choppa",
+        "range": "Melee",
+        "stats": {
+          "A": 6,
+          "S": 8,
+          "AP": -2,
+          "D": 2,
+          "WS": 2
+        }
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    }
+  },
+  {
+    "id": "tank-kannon",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "c761cf63-f5e0-4594-b6f5-92f4aed8d01a"
+      }
+    ],
+    "name": "Tank Kannon",
+    "type": "ranged",
+    "profiles": [
+      {
+        "name": "Blasta",
+        "range": 48,
+        "stats": {
+          "A": 10,
+          "S": 6,
+          "AP": -1,
+          "D": 1,
+          "BS": 5
+        },
+        "keywords": [
+          {
+            "keyword_id": "blast",
+            "parameters": {
+              "value": 2
+            }
+          }
+        ]
+      },
+      {
+        "name": "Tankhamma",
+        "range": 48,
+        "stats": {
+          "A": 2,
+          "S": 16,
+          "AP": -3,
+          "D": "D6+6",
+          "BS": 5
+        },
+        "keywords": [
+          {
+            "keyword_id": "heavy"
+          }
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    }
+  },
+  {
+    "id": "dual-kustom-mega-blasta",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "3afaa121-06da-4e7f-adaa-5c119dfd9eed"
+      }
+    ],
+    "name": "Dual Kustom Mega-blasta",
+    "type": "ranged",
+    "profiles": [
+      {
+        "name": "Dual Kustom Mega-blasta",
+        "range": 24,
+        "stats": {
+          "A": 3,
+          "S": 9,
+          "AP": -2,
+          "D": 3,
+          "BS": 4
+        },
+        "keywords": [
+          {
+            "keyword_id": "hazardous"
+          },
+          {
+            "keyword_id": "twin-linked"
+          }
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    }
+  },
+  {
+    "id": "dual-rokkit-launcha",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "bbed37e4-f1a3-433e-871e-d5fa21b822de"
+      }
+    ],
+    "name": "Dual Rokkit Launcha",
+    "type": "ranged",
+    "profiles": [
+      {
+        "name": "Blasta",
+        "range": 24,
+        "stats": {
+          "A": 2,
+          "S": 4,
+          "AP": 0,
+          "D": 1,
+          "BS": 5
+        },
+        "keywords": [
+          {
+            "keyword_id": "twin-linked"
+          },
+          {
+            "keyword_id": "blast",
+            "parameters": {
+              "value": 2
+            }
+          }
+        ]
+      },
+      {
+        "name": "Busta",
+        "range": 24,
+        "stats": {
+          "A": 2,
+          "S": 10,
+          "AP": -2,
+          "D": 3,
+          "BS": 5
+        },
+        "keywords": [
+          {
+            "keyword_id": "twin-linked"
+          }
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    }
+  },
+  {
+    "id": "dual-skorcha",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "a7ff937e-787c-46ad-b6ab-982d2fa8c889"
+      }
+    ],
+    "name": "Dual Skorcha",
+    "type": "ranged",
+    "profiles": [
+      {
+        "name": "Dual Skorcha",
+        "range": 12,
+        "stats": {
+          "A": 3,
+          "S": 5,
+          "AP": 0,
+          "D": 1,
+          "BS": null
+        },
+        "keywords": [
+          {
+            "keyword_id": "twin-linked"
+          },
+          {
+            "keyword_id": "blast",
+            "parameters": {
+              "value": 1
+            }
+          },
+          {
+            "keyword_id": "torrent"
+          }
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    }
+  },
+  {
+    "id": "dual-grotzooka",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "1b2aca54-4d49-4303-bf68-3616b4db3f42"
+      }
+    ],
+    "name": "Dual Grotzooka",
+    "type": "ranged",
+    "profiles": [
+      {
+        "name": "Dual Grotzooka",
+        "range": 18,
+        "stats": {
+          "A": "D3+3",
+          "S": 6,
+          "AP": -1,
+          "D": 1,
+          "BS": 4
+        },
+        "keywords": [
+          {
+            "keyword_id": "ignores-cover"
+          },
+          {
+            "keyword_id": "blast",
+            "parameters": {
+              "value": 1
+            }
+          },
+          {
+            "keyword_id": "twin-linked"
+          }
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    }
+  },
+  {
+    "id": "mega-tank-weapons",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "f685452d-1de5-46a6-a545-40305a8e5f5b"
+      }
+    ],
+    "name": "Mega-tank Weapons",
+    "type": "ranged",
+    "profiles": [
+      {
+        "name": "Mega-tank Weapons",
+        "range": 18,
+        "stats": {
+          "A": 10,
+          "S": 5,
+          "AP": 0,
+          "D": 1,
+          "BS": 4
+        },
+        "keywords": [
+          {
+            "keyword_id": "rapid-fire",
+            "parameters": {
+              "value": 10
+            }
+          }
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    }
+  },
+  {
+    "id": "grot-tank-shoota",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "c3a7a357-4760-4e4d-a3b4-9d4322b17f9d"
+      }
+    ],
+    "name": "Grot Tank Shoota",
+    "type": "ranged",
+    "profiles": [
+      {
+        "name": "Grot Tank Shoota",
+        "range": 36,
+        "stats": {
+          "A": 3,
+          "S": 5,
+          "AP": 0,
+          "D": 1,
+          "BS": 4
+        },
+        "keywords": [
+          {
+            "keyword_id": "devastating-wounds"
+          },
+          {
+            "keyword_id": "rapid-fire",
+            "parameters": {
+              "value": 2
+            }
+          }
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    }
+  },
+  {
+    "id": "ramshackle-hull",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "ce375982-50be-4ebf-894c-9d6637455c0c"
+      }
+    ],
+    "name": "Ramshackle Hull",
+    "type": "melee",
+    "profiles": [
+      {
+        "name": "Ramshackle Hull",
+        "range": "Melee",
+        "stats": {
+          "A": 3,
+          "S": 6,
+          "AP": 0,
+          "D": 1,
+          "WS": 5
+        }
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    }
+  },
+  {
+    "id": "deffgun",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "35abd96a-1775-4813-99c3-a2f25885d676"
+      }
+    ],
+    "name": "Deffgun",
+    "type": "ranged",
+    "profiles": [
+      {
+        "name": "Deffgun",
+        "range": 48,
+        "stats": {
+          "A": 2,
+          "S": 8,
+          "AP": -1,
+          "D": 2,
+          "BS": 6
+        },
+        "keywords": [
+          {
+            "keyword_id": "heavy"
+          },
+          {
+            "keyword_id": "rapid-fire",
+            "parameters": {
+              "value": 1
+            }
+          }
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    }
+  },
+  {
+    "id": "gun-stock-and-fists",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "d89d6e7e-421d-4068-bd59-3618f1fe921f"
+      },
+      {
+        "namespace": "mfm",
+        "id": "da5621f8-9c54-4e4b-ae2a-7e9429cd4b44"
+      }
+    ],
+    "name": "Gun Stock and Fists",
+    "type": "melee",
+    "profiles": [
+      {
+        "name": "Gun Stock and Fists",
+        "range": "Melee",
+        "stats": {
+          "A": 2,
+          "S": 5,
+          "AP": 0,
+          "D": 1,
+          "WS": 3
+        }
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    }
+  },
+  {
+    "id": "cuttin-flames",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "4945d328-3e93-471b-b90a-352d63de0e69"
+      }
+    ],
+    "name": "Cuttin' Flames",
+    "type": "melee",
+    "profiles": [
+      {
+        "name": "Cuttin' Flames",
+        "range": "Melee",
+        "stats": {
+          "A": 2,
+          "S": 4,
+          "AP": -2,
+          "D": 1,
+          "WS": 4
+        }
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    }
+  },
+  {
+    "id": "armoured-hull-grot-mega-tank",
+    "name": "Armoured hull",
+    "type": "melee",
+    "profiles": [
+      {
+        "name": "Armoured Hull",
+        "range": "Melee",
+        "stats": {
+          "A": 6,
+          "S": 4,
+          "AP": 0,
+          "D": 1,
+          "WS": 4
+        },
+        "keywords": []
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "external_refs": [
+      {
+        "namespace": "bsdata",
+        "id": "1ebb-4e0a-9896-734f"
+      },
+      {
+        "namespace": "bsdata",
+        "id": "c20a-6327-4743-4114"
+      },
+      {
+        "namespace": "mfm",
+        "id": "31148818-73a0-4d36-98a6-6352c5990674"
+      },
+      {
+        "namespace": "mfm",
+        "id": "3fb8f047-b5d7-41cf-b4c8-26ddd50e3f86"
+      },
+      {
+        "namespace": "mfm",
+        "id": "ba1e9823-9bcb-4ed6-920c-e2c202c476f8"
+      }
+    ]
+  },
+  {
+    "id": "big-choppa-warboss-on-warbike",
+    "name": "Big choppa",
+    "type": "melee",
+    "profiles": [
+      {
+        "name": "Big Choppa",
+        "range": "Melee",
+        "stats": {
+          "A": 6,
+          "S": 9,
+          "AP": -1,
+          "D": 2,
+          "WS": 2
+        },
+        "keywords": [
+          {
+            "keyword_id": "cleave",
+            "parameters": {
+              "value": 2
+            }
+          }
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "2803fbb7-3564-4a9e-8038-2db568742a0d"
+      },
+      {
+        "namespace": "mfm",
+        "id": "65a34ea0-9de2-4aee-ba0b-e000ec821038"
+      },
+      {
+        "namespace": "mfm",
+        "id": "9182041a-6322-4530-92b3-aa95c6c5829e"
+      }
+    ]
+  },
+  {
+    "id": "choppa-kaptin-badrukk",
+    "name": "Choppas",
+    "type": "melee",
+    "profiles": [
+      {
+        "name": "Choppa",
+        "range": "Melee",
+        "stats": {
+          "A": 3,
+          "S": 5,
+          "AP": -1,
+          "D": 1,
+          "WS": 3
+        },
+        "keywords": []
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "5606d68a-3992-4f54-a2a5-b13cf072c2d2"
+      },
+      {
+        "namespace": "mfm",
+        "id": "657458ab-fd4b-4bc2-ada6-f059387fb3b7"
+      },
+      {
+        "namespace": "mfm",
+        "id": "703ec7fa-4349-4bd9-ba66-5972c48a4217"
+      }
+    ]
+  },
+  {
+    "id": "crushin-bulk-kill-tank",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "1e0d3a94-5208-4ece-b9ad-55bbf33d008d"
+      },
+      {
+        "namespace": "mfm",
+        "id": "1e3647d5-d65e-45b3-8677-cc997c76ca5d"
+      },
+      {
+        "namespace": "mfm",
+        "id": "a4ff364f-c84e-49c5-b70d-b346c17a4d77"
+      },
+      {
+        "namespace": "mfm",
+        "id": "b1fcf701-d3b4-4d6e-8623-ebad7b66656d"
+      }
+    ],
+    "name": "Crushin’ Bulk",
+    "type": "melee",
+    "profiles": [
+      {
+        "name": "Crushin' Bulk",
+        "range": "Melee",
+        "stats": {
+          "A": 6,
+          "S": 8,
+          "AP": -2,
+          "D": 2,
+          "WS": 3
+        },
+        "keywords": [
+          {
+            "keyword_id": "cleave",
+            "parameters": {
+              "value": 2
+            }
+          }
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    }
+  },
+  {
+    "id": "dual-big-shoota-grot-mega-tank",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "6a6c77d8-b944-4bb4-911d-c41d1cb9b46e"
+      },
+      {
+        "namespace": "mfm",
+        "id": "9cc79ab5-7be2-4060-b5da-06c528177ffa"
+      },
+      {
+        "namespace": "mfm",
+        "id": "becd3248-6ec9-4370-bb7c-4548fa52cfec"
+      },
+      {
+        "namespace": "mfm",
+        "id": "c228a400-0efc-4783-9ef9-022e0276a37c"
+      },
+      {
+        "namespace": "mfm",
+        "id": "cd6ff115-733f-49ef-b06e-085ec582feb0"
+      }
+    ],
+    "name": "Dual Big Shoota",
+    "type": "ranged",
+    "profiles": [
+      {
+        "name": "Dual Big Shoota",
+        "range": 36,
+        "stats": {
+          "A": 6,
+          "S": 5,
+          "AP": 0,
+          "D": 1,
+          "BS": 4
+        },
+        "keywords": [
+          {
+            "keyword_id": "lethal-hits",
+            "parameters": {
+              "excluded_target_keywords": [
+                "Monster",
+                "Vehicle"
+              ]
+            }
+          },
+          {
+            "keyword_id": "rapid-fire",
+            "parameters": {
+              "value": 4
+            }
+          }
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    }
+  },
+  {
+    "id": "kannon-big-trakk",
+    "name": "Kannon",
+    "type": "ranged",
+    "profiles": [
+      {
+        "name": "Frag",
+        "range": 36,
+        "stats": {
+          "A": 3,
+          "S": 5,
+          "AP": 0,
+          "D": 1,
+          "BS": 5
+        },
+        "keywords": [
+          {
+            "keyword_id": "blast",
+            "parameters": {
+              "value": 1
+            }
+          }
+        ]
+      },
+      {
+        "name": "Shell",
+        "range": 36,
+        "stats": {
+          "A": 1,
+          "S": 9,
+          "AP": -2,
+          "D": "D3+3",
+          "BS": 5
+        },
+        "keywords": []
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "external_refs": [
+      {
+        "namespace": "bsdata",
+        "id": "1fcf-a839-4b11-5177"
+      },
+      {
+        "namespace": "bsdata",
+        "id": "89b2-c3b0-388b-e03a"
+      },
+      {
+        "namespace": "bsdata",
+        "id": "b770-d969-e667-3e1a"
+      },
+      {
+        "namespace": "mfm",
+        "id": "1d34880f-76a2-42b7-81a4-97818f5474e4"
+      },
+      {
+        "namespace": "mfm",
+        "id": "98da6f28-42af-42c8-9949-15f2957520e0"
+      },
+      {
+        "namespace": "mfm",
+        "id": "b5e7c71d-f4e6-48be-965b-0f52fb8aadaf"
+      },
+      {
+        "namespace": "mfm",
+        "id": "c78cae25-9bca-41d7-aba2-f9cad52fbd70"
+      }
+    ]
+  },
+  {
+    "id": "kannon-kill-tank",
+    "name": "Kannon",
+    "type": "ranged",
+    "profiles": [
+      {
+        "name": "Frag",
+        "range": 48,
+        "stats": {
+          "A": "2D6",
+          "S": 6,
+          "AP": -1,
+          "D": 1,
+          "BS": 5
+        },
+        "keywords": [
+          {
+            "keyword_id": "blast",
+            "parameters": {
+              "value": 2
+            }
+          }
+        ]
+      },
+      {
+        "name": "Shell",
+        "range": 48,
+        "stats": {
+          "A": 2,
+          "S": 12,
+          "AP": -3,
+          "D": "D3+3",
+          "BS": 5
+        },
+        "keywords": [
+          {
+            "keyword_id": "heavy"
+          }
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "external_refs": [
+      {
+        "namespace": "bsdata",
+        "id": "1fcf-a839-4b11-5177"
+      },
+      {
+        "namespace": "bsdata",
+        "id": "89b2-c3b0-388b-e03a"
+      },
+      {
+        "namespace": "bsdata",
+        "id": "b770-d969-e667-3e1a"
+      },
+      {
+        "namespace": "mfm",
+        "id": "1d34880f-76a2-42b7-81a4-97818f5474e4"
+      },
+      {
+        "namespace": "mfm",
+        "id": "98da6f28-42af-42c8-9949-15f2957520e0"
+      },
+      {
+        "namespace": "mfm",
+        "id": "b5e7c71d-f4e6-48be-965b-0f52fb8aadaf"
+      },
+      {
+        "namespace": "mfm",
+        "id": "bff613fc-be75-49f1-a1a5-f86149e85a45"
+      }
+    ]
+  },
+  {
+    "id": "killsaw-warboss-on-warbike",
+    "name": "Killsaw",
+    "type": "melee",
+    "profiles": [
+      {
+        "name": "Killsaw",
+        "range": "Melee",
+        "stats": {
+          "A": 6,
+          "S": 12,
+          "AP": -2,
+          "D": 3,
+          "WS": 3
+        },
+        "keywords": []
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "external_refs": [
+      {
+        "namespace": "bsdata",
+        "id": "1fcb-dc8b-d7f0-8867"
+      },
+      {
+        "namespace": "bsdata",
+        "id": "7da1-5006-14ad-879"
+      },
+      {
+        "namespace": "bsdata",
+        "id": "8ca4-9bdd-d210-624d"
+      },
+      {
+        "namespace": "bsdata",
+        "id": "a3d0-1971-d5df-1651"
+      },
+      {
+        "namespace": "bsdata",
+        "id": "f2b6-081e-9852-f9b9"
+      },
+      {
+        "namespace": "mfm",
+        "id": "94177ecb-6512-485c-95d4-a8e60ca7d4ab"
+      },
+      {
+        "namespace": "mfm",
+        "id": "f53283a4-2670-421c-af16-4eb1b6404afa"
+      }
+    ]
+  },
+  {
+    "id": "kustom-mega-blasta-burna-boyz",
+    "name": "Kustom mega-blasta",
+    "type": "ranged",
+    "profiles": [
+      {
+        "name": "Kustom Mega-blasta",
+        "range": 24,
+        "stats": {
+          "A": 3,
+          "S": 9,
+          "AP": -2,
+          "D": 3,
+          "BS": 5
+        },
+        "keywords": [
+          {
+            "keyword_id": "hazardous"
+          }
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "external_refs": [
+      {
+        "namespace": "bsdata",
+        "id": "3a32-9786-f13e-4939"
+      },
+      {
+        "namespace": "bsdata",
+        "id": "7242-bca9-a3c7-ba6a"
+      },
+      {
+        "namespace": "mfm",
+        "id": "147252ec-4614-4d8f-8038-628f2a78cd0a"
+      },
+      {
+        "namespace": "mfm",
+        "id": "5ebb148a-8035-481c-b85d-2c4d9062c7b2"
+      },
+      {
+        "namespace": "mfm",
+        "id": "76ee1e1c-ec99-40a4-8fb3-8d51c4588a31"
+      },
+      {
+        "namespace": "mfm",
+        "id": "efc42c75-6e74-4ced-b6a4-a9170e2f4a3a"
+      },
+      {
+        "namespace": "mfm",
+        "id": "f874696a-31d3-4c06-97b7-354ce44a82de"
+      }
+    ]
+  },
+  {
+    "id": "kustom-mega-blasta-lootas",
+    "name": "Kustom mega-blasta",
+    "type": "ranged",
+    "profiles": [
+      {
+        "name": "Kustom Mega-blasta",
+        "range": 24,
+        "stats": {
+          "A": 3,
+          "S": 9,
+          "AP": -2,
+          "D": 3,
+          "BS": 5
+        },
+        "keywords": [
+          {
+            "keyword_id": "hazardous"
+          }
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "external_refs": [
+      {
+        "namespace": "bsdata",
+        "id": "3a32-9786-f13e-4939"
+      },
+      {
+        "namespace": "bsdata",
+        "id": "7242-bca9-a3c7-ba6a"
+      },
+      {
+        "namespace": "mfm",
+        "id": "147252ec-4614-4d8f-8038-628f2a78cd0a"
+      },
+      {
+        "namespace": "mfm",
+        "id": "5ebb148a-8035-481c-b85d-2c4d9062c7b2"
+      },
+      {
+        "namespace": "mfm",
+        "id": "76ee1e1c-ec99-40a4-8fb3-8d51c4588a31"
+      },
+      {
+        "namespace": "mfm",
+        "id": "8c92d392-a7cb-402b-9762-505478d979d0"
+      },
+      {
+        "namespace": "mfm",
+        "id": "efc42c75-6e74-4ced-b6a4-a9170e2f4a3a"
+      },
+      {
+        "namespace": "mfm",
+        "id": "f874696a-31d3-4c06-97b7-354ce44a82de"
+      }
+    ]
+  },
+  {
+    "id": "lobba-kill-tank",
+    "name": "Lobba",
+    "type": "ranged",
+    "profiles": [
+      {
+        "name": "Lobba",
+        "range": 48,
+        "stats": {
+          "A": 3,
+          "S": 5,
+          "AP": 0,
+          "D": 1,
+          "BS": 5
+        },
+        "keywords": [
+          {
+            "keyword_id": "indirect-fire"
+          },
+          {
+            "keyword_id": "blast",
+            "parameters": {
+              "value": 3
+            }
+          }
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "external_refs": [
+      {
+        "namespace": "bsdata",
+        "id": "16b8-c9e4-cf9-cf5"
+      },
+      {
+        "namespace": "bsdata",
+        "id": "2201-5df6-eea7-e216"
+      },
+      {
+        "namespace": "mfm",
+        "id": "01c49bf1-12c3-475a-9ee1-6dd3dcd04df1"
+      },
+      {
+        "namespace": "mfm",
+        "id": "367b1fc4-24e4-4a2e-b5e3-fd13b2cb3819"
+      },
+      {
+        "namespace": "mfm",
+        "id": "ecde311b-aa4c-480d-879d-21f1e3f4d30d"
+      }
+    ]
+  },
+  {
+    "id": "power-klaw-mad-dok-grotsnik",
+    "name": "Power Klaw",
+    "type": "melee",
+    "profiles": [
+      {
+        "name": "Power Klaw",
+        "range": "Melee",
+        "stats": {
+          "A": 4,
+          "S": 10,
+          "AP": -2,
+          "D": 2,
+          "WS": 3
+        },
+        "keywords": []
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "3c578164-aced-477e-9bf0-a37b157a43c2"
+      },
+      {
+        "namespace": "mfm",
+        "id": "b73b4670-dce1-419a-ac15-7f43688d0101"
+      },
+      {
+        "namespace": "mfm",
+        "id": "d2e3a336-107b-4d7f-bdab-4e0d7e160f35"
+      }
+    ]
+  },
+  {
+    "id": "power-klaw-warboss-on-warbike",
+    "name": "Power Klaw",
+    "type": "melee",
+    "profiles": [
+      {
+        "name": "Power Klaw",
+        "range": "Melee",
+        "stats": {
+          "A": 6,
+          "S": 12,
+          "AP": -2,
+          "D": 2,
+          "WS": 2
+        },
+        "keywords": []
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "3c578164-aced-477e-9bf0-a37b157a43c2"
+      },
+      {
+        "namespace": "mfm",
+        "id": "d2e3a336-107b-4d7f-bdab-4e0d7e160f35"
+      },
+      {
+        "namespace": "mfm",
+        "id": "f2d1988e-99b5-48c7-a99e-e8bde8b41b68"
+      }
+    ]
+  },
+  {
+    "id": "rokkit-launcha-burna-boyz",
+    "name": "Rokkit launcha",
+    "type": "ranged",
+    "profiles": [
+      {
+        "name": "Blasta",
+        "range": 24,
+        "stats": {
+          "A": 2,
+          "S": 4,
+          "AP": 0,
+          "D": 1,
+          "BS": 5
+        },
+        "keywords": [
+          {
+            "keyword_id": "blast",
+            "parameters": {
+              "value": 2
+            }
+          }
+        ]
+      },
+      {
+        "name": "Busta",
+        "range": 24,
+        "stats": {
+          "A": 2,
+          "S": 10,
+          "AP": -2,
+          "D": 3,
+          "BS": 5
+        },
+        "keywords": []
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "external_refs": [
+      {
+        "namespace": "bsdata",
+        "id": "3f62-4655-f148-baff"
+      },
+      {
+        "namespace": "bsdata",
+        "id": "44dd-ab41-a003-f560"
+      },
+      {
+        "namespace": "bsdata",
+        "id": "80bc-5c89-4125-2253"
+      },
+      {
+        "namespace": "bsdata",
+        "id": "8a55-0ff6-7e3d-1829"
+      },
+      {
+        "namespace": "mfm",
+        "id": "ac5eb098-af95-4ce4-a5a9-d6f0d281a6c7"
+      },
+      {
+        "namespace": "mfm",
+        "id": "de678847-f48b-4d84-b06b-5ec45c119489"
+      }
+    ]
+  },
+  {
+    "id": "rokkit-launcha-kill-tank",
+    "name": "Rokkit launcha",
+    "type": "ranged",
+    "profiles": [
+      {
+        "name": "Blasta",
+        "range": 24,
+        "stats": {
+          "A": 2,
+          "S": 4,
+          "AP": 0,
+          "D": 1,
+          "BS": 5
+        },
+        "keywords": [
+          {
+            "keyword_id": "blast",
+            "parameters": {
+              "value": 2
+            }
+          }
+        ]
+      },
+      {
+        "name": "Busta",
+        "range": 24,
+        "stats": {
+          "A": 2,
+          "S": 10,
+          "AP": -2,
+          "D": 3,
+          "BS": 5
+        },
+        "keywords": []
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "external_refs": [
+      {
+        "namespace": "bsdata",
+        "id": "3f62-4655-f148-baff"
+      },
+      {
+        "namespace": "bsdata",
+        "id": "44dd-ab41-a003-f560"
+      },
+      {
+        "namespace": "bsdata",
+        "id": "80bc-5c89-4125-2253"
+      },
+      {
+        "namespace": "bsdata",
+        "id": "8a55-0ff6-7e3d-1829"
+      },
+      {
+        "namespace": "mfm",
+        "id": "003ce23b-b5ee-4ae4-8ef0-81a67d9eb5ee"
+      },
+      {
+        "namespace": "mfm",
+        "id": "ac5eb098-af95-4ce4-a5a9-d6f0d281a6c7"
+      },
+      {
+        "namespace": "mfm",
+        "id": "de678847-f48b-4d84-b06b-5ec45c119489"
+      }
+    ]
+  },
+  {
+    "id": "rokkit-launcha-lifta-wagon",
+    "name": "Rokkit launcha",
+    "type": "ranged",
+    "profiles": [
+      {
+        "name": "Blasta",
+        "range": 24,
+        "stats": {
+          "A": 2,
+          "S": 4,
+          "AP": 0,
+          "D": 1,
+          "BS": 5
+        },
+        "keywords": [
+          {
+            "keyword_id": "blast",
+            "parameters": {
+              "value": 2
+            }
+          }
+        ]
+      },
+      {
+        "name": "Busta",
+        "range": 24,
+        "stats": {
+          "A": 2,
+          "S": 10,
+          "AP": -2,
+          "D": 3,
+          "BS": 5
+        },
+        "keywords": []
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "external_refs": [
+      {
+        "namespace": "bsdata",
+        "id": "3f62-4655-f148-baff"
+      },
+      {
+        "namespace": "bsdata",
+        "id": "44dd-ab41-a003-f560"
+      },
+      {
+        "namespace": "bsdata",
+        "id": "80bc-5c89-4125-2253"
+      },
+      {
+        "namespace": "bsdata",
+        "id": "8a55-0ff6-7e3d-1829"
+      },
+      {
+        "namespace": "mfm",
+        "id": "ac5eb098-af95-4ce4-a5a9-d6f0d281a6c7"
+      },
+      {
+        "namespace": "mfm",
+        "id": "de678847-f48b-4d84-b06b-5ec45c119489"
+      },
+      {
+        "namespace": "mfm",
+        "id": "f38c3fa1-9c88-410c-ba61-14cc99345c81"
+      }
+    ]
+  },
+  {
+    "id": "rokkit-launcha-lootas",
+    "name": "Rokkit launcha",
+    "type": "ranged",
+    "profiles": [
+      {
+        "name": "Blasta",
+        "range": 24,
+        "stats": {
+          "A": 2,
+          "S": 4,
+          "AP": 0,
+          "D": 1,
+          "BS": 5
+        },
+        "keywords": [
+          {
+            "keyword_id": "blast",
+            "parameters": {
+              "value": 2
+            }
+          }
+        ]
+      },
+      {
+        "name": "Busta",
+        "range": 24,
+        "stats": {
+          "A": 2,
+          "S": 10,
+          "AP": -2,
+          "D": 3,
+          "BS": 5
+        },
+        "keywords": []
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "external_refs": [
+      {
+        "namespace": "bsdata",
+        "id": "3f62-4655-f148-baff"
+      },
+      {
+        "namespace": "bsdata",
+        "id": "44dd-ab41-a003-f560"
+      },
+      {
+        "namespace": "bsdata",
+        "id": "80bc-5c89-4125-2253"
+      },
+      {
+        "namespace": "bsdata",
+        "id": "8a55-0ff6-7e3d-1829"
+      },
+      {
+        "namespace": "mfm",
+        "id": "90b43d76-07f7-4868-99f6-bf03b5e00e60"
+      },
+      {
+        "namespace": "mfm",
+        "id": "ac5eb098-af95-4ce4-a5a9-d6f0d281a6c7"
+      },
+      {
+        "namespace": "mfm",
+        "id": "de678847-f48b-4d84-b06b-5ec45c119489"
+      }
+    ]
+  },
+  {
+    "id": "rokkit-launcha-grot-tanks",
+    "name": "Rokkit launcha",
+    "type": "ranged",
+    "profiles": [
+      {
+        "name": "Blasta",
+        "range": 24,
+        "stats": {
+          "A": 2,
+          "S": 4,
+          "AP": 0,
+          "D": 1,
+          "BS": 4
+        },
+        "keywords": [
+          {
+            "keyword_id": "blast",
+            "parameters": {
+              "value": 2
+            }
+          }
+        ]
+      },
+      {
+        "name": "Busta",
+        "range": 24,
+        "stats": {
+          "A": 2,
+          "S": 10,
+          "AP": -2,
+          "D": 3,
+          "BS": 4
+        },
+        "keywords": []
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "external_refs": [
+      {
+        "namespace": "bsdata",
+        "id": "3f62-4655-f148-baff"
+      },
+      {
+        "namespace": "bsdata",
+        "id": "44dd-ab41-a003-f560"
+      },
+      {
+        "namespace": "bsdata",
+        "id": "80bc-5c89-4125-2253"
+      },
+      {
+        "namespace": "bsdata",
+        "id": "8a55-0ff6-7e3d-1829"
+      },
+      {
+        "namespace": "mfm",
+        "id": "943d42f3-9d3d-4679-8403-56624302c81a"
+      },
+      {
+        "namespace": "mfm",
+        "id": "de678847-f48b-4d84-b06b-5ec45c119489"
+      }
+    ]
+  },
+  {
+    "id": "supa-kannon-big-trakk",
+    "name": "Supa-kannon",
+    "type": "ranged",
+    "profiles": [
+      {
+        "name": "Frag",
+        "range": 36,
+        "stats": {
+          "A": "D6+3",
+          "S": 5,
+          "AP": 0,
+          "D": 1,
+          "BS": 5
+        },
+        "keywords": [
+          {
+            "keyword_id": "blast",
+            "parameters": {
+              "value": 2
+            }
+          }
+        ]
+      },
+      {
+        "name": "Shell",
+        "range": 36,
+        "stats": {
+          "A": 1,
+          "S": 12,
+          "AP": -3,
+          "D": "D6+3",
+          "BS": 5
+        },
+        "keywords": []
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "external_refs": [
+      {
+        "namespace": "bsdata",
+        "id": "8d14-e9c0-ad28-fa20"
+      },
+      {
+        "namespace": "bsdata",
+        "id": "e2e9-d6e3-7d7d-76ae"
+      },
+      {
+        "namespace": "mfm",
+        "id": "084e8da3-c9fe-4742-bc0f-fa62540311aa"
+      },
+      {
+        "namespace": "mfm",
+        "id": "37e0e430-fed1-4f67-a2be-d5473cec93fb"
+      },
+      {
+        "namespace": "mfm",
+        "id": "7b115539-38eb-4991-9a17-1b3b9f68fc1f"
+      }
+    ]
+  },
+  {
+    "id": "urty-syringe-mad-dok-grotsnik",
+    "name": "Urty Syringe",
+    "type": "melee",
+    "profiles": [
+      {
+        "name": "'Urty Syringe",
+        "range": "Melee",
+        "stats": {
+          "A": 1,
+          "S": 2,
+          "AP": 0,
+          "D": "D6",
+          "WS": 3
+        },
+        "keywords": [
+          {
+            "keyword_id": "precision"
+          },
+          {
+            "keyword_id": "anti",
+            "parameters": {
+              "target_keyword": "Infantry",
+              "threshold": 4
+            }
+          },
+          {
+            "keyword_id": "devastating-wounds",
+            "parameters": {
+              "required_target_keywords_any": [
+                "Infantry"
+              ]
+            }
+          },
+          {
+            "keyword_id": "extra-attacks"
+          }
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "external_refs": [
+      {
+        "namespace": "bsdata",
+        "id": "14e-7f95-331e-8d6c"
+      },
+      {
+        "namespace": "mfm",
+        "id": "3876d6a3-bdbe-49c3-b487-39139a82695e"
+      },
+      {
+        "namespace": "mfm",
+        "id": "8abcd5a3-d51f-4b1d-8ded-9c6cbd3a3e7f"
+      },
+      {
+        "namespace": "mfm",
+        "id": "f6a5c6be-8a24-4016-add8-7d03d6cf94d3"
+      }
+    ]
+  },
+  {
+    "id": "zzap-gun-kill-tank",
+    "name": "Zzap gun",
+    "type": "ranged",
+    "profiles": [
+      {
+        "name": "Zzap Gun",
+        "range": 36,
+        "stats": {
+          "A": 2,
+          "S": 8,
+          "AP": -2,
+          "D": 4,
+          "BS": 5
+        },
+        "keywords": [
+          {
+            "keyword_id": "sustained-hits",
+            "parameters": {
+              "value": 2
+            }
+          },
+          {
+            "keyword_id": "devastating-wounds",
+            "parameters": {
+              "required_target_keywords_any": [
+                "Monster",
+                "Vehicle"
+              ]
+            }
+          },
+          {
+            "keyword_id": "anti",
+            "parameters": {
+              "target_keyword": "Monster",
+              "threshold": 4
+            }
+          },
+          {
+            "keyword_id": "anti",
+            "parameters": {
+              "target_keyword": "Vehicle",
+              "threshold": 4
+            }
+          },
+          {
+            "keyword_id": "rapid-fire",
+            "parameters": {
+              "value": 2
+            }
+          }
+        ]
+      }
+    ],
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "external_refs": [
+      {
+        "namespace": "bsdata",
+        "id": "2e1d-6e80-e77d-69d9"
+      },
+      {
+        "namespace": "bsdata",
+        "id": "f587-96e-8972-71a2"
+      },
+      {
+        "namespace": "bsdata",
+        "id": "fda-8994-d709-20ff"
+      },
+      {
+        "namespace": "mfm",
+        "id": "0141da71-8e71-44ae-93b9-054b978f8e7d"
+      },
+      {
+        "namespace": "mfm",
+        "id": "679cc29c-2a9f-4c8a-bbe5-7ee47b66209c"
+      },
+      {
+        "namespace": "mfm",
+        "id": "a5f03a97-ad16-4309-806c-3220f60b4390"
+      }
     ]
   }
 ]

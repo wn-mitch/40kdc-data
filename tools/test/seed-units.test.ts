@@ -99,17 +99,32 @@ describe("buildSeedUnit", () => {
     expect(u).not.toHaveProperty("ability_ids");
   });
 
-  it("normalizes stat strings and skips a unit with a non-numeric ('-') stat", () => {
-    const ds = (mv: string) =>
+  it("normalizes stat strings, seeds a '-' Move as null, and skips a unit with any other non-numeric stat", () => {
+    const ds = (stats: Record<string, string>) =>
       mkDump({
         datasheet: [{ ...DS, localisations: { en: { name: "Test Unit" } } }],
-        miniature: [mini({ movement: mv, save: "2", leadership: "6+" })],
+        miniature: [mini({ save: "2", leadership: "6+", ...stats })],
         faction_keyword: [],
       });
-    // '2' (no plus) parses fine; '-' is unrepresentable → throws.
-    expect(buildSeedUnit(ds('10"'), ds('10"').byId("datasheet").get("ds1") as never, "orks").profiles[0].M).toBe(10);
-    const bad = ds("-");
-    expect(() => buildSeedUnit(bad, bad.byId("datasheet").get("ds1") as never, "orks")).toThrow();
+    const seed = (stats: Record<string, string>) => {
+      const dump = ds(stats);
+      return buildSeedUnit(dump, dump.byId("datasheet").get("ds1") as never, "orks");
+    };
+    // '2' (no plus) parses fine.
+    expect(seed({ movement: '10"' }).profiles[0].M).toBe(10);
+    // An aircraft or a fortification prints no Move or Objective Control: null, as the schema records it.
+    expect(seed({ movement: "-", objectiveControl: "-" }).profiles[0]).toMatchObject({ M: null, OC: null });
+    // No other characteristic can go without a number.
+    expect(() => seed({ toughness: "-" })).toThrow();
+    expect(() => seed({ movement: "N/A" })).toThrow();
+  });
+
+  it("flags a Legends datasheet's unit is_legend", () => {
+    const dump = mkDump({
+      datasheet: [{ ...DS, isLegends: true, localisations: { en: { name: "Old Tank" } } }],
+      miniature: [mini({})],
+    });
+    expect(buildSeedUnit(dump, dump.byId("datasheet").get("ds1") as never, "orks").is_legend).toBe(true);
   });
 
   it("collapses miniatures sharing a statline and drops hidden statlines", () => {

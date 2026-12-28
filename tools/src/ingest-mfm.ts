@@ -3,9 +3,9 @@
  * into data/core/, one entity category at a time.
  *
  * The dump is authoritative for the live game (it IS the MFM); it supersedes the
- * army-assist → convert-faction path as the upstream source. The Legends/Forge-World
- * tail the dump omits is dropped from the repo (see the cull-legends subcommand), not
- * backfilled. Numeric/structural fields land here; GW prose stays in the private dump,
+ * army-assist → convert-faction path as the upstream source. Legends datasheets the
+ * dump prints are `is_legend` units; the Legends/Forge-World tail it omits is dropped
+ * from the repo (see the cull-legends subcommand), not backfilled. Numeric/structural fields land here; GW prose stays in the private dump,
  * read through mfm/record-prose.ts (never committed here).
  *
  * Subcommands (more land in later phases):
@@ -84,6 +84,7 @@ import {
   buildDetFieldsReport,
 } from "./mfm/detachment-fields.js";
 import { runPoints, buildPointsReport } from "./mfm/points.js";
+import { isShadowedLegend } from "./mfm/chapter-reprints.js";
 import { runCull, buildCullReport } from "./mfm/legends-cull.js";
 import { runReissue, buildReissueReport } from "./mfm/reissue.js";
 import { runMirrorCommand } from "./mfm/mirror/cli.js";
@@ -221,9 +222,9 @@ interface DumpEntry {
   mode: GoldenMode;
 }
 
-/** dir → (unit repo-id → {name, mode}), over live (non-Legends) datasheets. */
+/** dir → (unit repo-id → {name, mode}), over the datasheets the ingest keeps. */
 function unitIdsByDir(dump: MfmDump): Map<string, Map<string, DumpEntry>> {
-  const live = dump.table("datasheet").filter((d) => !d.isLegends);
+  const live = dump.table("datasheet").filter((d) => !isShadowedLegend(dump, d));
   const byDir = bucketByDir(
     live,
     (d) => dump.factionKeywordOfDatasheet(d.id!),
@@ -352,7 +353,7 @@ export function coverage(dump: MfmDump): {
   dirs: DirCoverage[];
   unmappedFactions: string[];
 } {
-  const liveDatasheets = dump.table("datasheet").filter((d) => !d.isLegends);
+  const liveDatasheets = dump.table("datasheet").filter((d) => !isShadowedLegend(dump, d));
 
   // Global dump id sets — the repo-only ("dropped by cull-legends") signal must be
   // routing-agnostic: a repo entity is a true gap only if NO dump entity anywhere
@@ -504,7 +505,7 @@ function buildReport(dump: MfmDump, cov: ReturnType<typeof coverage>): string {
     "Dump-vs-repo coverage by faction dir. **New** = in dump, no repo entity.",
   );
   L.push(
-    "**Repo-only** = in repo, absent from the (Legends-free) dump → dropped (Legends/Forge-World; see cull-legends).",
+    "**Repo-only** = in repo, absent from the dump → dropped (Legends/Forge-World; see cull-legends).",
   );
   L.push("");
   L.push(

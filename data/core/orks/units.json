@@ -5141,5 +5141,839 @@
       "choppa",
       "shoota"
     ]
+  },
+  {
+    "id": "big-trakk",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "d2611657-c70c-4afe-82bd-6f569624007c"
+      }
+    ],
+    "name": "Big Trakk",
+    "faction_id": "orks",
+    "profiles": [
+      {
+        "name": "Big Trakk",
+        "M": 12,
+        "T": 9,
+        "W": 12,
+        "Sv": 4,
+        "invuln_sv": 6,
+        "Ld": 7,
+        "OC": 3
+      }
+    ],
+    "points": [
+      {
+        "models": 1,
+        "cost": 90
+      }
+    ],
+    "keywords": [
+      "Frame",
+      "Transport",
+      "Vehicle",
+      "Big Trakk"
+    ],
+    "faction_keywords": [
+      "Orks"
+    ],
+    "model_count": {
+      "min": 1,
+      "max": 1
+    },
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_legend": true,
+    "points_provisional": false,
+    "ability_ids": [
+      {
+        "id": "damaged",
+        "value": 4
+      },
+      {
+        "id": "deadly-demise",
+        "value": "D3"
+      },
+      {
+        "id": "firing-deck",
+        "value": 12
+      },
+      "spiked-ram-orks",
+      "waaagh-orks"
+    ],
+    "weapon_ids": [
+      "kannon-big-trakk",
+      "supa-kannon-big-trakk",
+      "armoured-hull",
+      "big-shoota"
+    ]
+  },
+  {
+    "id": "boss-zagstruk",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "5234e2a8-f6d0-481d-9b2a-6ff0c9e310bc"
+      }
+    ],
+    "name": "Boss Zagstruk",
+    "faction_id": "orks",
+    "role": "epic-hero",
+    "profiles": [
+      {
+        "name": "Boss Zagstruk",
+        "M": 12,
+        "T": 5,
+        "W": 6,
+        "Sv": 4,
+        "invuln_sv": 5,
+        "Ld": 6,
+        "OC": 1
+      }
+    ],
+    "points": [
+      {
+        "models": 1,
+        "cost": 90
+      }
+    ],
+    "keywords": [
+      "Character",
+      "Epic Hero",
+      "Fly",
+      "Infantry",
+      "Jump Pack",
+      "Boss Zagstruk"
+    ],
+    "faction_keywords": [
+      "Orks"
+    ],
+    "base_size_mm": {
+      "shape": "round",
+      "diameter": 40
+    },
+    "model_count": {
+      "min": 1,
+      "max": 1
+    },
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_legend": true,
+    "points_provisional": false,
+    "attachment_role": "leader",
+    "ability_ids": [
+      "deep-strike",
+      "drill-boss-orks",
+      {
+        "id": "feel-no-pain",
+        "value": 6
+      },
+      "leader",
+      "plummeting-descent-orks",
+      "waaagh-orks"
+    ],
+    "weapon_ids": [
+      "da-vulchas-klaws-and-choppa",
+      "slugga"
+    ]
+  },
+  {
+    "id": "burna-boyz",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "e2d407d7-3962-4c7d-a6f6-3443604a90a1"
+      }
+    ],
+    "name": "Burna Boyz",
+    "faction_id": "orks",
+    "profiles": [
+      {
+        "name": "Burna Boy",
+        "M": 6,
+        "T": 5,
+        "W": 1,
+        "Sv": 5,
+        "invuln_sv": null,
+        "Ld": 7,
+        "OC": 1
+      }
+    ],
+    "points": [
+      {
+        "models": 5,
+        "cost": 60
+      },
+      {
+        "models": 10,
+        "cost": 120
+      }
+    ],
+    "keywords": [
+      "Infantry",
+      "Burna Boyz"
+    ],
+    "faction_keywords": [
+      "Orks"
+    ],
+    "base_size_mm": {
+      "shape": "round",
+      "diameter": 32
+    },
+    "model_count": {
+      "min": 5,
+      "max": 10
+    },
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_legend": true,
+    "points_provisional": false,
+    "ability_ids": [
+      "pyromaniaks-orks",
+      "waaagh-orks"
+    ],
+    "weapon_ids": [
+      "big-shoota",
+      "rokkit-launcha-burna-boyz",
+      "kustom-mega-blasta-burna-boyz",
+      "gun-stock-and-fists",
+      "burna",
+      "cuttin-flames"
+    ]
+  },
+  {
+    "id": "grot-mega-tank",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "9a551e47-352e-4bad-a13d-5d4ca3c562dc"
+      }
+    ],
+    "name": "Grot Mega-tank",
+    "faction_id": "orks",
+    "profiles": [
+      {
+        "name": "Grot Mega-tank",
+        "M": 8,
+        "T": 9,
+        "W": 12,
+        "Sv": 3,
+        "invuln_sv": null,
+        "Ld": 8,
+        "OC": 4
+      }
+    ],
+    "points": [
+      {
+        "models": 1,
+        "cost": 110
+      }
+    ],
+    "keywords": [
+      "Frame",
+      "Grots",
+      "Vehicle",
+      "Grot Mega-tank"
+    ],
+    "faction_keywords": [
+      "Orks"
+    ],
+    "model_count": {
+      "min": 1,
+      "max": 1
+    },
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_legend": true,
+    "points_provisional": false,
+    "ability_ids": [
+      "bizarrely-resilient-orks",
+      {
+        "id": "damaged",
+        "value": 4
+      },
+      {
+        "id": "deadly-demise",
+        "value": "D3"
+      },
+      "waaagh-orks"
+    ],
+    "weapon_ids": [
+      "dual-big-shoota-grot-mega-tank",
+      "dual-skorcha",
+      "dual-kustom-mega-blasta",
+      "dual-grotzooka",
+      "dual-rokkit-launcha",
+      "armoured-hull-grot-mega-tank",
+      "mega-tank-weapons"
+    ]
+  },
+  {
+    "id": "grot-tanks",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "c602db26-58bf-406b-8f31-81c9652b1e51"
+      }
+    ],
+    "name": "Grot Tanks",
+    "faction_id": "orks",
+    "profiles": [
+      {
+        "name": "Grot Tank",
+        "M": 10,
+        "T": 6,
+        "W": 5,
+        "Sv": 3,
+        "invuln_sv": null,
+        "Ld": 8,
+        "OC": 2
+      }
+    ],
+    "points": [
+      {
+        "models": 4,
+        "cost": 155
+      },
+      {
+        "models": 8,
+        "cost": 310
+      }
+    ],
+    "keywords": [
+      "Frame",
+      "Grots",
+      "Vehicle",
+      "Grot Tanks"
+    ],
+    "faction_keywords": [
+      "Orks"
+    ],
+    "model_count": {
+      "min": 4,
+      "max": 8
+    },
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_legend": true,
+    "points_provisional": false,
+    "ability_ids": [
+      {
+        "id": "deadly-demise",
+        "value": 1
+      },
+      "scatter-orks",
+      "waaagh-orks"
+    ],
+    "weapon_ids": [
+      "grot-tank-shoota",
+      "skorcha",
+      "grotzooka",
+      "kustom-mega-blasta",
+      "rokkit-launcha-grot-tanks",
+      "ramshackle-hull"
+    ]
+  },
+  {
+    "id": "kaptin-badrukk",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "3cbc8431-9491-4815-9a01-717b27bc81c1"
+      }
+    ],
+    "name": "Kaptin Badrukk",
+    "faction_id": "orks",
+    "role": "epic-hero",
+    "profiles": [
+      {
+        "name": "Kaptin Badrukk",
+        "M": 6,
+        "T": 5,
+        "W": 6,
+        "Sv": 3,
+        "invuln_sv": 4,
+        "Ld": 7,
+        "OC": 1
+      }
+    ],
+    "points": [
+      {
+        "models": 1,
+        "cost": 80
+      }
+    ],
+    "keywords": [
+      "Character",
+      "Epic Hero",
+      "Infantry",
+      "Kaptin Badrukk"
+    ],
+    "faction_keywords": [
+      "Orks"
+    ],
+    "base_size_mm": {
+      "shape": "round",
+      "diameter": 40
+    },
+    "model_count": {
+      "min": 1,
+      "max": 1
+    },
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_legend": true,
+    "points_provisional": false,
+    "attachment_role": "leader",
+    "ability_ids": [
+      "ded-glowy-ammo-orks",
+      "flashiest-gitz-orks",
+      "leader",
+      "waaagh-orks"
+    ],
+    "weapon_ids": [
+      "choppa-kaptin-badrukk",
+      "da-rippa",
+      "slugga"
+    ]
+  },
+  {
+    "id": "kill-tank",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "813cc9eb-9b06-4bd1-897d-5ac9b7b7d95a"
+      }
+    ],
+    "name": "Kill Tank",
+    "faction_id": "orks",
+    "profiles": [
+      {
+        "name": "Kill Tank",
+        "M": 12,
+        "T": 12,
+        "W": 24,
+        "Sv": 3,
+        "invuln_sv": null,
+        "Ld": 6,
+        "OC": 10
+      }
+    ],
+    "points": [
+      {
+        "models": 1,
+        "cost": 300
+      }
+    ],
+    "keywords": [
+      "Frame",
+      "Transport",
+      "Vehicle",
+      "Wagon",
+      "Kill Tank"
+    ],
+    "faction_keywords": [
+      "Orks"
+    ],
+    "model_count": {
+      "min": 1,
+      "max": 1
+    },
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_legend": true,
+    "points_provisional": false,
+    "ability_ids": [
+      "da-biggest-boom-orks",
+      {
+        "id": "damaged",
+        "value": 6
+      },
+      {
+        "id": "deadly-demise",
+        "value": "D6"
+      },
+      {
+        "id": "firing-deck",
+        "value": 12
+      },
+      "rolling-fortress-orks",
+      "waaagh-orks"
+    ],
+    "weapon_ids": [
+      "skorcha",
+      "dual-big-shoota",
+      "rokkit-launcha-kill-tank",
+      "crushin-bulk-kill-tank",
+      "tank-kannon",
+      "deff-rolla",
+      "lobba-kill-tank",
+      "zzap-gun-kill-tank",
+      "big-shoota",
+      "kannon-kill-tank"
+    ]
+  },
+  {
+    "id": "lifta-wagon",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "52168db2-871c-4ddb-8c9c-833282ad3bda"
+      }
+    ],
+    "name": "Lifta Wagon",
+    "faction_id": "orks",
+    "profiles": [
+      {
+        "name": "Lifta Wagon",
+        "M": 10,
+        "T": 10,
+        "W": 16,
+        "Sv": 3,
+        "invuln_sv": 6,
+        "Ld": 7,
+        "OC": 5
+      }
+    ],
+    "points": [
+      {
+        "models": 1,
+        "cost": 135
+      }
+    ],
+    "keywords": [
+      "Frame",
+      "Vehicle",
+      "Wagon",
+      "Lifta Wagon"
+    ],
+    "faction_keywords": [
+      "Orks"
+    ],
+    "model_count": {
+      "min": 1,
+      "max": 1
+    },
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_legend": true,
+    "points_provisional": false,
+    "ability_ids": [
+      "da-bigger-dey-are-da-better-dey-drop-orks",
+      {
+        "id": "damaged",
+        "value": 6
+      },
+      {
+        "id": "deadly-demise",
+        "value": "D6"
+      },
+      "waaagh-orks"
+    ],
+    "weapon_ids": [
+      "wreckin-ball",
+      "big-shoota",
+      "rokkit-launcha-lifta-wagon",
+      "grabbin-klaw",
+      "crushin-bulk",
+      "lifta-droppa"
+    ]
+  },
+  {
+    "id": "lootas",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "d4652762-fb5b-453a-81d5-bea44d715a73"
+      }
+    ],
+    "name": "Lootas",
+    "faction_id": "orks",
+    "profiles": [
+      {
+        "name": "Loota",
+        "M": 6,
+        "T": 5,
+        "W": 1,
+        "Sv": 5,
+        "invuln_sv": null,
+        "Ld": 7,
+        "OC": 1
+      }
+    ],
+    "points": [
+      {
+        "models": 5,
+        "cost": 50,
+        "unit_count_min": 1,
+        "unit_count_max": 2
+      },
+      {
+        "models": 10,
+        "cost": 100,
+        "unit_count_min": 1,
+        "unit_count_max": 2
+      },
+      {
+        "models": 5,
+        "cost": 60,
+        "unit_count_min": 3,
+        "unit_count_max": null
+      },
+      {
+        "models": 10,
+        "cost": 110,
+        "unit_count_min": 3,
+        "unit_count_max": null
+      }
+    ],
+    "keywords": [
+      "Infantry",
+      "Lootas"
+    ],
+    "faction_keywords": [
+      "Orks"
+    ],
+    "base_size_mm": {
+      "shape": "round",
+      "diameter": 32
+    },
+    "model_count": {
+      "min": 5,
+      "max": 10
+    },
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_legend": true,
+    "points_provisional": false,
+    "ability_ids": [
+      "dats-our-loot-orks",
+      "waaagh-orks"
+    ],
+    "weapon_ids": [
+      "big-shoota",
+      "kustom-mega-blasta-lootas",
+      "rokkit-launcha-lootas",
+      "gun-stock-and-fists",
+      "deffgun"
+    ]
+  },
+  {
+    "id": "mad-dok-grotsnik",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "1dbfa0d2-d563-422d-ac00-731e8593800d"
+      }
+    ],
+    "name": "Mad Dok Grotsnik",
+    "faction_id": "orks",
+    "role": "epic-hero",
+    "profiles": [
+      {
+        "name": "Mad Dok Grotsnik",
+        "M": 6,
+        "T": 5,
+        "W": 4,
+        "Sv": 5,
+        "invuln_sv": 5,
+        "Ld": 7,
+        "OC": 1
+      }
+    ],
+    "points": [
+      {
+        "models": 1,
+        "cost": 65
+      }
+    ],
+    "keywords": [
+      "Character",
+      "Epic Hero",
+      "Infantry",
+      "Painboy",
+      "Mad Dok Grotsnik"
+    ],
+    "faction_keywords": [
+      "Orks"
+    ],
+    "base_size_mm": {
+      "shape": "round",
+      "diameter": 32
+    },
+    "model_count": {
+      "min": 1,
+      "max": 1
+    },
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_legend": true,
+    "points_provisional": false,
+    "attachment_role": "leader",
+    "ability_ids": [
+      {
+        "id": "feel-no-pain",
+        "value": 5
+      },
+      "leader",
+      "mad-dok-orks",
+      "one-scalpel-short-of-a-medpack-orks",
+      "waaagh-orks"
+    ],
+    "weapon_ids": [
+      "power-klaw-mad-dok-grotsnik",
+      "slugga",
+      "urty-syringe-mad-dok-grotsnik"
+    ]
+  },
+  {
+    "id": "mekboy-workshop",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "a5d9be6d-c65a-437b-973a-1574eacce2d7"
+      }
+    ],
+    "name": "Mekboy Workshop",
+    "faction_id": "orks",
+    "role": "fortification",
+    "profiles": [
+      {
+        "name": "Mekboy Workshop",
+        "M": null,
+        "T": 9,
+        "W": 10,
+        "Sv": 4,
+        "invuln_sv": null,
+        "Ld": 7,
+        "OC": 0
+      }
+    ],
+    "points": [
+      {
+        "models": 1,
+        "cost": 80
+      }
+    ],
+    "keywords": [
+      "Fortification",
+      "Frame",
+      "Vehicle",
+      "Mekboy Workshop"
+    ],
+    "faction_keywords": [
+      "Orks"
+    ],
+    "model_count": {
+      "min": 1,
+      "max": 1
+    },
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_legend": true,
+    "points_provisional": false,
+    "ability_ids": [
+      {
+        "id": "deadly-demise",
+        "value": 1
+      },
+      "fortification-mekboy-workshop-orks",
+      "ramshackle-cover-orks",
+      "waaagh-orks",
+      "workshop-orks"
+    ]
+  },
+  {
+    "id": "warboss-on-warbike",
+    "external_refs": [
+      {
+        "namespace": "mfm",
+        "id": "3d3b408d-b1c4-4b53-ac50-6a8638397e29"
+      }
+    ],
+    "name": "Warboss on Warbike",
+    "faction_id": "orks",
+    "role": "character",
+    "profiles": [
+      {
+        "name": "Warboss on Warbike",
+        "M": 12,
+        "T": 6,
+        "W": 7,
+        "Sv": 4,
+        "invuln_sv": 5,
+        "Ld": 6,
+        "OC": 2
+      }
+    ],
+    "points": [
+      {
+        "models": 1,
+        "cost": 75
+      }
+    ],
+    "keywords": [
+      "Character",
+      "Explosives",
+      "Mounted",
+      "Speed Freeks",
+      "Warboss on Warbike"
+    ],
+    "faction_keywords": [
+      "Orks"
+    ],
+    "base_size_mm": {
+      "shape": "oval",
+      "width": 100,
+      "length": 40
+    },
+    "model_count": {
+      "min": 1,
+      "max": 1
+    },
+    "game_version": {
+      "edition": "11th",
+      "dataslate": "2026-12-09"
+    },
+    "is_legend": true,
+    "points_provisional": false,
+    "attachment_role": "leader",
+    "ability_ids": [
+      "da-boss-orks",
+      "get-back-in-da-race-warboss-on-warbike-orks",
+      "leader",
+      "speedboss-orks",
+      "waaagh-orks"
+    ],
+    "weapon_ids": [
+      "killsaw-warboss-on-warbike",
+      "power-klaw-warboss-on-warbike",
+      "big-choppa-warboss-on-warbike",
+      "dual-dakkagun"
+    ]
   }
 ]

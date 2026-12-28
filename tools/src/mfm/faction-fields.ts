@@ -19,6 +19,7 @@
 import { mirrorIds } from "./mirror/ids.js";
 import * as path from "path";
 import { nameToId } from "../converters/id-generator.js";
+import { isShadowedLegend } from "./chapter-reprints.js";
 import { MfmDump } from "./loader.js";
 import { readJsonArray, CORE_DIR } from "./repo-files.js";
 import { repoDirs, repoDirForFactionName } from "./faction-map.js";
@@ -53,7 +54,7 @@ function datasheetLabelSets(dump: MfmDump): Set<string>[] {
   const dfk = dump.groupBy("datasheet_faction_keyword", "datasheetId");
   const out: Set<string>[] = [];
   for (const ds of dump.table("datasheet")) {
-    if (ds.isLegends) continue;
+    if (isShadowedLegend(dump, ds)) continue;
     const labels = new Set<string>();
     const name = dump.enName(ds);
     if (name) labels.add(name);

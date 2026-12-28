@@ -18,6 +18,7 @@ import { runAttachmentRoles } from "../attachment.js";
 import type { GameVersion } from "../dataslate.js";
 import { runDetachmentFields } from "../detachment-fields.js";
 import { runDispositions } from "../dispositions.js";
+import { isShadowedLegend } from "../chapter-reprints.js";
 import { buildEnhCanon, runEnhancements } from "../enhancements.js";
 import { mintWeapon, type WeaponRecord } from "../gear-projection.js";
 import type { MfmDump } from "../loader.js";
@@ -115,7 +116,7 @@ export function gatherCoreEvidence(dump: MfmDump, coreDir: string, dirs: readonl
   const datasheets = dump.byId("datasheet");
   const liveDatasheet = (id: string): boolean => {
     const row = datasheets.get(id);
-    return !!row && !row.isLegends;
+    return !!row && !isShadowedLegend(dump, row);
   };
 
   // A unit's ref may name a same-named reprint of the datasheet points priced it from.
@@ -132,7 +133,7 @@ export function gatherCoreEvidence(dump: MfmDump, coreDir: string, dirs: readonl
 
   const loadoutItems = new Set<string>();
   for (const datasheet of dump.table("datasheet")) {
-    if (datasheet.isLegends || !datasheet.id) continue;
+    if (isShadowedLegend(dump, datasheet) || !datasheet.id) continue;
     for (const item of wargearItemsForDatasheet(dump, datasheet.id)) if (item.id) loadoutItems.add(item.id);
   }
 
