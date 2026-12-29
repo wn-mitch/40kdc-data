@@ -44,6 +44,20 @@ function opensIfSentence(sourceText: string, leaf: CompileLeaf): boolean {
 }
 const IF_CLAUSE = /^(?:if|while)\b/iu;
 
+/**
+ * "Lightning Claws weapons have [Sustained Hits 1: non-Monster/Vehicle]": a condition after a colon inside a
+ * granted weapon ability's brackets qualifies that grant only, not the grant printed after it.
+ */
+function bracketQualifier(list: readonly CompileLeaf[], index: number, sourceText: string | undefined): boolean {
+  const grant = list[index]!;
+  const qualifier = list[index + 1];
+  if (sourceText === undefined || grant.family_id !== "weapon-ability-grant" || grant.end_byte === undefined) return false;
+  if (qualifier?.role !== "CONDITION" || qualifier.fragment !== grant.fragment || qualifier.end_byte === undefined) return false;
+  const bytes = Buffer.from(sourceText, "utf8");
+  return /^\s*:\s*$/u.test(bytes.subarray(grant.end_byte, qualifier.start_byte).toString("utf8"))
+    && /^\s*\]/u.test(bytes.subarray(qualifier.end_byte, qualifier.end_byte + 4).toString("utf8"));
+}
+
 /** What a part's container plan settled before its leaves are classified (compile.ts compilePart). */
 export type PartContainers = {
   containerNodes: Map<number, Node>;
@@ -242,6 +256,11 @@ export function classifyLeaves(given: CompileLeaf[], places: Placement[], contai
     return triggerIndexes.flatMap((at, position) => at === moment ? [position] : []);
   };
   list.forEach((leaf, index) => {
+    if (bracketQualifier(list, index, sourceText)) {
+      attachedAt.add(index + 1);
+      const gate = attempt(() => condition(list[index + 1]!));
+      if (gate) attachedGates.set(index, [gate]);
+    }
     if (trailingTestCondition(list, index, sourceText) === "attach") {
       attachedAt.add(index + 1);
       const gate = attempt(() => condition(list[index + 1]!));
@@ -382,6 +401,8 @@ export function classifyLeaves(given: CompileLeaf[], places: Placement[], contai
           if (leaf.parameters.per === "selected-unit") selectedUnitUsages.push({ leaf, index });
         } else if (leaf.family_id === "usage-scope") usageScopes.add(String(leaf.parameters.per));
         else if (leaf.family_id === "optional-use" && designationOptional.has(index)) { /* the designation's own choice: its opener is wrapped optional */ }
+        // "You can include …": a permission of army building, whose army rule already bounds the choice; nothing is used in play.
+        else if (leaf.family_id === "optional-use" && list[index + 1]?.family_id === "army-construction") { /* not a use of the ability */ }
         else if (leaf.family_id === "optional-use") {
           // "You can also target one …": that later target is optional, not the Stratagem's use.
           const group = optionalTargetGroup(list, index);

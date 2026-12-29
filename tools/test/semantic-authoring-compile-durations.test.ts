@@ -539,3 +539,25 @@ describe("an ability used in any phase", () => {
     expect(scopeOf(false)).toEqual({ duration: "permanent" });
   });
 });
+
+describe("a waiver of a turn-long restriction lasts the turn", () => {
+  const text = "WHEN: Your Movement phase, just after a FIXTURE SKITTER unit from your army is selected to make a Fall Back move.\nTARGET: That FIXTURE SKITTER unit.\nEFFECT: That move does not stop your unit from being eligible to shoot.";
+  const compileWaiver = (permission: Record<string, unknown>) => {
+    const result = compileLeaves(placed(text,
+      ["Your Movement phase", "use-window", { your_phases: ["movement"], opponent_phases: [], either_phases: [] }],
+      ["FIXTURE SKITTER unit", "unit-filter", { side: "friendly", keywords: ["FIXTURE SKITTER"] }],
+      ["is selected to make a Fall Back move", "event", { kind: "selected", move_types: ["fall-back"], to: "move" }],
+      ["That FIXTURE SKITTER unit", "triggering-target", { selects: "unit", keywords: ["FIXTURE SKITTER"], match: "all" }],
+      ["That move does not stop your unit from being eligible to shoot", "eligibility-permission", permission]), text, { name: FIXTURE_RULE_NAME });
+    if (!result.ok) throw new Error(result.errors.join("; "));
+    return result.mechanics.scope?.duration;
+  };
+
+  it("keeps the shooting a Fall Back move waives open past the Movement phase", () => {
+    expect(compileWaiver({ subject: "this-unit", activity: "shoot", allow: true, despite: ["fell-back"] })).toBe("turn");
+  });
+
+  it("leaves a permission that waives nothing turn-long at the window's phase", () => {
+    expect(compileWaiver({ subject: "this-unit", activity: "shoot", allow: true })).toBe("phase");
+  });
+});
