@@ -156,19 +156,76 @@ const RE_BCP_WARLORD = /^\s*\+?\s*WARLORD:\s*(.+?)\s*$/im;
 const RE_EMBEDDED_APP_BATTLE_SIZE =
   /^\s*(?:Combat Patrol|Incursion|Strike Force|Onslaught)\s*\(\s*[\d.,]+\s*Points?\s*\)\s*$/im;
 
+/** One `Key: value` line inside the BCP summary block. */
+const RE_BCP_FIELD = /^\s*\+?\s*([^:]+?)\s*:\s*(.*?)\s*$/;
+/** A BCP placeholder for an unset field (`Player Name: —`). */
+const RE_BCP_EMPTY_VALUE = /^[\s—–-]*$/;
+
+/** The roster metadata a BCP summary block declares. */
+interface BcpSummary {
+  name: string | null;
+  faction_raw_name: string | null;
+  detachment_raw_names: string[];
+  force_disposition_raw_name: string | null;
+  army_points: number | null;
+}
+
+/** Read the `List Name` / `Factions Used` / `Detachment(s)` / `Disposition` /
+ * `Army Points` fields of a BCP summary block. Unset (`—`) fields are skipped. */
+function parseBcpSummary(blockLines: string[]): BcpSummary {
+  const summary: BcpSummary = {
+    name: null,
+    faction_raw_name: null,
+    detachment_raw_names: [],
+    force_disposition_raw_name: null,
+    army_points: null,
+  };
+  for (const line of blockLines) {
+    const field = RE_BCP_FIELD.exec(line);
+    if (!field || RE_BCP_EMPTY_VALUE.test(field[2])) continue;
+    const key = field[1].toLowerCase();
+    const value = field[2];
+    if (key === "list name") {
+      summary.name = value;
+    } else if (/^factions? used$/.test(key)) {
+      summary.faction_raw_name = value.split(",")[0].trim();
+    } else if (/^detachments?(?:\(s\))?(?: used)?$/.test(key)) {
+      summary.detachment_raw_names = value
+        .split(",")
+        .map((part) =>
+          part
+            .replace(
+              /\s*\(\s*\d*\s*(?:Detachment Points?|Detachementpoints?|DP|PD)\s*\)\s*$/i,
+              "",
+            )
+            .trim(),
+        )
+        .filter(Boolean);
+    } else if (/^(?:force )?dispositions?(?: used)?$/.test(key)) {
+      summary.force_disposition_raw_name = value;
+    } else if (key === "army points") {
+      summary.army_points = parsePts(value);
+    }
+  }
+  return summary;
+}
+
 /**
  * BCP prepends a `++…++`-fenced summary block (`Player Name:` / `Factions Used:`
  * / `Army Points: N` / …) to text-type lists. It is BCP metadata, not part of the
  * pasted roster, and it derails the body grammar: the fence line gets consumed as
  * the roster title, so the *real* title line (`House Rosecairn (1995 points)`)
- * becomes a phantom unit and its points double the computed total. Strip the
- * leading block when present. Only a block whose fence pair wraps a BCP marker is
- * removed, so a framed GW export's own `+ FACTION KEYWORD:` fence is left intact.
+ * becomes a phantom unit and its points double the computed total. Split the
+ * leading block off the body. Only a block whose fence pair wraps a BCP marker
+ * (or precedes GW app text) is removed, so a framed GW export's own
+ * `+ FACTION KEYWORD:` fence is left intact. `summary` carries the block's
+ * metadata when it is BCP's.
  */
-function stripBcpSummary(text: string): string {
+function splitBcpSummary(text: string): { body: string; summary: BcpSummary | null } {
+  const unchanged = { body: text, summary: null };
   const lines = text.split(/\r?\n/);
   const open = lines.findIndex((line) => RE_PLUS_FENCE.test(line.trim()));
-  if (open < 0) return text;
+  if (open < 0) return unchanged;
   let close = -1;
   for (let j = open + 1; j < lines.length; j += 1) {
     if (RE_PLUS_FENCE.test(lines[j].trim())) {
@@ -176,16 +233,16 @@ function stripBcpSummary(text: string): string {
       break;
     }
   }
-  if (close === -1) return text;
-  const block = lines.slice(open + 1, close).join("\n");
+  if (close === -1) return unchanged;
+  const blockLines = lines.slice(open + 1, close);
+  const block = blockLines.join("\n");
   const remainder = lines.slice(close + 1).join("\n");
-  if (
-    !RE_BCP_SUMMARY_MARKER.test(block) &&
-    !RE_EMBEDDED_APP_BATTLE_SIZE.test(remainder)
-  ) {
-    return text;
-  }
-  return [...lines.slice(0, open), ...lines.slice(close + 1)].join("\n");
+  const isBcp = RE_BCP_SUMMARY_MARKER.test(block);
+  if (!isBcp && !RE_EMBEDDED_APP_BATTLE_SIZE.test(remainder)) return unchanged;
+  return {
+    body: [...lines.slice(0, open), ...lines.slice(close + 1)].join("\n"),
+    summary: isBcp ? parseBcpSummary(blockLines) : null,
+  };
 }
 /**
  * Recover line breaks stripped by spreadsheet/copy-paste pipelines. Dense event
@@ -238,7 +295,7 @@ function headerlessText(decoded: unknown): string | null {
   ) {
     return null;
   }
-  const text = stripBcpSummary(decoded);
+  const text = splitBcpSummary(decoded).body;
   if (!RE_BULLET_ANYWHERE.test(text)) return null; // need a bullet
   if (text.includes("+ FACTION KEYWORD:") && !RE_EMBEDDED_APP_BATTLE_SIZE.test(text)) {
     return null;
@@ -653,9 +710,12 @@ export const gwHeaderlessAdapter: FormatAdapter = {
 
     const summaryWarlord =
       typeof decoded === "string" ? RE_BCP_WARLORD.exec(decoded)?.[1]?.trim() ?? null : null;
-    let name = "Imported roster";
+    // A BCP summary's metadata seeds the parse; body lines that restate it
+    // (a real title line, `Detachment:` metadata) still apply on top.
+    const summary = typeof decoded === "string" ? splitBcpSummary(decoded).summary : null;
+    let name = summary?.name ?? "Imported roster";
     let declared_limit: number | null = null;
-    let total_reported: number | null = null;
+    let total_reported: number | null = summary?.army_points ?? null;
     let battle_size_raw: string | null = null;
     const units: ParsedUnit[] = [];
     let current: UnitAcc | null = null;
@@ -664,9 +724,10 @@ export const gwHeaderlessAdapter: FormatAdapter = {
     let consumed_title = false;
     let preamble_open = true;
     const preamble_lines: string[] = [];
-    let faction_raw_name: string | null = null;
-    const detachment_raw_names: string[] = [];
-    let force_disposition_raw_name: string | null = null;
+    let faction_raw_name: string | null = summary?.faction_raw_name ?? null;
+    const detachment_raw_names: string[] = [...(summary?.detachment_raw_names ?? [])];
+    let force_disposition_raw_name: string | null =
+      summary?.force_disposition_raw_name ?? null;
     const attachmentMembers: {
       unitIndex: number;
       group: number;
@@ -862,7 +923,9 @@ export const gwHeaderlessAdapter: FormatAdapter = {
         }
         // First `Name (N pts|Points)` line is the roster title, not a unit. Its
         // number is the army total; the later battle-size line is the limit.
-        if (!consumed_title && current === null && units.length === 0) {
+        // A title precedes the body: once a role section (`CHARACTERS:`) has
+        // opened, a points line is a unit even if no title was seen.
+        if (!consumed_title && current === null && units.length === 0 && section === null) {
           consumed_title = true;
           name = header_name;
           total_reported = points;

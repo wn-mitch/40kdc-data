@@ -27,6 +27,21 @@
           "quantity": 1
         },
         {
+          "item": "Detachment§Retaliation Cadre",
+          "name": "Retaliation Cadre",
+          "quantity": 1
+        },
+        {
+          "item": "Force Disposition§Purge The Foe",
+          "name": "Purge The Foe",
+          "quantity": 1
+        },
+        {
+          "item": "Battle Size§Incursion (630 Point limit)",
+          "name": "Incursion (630 Point limit)",
+          "quantity": 1
+        },
+        {
           "item": "Unit§Darkstrider",
           "name": "Darkstrider",
           "quantity": 1,

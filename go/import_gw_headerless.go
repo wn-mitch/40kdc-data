@@ -13,7 +13,7 @@ import (
 // so a single lenient parser covers them. Go mirror of TS
 // tools/src/import/gw-headerless.ts (authoritative) and Rust
 // crates/wh40kdc/src/import/gw_headerless.rs; unlike the Rust mirror this port
-// also strips the BCP summary block (see gwhStripBcpSummary).
+// also strips the BCP summary block (see gwhSplitBcpSummary).
 
 // Title / unit header: `Name (N pts|Points)` with an optional trailing comment.
 // Event exports use commas, periods, apostrophes, ordinary spaces, NBSP, and
@@ -77,7 +77,7 @@ func gwhHeaderlessText(decoded any) (string, bool) {
 		!gwEmbeddedAppBattleSize.MatchString(s) {
 		return "", false // framed GW → gwAdapter
 	}
-	text := gwhStripBcpSummary(s)
+	text, _ := gwhSplitBcpSummary(s)
 	if !gwhBulletAnywhere.MatchString(text) {
 		return "", false // need a bullet
 	}

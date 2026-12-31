@@ -5,13 +5,23 @@
     "generated_by": null
   },
   "faction_id": "tau-empire",
-  "detachments": [],
-  "battle_size": null,
-  "force_disposition": null,
+  "detachments": [
+    {
+      "ref": {
+        "id": "retaliation-cadre",
+        "raw_name": "Retaliation Cadre",
+        "resolved": true,
+        "candidates": []
+      },
+      "dp_cost": 3
+    }
+  ],
+  "battle_size": "incursion",
+  "force_disposition": "purge-the-foe",
   "points": {
-    "declared_limit": null,
-    "detachment_cap": null,
-    "total_reported": null,
+    "declared_limit": 630,
+    "detachment_cap": 2,
+    "total_reported": 630,
     "total_computed": 240
   },
   "units": [
@@ -464,6 +474,17 @@
     "unresolved_units": 0,
     "resolved_weapons": 15,
     "unresolved_weapons": 0,
-    "warnings": []
+    "warnings": [
+      {
+        "code": "detachment-points-exceeded",
+        "message": "Detachments cost 3 detachment points but the incursion budget is 2.",
+        "raw_name": null
+      },
+      {
+        "code": "points-mismatch",
+        "message": "Source-reported total (630) differs from the sum of cost lines (240).",
+        "raw_name": null
+      }
+    ]
   }
 }

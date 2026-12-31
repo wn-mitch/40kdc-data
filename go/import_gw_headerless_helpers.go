@@ -88,14 +88,71 @@ func gwhJoinFinalAnd(list string) string {
 	return strings.TrimSpace(list)
 }
 
-// gwhStripBcpSummary drops a `++…++`-fenced BCP summary block (`Player Name:` /
-// `Factions Used:` / `Army Points: N` / …), keeping the lines around it. It is
-// BCP metadata, not part of the pasted roster, and would otherwise be consumed
-// as the roster title, turning the real title line into a phantom unit. Only
-// the first fence pair is considered, and only when it wraps a BCP marker or
-// the text after it carries the GW app's battle-size line, so a framed GW
-// export's own `+ FACTION KEYWORD:` fence is left intact.
-func gwhStripBcpSummary(text string) string {
+// One `Key: value` line inside the BCP summary block.
+var gwhBcpField = regexp.MustCompile(`^\s*\+?\s*([^:]+?)\s*:\s*(.*?)\s*$`)
+
+// A BCP placeholder for an unset field (`Player Name: —`).
+var gwhBcpEmptyValue = regexp.MustCompile(`^[\s—–-]*$`)
+
+var (
+	gwhBcpFactionKey     = regexp.MustCompile(`^factions? used$`)
+	gwhBcpDetachmentKey  = regexp.MustCompile(`^detachments?(?:\(s\))?(?: used)?$`)
+	gwhBcpDispositionKey = regexp.MustCompile(`^(?:force )?dispositions?(?: used)?$`)
+)
+
+// gwhBcpSummary is the roster metadata a BCP summary block declares; nil
+// fields are unset.
+type gwhBcpSummary struct {
+	name             any
+	factionRawName   any
+	detachments      []any
+	forceDisposition any
+	armyPoints       any
+}
+
+// gwhParseBcpSummary reads the `List Name` / `Factions Used` / `Detachment(s)`
+// / `Disposition` / `Army Points` fields of a BCP summary block. Unset (`—`)
+// fields are skipped. Mirror of TS parseBcpSummary.
+func gwhParseBcpSummary(blockLines []string) *gwhBcpSummary {
+	summary := &gwhBcpSummary{detachments: []any{}}
+	for _, line := range blockLines {
+		m := gwhBcpField.FindStringSubmatch(line)
+		if m == nil || gwhBcpEmptyValue.MatchString(m[2]) {
+			continue
+		}
+		key := strings.ToLower(m[1])
+		value := m[2]
+		switch {
+		case key == "list name":
+			summary.name = value
+		case gwhBcpFactionKey.MatchString(key):
+			summary.factionRawName = strings.TrimSpace(strings.Split(value, ",")[0])
+		case gwhBcpDetachmentKey.MatchString(key):
+			summary.detachments = []any{}
+			for _, part := range strings.Split(value, ",") {
+				if name := strings.TrimSpace(gwhDetachmentPtsSuffix.ReplaceAllString(part, "")); name != "" {
+					summary.detachments = append(summary.detachments, name)
+				}
+			}
+		case gwhBcpDispositionKey.MatchString(key):
+			summary.forceDisposition = value
+		case key == "army points":
+			summary.armyPoints = gwhParsePts(value)
+		}
+	}
+	return summary
+}
+
+// gwhSplitBcpSummary splits a `++…++`-fenced BCP summary block (`Player Name:`
+// / `Factions Used:` / `Army Points: N` / …) off the text, keeping the lines
+// around it. It is BCP metadata, not part of the pasted roster, and would
+// otherwise be consumed as the roster title, turning the real title line into
+// a phantom unit. Only the first fence pair is considered, and only when it
+// wraps a BCP marker or the text after it carries the GW app's battle-size
+// line, so a framed GW export's own `+ FACTION KEYWORD:` fence is left intact.
+// The summary is the block's metadata when it is BCP's. Mirror of TS
+// splitBcpSummary.
+func gwhSplitBcpSummary(text string) (string, *gwhBcpSummary) {
 	lines := splitLines(text)
 	open := -1
 	for i, line := range lines {
@@ -105,7 +162,7 @@ func gwhStripBcpSummary(text string) string {
 		}
 	}
 	if open < 0 {
-		return text
+		return text, nil
 	}
 	closeIdx := -1
 	for j := open + 1; j < len(lines); j++ {
@@ -115,15 +172,20 @@ func gwhStripBcpSummary(text string) string {
 		}
 	}
 	if closeIdx == -1 {
-		return text
+		return text, nil
 	}
-	block := strings.Join(lines[open+1:closeIdx], "\n")
+	blockLines := lines[open+1 : closeIdx]
+	block := strings.Join(blockLines, "\n")
 	remainder := strings.Join(lines[closeIdx+1:], "\n")
-	if !gwhBcpSummaryMarker.MatchString(block) && !gwEmbeddedAppBattleSize.MatchString(remainder) {
-		return text
+	isBcp := gwhBcpSummaryMarker.MatchString(block)
+	if !isBcp && !gwEmbeddedAppBattleSize.MatchString(remainder) {
+		return text, nil
 	}
 	kept := append(append([]string{}, lines[:open]...), lines[closeIdx+1:]...)
-	return strings.Join(kept, "\n")
+	if !isBcp {
+		return strings.Join(kept, "\n"), nil
+	}
+	return strings.Join(kept, "\n"), gwhParseBcpSummary(blockLines)
 }
 
 // gwhLoadoutGroup is one model group as the source lists it: the model name,

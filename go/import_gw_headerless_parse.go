@@ -142,6 +142,17 @@ var gwHeaderlessAdapter = formatAdapter{
 		}
 
 		st := &gwhParseState{name: "Imported roster", pre: gwhPreamble{open: true, detachments: []any{}}}
+		// A BCP summary's metadata seeds the parse; body lines that restate it
+		// (a real title line, `Detachment:` metadata) still apply on top.
+		if _, summary := gwhSplitBcpSummary(decoded.(string)); summary != nil {
+			if summary.name != nil {
+				st.name = summary.name.(string)
+			}
+			st.totalReported = summary.armyPoints
+			st.pre.factionRawName = summary.factionRawName
+			st.pre.detachments = append(st.pre.detachments, summary.detachments...)
+			st.pre.forceDisposition = summary.forceDisposition
+		}
 		var units []map[string]any
 		var current *gwhUnit
 		section := ""
@@ -263,8 +274,10 @@ var gwHeaderlessAdapter = formatAdapter{
 				}
 				// First `Name (N pts|Points)` line is the roster title, not a
 				// unit. Its number is the army total; a battle-size line is the
-				// limit.
-				if !st.consumedTitle && current == nil && len(units) == 0 {
+				// limit. A title precedes the body: once a role section
+				// (`CHARACTERS:`) has opened, a points line is a unit even if no
+				// title was seen.
+				if !st.consumedTitle && current == nil && len(units) == 0 && !haveSection {
 					st.consumedTitle = true
 					st.name = headerName
 					st.totalReported = points

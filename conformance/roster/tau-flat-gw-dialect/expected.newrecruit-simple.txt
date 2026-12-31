@@ -1,9 +1,12 @@
-Tau Empire - Crossing the Damocles Gulf - [240 pts]
+Tau Empire - Crossing the Damocles Gulf - [630 pts]
 
 # ++ Army Roster ++ [240 pts]
 ## Configuration
 List Name: Crossing the Damocles Gulf
 Faction: Tau Empire
+Battle Size: Incursion (630 Point limit)
+Detachment: Retaliation Cadre
+Force Disposition: Purge The Foe
 
 ## Battleline [240 pts]
 Darkstrider [60 pts]: Warlord, Close combat weapon, Shade

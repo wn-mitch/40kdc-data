@@ -1,0 +1,33 @@
++++++++++++++++++++++++++++++++++++++++++++++++
++ LIST NAME: My Dreadnaughts Bring All the Golden Boys to the Yard
++ FACTION KEYWORD: Adeptus Custodes
++ DETACHMENT: Emperor's Chosen
++ DETACHMENT: Lions of the Emperor
++ DETACHMENT: Might of the Moritoi
++ FORCE DISPOSITION: Take And Hold
++ TOTAL ARMY POINTS: 2000pts
++ POINTS LIMIT: 2000pts
++
++ WARLORD: Char1: Trajann Valoris
++ ENHANCEMENT: Memento Moritoi (on Char2: Contemptor-Galatus Dreadnought)
++ NUMBER OF UNITS: 10
++++++++++++++++++++++++++++++++++++++++++++++++
+
+Char1: 1x Trajann Valoris (265 pts): Eagle's Scream, Watcher's Axe, Warlord
+3x Allarus Custodians (270 pts): 
+• 2x Allarus Custodians: Balistus grenade launcher, Guardian Spear
+• 1x Allarus Custodians: Balistus grenade launcher, Guardian Spear, Vexilla
+1x Caladius Annihilator Grav-tank (250 pts): Arachnus Blaze Carronade, Armoured hull, Twin Neutronium Cascade Projectors
+Char2: 1x Contemptor-Galatus Dreadnought (250 pts): Warblade
+Enhancement: Memento Moritoi
+1x Contemptor-Galatus Dreadnought (220 pts): Warblade
+4x Prosecutor Squad (45 pts): 
+• 4x Prosecutor: Boltgun, Gun Stock
+Char3: 1x Telemon Heavy Dreadnought (310 pts): Dual Caestus Fists, 2x Twin Neutronium Cascade Projectors, Spiculus bolt launcher
+Enhancement: Augury Uplink
+3x Venatari with Verutum Lances (270 pts): 
+• 3x Venatari: Verutum Lance
+5x Witchseeker Squad (60 pts): 
+• 5x Witchseeker: Flamer, Gun Stock
+5x Witchseeker Squad (60 pts): 
+• 5x Witchseeker: Flamer, Gun Stock
