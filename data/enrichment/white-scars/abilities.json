@@ -177,7 +177,7 @@
       ]
     },
     "scope": {
-      "duration": "phase"
+      "duration": "turn"
     },
     "behavior": "reactive",
     "trigger": {

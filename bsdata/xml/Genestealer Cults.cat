@@ -3553,7 +3553,7 @@ While this model is friendly, this unit must be your Warlord.</characteristic>
         </profile>
         <profile name="The Chosen One" id="0e63-deda-2613-7203" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">When a model in this unit is destroyed, while this model is leading a unit, while making melee attacks, unless the triggering unit has fought this phase, roll one D6. On a 4+, leave that model on the battlefield; after the attacking unit has finished making its attacks, it can fight. Remove it after it has fought.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">When a model in this unit is destroyed, while this model is leading a unit, while making melee attacks, unless that model has fought this phase, roll one D6. On a 4+, leave that model on the battlefield; after the attacking unit has finished making its attacks, it can fight. Remove it after it has fought.</characteristic>
           </characteristics>
         </profile>
         <profile name="Deep Strike" id="6744-cfa3-3815-4de4" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">

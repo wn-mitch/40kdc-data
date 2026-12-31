@@ -3822,7 +3822,7 @@ When this model moves through terrain over 4" tall:
       <description>Nothing happens.</description>
     </rule>
     <rule name="Titanic Support" id="a407-eff5-9a8c-b356" hidden="false">
-      <description>You can use this ability: If every model in your army has the IMPERIUM keyword, your army can include at most 1 models from ADEPTUS TITANICUS units.</description>
+      <description>If every model in your army has the IMPERIUM keyword, your army can include at most 1 models from ADEPTUS TITANICUS units.</description>
     </rule>
     <rule name="Titanicus Traitoris" id="82bf-cf9b-26f4-5827" hidden="false">
       <description>Nothing happens.</description>
@@ -3831,7 +3831,7 @@ When this model moves through terrain over 4" tall:
       <description>Nothing happens.</description>
     </rule>
     <rule name="Titanic Support" id="b79e-850e-3289-356d" hidden="false">
-      <description>You can use this ability: If every model in your army has the CHAOS keyword, your army can include at most 1 models from TITANICUS TRAITORIS units.</description>
+      <description>If every model in your army has the CHAOS keyword, your army can include at most 1 models from TITANICUS TRAITORIS units.</description>
     </rule>
     <rule name="Titanicus Traitoris" id="1adf-ed78-05e6-3d37" hidden="false">
       <description>Nothing happens.</description>

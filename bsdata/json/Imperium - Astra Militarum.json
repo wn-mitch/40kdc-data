@@ -79269,7 +79269,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "After this unit resolves its attacks, you can use this ability, during your Shooting phase, until the end of the turn:\n  - The triggering unit can make a Normal move of up to D6\".\n  - This unit cannot declare a charge.",
+                "$text": "After this unit resolves its attacks, you can use this ability, during your Shooting phase, until the end of the turn:\n  - This unit can make a Normal move of up to D6\".\n  - This unit cannot declare a charge.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]

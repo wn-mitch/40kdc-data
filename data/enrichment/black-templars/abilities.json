@@ -552,7 +552,7 @@
       }
     },
     "scope": {
-      "duration": "phase"
+      "duration": "turn"
     },
     "unit_ids": [
       "execrator"

@@ -583,7 +583,7 @@
       "witchseeker-squad"
     ],
     "ability_type": "unit",
-    "behavior": "activated",
+    "behavior": "passive",
     "faction_id": "adeptus-custodes"
   },
   {
@@ -1117,7 +1117,7 @@
       }
     },
     "scope": {
-      "duration": "phase"
+      "duration": "turn"
     },
     "unit_ids": [
       "orion-assault-dropship"
@@ -2669,7 +2669,7 @@
       }
     },
     "scope": {
-      "duration": "phase"
+      "duration": "turn"
     },
     "applies_to": {
       "all_of": [
@@ -6710,7 +6710,7 @@
     "scope": {
       "duration": "permanent"
     },
-    "behavior": "activated",
+    "behavior": "passive",
     "source_digest": "7d0d26a42dba754dd1230860eee671fd6e7559cdacb2105e664c0a91bc0e8151"
   },
   {
@@ -7691,7 +7691,7 @@
       }
     },
     "scope": {
-      "duration": "phase"
+      "duration": "turn"
     },
     "behavior": "reactive",
     "trigger": {
@@ -9509,7 +9509,7 @@
       }
     },
     "scope": {
-      "duration": "phase"
+      "duration": "turn"
     },
     "behavior": "reactive",
     "trigger": {
@@ -9693,7 +9693,7 @@
       }
     },
     "scope": {
-      "duration": "phase"
+      "duration": "turn"
     },
     "behavior": "reactive",
     "trigger": {
@@ -9760,7 +9760,7 @@
       }
     },
     "scope": {
-      "duration": "phase"
+      "duration": "turn"
     },
     "behavior": "reactive",
     "trigger": {

@@ -9255,7 +9255,7 @@
       }
     },
     "scope": {
-      "duration": "phase"
+      "duration": "turn"
     },
     "unit_ids": [],
     "ability_type": "stratagem",

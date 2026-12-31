@@ -10572,7 +10572,7 @@
         "steps": [
           {
             "type": "move",
-            "target": "event-subject",
+            "target": "this-unit",
             "modifier": {
               "move_type": "normal",
               "distance": "D6"
@@ -14763,7 +14763,7 @@
                       {
                         "type": "happened",
                         "parameters": {
-                          "subject": "event-subject",
+                          "subject": "event-object",
                           "event": "selected",
                           "filter": {
                             "to": "fight"
@@ -14810,7 +14810,7 @@
                       {
                         "type": "happened",
                         "parameters": {
-                          "subject": "event-subject",
+                          "subject": "event-object",
                           "event": "selected",
                           "filter": {
                             "to": "fight"

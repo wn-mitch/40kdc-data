@@ -590,7 +590,7 @@
       {
         "name": "Dreadblades",
         "id": "4f9f-100a-111e-c163",
-        "description": "If every model in your army has the CHAOS keyword, you can use this ability:\n  Choose one of the following:\n    - Your army can include at most 1 models from TITANIC CHAOS KNIGHTS units.\n    - Your army can include at most 3 models from WAR DOG units.\n  - Friendly TITANIC CHAOS KNIGHTS or WAR DOG units cannot be your Warlord.\n  - Friendly TITANIC CHAOS KNIGHTS or WAR DOG units cannot be given Enhancements.",
+        "description": "If every model in your army has the CHAOS keyword:\n  Choose one of the following:\n    - Your army can include at most 1 models from TITANIC CHAOS KNIGHTS units.\n    - Your army can include at most 3 models from WAR DOG units.\n  - Friendly TITANIC CHAOS KNIGHTS or WAR DOG units cannot be your Warlord.\n  - Friendly TITANIC CHAOS KNIGHTS or WAR DOG units cannot be given Enhancements.",
         "hidden": false
       },
       {

@@ -1231,7 +1231,7 @@
       {
         "name": "Titanic Support",
         "id": "a407-eff5-9a8c-b356",
-        "description": "You can use this ability: If every model in your army has the IMPERIUM keyword, your army can include at most 1 models from ADEPTUS TITANICUS units.",
+        "description": "If every model in your army has the IMPERIUM keyword, your army can include at most 1 models from ADEPTUS TITANICUS units.",
         "hidden": false
       },
       {
@@ -1249,7 +1249,7 @@
       {
         "name": "Titanic Support",
         "id": "b79e-850e-3289-356d",
-        "description": "You can use this ability: If every model in your army has the CHAOS keyword, your army can include at most 1 models from TITANICUS TRAITORIS units.",
+        "description": "If every model in your army has the CHAOS keyword, your army can include at most 1 models from TITANICUS TRAITORIS units.",
         "hidden": false
       },
       {

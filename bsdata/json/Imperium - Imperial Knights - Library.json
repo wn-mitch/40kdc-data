@@ -1471,7 +1471,7 @@
       {
         "name": "Freeblades",
         "id": "23c7-ce00-8ab2-6f48",
-        "description": "If every model in your army has the IMPERIUM keyword, you can use this ability:\n  Choose one of the following:\n    - Your army can include at most 1 models from TITANIC IMPERIAL KNIGHTS units.\n    - Your army can include at most 3 models from ARMIGER units.\n  - Friendly TITANIC IMPERIAL KNIGHTS or ARMIGER units cannot be your Warlord.\n  - Friendly TITANIC IMPERIAL KNIGHTS or ARMIGER units cannot be given Enhancements.",
+        "description": "If every model in your army has the IMPERIUM keyword:\n  Choose one of the following:\n    - Your army can include at most 1 models from TITANIC IMPERIAL KNIGHTS units.\n    - Your army can include at most 3 models from ARMIGER units.\n  - Friendly TITANIC IMPERIAL KNIGHTS or ARMIGER units cannot be your Warlord.\n  - Friendly TITANIC IMPERIAL KNIGHTS or ARMIGER units cannot be given Enhancements.",
         "hidden": false
       },
       {

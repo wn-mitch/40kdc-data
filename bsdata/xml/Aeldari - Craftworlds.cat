@@ -15528,7 +15528,7 @@ When this model is set up, if this model is using Deep Strike, you can use this 
       <profiles>
         <profile name="Malevolent Souls" id="247d-2e6b-96a0-dbc2" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">When a model in this unit is destroyed, unless the triggering unit has fought this phase, roll one D6. On a 3+, leave that model on the battlefield; after the attacking unit has finished making its attacks, it can fight. Remove it after it has fought.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">When a model in this unit is destroyed in melee, unless that model has fought this phase, roll one D6. On a 3+, leave that model on the battlefield; after the attacking unit has finished making its attacks, it can fight. Remove it after it has fought.</characteristic>
           </characteristics>
         </profile>
         <profile name="Psychic Guidance" id="0b5c-2211-aab5-828e" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">

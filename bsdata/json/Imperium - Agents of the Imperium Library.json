@@ -9987,7 +9987,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "You can use this ability: Unless your Army Faction is AGENTS OF THE IMPERIUM, your army can include at most 1 friendly INQUISITORIAL AGENTS unit for each friendly INQUISITOR unit in your army; they do not count toward the Retinue limit.",
+                "$text": "Unless your Army Faction is AGENTS OF THE IMPERIUM, your army can include at most 1 friendly INQUISITORIAL AGENTS unit for each friendly INQUISITOR unit in your army; they do not count toward the Retinue limit.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -14899,7 +14899,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "You can use this ability: Unless your Army Faction is AGENTS OF THE IMPERIUM, your army can include at most 1 friendly VOIDSMEN-AT-ARMS unit for each friendly CHARACTER VOIDFARERS unit in your army; they do not count toward the Retinue limit.",
+                "$text": "Unless your Army Faction is AGENTS OF THE IMPERIUM, your army can include at most 1 friendly VOIDSMEN-AT-ARMS unit for each friendly CHARACTER VOIDFARERS unit in your army; they do not count toward the Retinue limit.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -33752,7 +33752,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "When a model in this unit is destroyed, unless the triggering unit has fought this phase, roll one D6. On a 4+, leave that model on the battlefield; after the attacking unit has finished making its attacks, it can fight. Remove it after it has fought.",
+                "$text": "When a model in this unit is destroyed in melee, unless that model has fought this phase, roll one D6. On a 4+, leave that model on the battlefield; after the attacking unit has finished making its attacks, it can fight. Remove it after it has fought.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]

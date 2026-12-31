@@ -9696,7 +9696,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "When a friendly ADEPTUS CUSTODES unit embarked within this unit is selected to make a Disembark move using the Tactical Disembarkation rules, during your Movement phase, until the end of the phase, that unit is eligible to declare a charge even if it Advanced this turn.",
+                "$text": "When a friendly ADEPTUS CUSTODES unit embarked within this unit is selected to make a Disembark move using the Tactical Disembarkation rules, during your Movement phase, until the end of the turn, that unit is eligible to declare a charge even if it Advanced this turn.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -31798,7 +31798,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "At the start of your Charge phase, until the end of the phase, select one friendly ADEPTUS CUSTODES INFANTRY unit within 6\" of this model. That unit is eligible to declare a charge even if it Advanced this turn.",
+                    "$text": "At the start of your Charge phase, until the end of the turn, select one friendly ADEPTUS CUSTODES INFANTRY unit within 6\" of this model. That unit is eligible to declare a charge even if it Advanced this turn.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]

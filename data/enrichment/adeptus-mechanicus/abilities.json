@@ -4684,7 +4684,7 @@
       ]
     },
     "scope": {
-      "duration": "phase"
+      "duration": "turn"
     },
     "applies_to": {
       "all_of": [
@@ -5020,7 +5020,7 @@
       }
     },
     "scope": {
-      "duration": "phase"
+      "duration": "turn"
     },
     "applies_to": {
       "all_of": [
@@ -9026,7 +9026,7 @@
       }
     },
     "scope": {
-      "duration": "phase"
+      "duration": "turn"
     },
     "behavior": "reactive",
     "trigger": {

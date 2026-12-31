@@ -6880,7 +6880,7 @@ This unit cannot be given Enhancements.</characteristic>
         </profile>
         <profile name="Hysterical Frenzy" id="7267-3b0e-3a9c-5f40" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">When a model in this unit is destroyed, unless the triggering unit has fought this phase, do not remove that model yet; after the attacking unit has finished making its attacks, it can fight; then remove it.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">When a model in this unit is destroyed, unless that model has fought this phase, do not remove that model yet; after the attacking unit has finished making its attacks, it can fight; then remove it.</characteristic>
           </characteristics>
         </profile>
         <profile name="Leader" id="24f1-52c7-cb8b-bfc3" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">

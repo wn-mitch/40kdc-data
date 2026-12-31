@@ -9577,7 +9577,7 @@ Add 1 to the Strength characteristic of melee weapons equipped by models in this
         </profile>
         <profile name="Remorseless Persecution" id="5100-cf9c-11ef-e5b9" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">When this unit is selected to make an Advance move, during your Movement phase, until the end of the phase, this unit is eligible to declare a charge even if it Advanced this turn.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">When this unit is selected to make an Advance move, during your Movement phase, until the end of the turn, this unit is eligible to declare a charge even if it Advanced this turn.</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -31748,8 +31748,8 @@ You can:
         <profile name="Terminatus Assault" id="dedb-4dec-f88a-bab8" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">If this unit charged this turn:
-  - Melee Lightning Claws weapons equipped by models in this unit gain [SUSTAINED HITS 1].
-  - Against a unit that is not a MONSTER or VEHICLE against MONSTER or VEHICLE targets, melee Thunder Hammer weapons equipped by models in this unit gain [SUSTAINED HITS 1].</characteristic>
+  - Against a unit that is not a MONSTER or VEHICLE, melee Lightning Claws weapons equipped by models in this unit gain [SUSTAINED HITS 1].
+  - Against MONSTER or VEHICLE targets, melee Thunder Hammer weapons equipped by models in this unit gain [SUSTAINED HITS 1].</characteristic>
           </characteristics>
         </profile>
       </profiles>

@@ -1978,7 +1978,7 @@
       ]
     },
     "scope": {
-      "duration": "phase"
+      "duration": "turn"
     },
     "trigger": {
       "event": "phase-started",
@@ -2002,7 +2002,7 @@
       "optional": true
     },
     "expected": {
-      "text": "At the start of your Charge phase, you can use this ability, until the end of the phase:\n  - Spend 1 Pain token.\n  - This unit is Empowered.\n  - While this unit is Empowered:\n    - This unit is eligible to declare a charge in a turn in which it Advanced.\n    - This unit is eligible to declare a charge in a turn in which it Fell Back."
+      "text": "At the start of your Charge phase, you can use this ability, until the end of the turn:\n  - Spend 1 Pain token.\n  - This unit is Empowered.\n  - While this unit is Empowered:\n    - This unit is eligible to declare a charge in a turn in which it Advanced.\n    - This unit is eligible to declare a charge in a turn in which it Fell Back."
     }
   },
   {
@@ -5814,7 +5814,7 @@
             {
               "type": "happened",
               "parameters": {
-                "subject": "event-subject",
+                "subject": "event-object",
                 "event": "selected",
                 "filter": {
                   "to": "fight"
@@ -5831,10 +5831,13 @@
     },
     "trigger": {
       "event": "model-destroyed",
-      "object": "model-in-this-unit"
+      "object": "model-in-this-unit",
+      "filter": {
+        "attack_type": "melee"
+      }
     },
     "expected": {
-      "text": "When a model in this unit is destroyed, unless the triggering unit has fought this phase, roll one D6. On a 2+, leave that model on the battlefield; after the attacking unit has finished making its attacks, it can fight. Remove it after it has fought."
+      "text": "When a model in this unit is destroyed in melee, unless that model has fought this phase, roll one D6. On a 2+, leave that model on the battlefield; after the attacking unit has finished making its attacks, it can fight. Remove it after it has fought."
     }
   },
   {
@@ -18150,9 +18153,8 @@
     "scope": {
       "duration": "permanent"
     },
-    "optional": true,
     "expected": {
-      "text": "If every model in your army has the CHAOS keyword, you can use this ability:\n  Choose one of the following:\n    - Your army can include at most 1 models from TITANIC CHAOS KNIGHTS units.\n    - Your army can include at most 3 models from WAR DOG units.\n  - Friendly TITANIC CHAOS KNIGHTS or WAR DOG units cannot be your Warlord.\n  - Friendly TITANIC CHAOS KNIGHTS or WAR DOG units cannot be given Enhancements."
+      "text": "If every model in your army has the CHAOS keyword:\n  Choose one of the following:\n    - Your army can include at most 1 models from TITANIC CHAOS KNIGHTS units.\n    - Your army can include at most 3 models from WAR DOG units.\n  - Friendly TITANIC CHAOS KNIGHTS or WAR DOG units cannot be your Warlord.\n  - Friendly TITANIC CHAOS KNIGHTS or WAR DOG units cannot be given Enhancements."
     }
   },
   {
@@ -31826,7 +31828,7 @@
             {
               "type": "happened",
               "parameters": {
-                "subject": "event-subject",
+                "subject": "event-object",
                 "event": "selected",
                 "filter": {
                   "to": "fight"
@@ -31843,10 +31845,13 @@
     },
     "trigger": {
       "event": "model-destroyed",
-      "object": "model-in-this-unit"
+      "object": "model-in-this-unit",
+      "filter": {
+        "attack_type": "melee"
+      }
     },
     "expected": {
-      "text": "When a model in this unit is destroyed, unless the triggering unit has fought this phase, roll one D6. On a 2+, leave that model on the battlefield; after the attacking unit has finished making its attacks, it can fight. Remove it after it has fought."
+      "text": "When a model in this unit is destroyed in melee, unless that model has fought this phase, roll one D6. On a 2+, leave that model on the battlefield; after the attacking unit has finished making its attacks, it can fight. Remove it after it has fought."
     }
   },
   {
@@ -34289,7 +34294,7 @@
       },
       "effect": {
         "type": "move",
-        "target": "event-subject",
+        "target": "this-unit",
         "modifier": {
           "move_type": "normal",
           "distance": "D6"
@@ -34306,7 +34311,7 @@
       }
     },
     "expected": {
-      "text": "Each time an enemy unit ends a move, during your opponent's Movement phase, while the triggering unit is within 8\" of this unit and this unit is unengaged, the triggering unit can make a Normal move of up to D6\"."
+      "text": "Each time an enemy unit ends a move, during your opponent's Movement phase, while the triggering unit is within 8\" of this unit and this unit is unengaged, this unit can make a Normal move of up to D6\"."
     }
   },
   {

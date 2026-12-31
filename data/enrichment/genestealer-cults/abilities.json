@@ -1661,7 +1661,7 @@
                 {
                   "type": "happened",
                   "parameters": {
-                    "subject": "event-subject",
+                    "subject": "event-object",
                     "event": "selected",
                     "filter": {
                       "to": "fight"
@@ -8968,7 +8968,7 @@
       "steps": [
         {
           "type": "ability-part",
-          "duration": "phase",
+          "duration": "turn",
           "effect": {
             "type": "permission",
             "target": "this-unit",

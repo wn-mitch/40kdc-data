@@ -2448,7 +2448,7 @@ You can re-roll the Charge roll.</characteristic>
         </profile>
         <profile name="Assault Dropship" id="17c8-5eb2-a113-5b45" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">When a friendly ADEPTUS CUSTODES unit embarked within this unit is selected to make a Disembark move using the Tactical Disembarkation rules, during your Movement phase, until the end of the phase, that unit is eligible to declare a charge even if it Advanced this turn.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">When a friendly ADEPTUS CUSTODES unit embarked within this unit is selected to make a Disembark move using the Tactical Disembarkation rules, during your Movement phase, until the end of the turn, that unit is eligible to declare a charge even if it Advanced this turn.</characteristic>
           </characteristics>
         </profile>
         <profile name="Hover" id="57dc-3669-eb91-f78c" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
@@ -8791,7 +8791,7 @@ When damage is allocated to this model, you can use this ability, once per battl
           <profiles>
             <profile name="Sally Forth" id="6038-d897-2447-c611" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
               <characteristics>
-                <characteristic name="Description" typeId="9b8f-694b-e5e-b573">At the start of your Charge phase, until the end of the phase, select one friendly ADEPTUS CUSTODES INFANTRY unit within 6" of this model. That unit is eligible to declare a charge even if it Advanced this turn.</characteristic>
+                <characteristic name="Description" typeId="9b8f-694b-e5e-b573">At the start of your Charge phase, until the end of the turn, select one friendly ADEPTUS CUSTODES INFANTRY unit within 6" of this model. That unit is eligible to declare a charge even if it Advanced this turn.</characteristic>
               </characteristics>
             </profile>
           </profiles>
