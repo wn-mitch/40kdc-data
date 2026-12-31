@@ -35,7 +35,12 @@ from wh40kdc.cruncher.engine import (
     crunch_model,
     eval_stat_value,
 )
-from wh40kdc.cruncher.from_dsl import EffectTranslation, effect_to_buffs
+from wh40kdc.cruncher.from_dsl import (
+    EffectTranslation,
+    describe_contribution,
+    effect_to_buffs,
+    summarize_buffs,
+)
 from wh40kdc.cruncher.from_keyword import ENGINE_DISPATCH_KEYWORDS, buffs_from_keyword
 from wh40kdc.cruncher.granted_records import GrantedRecordLookup, resolve_granted_records
 from wh40kdc.cruncher.mortal_sources import mortal_wound_sources, within_choice_limits
@@ -70,10 +75,12 @@ __all__ = [
     "condition_needs",
     "crunch",
     "crunch_model",
+    "describe_contribution",
     "effect_to_buffs",
     "eval_stat_value",
     "mortal_wound_sources",
     "resolve_buffs",
     "resolve_granted_records",
+    "summarize_buffs",
     "within_choice_limits",
 ]

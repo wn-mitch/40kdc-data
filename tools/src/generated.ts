@@ -9472,6 +9472,21 @@ export interface Unit {
     capacity: number;
     keyword_restrictions?: KeywordList | null;
     exclusion_keywords?: KeywordList | null;
+    /**
+     * Models that take up more than one space: a model with any of the keywords takes up `spaces` spaces of the capacity.
+     *
+     * @minItems 1
+     */
+    space_costs?: [
+      {
+        keywords: KeywordList;
+        spaces: number;
+      },
+      ...{
+        keywords: KeywordList;
+        spaces: number;
+      }[]
+    ];
   } | null;
   game_version: GameVersionReference;
   is_legend?: boolean;

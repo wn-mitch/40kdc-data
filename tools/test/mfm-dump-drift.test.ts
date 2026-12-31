@@ -36,6 +36,7 @@ import {
 } from "../src/mfm/wargear.js";
 import { runWeaponStats } from "../src/mfm/weapon-stats.js";
 import { runUnitStats } from "../src/mfm/unit-stats.js";
+import { runTransportCapacity } from "../src/mfm/transport-capacity.js";
 import { runWeaponVariants } from "../src/mfm/weapon-variants.js";
 import { openWorkbenchReadOnly } from "../src/semantic-authoring/db.js";
 
@@ -81,6 +82,7 @@ const PASSES: [string, (dump: MfmDump) => { staged: StagedWrite[] }][] = [
   ["weapon-variants", (dump) => runWeaponVariants(dump)],
   ["weapon-stats", (dump) => runWeaponStats(dump)],
   ["unit-stats", (dump) => runUnitStats(dump)],
+  ["transport-capacity", runTransportCapacity],
   ["external-refs", (dump) => runMfmExternalRefs(dump)],
   ["dataslates", (dump) => {
     const db = openWorkbenchReadOnly();

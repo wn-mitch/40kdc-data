@@ -70,6 +70,7 @@ input:focus, select:focus, textarea:focus {
   grid-template-areas:
     "header"
     "tabs"
+    "mtabs"
     "input"
     "output"
     "footer";
@@ -109,6 +110,34 @@ header.app-header { grid-area: header; }
   grid-column: input-start / output-end;
 }
 footer.app-footer { grid-area: footer; }
+
+/* Phone: Setup and Result tabs show the inputs or the result with its buffs, one at a time. */
+.mobile-tabs { grid-area: mtabs; display: none; }
+@media (max-width: 959px) {
+  .mobile-tabs {
+    display: block;
+    position: sticky;
+    top: 0;
+    z-index: 30;
+    padding: var(--space-2) var(--space-3);
+    background: var(--bg);
+    border-bottom: 1px solid var(--border);
+  }
+  .mobile-tabs .tabs { margin: 0; }
+  .app[data-mobile="setup"] .column.output { display: none; }
+  .app[data-mobile="result"] .column.input { display: none; }
+}
+/* Desktop: the projection pins to the top of its column while the buffs scroll beneath it. */
+@media (min-width: 960px) {
+  .column.output > .pane.projection {
+    position: sticky;
+    top: 0;
+    z-index: 5;
+    flex-shrink: 0;
+    max-height: 70vh;
+    overflow-y: auto;
+  }
+}
 
 .view-tabs {
   display: flex;
@@ -161,6 +190,7 @@ footer.app-footer { grid-area: footer; }
   box-shadow: var(--shadow-sm);
 }
 .pane.projection {
+  position: relative;
   padding: var(--space-4);
   box-shadow: var(--shadow-md);
 }

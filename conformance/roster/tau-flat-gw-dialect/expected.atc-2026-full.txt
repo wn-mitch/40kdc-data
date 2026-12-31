@@ -2,9 +2,9 @@
 + PLAYER NAME: —
 + TEAM NAME: —
 + FACTIONS USED: Tau Empire
-+ DISPOSITION: —
-+ DETACHMENT: —
-+ ARMY POINTS: 240pts
++ DISPOSITION: Purge The Foe
++ DETACHMENT: Retaliation Cadre
++ ARMY POINTS: 630pts
 +
 + WARLORD: Char1: Darkstrider
 + ENHANCEMENT: —

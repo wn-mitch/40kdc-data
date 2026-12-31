@@ -834,10 +834,9 @@
       "inquisitorial-agents"
     ],
     "ability_type": "unit",
-    "behavior": "activated",
+    "behavior": "passive",
     "community_notes": "community-authored from 10e source (provisional 11e); see #21",
-    "faction_id": "agents-of-the-imperium",
-    "optional": true
+    "faction_id": "agents-of-the-imperium"
   },
   {
     "ability_id": "blessed-wardings-agents-of-the-imperium",
@@ -1178,10 +1177,9 @@
       "voidsmen-at-arms"
     ],
     "ability_type": "unit",
-    "behavior": "activated",
+    "behavior": "passive",
     "community_notes": "community-authored from 10e source (provisional 11e); see #21",
-    "faction_id": "agents-of-the-imperium",
-    "optional": true
+    "faction_id": "agents-of-the-imperium"
   },
   {
     "ability_id": "death-to-the-alien-agents-of-the-imperium",
@@ -2249,7 +2247,7 @@
             {
               "type": "happened",
               "parameters": {
-                "subject": "event-subject",
+                "subject": "event-object",
                 "event": "selected",
                 "filter": {
                   "to": "fight"
@@ -2272,7 +2270,10 @@
     "faction_id": "agents-of-the-imperium",
     "trigger": {
       "event": "model-destroyed",
-      "object": "model-in-this-unit"
+      "object": "model-in-this-unit",
+      "filter": {
+        "attack_type": "melee"
+      }
     }
   },
   {

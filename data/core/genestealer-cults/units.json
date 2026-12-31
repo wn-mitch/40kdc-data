@@ -612,7 +612,11 @@
       }
     ],
     "transport_capacity": {
-      "capacity": 12
+      "capacity": 12,
+      "keyword_restrictions": [
+        "Genestealer Cults",
+        "Infantry"
+      ]
     },
     "game_version": {
       "edition": "11th",
@@ -1836,7 +1840,11 @@
       }
     ],
     "transport_capacity": {
-      "capacity": 6
+      "capacity": 6,
+      "keyword_restrictions": [
+        "Genestealer Cults",
+        "Infantry"
+      ]
     },
     "game_version": {
       "edition": "11th",

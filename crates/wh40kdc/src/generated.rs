@@ -60005,6 +60005,28 @@ impl<'de> ::serde::Deserialize<'de> for TriggerSourceAbilityKeywordsItem {
 ///                  "type": "null"
 ///                }
 ///              ]
+///            },
+///            "space_costs": {
+///              "description": "Models that take up more than one space: a model with any of the keywords takes up `spaces` spaces of the capacity.",
+///              "type": "array",
+///              "items": {
+///                "type": "object",
+///                "required": [
+///                  "keywords",
+///                  "spaces"
+///                ],
+///                "properties": {
+///                  "keywords": {
+///                    "$ref": "#/$defs/keyword-list"
+///                  },
+///                  "spaces": {
+///                    "type": "integer",
+///                    "minimum": 2.0
+///                  }
+///                },
+///                "additionalProperties": false
+///              },
+///              "minItems": 1
 ///            }
 ///          },
 ///          "additionalProperties": false
@@ -65290,6 +65312,28 @@ for UnitStateConditionParametersVariant1At {
 ///          "type": "null"
 ///        }
 ///      ]
+///    },
+///    "space_costs": {
+///      "description": "Models that take up more than one space: a model with any of the keywords takes up `spaces` spaces of the capacity.",
+///      "type": "array",
+///      "items": {
+///        "type": "object",
+///        "required": [
+///          "keywords",
+///          "spaces"
+///        ],
+///        "properties": {
+///          "keywords": {
+///            "$ref": "#/$defs/keyword-list"
+///          },
+///          "spaces": {
+///            "type": "integer",
+///            "minimum": 2.0
+///          }
+///        },
+///        "additionalProperties": false
+///      },
+///      "minItems": 1
 ///    }
 ///  },
 ///  "additionalProperties": false
@@ -65304,6 +65348,39 @@ pub struct UnitTransportCapacity {
     pub exclusion_keywords: ::std::option::Option<KeywordList>,
     #[serde(default, skip_serializing_if = "::std::option::Option::is_none")]
     pub keyword_restrictions: ::std::option::Option<KeywordList>,
+    ///Models that take up more than one space: a model with any of the keywords takes up `spaces` spaces of the capacity.
+    #[serde(default, skip_serializing_if = "::std::vec::Vec::is_empty")]
+    pub space_costs: ::std::vec::Vec<UnitTransportCapacitySpaceCostsItem>,
+}
+///`UnitTransportCapacitySpaceCostsItem`
+///
+/// <details><summary>JSON schema</summary>
+///
+/// ```json
+///{
+///  "type": "object",
+///  "required": [
+///    "keywords",
+///    "spaces"
+///  ],
+///  "properties": {
+///    "keywords": {
+///      "$ref": "#/$defs/keyword-list"
+///    },
+///    "spaces": {
+///      "type": "integer",
+///      "minimum": 2.0
+///    }
+///  },
+///  "additionalProperties": false
+///}
+/// ```
+/// </details>
+#[derive(::serde::Deserialize, ::serde::Serialize, Clone, Debug, PartialEq)]
+#[serde(deny_unknown_fields)]
+pub struct UnitTransportCapacitySpaceCostsItem {
+    pub keywords: KeywordList,
+    pub spaces: i64,
 }
 ///`UnitWargearBudgetsItem`
 ///

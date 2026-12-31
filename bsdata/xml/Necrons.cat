@@ -10191,7 +10191,7 @@ Add 3" to this model's Move characteristic.</characteristic>
           <profiles>
             <profile name="Eternal Madness" id="cd3e-b116-10a8-4bfc" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
               <characteristics>
-                <characteristic name="Description" typeId="9b8f-694b-e5e-b573">When a model in this unit is destroyed, until the end of the phase, during the Fight phase, unless the triggering unit has fought this phase, roll one D6. On a 4+, leave that model on the battlefield; after the attacking unit has finished making its attacks, it can fight. Remove it after it has fought.</characteristic>
+                <characteristic name="Description" typeId="9b8f-694b-e5e-b573">When a model in this unit is destroyed, until the end of the phase, during the Fight phase, unless that model has fought this phase, roll one D6. On a 4+, leave that model on the battlefield; after the attacking unit has finished making its attacks, it can fight. Remove it after it has fought.</characteristic>
               </characteristics>
             </profile>
           </profiles>

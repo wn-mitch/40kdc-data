@@ -81,8 +81,14 @@ describe("projectInvulnerableSave — recognized attack-scope footnotes", () => 
 });
 
 describe("projectInvulnerableSave — footnote/save disagreement", () => {
-  it("warns and leaves the row unprojected when footnote <N>+ != save", () => {
+  it("keeps the save unconditional and adds a better footnote <N>+ for its scope", () => {
     const p = projectInvulnerableSave([row({ save: "5+", rules: "*4+ against melee attacks only*" })]);
+    expect(p).toMatchObject({ invuln_sv: 5, invuln_sv_ranged: null, invuln_sv_melee: 4, found: true });
+    expect(p.warnings).toEqual([]);
+  });
+
+  it("warns and leaves the row unprojected when footnote <N>+ is worse than the save", () => {
+    const p = projectInvulnerableSave([row({ save: "4+", rules: "*5+ against ranged attacks only*" })]);
     expect(p).toMatchObject({ invuln_sv: null, invuln_sv_ranged: null, invuln_sv_melee: null, found: true });
     expect(p.warnings).toHaveLength(1);
   });

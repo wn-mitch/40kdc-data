@@ -575,78 +575,76 @@
         "type": "sequence",
         "steps": [
           {
-            "type": "weapon-ability-grant",
-            "target": "this-unit",
-            "modifier": {
-              "keywords": [
+            "type": "conditional",
+            "condition": {
+              "operator": "and",
+              "operands": [
                 {
-                  "keyword_id": "sustained-hits",
-                  "parameters": {
-                    "value": 1
-                  }
+                  "operator": "not",
+                  "operands": [
+                    {
+                      "type": "matches",
+                      "parameters": {
+                        "subject": "defender",
+                        "filter": {
+                          "all_of": [
+                            "MONSTER"
+                          ]
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "operator": "not",
+                  "operands": [
+                    {
+                      "type": "matches",
+                      "parameters": {
+                        "subject": "defender",
+                        "filter": {
+                          "all_of": [
+                            "VEHICLE"
+                          ]
+                        }
+                      }
+                    }
+                  ]
                 }
-              ],
-              "weapons": {
-                "type": "melee",
-                "name": "Lightning Claws"
+              ]
+            },
+            "effect": {
+              "type": "weapon-ability-grant",
+              "target": "this-unit",
+              "modifier": {
+                "keywords": [
+                  {
+                    "keyword_id": "sustained-hits",
+                    "parameters": {
+                      "value": 1
+                    }
+                  }
+                ],
+                "weapons": {
+                  "type": "melee",
+                  "name": "Lightning Claws"
+                }
               }
             }
           },
           {
             "type": "conditional",
             "condition": {
-              "operator": "and",
-              "operands": [
-                {
-                  "operator": "and",
-                  "operands": [
-                    {
-                      "operator": "not",
-                      "operands": [
-                        {
-                          "type": "matches",
-                          "parameters": {
-                            "subject": "defender",
-                            "filter": {
-                              "all_of": [
-                                "MONSTER"
-                              ]
-                            }
-                          }
-                        }
-                      ]
-                    },
-                    {
-                      "operator": "not",
-                      "operands": [
-                        {
-                          "type": "matches",
-                          "parameters": {
-                            "subject": "defender",
-                            "filter": {
-                              "all_of": [
-                                "VEHICLE"
-                              ]
-                            }
-                          }
-                        }
-                      ]
-                    }
+              "type": "matches",
+              "parameters": {
+                "subject": "defender",
+                "filter": {
+                  "any_of": [
+                    "MONSTER",
+                    "VEHICLE"
                   ]
-                },
-                {
-                  "type": "matches",
-                  "parameters": {
-                    "subject": "defender",
-                    "filter": {
-                      "any_of": [
-                        "MONSTER",
-                        "VEHICLE"
-                      ]
-                    }
-                  }
                 }
-              ]
+              }
             },
             "effect": {
               "type": "weapon-ability-grant",

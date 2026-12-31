@@ -2885,8 +2885,16 @@ function applyApplicability(buff: Buff, applicability: BuffApplicability): Buff 
   return { ...buff, applicableWhen: merged };
 }
 
-/** A short, deduped human label summarising a lever's contributions. */
+/** A lever's fallback label: its buffs' effects in player terms, each once. */
 function labelForBuffs(buffs: Buff[]): string {
+  return summarizeBuffs(buffs) || "buff";
+}
+
+/**
+ * What a list of buffs does, in player terms (`+1 to wound, re-roll hit`): each distinct effect
+ * once, in order, joined with commas. Empty for no buffs.
+ */
+export function summarizeBuffs(buffs: readonly Buff[]): string {
   const seen = new Set<string>();
   const parts: string[] = [];
   for (const b of buffs) {
@@ -2896,10 +2904,11 @@ function labelForBuffs(buffs: Buff[]): string {
       parts.push(p);
     }
   }
-  return parts.join(", ") || "buff";
+  return parts.join(", ");
 }
 
-function describeContribution(c: BuffContribution): string {
+/** One buff contribution in player terms: `+1 to hit`, `Lethal Hits`, `5+ invuln`. */
+export function describeContribution(c: BuffContribution): string {
   switch (c.type) {
     case "extra-keyword":
       return keywordLabel(c.keywordRef);
@@ -2926,6 +2935,7 @@ function describeContribution(c: BuffContribution): string {
     case "ap-mod":
       return `AP ${c.value}`;
     case "reroll":
+      if (c.subset === "all-failures" && (c.roll === "hit" || c.roll === "wound" || c.roll === "save")) return `re-roll failed ${c.roll}s`;
       return `re-roll ${c.roll}${c.subset === "ones" ? " 1s" : c.subset === "ones-and-twos" ? " 1s and 2s" : ""}`;
     case "reroll-one":
       return `re-roll one ${c.roll}`;
@@ -2954,11 +2964,14 @@ function describeContribution(c: BuffContribution): string {
     case "save-improve":
       return `Save improved by ${c.value} (no better than ${c.best}+)`;
     case "stat-set":
-      return `${c.stat} ${c.value}`;
+      return `${SET_STAT_NAMES[c.stat] ?? c.stat} set to ${c.value}`;
     case "mortal-wounds-on-roll":
       return `${c.count} mortal wound${c.count === 1 ? "" : "s"} per ${c.outcome === "critical" ? "critical " : ""}${c.roll}`;
   }
 }
+
+/** How a `stat-set` names its characteristic. */
+const SET_STAT_NAMES: Record<string, string> = { A: "Attacks", S: "Strength", AP: "AP", D: "Damage" };
 
 function signed(n: number): string {
   return n >= 0 ? `+${n}` : `${n}`;

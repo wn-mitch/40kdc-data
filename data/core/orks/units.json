@@ -70,7 +70,26 @@
       "super-heavy-walker"
     ],
     "transport_capacity": {
-      "capacity": 20
+      "capacity": 22,
+      "keyword_restrictions": [
+        "Orks",
+        "Infantry"
+      ],
+      "space_costs": [
+        {
+          "keywords": [
+            "Mega Armour",
+            "Jump Pack"
+          ],
+          "spaces": 2
+        },
+        {
+          "keywords": [
+            "Ghazghkull Thraka"
+          ],
+          "spaces": 4
+        }
+      ]
     },
     "game_version": {
       "edition": "11th",
@@ -246,7 +265,7 @@
         "T": 5,
         "W": 6,
         "Sv": 4,
-        "invuln_sv": null,
+        "invuln_sv": 5,
         "Ld": 6,
         "OC": 1
       }
@@ -310,7 +329,7 @@
         "T": 6,
         "W": 7,
         "Sv": 4,
-        "invuln_sv": null,
+        "invuln_sv": 6,
         "Ld": 7,
         "OC": 3
       }
@@ -946,7 +965,7 @@
         "T": 6,
         "W": 3,
         "Sv": 4,
-        "invuln_sv": null,
+        "invuln_sv": 6,
         "Ld": 7,
         "OC": 2
       },
@@ -956,7 +975,7 @@
         "T": 6,
         "W": 4,
         "Sv": 4,
-        "invuln_sv": null,
+        "invuln_sv": 6,
         "Ld": 7,
         "OC": 2
       }
@@ -1285,7 +1304,26 @@
       "waaagh-orks"
     ],
     "transport_capacity": {
-      "capacity": 22
+      "capacity": 22,
+      "keyword_restrictions": [
+        "Orks",
+        "Infantry"
+      ],
+      "space_costs": [
+        {
+          "keywords": [
+            "Mega Armour",
+            "Jump Pack"
+          ],
+          "spaces": 2
+        },
+        {
+          "keywords": [
+            "Ghazghkull Thraka"
+          ],
+          "spaces": 4
+        }
+      ]
     },
     "game_version": {
       "edition": "11th",
@@ -1457,7 +1495,23 @@
       "waaagh-orks"
     ],
     "transport_capacity": {
-      "capacity": 12
+      "capacity": 12,
+      "keyword_restrictions": [
+        "Orks",
+        "Infantry"
+      ],
+      "exclusion_keywords": [
+        "Ghazghkull Thraka"
+      ],
+      "space_costs": [
+        {
+          "keywords": [
+            "Mega Armour",
+            "Jump Pack"
+          ],
+          "spaces": 2
+        }
+      ]
     },
     "game_version": {
       "edition": "11th",
@@ -1651,7 +1705,7 @@
         "T": 14,
         "W": 30,
         "Sv": 2,
-        "invuln_sv": 6,
+        "invuln_sv": 5,
         "Ld": 6,
         "OC": 12
       }
@@ -1711,7 +1765,26 @@
       "waaagh-orks"
     ],
     "transport_capacity": {
-      "capacity": 22
+      "capacity": 22,
+      "keyword_restrictions": [
+        "Orks",
+        "Infantry"
+      ],
+      "space_costs": [
+        {
+          "keywords": [
+            "Mega Armour",
+            "Jump Pack"
+          ],
+          "spaces": 2
+        },
+        {
+          "keywords": [
+            "Ghazghkull Thraka"
+          ],
+          "spaces": 4
+        }
+      ]
     },
     "game_version": {
       "edition": "11th",
@@ -1792,7 +1865,23 @@
       "waaagh-orks"
     ],
     "transport_capacity": {
-      "capacity": 11
+      "capacity": 11,
+      "keyword_restrictions": [
+        "Orks",
+        "Infantry"
+      ],
+      "exclusion_keywords": [
+        "Ghazghkull Thraka"
+      ],
+      "space_costs": [
+        {
+          "keywords": [
+            "Mega Armour",
+            "Jump Pack"
+          ],
+          "spaces": 2
+        }
+      ]
     },
     "game_version": {
       "edition": "11th",
@@ -2190,8 +2279,21 @@
     ],
     "transport_capacity": {
       "capacity": 12,
+      "keyword_restrictions": [
+        "Orks",
+        "Infantry"
+      ],
       "exclusion_keywords": [
+        "Ghazghkull Thraka",
         "Jump Pack"
+      ],
+      "space_costs": [
+        {
+          "keywords": [
+            "Mega Armour"
+          ],
+          "spaces": 2
+        }
       ]
     },
     "game_version": {
@@ -2227,7 +2329,7 @@
         "T": 5,
         "W": 4,
         "Sv": 4,
-        "invuln_sv": null,
+        "invuln_sv": 6,
         "Ld": 7,
         "OC": 1
       }
@@ -2368,8 +2470,21 @@
     ],
     "transport_capacity": {
       "capacity": 12,
+      "keyword_restrictions": [
+        "Orks",
+        "Infantry"
+      ],
       "exclusion_keywords": [
-        "Jump Pack"
+        "Ghazghkull Thraka"
+      ],
+      "space_costs": [
+        {
+          "keywords": [
+            "Mega Armour",
+            "Jump Pack"
+          ],
+          "spaces": 2
+        }
       ]
     },
     "game_version": {
@@ -3093,7 +3208,7 @@
         "T": 5,
         "W": 1,
         "Sv": 5,
-        "invuln_sv": null,
+        "invuln_sv": 6,
         "Ld": 7,
         "OC": 2
       },
@@ -3103,7 +3218,7 @@
         "T": 5,
         "W": 3,
         "Sv": 5,
-        "invuln_sv": null,
+        "invuln_sv": 6,
         "Ld": 7,
         "OC": 2
       }
@@ -3417,7 +3532,7 @@
         "T": 5,
         "W": 5,
         "Sv": 5,
-        "invuln_sv": null,
+        "invuln_sv": 6,
         "Ld": 7,
         "OC": 1
       }
@@ -3665,7 +3780,7 @@
         "T": 10,
         "W": 16,
         "Sv": 3,
-        "invuln_sv": null,
+        "invuln_sv": 6,
         "Ld": 7,
         "OC": 5
       }
@@ -3732,7 +3847,11 @@
       "waaagh-orks"
     ],
     "transport_capacity": {
-      "capacity": 11
+      "capacity": 12,
+      "keyword_restrictions": [
+        "Beast Snagga",
+        "Infantry"
+      ]
     },
     "game_version": {
       "edition": "11th",
@@ -4159,7 +4278,7 @@
         "T": 10,
         "W": 16,
         "Sv": 3,
-        "invuln_sv": null,
+        "invuln_sv": 6,
         "Ld": 7,
         "OC": 5
       }
@@ -4226,7 +4345,11 @@
       "waaagh-orks"
     ],
     "transport_capacity": {
-      "capacity": 21
+      "capacity": 22,
+      "keyword_restrictions": [
+        "Beast Snagga",
+        "Infantry"
+      ]
     },
     "game_version": {
       "edition": "11th",
@@ -4653,7 +4776,7 @@
         "T": 12,
         "W": 16,
         "Sv": 3,
-        "invuln_sv": null,
+        "invuln_sv": 6,
         "Ld": 7,
         "OC": 5
       }
@@ -4719,7 +4842,29 @@
       },
       "mobile-arsenal-orks",
       "waaagh-orks"
-    ]
+    ],
+    "transport_capacity": {
+      "capacity": 12,
+      "keyword_restrictions": [
+        "Orks",
+        "Infantry"
+      ],
+      "space_costs": [
+        {
+          "keywords": [
+            "Mega Armour",
+            "Jump Pack"
+          ],
+          "spaces": 2
+        },
+        {
+          "keywords": [
+            "Ghazghkull Thraka"
+          ],
+          "spaces": 4
+        }
+      ]
+    }
   },
   {
     "id": "nazdreg",
@@ -4811,7 +4956,7 @@
         "T": 7,
         "W": 9,
         "Sv": 4,
-        "invuln_sv": null,
+        "invuln_sv": 6,
         "Ld": 7,
         "OC": 3
       }
@@ -4946,7 +5091,7 @@
         "T": 7,
         "W": 9,
         "Sv": 4,
-        "invuln_sv": null,
+        "invuln_sv": 6,
         "Ld": 7,
         "OC": 3
       }
@@ -5020,7 +5165,7 @@
         "T": 6,
         "W": 7,
         "Sv": 4,
-        "invuln_sv": null,
+        "invuln_sv": 6,
         "Ld": 7,
         "OC": 3
       }
@@ -5213,7 +5358,26 @@
       "supa-kannon-big-trakk",
       "armoured-hull",
       "big-shoota"
-    ]
+    ],
+    "transport_capacity": {
+      "capacity": 12,
+      "keyword_restrictions": [
+        "Orks",
+        "Infantry"
+      ],
+      "exclusion_keywords": [
+        "Ghazghkull Thraka"
+      ],
+      "space_costs": [
+        {
+          "keywords": [
+            "Mega Armour",
+            "Jump Pack"
+          ],
+          "spaces": 2
+        }
+      ]
+    }
   },
   {
     "id": "boss-zagstruk",
@@ -5639,7 +5803,29 @@
       "zzap-gun-kill-tank",
       "big-shoota",
       "kannon-kill-tank"
-    ]
+    ],
+    "transport_capacity": {
+      "capacity": 12,
+      "keyword_restrictions": [
+        "Orks",
+        "Infantry"
+      ],
+      "space_costs": [
+        {
+          "keywords": [
+            "Mega Armour",
+            "Jump Pack"
+          ],
+          "spaces": 2
+        },
+        {
+          "keywords": [
+            "Ghazghkull Thraka"
+          ],
+          "spaces": 4
+        }
+      ]
+    }
   },
   {
     "id": "lifta-wagon",

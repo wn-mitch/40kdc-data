@@ -59,7 +59,7 @@ use super::attached_groups::{
 use super::gw::is_reference_entry;
 use super::gw_headerless_bullets::{finish_unit, parse_bullet, UnitAcc};
 use super::gw_headerless_preamble::{
-    expand_dense_lines, strip_bcp_summary, summary_warlord, Metadata, Preamble,
+    expand_dense_lines, split_bcp_summary, summary_warlord, Metadata, Preamble,
     RE_EMBEDDED_APP_BATTLE_SIZE,
 };
 use super::newrecruit_text::infer_battle_size_raw;
@@ -129,7 +129,7 @@ fn headerless_text(decoded: &Value) -> Option<String> {
     {
         return None;
     }
-    let s = strip_bcp_summary(raw);
+    let (s, _) = split_bcp_summary(raw);
     if !RE_BULLET_ANYWHERE.is_match(&s)
         || (s.contains("+ FACTION KEYWORD:") && !RE_EMBEDDED_APP_BATTLE_SIZE.is_match(&s))
         || RE_WITH_LINE.is_match(&s)
@@ -179,9 +179,17 @@ impl FormatAdapter for GwHeaderlessAdapter {
             .ok_or_else(|| ParseError("gw-headerless: not a headerless plain-text list".into()))?;
         let summary_warlord = decoded.as_str().and_then(summary_warlord);
 
-        let mut name = String::from("Imported roster");
+        // A BCP summary's metadata seeds the parse; body lines that restate it
+        // (a real title line, `Detachment:` metadata) still apply on top.
+        let summary = decoded
+            .as_str()
+            .and_then(|raw| split_bcp_summary(raw).1)
+            .unwrap_or_default();
+        let mut name = summary
+            .name
+            .unwrap_or_else(|| String::from("Imported roster"));
         let mut declared_limit: Option<u64> = None;
-        let mut total_reported: Option<u64> = None;
+        let mut total_reported: Option<u64> = summary.army_points;
         let mut battle_size_raw: Option<String> = None;
         let mut units: Vec<ParsedUnit> = Vec::new();
         let mut current: Option<UnitAcc> = None;
@@ -189,6 +197,9 @@ impl FormatAdapter for GwHeaderlessAdapter {
         let mut allied = 0u64;
         let mut consumed_title = false;
         let mut pre = Preamble::new();
+        pre.faction_raw_name = summary.faction_raw_name;
+        pre.detachment_raw_names = summary.detachment_raw_names;
+        pre.force_disposition_raw_name = summary.force_disposition_raw_name;
         let mut attachment_members: Vec<GroupMember> = Vec::new();
         let mut attachment_group: Option<u64> = None;
         let mut pending_support = false;
@@ -325,8 +336,10 @@ impl FormatAdapter for GwHeaderlessAdapter {
                 }
                 // First `Name (N pts|Points)` line is the roster title, not a
                 // unit. Its number is the army total; a battle-size line is
-                // the limit.
-                if !consumed_title && current.is_none() && units.is_empty() {
+                // the limit. A title precedes the body: once a role section
+                // (`CHARACTERS:`) has opened, a points line is a unit even if
+                // no title was seen.
+                if !consumed_title && current.is_none() && units.is_empty() && section.is_none() {
                     consumed_title = true;
                     name = header_name;
                     total_reported = pts;

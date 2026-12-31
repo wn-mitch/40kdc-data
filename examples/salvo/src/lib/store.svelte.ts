@@ -1,7 +1,10 @@
 import { scenarioContext, type Scenario } from "./scenario.js";
-import { listLeverIds, type GridFlags, type ListUnit } from "./list-grid.js";
+import { listLeverIds, listUnits, rosterDetachmentIds, type GridFlags, type ListUnit } from "./list-grid.js";
+import type { SharedMatchup } from "./share-link.js";
 import {
   Dataset,
+  detachmentCapForBattleSize,
+  resolveRosterUnit,
   tryImportRoster,
   type AdapterTrial,
   type EngineContext,
@@ -35,6 +38,9 @@ export const DEFAULT_TARGET: ManualTarget = {
   fnp: null,
   keywords: [],
 };
+
+/** A Strike Force army's detachment-point budget, Salvo's default battle size. */
+export const STRIKE_FORCE_DP = detachmentCapForBattleSize("strike-force") ?? 3;
 
 export type PhaseChoice = Extract<Phase, "shooting" | "fight">;
 export const PHASE_CHOICES: PhaseChoice[] = ["shooting", "fight"];
@@ -113,6 +119,8 @@ class SalvoState {
   // Top-level view: the per-unit damage calculator, or the fleet-comparison
   // matrix (attacker set × target-profile set).
   appView = $state<"calculator" | "compare">("calculator");
+  /** On a phone, which half of the calculator is on screen: the inputs or the result. */
+  mobileView = $state<"setup" | "result">("setup");
 
   // Import
   attackerRoster = $state<Roster | null>(null);
@@ -122,7 +130,10 @@ class SalvoState {
   // an Allarus Custodians brick (Guardians of the Throne) charging the Nightbringer.
   selectedUnitId = $state<string | null>("allarus-custodians");
   selectedFactionId = $state<string | null>("adeptus-custodes");
-  selectedDetachmentId = $state<string | null>("guardians-of-the-throne");
+  /** The attacking army's detachments, in list order; their detachment points fit {@link detachmentCap}. */
+  selectedDetachmentIds = $state<string[]>(["guardians-of-the-throne"]);
+  /** The army's detachment-point budget: an imported list's battle size, else Strike Force. */
+  detachmentCap = $state<number>(STRIKE_FORCE_DP);
   /**
    * Other members of the combined unit attached to {@link selectedUnitId} — a
    * leader joined to a bodyguard, or the bodyguard a selected leader joins.
@@ -132,6 +143,7 @@ class SalvoState {
   attachedUnitIds = $state<string[]>(["trajann-valoris"]);
   /** Models in each member of the combined unit, by unit id; a member absent here has its minimum. */
   memberModelCounts = $state<Record<string, number>>({ "allarus-custodians": 3 });
+  phase = $state<PhaseChoice>("fight");
   /**
    * The weapon and wargear counts an imported list gives each member, by unit id; a member absent
    * here carries its starting loadout. Dropped with the unit, or for a member whose size changes.
@@ -142,11 +154,12 @@ class SalvoState {
   /** The attacker list's unit being attacked with (its {@link ListUnit.key}); null once a unit is picked another way. */
   attackerListKey = $state<string | null>(null);
   /**
-   * Bumped whenever the attacker's faction or unit changes, so panes holding
-   * per-unit edits (weapon counts, line toggles) drop them.
+   * Each member's edited equipment counts (member id → weapon id → models carrying it); a member
+   * absent here carries its loadout's defaults.
    */
-  attackerEpoch = $state(0);
-  phase = $state<PhaseChoice>("fight");
+  weaponCounts = $state<Record<string, Record<string, number>>>({});
+  /** Weapon lines the player included in or left out of the combined total, by line id. */
+  lineInclusion = $state<Record<string, boolean>>({});
   selectedWeaponId = $state<string | null>(null);
   selectedProfileIndex = $state<number>(0);
   modelsFiring = $state<number>(5);
@@ -193,7 +206,7 @@ class SalvoState {
   selectFaction(factionId: string | null): void {
     if (factionId === this.selectedFactionId) return;
     this.selectedFactionId = factionId;
-    this.selectedDetachmentId = null;
+    this.selectedDetachmentIds = [];
     this.buffOverrides = {};
     this.selectUnit(null);
   }
@@ -214,7 +227,41 @@ class SalvoState {
     this.mortalSourcesActive = [];
     this.selectedWeaponId = null;
     this.selectedProfileIndex = 0;
-    this.attackerEpoch++;
+    this.clearWeaponEdits();
+  }
+
+  /** Drop the weapon count and line edits, which belong to the old unit or size. */
+  private clearWeaponEdits(): void {
+    this.weaponCounts = {};
+    this.lineInclusion = {};
+  }
+
+  /** The detachment points `detachmentId` costs; a record that names no cost counts 1. */
+  detachmentPoints(detachmentId: string): number {
+    const detachment =
+      (this.selectedFactionId ? ds.detachments.getInFaction(detachmentId, this.selectedFactionId) : undefined) ??
+      ds.detachments.getAny(detachmentId);
+    return detachment?.detachment_points ?? 1;
+  }
+
+  /** Detachment points the selected detachments spend. */
+  get detachmentPointsSpent(): number {
+    return this.selectedDetachmentIds.reduce((sum, id) => sum + this.detachmentPoints(id), 0);
+  }
+
+  /** Whether adding `detachmentId` keeps the army within its detachment-point budget. */
+  canAddDetachment(detachmentId: string): boolean {
+    return !this.selectedDetachmentIds.includes(detachmentId) &&
+      this.detachmentPointsSpent + this.detachmentPoints(detachmentId) <= this.detachmentCap;
+  }
+
+  /** Add or remove one of the army's detachments; an addition past the budget is refused. */
+  setDetachment(detachmentId: string, on: boolean): void {
+    if (!on) {
+      this.selectedDetachmentIds = this.selectedDetachmentIds.filter((id) => id !== detachmentId);
+    } else if (this.canAddDetachment(detachmentId)) {
+      this.selectedDetachmentIds = [...this.selectedDetachmentIds, detachmentId];
+    }
   }
 
   /** Set one member's model count (the loadout clamps it to the datasheet range). */
@@ -222,7 +269,7 @@ class SalvoState {
     this.memberModelCounts = { ...this.memberModelCounts, [unitId]: models };
     const { [unitId]: _resized, ...rest } = this.memberListCounts;
     this.memberListCounts = rest;
-    this.attackerEpoch++;
+    this.clearWeaponEdits();
   }
 
   /** Effective on/off for a lever, honouring any user override of its default. */
@@ -236,17 +283,16 @@ class SalvoState {
   }
 
   // Target. Default is "dataset" so the picker is useful before any roster
-  // has been imported. After a successful roster import we auto-flip to
-  // "roster" unless the user has explicitly picked a mode since the last
-  // import (tracked via `targetModeUserOverridden`).
+  // has been imported; importing a target list switches to it.
   targetMode = $state<TargetMode>("dataset");
-  targetModeUserOverridden = $state<boolean>(false);
   manualTarget = $state<ManualTarget>({ ...DEFAULT_TARGET });
   datasetTargetFactionId = $state<string | null>("necrons");
   datasetTargetUnitId = $state<string | null>("ctan-shard-of-the-nightbringer");
   /** A CHARACTER unit leading the dataset or roster target, by id; the target fights alone when null. */
   targetLeaderId = $state<string | null>(null);
   rosterTargetUnitIndex = $state<number | null>(null);
+  /** The combined projection's headline, for the phone result dock; null without one. */
+  result = $state<{ dealt: number; killed: number; wipe?: number; leader?: number } | null>(null);
   /**
    * Selected target-profile preset, if any. A preset is just a named
    * (faction, unit, model-count) bookmark, so picking one drives the existing
@@ -354,7 +400,8 @@ class SalvoState {
     this.memberListCounts = { ...unit.counts };
     this.memberKeywordOverrides = { ...unit.keywordOverrides };
     this.attackerListKey = unit.key;
-    if (unit.detachmentId) this.selectedDetachmentId = unit.detachmentId;
+    // Every detachment the list fields, so a multi-detachment army keeps all of its rules.
+    if (unit.detachmentIds.length) this.selectedDetachmentIds = [...unit.detachmentIds];
     // The list's Enhancements are on; the combined unit's other Enhancement levers go back to their defaults.
     const kept = Object.entries(this.buffOverrides).filter(([id]) => !id.startsWith("enhancement:"));
     this.buffOverrides = Object.fromEntries([...kept, ...listLeverIds(unit).map((id) => [id, true] as const)]);
@@ -389,6 +436,44 @@ class SalvoState {
     this.appView = "calculator";
   }
 
+  /**
+   * The current target's printed stat block: the dataset unit at its minimum size (or its preset's),
+   * or the imported list's unit at its listed size. Null for a manual target.
+   */
+  datasheetTarget(): ManualTarget | null {
+    let unit: ReturnType<typeof ds.units.getAny>;
+    let modelCount: number | undefined;
+    if (this.targetMode === "dataset" && this.datasetTargetUnitId) {
+      unit = ds.units.getAny(this.datasetTargetUnitId);
+      const preset = this.targetPresetId ? ds.targetProfiles.get(this.targetPresetId) : undefined;
+      if (unit && preset && preset.unit_id === unit.id && preset.faction_id === unit.raw.faction_id) {
+        modelCount = preset.model_count_override ?? undefined;
+      }
+      modelCount ??= unit?.raw.model_count?.min ?? 1;
+    } else if (this.targetMode === "roster" && this.rosterTargetUnitIndex !== null) {
+      const entry = this.targetRoster?.units[this.rosterTargetUnitIndex];
+      unit = entry ? resolveRosterUnit(entry, ds) : undefined;
+      modelCount = entry?.model_count;
+    }
+    const p = unit?.raw.profiles[0];
+    if (!unit || !p) return null;
+    return {
+      T: typeof p.T === "number" ? p.T : 4,
+      Sv: typeof p.Sv === "number" ? p.Sv : 3,
+      invuln: typeof p.invuln_sv === "number" ? p.invuln_sv : null,
+      W: typeof p.W === "number" ? p.W : 1,
+      modelCount: modelCount ?? 1,
+      fnp: null,
+      keywords: [...((unit.raw.keywords ?? []) as string[]), ...((unit.raw.faction_keywords ?? []) as string[])],
+    };
+  }
+
+  /** Put the target's stat block back to its datasheet. */
+  resetTargetStats(): void {
+    const sheet = this.datasheetTarget();
+    if (sheet) this.manualTarget = sheet;
+  }
+
   /** Apply a target-profile preset: point the dataset target at its unit. */
   applyTargetPreset(profileId: string): void {
     const profile = ds.targetProfiles.get(profileId);
@@ -399,21 +484,112 @@ class SalvoState {
     this.selectTargetMode("dataset");
   }
 
-  /** User-initiated mode change. Records the override so a later import
-   *  doesn't yank the tab out from under them. */
   selectTargetMode(mode: TargetMode): void {
     this.targetMode = mode;
-    this.targetModeUserOverridden = true;
   }
 
-  /** Called by import-pane after a successful target roster import. Flips to
-   *  "roster" if the user hasn't overridden since the last import. Resets the
-   *  override flag so a subsequent re-import behaves the same way. */
-  onTargetRosterImported(): void {
-    if (!this.targetModeUserOverridden) {
-      this.targetMode = "roster";
-    }
-    this.targetModeUserOverridden = false;
+  /**
+   * Load an imported attacker list: its faction, every detachment it fields (within its
+   * battle size's detachment-point budget), and its first unit with that unit's attachment.
+   */
+  loadAttackerRoster(roster: Roster): void {
+    this.attackerRoster = roster;
+    this.selectFaction(roster.faction_id);
+    this.detachmentCap = roster.points.detachment_cap ?? STRIKE_FORCE_DP;
+    this.selectedDetachmentIds = rosterDetachmentIds(roster);
+    const first = listUnits(ds, roster)[0];
+    if (first) this.useListAttacker(first);
+  }
+
+  /** The matchup on screen, for a share link. */
+  toShared(): SharedMatchup {
+    const rosterUnit = this.targetMode === "roster" ? this.targetRoster?.units[this.rosterTargetUnitIndex ?? -1] : undefined;
+    const rosterView = rosterUnit ? resolveRosterUnit(rosterUnit, ds) : undefined;
+    const fromList = rosterView !== undefined;
+    return {
+      v: 1,
+      attacker: {
+        factionId: this.selectedFactionId,
+        detachmentIds: [...this.selectedDetachmentIds],
+        detachmentCap: this.detachmentCap,
+        unitId: this.selectedUnitId,
+        attachedUnitIds: [...this.attachedUnitIds],
+        memberModelCounts: { ...this.memberModelCounts },
+        phase: this.phase,
+        weaponCounts: this.weaponCounts,
+        lineInclusion: this.lineInclusion,
+        buffOverrides: this.buffOverrides,
+        manualBuffs: [...this.manualBuffsActive],
+        contextFlags: this.contextFlags,
+        targetDistance: this.targetDistance,
+        supportUnitIds: [...this.supportUnitIds],
+        scenario: this.scenario,
+        mortalSources: [...this.mortalSourcesActive],
+      },
+      target: {
+        mode: this.targetMode === "manual" ? "manual" : "dataset",
+        factionId: fromList ? rosterView.raw.faction_id : this.datasetTargetFactionId,
+        unitId: fromList ? rosterView.id : this.targetMode === "dataset" ? this.datasetTargetUnitId : null,
+        presetId: fromList ? null : this.targetPresetId,
+        stats: { ...this.manualTarget, keywords: [...this.manualTarget.keywords] },
+        detachmentId: this.defenderDetachmentId,
+        stratagemIds: [...this.defenderStratagemIds],
+        enhancementId: this.defenderEnhancementId,
+        wargear: this.targetWargear,
+        levers: this.targetLeverOverrides,
+      },
+    };
+  }
+
+  /**
+   * Restore a shared matchup. Call before the panes mount, then {@link restoreTargetStats} once
+   * their first effects have run: picking the dataset target refills its stats from the datasheet.
+   */
+  applyShared(shared: SharedMatchup): void {
+    const a = shared.attacker;
+    this.selectedFactionId = a.factionId;
+    this.selectedDetachmentIds = a.detachmentIds;
+    this.detachmentCap = a.detachmentCap;
+    this.selectedUnitId = a.unitId;
+    this.attachedUnitIds = a.attachedUnitIds;
+    this.memberModelCounts = a.memberModelCounts;
+    this.phase = a.phase;
+    this.weaponCounts = a.weaponCounts;
+    this.lineInclusion = a.lineInclusion;
+    this.buffOverrides = a.buffOverrides;
+    this.manualBuffsActive = new Set(a.manualBuffs);
+    this.contextFlags = a.contextFlags;
+    this.targetDistance = a.targetDistance;
+    this.supportUnitIds = a.supportUnitIds;
+    this.scenario = a.scenario;
+    this.mortalSourcesActive = a.mortalSources;
+    const t = shared.target;
+    this.targetMode = t.mode;
+    this.datasetTargetFactionId = t.factionId;
+    this.datasetTargetUnitId = t.unitId;
+    this.targetPresetId = t.presetId;
+    this.manualTarget = t.stats;
+    this.defenderDetachmentId = t.detachmentId;
+    this.defenderStratagemIds = t.stratagemIds;
+    this.defenderEnhancementId = t.enhancementId;
+    this.defenderWargear = t.unitId && t.wargear ? { unitId: t.unitId, wargear: t.wargear } : null;
+    this.defenderLevers = t.unitId ? { unitId: t.unitId, overrides: t.levers } : null;
+  }
+
+  /** Put back the shared target's stats (its model count, Feel No Pain), which mounting refilled. */
+  restoreTargetStats(shared: SharedMatchup): void {
+    this.manualTarget = shared.target.stats;
+  }
+
+  /** Load an imported target list: switch to it, on its first unit, defended by its first detachment. */
+  loadTargetRoster(roster: Roster): void {
+    this.targetRoster = roster;
+    this.targetMode = "roster";
+    const first = roster.units.findIndex((unit) => unit.ref.resolved && unit.ref.id);
+    this.rosterTargetUnitIndex = first >= 0 ? first : null;
+    this.defenderDetachmentId = rosterDetachmentIds(roster)[0] ?? null;
+    this.defenderStratagemIds = [];
+    this.defenderEnhancementId = null;
   }
 }
 

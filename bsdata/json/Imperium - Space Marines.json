@@ -27460,7 +27460,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "When this unit is selected to make an Advance move, during your Movement phase, until the end of the phase, this unit is eligible to declare a charge even if it Advanced this turn.",
+                "$text": "When this unit is selected to make an Advance move, during your Movement phase, until the end of the turn, this unit is eligible to declare a charge even if it Advanced this turn.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -48283,7 +48283,7 @@
               },
               {
                 "name": "InSv",
-                "$text": "5+",
+                "$text": "4+",
                 "typeId": "55a7-5b54-c60d-11dc"
               },
               {
@@ -102537,7 +102537,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "If this unit charged this turn:\n  - Melee Lightning Claws weapons equipped by models in this unit gain [SUSTAINED HITS 1].\n  - Against a unit that is not a MONSTER or VEHICLE against MONSTER or VEHICLE targets, melee Thunder Hammer weapons equipped by models in this unit gain [SUSTAINED HITS 1].",
+                "$text": "If this unit charged this turn:\n  - Against a unit that is not a MONSTER or VEHICLE, melee Lightning Claws weapons equipped by models in this unit gain [SUSTAINED HITS 1].\n  - Against MONSTER or VEHICLE targets, melee Thunder Hammer weapons equipped by models in this unit gain [SUSTAINED HITS 1].",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -179575,7 +179575,7 @@
               },
               {
                 "name": "InSv",
-                "$text": "",
+                "$text": "4+",
                 "typeId": "55a7-5b54-c60d-11dc"
               },
               {

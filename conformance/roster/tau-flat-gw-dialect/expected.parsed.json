@@ -1,12 +1,14 @@
 {
   "name": "Crossing the Damocles Gulf",
   "generated_by": null,
-  "faction_raw_name": null,
-  "detachment_raw_names": [],
-  "battle_size_raw": null,
-  "force_disposition_raw_name": null,
-  "declared_limit": null,
-  "total_reported": null,
+  "faction_raw_name": "Tau Empire",
+  "detachment_raw_names": [
+    "Retaliation Cadre"
+  ],
+  "battle_size_raw": "Incursion (1000 Point limit)",
+  "force_disposition_raw_name": "Purge the Foe",
+  "declared_limit": 630,
+  "total_reported": 630,
   "total_computed": 240,
   "units": [
     {

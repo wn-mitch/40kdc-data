@@ -1,9 +1,10 @@
 +++++++++++++++++++++++++++++++++++++++++++++++
 + LIST NAME: Crossing the Damocles Gulf
 + FACTION KEYWORD: Tau Empire
-+ DETACHMENT: —
-+ TOTAL ARMY POINTS: 240pts
-+ POINTS LIMIT: 240pts
++ DETACHMENT: Retaliation Cadre
++ FORCE DISPOSITION: Purge The Foe
++ TOTAL ARMY POINTS: 630pts
++ POINTS LIMIT: 630pts
 +
 + WARLORD: Char1: Darkstrider
 + ENHANCEMENT: —

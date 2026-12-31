@@ -1023,10 +1023,16 @@ class WargearBudget(TypedDict):
     duplicate_limit: NotRequired[int]
 
 
+class SpaceCost(TypedDict):
+    keywords: KeywordList
+    spaces: int
+
+
 class TransportCapacity(TypedDict):
     capacity: int
     keyword_restrictions: NotRequired[KeywordList | None]
     exclusion_keywords: NotRequired[KeywordList | None]
+    space_costs: NotRequired[list[SpaceCost]]
 
 
 class Unit(TypedDict):

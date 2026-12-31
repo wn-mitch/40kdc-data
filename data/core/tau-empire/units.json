@@ -1622,7 +1622,16 @@
       }
     ],
     "transport_capacity": {
-      "capacity": 11
+      "capacity": 11,
+      "keyword_restrictions": [
+        "T’au Empire",
+        "Infantry"
+      ],
+      "exclusion_keywords": [
+        "Battlesuit",
+        "Kroot",
+        "Vespid Stingwings"
+      ]
     },
     "game_version": {
       "edition": "11th",
@@ -3334,7 +3343,16 @@
       "for-the-greater-good-tau-empire"
     ],
     "transport_capacity": {
-      "capacity": 12
+      "capacity": 12,
+      "keyword_restrictions": [
+        "T’au Empire",
+        "Infantry"
+      ],
+      "exclusion_keywords": [
+        "Battlesuit",
+        "Kroot",
+        "Vespid Stingwings"
+      ]
     },
     "game_version": {
       "edition": "11th",
@@ -3585,7 +3603,16 @@
       "tidewall-cover-tau-empire"
     ],
     "transport_capacity": {
-      "capacity": 11
+      "capacity": 11,
+      "keyword_restrictions": [
+        "T’au Empire",
+        "Infantry"
+      ],
+      "exclusion_keywords": [
+        "Battlesuit",
+        "Kroot",
+        "Vespid Stingwings"
+      ]
     },
     "game_version": {
       "edition": "11th",
@@ -4311,7 +4338,15 @@
       "armoured-hull-sudden-dawn-cadre-devilfish"
     ],
     "transport_capacity": {
-      "capacity": 12
+      "capacity": 12,
+      "keyword_restrictions": [
+        "Infantry"
+      ],
+      "exclusion_keywords": [
+        "Battlesuit",
+        "Kroot",
+        "Vespid Stingwings"
+      ]
     },
     "game_version": {
       "edition": "11th",

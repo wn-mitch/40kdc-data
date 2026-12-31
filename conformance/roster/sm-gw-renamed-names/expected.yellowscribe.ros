@@ -15,6 +15,11 @@
                 <characteristic name="OC">1</characteristic>
               </characteristics>
             </profile>
+            <profile name="Invulnerable Save" typeName="Abilities">
+              <characteristics>
+                <characteristic name="Description">4+ invulnerable save</characteristic>
+              </characteristics>
+            </profile>
             <profile name="Codex Adept" typeName="Abilities">
               <characteristics>
                 <characteristic name="Description">This unit gains Assault Doctrine (Combat Doctrines).

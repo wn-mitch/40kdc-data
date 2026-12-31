@@ -558,7 +558,10 @@
       "prioritised-efficiency-leagues-of-votann"
     ],
     "transport_capacity": {
-      "capacity": 5
+      "capacity": 5,
+      "keyword_restrictions": [
+        "Hernkyn Yaegirs"
+      ]
     },
     "game_version": {
       "edition": "11th",
@@ -749,7 +752,24 @@
       "prioritised-efficiency-leagues-of-votann"
     ],
     "transport_capacity": {
-      "capacity": 14
+      "capacity": 14,
+      "keyword_restrictions": [
+        "Leagues of Votann",
+        "Infantry"
+      ],
+      "exclusion_keywords": [
+        "Artillery"
+      ],
+      "space_costs": [
+        {
+          "keywords": [
+            "Exoarmour",
+            "Exoframe",
+            "Ironkin Steeljacks"
+          ],
+          "spaces": 2
+        }
+      ]
     },
     "game_version": {
       "edition": "11th",
@@ -1779,7 +1799,17 @@
       "prioritised-efficiency-leagues-of-votann"
     ],
     "transport_capacity": {
-      "capacity": 6
+      "capacity": 6,
+      "keyword_restrictions": [
+        "Leagues of Votann",
+        "Infantry"
+      ],
+      "exclusion_keywords": [
+        "Artillery",
+        "Exoarmour",
+        "Exoframe",
+        "Ironkin Steeljacks"
+      ]
     },
     "game_version": {
       "edition": "11th",

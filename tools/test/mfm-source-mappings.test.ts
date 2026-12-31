@@ -127,10 +127,12 @@ describe("committed MFM source mappings", () => {
       ],
       precedence: [
         "Recognized scoped sources clear stale unconditional values; otherwise existing non-null profile values win. Conflicting universal source values fail.",
+        "unit-stats replaces any authored value with the datasheet's whole-unit row; a datasheet without one keeps its authored value.",
       ],
       consumers: [
         "tools/src/mfm/project-loadout.ts#projectUnit",
         "tools/src/mfm/project-loadout.ts#main",
+        "tools/src/mfm/unit-stats.ts#runUnitStats",
       ],
       reason:
         "Coverage is partial: this pass seeds representable whole-unit profile fields, while model-specific rows and prose-only caveats remain unprojected warnings.",
@@ -152,10 +154,10 @@ describe("committed MFM source mappings", () => {
       sources: ["data.wargear_limit.choiceLimit", "data.wargear_limit.modelCount", "data.wargear_limit.duplicateLimit"],
     });
     expect(UNIT_MAPPING.fields["/transport_capacity/capacity"]).toMatchObject({
-      provenance: "not-in-mfm",
-      coverage: "unimplemented",
-      sources: [],
-      joins: [],
+      provenance: "derived",
+      coverage: "partial",
+      sources: ["data.datasheet_rule.localisations.*.rules"],
+      consumers: ["tools/src/mfm/transport-capacity.ts#runTransportCapacity"],
     });
     expect(UNIT_MAPPING.fields["/game_version/edition"]).toMatchObject({
       provenance: "repo-authored",

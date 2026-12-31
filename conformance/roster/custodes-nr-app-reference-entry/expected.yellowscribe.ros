@@ -388,6 +388,11 @@ You can: while this unit is readied, select one: Conversai (until the end of the
                 <characteristic name="OC">4</characteristic>
               </characteristics>
             </profile>
+            <profile name="Invulnerable Save" typeName="Abilities">
+              <characteristics>
+                <characteristic name="Description">5+ invulnerable save</characteristic>
+              </characteristics>
+            </profile>
             <profile name="Advanced Firepower" typeName="Abilities">
               <characteristics>
                 <characteristic name="Description">While making ranged attacks against an enemy unit with the MONSTER or VEHICLE keyword:

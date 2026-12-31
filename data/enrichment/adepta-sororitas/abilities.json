@@ -72,7 +72,7 @@
             {
               "type": "happened",
               "parameters": {
-                "subject": "event-subject",
+                "subject": "event-object",
                 "event": "selected",
                 "filter": {
                   "to": "fight"
@@ -95,7 +95,10 @@
     "faction_id": "adepta-sororitas",
     "trigger": {
       "event": "model-destroyed",
-      "object": "model-in-this-unit"
+      "object": "model-in-this-unit",
+      "filter": {
+        "attack_type": "melee"
+      }
     }
   },
   {
@@ -3281,7 +3284,7 @@
       },
       "effect": {
         "type": "move",
-        "target": "event-subject",
+        "target": "this-unit",
         "modifier": {
           "move_type": "normal",
           "distance": "D6"
@@ -6249,7 +6252,7 @@
             {
               "type": "happened",
               "parameters": {
-                "subject": "event-subject",
+                "subject": "event-object",
                 "event": "selected",
                 "filter": {
                   "to": "fight"

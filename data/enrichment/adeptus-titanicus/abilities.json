@@ -65,10 +65,9 @@
     },
     "unit_ids": [],
     "ability_type": "faction",
-    "behavior": "activated",
+    "behavior": "passive",
     "faction_id": "adeptus-titanicus",
     "community_notes": "[APPROX] Army-construction rule: an army whose models all have the IMPERIUM keyword can include one ADEPTUS TITANICUS model whatever its Army Faction. Modelled by the allied-rule pool in data/core/allies.json; unmodelled in the DSL by design.",
-    "optional": true,
     "source_digest": "ab7514c854fc12f8355c60b6082c338319fc8d74f0e434b397599877e4d7660d"
   },
   {

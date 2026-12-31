@@ -63,37 +63,97 @@ pub(super) fn strip_detachment_points_suffix(line: &str) -> String {
     RE_DETACHMENT_POINTS_SUFFIX.replace(line, "").to_string()
 }
 
-/// Drop the first `++…++`-fenced block when it is a BCP summary (`Player Name:`
-/// / `Factions Used:` / `Army Points:` …) or when the text after it carries the
-/// GW app's battle-size line, keeping the lines around it. The block is BCP
-/// metadata; left in, its fence would be consumed as the roster title and the
-/// real title would become a phantom unit. A framed GW export's own
-/// `+ FACTION KEYWORD:` fence matches neither condition and is left intact.
-pub(super) fn strip_bcp_summary(text: &str) -> String {
+/// One `Key: value` line inside the BCP summary block.
+static RE_BCP_FIELD: Lazy<Regex> =
+    Lazy::new(|| Regex::new(r"^\s*\+?\s*([^:]+?)\s*:\s*(.*?)\s*$").unwrap());
+/// A BCP placeholder for an unset field (`Player Name: —`).
+static RE_BCP_EMPTY_VALUE: Lazy<Regex> = Lazy::new(|| Regex::new(r"^[\s—–-]*$").unwrap());
+static RE_BCP_FACTION_KEY: Lazy<Regex> = Lazy::new(|| Regex::new(r"^factions? used$").unwrap());
+static RE_BCP_DETACHMENT_KEY: Lazy<Regex> =
+    Lazy::new(|| Regex::new(r"^detachments?(?:\(s\))?(?: used)?$").unwrap());
+static RE_BCP_DISPOSITION_KEY: Lazy<Regex> =
+    Lazy::new(|| Regex::new(r"^(?:force )?dispositions?(?: used)?$").unwrap());
+
+/// The roster metadata a BCP summary block declares.
+#[derive(Default)]
+pub(super) struct BcpSummary {
+    pub name: Option<String>,
+    pub faction_raw_name: Option<String>,
+    pub detachment_raw_names: Vec<String>,
+    pub force_disposition_raw_name: Option<String>,
+    pub army_points: Option<u64>,
+}
+
+/// Read the `List Name` / `Factions Used` / `Detachment(s)` / `Disposition` /
+/// `Army Points` fields of a BCP summary block. Unset (`—`) fields are skipped.
+/// Mirror of TS `parseBcpSummary`.
+fn parse_bcp_summary(block_lines: &[&str]) -> BcpSummary {
+    let mut summary = BcpSummary::default();
+    for line in block_lines {
+        let Some(c) = RE_BCP_FIELD.captures(line) else {
+            continue;
+        };
+        if RE_BCP_EMPTY_VALUE.is_match(&c[2]) {
+            continue;
+        }
+        let key = c[1].to_lowercase();
+        let value = &c[2];
+        if key == "list name" {
+            summary.name = Some(value.to_string());
+        } else if RE_BCP_FACTION_KEY.is_match(&key) {
+            let first = value.split(',').next().unwrap_or_default();
+            summary.faction_raw_name = Some(first.trim().to_string());
+        } else if RE_BCP_DETACHMENT_KEY.is_match(&key) {
+            summary.detachment_raw_names = value
+                .split(',')
+                .map(|part| strip_detachment_points_suffix(part).trim().to_string())
+                .filter(|part| !part.is_empty())
+                .collect();
+        } else if RE_BCP_DISPOSITION_KEY.is_match(&key) {
+            summary.force_disposition_raw_name = Some(value.to_string());
+        } else if key == "army points" {
+            let digits: String = value.chars().filter(char::is_ascii_digit).collect();
+            summary.army_points = digits.parse().ok();
+        }
+    }
+    summary
+}
+
+/// Split the first `++…++`-fenced block off the text when it is a BCP summary
+/// (`Player Name:` / `Factions Used:` / `Army Points:` …) or when the text after
+/// it carries the GW app's battle-size line, keeping the lines around it. The
+/// block is BCP metadata; left in, its fence would be consumed as the roster
+/// title and the real title would become a phantom unit. A framed GW export's
+/// own `+ FACTION KEYWORD:` fence matches neither condition and is left intact.
+/// The summary carries the block's metadata when it is BCP's. Mirror of TS
+/// `splitBcpSummary`.
+pub(super) fn split_bcp_summary(text: &str) -> (String, Option<BcpSummary>) {
     let lines: Vec<&str> = text.lines().collect();
     let is_fence = |line: &&str| RE_PLUS_FENCE.is_match(line.trim());
     let Some(open) = lines.iter().position(is_fence) else {
-        return text.to_string();
+        return (text.to_string(), None);
     };
     let Some(close) = lines[open + 1..]
         .iter()
         .position(is_fence)
         .map(|i| open + 1 + i)
     else {
-        return text.to_string();
+        return (text.to_string(), None);
     };
-    let block = lines[open + 1..close].join("\n");
+    let block_lines = &lines[open + 1..close];
+    let block = block_lines.join("\n");
     let remainder = lines[close + 1..].join("\n");
-    if !RE_BCP_SUMMARY_MARKER.is_match(&block) && !RE_EMBEDDED_APP_BATTLE_SIZE.is_match(&remainder)
-    {
-        return text.to_string();
+    let is_bcp = RE_BCP_SUMMARY_MARKER.is_match(&block);
+    if !is_bcp && !RE_EMBEDDED_APP_BATTLE_SIZE.is_match(&remainder) {
+        return (text.to_string(), None);
     }
-    lines[..open]
+    let body = lines[..open]
         .iter()
         .chain(&lines[close + 1..])
         .copied()
         .collect::<Vec<_>>()
-        .join("\n")
+        .join("\n");
+    (body, is_bcp.then(|| parse_bcp_summary(block_lines)))
 }
 
 /// The unit name prefix on a BCP summary `WARLORD:` line, if any.

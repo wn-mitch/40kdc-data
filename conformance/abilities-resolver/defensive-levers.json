@@ -271,33 +271,6 @@
             ]
           },
           {
-            "id": "martial-katah-tristraens-gilded-blades-adeptus-custodes#kaptaris",
-            "label": "Martial Ka’tah — Kaptaris",
-            "enabled": false,
-            "source": {
-              "kind": "ability",
-              "abilityId": "martial-katah-tristraens-gilded-blades-adeptus-custodes",
-              "abilityKind": "army"
-            },
-            "group": "martial-katah-tristraens-gilded-blades-adeptus-custodes?stance",
-            "groups": null,
-            "requires": [
-              {
-                "type": "ability-part",
-                "optional": true
-              },
-              {
-                "designated": "readied"
-              }
-            ],
-            "buffs": [
-              {
-                "type": "hit-mod",
-                "value": -1
-              }
-            ]
-          },
-          {
             "id": "moment-shackle-adeptus-custodes?1",
             "label": "Moment Shackle — 3+ invuln",
             "enabled": false,
@@ -336,12 +309,6 @@
           {
             "id": "martial-katah-adeptus-custodes?stance",
             "abilityId": "martial-katah-adeptus-custodes",
-            "label": "Martial Ka’tah",
-            "maxActivations": 1
-          },
-          {
-            "id": "martial-katah-tristraens-gilded-blades-adeptus-custodes?stance",
-            "abilityId": "martial-katah-tristraens-gilded-blades-adeptus-custodes",
             "label": "Martial Ka’tah",
             "maxActivations": 1
           },
@@ -391,45 +358,12 @@
                 "value": -1
               }
             ]
-          },
-          {
-            "id": "martial-katah-tristraens-gilded-blades-adeptus-custodes#kaptaris",
-            "label": "Martial Ka’tah — Kaptaris",
-            "enabled": false,
-            "source": {
-              "kind": "ability",
-              "abilityId": "martial-katah-tristraens-gilded-blades-adeptus-custodes",
-              "abilityKind": "army"
-            },
-            "group": "martial-katah-tristraens-gilded-blades-adeptus-custodes?stance",
-            "groups": null,
-            "requires": [
-              {
-                "type": "ability-part",
-                "optional": true
-              },
-              {
-                "designated": "readied"
-              }
-            ],
-            "buffs": [
-              {
-                "type": "hit-mod",
-                "value": -1
-              }
-            ]
           }
         ],
         "groups": [
           {
             "id": "martial-katah-adeptus-custodes?stance",
             "abilityId": "martial-katah-adeptus-custodes",
-            "label": "Martial Ka’tah",
-            "maxActivations": 1
-          },
-          {
-            "id": "martial-katah-tristraens-gilded-blades-adeptus-custodes?stance",
-            "abilityId": "martial-katah-tristraens-gilded-blades-adeptus-custodes",
             "label": "Martial Ka’tah",
             "maxActivations": 1
           }

@@ -327,6 +327,36 @@ func TestEffectTranslationCorpus(t *testing.T) {
 	}
 }
 
+// TestDescribeBuffsCorpus checks the buff describer lever labels are built from; the strings
+// are the contract, byte for byte.
+func TestDescribeBuffsCorpus(t *testing.T) {
+	var cases []map[string]any
+	if err := json.Unmarshal(loadCorpus(t, "describe-buffs", "cases.json"), &cases); err != nil {
+		t.Fatal(err)
+	}
+	if len(cases) == 0 {
+		t.Fatal("the describe-buffs corpus is empty")
+	}
+	for _, c := range cases {
+		buffs := getList(c, "buffs")
+		expected, _ := getMap(c, "expected")
+		wantDescriptions := getList(expected, "descriptions")
+		if len(wantDescriptions) != len(buffs) {
+			t.Fatalf("%v: %d descriptions for %d buffs", c["caseId"], len(wantDescriptions), len(buffs))
+		}
+		for i, bAny := range buffs {
+			b, _ := asMap(bAny)
+			contribution, _ := getMap(b, "contribution")
+			if got := DescribeContribution(contribution); got != wantDescriptions[i] {
+				t.Errorf("%v[%d]: got %q, want %q", c["caseId"], i, got, wantDescriptions[i])
+			}
+		}
+		if got, want := SummarizeBuffs(buffs), getStr(expected, "summary"); got != want {
+			t.Errorf("%v summary: got %q, want %q", c["caseId"], got, want)
+		}
+	}
+}
+
 func TestStratagemTargetsCorpus(t *testing.T) {
 	var corpus map[string]any
 	if err := json.Unmarshal(loadCorpus(t, "abilities-resolver", "stratagem-targets.json"), &corpus); err != nil {

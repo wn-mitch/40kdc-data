@@ -19,7 +19,7 @@ from __future__ import annotations
 
 import json
 import math
-from collections.abc import Callable
+from collections.abc import Callable, Mapping, Sequence
 from typing import Any, TypeGuard, cast
 
 from wh40kdc.cruncher import from_dsl_levers as _levers
@@ -3925,18 +3925,25 @@ def _apply_applicability(buff: Buff, applicability: dict[str, Any]) -> Buff:
 
 
 def _label_for_buffs(buffs: list[Buff]) -> str:
-    """A short, deduped human label summarising a lever's contributions."""
+    """A lever's fallback label: its buffs' effects in player terms, each once."""
+    return summarize_buffs(buffs) or "buff"
+
+
+def summarize_buffs(buffs: Sequence[Buff]) -> str:
+    """What a list of buffs does, in player terms (``+1 to wound, re-roll hit``): each distinct
+    effect once, in order, joined with commas. Empty for no buffs."""
     seen: set[str] = set()
     parts: list[str] = []
     for b in buffs:
-        p = _describe_contribution(b["contribution"])
+        p = describe_contribution(b["contribution"])
         if p not in seen:
             seen.add(p)
             parts.append(p)
-    return ", ".join(parts) or "buff"
+    return ", ".join(parts)
 
 
-def _describe_contribution(c: dict[str, Any]) -> str:
+def describe_contribution(c: Mapping[str, Any]) -> str:
+    """One buff contribution in player terms: ``+1 to hit``, ``Lethal Hits``, ``5+ invuln``."""
     ctype = c.get("type")
     if ctype == "extra-keyword":
         return _keyword_label(c["keywordRef"])
@@ -3963,6 +3970,8 @@ def _describe_contribution(c: dict[str, Any]) -> str:
     if ctype == "ap-mod":
         return f"AP {_num_str(c['value'])}"
     if ctype == "reroll":
+        if c.get("subset") == "all-failures" and c.get("roll") in ("hit", "wound", "save"):
+            return f"re-roll failed {c['roll']}s"
         ones = {"ones": " 1s", "ones-and-twos": " 1s and 2s"}.get(str(c.get("subset")), "")
         return f"re-roll {c['roll']}{ones}"
     if ctype == "reroll-one":
@@ -3992,7 +4001,8 @@ def _describe_contribution(c: dict[str, Any]) -> str:
     if ctype == "save-improve":
         return f"Save improved by {_num_str(c['value'])} (no better than {_num_str(c['best'])}+)"
     if ctype == "stat-set":
-        return f"{c['stat']} {_num_str(c['value'])}"
+        name = {"A": "Attacks", "S": "Strength", "D": "Damage"}.get(str(c["stat"]), str(c["stat"]))
+        return f"{name} set to {_num_str(c['value'])}"
     if ctype == "mortal-wounds-on-roll":
         crit = "critical " if c["outcome"] == "critical" else ""
         plural = "" if c["count"] == 1 else "s"

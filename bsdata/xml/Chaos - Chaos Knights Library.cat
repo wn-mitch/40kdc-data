@@ -6831,7 +6831,7 @@ When this model moves through terrain over 4" tall:
     - On 2-6: Nothing happens.</description>
     </rule>
     <rule name="Dreadblades" id="4f9f-100a-111e-c163" hidden="false">
-      <description>If every model in your army has the CHAOS keyword, you can use this ability:
+      <description>If every model in your army has the CHAOS keyword:
   Choose one of the following:
     - Your army can include at most 1 models from TITANIC CHAOS KNIGHTS units.
     - Your army can include at most 3 models from WAR DOG units.

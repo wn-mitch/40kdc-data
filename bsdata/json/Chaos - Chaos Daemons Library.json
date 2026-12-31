@@ -23576,7 +23576,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "When a model in this unit is destroyed, unless the triggering unit has fought this phase, do not remove that model yet; after the attacking unit has finished making its attacks, it can fight; then remove it.",
+                "$text": "When a model in this unit is destroyed, unless that model has fought this phase, do not remove that model yet; after the attacking unit has finished making its attacks, it can fight; then remove it.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]

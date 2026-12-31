@@ -138,26 +138,66 @@ def _parse_pts(raw: str) -> int | None:
     return int(digits) if digits else None
 
 
-def _strip_bcp_summary(text: str) -> str:
+_RE_BCP_FIELD = re.compile(r"^\s*\+?\s*([^:]+?)\s*:\s*(.*?)\s*$")
+"""One ``Key: value`` line inside the BCP summary block."""
+_RE_BCP_EMPTY_VALUE = re.compile(r"^[\s—–-]*$")
+"""A BCP placeholder for an unset field (``Player Name: —``)."""
+
+
+def _parse_bcp_summary(block_lines: list[str]) -> dict[str, Any]:
+    """Read the ``List Name`` / ``Factions Used`` / ``Detachment(s)`` /
+    ``Disposition`` / ``Army Points`` fields of a BCP summary block. Unset
+    (``—``) fields are skipped. Mirror of TS ``parseBcpSummary``."""
+    summary: dict[str, Any] = {
+        "name": None,
+        "faction_raw_name": None,
+        "detachment_raw_names": [],
+        "force_disposition_raw_name": None,
+        "army_points": None,
+    }
+    for line in block_lines:
+        field = _RE_BCP_FIELD.match(line)
+        if field is None or _RE_BCP_EMPTY_VALUE.match(field.group(2)):
+            continue
+        key, value = field.group(1).lower(), field.group(2)
+        if key == "list name":
+            summary["name"] = value
+        elif re.match(r"^factions? used$", key):
+            summary["faction_raw_name"] = value.split(",")[0].strip()
+        elif re.match(r"^detachments?(?:\(s\))?(?: used)?$", key):
+            parts = (
+                _RE_DETACHMENT_POINTS_SUFFIX.sub("", part).strip() for part in value.split(",")
+            )
+            summary["detachment_raw_names"] = [part for part in parts if part]
+        elif re.match(r"^(?:force )?dispositions?(?: used)?$", key):
+            summary["force_disposition_raw_name"] = value
+        elif key == "army points":
+            summary["army_points"] = _parse_pts(value)
+    return summary
+
+
+def _split_bcp_summary(text: str) -> tuple[str, dict[str, Any] | None]:
+    """Split a leading BCP ``++…++`` summary block off the body; the summary is
+    the block's metadata when it is BCP's. Mirror of TS ``splitBcpSummary``."""
     lines = _SPLIT_LINES.split(text)
     try:
         open_idx = next(i for i, line in enumerate(lines) if _RE_PLUS_FENCE.match(line.strip()))
     except StopIteration:
-        return text
+        return text, None
     close = next(
         (i for i in range(open_idx + 1, len(lines)) if _RE_PLUS_FENCE.match(lines[i].strip())),
         -1,
     )
     if close == -1:
-        return text
-    block = "\n".join(lines[open_idx + 1 : close])
+        return text, None
+    block_lines = lines[open_idx + 1 : close]
+    block = "\n".join(block_lines)
     remainder = "\n".join(lines[close + 1 :])
-    if (
-        _RE_BCP_SUMMARY_MARKER.search(block) is None
-        and _RE_EMBEDDED_APP_BATTLE_SIZE.search(remainder) is None
-    ):
-        return text
-    return "\n".join([*lines[:open_idx], *lines[close + 1 :]])
+    is_bcp = _RE_BCP_SUMMARY_MARKER.search(block) is not None
+    if not is_bcp and _RE_EMBEDDED_APP_BATTLE_SIZE.search(remainder) is None:
+        return text, None
+    body = "\n".join([*lines[:open_idx], *lines[close + 1 :]])
+    return body, _parse_bcp_summary(block_lines) if is_bcp else None
 
 
 def _expand_dense_lines(text: str) -> list[str]:
@@ -202,7 +242,7 @@ def _headerless_text(decoded: Any) -> str | None:
         and _RE_EMBEDDED_APP_BATTLE_SIZE.search(decoded) is None
     ):
         return None
-    text = _strip_bcp_summary(decoded)
+    text, _ = _split_bcp_summary(decoded)
     if _RE_BULLET_ANYWHERE.search(text) is None:
         return None
     if "+ FACTION KEYWORD:" in text and _RE_EMBEDDED_APP_BATTLE_SIZE.search(text) is None:
@@ -509,12 +549,16 @@ def _parse(decoded: Any) -> dict[str, Any]:
     summary_warlord = (
         summary_warlord_match.group(1).strip() if summary_warlord_match is not None else None
     )
-    name = "Imported roster"
+    # A BCP summary's metadata seeds the parse; body lines that restate it (a
+    # real title line, `Detachment:` metadata) still apply on top.
+    _, summary = _split_bcp_summary(decoded)
+    summary = summary or {}
+    name = summary.get("name") or "Imported roster"
     declared_limit: int | None = None
-    total_reported: int | None = None
+    total_reported: int | None = summary.get("army_points")
     battle_size_raw: str | None = None
-    faction_raw_name: str | None = None
-    force_disposition_raw_name: str | None = None
+    faction_raw_name: str | None = summary.get("faction_raw_name")
+    force_disposition_raw_name: str | None = summary.get("force_disposition_raw_name")
     units: list[dict[str, Any]] = []
     current: dict[str, Any] | None = None
     section: str | None = None
@@ -522,7 +566,7 @@ def _parse(decoded: Any) -> dict[str, Any]:
     consumed_title = False
     preamble_open = True
     preamble_lines: list[str] = []
-    detachment_raw_names: list[str] = []
+    detachment_raw_names: list[str] = list(summary.get("detachment_raw_names", []))
     attachment_members: list[tuple[int, int, str]] = []
     attachment_group: int | None = None
     pending_attachment_role: str | None = None
@@ -653,7 +697,9 @@ def _parse(decoded: Any) -> dict[str, Any]:
             ):
                 preamble_lines.append(line)
                 continue
-            if not consumed_title and current is None and not units:
+            # A title precedes the body: once a role section (`CHARACTERS:`)
+            # has opened, a points line is a unit even if no title was seen.
+            if not consumed_title and current is None and not units and section is None:
                 name, total_reported, consumed_title = header_name, points, True
                 continue
             if declared_limit is None and current is None and not units and (points or 0) >= 1000:

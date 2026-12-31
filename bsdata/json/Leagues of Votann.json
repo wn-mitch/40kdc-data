@@ -13703,7 +13703,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "After this unit resolves its attacks, you can use this ability, during your Shooting phase, until the end of the turn:\n  - The triggering unit can make a Normal move of up to D6\".\n  - This unit cannot declare a charge.",
+                "$text": "After this unit resolves its attacks, you can use this ability, during your Shooting phase, until the end of the turn:\n  - This unit can make a Normal move of up to D6\".\n  - This unit cannot declare a charge.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -14504,7 +14504,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "When a model in this unit is destroyed:\n  - Unless the triggering unit has fought this phase, while the Fortify Takeover ability of Prioritised Efficiency is active, roll one D6+1. On a 4+, leave that model on the battlefield; after the attacking unit has finished making its attacks, it can fight. Remove it after it has fought.\n  - Unless the triggering unit has fought this phase, unless the Fortify Takeover ability of Prioritised Efficiency is active, roll one D6. On a 4+, leave that model on the battlefield; after the attacking unit has finished making its attacks, it can fight. Remove it after it has fought.",
+                "$text": "When a model in this unit is destroyed in melee:\n  - Unless that model has fought this phase, while the Fortify Takeover ability of Prioritised Efficiency is active, roll one D6+1. On a 4+, leave that model on the battlefield; after the attacking unit has finished making its attacks, it can fight. Remove it after it has fought.\n  - Unless that model has fought this phase, unless the Fortify Takeover ability of Prioritised Efficiency is active, roll one D6. On a 4+, leave that model on the battlefield; after the attacking unit has finished making its attacks, it can fight. Remove it after it has fought.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]

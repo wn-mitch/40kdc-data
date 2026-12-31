@@ -14,6 +14,11 @@
  * prints as "-" (an aircraft's Move, a fortification's OC) has no value, recorded as null. Any
  * other value without a number is reported and the authored value kept.
  *
+ * The pass also sets every profile's invulnerable saves (invuln_sv, invuln_sv_ranged,
+ * invuln_sv_melee) from the datasheet's whole-unit `invulnerable_save` row, through
+ * {@link projectInvulnerableSave}. A unit is left as authored, and reported, when the dump has no
+ * whole-unit row for it (none, or only model-specific rows) or when the projection warns.
+ *
  * Datasheet→repo-unit matching reuses {@link forEachDirDatasheet}, as the base-sizes and wargear
  * passes do. Mutations are applied in both dry-run and write modes and routed through
  * {@link applyWrites}, which validates the projected dataset and persists only on --write.
@@ -23,7 +28,11 @@ import * as path from "path";
 import { MfmDump } from "./loader.js";
 import { CORE_DIR, readJsonArray } from "./repo-files.js";
 import { forEachDirDatasheet } from "./wargear.js";
+import { projectInvulnerableSave, syncInvulnProfile, type UnitProfile } from "./project-loadout.js";
 import type { StagedWrite } from "./apply.js";
+
+const INVULN_FIELDS = ["invuln_sv", "invuln_sv_ranged", "invuln_sv_melee"] as const;
+type InvulnField = (typeof INVULN_FIELDS)[number];
 
 /** Repo profile field → dump miniature field. */
 export const STAT_FIELDS = [
@@ -81,6 +90,10 @@ export interface UnitStatsReport {
   renamed: Array<{ dir: string; unit: string; from: string; to: string }>;
   /** Profiles no miniature names. */
   unmatched: Array<{ dir: string; unit: string; profile: string; miniatures: string[] }>;
+  /** Invulnerable-save fields set from the dump. */
+  invulnCorrected: Array<{ dir: string; unit: string; profile: string; field: InvulnField; from: number | null; to: number | null }>;
+  /** Units that carry an invulnerable save the dump gives no whole-unit value for; the authored value is kept. */
+  invulnKept: Array<{ dir: string; unit: string; reason: string }>;
   staged: StagedWrite[];
 }
 
@@ -130,10 +143,11 @@ export function attributeStatlines(
 }
 
 export function runUnitStats(dump: MfmDump): UnitStatsReport {
-  const report: UnitStatsReport = { corrected: [], confirmed: 0, noNumber: [], renamed: [], unmatched: [], staged: [] };
+  const report: UnitStatsReport = { corrected: [], confirmed: 0, noNumber: [], renamed: [], unmatched: [], invulnCorrected: [], invulnKept: [], staged: [] };
   const minisBySheet = dump.groupBy("miniature", "datasheetId");
-  // dir → unitId → the first matching datasheet's visible and hidden miniatures.
-  const byDir = new Map<string, Map<string, { visible: Mini[]; hidden: Mini[] }>>();
+  const invulnsBySheet = dump.groupBy("invulnerable_save", "datasheetId");
+  // dir → unitId → the first matching datasheet's visible and hidden miniatures and invulnerable-save rows.
+  const byDir = new Map<string, Map<string, { visible: Mini[]; hidden: Mini[]; invulns: readonly unknown[] }>>();
   forEachDirDatasheet(dump, ({ dir, ds, unitId }) => {
     const units = byDir.get(dir) ?? byDir.set(dir, new Map()).get(dir)!;
     if (units.has(unitId)) return;
@@ -142,7 +156,11 @@ export function runUnitStats(dump: MfmDump): UnitStatsReport {
       name: dump.enName(mini) ?? "",
       statline: Object.fromEntries(STAT_FIELDS.map(([field, key]) => [field, (mini as unknown as Record<string, string | undefined>)[key]])) as Statline,
     });
-    units.set(unitId, { visible: minis.filter((mini) => !mini.statlineHidden).map(asMini), hidden: minis.filter((mini) => mini.statlineHidden).map(asMini) });
+    units.set(unitId, {
+      visible: minis.filter((mini) => !mini.statlineHidden).map(asMini),
+      hidden: minis.filter((mini) => mini.statlineHidden).map(asMini),
+      invulns: invulnsBySheet.get(ds.id!) ?? [],
+    });
   });
 
   for (const [dir, sheets] of byDir) {
@@ -188,10 +206,44 @@ export function runUnitStats(dump: MfmDump): UnitStatsReport {
           dirty = true;
         }
       });
+      if (syncInvulns(dir, unit, sheet.invulns, report)) dirty = true;
     }
     if (dirty) report.staged.push({ path: upath, value: units });
   }
   return report;
+}
+
+/** Set every profile's invulnerable saves from the datasheet's whole-unit row; true when one changed. */
+function syncInvulns(dir: string, unit: UnitRecord, rows: readonly unknown[], report: UnitStatsReport): boolean {
+  const authored = unit.profiles.some((profile) => INVULN_FIELDS.some((field) => profile[field] != null));
+  let projection: ReturnType<typeof projectInvulnerableSave>;
+  try {
+    projection = projectInvulnerableSave(rows);
+  } catch (error) {
+    report.invulnKept.push({ dir, unit: unit.id, reason: (error as Error).message });
+    return false;
+  }
+  if (!projection.found || projection.warnings.length > 0) {
+    if (authored) {
+      const reason = projection.warnings.join("; ") || (rows.length ? "only model-specific rows in the dump" : "no invulnerable save in the dump");
+      report.invulnKept.push({ dir, unit: unit.id, reason });
+    }
+    return false;
+  }
+  let changed = false;
+  for (const profile of unit.profiles) {
+    const before = INVULN_FIELDS.map((field) => (profile[field] as number | null | undefined) ?? null);
+    // A profile without an invuln_sv key gains `invuln_sv: null`: a byte change with no value change.
+    if (!("invuln_sv" in profile)) changed = true;
+    syncInvulnProfile(profile as UnitProfile, projection);
+    INVULN_FIELDS.forEach((field, index) => {
+      const to = projection[field];
+      if (before[index] === to) return;
+      report.invulnCorrected.push({ dir, unit: unit.id, profile: profile.name ?? unit.id, field, from: before[index]!, to });
+      changed = true;
+    });
+  }
+  return changed;
 }
 
 export function buildUnitStatsReport(report: UnitStatsReport, write: boolean): string {
@@ -200,13 +252,16 @@ export function buildUnitStatsReport(report: UnitStatsReport, write: boolean): s
   L.push("Reconciles each unit profile's M, T, W, Sv, Ld and OC with the statline of the dump miniature");
   L.push("that has its name (or, for a one-profile unit, the one statline its visible miniatures share).");
   L.push("A differing value is corrected; one the dump prints as \"-\" becomes null. A profile left over with");
-  L.push("one visible miniature left over takes that miniature's name.", "");
+  L.push("one visible miniature left over takes that miniature's name. Invulnerable saves come from the");
+  L.push("datasheet's whole-unit invulnerable-save row; a unit without one keeps its authored save.", "");
   L.push("| Metric | Count |", "|---|--:|");
   L.push(`| Corrected | ${report.corrected.length} |`);
   L.push(`| Confirmed | ${report.confirmed} |`);
   L.push(`| No number in the dump (authored kept) | ${report.noNumber.length} |`);
   L.push(`| Renamed to the dump's model name | ${report.renamed.length} |`);
-  L.push(`| Unmatched profiles | ${report.unmatched.length} |`, "");
+  L.push(`| Unmatched profiles | ${report.unmatched.length} |`);
+  L.push(`| Invulnerable saves corrected | ${report.invulnCorrected.length} |`);
+  L.push(`| Invulnerable saves kept (no whole-unit row) | ${report.invulnKept.length} |`, "");
   const section = (title: string, lines: string[]): void => {
     if (lines.length === 0) return;
     L.push(`## ${title}`, "", ...lines, "");
@@ -215,5 +270,7 @@ export function buildUnitStatsReport(report: UnitStatsReport, write: boolean): s
   section("Renamed to the dump's model name", report.renamed.map((r) => `- ${r.dir}/${r.unit} :: ${r.from} → ${r.to}`));
   section("No number in the dump (authored kept)", report.noNumber.map((n) => `- ${n.dir}/${n.unit} :: ${n.profile} ${n.field}: dump ${JSON.stringify(n.raw)}, authored ${JSON.stringify(n.authored)}`));
   section("Unmatched profiles (not attributed)", report.unmatched.map((u) => `- ${u.dir}/${u.unit} :: ${u.profile} (miniatures: ${u.miniatures.join(", ") || "none"})`));
+  section("Invulnerable saves corrected (dump authoritative)", report.invulnCorrected.map((c) => `- ${c.dir}/${c.unit} :: ${c.profile} ${c.field}: ${JSON.stringify(c.from)} → ${JSON.stringify(c.to)}`));
+  section("Invulnerable saves kept (authored)", report.invulnKept.map((k) => `- ${k.dir}/${k.unit}: ${k.reason}`));
   return L.join("\n") + "\n";
 }

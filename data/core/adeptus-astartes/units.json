@@ -965,7 +965,23 @@
       "combat-doctrines-adeptus-astartes"
     ],
     "transport_capacity": {
-      "capacity": 16
+      "capacity": 16,
+      "keyword_restrictions": [
+        "Adeptus Astartes",
+        "Infantry"
+      ],
+      "exclusion_keywords": [
+        "Jump Pack"
+      ],
+      "space_costs": [
+        {
+          "keywords": [
+            "Gravis",
+            "Terminator"
+          ],
+          "spaces": 2
+        }
+      ]
     },
     "game_version": {
       "edition": "11th",
@@ -1328,8 +1344,21 @@
     ],
     "transport_capacity": {
       "capacity": 7,
+      "keyword_restrictions": [
+        "Adeptus Astartes",
+        "Infantry"
+      ],
       "exclusion_keywords": [
+        "Terminator",
         "Jump Pack"
+      ],
+      "space_costs": [
+        {
+          "keywords": [
+            "Gravis"
+          ],
+          "spaces": 2
+        }
       ]
     },
     "game_version": {
@@ -1451,8 +1480,21 @@
     ],
     "transport_capacity": {
       "capacity": 7,
+      "keyword_restrictions": [
+        "Adeptus Astartes",
+        "Infantry"
+      ],
       "exclusion_keywords": [
+        "Terminator",
         "Jump Pack"
+      ],
+      "space_costs": [
+        {
+          "keywords": [
+            "Gravis"
+          ],
+          "spaces": 2
+        }
       ]
     },
     "game_version": {
@@ -1556,7 +1598,23 @@
       "combat-doctrines-adeptus-astartes"
     ],
     "transport_capacity": {
-      "capacity": 7
+      "capacity": 7,
+      "keyword_restrictions": [
+        "Adeptus Astartes",
+        "Infantry"
+      ],
+      "exclusion_keywords": [
+        "Jump Pack"
+      ],
+      "space_costs": [
+        {
+          "keywords": [
+            "Gravis",
+            "Terminator"
+          ],
+          "spaces": 2
+        }
+      ]
     },
     "game_version": {
       "edition": "11th",
@@ -1724,7 +1782,22 @@
       "combat-doctrines-adeptus-astartes"
     ],
     "transport_capacity": {
-      "capacity": 7
+      "capacity": 7,
+      "keyword_restrictions": [
+        "Adeptus Astartes",
+        "Infantry"
+      ],
+      "space_costs": [
+        {
+          "keywords": [
+            "Terminator",
+            "Gravis",
+            "Jump Pack",
+            "Wulfen"
+          ],
+          "spaces": 2
+        }
+      ]
     },
     "game_version": {
       "edition": "11th",
@@ -2079,7 +2152,23 @@
       "combat-doctrines-adeptus-astartes"
     ],
     "transport_capacity": {
-      "capacity": 14
+      "capacity": 14,
+      "keyword_restrictions": [
+        "Adeptus Astartes",
+        "Infantry"
+      ],
+      "exclusion_keywords": [
+        "Jump Pack"
+      ],
+      "space_costs": [
+        {
+          "keywords": [
+            "Gravis",
+            "Terminator"
+          ],
+          "spaces": 2
+        }
+      ]
     },
     "game_version": {
       "edition": "11th",
@@ -2184,7 +2273,22 @@
       "combat-doctrines-adeptus-astartes"
     ],
     "transport_capacity": {
-      "capacity": 14
+      "capacity": 14,
+      "keyword_restrictions": [
+        "Adeptus Astartes",
+        "Infantry"
+      ],
+      "space_costs": [
+        {
+          "keywords": [
+            "Terminator",
+            "Gravis",
+            "Jump Pack",
+            "Wulfen"
+          ],
+          "spaces": 2
+        }
+      ]
     },
     "game_version": {
       "edition": "11th",
@@ -2954,7 +3058,7 @@
         "T": 6,
         "W": 6,
         "Sv": 2,
-        "invuln_sv": 5,
+        "invuln_sv": 4,
         "Ld": 6,
         "OC": 1
       }
@@ -5734,7 +5838,21 @@
       "combat-doctrines-deathwatch"
     ],
     "transport_capacity": {
-      "capacity": 12
+      "capacity": 12,
+      "keyword_restrictions": [
+        "Deathwatch",
+        "Infantry"
+      ],
+      "space_costs": [
+        {
+          "keywords": [
+            "Gravis",
+            "Jump Pack",
+            "Terminator"
+          ],
+          "spaces": 2
+        }
+      ]
     },
     "game_version": {
       "edition": "11th",
@@ -7994,8 +8112,14 @@
     ],
     "transport_capacity": {
       "capacity": 12,
+      "keyword_restrictions": [
+        "Adeptus Astartes",
+        "Infantry"
+      ],
       "exclusion_keywords": [
-        "Jump Pack"
+        "Gravis",
+        "Jump Pack",
+        "Terminator"
       ]
     },
     "game_version": {
@@ -9139,7 +9263,23 @@
       "combat-doctrines-adeptus-astartes"
     ],
     "transport_capacity": {
-      "capacity": 12
+      "capacity": 14,
+      "keyword_restrictions": [
+        "Adeptus Astartes",
+        "Infantry"
+      ],
+      "exclusion_keywords": [
+        "Jump Pack"
+      ],
+      "space_costs": [
+        {
+          "keywords": [
+            "Gravis",
+            "Terminator"
+          ],
+          "spaces": 2
+        }
+      ]
     },
     "game_version": {
       "edition": "11th",
@@ -11444,7 +11584,23 @@
       "combat-doctrines-adeptus-astartes"
     ],
     "transport_capacity": {
-      "capacity": 14
+      "capacity": 14,
+      "keyword_restrictions": [
+        "Adeptus Astartes",
+        "Infantry"
+      ],
+      "exclusion_keywords": [
+        "Jump Pack"
+      ],
+      "space_costs": [
+        {
+          "keywords": [
+            "Gravis",
+            "Terminator"
+          ],
+          "spaces": 2
+        }
+      ]
     },
     "game_version": {
       "edition": "11th",
@@ -11634,8 +11790,14 @@
     ],
     "transport_capacity": {
       "capacity": 12,
+      "keyword_restrictions": [
+        "Adeptus Astartes",
+        "Infantry"
+      ],
       "exclusion_keywords": [
-        "Jump Pack"
+        "Gravis",
+        "Jump Pack",
+        "Terminator"
       ]
     },
     "game_version": {
@@ -14532,7 +14694,7 @@
         "T": 4,
         "W": 6,
         "Sv": 3,
-        "invuln_sv": null,
+        "invuln_sv": 4,
         "Ld": 6,
         "OC": 1
       }
@@ -14731,7 +14893,7 @@
         "T": 4,
         "W": 4,
         "Sv": 3,
-        "invuln_sv": null,
+        "invuln_sv": 4,
         "Ld": 6,
         "OC": 1
       }
@@ -14866,7 +15028,7 @@
         "T": 4,
         "W": 5,
         "Sv": 2,
-        "invuln_sv": null,
+        "invuln_sv": 4,
         "Ld": 6,
         "OC": 1
       }
@@ -14935,7 +15097,7 @@
         "T": 4,
         "W": 3,
         "Sv": 3,
-        "invuln_sv": null,
+        "invuln_sv": 4,
         "Ld": 6,
         "OC": 1
       }
@@ -15161,7 +15323,7 @@
         "T": 4,
         "W": 5,
         "Sv": 3,
-        "invuln_sv": null,
+        "invuln_sv": 4,
         "Ld": 6,
         "OC": 1
       }
@@ -15298,7 +15460,7 @@
         "T": 4,
         "W": 3,
         "Sv": 2,
-        "invuln_sv": null,
+        "invuln_sv": 4,
         "Ld": 6,
         "OC": 1
       }
@@ -15368,7 +15530,7 @@
         "T": 6,
         "W": 6,
         "Sv": 3,
-        "invuln_sv": null,
+        "invuln_sv": 4,
         "Ld": 6,
         "OC": 1
       }
@@ -15438,7 +15600,7 @@
         "T": 4,
         "W": 3,
         "Sv": 3,
-        "invuln_sv": null,
+        "invuln_sv": 4,
         "Ld": 6,
         "OC": 1
       },
@@ -15448,7 +15610,7 @@
         "T": 3,
         "W": 3,
         "Sv": 3,
-        "invuln_sv": null,
+        "invuln_sv": 4,
         "Ld": 6,
         "OC": 1
       }
@@ -15728,7 +15890,7 @@
         "T": 5,
         "W": 3,
         "Sv": 2,
-        "invuln_sv": null,
+        "invuln_sv": 4,
         "Ld": 6,
         "OC": 1
       }
@@ -15867,7 +16029,7 @@
         "T": 4,
         "W": 5,
         "Sv": 3,
-        "invuln_sv": null,
+        "invuln_sv": 4,
         "Ld": 6,
         "OC": 1
       }
@@ -16267,7 +16429,7 @@
         "T": 6,
         "W": 6,
         "Sv": 2,
-        "invuln_sv": null,
+        "invuln_sv": 4,
         "Ld": 6,
         "OC": 1
       }
@@ -17073,7 +17235,30 @@
       "armoured-tracks",
       "godhammer-lascannon",
       "grav-cannon"
-    ]
+    ],
+    "transport_capacity": {
+      "capacity": 12,
+      "keyword_restrictions": [
+        "Adeptus Astartes",
+        "Infantry"
+      ],
+      "space_costs": [
+        {
+          "keywords": [
+            "Jump Pack",
+            "Gravis",
+            "Terminator"
+          ],
+          "spaces": 2
+        },
+        {
+          "keywords": [
+            "Centurion"
+          ],
+          "spaces": 3
+        }
+      ]
+    }
   },
   {
     "id": "mastodon",
@@ -17442,7 +17627,20 @@
       "twin-lascannon",
       "hunter-killer-missile-razorback",
       "armoured-tracks-razorback"
-    ]
+    ],
+    "transport_capacity": {
+      "capacity": 6,
+      "keyword_restrictions": [
+        "Adeptus Astartes",
+        "Infantry"
+      ],
+      "exclusion_keywords": [
+        "Jump Pack",
+        "Terminator",
+        "Centurion",
+        "Gravis"
+      ]
+    }
   },
   {
     "id": "relic-razorback",
@@ -17514,7 +17712,20 @@
       "multi-melta",
       "storm-bolter",
       "armoured-tracks-relic-razorback"
-    ]
+    ],
+    "transport_capacity": {
+      "capacity": 6,
+      "keyword_restrictions": [
+        "Adeptus Astartes",
+        "Infantry"
+      ],
+      "exclusion_keywords": [
+        "Jump Pack",
+        "Gravis",
+        "Centurion",
+        "Terminator"
+      ]
+    }
   },
   {
     "id": "rhino-primaris",
@@ -17581,7 +17792,20 @@
       "hunter-killer-missile-rhino-primaris",
       "armoured-tracks-rhino-primaris",
       "twin-plasma-gun"
-    ]
+    ],
+    "transport_capacity": {
+      "capacity": 6,
+      "keyword_restrictions": [
+        "Adeptus Astartes",
+        "Infantry"
+      ],
+      "exclusion_keywords": [
+        "Jump Pack",
+        "Gravis",
+        "Centurion",
+        "Terminator"
+      ]
+    }
   },
   {
     "id": "scout-bike-squad",
@@ -18192,7 +18416,20 @@
       "heavy-flamer-terrax-pattern-termite",
       "termite-drill",
       "terrax-melta-cutter"
-    ]
+    ],
+    "transport_capacity": {
+      "capacity": 12,
+      "keyword_restrictions": [
+        "Adeptus Astartes",
+        "Infantry"
+      ],
+      "exclusion_keywords": [
+        "Gravis",
+        "Jump Pack",
+        "Terminator",
+        "Centurion"
+      ]
+    }
   },
   {
     "id": "typhon",

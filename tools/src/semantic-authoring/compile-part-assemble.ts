@@ -62,6 +62,32 @@ const LASTING_EFFECTS = new Set([
   "targeting", "test-exemption", "transport-capacity", "weapon-ability-grant", "weapon-ability-range", "weapon-grant",
 ]);
 
+/** Restrictions that hold for the rest of the turn: "made an advance or fall-back move this turn". */
+const TURN_RESTRICTIONS = new Set(["advanced", "fell-back", "disembarked-this-turn"]);
+/** The same restrictions named by the move a permission comes after (`after`). */
+const TURN_RESTRICTING_MOVES = new Set(["advance", "fall-back"]);
+
+/** Whether an effect tree lifts a restriction that lasts the turn ("that fall-back move does not prevent …"). */
+function waivesTurnRestriction(node: unknown): boolean {
+  if (Array.isArray(node)) return node.some(waivesTurnRestriction);
+  if (node === null || typeof node !== "object") return false;
+  const record = node as Node;
+  const modifier = record.modifier as Node | undefined;
+  const lists = (key: string, names: Set<string>) => Array.isArray(modifier?.[key]) && (modifier![key] as unknown[]).some((name) => names.has(String(name)));
+  if (record.type === "permission" && modifier?.allow === true
+    && (lists("despite", TURN_RESTRICTIONS) || lists("after", TURN_RESTRICTING_MOVES))) return true;
+  return Object.values(record).some(waivesTurnRestriction);
+}
+
+/**
+ * The period a window gives an effect. A waiver of a restriction that lasts the turn lasts the turn: the
+ * eligibility it restores is checked in a later phase, so ending it with the window's phase (core rule
+ * 01.02.02) would waive nothing.
+ */
+function lifetimeOf(period: "phase" | "turn" | null, body: unknown): "phase" | "turn" | null {
+  return period === "phase" && waivesTurnRestriction(body) ? "turn" : period;
+}
+
 /** Whether an effect tree holds a lasting effect. */
 function hasLastingEffect(node: unknown): boolean {
   if (Array.isArray(node)) return node.some(hasLastingEffect);
@@ -439,7 +465,7 @@ export function assemblePart(
   // A Stratagem used at the end of a phase ("End of your opponent's Fight phase") lasts until the end of that
   // phase too (core rule 01.02.02).
   const period = !usedOrTriggered ? null
-    : hasLastingEffect(body) ? windowPeriod(windowLeaves(partStarts.length ? 0 : null), stratagem) ?? (options.anyPhaseWindow === true ? "phase" : null)
+    : hasLastingEffect(body) ? lifetimeOf(windowPeriod(windowLeaves(partStarts.length ? 0 : null), stratagem) ?? (options.anyPhaseWindow === true ? "phase" : null), partStarts.length ? pieces[0] : body)
       // A Stratagem whose WHEN moment holds nothing lasting but whose later moment does ("End of your opponent's
       // Charge phase … Before making the charge roll, …") lasts until the end of the WHEN's phase, a phase's end
       // included (core rule 01.02.02); otherwise the later moment would keep firing after the use.
@@ -447,7 +473,7 @@ export function assemblePart(
         ? windowPeriod(windowLeaves(0), true) : null;
   // A later part's own window gives it a lifetime when it holds a lasting effect and the record's window does not already bound it.
   const partPeriods = partStarts.map((_, position) => usedOrTriggered && period === null && hasLastingEffect(pieces[position + 1])
-    ? windowPeriod(windowLeaves(position + 1)) : null);
+    ? lifetimeOf(windowPeriod(windowLeaves(position + 1)), pieces[position + 1]) : null);
   // "That X unit": the WHEN moment's unit must have the keywords the target names.
   const bound = targetParts.find((leaf) => leaf.family_id === "triggering-target");
   // Only the moments of the sentence that offers the use (or the WHEN clauses before it) are the player's choice.

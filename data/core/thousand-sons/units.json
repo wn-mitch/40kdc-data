@@ -243,7 +243,19 @@
       }
     ],
     "transport_capacity": {
-      "capacity": 14
+      "capacity": 14,
+      "keyword_restrictions": [
+        "Thousand Sons",
+        "Infantry"
+      ],
+      "space_costs": [
+        {
+          "keywords": [
+            "Terminator"
+          ],
+          "spaces": 2
+        }
+      ]
     },
     "game_version": {
       "edition": "11th",
@@ -665,7 +677,14 @@
       }
     ],
     "transport_capacity": {
-      "capacity": 12
+      "capacity": 12,
+      "keyword_restrictions": [
+        "Thousand Sons",
+        "Infantry"
+      ],
+      "exclusion_keywords": [
+        "Terminator"
+      ]
     },
     "game_version": {
       "edition": "11th",
@@ -2513,7 +2532,7 @@
         "T": 4,
         "W": 4,
         "Sv": 5,
-        "invuln_sv": null,
+        "invuln_sv": 5,
         "Ld": 7,
         "OC": 2
       }
@@ -2690,7 +2709,7 @@
         "T": 4,
         "W": 2,
         "Sv": 5,
-        "invuln_sv": null,
+        "invuln_sv": 5,
         "Ld": 7,
         "OC": 2
       }
@@ -2757,7 +2776,7 @@
         "T": 10,
         "W": 10,
         "Sv": 2,
-        "invuln_sv": null,
+        "invuln_sv": 4,
         "Ld": 6,
         "OC": 3
       }

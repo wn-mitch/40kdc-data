@@ -6,6 +6,7 @@ use serde_json::{json, Value};
 
 use super::conditions::{is_buffed_unit, single_keyword};
 use super::js::*;
+use crate::cruncher::buffs::{Buff, BuffContribution};
 
 pub(super) enum App {
     Gate,
@@ -216,20 +217,40 @@ pub(super) fn apply_applicability(mut b: Value, app: &Obj) -> Value {
     b
 }
 
-/// A short, deduped label summarising a lever's contributions.
+/// A lever's fallback label: its buffs' effects in player terms, each once.
 pub(super) fn label_for_buffs(buffs: &[Value]) -> String {
+    let summary = summarize_buff_values(buffs.iter());
+    if summary.is_empty() {
+        "buff".to_string()
+    } else {
+        summary
+    }
+}
+
+/// What a list of buffs does, in player terms (`+1 to wound, re-roll hit`): each distinct
+/// contribution's description once, in order, joined with `", "`. Empty for no buffs.
+pub fn summarize_buffs(buffs: &[Buff]) -> String {
+    let values: Vec<Value> = buffs
+        .iter()
+        .map(|b| serde_json::to_value(b).unwrap_or(Value::Null))
+        .collect();
+    summarize_buff_values(values.iter())
+}
+
+/// One buff contribution in player terms: `+1 to hit`, `Lethal Hits`, `5+ invuln`.
+pub fn describe_contribution(c: &BuffContribution) -> String {
+    describe_contribution_value(&serde_json::to_value(c).unwrap_or(Value::Null))
+}
+
+fn summarize_buff_values<'a>(buffs: impl Iterator<Item = &'a Value>) -> String {
     let mut parts: Vec<String> = Vec::new();
     for b in buffs {
-        let p = describe_contribution(&b["contribution"]);
+        let p = describe_contribution_value(&b["contribution"]);
         if !parts.contains(&p) {
             parts.push(p);
         }
     }
-    if parts.is_empty() {
-        "buff".to_string()
-    } else {
-        parts.join(", ")
-    }
+    parts.join(", ")
 }
 
 fn signed(v: &Value) -> String {
@@ -241,7 +262,7 @@ fn signed(v: &Value) -> String {
     }
 }
 
-fn describe_contribution(c: &Value) -> String {
+fn describe_contribution_value(c: &Value) -> String {
     let v = &c["value"];
     match c["type"].as_str().unwrap_or("") {
         "extra-keyword" => keyword_label(&c["keywordRef"]),
@@ -259,6 +280,12 @@ fn describe_contribution(c: &Value) -> String {
         "wounds-mod" => format!("{} wounds", signed(v)),
         "wounds-characteristic" => format!("Wounds {}", fmt_num(js_number(Some(v)))),
         "ap-mod" => format!("AP {}", fmt_num(js_number(Some(v)))),
+        "reroll"
+            if c["subset"] == "all-failures"
+                && matches!(c["roll"].as_str(), Some("hit" | "wound" | "save")) =>
+        {
+            format!("re-roll failed {}s", js_string(c.get("roll")))
+        }
         "reroll" => format!(
             "re-roll {}{}",
             js_string(c.get("roll")),
@@ -321,11 +348,16 @@ fn describe_contribution(c: &Value) -> String {
                 js_string(c.get("roll"))
             )
         }
-        "stat-set" => format!(
-            "{} {}",
-            js_string(c.get("stat")),
-            fmt_num(js_number(Some(v)))
-        ),
+        "stat-set" => {
+            let stat = js_string(c.get("stat"));
+            let name = match stat.as_str() {
+                "A" => "Attacks",
+                "S" => "Strength",
+                "D" => "Damage",
+                other => other,
+            };
+            format!("{name} set to {}", fmt_num(js_number(Some(v))))
+        }
         _ => "cover".to_string(),
     }
 }

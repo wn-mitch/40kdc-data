@@ -263,3 +263,20 @@ describe("Sub-shape B: an inline either/or between two effects", () => {
       .toEqual(["\"Or:\" needs an effect on each side to choose between."]);
   });
 });
+
+describe("a bracketed qualifier on a granted weapon ability", () => {
+  it("gates only the grant whose brackets hold it", () => {
+    const text = "If this unit made a charge move this turn, this unit's:\rAlpha Blades weapons have [Sustained Hits 1: non-Monster/Vehicle].Beta Mauls weapons have [Sustained Hits 1: Monster/Vehicle].";
+    const grant = (name: string) => ({ subject: "this-unit", keyword: "Sustained Hits 1", weapon_type: "melee", weapon_name: name });
+    const mechanics = mechanicsOf(text,
+      ["If this unit made a charge move this turn", "unit-activity", { activities: ["charged-this-turn"], subject: "this-unit", negated: false }],
+      ["Alpha Blades weapons have [Sustained Hits 1", "weapon-ability-grant", grant("Alpha Blades")],
+      ["non-Monster/Vehicle", "unit-keyword", { keywords: ["MONSTER", "VEHICLE"], subject: "target", negated: true }],
+      ["Beta Mauls weapons have [Sustained Hits 1", "weapon-ability-grant", grant("Beta Mauls")],
+      ["Monster/Vehicle", "unit-keyword", { keywords: ["MONSTER", "VEHICLE"], subject: "target", negated: false }]);
+    const [blades, mauls] = mechanics.effect.effect.steps;
+    const not = (keyword: string) => ({ operator: "not", operands: [{ type: "matches", parameters: { subject: "defender", filter: { all_of: [keyword] } } }] });
+    expect(blades).toMatchObject({ type: "conditional", condition: { operator: "and", operands: [not("MONSTER"), not("VEHICLE")] }, effect: { modifier: { weapons: { name: "Alpha Blades" } } } });
+    expect(mauls).toMatchObject({ type: "conditional", condition: { type: "matches", parameters: { subject: "defender", filter: { any_of: ["MONSTER", "VEHICLE"] } } }, effect: { modifier: { weapons: { name: "Beta Mauls" } } } });
+  });
+});
