@@ -373,6 +373,22 @@ to filtering with TS `unitMatchesAppliesTo` / Rust `unit_matches_applies_to` /
 Python `unit_matches_applies_to`. The differ compares structurally (exact, order
 preserved). A non-array `units` returns `error_kind: "INVALID_INPUT"`.
 
+### `describe_buffs`
+
+```json
+{"op":"describe_buffs","args":{"buffs":[{"source":{"kind":"manual","label":"x"},"contribution":{"type":"hit-mod","value":1}}]}}
+```
+
+Describes a list of `Buff`s in player terms. Response value is
+`{"descriptions": ["+1 to hit"], "summary": "+1 to hit"}`: `descriptions` holds
+one string per buff in input order (TS `describeContribution(buff.contribution)` /
+Rust `describe_contribution` / Python `describe_contribution` / Go
+`DescribeContribution`); `summary` is each distinct description once, in order,
+joined with `", "`, and `""` for an empty list (TS `summarizeBuffs` / Rust and
+Python `summarize_buffs` / Go `SummarizeBuffs`). The differ compares the value
+structurally (exact string equality). A missing or non-array `buffs` returns
+`error_kind: "INVALID_INPUT"`.
+
 ### `score_event`
 
 ```json

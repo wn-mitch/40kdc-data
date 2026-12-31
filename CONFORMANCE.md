@@ -42,6 +42,7 @@ The same person *can* author both the implementation change and the second-impl 
 | `terrain-resolver/cases.json` | `resolveLayout(layout, templates)` resolves template-anchored, centroid-positioned pieces to absolute board-space geometry | per-value `±5e-4` on vertices/wall points; exact on identity, type, floor, roof/category, and wall thickness; piece emission order load-bearing |
 | `terrain-keystones/cases.json` | `keystoneMeasurements(layout, templates, board)` derives each authored keystone's printed distance (board edge → piece feature) from resolved geometry | per-value `±5e-4` on distances; exact on `piece_index`/`piece_id`/`edge`/`ref`; emission order load-bearing; display rounding unpinned |
 | `applies-to/cases.json` | `unitMatchesAppliesTo(applies_to, unit)` resolves which units an ability's curated keyword filter benefits — `match_applies_to` returns the matched ids | exact equality on `matchedIds` (input order load-bearing) |
+| `describe-buffs/cases.json` | `describeContribution(c)` renders each buff contribution in player terms and `summarizeBuffs(buffs)` joins the distinct ones — `describe_buffs` returns both | exact string equality |
 
 ## Implementation status
 
@@ -241,6 +242,12 @@ These notes document what is *currently load-bearing* about each corpus area. Fu
 - **Matching ignores case and apostrophe style, over the union of `keywords` + `faction_keywords`.** A unit matches the static `applies_to` predicate according to the shared `all_of` (AND), `any_of`, `none_of`, and `not_all_of` keyword fields. Keywords compare uppercased, with a curly apostrophe read as a straight one: `applies_to` spells keywords as rules print them (`INFANTRY`, `T'AU EMPIRE`) while units keep datasheet spelling (`Infantry`, `T’au Empire`). Faction-level keywords (e.g. `Adeptus Astartes`) live in `faction_keywords`...
 - **The two empty forms are distinct and pinned.** `applies_to: null` (or absent) is "no resolvable scope" and matches **nothing** (the app renders no highlight rather than guess); a present `applies_to: {}` constrains nothing and matches **every** unit. Changing either is a `SPEC_VERSION` bump. Within a present predicate, an empty `all_of` or `none_of` list constrains nothing, while an empty `any_of` (no keyword to match) or `not_all_of` (always complete) matches nothing.
 - **`matchedIds` order is load-bearing:** ids are emitted in input-unit order, not sorted. The differ compares structurally (exact, no sort), so a reordering would be caught.
+
+### `describe-buffs/cases.json`
+
+- Each case is `{caseId, buffs: [Buff…], expected: {descriptions, summary}}`. The `describe_buffs` op returns `descriptions` (one `describeContribution` string per buff, in input order, no dedupe) and `summary` (`summarizeBuffs`: each distinct description once, first occurrence order, joined with `", "`; `""` for no buffs). Cases are self-contained (no dataset lookup); every buff carries a `manual` source.
+- **Phrasing is the contract.** Lever labels fall back to the summary (or `buff` when it is empty), so the lever labels in the `abilities-resolver` and `cruncher` goldens depend on this wording. Every `BuffContribution` type has a case, plus the keyword-label edges (a numeric `value` prints, a dice-expression `value` does not; `anti` prints its threshold only when numeric) and the plural/scope variants. Changing any phrase is a `SPEC_VERSION` bump.
+- **Dedupe is by rendered string,** not by contribution: two contributions that render alike (a `feel-no-pain` with and without `scope: "all"`) appear once.
 
 ### `mfm_loadout/`
 

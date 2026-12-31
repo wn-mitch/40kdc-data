@@ -72,8 +72,9 @@ pub use engine::{
     RollProbabilities, Stage, StageName, TargetProfileRef,
 };
 pub use from_dsl::{
-    apply_activation, effect_to_buffs, ActivatableBuff, ActivatableGroupRef, CapRaise,
-    EffectTranslation, StanceOptionRef, TranslationPerspective, UnsupportedFragment,
+    apply_activation, describe_contribution, effect_to_buffs, summarize_buffs, ActivatableBuff,
+    ActivatableGroupRef, CapRaise, EffectTranslation, StanceOptionRef, TranslationPerspective,
+    UnsupportedFragment,
 };
 pub use from_keyword::buffs_from_keyword;
 pub use granted_records::resolve_granted_records;

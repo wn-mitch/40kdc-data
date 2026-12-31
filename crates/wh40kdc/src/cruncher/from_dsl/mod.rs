@@ -20,6 +20,7 @@
 //! requirements for the player, rather than pretending that the engine resolved them.
 
 mod applicability;
+pub use applicability::{describe_contribution, summarize_buffs};
 mod attack_scope;
 mod complement;
 pub(crate) mod conditions;

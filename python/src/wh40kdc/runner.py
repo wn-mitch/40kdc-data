@@ -26,7 +26,14 @@ from typing import Any, TypeGuard, cast
 from wh40kdc._spec import SPEC_VERSION
 from wh40kdc._version import __version__ as IMPL_VERSION
 from wh40kdc.compare import LoadoutLine, compare_cell, loadout_cell
-from wh40kdc.cruncher import AllocationDefences, allocate, attribute_stages, crunch
+from wh40kdc.cruncher import (
+    AllocationDefences,
+    allocate,
+    attribute_stages,
+    crunch,
+    describe_contribution,
+    summarize_buffs,
+)
 from wh40kdc.data.affordability import candidate_affordability
 from wh40kdc.data.base import encode_base
 from wh40kdc.data.collection import GAME_MODE_VIEWS
@@ -953,6 +960,18 @@ def _handle_match_applies_to(args: Any) -> Response:
     return _ok({"matchedIds": matched_ids})
 
 
+def _handle_describe_buffs(args: Any) -> Response:
+    buffs = args.get("buffs") if isinstance(args, dict) else None
+    if not isinstance(buffs, list):
+        return _err("INVALID_INPUT", {"detail": "describe_buffs.buffs must be an array"})
+    return _ok(
+        {
+            "descriptions": [describe_contribution(b["contribution"]) for b in buffs],
+            "summary": summarize_buffs(buffs),
+        }
+    )
+
+
 # -----------------------------------------------------------------------------
 # Scoring engine ops. Awards are referenced by index into the card's `awards`
 # array (never serialized over the wire) so all impls reconstruct the same
@@ -1202,6 +1221,8 @@ def dispatch(state: RunnerState, req: dict[str, Any]) -> Response:
         return _handle_translate_effect(args)
     if op == "match_applies_to":
         return _handle_match_applies_to(args)
+    if op == "describe_buffs":
+        return _handle_describe_buffs(args)
     if op == "score_event":
         return _handle_score_event(state, args)
     if op == "score_state":
