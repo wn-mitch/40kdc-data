@@ -5,7 +5,7 @@
   import TargetPane from "./lib/target-pane.svelte";
   import OutputPane from "./lib/output-pane.svelte";
   import ComparePane from "./lib/compare-pane.svelte";
-  import ScenarioPane from "./lib/scenario-pane.svelte";
+  import ResultDock from "./lib/result-dock.svelte";
   import Pane from "../../_shared/Pane.svelte";
   import SupportModal from "../../_shared/SupportModal.svelte";
   import AppHeader from "../../_shared/AppHeader.svelte";
@@ -31,19 +31,12 @@
   });
   const attackerOpen = $derived(attackerHasUnit || attackerLatched);
   const targetOpen = $derived(targetHasUnit || targetLatched);
-  const abilitiesOpen = $derived(
-    Object.keys(salvo.buffOverrides).length > 0 ||
-      salvo.manualBuffsActive.size > 0 ||
-      salvo.contextFlags.attackerStationary ||
-      salvo.contextFlags.withinHalfRange,
-  );
-  const scenarioOpen = $derived(Object.keys(salvo.scenario).length > 0);
   const importOpen = $derived(
     salvo.attackerRoster !== null || salvo.targetRoster !== null,
   );
 </script>
 
-<div class="app">
+<div class="app" data-mobile={salvo.mobileView}>
   <AppHeader title="Salvo" tag="40k damage calculator" appId="salvo" />
 
   <nav class="view-tabs" aria-label="View">
@@ -67,20 +60,28 @@
       </section>
     </main>
   {:else}
+    <nav class="mobile-tabs" aria-label="Calculator view">
+      <div class="tabs">
+        <button class:active={salvo.mobileView === "setup"} aria-pressed={salvo.mobileView === "setup"} onclick={() => (salvo.mobileView = "setup")}>Setup</button>
+        <button class:active={salvo.mobileView === "result"} aria-pressed={salvo.mobileView === "result"} onclick={() => (salvo.mobileView = "result")}>Result &amp; buffs</button>
+      </div>
+    </nav>
+
     <section class="column input">
       <Pane id="import" storagePrefix="salvo" title="Import roster" defaultOpen={importOpen}><ImportPane /></Pane>
       <Pane id="attacker" storagePrefix="salvo" title="Attacker" defaultOpen={attackerOpen}><AttackerPane /></Pane>
       <Pane id="target" storagePrefix="salvo" title="Target" defaultOpen={targetOpen}><TargetPane /></Pane>
-      <Pane id="scenario" storagePrefix="salvo" title="Scenario" defaultOpen={scenarioOpen}><ScenarioPane /></Pane>
-      <Pane id="abilities" storagePrefix="salvo" title="Abilities & buffs" defaultOpen={abilitiesOpen}><AbilitiesPane /></Pane>
     </section>
 
+    <!-- The result stays on screen above the buffs that change it. -->
     <main class="column output">
       <section class="pane projection" id="projection" aria-labelledby="projection-title" tabindex="-1">
-        <h2 id="projection-title">Projection</h2>
         <OutputPane />
       </section>
+      <Pane id="buffs" storagePrefix="salvo" title="Abilities & buffs" defaultOpen={true}><AbilitiesPane /></Pane>
     </main>
+
+    <ResultDock />
   {/if}
 
   <AppFooter

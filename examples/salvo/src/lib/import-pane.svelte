@@ -1,6 +1,5 @@
 <script lang="ts">
-  import { salvo, ds, importRosterText } from "./store.svelte.js";
-  import { listUnits } from "./list-grid.js";
+  import { salvo, importRosterText } from "./store.svelte.js";
   import type { AdapterTrial, RosterFormat } from "@alpaca-software/40kdc-data";
   import EmptyState from "./EmptyState.svelte";
   import { expandListhammerLink } from "../../../_shared/sync-api";
@@ -23,24 +22,23 @@
 
   async function importAttacker() {
     const { roster, format, error, trials } = await importPasted(attackerText);
-    salvo.attackerRoster = roster;
     attackerError = error;
     attackerTrials = trials;
     attackerFormat = format;
-    // Attack with the list's first unit, as the list fields it.
-    const first = roster ? listUnits(ds, roster)[0] : undefined;
-    if (first) salvo.useListAttacker(first);
+    // Its detachments, and its first unit as the list fields it.
+    if (roster) salvo.loadAttackerRoster(roster);
+    else salvo.attackerRoster = null;
   }
 
   const plural = (n: number, word: string) => `${n} ${word}${n === 1 ? "" : "s"}`;
 
   async function importTarget() {
     const { roster, format, error, trials } = await importPasted(targetText);
-    salvo.targetRoster = roster;
     targetError = error;
     targetTrials = trials;
     targetFormat = format;
-    if (roster) salvo.onTargetRosterImported();
+    if (roster) salvo.loadTargetRoster(roster);
+    else salvo.targetRoster = null;
   }
 </script>
 

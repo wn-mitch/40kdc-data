@@ -67,7 +67,7 @@ function scoreBoth(input: {
   const perMember = memberLevers(ds, {
     unitId: input.unitId,
     factionId: input.factionId,
-    detachmentId: input.detachmentId,
+    detachmentIds: [input.detachmentId],
     attachedUnitIds: attached.map((member) => member.unitId),
     supportUnitIds: supportProviders(ds, input.factionId, memberIds).map((provider) => provider.id),
   }, baseContext);

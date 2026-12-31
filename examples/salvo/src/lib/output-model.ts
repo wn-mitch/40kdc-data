@@ -5,7 +5,9 @@
  */
 import {
   DAMAGE_DEALT,
+  replacedArmyRuleIds,
   resolveBuffs,
+  suppressedAbilities,
   type AbilityMortalWounds,
   baseWargear,
   combinedWargear,
@@ -99,7 +101,8 @@ export function targetFeelNoPain(t: ManualTarget): Buff[] {
 export type AttackerChoice = {
   unitId: string | null;
   factionId: string | null;
-  detachmentId: string | null;
+  /** The army's detachments; an 11e army may field several within its detachment-point cap. */
+  detachmentIds: readonly string[];
   attachedUnitIds: readonly string[];
   supportUnitIds: readonly string[];
   /** Models in each member, by unit id; a member absent here has its minimum. */
@@ -158,12 +161,19 @@ export function memberContext(
   };
 }
 
+/** Each detachment resolves on its own, as the damage matrix resolves them; none resolves once. */
+function detachmentPasses(detachmentIds: readonly string[]): (string | undefined)[] {
+  return detachmentIds.length > 0 ? [...detachmentIds] : [undefined];
+}
+
 /**
  * The combined unit's ability, army, detachment, attached and support levers, read per member:
- * each member with the others attached, under its own {@link memberContext}. These are
- * weapon-independent and shared by every weapon line of the member, so no weapon profiles are
- * passed unless `weaponProfiles` asks for the selected unit's: crunch injects each line's own
- * weapon keywords, and passing them here too would double-count additive keyword effects.
+ * each member with the others attached, under its own {@link memberContext}, once per detachment
+ * of the army. An army rule another detachment's Combat Patrol rule replaces, or one a standing
+ * rule of any detachment suppresses, is left out. These are weapon-independent and shared by
+ * every weapon line of the member, so no weapon profiles are passed unless `weaponProfiles` asks
+ * for the selected unit's: crunch injects each line's own weapon keywords, and passing them here
+ * too would double-count additive keyword effects.
  */
 export function memberLevers(
   ds: Dataset,
@@ -176,27 +186,37 @@ export function memberLevers(
   const ids = members.map((member) => member.memberId);
   const roles = memberRoles(ds, attacker.unitId, attacker.attachedUnitIds);
   const wargear = unitWargear(ds, members);
+  const passes = detachmentPasses(attacker.detachmentIds);
   return members.map((member, index) => {
     const attached = members.length > 1;
     const own = memberContext(member, attached ? roles[member.memberId] : undefined, context, wargear);
     try {
-      return {
-        memberId: member.memberId,
-        context: own,
-        levers: ds.stackableBuffsFor(
-          {
-            unitId: member.memberId,
-            factionId: attacker.factionId ?? undefined,
-            detachmentId: attacker.detachmentId ?? undefined,
-            attachedUnitIds: ids.filter((id) => id !== member.memberId),
-            ...(attached ? { attachmentRoles: roles } : {}),
-            supportingUnitIds: activeSupport(ds, attacker.factionId, ids, attacker.supportUnitIds),
-            ...(attacker.keywordOverrides ? { keywordOverrides: attacker.keywordOverrides } : {}),
-            weaponProfiles: index === 0 ? weaponProfiles : [],
-          },
-          own,
-        ),
-      };
+      const factionId = attacker.factionId ?? member.unit.raw.faction_id;
+      const replaced = replacedArmyRuleIds(ds, factionId, passes);
+      const buffs = new Map<string, StackableBuff>();
+      const groups = new Map<string, StackableBuffGroup>();
+      const needs = new Map<string, AbilityNeed>();
+      const suppressed = new Set<string>();
+      for (const detachmentId of passes) {
+        const input = {
+          unitId: member.memberId,
+          factionId: attacker.factionId ?? undefined,
+          detachmentId,
+          attachedUnitIds: ids.filter((id) => id !== member.memberId),
+          ...(attached ? { attachmentRoles: roles } : {}),
+          supportingUnitIds: activeSupport(ds, attacker.factionId, ids, attacker.supportUnitIds),
+          ...(attacker.keywordOverrides ? { keywordOverrides: attacker.keywordOverrides } : {}),
+          weaponProfiles: index === 0 ? weaponProfiles : [],
+        };
+        for (const id of suppressedAbilities(ds, input, own.phase)) suppressed.add(id);
+        const selection = ds.stackableBuffsFor(input, own);
+        for (const lever of selection.buffs) buffs.set(lever.id, lever);
+        for (const group of selection.groups) if (!groups.has(group.id)) groups.set(group.id, group);
+        for (const need of selection.needs) needs.set(`${need.abilityId}\u0000${need.key}`, need);
+      }
+      const kept = [...buffs.values()].filter((lever) => lever.source.kind !== "ability" ||
+        (!(lever.source.abilityKind === "army" && replaced.has(lever.source.abilityId)) && !suppressed.has(lever.source.abilityId)));
+      return { memberId: member.memberId, context: own, levers: { buffs: kept, groups: [...groups.values()], needs: [...needs.values()] } };
     } catch (err) {
       return { memberId: member.memberId, context: own, levers: { buffs: [], groups: [], needs: [], error: (err as Error).message } };
     }
@@ -324,13 +344,13 @@ export function memberMortalSources(
   const needs = new Map<string, AbilityNeed>();
   const unverified = new Set<string>();
   try {
-    for (const member of members) {
+    for (const member of members) for (const detachmentId of detachmentPasses(attacker.detachmentIds)) {
       const attached = members.length > 1;
       const result = ds.mortalWoundSourcesFor(
         {
           unitId: member.memberId,
           factionId: attacker.factionId ?? undefined,
-          detachmentId: attacker.detachmentId ?? undefined,
+          detachmentId,
           attachedUnitIds: ids.filter((id) => id !== member.memberId),
           ...(attached ? { attachmentRoles: roles } : {}),
         },

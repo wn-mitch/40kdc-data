@@ -30,7 +30,7 @@ const MIXED = new Map([["kustom-krumpa", 5], ["kustom-shoota-nobz", 4], ["paired
  * for one unit with `counts` (its default loadout when omitted).
  */
 function salvoUnit(unitId: string, factionId: string, phase: EngineContext["phase"], counts?: ReadonlyMap<string, number>, extra: Buff[] = [], leader: AttachedLeader | null = null) {
-  const attacker = { unitId, factionId, detachmentId: null, attachedUnitIds: [], supportUnitIds: [] };
+  const attacker = { unitId, factionId, detachmentIds: [], attachedUnitIds: [], supportUnitIds: [] };
   const [levers] = memberLevers(ds, attacker, { phase });
   const [member] = memberUnits(ds, factionId, [unitId]);
   counts ??= memberCounts(member!.loadout, member!.unit.weapons.map((weapon) => weapon.id), (weaponId) => defaultWeaponCount(member!.loadout, weaponId));
