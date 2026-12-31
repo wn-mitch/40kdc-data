@@ -11775,14 +11775,20 @@
       "xatrophos-nuul"
     ],
     "faction_id": "drukhari",
-    "detachment_id": null,
+    "detachment_id": "coven-of-agonies",
     "ability_type": "faction",
     "effect": {
       "type": "no-effect"
     },
     "scope": {
       "duration": "permanent"
-    }
+    },
+    "interactions": [
+      {
+        "ability_ref": "power-from-pain-drukhari",
+        "type": "replaces"
+      }
+    ]
   },
   {
     "ability_id": "strategic-commander-drukhari",
