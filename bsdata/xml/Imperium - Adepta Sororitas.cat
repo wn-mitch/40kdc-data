@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" name="Imperium - Adepta Sororitas" id="b39e-4401-8f3e-fdf7" battleScribeVersion="2.03" gameSystemId="sys-352e-adc2-7639-d610" gameSystemRevision="10603" library="false" revision="10603">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" name="Imperium - Adepta Sororitas" id="b39e-4401-8f3e-fdf7" battleScribeVersion="2.03" gameSystemId="sys-352e-adc2-7639-d610" gameSystemRevision="10604" library="false" revision="10604">
   <categoryEntries>
     <categoryEntry name="Aestred Thurga" id="38d7-60ba-457e-6c57" hidden="false"/>
     <categoryEntry name="Aestred Thurga and Agathae Dolan" id="c8ba-2b2d-e47f-d7a6" hidden="false"/>
@@ -1137,7 +1137,7 @@
       <profiles>
         <profile name="Anguish of the Unredeemed" id="bb52-0d7b-a6b4-a782" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">When a model in this unit is destroyed, unless the triggering unit has fought this phase, roll one D6. On a 2+, leave that model on the battlefield; after the attacking unit has finished making its attacks, it can fight. Remove it after it has fought.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">When a model in this unit is destroyed in melee, unless that model has fought this phase, roll one D6. On a 2+, leave that model on the battlefield; after the attacking unit has finished making its attacks, it can fight. Remove it after it has fought.</characteristic>
           </characteristics>
         </profile>
         <profile name="Deadly Demise" id="210a-99e1-0d1a-67df" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
@@ -6830,7 +6830,7 @@ When declaring Battle Formations, while this model is attached to a SISTERS NOVI
         </profile>
         <profile name="Righteous Awareness" id="5dbc-0ab9-c492-683c" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Each time an enemy unit ends a move, during your opponent's Movement phase, while the triggering unit is within 8" of this unit and this unit is unengaged, the triggering unit can make a Normal move of up to D6".</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Each time an enemy unit ends a move, during your opponent's Movement phase, while the triggering unit is within 8" of this unit and this unit is unengaged, this unit can make a Normal move of up to D6".</characteristic>
           </characteristics>
         </profile>
         <profile name="Scouts" id="d654-0e43-a6e3-d5aa" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">

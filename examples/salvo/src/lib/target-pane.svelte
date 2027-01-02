@@ -78,33 +78,10 @@
       .filter((x) => x.view !== undefined),
   );
 
-  // Pre-fill manual stats from the picked dataset unit.
+  // Fill the stats from the picked unit's datasheet whenever the target changes.
   $effect(() => {
-    if (salvo.targetMode !== "dataset" || !salvo.datasetTargetUnitId) return;
-    const u = ds.units.getAny(salvo.datasetTargetUnitId);
-    if (!u) return;
-    const p = u.raw.profiles[0];
-    if (!p) return;
-    // A selected preset may override the squad size; otherwise use the unit's
-    // minimum. The override only applies while the preset still points at this
-    // unit (it's cleared when the user picks a unit by hand).
-    const preset = salvo.targetPresetId ? ds.targetProfiles.get(salvo.targetPresetId) : undefined;
-    const override =
-      preset && preset.unit_id === u.id && preset.faction_id === u.raw.faction_id
-        ? preset.model_count_override
-        : null;
-    salvo.manualTarget = {
-      T: typeof p.T === "number" ? p.T : 4,
-      Sv: typeof p.Sv === "number" ? p.Sv : 3,
-      invuln: typeof p.invuln_sv === "number" ? p.invuln_sv : null,
-      W: typeof p.W === "number" ? p.W : 1,
-      modelCount: override ?? u.raw.model_count?.min ?? 1,
-      fnp: null,
-      keywords: [
-        ...((u.raw.keywords ?? []) as string[]),
-        ...((u.raw.faction_keywords ?? []) as string[]),
-      ],
-    };
+    const sheet = salvo.datasheetTarget();
+    if (sheet) salvo.manualTarget = sheet;
   });
 
   // Same for roster-selected target.
@@ -142,6 +119,17 @@
         ...((u.raw.faction_keywords ?? []) as string[]),
       ],
     };
+  });
+
+  // Which stats the player changed from the datasheet, so the edit is visible and can be undone.
+  const sheet = $derived(salvo.datasheetTarget());
+  const edited = $derived.by(() => {
+    const t = salvo.manualTarget;
+    if (!sheet) return new Set<string>();
+    const out = new Set<string>();
+    for (const key of ["T", "Sv", "invuln", "W", "modelCount", "fnp"] as const) if (t[key] !== sheet[key]) out.add(key);
+    if (t.keywords.join(",") !== sheet.keywords.join(",")) out.add("keywords");
+    return out;
   });
 </script>
 
@@ -262,15 +250,15 @@
   <p class="hint dim">Enter the target's profile. Picking a unit fills these in.</p>
 {/if}
 <div class="stats-grid" role="group" aria-label="Target profile">
-  <label class="stat-row">
+  <label class="stat-row" class:edited={edited.has("T")}>
     <span class="stat-label" title="Toughness">T</span>
     <input aria-label="Toughness" type="number" min="1" bind:value={salvo.manualTarget.T} />
   </label>
-  <label class="stat-row">
+  <label class="stat-row" class:edited={edited.has("Sv")}>
     <span class="stat-label" title="Save">Sv</span>
     <input aria-label="Save" type="number" min="2" max="7" bind:value={salvo.manualTarget.Sv} />
   </label>
-  <label class="stat-row">
+  <label class="stat-row" class:edited={edited.has("invuln")}>
     <span class="stat-label" title="Invulnerable save">Inv</span>
     <input aria-label="Invulnerable save"
       type="number"
@@ -284,15 +272,15 @@
       }}
     />
   </label>
-  <label class="stat-row">
+  <label class="stat-row" class:edited={edited.has("W")}>
     <span class="stat-label" title="Wounds">W</span>
     <input aria-label="Wounds" type="number" min="1" bind:value={salvo.manualTarget.W} />
   </label>
-  <label class="stat-row">
+  <label class="stat-row" class:edited={edited.has("modelCount")}>
     <span class="stat-label">Models</span>
     <input type="number" min="1" bind:value={salvo.manualTarget.modelCount} />
   </label>
-  <label class="stat-row">
+  <label class="stat-row" class:edited={edited.has("fnp")}>
     <span class="stat-label" title="Feel No Pain">FNP</span>
     <input aria-label="Feel No Pain"
       type="number"
@@ -308,7 +296,14 @@
   </label>
 </div>
 
-<div class="row keywords-row">
+{#if edited.size > 0}
+  <div class="row edited-row">
+    <span class="dim">Changed from the datasheet</span>
+    <button onclick={() => salvo.resetTargetStats()}>Reset to datasheet</button>
+  </div>
+{/if}
+
+<div class="row keywords-row" class:edited={edited.has("keywords")}>
   <label for="tgt-keywords">Keywords</label>
   <input
     id="tgt-keywords"
@@ -350,5 +345,8 @@
   }
   .stat-row input { flex: 1; min-width: 0; }
   .keywords-row { margin-top: var(--space-2); }
+  .edited input { border-color: var(--warn); }
+  .edited .stat-label, .edited > label { color: var(--warn); }
+  .edited-row { margin-top: var(--space-2); justify-content: space-between; font-size: var(--text-xs); }
   .hint { margin: 0 0 var(--space-2); font-size: var(--text-xs); }
 </style>

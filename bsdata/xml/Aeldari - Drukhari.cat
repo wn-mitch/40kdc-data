@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" name="Xenos - Drukhari" id="38de-521f-1ce0-44a0" battleScribeVersion="2.03" gameSystemId="sys-352e-adc2-7639-d610" gameSystemRevision="10603" library="false" revision="10603">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" name="Xenos - Drukhari" id="38de-521f-1ce0-44a0" battleScribeVersion="2.03" gameSystemId="sys-352e-adc2-7639-d610" gameSystemRevision="10604" library="false" revision="10604">
   <categoryEntries>
     <categoryEntry name="Aeldari" id="0653-d5e4-8c42-9523" hidden="false"/>
     <categoryEntry name="Aircraft" id="bde9-6d0f-8333-01e8" hidden="false"/>
@@ -3539,7 +3539,7 @@ Each time this unit destroys a CHARACTER model, you gain 1 CP.</characteristic>
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">At the start of the Fight phase, you can use this ability:
   - Spend 1 Pain token.
   - This unit is Empowered.
-When a model in this unit is destroyed, while this unit is Empowered, unless the triggering unit has fought this phase, roll one D6. On a 2+, leave that model on the battlefield; after the attacking unit has finished making its attacks, it can fight. Remove it after it has fought.</characteristic>
+When a model in this unit is destroyed in melee, while this unit is Empowered, unless that model has fought this phase, roll one D6. On a 2+, leave that model on the battlefield; after the attacking unit has finished making its attacks, it can fight. Remove it after it has fought.</characteristic>
           </characteristics>
         </profile>
         <profile name="Torture Device" id="ded6-c162-9b08-b508" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
@@ -5395,7 +5395,7 @@ At the start of the Battle Shock step in your opponent's turn, while an enemy un
       <profiles>
         <profile name="Acrobatic Gladiators" id="a6d7-b319-34fe-6733" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">At the start of your Charge phase, you can use this ability, until the end of the phase:
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">At the start of your Charge phase, you can use this ability, until the end of the turn:
   - Spend 1 Pain token.
   - This unit is Empowered.
   - While this unit is Empowered:

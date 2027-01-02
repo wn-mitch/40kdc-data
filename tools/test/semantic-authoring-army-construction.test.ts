@@ -121,13 +121,17 @@ describe("army-construction groups (sub-shape A)", () => {
 
   it("gates a pick between composition rules as a whole, and binds \"these models\" to either group", () => {
     const text = "If every model in your army has the GAMMA keyword, you can include either 1 ALPHA model or up to 3 BETA models in your army. None of these models can be your Warlord.";
-    const effect = effectOf(placed(text,
+    const result = compileLeaves(placed(text,
       ["If every model in your army has the GAMMA keyword", "army-includes", { quantifier: "every", keywords: ["GAMMA"], level: "model" }],
       ["you can", "optional-use", { who: "you" }],
       ["include either 1 ALPHA model", army, { rule: "composition", with_keywords: ["ALPHA"], max: 1, measure: "models" }],
       ["or", "instead", { choice: true }],
       ["up to 3 BETA models in your army", army, { rule: "composition", with_keywords: ["BETA"], max: 3, measure: "models" }],
       ["None of these models can be your Warlord", army, { rule: "warlord-forbidden", subject: "antecedent" }]), text);
+    if (!result.ok) throw new Error(result.errors.join("; "));
+    const { effect, behavior, optional } = result.mechanics as unknown as Record<string, any>;
+    // "You can include" is a list-building permission the composition limit already bounds, not a use in play.
+    expect([behavior, optional]).toEqual(["passive", undefined]);
     // The condition gates the whole pick and the later sentence, not only the first option.
     expect(effect.type).toBe("conditional");
     expect(effect.condition.type).toBe("army-includes");

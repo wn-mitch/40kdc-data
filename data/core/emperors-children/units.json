@@ -70,7 +70,20 @@
       "thrill-seekers-emperors-children"
     ],
     "transport_capacity": {
-      "capacity": 14
+      "capacity": 14,
+      "keyword_restrictions": [
+        "Emperor’s Children",
+        "Infantry"
+      ],
+      "space_costs": [
+        {
+          "keywords": [
+            "Terminator",
+            "Flawless Blades"
+          ],
+          "spaces": 2
+        }
+      ]
     },
     "game_version": {
       "edition": "11th",
@@ -859,7 +872,15 @@
       "thrill-seekers-emperors-children"
     ],
     "transport_capacity": {
-      "capacity": 12
+      "capacity": 12,
+      "keyword_restrictions": [
+        "Emperor’s Children",
+        "Infantry"
+      ],
+      "exclusion_keywords": [
+        "Terminator",
+        "Flawless Blades"
+      ]
     },
     "game_version": {
       "edition": "11th",
@@ -1479,7 +1500,7 @@
         "T": 5,
         "W": 3,
         "Sv": 3,
-        "invuln_sv": null,
+        "invuln_sv": 5,
         "Ld": 6,
         "OC": 1
       }
@@ -1614,7 +1635,7 @@
         "T": 4,
         "W": 5,
         "Sv": 3,
-        "invuln_sv": null,
+        "invuln_sv": 4,
         "Ld": 6,
         "OC": 1
       }
@@ -2117,7 +2138,7 @@
         "T": 11,
         "W": 18,
         "Sv": 3,
-        "invuln_sv": null,
+        "invuln_sv": 5,
         "Ld": 6,
         "OC": 5
       }

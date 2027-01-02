@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" name="Xenos - Aeldari" id="34a5-8c7e-f468-82d1" battleScribeVersion="2.03" gameSystemId="sys-352e-adc2-7639-d610" gameSystemRevision="10603" library="false" revision="10603">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" name="Xenos - Aeldari" id="34a5-8c7e-f468-82d1" battleScribeVersion="2.03" gameSystemId="sys-352e-adc2-7639-d610" gameSystemRevision="10604" library="false" revision="10604">
   <categoryEntries>
     <categoryEntry name="Aeldari" id="e035-51fc-813a-1313" hidden="false"/>
     <categoryEntry name="Aircraft" id="343e-e8ad-48c0-4134" hidden="false"/>
@@ -526,7 +526,7 @@
             <characteristic name="W" typeId="750a-a2ec-90d3-21fe">30</characteristic>
             <characteristic name="LD" typeId="58d2-b879-49c7-43bc">6+</characteristic>
             <characteristic name="OC" typeId="bef7-942a-1a23-59f8">16</characteristic>
-            <characteristic name="InSv" typeId="55a7-5b54-c60d-11dc">4+</characteristic>
+            <characteristic name="InSv" typeId="55a7-5b54-c60d-11dc"></characteristic>
             <characteristic name="Base" typeId="nr-base-size">Hull</characteristic>
           </characteristics>
         </profile>
@@ -5802,7 +5802,7 @@ If your army includes an EPIC HERO unit (excluding YNNARI units), your army cann
             <characteristic name="W" typeId="750a-a2ec-90d3-21fe">55</characteristic>
             <characteristic name="LD" typeId="58d2-b879-49c7-43bc">6+</characteristic>
             <characteristic name="OC" typeId="bef7-942a-1a23-59f8">20</characteristic>
-            <characteristic name="InSv" typeId="55a7-5b54-c60d-11dc">4+</characteristic>
+            <characteristic name="InSv" typeId="55a7-5b54-c60d-11dc"></characteristic>
             <characteristic name="Base" typeId="nr-base-size">Hull</characteristic>
           </characteristics>
         </profile>
@@ -15528,7 +15528,7 @@ When this model is set up, if this model is using Deep Strike, you can use this 
       <profiles>
         <profile name="Malevolent Souls" id="247d-2e6b-96a0-dbc2" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">When a model in this unit is destroyed, unless the triggering unit has fought this phase, roll one D6. On a 3+, leave that model on the battlefield; after the attacking unit has finished making its attacks, it can fight. Remove it after it has fought.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">When a model in this unit is destroyed in melee, unless that model has fought this phase, roll one D6. On a 3+, leave that model on the battlefield; after the attacking unit has finished making its attacks, it can fight. Remove it after it has fought.</characteristic>
           </characteristics>
         </profile>
         <profile name="Psychic Guidance" id="0b5c-2211-aab5-828e" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">

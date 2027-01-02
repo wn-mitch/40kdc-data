@@ -2821,7 +2821,7 @@
     "faction_id": "chaos-knights",
     "detachment_id": "iconoclast-fiefdom",
     "ability_type": "detachment",
-    "behavior": "activated",
+    "behavior": "passive",
     "effect": {
       "type": "sequence",
       "steps": [
@@ -4169,7 +4169,7 @@
     "unit_ids": [],
     "faction_id": "chaos-knights",
     "ability_type": "faction",
-    "behavior": "activated",
+    "behavior": "passive",
     "effect": {
       "type": "conditional",
       "condition": {
@@ -4272,8 +4272,7 @@
     "scope": {
       "duration": "permanent"
     },
-    "community_notes": "Dreadblades: if every model in your army has the CHAOS keyword, you may include 1 TITANIC CHAOS KNIGHTS model or up to 3 WAR DOG models that lack the chosen Faction keyword. They cannot be your Warlord and cannot take Enhancements.",
-    "optional": true
+    "community_notes": "Dreadblades: if every model in your army has the CHAOS keyword, you may include 1 TITANIC CHAOS KNIGHTS model or up to 3 WAR DOG models that lack the chosen Faction keyword. They cannot be your Warlord and cannot take Enhancements."
   },
   {
     "ability_id": "tyrannical-court-chaos-knights",

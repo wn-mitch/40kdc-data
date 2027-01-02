@@ -1,0 +1,1002 @@
+[
+  {
+    "caseId": "hit-mod-positive",
+    "buffs": [
+      {
+        "source": {
+          "kind": "manual",
+          "label": "conformance"
+        },
+        "contribution": {
+          "type": "hit-mod",
+          "value": 1
+        }
+      }
+    ],
+    "expected": {
+      "descriptions": [
+        "+1 to hit"
+      ],
+      "summary": "+1 to hit"
+    }
+  },
+  {
+    "caseId": "hit-mod-negative",
+    "buffs": [
+      {
+        "source": {
+          "kind": "manual",
+          "label": "conformance"
+        },
+        "contribution": {
+          "type": "hit-mod",
+          "value": -1
+        }
+      }
+    ],
+    "expected": {
+      "descriptions": [
+        "-1 to hit"
+      ],
+      "summary": "-1 to hit"
+    }
+  },
+  {
+    "caseId": "wound-mod",
+    "buffs": [
+      {
+        "source": {
+          "kind": "manual",
+          "label": "conformance"
+        },
+        "contribution": {
+          "type": "wound-mod",
+          "value": 1
+        }
+      }
+    ],
+    "expected": {
+      "descriptions": [
+        "+1 to wound"
+      ],
+      "summary": "+1 to wound"
+    }
+  },
+  {
+    "caseId": "save-mod",
+    "buffs": [
+      {
+        "source": {
+          "kind": "manual",
+          "label": "conformance"
+        },
+        "contribution": {
+          "type": "save-mod",
+          "value": 1
+        }
+      }
+    ],
+    "expected": {
+      "descriptions": [
+        "+1 to save"
+      ],
+      "summary": "+1 to save"
+    }
+  },
+  {
+    "caseId": "damage-mod",
+    "buffs": [
+      {
+        "source": {
+          "kind": "manual",
+          "label": "conformance"
+        },
+        "contribution": {
+          "type": "damage-mod",
+          "value": 2
+        }
+      }
+    ],
+    "expected": {
+      "descriptions": [
+        "+2 damage"
+      ],
+      "summary": "+2 damage"
+    }
+  },
+  {
+    "caseId": "attacks-mod",
+    "buffs": [
+      {
+        "source": {
+          "kind": "manual",
+          "label": "conformance"
+        },
+        "contribution": {
+          "type": "attacks-mod",
+          "value": 1
+        }
+      }
+    ],
+    "expected": {
+      "descriptions": [
+        "+1 attacks"
+      ],
+      "summary": "+1 attacks"
+    }
+  },
+  {
+    "caseId": "strength-mod-zero",
+    "buffs": [
+      {
+        "source": {
+          "kind": "manual",
+          "label": "conformance"
+        },
+        "contribution": {
+          "type": "strength-mod",
+          "value": 0
+        }
+      }
+    ],
+    "expected": {
+      "descriptions": [
+        "+0 strength"
+      ],
+      "summary": "+0 strength"
+    }
+  },
+  {
+    "caseId": "toughness-mod-negative",
+    "buffs": [
+      {
+        "source": {
+          "kind": "manual",
+          "label": "conformance"
+        },
+        "contribution": {
+          "type": "toughness-mod",
+          "value": -1
+        }
+      }
+    ],
+    "expected": {
+      "descriptions": [
+        "-1 toughness"
+      ],
+      "summary": "-1 toughness"
+    }
+  },
+  {
+    "caseId": "ap-mod",
+    "buffs": [
+      {
+        "source": {
+          "kind": "manual",
+          "label": "conformance"
+        },
+        "contribution": {
+          "type": "ap-mod",
+          "value": -1
+        }
+      }
+    ],
+    "expected": {
+      "descriptions": [
+        "AP -1"
+      ],
+      "summary": "AP -1"
+    }
+  },
+  {
+    "caseId": "cover",
+    "buffs": [
+      {
+        "source": {
+          "kind": "manual",
+          "label": "conformance"
+        },
+        "contribution": {
+          "type": "cover"
+        }
+      }
+    ],
+    "expected": {
+      "descriptions": [
+        "cover"
+      ],
+      "summary": "cover"
+    }
+  },
+  {
+    "caseId": "reroll-ones",
+    "buffs": [
+      {
+        "source": {
+          "kind": "manual",
+          "label": "conformance"
+        },
+        "contribution": {
+          "type": "reroll",
+          "roll": "hit",
+          "subset": "ones"
+        }
+      }
+    ],
+    "expected": {
+      "descriptions": [
+        "re-roll hit 1s"
+      ],
+      "summary": "re-roll hit 1s"
+    }
+  },
+  {
+    "caseId": "reroll-ones-and-twos",
+    "buffs": [
+      {
+        "source": {
+          "kind": "manual",
+          "label": "conformance"
+        },
+        "contribution": {
+          "type": "reroll",
+          "roll": "wound",
+          "subset": "ones-and-twos"
+        }
+      }
+    ],
+    "expected": {
+      "descriptions": [
+        "re-roll wound 1s and 2s"
+      ],
+      "summary": "re-roll wound 1s and 2s"
+    }
+  },
+  {
+    "caseId": "reroll-all-failures",
+    "buffs": [
+      {
+        "source": {
+          "kind": "manual",
+          "label": "conformance"
+        },
+        "contribution": {
+          "type": "reroll",
+          "roll": "save",
+          "subset": "all-failures"
+        }
+      }
+    ],
+    "expected": {
+      "descriptions": [
+        "re-roll failed saves"
+      ],
+      "summary": "re-roll failed saves"
+    }
+  },
+  {
+    "caseId": "reroll-attacks",
+    "buffs": [
+      {
+        "source": {
+          "kind": "manual",
+          "label": "conformance"
+        },
+        "contribution": {
+          "type": "reroll",
+          "roll": "attacks",
+          "subset": "all-failures"
+        }
+      }
+    ],
+    "expected": {
+      "descriptions": [
+        "re-roll attacks"
+      ],
+      "summary": "re-roll attacks"
+    }
+  },
+  {
+    "caseId": "reroll-one",
+    "buffs": [
+      {
+        "source": {
+          "kind": "manual",
+          "label": "conformance"
+        },
+        "contribution": {
+          "type": "reroll-one",
+          "roll": "damage"
+        }
+      }
+    ],
+    "expected": {
+      "descriptions": [
+        "re-roll one damage"
+      ],
+      "summary": "re-roll one damage"
+    }
+  },
+  {
+    "caseId": "extra-keyword-plain",
+    "buffs": [
+      {
+        "source": {
+          "kind": "manual",
+          "label": "conformance"
+        },
+        "contribution": {
+          "type": "extra-keyword",
+          "keywordRef": {
+            "keyword_id": "lethal-hits"
+          }
+        }
+      }
+    ],
+    "expected": {
+      "descriptions": [
+        "Lethal Hits"
+      ],
+      "summary": "Lethal Hits"
+    }
+  },
+  {
+    "caseId": "extra-keyword-numeric",
+    "buffs": [
+      {
+        "source": {
+          "kind": "manual",
+          "label": "conformance"
+        },
+        "contribution": {
+          "type": "extra-keyword",
+          "keywordRef": {
+            "keyword_id": "sustained-hits",
+            "parameters": {
+              "value": 2
+            }
+          }
+        }
+      }
+    ],
+    "expected": {
+      "descriptions": [
+        "Sustained Hits 2"
+      ],
+      "summary": "Sustained Hits 2"
+    }
+  },
+  {
+    "caseId": "extra-keyword-dice-value",
+    "buffs": [
+      {
+        "source": {
+          "kind": "manual",
+          "label": "conformance"
+        },
+        "contribution": {
+          "type": "extra-keyword",
+          "keywordRef": {
+            "keyword_id": "sustained-hits",
+            "parameters": {
+              "value": "D3"
+            }
+          }
+        }
+      }
+    ],
+    "expected": {
+      "descriptions": [
+        "Sustained Hits"
+      ],
+      "summary": "Sustained Hits"
+    }
+  },
+  {
+    "caseId": "extra-keyword-anti",
+    "buffs": [
+      {
+        "source": {
+          "kind": "manual",
+          "label": "conformance"
+        },
+        "contribution": {
+          "type": "extra-keyword",
+          "keywordRef": {
+            "keyword_id": "anti",
+            "parameters": {
+              "target_keyword": "Vehicle",
+              "threshold": 4
+            }
+          }
+        }
+      }
+    ],
+    "expected": {
+      "descriptions": [
+        "Anti-Vehicle 4+"
+      ],
+      "summary": "Anti-Vehicle 4+"
+    }
+  },
+  {
+    "caseId": "extra-keyword-anti-no-threshold",
+    "buffs": [
+      {
+        "source": {
+          "kind": "manual",
+          "label": "conformance"
+        },
+        "contribution": {
+          "type": "extra-keyword",
+          "keywordRef": {
+            "keyword_id": "anti",
+            "parameters": {
+              "target_keyword": "Infantry"
+            }
+          }
+        }
+      }
+    ],
+    "expected": {
+      "descriptions": [
+        "Anti-Infantry"
+      ],
+      "summary": "Anti-Infantry"
+    }
+  },
+  {
+    "caseId": "removed-keyword",
+    "buffs": [
+      {
+        "source": {
+          "kind": "manual",
+          "label": "conformance"
+        },
+        "contribution": {
+          "type": "removed-keyword",
+          "keyword_id": "blast"
+        }
+      }
+    ],
+    "expected": {
+      "descriptions": [
+        "loses Blast"
+      ],
+      "summary": "loses Blast"
+    }
+  },
+  {
+    "caseId": "feel-no-pain",
+    "buffs": [
+      {
+        "source": {
+          "kind": "manual",
+          "label": "conformance"
+        },
+        "contribution": {
+          "type": "feel-no-pain",
+          "threshold": 5
+        }
+      }
+    ],
+    "expected": {
+      "descriptions": [
+        "feel no pain 5+"
+      ],
+      "summary": "feel no pain 5+"
+    }
+  },
+  {
+    "caseId": "feel-no-pain-all",
+    "buffs": [
+      {
+        "source": {
+          "kind": "manual",
+          "label": "conformance"
+        },
+        "contribution": {
+          "type": "feel-no-pain",
+          "threshold": 6,
+          "scope": "all"
+        }
+      }
+    ],
+    "expected": {
+      "descriptions": [
+        "feel no pain 6+"
+      ],
+      "summary": "feel no pain 6+"
+    }
+  },
+  {
+    "caseId": "feel-no-pain-mortal",
+    "buffs": [
+      {
+        "source": {
+          "kind": "manual",
+          "label": "conformance"
+        },
+        "contribution": {
+          "type": "feel-no-pain",
+          "threshold": 5,
+          "scope": "mortal"
+        }
+      }
+    ],
+    "expected": {
+      "descriptions": [
+        "feel no pain 5+ vs mortals"
+      ],
+      "summary": "feel no pain 5+ vs mortals"
+    }
+  },
+  {
+    "caseId": "damage-reduction",
+    "buffs": [
+      {
+        "source": {
+          "kind": "manual",
+          "label": "conformance"
+        },
+        "contribution": {
+          "type": "damage-reduction",
+          "value": 1
+        }
+      }
+    ],
+    "expected": {
+      "descriptions": [
+        "-1 damage"
+      ],
+      "summary": "-1 damage"
+    }
+  },
+  {
+    "caseId": "damage-zeroing-one-unit",
+    "buffs": [
+      {
+        "source": {
+          "kind": "manual",
+          "label": "conformance"
+        },
+        "contribution": {
+          "type": "damage-zeroing",
+          "uses": 1,
+          "per": "unit"
+        }
+      }
+    ],
+    "expected": {
+      "descriptions": [
+        "zero the damage of 1 attack"
+      ],
+      "summary": "zero the damage of 1 attack"
+    }
+  },
+  {
+    "caseId": "damage-zeroing-two-per-model",
+    "buffs": [
+      {
+        "source": {
+          "kind": "manual",
+          "label": "conformance"
+        },
+        "contribution": {
+          "type": "damage-zeroing",
+          "uses": 2,
+          "per": "model"
+        }
+      }
+    ],
+    "expected": {
+      "descriptions": [
+        "zero the damage of 2 attacks per model"
+      ],
+      "summary": "zero the damage of 2 attacks per model"
+    }
+  },
+  {
+    "caseId": "invulnerable-save",
+    "buffs": [
+      {
+        "source": {
+          "kind": "manual",
+          "label": "conformance"
+        },
+        "contribution": {
+          "type": "invulnerable-save",
+          "threshold": 4
+        }
+      }
+    ],
+    "expected": {
+      "descriptions": [
+        "4+ invuln"
+      ],
+      "summary": "4+ invuln"
+    }
+  },
+  {
+    "caseId": "crit-threshold",
+    "buffs": [
+      {
+        "source": {
+          "kind": "manual",
+          "label": "conformance"
+        },
+        "contribution": {
+          "type": "crit-threshold",
+          "roll": "hit",
+          "value": 5
+        }
+      }
+    ],
+    "expected": {
+      "descriptions": [
+        "critical hit on 5+"
+      ],
+      "summary": "critical hit on 5+"
+    }
+  },
+  {
+    "caseId": "ignore-modifiers",
+    "buffs": [
+      {
+        "source": {
+          "kind": "manual",
+          "label": "conformance"
+        },
+        "contribution": {
+          "type": "ignore-modifiers",
+          "roll": "wound"
+        }
+      }
+    ],
+    "expected": {
+      "descriptions": [
+        "ignore wound modifiers"
+      ],
+      "summary": "ignore wound modifiers"
+    }
+  },
+  {
+    "caseId": "skill-mod",
+    "buffs": [
+      {
+        "source": {
+          "kind": "manual",
+          "label": "conformance"
+        },
+        "contribution": {
+          "type": "skill-mod",
+          "stat": "BS",
+          "value": 1
+        }
+      }
+    ],
+    "expected": {
+      "descriptions": [
+        "BS improved by 1"
+      ],
+      "summary": "BS improved by 1"
+    }
+  },
+  {
+    "caseId": "save-characteristic",
+    "buffs": [
+      {
+        "source": {
+          "kind": "manual",
+          "label": "conformance"
+        },
+        "contribution": {
+          "type": "save-characteristic",
+          "value": 3
+        }
+      }
+    ],
+    "expected": {
+      "descriptions": [
+        "3+ save"
+      ],
+      "summary": "3+ save"
+    }
+  },
+  {
+    "caseId": "save-improve",
+    "buffs": [
+      {
+        "source": {
+          "kind": "manual",
+          "label": "conformance"
+        },
+        "contribution": {
+          "type": "save-improve",
+          "value": 1,
+          "best": 3
+        }
+      }
+    ],
+    "expected": {
+      "descriptions": [
+        "Save improved by 1 (no better than 3+)"
+      ],
+      "summary": "Save improved by 1 (no better than 3+)"
+    }
+  },
+  {
+    "caseId": "stat-set-ap",
+    "buffs": [
+      {
+        "source": {
+          "kind": "manual",
+          "label": "conformance"
+        },
+        "contribution": {
+          "type": "stat-set",
+          "stat": "AP",
+          "value": -2
+        }
+      }
+    ],
+    "expected": {
+      "descriptions": [
+        "AP set to -2"
+      ],
+      "summary": "AP set to -2"
+    }
+  },
+  {
+    "caseId": "stat-set-damage",
+    "buffs": [
+      {
+        "source": {
+          "kind": "manual",
+          "label": "conformance"
+        },
+        "contribution": {
+          "type": "stat-set",
+          "stat": "D",
+          "value": 3
+        }
+      }
+    ],
+    "expected": {
+      "descriptions": [
+        "Damage set to 3"
+      ],
+      "summary": "Damage set to 3"
+    }
+  },
+  {
+    "caseId": "mortal-wounds-on-roll-one-success",
+    "buffs": [
+      {
+        "source": {
+          "kind": "manual",
+          "label": "conformance"
+        },
+        "contribution": {
+          "type": "mortal-wounds-on-roll",
+          "roll": "wound",
+          "outcome": "success",
+          "count": 1
+        }
+      }
+    ],
+    "expected": {
+      "descriptions": [
+        "1 mortal wound per wound"
+      ],
+      "summary": "1 mortal wound per wound"
+    }
+  },
+  {
+    "caseId": "mortal-wounds-on-roll-fractional-critical",
+    "buffs": [
+      {
+        "source": {
+          "kind": "manual",
+          "label": "conformance"
+        },
+        "contribution": {
+          "type": "mortal-wounds-on-roll",
+          "roll": "hit",
+          "outcome": "critical",
+          "count": 0.5
+        }
+      }
+    ],
+    "expected": {
+      "descriptions": [
+        "0.5 mortal wounds per critical hit"
+      ],
+      "summary": "0.5 mortal wounds per critical hit"
+    }
+  },
+  {
+    "caseId": "empty",
+    "buffs": [],
+    "expected": {
+      "descriptions": [],
+      "summary": ""
+    }
+  },
+  {
+    "caseId": "keeps-order",
+    "buffs": [
+      {
+        "source": {
+          "kind": "manual",
+          "label": "conformance"
+        },
+        "contribution": {
+          "type": "wound-mod",
+          "value": 1
+        }
+      },
+      {
+        "source": {
+          "kind": "manual",
+          "label": "conformance"
+        },
+        "contribution": {
+          "type": "reroll",
+          "roll": "hit",
+          "subset": "all-failures"
+        }
+      },
+      {
+        "source": {
+          "kind": "manual",
+          "label": "conformance"
+        },
+        "contribution": {
+          "type": "extra-keyword",
+          "keywordRef": {
+            "keyword_id": "lethal-hits"
+          }
+        }
+      }
+    ],
+    "expected": {
+      "descriptions": [
+        "+1 to wound",
+        "re-roll failed hits",
+        "Lethal Hits"
+      ],
+      "summary": "+1 to wound, re-roll failed hits, Lethal Hits"
+    }
+  },
+  {
+    "caseId": "dedupes-identical",
+    "buffs": [
+      {
+        "source": {
+          "kind": "manual",
+          "label": "conformance"
+        },
+        "contribution": {
+          "type": "hit-mod",
+          "value": 1
+        }
+      },
+      {
+        "source": {
+          "kind": "manual",
+          "label": "conformance"
+        },
+        "contribution": {
+          "type": "hit-mod",
+          "value": 1
+        }
+      }
+    ],
+    "expected": {
+      "descriptions": [
+        "+1 to hit",
+        "+1 to hit"
+      ],
+      "summary": "+1 to hit"
+    }
+  },
+  {
+    "caseId": "dedupes-by-description",
+    "buffs": [
+      {
+        "source": {
+          "kind": "manual",
+          "label": "conformance"
+        },
+        "contribution": {
+          "type": "feel-no-pain",
+          "threshold": 5
+        }
+      },
+      {
+        "source": {
+          "kind": "manual",
+          "label": "conformance"
+        },
+        "contribution": {
+          "type": "invulnerable-save",
+          "threshold": 4
+        }
+      },
+      {
+        "source": {
+          "kind": "manual",
+          "label": "conformance"
+        },
+        "contribution": {
+          "type": "feel-no-pain",
+          "threshold": 5,
+          "scope": "all"
+        }
+      },
+      {
+        "source": {
+          "kind": "manual",
+          "label": "conformance"
+        },
+        "contribution": {
+          "type": "invulnerable-save",
+          "threshold": 4
+        }
+      }
+    ],
+    "expected": {
+      "descriptions": [
+        "feel no pain 5+",
+        "4+ invuln",
+        "feel no pain 5+",
+        "4+ invuln"
+      ],
+      "summary": "feel no pain 5+, 4+ invuln"
+    }
+  },
+  {
+    "caseId": "distinct-values-stay",
+    "buffs": [
+      {
+        "source": {
+          "kind": "manual",
+          "label": "conformance"
+        },
+        "contribution": {
+          "type": "hit-mod",
+          "value": 1
+        }
+      },
+      {
+        "source": {
+          "kind": "manual",
+          "label": "conformance"
+        },
+        "contribution": {
+          "type": "hit-mod",
+          "value": -1
+        }
+      },
+      {
+        "source": {
+          "kind": "manual",
+          "label": "conformance"
+        },
+        "contribution": {
+          "type": "ap-mod",
+          "value": -1
+        }
+      }
+    ],
+    "expected": {
+      "descriptions": [
+        "+1 to hit",
+        "-1 to hit",
+        "AP -1"
+      ],
+      "summary": "+1 to hit, -1 to hit, AP -1"
+    }
+  }
+]

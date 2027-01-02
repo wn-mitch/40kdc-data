@@ -12,8 +12,10 @@ from wh40kdc.cruncher import (
     attribute_stages,
     buffs_from_keyword,
     crunch,
+    describe_contribution,
     effect_to_buffs,
     resolve_buffs,
+    summarize_buffs,
 )
 from wh40kdc.data import (
     Collection,
@@ -75,6 +77,7 @@ __all__ = [
     "decode_share_token",
     "describe_ability",
     "describe_condition",
+    "describe_contribution",
     "describe_scoring_card",
     "effect_to_buffs",
     "encode_share_token",
@@ -93,6 +96,7 @@ __all__ = [
     "resolve_layout",
     "score_turn",
     "share_registry_version",
+    "summarize_buffs",
     "try_import_roster",
     "unit_matches_applies_to",
     "validate_loadout",

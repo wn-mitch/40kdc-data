@@ -2905,25 +2905,34 @@ func applyApplicability(buff map[string]any, applicability map[string]any) map[s
 	return out
 }
 
+// labelForBuffs is a lever's fallback label: its buffs' effects in player terms, each once.
 func labelForBuffs(buffs []any) string {
+	if s := SummarizeBuffs(buffs); s != "" {
+		return s
+	}
+	return "buff"
+}
+
+// SummarizeBuffs says what a list of buffs does, in player terms ("+1 to wound, re-roll hit"):
+// each distinct contribution's description once, in order, joined with ", ". Empty for no buffs.
+func SummarizeBuffs(buffs []any) string {
 	seen := map[string]bool{}
 	var parts []string
 	for _, bAny := range buffs {
 		b, _ := asMap(bAny)
 		c, _ := getMap(b, "contribution")
-		p := describeContribution(c)
+		p := DescribeContribution(c)
 		if !seen[p] {
 			seen[p] = true
 			parts = append(parts, p)
 		}
 	}
-	if len(parts) == 0 {
-		return "buff"
-	}
 	return strings.Join(parts, ", ")
 }
 
-func describeContribution(c map[string]any) string {
+// DescribeContribution renders one buff contribution in player terms: "+1 to hit",
+// "Lethal Hits", "5+ invuln".
+func DescribeContribution(c map[string]any) string {
 	switch getStr(c, "type") {
 	case "extra-keyword":
 		ref, _ := getMap(c, "keywordRef")
@@ -2951,6 +2960,9 @@ func describeContribution(c map[string]any) string {
 	case "ap-mod":
 		return "AP " + numStr(c["value"])
 	case "reroll":
+		if roll := getStr(c, "roll"); getStr(c, "subset") == "all-failures" && (roll == "hit" || roll == "wound" || roll == "save") {
+			return "re-roll failed " + roll + "s"
+		}
 		faces := map[string]string{"ones": " 1s", "ones-and-twos": " 1s and 2s"}[getStr(c, "subset")]
 		return "re-roll " + getStr(c, "roll") + faces
 	case "reroll-one":
@@ -2987,7 +2999,11 @@ func describeContribution(c map[string]any) string {
 	case "save-improve":
 		return "Save improved by " + numStr(c["value"]) + " (no better than " + numStr(c["best"]) + "+)"
 	case "stat-set":
-		return getStr(c, "stat") + " " + numStr(c["value"])
+		name := getStr(c, "stat")
+		if full, ok := map[string]string{"A": "Attacks", "S": "Strength", "D": "Damage"}[name]; ok {
+			name = full
+		}
+		return name + " set to " + numStr(c["value"])
 	case "mortal-wounds-on-roll":
 		plural := "s"
 		if n, _ := num(c["count"]); n == 1 {

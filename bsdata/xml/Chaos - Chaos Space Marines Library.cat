@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" name="Chaos - Chaos Space Marines Library" id="eb4a-ef06-cb2f-4c32" battleScribeVersion="2.03" gameSystemId="sys-352e-adc2-7639-d610" gameSystemRevision="10603" library="true" revision="10603">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" name="Chaos - Chaos Space Marines Library" id="eb4a-ef06-cb2f-4c32" battleScribeVersion="2.03" gameSystemId="sys-352e-adc2-7639-d610" gameSystemRevision="10604" library="true" revision="10604">
   <categoryEntries>
     <categoryEntry name="Abaddon The Despoiler" id="cb46-6836-8c31-aa88" hidden="false"/>
     <categoryEntry name="Abaddon the Despoiler" id="a86c-a6a7-50db-d628" hidden="false"/>
@@ -23857,7 +23857,7 @@ Applies to: WARPSMITH units.</characteristic>
     - The triggering unit's weapons gain [SUSTAINED HITS 1].</description>
     </rule>
     <rule name="Cults of the Dark Gods" id="9efe-45a1-aa81-2355" hidden="false">
-      <description>If your Army Faction is CHAOS SPACE MARINES, you can use this ability:
+      <description>If your Army Faction is CHAOS SPACE MARINES:
   - Your army can include friendly units with the KHORNE BERZERKERS, NOISE MARINES, PLAGUE MARINES or RUBRIC MARINES keyword.
   - Friendly units with the KHORNE BERZERKERS, NOISE MARINES, PLAGUE MARINES or RUBRIC MARINES keyword gain the HERETIC ASTARTES keyword, replacing their WORLD EATERS, THOUSAND SONS, DEATH GUARD and EMPEROR'S CHILDREN keywords.
   - Your army can include at most 250/500/750 (Incursion/Strike Force/Onslaught) points of friendly units with the KHORNE BERZERKERS, NOISE MARINES, PLAGUE MARINES or RUBRIC MARINES keyword.</description>

@@ -1,0 +1,29 @@
+Adeptus Custodes - My Dreadnaughts Bring All the Golden Boys to the Yard - [2000 pts]
+
+# ++ Army Roster ++ [2000 pts]
+## Configuration
+List Name: My Dreadnaughts Bring All the Golden Boys to the Yard
+Faction: Adeptus Custodes
+Battle Size: Strike Force (2000 Point limit)
+Detachment: Emperor's Chosen
+Detachment: Lions of the Emperor
+Detachment: Might of the Moritoi
+Force Disposition: Take And Hold
+
+## Battleline [2000 pts]
+Trajann Valoris [265 pts]: Warlord, Eagle's Scream, Watcher's Axe
+Allarus Custodians [270 pts]:
+• 2x Allarus Custodians: Balistus grenade launcher, Guardian Spear
+• 1x Allarus Custodians: Balistus grenade launcher, Guardian Spear, Vexilla
+Caladius Annihilator Grav-tank [250 pts]: Arachnus Blaze Carronade, Armoured hull, Twin Neutronium Cascade Projectors
+Contemptor-Galatus Dreadnought [250 pts]: Enhancement: Memento Moritoi, Warblade
+Contemptor-Galatus Dreadnought [220 pts]: Warblade
+Prosecutor Squad [45 pts]:
+• 4x Prosecutor: Boltgun, Gun Stock
+Telemon Heavy Dreadnought [310 pts]: Enhancement: Augury Uplink, Dual Caestus Fists, 2x Twin Neutronium Cascade Projectors, Spiculus bolt launcher
+Venatari with Verutum Lances [270 pts]:
+• 3x Venatari: Verutum Lance
+Witchseeker Squad [60 pts]:
+• 5x Witchseeker: Flamer, Gun Stock
+Witchseeker Squad [60 pts]:
+• 5x Witchseeker: Flamer, Gun Stock

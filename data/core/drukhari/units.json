@@ -460,7 +460,14 @@
       "power-from-pain-drukhari"
     ],
     "transport_capacity": {
-      "capacity": 6
+      "capacity": 6,
+      "keyword_restrictions": [
+        "Drukhari",
+        "Infantry"
+      ],
+      "exclusion_keywords": [
+        "Jump Pack"
+      ]
     },
     "game_version": {
       "edition": "11th",
@@ -770,7 +777,14 @@
       "power-from-pain-drukhari"
     ],
     "transport_capacity": {
-      "capacity": 11
+      "capacity": 11,
+      "keyword_restrictions": [
+        "Drukhari",
+        "Infantry"
+      ],
+      "exclusion_keywords": [
+        "Jump Pack"
+      ]
     },
     "game_version": {
       "edition": "11th",
@@ -1634,7 +1648,9 @@
         "Sv": 6,
         "invuln_sv": null,
         "Ld": 7,
-        "OC": 2
+        "OC": 2,
+        "invuln_sv_ranged": 6,
+        "invuln_sv_melee": 4
       }
     ],
     "points": [
@@ -2199,7 +2215,7 @@
         "T": 7,
         "W": 7,
         "Sv": 3,
-        "invuln_sv": null,
+        "invuln_sv": 6,
         "Ld": 7,
         "OC": 2
       }
@@ -2263,7 +2279,7 @@
         "T": 7,
         "W": 7,
         "Sv": 3,
-        "invuln_sv": null,
+        "invuln_sv": 6,
         "Ld": 7,
         "OC": 2
       }
@@ -2328,7 +2344,7 @@
         "T": 4,
         "W": 2,
         "Sv": 5,
-        "invuln_sv": null,
+        "invuln_sv": 6,
         "Ld": 7,
         "OC": 2
       }
@@ -2398,7 +2414,7 @@
         "T": 4,
         "W": 5,
         "Sv": 5,
-        "invuln_sv": null,
+        "invuln_sv": 6,
         "Ld": 7,
         "OC": 1
       }
@@ -2474,7 +2490,7 @@
         "T": 4,
         "W": 2,
         "Sv": 5,
-        "invuln_sv": null,
+        "invuln_sv": 6,
         "Ld": 7,
         "OC": 2
       }

@@ -18,7 +18,7 @@ import type { ContextFlags, ManualTarget, PhaseChoice, TargetMode } from "./stor
 export interface SalvoInputs {
   selectedUnitId: string | null;
   selectedFactionId: string | null;
-  selectedDetachmentId: string | null;
+  selectedDetachmentIds: string[];
   attachedUnitIds: string[];
   phase: PhaseChoice;
   selectedWeaponId: string | null;
@@ -60,7 +60,7 @@ export interface DebugSnapshot {
       unitId: string | null;
       unitName: string | null;
       factionId: string | null;
-      detachmentId: string | null;
+      detachmentIds: string[];
       attachedUnitIds: string[];
       attachedUnitNames: (string | null)[];
       phase: PhaseChoice;
@@ -126,7 +126,7 @@ export function buildDebugSnapshot(args: DebugSnapshotArgs): DebugSnapshot {
         unitId: salvo.selectedUnitId,
         unitName: unitName(salvo.selectedUnitId),
         factionId: salvo.selectedFactionId,
-        detachmentId: salvo.selectedDetachmentId,
+        detachmentIds: [...salvo.selectedDetachmentIds],
         attachedUnitIds: [...salvo.attachedUnitIds],
         attachedUnitNames: salvo.attachedUnitIds.map(unitName),
         phase: salvo.phase,

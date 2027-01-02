@@ -1194,7 +1194,11 @@
       "assault-vehicle-adeptus-custodes"
     ],
     "transport_capacity": {
-      "capacity": 12
+      "capacity": 12,
+      "keyword_restrictions": [
+        "Anathema Psykana",
+        "Infantry"
+      ]
     },
     "game_version": {
       "edition": "11th",
@@ -1890,7 +1894,14 @@
       "aegis-of-the-emperor-adeptus-custodes"
     ],
     "transport_capacity": {
-      "capacity": 8
+      "capacity": 8,
+      "keyword_restrictions": [
+        "Adeptus Custodes",
+        "Infantry"
+      ],
+      "exclusion_keywords": [
+        "Jump Pack"
+      ]
     },
     "game_version": {
       "edition": "11th",
@@ -2189,7 +2200,7 @@
         "T": 7,
         "W": 4,
         "Sv": 2,
-        "invuln_sv": null,
+        "invuln_sv": 4,
         "Ld": 6,
         "OC": 2
       }
@@ -2255,7 +2266,7 @@
         "T": 6,
         "W": 3,
         "Sv": 2,
-        "invuln_sv": null,
+        "invuln_sv": 4,
         "Ld": 6,
         "OC": 2
       }
@@ -2323,7 +2334,7 @@
         "T": 6,
         "W": 3,
         "Sv": 2,
-        "invuln_sv": null,
+        "invuln_sv": 4,
         "Ld": 6,
         "OC": 2
       }
@@ -2387,7 +2398,7 @@
         "T": 6,
         "W": 6,
         "Sv": 2,
-        "invuln_sv": null,
+        "invuln_sv": 4,
         "Ld": 6,
         "OC": 2
       }
@@ -2457,7 +2468,7 @@
         "T": 10,
         "W": 12,
         "Sv": 2,
-        "invuln_sv": null,
+        "invuln_sv": 5,
         "Ld": 5,
         "OC": 3
       }
@@ -2533,7 +2544,7 @@
         "T": 7,
         "W": 5,
         "Sv": 2,
-        "invuln_sv": null,
+        "invuln_sv": 4,
         "Ld": 5,
         "OC": 3
       }
@@ -2601,7 +2612,7 @@
         "T": 7,
         "W": 8,
         "Sv": 2,
-        "invuln_sv": null,
+        "invuln_sv": 4,
         "Ld": 5,
         "OC": 2
       }
@@ -2669,7 +2680,7 @@
         "T": 7,
         "W": 5,
         "Sv": 2,
-        "invuln_sv": null,
+        "invuln_sv": 4,
         "Ld": 5,
         "OC": 3
       }
@@ -2741,7 +2752,7 @@
         "T": 7,
         "W": 8,
         "Sv": 2,
-        "invuln_sv": null,
+        "invuln_sv": 4,
         "Ld": 5,
         "OC": 2
       }
@@ -2808,7 +2819,7 @@
         "T": 7,
         "W": 5,
         "Sv": 2,
-        "invuln_sv": null,
+        "invuln_sv": 4,
         "Ld": 5,
         "OC": 2
       }
@@ -2877,7 +2888,7 @@
         "T": 8,
         "W": 6,
         "Sv": 2,
-        "invuln_sv": null,
+        "invuln_sv": 4,
         "Ld": 5,
         "OC": 2
       }
@@ -2948,7 +2959,7 @@
         "T": 11,
         "W": 14,
         "Sv": 2,
-        "invuln_sv": null,
+        "invuln_sv": 5,
         "Ld": 5,
         "OC": 4
       }
@@ -3032,7 +3043,7 @@
         "T": 7,
         "W": 5,
         "Sv": 2,
-        "invuln_sv": null,
+        "invuln_sv": 4,
         "Ld": 5,
         "OC": 3
       }
@@ -3110,7 +3121,7 @@
         "T": 7,
         "W": 5,
         "Sv": 2,
-        "invuln_sv": null,
+        "invuln_sv": 4,
         "Ld": 5,
         "OC": 2
       }
@@ -3607,6 +3618,9 @@
     "faction_keywords": [
       "Adeptus Custodes"
     ],
+    "base_size_mm": {
+      "shape": "hull"
+    },
     "model_count": {
       "min": 1,
       "max": 1
@@ -3635,6 +3649,13 @@
       "armoured-tracks-venerable-land-raider",
       "godhammer-lascannon",
       "twin-heavy-bolter"
-    ]
+    ],
+    "transport_capacity": {
+      "capacity": 6,
+      "keyword_restrictions": [
+        "Adeptus Custodes",
+        "Infantry"
+      ]
+    }
   }
 ]

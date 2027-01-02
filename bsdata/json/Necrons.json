@@ -4,9 +4,9 @@
     "id": "b654-a18a-ea1-3bf2",
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-352e-adc2-7639-d610",
-    "gameSystemRevision": 10603,
+    "gameSystemRevision": 10604,
     "library": false,
-    "revision": 10603,
+    "revision": 10604,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -36077,7 +36077,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "When a model in this unit is destroyed, until the end of the phase, during the Fight phase, unless the triggering unit has fought this phase, roll one D6. On a 4+, leave that model on the battlefield; after the attacking unit has finished making its attacks, it can fight. Remove it after it has fought.",
+                    "$text": "When a model in this unit is destroyed, until the end of the phase, during the Fight phase, unless that model has fought this phase, roll one D6. On a 4+, leave that model on the battlefield; after the attacking unit has finished making its attacks, it can fight. Remove it after it has fought.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]

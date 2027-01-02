@@ -548,13 +548,41 @@ async function checkListRequirementRefs(root: string, result: ValidationResult):
   const detachmentsByFaction = new Map<string, Set<string>>();
   for (const file of (await glob("core/*/detachments.json", { cwd: root, absolute: true })).sort()) {
     if (basename(dirname(file)).startsWith("_")) continue;
-    let dets: Array<{ id?: string; faction_id?: string; keyword_limit_overrides?: Array<{ keywords?: string[] }> }>;
+    let dets: Array<{ id?: string; faction_id?: string; detachment_rule_ids?: string[]; keyword_limit_overrides?: Array<{ keywords?: string[] }> }>;
     try {
       dets = readArray(file);
     } catch {
       continue;
     }
+    // A detachment's own copy of an army rule (`<rule>-<detachment>-<faction>`) applies only in that
+    // detachment: without its `detachment_id` the resolver offers it in every detachment beside the
+    // army rule it copies.
+    let armyRules: Map<string, { detachment_id?: string | null; ability_type?: string }> = new Map();
+    try {
+      armyRules = new Map(
+        readArray<{ ability_id: string; detachment_id?: string | null; ability_type?: string }>(
+          resolve(root, "enrichment", basename(dirname(file)), "abilities.json"),
+        ).map((a) => [a.ability_id, a]),
+      );
+    } catch {
+      // No enrichment for this faction directory.
+    }
     dets.forEach((d, index) => {
+      const copies = (d.detachment_rule_ids ?? []).filter((id) => {
+        const rule = armyRules.get(id);
+        return id.endsWith(`-${d.id}-${d.faction_id}`) && rule?.ability_type === "faction" && rule.detachment_id !== d.id;
+      });
+      if (copies.length) {
+        result.failed++;
+        result.errors.push({
+          file,
+          index,
+          errors: copies.map((id) => ({
+            path: `/${index}/detachment_rule_ids`,
+            message: `detachment "${d.id}": its army rule copy "${id}" must carry detachment_id "${d.id}"`,
+          })),
+        });
+      }
       if (d.faction_id && d.id)
         (detachmentsByFaction.get(d.faction_id) ?? detachmentsByFaction.set(d.faction_id, new Set()).get(d.faction_id)!).add(d.id);
       const caps = capsByFaction.get(d.faction_id ?? "") ?? new Set<string>();

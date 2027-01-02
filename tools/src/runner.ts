@@ -57,6 +57,8 @@ import {
   allocate,
   attributeStages,
   crunch,
+  describeContribution,
+  summarizeBuffs,
   type Buff,
   type DamageZeroing,
   type EngineContext,
@@ -1420,6 +1422,18 @@ function handleMatchAppliesTo(args: unknown): RunnerResponse {
   return ok({ matchedIds });
 }
 
+function handleDescribeBuffs(args: unknown): RunnerResponse {
+  const buffs = typeof args === "object" && args !== null ? (args as { buffs?: unknown }).buffs : undefined;
+  if (!Array.isArray(buffs)) {
+    return err("INVALID_INPUT", { detail: "describe_buffs.buffs must be an array" });
+  }
+  const typed = buffs as Buff[];
+  return ok({
+    descriptions: typed.map((b) => describeContribution(b.contribution)),
+    summary: summarizeBuffs(typed),
+  });
+}
+
 // -----------------------------------------------------------------------------
 // Scoring engine ops. Awards are referenced by index into the card's `awards`
 // array (never serialized over the wire) so both impls reconstruct the same
@@ -1828,6 +1842,8 @@ export function dispatch(
       return handleTranslateEffect(req.args);
     case "match_applies_to":
       return handleMatchAppliesTo(req.args);
+    case "describe_buffs":
+      return handleDescribeBuffs(req.args);
     case "score_event":
       return handleScoreEvent(state, req.args);
     case "score_state":

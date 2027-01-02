@@ -5757,14 +5757,13 @@
     },
     "faction_id": "chaos-space-marines",
     "ability_type": "faction",
-    "behavior": "activated",
+    "behavior": "passive",
     "unit_ids": [
       "aranis-zarkan",
       "zarkans-daemonkin-cultist-mob",
       "zarkans-daemonkin-legionaries",
       "zarkans-daemonkin-possessed"
-    ],
-    "optional": true
+    ]
   },
   {
     "ability_id": "empyric-wellspring-chaos-space-marines",
@@ -12258,7 +12257,7 @@
                       {
                         "type": "happened",
                         "parameters": {
-                          "subject": "event-subject",
+                          "subject": "event-object",
                           "event": "selected",
                           "filter": {
                             "to": "fight"
@@ -12305,7 +12304,7 @@
                       {
                         "type": "happened",
                         "parameters": {
-                          "subject": "event-subject",
+                          "subject": "event-object",
                           "event": "selected",
                           "filter": {
                             "to": "fight"
@@ -13905,7 +13904,7 @@
                       {
                         "type": "happened",
                         "parameters": {
-                          "subject": "event-subject",
+                          "subject": "event-object",
                           "event": "selected",
                           "filter": {
                             "to": "fight"
@@ -13952,7 +13951,7 @@
                       {
                         "type": "happened",
                         "parameters": {
-                          "subject": "event-subject",
+                          "subject": "event-object",
                           "event": "selected",
                           "filter": {
                             "to": "fight"
@@ -16867,7 +16866,7 @@
               {
                 "type": "happened",
                 "parameters": {
-                  "subject": "event-subject",
+                  "subject": "event-object",
                   "event": "selected",
                   "filter": {
                     "to": "fight"

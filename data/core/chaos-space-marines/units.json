@@ -1318,7 +1318,25 @@
       "dark-pacts-chaos-space-marines"
     ],
     "transport_capacity": {
-      "capacity": 12
+      "capacity": 12,
+      "keyword_restrictions": [
+        "Heretic Astartes",
+        "Infantry"
+      ],
+      "exclusion_keywords": [
+        "Obliterators",
+        "Jump Pack"
+      ],
+      "space_costs": [
+        {
+          "keywords": [
+            "Possessed",
+            "Mutilators",
+            "Terminator"
+          ],
+          "spaces": 2
+        }
+      ]
     },
     "game_version": {
       "edition": "11th",
@@ -4954,8 +4972,16 @@
     ],
     "transport_capacity": {
       "capacity": 12,
+      "keyword_restrictions": [
+        "Heretic Astartes",
+        "Infantry"
+      ],
       "exclusion_keywords": [
-        "Jump Pack"
+        "Terminator",
+        "Jump Pack",
+        "Mutilators",
+        "Obliterators",
+        "Possessed"
       ]
     },
     "game_version": {
@@ -6171,7 +6197,7 @@
         "T": 4,
         "W": 4,
         "Sv": 3,
-        "invuln_sv": null,
+        "invuln_sv": 5,
         "Ld": 6,
         "OC": 1
       }
@@ -6384,7 +6410,7 @@
         "T": 6,
         "W": 3,
         "Sv": 3,
-        "invuln_sv": null,
+        "invuln_sv": 5,
         "Ld": 6,
         "OC": 1
       }

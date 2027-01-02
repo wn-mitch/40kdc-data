@@ -132,7 +132,7 @@
     const attacker = {
       unitId: selectedUnit.id,
       factionId: salvo.selectedFactionId,
-      detachmentId: salvo.selectedDetachmentId,
+      detachmentIds: salvo.selectedDetachmentIds,
       attachedUnitIds: salvo.attachedUnitIds,
       supportUnitIds: candidates.map((u) => u.id),
       modelCounts: salvo.memberModelCounts,
@@ -236,21 +236,38 @@
 </div>
 
 {#if detachments.length > 0}
-  <div class="row">
-    <label for="atk-detachment">Detachment</label>
-    <select
-      id="atk-detachment"
-      class="grow"
-      value={salvo.selectedDetachmentId ?? ""}
-      onchange={(e) => {
-        salvo.selectedDetachmentId = (e.currentTarget as HTMLSelectElement).value || null;
-      }}
-    >
-      <option value="">— none —</option>
-      {#each detachments as d (d.id)}
-        <option value={d.id}>{d.name}</option>
+  {@const chosen = salvo.selectedDetachmentIds.flatMap((id) => detachments.filter((d) => d.id === id))}
+  <div class="row detachments">
+    <span class="label" id="atk-detachment-label">
+      Detachments
+      <span class="dp-budget" class:over={salvo.detachmentPointsSpent > salvo.detachmentCap}>{salvo.detachmentPointsSpent}/{salvo.detachmentCap} DP</span>
+    </span>
+    <div class="grow det-list" role="group" aria-labelledby="atk-detachment-label">
+      {#each chosen as d (d.id)}
+        <span class="det-chip">
+          {d.name}
+          <span class="dp">{salvo.detachmentPoints(d.id)} DP</span>
+          <button class="remove" aria-label={`Remove ${d.name}`} onclick={() => salvo.setDetachment(d.id, false)}>×</button>
+        </span>
       {/each}
-    </select>
+      {#if detachments.some((d) => salvo.canAddDetachment(d.id))}
+      <select
+        id="atk-detachment"
+        aria-label="Add a detachment"
+        value=""
+        onchange={(e) => {
+          const select = e.currentTarget as HTMLSelectElement;
+          if (select.value) salvo.setDetachment(select.value, true);
+          select.value = "";
+        }}
+      >
+        <option value="">{chosen.length === 0 ? "Add a detachment…" : "Add another…"}</option>
+        {#each detachments.filter((d) => !salvo.selectedDetachmentIds.includes(d.id)) as d (d.id)}
+          <option value={d.id} disabled={!salvo.canAddDetachment(d.id)}>{d.name} · {salvo.detachmentPoints(d.id)} DP</option>
+        {/each}
+      </select>
+      {/if}
+    </div>
   </div>
 {/if}
 
@@ -360,14 +377,6 @@
   </details>
 {/if}
 
-<div class="row">
-  <span class="label" id="atk-phase-label">Phase</span>
-  <div class="tabs grow" role="group" aria-labelledby="atk-phase-label">
-    {#each PHASE_CHOICES as p (p)}
-      <button class:active={salvo.phase === p} aria-pressed={salvo.phase === p} onclick={() => (salvo.phase = p)}>{p}</button>
-    {/each}
-  </div>
-</div>
 
 {#if selectedUnit}
   {#if weapons.length === 0}
@@ -376,3 +385,37 @@
 {:else}
   <EmptyState>Pick a faction and unit, or import a roster above.</EmptyState>
 {/if}
+
+<style>
+  .det-list {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-1);
+  }
+  .det-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-1);
+    padding: 2px 2px 2px var(--space-2);
+    border: 1px solid var(--accent-dim);
+    border-radius: var(--radius-md);
+    background: var(--panel-2);
+    font-size: var(--text-xs);
+  }
+  .det-chip .dp {
+    color: var(--muted);
+    font-family: var(--font-mono);
+    font-size: var(--text-2xs);
+  }
+  .det-chip .remove {
+    border: 0;
+    background: transparent;
+    padding: 0 var(--space-1);
+    line-height: 1;
+    font-size: var(--text-sm, 14px);
+  }
+  .det-list select { flex: 1; min-width: 10em; }
+  .dp-budget { display: block; font-family: var(--font-mono); font-size: var(--text-2xs); color: var(--dim); }
+  .dp-budget.over { color: var(--danger); }
+</style>

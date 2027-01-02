@@ -4,9 +4,9 @@
     "id": "76cc-c059-558a-3e02",
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-352e-adc2-7639-d610",
-    "gameSystemRevision": 10603,
+    "gameSystemRevision": 10604,
     "library": true,
-    "revision": 10603,
+    "revision": 10604,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "categoryEntries": [
@@ -23576,7 +23576,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "When a model in this unit is destroyed, unless the triggering unit has fought this phase, do not remove that model yet; after the attacking unit has finished making its attacks, it can fight; then remove it.",
+                "$text": "When a model in this unit is destroyed, unless that model has fought this phase, do not remove that model yet; after the attacking unit has finished making its attacks, it can fight; then remove it.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]

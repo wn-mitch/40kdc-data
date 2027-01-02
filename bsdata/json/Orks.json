@@ -4,9 +4,9 @@
     "id": "a55f-b7b3-6c65-a05f",
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-352e-adc2-7639-d610",
-    "gameSystemRevision": 10603,
+    "gameSystemRevision": 10604,
     "library": false,
-    "revision": 10603,
+    "revision": 10604,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -5586,7 +5586,7 @@
                       },
                       {
                         "name": "InSv",
-                        "$text": "",
+                        "$text": "6+",
                         "typeId": "55a7-5b54-c60d-11dc"
                       },
                       {
@@ -5809,7 +5809,7 @@
                       },
                       {
                         "name": "InSv",
-                        "$text": "",
+                        "$text": "6+",
                         "typeId": "55a7-5b54-c60d-11dc"
                       },
                       {
@@ -10068,7 +10068,7 @@
               },
               {
                 "name": "InSv",
-                "$text": "6+",
+                "$text": "5+",
                 "typeId": "55a7-5b54-c60d-11dc"
               },
               {
@@ -15482,7 +15482,7 @@
               },
               {
                 "name": "InSv",
-                "$text": "",
+                "$text": "6+",
                 "typeId": "55a7-5b54-c60d-11dc"
               },
               {
@@ -21842,7 +21842,7 @@
                       },
                       {
                         "name": "InSv",
-                        "$text": "",
+                        "$text": "6+",
                         "typeId": "55a7-5b54-c60d-11dc"
                       },
                       {
@@ -22171,7 +22171,7 @@
                       },
                       {
                         "name": "InSv",
-                        "$text": "",
+                        "$text": "6+",
                         "typeId": "55a7-5b54-c60d-11dc"
                       },
                       {
@@ -23714,7 +23714,7 @@
               },
               {
                 "name": "InSv",
-                "$text": "",
+                "$text": "6+",
                 "typeId": "55a7-5b54-c60d-11dc"
               },
               {
@@ -25139,7 +25139,7 @@
               },
               {
                 "name": "InSv",
-                "$text": "",
+                "$text": "6+",
                 "typeId": "55a7-5b54-c60d-11dc"
               },
               {
@@ -28770,7 +28770,7 @@
               },
               {
                 "name": "InSv",
-                "$text": "",
+                "$text": "6+",
                 "typeId": "55a7-5b54-c60d-11dc"
               },
               {
@@ -31486,7 +31486,7 @@
               },
               {
                 "name": "InSv",
-                "$text": "",
+                "$text": "6+",
                 "typeId": "55a7-5b54-c60d-11dc"
               },
               {
@@ -32956,7 +32956,7 @@
                       },
                       {
                         "name": "InSv",
-                        "$text": "",
+                        "$text": "6+",
                         "typeId": "55a7-5b54-c60d-11dc"
                       },
                       {
@@ -33773,7 +33773,7 @@
                       },
                       {
                         "name": "InSv",
-                        "$text": "",
+                        "$text": "6+",
                         "typeId": "55a7-5b54-c60d-11dc"
                       },
                       {
@@ -34344,7 +34344,7 @@
                       },
                       {
                         "name": "InSv",
-                        "$text": "",
+                        "$text": "6+",
                         "typeId": "55a7-5b54-c60d-11dc"
                       },
                       {
@@ -34651,7 +34651,7 @@
               },
               {
                 "name": "Base",
-                "$text": "",
+                "$text": "Hull",
                 "typeId": "nr-base-size"
               }
             ]
@@ -36403,7 +36403,7 @@
               },
               {
                 "name": "Base",
-                "$text": "",
+                "$text": "Hull",
                 "typeId": "nr-base-size"
               }
             ]
@@ -38037,7 +38037,7 @@
                       },
                       {
                         "name": "Base",
-                        "$text": "",
+                        "$text": "Hull",
                         "typeId": "nr-base-size"
                       }
                     ]
@@ -40152,7 +40152,7 @@
               },
               {
                 "name": "Base",
-                "$text": "",
+                "$text": "Hull",
                 "typeId": "nr-base-size"
               }
             ]
@@ -48917,7 +48917,7 @@
               },
               {
                 "name": "Base",
-                "$text": "",
+                "$text": "Hull",
                 "typeId": "nr-base-size"
               }
             ]
@@ -51097,7 +51097,7 @@
               },
               {
                 "name": "Base",
-                "$text": "",
+                "$text": "Hull",
                 "typeId": "nr-base-size"
               }
             ]

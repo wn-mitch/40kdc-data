@@ -4,9 +4,9 @@
     "id": "7481-280e-b55e-7867",
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-352e-adc2-7639-d610",
-    "gameSystemRevision": 10603,
+    "gameSystemRevision": 10604,
     "library": true,
-    "revision": 10603,
+    "revision": 10604,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "categoryEntries": [
@@ -1231,7 +1231,7 @@
       {
         "name": "Titanic Support",
         "id": "a407-eff5-9a8c-b356",
-        "description": "You can use this ability: If every model in your army has the IMPERIUM keyword, your army can include at most 1 models from ADEPTUS TITANICUS units.",
+        "description": "If every model in your army has the IMPERIUM keyword, your army can include at most 1 models from ADEPTUS TITANICUS units.",
         "hidden": false
       },
       {
@@ -1249,7 +1249,7 @@
       {
         "name": "Titanic Support",
         "id": "b79e-850e-3289-356d",
-        "description": "You can use this ability: If every model in your army has the CHAOS keyword, your army can include at most 1 models from TITANICUS TRAITORIS units.",
+        "description": "If every model in your army has the CHAOS keyword, your army can include at most 1 models from TITANICUS TRAITORIS units.",
         "hidden": false
       },
       {

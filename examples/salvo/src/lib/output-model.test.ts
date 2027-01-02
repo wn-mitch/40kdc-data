@@ -76,13 +76,13 @@ describe("mortal wounds outside the attack", () => {
   it("reads a unit's charge mortal wounds with the unit's model count and keys them by moment", () => {
     const unit = ds.units.all.find((entry) => entry.raw.ability_ids?.some((ref) => (typeof ref === "string" ? ref : ref.id) === "krushin-impetus-orks"));
     expect(unit).toBeDefined();
-    const { sources, error } = memberMortalSources(ds, { unitId: unit!.id, factionId: unit!.raw.faction_id, detachmentId: null, attachedUnitIds: [], supportUnitIds: [] }, shooting);
+    const { sources, error } = memberMortalSources(ds, { unitId: unit!.id, factionId: unit!.raw.faction_id, detachmentIds: [], attachedUnitIds: [], supportUnitIds: [] }, shooting);
     expect(error).toBeUndefined();
     const krushin = sources.find((entry) => entry.abilityId === "krushin-impetus-orks");
     expect(krushin?.key).toBe(mortalSourceKey(krushin!));
     expect(krushin?.moment).toBe("move-ended:charge");
     // One die per model: the expectation grows with the unit's default model count.
-    const more = memberMortalSources(ds, { unitId: unit!.id, factionId: unit!.raw.faction_id, detachmentId: null, attachedUnitIds: [], supportUnitIds: [] }, { ...shooting, attackerModelCount: 100 });
+    const more = memberMortalSources(ds, { unitId: unit!.id, factionId: unit!.raw.faction_id, detachmentIds: [], attachedUnitIds: [], supportUnitIds: [] }, { ...shooting, attackerModelCount: 100 });
     expect(more.sources.find((entry) => entry.abilityId === "krushin-impetus-orks")!.expected).toBeGreaterThan(krushin!.expected);
     expect(more.unverified).not.toContain(krushin!.label);
   });
@@ -96,7 +96,7 @@ describe("mortal wounds outside the attack", () => {
         : ability) as never,
     });
     const unit = fixture.units.all.find((entry) => entry.raw.ability_ids?.some((ref) => (typeof ref === "string" ? ref : ref.id) === "krushin-impetus-orks"))!;
-    const { sources, unverified, error } = memberMortalSources(fixture, { unitId: unit.id, factionId: unit.raw.faction_id, detachmentId: null, attachedUnitIds: [], supportUnitIds: [] }, shooting);
+    const { sources, unverified, error } = memberMortalSources(fixture, { unitId: unit.id, factionId: unit.raw.faction_id, detachmentIds: [], attachedUnitIds: [], supportUnitIds: [] }, shooting);
     expect(error).toBeUndefined();
     expect(sources.some((entry) => entry.abilityId === "krushin-impetus-orks")).toBe(false);
     expect(unverified).toContain(fixture.abilities.getInFaction("krushin-impetus-orks", "orks")!.name);
@@ -104,7 +104,7 @@ describe("mortal wounds outside the attack", () => {
 });
 
 describe("the combined unit's ability rows", () => {
-  const berzerkers = { unitId: "khorne-berzerkers", factionId: "world-eaters", detachmentId: "berzerker-warband", attachedUnitIds: ["kharn-the-betrayer"], supportUnitIds: [] };
+  const berzerkers = { unitId: "khorne-berzerkers", factionId: "world-eaters", detachmentIds: ["berzerker-warband"], attachedUnitIds: ["kharn-the-betrayer"], supportUnitIds: [] };
   const perMember = memberLevers(ds, berzerkers, { phase: "fight", attackerCharged: true });
   const rows = leverRows(perMember);
   const row = (abilityId: string) => rows.filter((r) => r.lever.source.kind === "ability" && r.lever.source.abilityId === abilityId);
@@ -135,5 +135,21 @@ describe("the combined unit's ability rows", () => {
     // Sustained Hits is a different keyword: Warp Blades does not cover it.
     const sustained = MANUAL_BUFF_TOGGLES.find((t) => t.id === "sustained-hits")!.build();
     expect(coveringLever(sustained, levers, warpBlades)).toBeUndefined();
+  });
+});
+
+describe("an army of several detachments", () => {
+  const allarus = { unitId: "allarus-custodians", factionId: "adeptus-custodes", attachedUnitIds: [], supportUnitIds: [] };
+  const fight: EngineContext = { phase: "fight", attackerCharged: true, targetKeywords: ["monster"] };
+  const levers = (detachmentIds: string[]) => memberLevers(ds, { ...allarus, detachmentIds }, fight)[0]!.levers.buffs.map((lever) => lever.id);
+
+  it("offers every detachment's rules once, beside the army rule each reads", () => {
+    const both = levers(["emperors-chosen", "shadowkeepers"]);
+    // Each detachment's own rule reaches the unit; one alone offers only its own.
+    expect(both).toContain("magna-imperator-adeptus-custodes@selected:attack");
+    expect(both).toContain("grim-responsibility-shadowkeepers-adeptus-custodes@selected:fight");
+    expect(levers(["emperors-chosen"])).not.toContain("grim-responsibility-shadowkeepers-adeptus-custodes@selected:fight");
+    // The army rule both passes read is one lever, not one per detachment.
+    expect(both.filter((id) => id.startsWith("martial-katah-adeptus-custodes#"))).toEqual(["martial-katah-adeptus-custodes#rendax"]);
   });
 });

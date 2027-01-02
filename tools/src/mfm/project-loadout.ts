@@ -70,7 +70,7 @@ import {
 
 const DATA_CORE = CORE_DIR;
 
-interface UnitProfile {
+export interface UnitProfile {
   name: string;
   invuln_sv?: number | null;
   invuln_sv_ranged?: number | null;
@@ -118,9 +118,10 @@ const INVULN_MELEE_MODEL = /^this model has a (\d)\+ invulnerable save against m
  * Project the `invulnerable_save` rows of ONE datasheet into a static, whole-unit
  * invulnerable-save shape (issue #87). Structured scoped columns win first and
  * coexist with an unconditional save; otherwise the closed footnote set above
- * narrows a `save` to one attack scope. The value is ALWAYS the parsed
- * save/rangedSave/meleeSave column — a footnote `<N>+` is only an equality guard,
- * never a value source. Universal rows disagreeing on any output field throw.
+ * narrows a `save` to one attack scope. A footnote `<N>+` equal to the save only
+ * narrows it; a better `<N>+` ("5+, and 4+ against melee attacks") keeps the save
+ * unconditional and adds N for that scope. A worse `<N>+` is a warning and the row
+ * is left unprojected. Universal rows disagreeing on any output field throw.
  * Coverage remains partial because model-specific rows and mechanics outside the
  * schema's unconditional/ranged/melee fields cannot be projected losslessly.
  */
@@ -181,16 +182,24 @@ export function projectInvulnerableSave(rows: readonly unknown[]): InvulnerableS
     } else if (INVULN_MELEE_PLAIN.test(rules)) {
       meleeSv = combine(meleeSv, saveVal, "melee");
     } else if (rangedN) {
-      if (Number(rangedN[1]) !== saveVal) {
-        warnings.push(`ranged footnote ${rangedN[1]}+ disagrees with save ${saveVal}+; row left unprojected`);
-      } else {
+      const footnote = Number(rangedN[1]);
+      if (footnote === saveVal) {
         rangedSv = combine(rangedSv, saveVal, "ranged");
+      } else if (footnote < saveVal) {
+        invulnSv = combine(invulnSv, saveVal, "unconditional");
+        rangedSv = combine(rangedSv, footnote, "ranged");
+      } else {
+        warnings.push(`ranged footnote ${footnote}+ is worse than save ${saveVal}+; row left unprojected`);
       }
     } else if (meleeN) {
-      if (Number(meleeN[1]) !== saveVal) {
-        warnings.push(`melee footnote ${meleeN[1]}+ disagrees with save ${saveVal}+; row left unprojected`);
-      } else {
+      const footnote = Number(meleeN[1]);
+      if (footnote === saveVal) {
         meleeSv = combine(meleeSv, saveVal, "melee");
+      } else if (footnote < saveVal) {
+        invulnSv = combine(invulnSv, saveVal, "unconditional");
+        meleeSv = combine(meleeSv, footnote, "melee");
+      } else {
+        warnings.push(`melee footnote ${footnote}+ is worse than save ${saveVal}+; row left unprojected`);
       }
     } else {
       // Unrecognized / ability-governed prose: the save stays unconditional.
@@ -216,7 +225,7 @@ function invulnSummary(projection: InvulnerableSaveProjection): string {
  * scoped-only source clears the stale phantom all-attack save); an absent scoped
  * value deletes its key rather than serializing null.
  */
-function syncInvulnProfile(profile: UnitProfile, projection: InvulnerableSaveProjection): void {
+export function syncInvulnProfile(profile: UnitProfile, projection: InvulnerableSaveProjection): void {
   profile.invuln_sv = projection.invuln_sv;
   if (projection.invuln_sv_ranged != null) profile.invuln_sv_ranged = projection.invuln_sv_ranged;
   else delete profile.invuln_sv_ranged;

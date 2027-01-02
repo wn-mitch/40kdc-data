@@ -582,7 +582,11 @@
       "assigned-agents-agents-of-the-imperium"
     ],
     "transport_capacity": {
-      "capacity": 6
+      "capacity": 6,
+      "keyword_restrictions": [
+        "Ordo Hereticus",
+        "Infantry"
+      ]
     },
     "game_version": {
       "edition": "11th",
@@ -1325,7 +1329,15 @@
       "assigned-agents-agents-of-the-imperium"
     ],
     "transport_capacity": {
-      "capacity": 12
+      "capacity": 12,
+      "keyword_restrictions": [
+        "Agents of the Imperium",
+        "Infantry"
+      ],
+      "exclusion_keywords": [
+        "Terminator",
+        "Officio Assassinorum"
+      ]
     },
     "game_version": {
       "edition": "11th",
@@ -2602,7 +2614,11 @@
       }
     ],
     "transport_capacity": {
-      "capacity": 12
+      "capacity": 12,
+      "keyword_restrictions": [
+        "Deathwatch",
+        "Infantry"
+      ]
     },
     "game_version": {
       "edition": "11th",
@@ -2914,7 +2930,7 @@
         "T": 4,
         "W": 4,
         "Sv": 6,
-        "invuln_sv": null,
+        "invuln_sv": 4,
         "Ld": 6,
         "OC": 1
       }
@@ -3117,7 +3133,7 @@
         "T": 3,
         "W": 3,
         "Sv": 6,
-        "invuln_sv": null,
+        "invuln_sv": 4,
         "Ld": 7,
         "OC": 1
       }

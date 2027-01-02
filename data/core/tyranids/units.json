@@ -4544,7 +4544,7 @@
         "T": 5,
         "W": 3,
         "Sv": 4,
-        "invuln_sv": null,
+        "invuln_sv": 6,
         "Ld": 8,
         "OC": 1
       }

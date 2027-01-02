@@ -85,6 +85,7 @@ expected value, then add a properly-named case under `conformance/<area>/`.
 | `scoring-translation` | `translate_scoring` | structural |
 | `effect-translation` | `translate_effect` | structural |
 | `applies-to` | `match_applies_to` | structural |
+| `describe-buffs` | `describe_buffs` | structural |
 | `scoring` | `score_event`, `score_state`, `wtc_result` | structural |
 | `terrain-resolver` | `resolve_terrain` | floats |
 | `terrain-keystones` | `keystones` | floats |

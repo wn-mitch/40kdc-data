@@ -583,7 +583,7 @@
       "witchseeker-squad"
     ],
     "ability_type": "unit",
-    "behavior": "activated",
+    "behavior": "passive",
     "faction_id": "adeptus-custodes"
   },
   {
@@ -1117,7 +1117,7 @@
       }
     },
     "scope": {
-      "duration": "phase"
+      "duration": "turn"
     },
     "unit_ids": [
       "orion-assault-dropship"
@@ -2669,7 +2669,7 @@
       }
     },
     "scope": {
-      "duration": "phase"
+      "duration": "turn"
     },
     "applies_to": {
       "all_of": [
@@ -5551,7 +5551,7 @@
       "tristraen-of-the-gilded-blades"
     ],
     "faction_id": "adeptus-custodes",
-    "detachment_id": null,
+    "detachment_id": "tristraens-gilded-blades",
     "ability_type": "faction",
     "effect": {
       "type": "sequence",
@@ -6008,7 +6008,13 @@
       "duration": "permanent"
     },
     "behavior": "reactive",
-    "source_digest": "054df9398739fb193589f8bba052dd74b4aee8e77779f763c04bfe0961bad22b"
+    "source_digest": "054df9398739fb193589f8bba052dd74b4aee8e77779f763c04bfe0961bad22b",
+    "interactions": [
+      {
+        "ability_ref": "martial-katah-adeptus-custodes",
+        "type": "replaces"
+      }
+    ]
   },
   {
     "ability_id": "master-of-katahs-adeptus-custodes",
@@ -6710,7 +6716,7 @@
     "scope": {
       "duration": "permanent"
     },
-    "behavior": "activated",
+    "behavior": "passive",
     "source_digest": "7d0d26a42dba754dd1230860eee671fd6e7559cdacb2105e664c0a91bc0e8151"
   },
   {
@@ -7691,7 +7697,7 @@
       }
     },
     "scope": {
-      "duration": "phase"
+      "duration": "turn"
     },
     "behavior": "reactive",
     "trigger": {
@@ -9509,7 +9515,7 @@
       }
     },
     "scope": {
-      "duration": "phase"
+      "duration": "turn"
     },
     "behavior": "reactive",
     "trigger": {
@@ -9693,7 +9699,7 @@
       }
     },
     "scope": {
-      "duration": "phase"
+      "duration": "turn"
     },
     "behavior": "reactive",
     "trigger": {
@@ -9760,7 +9766,7 @@
       }
     },
     "scope": {
-      "duration": "phase"
+      "duration": "turn"
     },
     "behavior": "reactive",
     "trigger": {

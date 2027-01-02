@@ -461,6 +461,21 @@ def iter_applies_to_cases(corpus: Path) -> Iterator[Case]:
         )
 
 
+def iter_describe_buffs_cases(corpus: Path) -> Iterator[Case]:
+    path = corpus / "describe-buffs" / "cases.json"
+    cases = json.loads(path.read_text(encoding="utf-8"))
+    for entry in cases:
+        # Each buff's contribution described in player terms, plus the deduped
+        # comma-joined summary lever labels fall back to. Exact strings.
+        yield Case(
+            area="describe-buffs",
+            case_id=f"describe-buffs/{entry['caseId']}",
+            op="describe_buffs",
+            args={"buffs": entry["buffs"]},
+            compare_mode="struct",
+        )
+
+
 def iter_scoring_cases(corpus: Path) -> Iterator[Case]:
     path = corpus / "scoring" / "cases.json"
     cases = json.loads(path.read_text(encoding="utf-8"))
@@ -574,6 +589,7 @@ AREA_ITERATORS: dict[str, Any] = {
     "scoring-translation": iter_scoring_translation_cases,
     "effect-translation": iter_effect_translation_cases,
     "applies-to": iter_applies_to_cases,
+    "describe-buffs": iter_describe_buffs_cases,
     "scoring": iter_scoring_cases,
     "terrain-resolver": iter_terrain_resolver_cases,
     "terrain-keystones": iter_terrain_keystones_cases,
@@ -706,6 +722,7 @@ def run_corpus(
         "scoring-translation": ["translate_scoring"],
         "effect-translation": ["translate_effect"],
         "applies-to": ["match_applies_to"],
+        "describe-buffs": ["describe_buffs"],
         # A runner without a validator answers UNKNOWN_OP and the area skips.
         "validator": ["validate"],
         # These areas weren't in needed_ops historically because every shipped

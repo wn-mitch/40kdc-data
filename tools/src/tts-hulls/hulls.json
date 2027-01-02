@@ -139,9 +139,43 @@
       "rot_x_deg": 0,
       "rot_z_deg": 0,
       "units": [
-        "orks/battlewagon"
+        "orks/battlewagon",
+        "orks/lifta-wagon"
       ],
       "note": "The consensus mesh has an open deck that projects as a U."
+    },
+    {
+      "id": "big-trakk",
+      "name": "Big Trakk",
+      "tts_nickname": "Big Trakk w/ Kannon",
+      "mesh_sha256": "564ce53ee217b7c05f0bf5c0e2f686a3588e641673cc793845cd1b25358d4b89",
+      "parts": [
+        {
+          "mesh_sha256": "6ffe42accdee80ecba0753daf98eced38e614c75442f5eee10a009e777710919",
+          "position": [
+            -0.03304503,
+            0.408185273,
+            0.1584187
+          ],
+          "rotation": [
+            0.000102086917,
+            -0.000444466161,
+            0.000567452167
+          ],
+          "scale": [
+            0.8125002,
+            0.812500238,
+            0.812500238
+          ]
+        }
+      ],
+      "scale": 0.8,
+      "rot_x_deg": 0,
+      "rot_z_deg": 0,
+      "units": [
+        "orks/big-trakk"
+      ],
+      "note": "The supa-kannon variant differs only in a longer barrel."
     },
     {
       "id": "bossbunka",
@@ -186,6 +220,19 @@
       "units": [
         "adepta-sororitas/castigator"
       ]
+    },
+    {
+      "id": "cerberus",
+      "name": "Cerberus",
+      "tts_nickname": "Cerberus",
+      "mesh_sha256": "d05e095d1d56965ebf88ebbce76b561248816284c6627e39162d91bdf1ae0749",
+      "scale": 0.525,
+      "rot_x_deg": 0,
+      "rot_z_deg": 0,
+      "units": [
+        "adeptus-astartes/cerberus"
+      ],
+      "note": "The only available mesh, from a mod that scales this chassis 14% larger than the consensus Typhon; pinned at the Typhon scale so the shared hull matches."
     },
     {
       "id": "chaos-rhino",
@@ -274,6 +321,18 @@
       "rot_z_deg": 0,
       "units": [
         "adepta-sororitas/exorcist"
+      ]
+    },
+    {
+      "id": "falchion",
+      "name": "Falchion",
+      "tts_nickname": "Falchion",
+      "mesh_sha256": "b586f6ffebf8e3172f6e3c714c9b75dccdf01db1a622de3731d1b9980d9728af",
+      "scale": 1.55,
+      "rot_x_deg": 0,
+      "rot_z_deg": 0,
+      "units": [
+        "adeptus-astartes/falchion"
       ]
     },
     {
@@ -925,6 +984,42 @@
       ]
     },
     {
+      "id": "grot-mega-tank",
+      "name": "Grot Mega-tank",
+      "tts_nickname": "Grot Mega-Tank (11/11)",
+      "mesh_sha256": "1f33f3ef15b2ecf2564b1a21e44f6b427697573e5aa6ceab86573684f47461b2",
+      "scale": 1,
+      "rot_x_deg": 0,
+      "rot_z_deg": 0,
+      "units": [
+        "orks/grot-mega-tank"
+      ]
+    },
+    {
+      "id": "grot-tank",
+      "name": "Grot Tank",
+      "tts_nickname": "Grot Tank (4/4)",
+      "mesh_sha256": "23dfc9287030743d8a5211ee9eaef42d33806fc98a49bc65a56380392da56fea",
+      "scale": 1,
+      "rot_x_deg": 0,
+      "rot_z_deg": 0,
+      "units": [
+        "orks/grot-tanks"
+      ]
+    },
+    {
+      "id": "hammerfall-bunker",
+      "name": "Hammerfall Bunker",
+      "tts_nickname": "Hammerfall Bunker w/Heavy Bolters",
+      "mesh_sha256": "08136f1dd41e101cef50a31b56ee5569c0e9283af26506a2d7b21d7c9058cccf",
+      "scale": 1,
+      "rot_x_deg": 0,
+      "rot_z_deg": 0,
+      "units": [
+        "adeptus-astartes/hammerfall-bunker"
+      ]
+    },
+    {
       "id": "hekaton",
       "name": "Hekaton Land Fortress",
       "tts_nickname": "Hekaton Land Fortress - Cyclic Ion Cannon",
@@ -1042,6 +1137,31 @@
       ]
     },
     {
+      "id": "kill-tank",
+      "name": "Kill Tank",
+      "tts_nickname": "Kill Tank (24/24)",
+      "mesh_sha256": "44c9bf1f0856409df1f9a942aaf79a2fbbf29267e44f32781ce9889df9f544c5",
+      "scale": 1,
+      "rot_x_deg": 0,
+      "rot_z_deg": 0,
+      "units": [
+        "orks/kill-tank"
+      ],
+      "note": "The other mesh differs only in a longer main gun."
+    },
+    {
+      "id": "kratos",
+      "name": "Kratos",
+      "tts_nickname": "Kratos with volkite",
+      "mesh_sha256": "136fda5e003be8724697866abee3672e2876cfe8bc0ae52eca7454fa8a4ce788",
+      "scale": 1.1,
+      "rot_x_deg": 0,
+      "rot_z_deg": 0,
+      "units": [
+        "adeptus-astartes/kratos"
+      ]
+    },
+    {
       "id": "land-raider",
       "name": "Land Raider",
       "tts_nickname": "Blood Angels Land Raider",
@@ -1076,7 +1196,9 @@
         "death-guard/chaos-land-raider",
         "emperors-children/chaos-land-raider",
         "thousand-sons/chaos-land-raider",
-        "world-eaters/chaos-land-raider"
+        "world-eaters/chaos-land-raider",
+        "adeptus-astartes/land-raider-excelsior",
+        "adeptus-custodes/venerable-land-raider"
       ]
     },
     {
@@ -1226,6 +1348,19 @@
       "units": [
         "astra-militarum/manticore"
       ]
+    },
+    {
+      "id": "mastodon",
+      "name": "Mastodon",
+      "tts_nickname": "Mastodon",
+      "mesh_sha256": "949613733a5233464215f84d6ceaad00bdb395ff35e7a07fc219985bc42a7f6c",
+      "scale": 0.55,
+      "rot_x_deg": 0,
+      "rot_z_deg": 0,
+      "units": [
+        "adeptus-astartes/mastodon"
+      ],
+      "note": "The chapter-coloured copies of this mesh sit at 0.375, smaller than a Land Raider. The plain Mastodon entry places it at 0.55 with only its height squashed, which agrees with the other Mastodon mesh to 4% in length."
     },
     {
       "id": "mek-gun",
@@ -1420,7 +1555,21 @@
         "thousand-sons/chaos-predator-annihilator",
         "thousand-sons/chaos-predator-destructor",
         "world-eaters/chaos-predator-annihilator",
-        "world-eaters/chaos-predator-destructor"
+        "world-eaters/chaos-predator-destructor",
+        "adeptus-astartes/predator-annihilator",
+        "adeptus-astartes/predator-destructor"
+      ]
+    },
+    {
+      "id": "rapier-carrier",
+      "name": "Rapier Carrier",
+      "tts_nickname": "Rapier Carrier",
+      "mesh_sha256": "76c079c66f0bc3c1606e7d95077292f0a0833d87f60f0d1a05ab531775334770",
+      "scale": 1,
+      "rot_x_deg": 0,
+      "rot_z_deg": 0,
+      "units": [
+        "adeptus-astartes/rapier-carrier"
       ]
     },
     {
@@ -1432,7 +1581,9 @@
       "rot_x_deg": 0,
       "rot_z_deg": 0,
       "units": [
-        "grey-knights/razorback"
+        "grey-knights/razorback",
+        "adeptus-astartes/razorback",
+        "adeptus-astartes/relic-razorback"
       ]
     },
     {
@@ -1460,7 +1611,8 @@
         "grey-knights/rhino",
         "agents-of-the-imperium/imperial-rhino",
         "adeptus-custodes/anathema-psykana-rhino",
-        "adepta-sororitas/sororitas-rhino"
+        "adepta-sororitas/sororitas-rhino",
+        "adeptus-astartes/rhino-primaris"
       ]
     },
     {
@@ -1647,6 +1799,18 @@
       ]
     },
     {
+      "id": "sicaran",
+      "name": "Sicaran",
+      "tts_nickname": "Sicaran Battle Tank",
+      "mesh_sha256": "1d91542c087d05fba8cec242468d7b3c52d0b3ea37cf9ad6b2fb4e794a940b6c",
+      "scale": 1.6,
+      "rot_x_deg": 0,
+      "rot_z_deg": 0,
+      "units": [
+        "adeptus-astartes/sicaran"
+      ]
+    },
+    {
       "id": "skorpius",
       "name": "Skorpius",
       "tts_nickname": "Dunerider",
@@ -1700,6 +1864,31 @@
       "note": "The mesh includes a 0.75 in display base, dropped. The other Stompa mesh is under half the height."
     },
     {
+      "id": "tarantula-air-defence-battery",
+      "name": "Tarantula Air Defence Battery",
+      "tts_nickname": "4/4 Tarantula Air Defence Battery - Air Defence Missiles",
+      "mesh_sha256": "f051a7802685c0103e650570bab4a7668abe4930df0f8e9e3b66a421b9897cb4",
+      "scale": 1,
+      "rot_x_deg": 0,
+      "rot_z_deg": 0,
+      "units": [
+        "adeptus-astartes/tarantula-air-defence-battery"
+      ]
+    },
+    {
+      "id": "tarantula-sentry-gun",
+      "name": "Tarantula Sentry Gun",
+      "tts_nickname": "4/4 Tarantula Sentry Gun - Twin Lascannon",
+      "mesh_sha256": "ecf0a74341960ba5ed70181c1004a614f7344d7a56b8ccc3965a0250d8c04db8",
+      "scale": 1,
+      "rot_x_deg": 0,
+      "rot_z_deg": 0,
+      "units": [
+        "adeptus-astartes/tarantula-sentry-battery"
+      ],
+      "note": "The twin lascannon and twin assault cannon meshes agree; the lascannon is the one the datasheet can take."
+    },
+    {
       "id": "taurox",
       "name": "Taurox",
       "tts_nickname": "Taurox Prime",
@@ -1710,6 +1899,18 @@
       "units": [
         "astra-militarum/taurox",
         "astra-militarum/taurox-prime"
+      ]
+    },
+    {
+      "id": "terrax-pattern-termite",
+      "name": "Terrax-pattern Termite",
+      "tts_nickname": "Terrax-Pattern Termite Assault Drill",
+      "mesh_sha256": "3e70b8988b44ebfabeaff88268775ca1e0fca0768ddbc205ecaa3b6dc3940574",
+      "scale": 1,
+      "rot_x_deg": 0,
+      "rot_z_deg": 360,
+      "units": [
+        "adeptus-astartes/terrax-pattern-termite"
       ]
     },
     {
@@ -1817,6 +2018,19 @@
       ]
     },
     {
+      "id": "typhon",
+      "name": "Typhon",
+      "tts_nickname": "Hellforged Typhon Heavy Siege Tank",
+      "mesh_sha256": "b8422c4a3b32ec7630f872f68cfa9bcb3aafb6280572545883bf96dc5900d9e3",
+      "scale": 0.525,
+      "rot_x_deg": 0,
+      "rot_z_deg": 0,
+      "units": [
+        "adeptus-astartes/typhon"
+      ],
+      "note": "Two sponson variants of one mesh agree; a third mod scales the chassis 14% larger."
+    },
+    {
       "id": "vindicator",
       "name": "Vindicator",
       "tts_nickname": "Vindicator",
@@ -1826,7 +2040,40 @@
       "rot_z_deg": 0,
       "units": [
         "chaos-space-marines/chaos-vindicator",
-        "thousand-sons/chaos-vindicator"
+        "thousand-sons/chaos-vindicator",
+        "adeptus-astartes/vindicator"
+      ]
+    },
+    {
+      "id": "whirlwind",
+      "name": "Whirlwind",
+      "tts_nickname": "Salamanders Whirlwind",
+      "mesh_sha256": "21360900bd092aef1375f7f607982541b81b972e9eee5cd959821cea767843dd",
+      "parts": [
+        {
+          "mesh_sha256": "a553f5d6d804e2e4fd872b3c0a5698f4b2f203d6d5d7933620c0d4b42ec60c6e",
+          "position": [
+            -1.43883927e-09,
+            -0.004331827,
+            -5.010574e-10
+          ],
+          "rotation": [
+            3.628137e-06,
+            -1.20510513e-12,
+            1.65056827e-05
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        }
+      ],
+      "scale": 1,
+      "rot_x_deg": 0,
+      "rot_z_deg": 0,
+      "units": [
+        "adeptus-astartes/whirlwind"
       ]
     },
     {
@@ -1846,6 +2093,10 @@
     {
       "unit": "astra-militarum/aegis-defence-line",
       "reason": "A set of separate wall sections the player arranges, not one footprint; the only TTS mesh is a single small wall at another scale."
+    },
+    {
+      "unit": "orks/mekboy-workshop",
+      "reason": "Six separate scenery pieces the player arranges, not one footprint."
     },
     {
       "unit": "tau-empire/tidewall-gunrig",

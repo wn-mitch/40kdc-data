@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" name="Imperium - Imperial Knights - Library" id="1b6d-dc06-5db9-c7d1" battleScribeVersion="2.03" gameSystemId="sys-352e-adc2-7639-d610" gameSystemRevision="10603" library="true" revision="10603">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" name="Imperium - Imperial Knights - Library" id="1b6d-dc06-5db9-c7d1" battleScribeVersion="2.03" gameSystemId="sys-352e-adc2-7639-d610" gameSystemRevision="10604" library="true" revision="10604">
   <categoryEntries>
     <categoryEntry name="Acastus" id="5435-37bb-d231-df11" hidden="false"/>
     <categoryEntry name="Acastus Knight Asterius" id="94bd-f269-cf9f-f9f1" hidden="false"/>
@@ -3782,7 +3782,7 @@ This unit's Heroic Intervention ability has no limit on its number of uses, and 
             <characteristic name="W" typeId="750a-a2ec-90d3-21fe">14</characteristic>
             <characteristic name="LD" typeId="58d2-b879-49c7-43bc">7+</characteristic>
             <characteristic name="OC" typeId="bef7-942a-1a23-59f8">6</characteristic>
-            <characteristic name="InSv" typeId="55a7-5b54-c60d-11dc">5+</characteristic>
+            <characteristic name="InSv" typeId="55a7-5b54-c60d-11dc"></characteristic>
             <characteristic name="Base" typeId="nr-base-size">100mm</characteristic>
           </characteristics>
         </profile>
@@ -8771,7 +8771,7 @@ When this model moves through terrain over 4" tall:
     - On 2-6: Nothing happens.</description>
     </rule>
     <rule name="Freeblades" id="23c7-ce00-8ab2-6f48" hidden="false">
-      <description>If every model in your army has the IMPERIUM keyword, you can use this ability:
+      <description>If every model in your army has the IMPERIUM keyword:
   Choose one of the following:
     - Your army can include at most 1 models from TITANIC IMPERIAL KNIGHTS units.
     - Your army can include at most 3 models from ARMIGER units.

@@ -40,6 +40,8 @@ export type ListUnit = {
   keywordOverrides: Record<string, string[]>;
   /** The list's detachment for this unit: the one its or its leader's Enhancement comes from, else the first of its faction. */
   detachmentId: string | null;
+  /** Every detachment the list fields, this unit's first: the unit attacks with all of their rules. */
+  detachmentIds: string[];
   /** The defending unit's own Enhancement and wargear, as the target pane reads a list unit. */
   enhancementId: string | null;
   wargear: Record<string, number> | null;
@@ -124,6 +126,7 @@ export function listUnits(ds: Dataset, roster: Roster): ListUnit[] {
       keywordOverrides: Object.fromEntries(members.flatMap((member) => (member.entry.keyword_overrides?.length ? [[member.view.id, [...member.entry.keyword_overrides]]] : []))),
       enhancements: Object.fromEntries(members.flatMap((member) => (member.entry.enhancement?.id ? [[member.view.id, member.entry.enhancement.id]] : []))),
       detachmentId: build.detachmentId,
+      detachmentIds: [...new Set([...(build.detachmentId ? [build.detachmentId] : []), ...rosterDetachmentIds(roster)])],
       enhancementId: build.enhancementId,
       wargear: build.wargear,
       leaderId: leader?.view.id ?? null,
@@ -185,7 +188,7 @@ export function attackerSpec(unit: ListUnit, isEnabled: (lever: StackableBuff) =
   return {
     unitId: unit.unitId,
     factionId: unit.factionId,
-    detachmentId: unit.detachmentId,
+    detachmentIds: unit.detachmentIds,
     attachedUnitIds: unit.attachedUnitIds,
     supportUnitIds: [],
     modelCounts: unit.modelCounts,
@@ -294,7 +297,7 @@ export function gridCell(ds: Dataset, attacker: ListUnit, defender: ListUnit, co
       const enhancement = ds.enhancements.get(enhancementId);
       const bearer = ds.units.getInFaction(bearerId, attacker.factionId) ?? ds.units.getAny(bearerId);
       if (!enhancement || !bearer) return [];
-      const why = enhancement.detachment_id !== attacker.detachmentId
+      const why = !attacker.detachmentIds.includes(enhancement.detachment_id)
         ? "is from another detachment"
         : canTakeEnhancement(ds, enhancement, bearer, attacker.keywordOverrides[bearerId]) ? null : "is one it cannot take";
       return why ? [`${bearer.name}: its Enhancement ${enhancement.name} ${why}, so it is not applied`] : [];
@@ -367,4 +370,9 @@ export function gridsToMarkdown(grids: readonly Grid[], metric: GridMetric): str
     `| --- | ${grid.defenders.map(() => "---:").join(" | ")} |`,
     ...grid.attackers.map((unit, row) => `| ${mdField(unit.label)} | ${grid.cells[row]!.map((cell) => cellText(cell, metric)).join(" | ")} |`),
   ].join("\n")).join("\n\n") + "\n";
+}
+
+/** The resolved detachments of an imported list, in list order. */
+export function rosterDetachmentIds(roster: Roster): string[] {
+  return roster.detachments.flatMap((detachment) => (detachment.ref.resolved && detachment.ref.id ? [detachment.ref.id] : []));
 }

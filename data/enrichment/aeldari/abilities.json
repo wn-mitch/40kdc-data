@@ -7035,7 +7035,7 @@
             {
               "type": "happened",
               "parameters": {
-                "subject": "event-subject",
+                "subject": "event-object",
                 "event": "selected",
                 "filter": {
                   "to": "fight"
@@ -7058,7 +7058,10 @@
     "faction_id": "aeldari",
     "trigger": {
       "event": "model-destroyed",
-      "object": "model-in-this-unit"
+      "object": "model-in-this-unit",
+      "filter": {
+        "attack_type": "melee"
+      }
     }
   },
   {
@@ -12618,7 +12621,7 @@
     "scope": {
       "duration": "permanent"
     },
-    "behavior": "activated",
+    "behavior": "passive",
     "source_digest": "5d3d7c94548efc07b734b7c11a145eefeed4383d8e9c6a84ed9933a852b126be"
   },
   {
@@ -13783,7 +13786,7 @@
               {
                 "type": "happened",
                 "parameters": {
-                  "subject": "event-subject",
+                  "subject": "event-object",
                   "event": "selected",
                   "filter": {
                     "to": "fight"
@@ -15230,7 +15233,7 @@
             {
               "type": "happened",
               "parameters": {
-                "subject": "event-subject",
+                "subject": "event-object",
                 "event": "selected",
                 "filter": {
                   "to": "fight"

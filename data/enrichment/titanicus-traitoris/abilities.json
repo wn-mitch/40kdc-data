@@ -43,10 +43,9 @@
     },
     "unit_ids": [],
     "ability_type": "faction",
-    "behavior": "activated",
+    "behavior": "passive",
     "faction_id": "titanicus-traitoris",
     "community_notes": "[APPROX] Army-construction rule: an army whose models all have the CHAOS keyword can include one TITANICUS TRAITORIS model whatever its Army Faction. Modelled by the allied-rule pool in data/core/allies.json; unmodelled in the DSL by design.",
-    "optional": true,
     "source_digest": "9418c45b59f3850e466f3f29ed938a750e6812bda9bfb04638492bedf63297c7"
   },
   {

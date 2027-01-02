@@ -70,7 +70,19 @@
       }
     ],
     "transport_capacity": {
-      "capacity": 14
+      "capacity": 14,
+      "keyword_restrictions": [
+        "Grey Knights",
+        "Infantry"
+      ],
+      "space_costs": [
+        {
+          "keywords": [
+            "Terminator"
+          ],
+          "spaces": 2
+        }
+      ]
     },
     "game_version": {
       "edition": "11th",
@@ -273,7 +285,19 @@
       }
     ],
     "transport_capacity": {
-      "capacity": 16
+      "capacity": 16,
+      "keyword_restrictions": [
+        "Grey Knights",
+        "Infantry"
+      ],
+      "space_costs": [
+        {
+          "keywords": [
+            "Terminator"
+          ],
+          "spaces": 2
+        }
+      ]
     },
     "game_version": {
       "edition": "11th",
@@ -441,7 +465,14 @@
       }
     ],
     "transport_capacity": {
-      "capacity": 6
+      "capacity": 6,
+      "keyword_restrictions": [
+        "Grey Knights",
+        "Infantry"
+      ],
+      "exclusion_keywords": [
+        "Terminator"
+      ]
     },
     "game_version": {
       "edition": "11th",
@@ -745,7 +776,19 @@
       }
     ],
     "transport_capacity": {
-      "capacity": 30
+      "capacity": 30,
+      "keyword_restrictions": [
+        "Grey Knights",
+        "Infantry"
+      ],
+      "space_costs": [
+        {
+          "keywords": [
+            "Terminator"
+          ],
+          "spaces": 2
+        }
+      ]
     },
     "game_version": {
       "edition": "11th",
@@ -835,7 +878,14 @@
       }
     ],
     "transport_capacity": {
-      "capacity": 12
+      "capacity": 12,
+      "keyword_restrictions": [
+        "Grey Knights",
+        "Infantry"
+      ],
+      "exclusion_keywords": [
+        "Terminator"
+      ]
     },
     "game_version": {
       "edition": "11th",
@@ -2019,7 +2069,19 @@
       }
     ],
     "transport_capacity": {
-      "capacity": 12
+      "capacity": 12,
+      "keyword_restrictions": [
+        "Grey Knights",
+        "Infantry"
+      ],
+      "space_costs": [
+        {
+          "keywords": [
+            "Terminator"
+          ],
+          "spaces": 2
+        }
+      ]
     },
     "game_version": {
       "edition": "11th",
@@ -2418,7 +2480,7 @@
         "T": 5,
         "W": 3,
         "Sv": 2,
-        "invuln_sv": null,
+        "invuln_sv": 4,
         "Ld": 6,
         "OC": 2
       }
@@ -2629,7 +2691,7 @@
         "T": 4,
         "W": 5,
         "Sv": 2,
-        "invuln_sv": null,
+        "invuln_sv": 4,
         "Ld": 6,
         "OC": 1
       }

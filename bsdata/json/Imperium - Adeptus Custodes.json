@@ -4,9 +4,9 @@
     "id": "1f19-6509-d906-ca10",
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-352e-adc2-7639-d610",
-    "gameSystemRevision": 10603,
+    "gameSystemRevision": 10604,
     "library": false,
-    "revision": 10603,
+    "revision": 10604,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -9696,7 +9696,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "When a friendly ADEPTUS CUSTODES unit embarked within this unit is selected to make a Disembark move using the Tactical Disembarkation rules, during your Movement phase, until the end of the phase, that unit is eligible to declare a charge even if it Advanced this turn.",
+                "$text": "When a friendly ADEPTUS CUSTODES unit embarked within this unit is selected to make a Disembark move using the Tactical Disembarkation rules, during your Movement phase, until the end of the turn, that unit is eligible to declare a charge even if it Advanced this turn.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -17695,7 +17695,7 @@
                       },
                       {
                         "name": "InSv",
-                        "$text": "",
+                        "$text": "4+",
                         "typeId": "55a7-5b54-c60d-11dc"
                       },
                       {
@@ -18177,7 +18177,7 @@
               },
               {
                 "name": "InSv",
-                "$text": "",
+                "$text": "5+",
                 "typeId": "55a7-5b54-c60d-11dc"
               },
               {
@@ -18797,7 +18797,7 @@
                       },
                       {
                         "name": "InSv",
-                        "$text": "",
+                        "$text": "4+",
                         "typeId": "55a7-5b54-c60d-11dc"
                       },
                       {
@@ -19367,7 +19367,7 @@
                       },
                       {
                         "name": "InSv",
-                        "$text": "",
+                        "$text": "4+",
                         "typeId": "55a7-5b54-c60d-11dc"
                       },
                       {
@@ -22067,7 +22067,7 @@
               },
               {
                 "name": "Base",
-                "$text": "",
+                "$text": "Hull",
                 "typeId": "nr-base-size"
               }
             ]
@@ -31798,7 +31798,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "At the start of your Charge phase, until the end of the phase, select one friendly ADEPTUS CUSTODES INFANTRY unit within 6\" of this model. That unit is eligible to declare a charge even if it Advanced this turn.",
+                    "$text": "At the start of your Charge phase, until the end of the turn, select one friendly ADEPTUS CUSTODES INFANTRY unit within 6\" of this model. That unit is eligible to declare a charge even if it Advanced this turn.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]

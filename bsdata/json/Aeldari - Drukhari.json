@@ -4,9 +4,9 @@
     "id": "38de-521f-1ce0-44a0",
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-352e-adc2-7639-d610",
-    "gameSystemRevision": 10603,
+    "gameSystemRevision": 10604,
     "library": false,
-    "revision": 10603,
+    "revision": 10604,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -13046,7 +13046,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "At the start of the Fight phase, you can use this ability:\n  - Spend 1 Pain token.\n  - This unit is Empowered.\nWhen a model in this unit is destroyed, while this unit is Empowered, unless the triggering unit has fought this phase, roll one D6. On a 2+, leave that model on the battlefield; after the attacking unit has finished making its attacks, it can fight. Remove it after it has fought.",
+                "$text": "At the start of the Fight phase, you can use this ability:\n  - Spend 1 Pain token.\n  - This unit is Empowered.\nWhen a model in this unit is destroyed in melee, while this unit is Empowered, unless that model has fought this phase, roll one D6. On a 2+, leave that model on the battlefield; after the attacking unit has finished making its attacks, it can fight. Remove it after it has fought.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -19656,7 +19656,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "At the start of your Charge phase, you can use this ability, until the end of the phase:\n  - Spend 1 Pain token.\n  - This unit is Empowered.\n  - While this unit is Empowered:\n    - This unit is eligible to declare a charge in a turn in which it Advanced.\n    - This unit is eligible to declare a charge in a turn in which it Fell Back.",
+                "$text": "At the start of your Charge phase, you can use this ability, until the end of the turn:\n  - Spend 1 Pain token.\n  - This unit is Empowered.\n  - While this unit is Empowered:\n    - This unit is eligible to declare a charge in a turn in which it Advanced.\n    - This unit is eligible to declare a charge in a turn in which it Fell Back.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]

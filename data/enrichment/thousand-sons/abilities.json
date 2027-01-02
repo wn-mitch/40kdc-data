@@ -5019,7 +5019,7 @@
       }
     },
     "scope": {
-      "duration": "phase"
+      "duration": "turn"
     },
     "applies_to": {
       "all_of": [
@@ -5590,7 +5590,7 @@
                       {
                         "type": "happened",
                         "parameters": {
-                          "subject": "event-subject",
+                          "subject": "event-object",
                           "event": "selected",
                           "filter": {
                             "to": "fight"
@@ -5639,7 +5639,7 @@
                       {
                         "type": "happened",
                         "parameters": {
-                          "subject": "event-subject",
+                          "subject": "event-object",
                           "event": "selected",
                           "filter": {
                             "to": "fight"

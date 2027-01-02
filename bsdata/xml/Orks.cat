@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" name="Xenos - Orks" id="a55f-b7b3-6c65-a05f" battleScribeVersion="2.03" gameSystemId="sys-352e-adc2-7639-d610" gameSystemRevision="10603" library="false" revision="10603">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" name="Xenos - Orks" id="a55f-b7b3-6c65-a05f" battleScribeVersion="2.03" gameSystemId="sys-352e-adc2-7639-d610" gameSystemRevision="10604" library="false" revision="10604">
   <categoryEntries>
     <categoryEntry name="Aircraft" id="3b39-0b54-c074-59b5" hidden="false"/>
     <categoryEntry name="Bannernob" id="25e0-82e0-8ebb-b19f" hidden="false"/>
@@ -1339,7 +1339,7 @@ While this unit is riled up, ranged weapons equipped by models in this unit gain
                     <characteristic name="W" typeId="750a-a2ec-90d3-21fe">4</characteristic>
                     <characteristic name="LD" typeId="58d2-b879-49c7-43bc">7+</characteristic>
                     <characteristic name="OC" typeId="bef7-942a-1a23-59f8">2</characteristic>
-                    <characteristic name="InSv" typeId="55a7-5b54-c60d-11dc"></characteristic>
+                    <characteristic name="InSv" typeId="55a7-5b54-c60d-11dc">6+</characteristic>
                     <characteristic name="Base" typeId="nr-base-size">42x75mm</characteristic>
                   </characteristics>
                 </profile>
@@ -1400,7 +1400,7 @@ While this unit is riled up, ranged weapons equipped by models in this unit gain
                     <characteristic name="W" typeId="750a-a2ec-90d3-21fe">3</characteristic>
                     <characteristic name="LD" typeId="58d2-b879-49c7-43bc">7+</characteristic>
                     <characteristic name="OC" typeId="bef7-942a-1a23-59f8">2</characteristic>
-                    <characteristic name="InSv" typeId="55a7-5b54-c60d-11dc"></characteristic>
+                    <characteristic name="InSv" typeId="55a7-5b54-c60d-11dc">6+</characteristic>
                     <characteristic name="Base" typeId="nr-base-size">42x75mm</characteristic>
                   </characteristics>
                 </profile>
@@ -2514,7 +2514,7 @@ While this unit is riled up, ranged weapons equipped by models in this unit gain
             <characteristic name="W" typeId="750a-a2ec-90d3-21fe">30</characteristic>
             <characteristic name="LD" typeId="58d2-b879-49c7-43bc">6+</characteristic>
             <characteristic name="OC" typeId="bef7-942a-1a23-59f8">12</characteristic>
-            <characteristic name="InSv" typeId="55a7-5b54-c60d-11dc">6+</characteristic>
+            <characteristic name="InSv" typeId="55a7-5b54-c60d-11dc">5+</characteristic>
             <characteristic name="Base" typeId="nr-base-size">Hull</characteristic>
           </characteristics>
         </profile>
@@ -3972,7 +3972,7 @@ While this unit is riled up, ranged weapons equipped by models in this unit gain
             <characteristic name="W" typeId="750a-a2ec-90d3-21fe">4</characteristic>
             <characteristic name="LD" typeId="58d2-b879-49c7-43bc">7+</characteristic>
             <characteristic name="OC" typeId="bef7-942a-1a23-59f8">1</characteristic>
-            <characteristic name="InSv" typeId="55a7-5b54-c60d-11dc"></characteristic>
+            <characteristic name="InSv" typeId="55a7-5b54-c60d-11dc">6+</characteristic>
             <characteristic name="Base" typeId="nr-base-size">40mm</characteristic>
           </characteristics>
         </profile>
@@ -5714,7 +5714,7 @@ While this unit is riled up, ranged weapons equipped by models in this unit gain
                     <characteristic name="W" typeId="750a-a2ec-90d3-21fe">1</characteristic>
                     <characteristic name="LD" typeId="58d2-b879-49c7-43bc">7+</characteristic>
                     <characteristic name="OC" typeId="bef7-942a-1a23-59f8">2</characteristic>
-                    <characteristic name="InSv" typeId="55a7-5b54-c60d-11dc"></characteristic>
+                    <characteristic name="InSv" typeId="55a7-5b54-c60d-11dc">6+</characteristic>
                     <characteristic name="Base" typeId="nr-base-size">32mm</characteristic>
                   </characteristics>
                 </profile>
@@ -5809,7 +5809,7 @@ While this unit is riled up, ranged weapons equipped by models in this unit gain
                     <characteristic name="W" typeId="750a-a2ec-90d3-21fe">3</characteristic>
                     <characteristic name="LD" typeId="58d2-b879-49c7-43bc">7+</characteristic>
                     <characteristic name="OC" typeId="bef7-942a-1a23-59f8">2</characteristic>
-                    <characteristic name="InSv" typeId="55a7-5b54-c60d-11dc"></characteristic>
+                    <characteristic name="InSv" typeId="55a7-5b54-c60d-11dc">6+</characteristic>
                     <characteristic name="Base" typeId="nr-base-size">32mm</characteristic>
                   </characteristics>
                 </profile>
@@ -6192,7 +6192,7 @@ While this unit is riled up, ranged weapons equipped by models in this unit gain
             <characteristic name="W" typeId="750a-a2ec-90d3-21fe">5</characteristic>
             <characteristic name="LD" typeId="58d2-b879-49c7-43bc">7+</characteristic>
             <characteristic name="OC" typeId="bef7-942a-1a23-59f8">1</characteristic>
-            <characteristic name="InSv" typeId="55a7-5b54-c60d-11dc"></characteristic>
+            <characteristic name="InSv" typeId="55a7-5b54-c60d-11dc">6+</characteristic>
             <characteristic name="Base" typeId="nr-base-size">50mm</characteristic>
           </characteristics>
         </profile>
@@ -6587,7 +6587,7 @@ While this unit is riled up, ranged weapons equipped by models in this unit gain
             <characteristic name="W" typeId="750a-a2ec-90d3-21fe">16</characteristic>
             <characteristic name="LD" typeId="58d2-b879-49c7-43bc">7+</characteristic>
             <characteristic name="OC" typeId="bef7-942a-1a23-59f8">5</characteristic>
-            <characteristic name="InSv" typeId="55a7-5b54-c60d-11dc"></characteristic>
+            <characteristic name="InSv" typeId="55a7-5b54-c60d-11dc">6+</characteristic>
             <characteristic name="Base" typeId="nr-base-size">109x170mm</characteristic>
           </characteristics>
         </profile>
@@ -7523,7 +7523,7 @@ While this unit is riled up, ranged weapons equipped by models in this unit gain
             <characteristic name="W" typeId="750a-a2ec-90d3-21fe">16</characteristic>
             <characteristic name="LD" typeId="58d2-b879-49c7-43bc">7+</characteristic>
             <characteristic name="OC" typeId="bef7-942a-1a23-59f8">5</characteristic>
-            <characteristic name="InSv" typeId="55a7-5b54-c60d-11dc"></characteristic>
+            <characteristic name="InSv" typeId="55a7-5b54-c60d-11dc">6+</characteristic>
             <characteristic name="Base" typeId="nr-base-size">109x170mm</characteristic>
           </characteristics>
         </profile>
@@ -8259,7 +8259,7 @@ While this unit is riled up, ranged weapons equipped by models in this unit gain
             <characteristic name="W" typeId="750a-a2ec-90d3-21fe">16</characteristic>
             <characteristic name="LD" typeId="58d2-b879-49c7-43bc">7+</characteristic>
             <characteristic name="OC" typeId="bef7-942a-1a23-59f8">5</characteristic>
-            <characteristic name="InSv" typeId="55a7-5b54-c60d-11dc"></characteristic>
+            <characteristic name="InSv" typeId="55a7-5b54-c60d-11dc">6+</characteristic>
             <characteristic name="Base" typeId="nr-base-size"></characteristic>
           </characteristics>
         </profile>
@@ -8708,7 +8708,7 @@ Ranged weapons equipped by models in this unit gain [IGNORES COVER].</characteri
                     <characteristic name="W" typeId="750a-a2ec-90d3-21fe">9</characteristic>
                     <characteristic name="LD" typeId="58d2-b879-49c7-43bc">7+</characteristic>
                     <characteristic name="OC" typeId="bef7-942a-1a23-59f8">3</characteristic>
-                    <characteristic name="InSv" typeId="55a7-5b54-c60d-11dc"></characteristic>
+                    <characteristic name="InSv" typeId="55a7-5b54-c60d-11dc">6+</characteristic>
                     <characteristic name="Base" typeId="nr-base-size">150mm</characteristic>
                   </characteristics>
                 </profile>
@@ -8945,7 +8945,7 @@ Ranged weapons equipped by models in this unit gain [IGNORES COVER].</characteri
                     <characteristic name="W" typeId="750a-a2ec-90d3-21fe">9</characteristic>
                     <characteristic name="LD" typeId="58d2-b879-49c7-43bc">7+</characteristic>
                     <characteristic name="OC" typeId="bef7-942a-1a23-59f8">3</characteristic>
-                    <characteristic name="InSv" typeId="55a7-5b54-c60d-11dc"></characteristic>
+                    <characteristic name="InSv" typeId="55a7-5b54-c60d-11dc">6+</characteristic>
                     <characteristic name="Base" typeId="nr-base-size">150mm</characteristic>
                   </characteristics>
                 </profile>
@@ -9122,7 +9122,7 @@ Ranged weapons equipped by models in this unit gain [IGNORES COVER].</characteri
                     <characteristic name="W" typeId="750a-a2ec-90d3-21fe">7</characteristic>
                     <characteristic name="LD" typeId="58d2-b879-49c7-43bc">7+</characteristic>
                     <characteristic name="OC" typeId="bef7-942a-1a23-59f8">3</characteristic>
-                    <characteristic name="InSv" typeId="55a7-5b54-c60d-11dc"></characteristic>
+                    <characteristic name="InSv" typeId="55a7-5b54-c60d-11dc">6+</characteristic>
                     <characteristic name="Base" typeId="nr-base-size"></characteristic>
                   </characteristics>
                 </profile>
@@ -9205,7 +9205,7 @@ Ranged weapons equipped by models in this unit gain [IGNORES COVER].</characteri
             <characteristic name="LD" typeId="58d2-b879-49c7-43bc">7+</characteristic>
             <characteristic name="OC" typeId="bef7-942a-1a23-59f8">3</characteristic>
             <characteristic name="InSv" typeId="55a7-5b54-c60d-11dc">6+</characteristic>
-            <characteristic name="Base" typeId="nr-base-size"></characteristic>
+            <characteristic name="Base" typeId="nr-base-size">Hull</characteristic>
           </characteristics>
         </profile>
         <profile name="Damaged" id="a203-a667-9824-5a60" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
@@ -9704,7 +9704,7 @@ Ranged weapons equipped by models in this unit gain [IGNORES COVER].</characteri
             <characteristic name="LD" typeId="58d2-b879-49c7-43bc">8+</characteristic>
             <characteristic name="OC" typeId="bef7-942a-1a23-59f8">4</characteristic>
             <characteristic name="InSv" typeId="55a7-5b54-c60d-11dc"></characteristic>
-            <characteristic name="Base" typeId="nr-base-size"></characteristic>
+            <characteristic name="Base" typeId="nr-base-size">Hull</characteristic>
           </characteristics>
         </profile>
         <profile name="Bizarrely Resilient" id="539b-be42-5a50-2599" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
@@ -10172,7 +10172,7 @@ Ranged weapons equipped by models in this unit gain [IGNORES COVER].</characteri
                     <characteristic name="LD" typeId="58d2-b879-49c7-43bc">8+</characteristic>
                     <characteristic name="OC" typeId="bef7-942a-1a23-59f8">2</characteristic>
                     <characteristic name="InSv" typeId="55a7-5b54-c60d-11dc"></characteristic>
-                    <characteristic name="Base" typeId="nr-base-size"></characteristic>
+                    <characteristic name="Base" typeId="nr-base-size">Hull</characteristic>
                   </characteristics>
                 </profile>
               </profiles>
@@ -10747,7 +10747,7 @@ Ranged weapons equipped by models in this unit gain [IGNORES COVER].</characteri
             <characteristic name="LD" typeId="58d2-b879-49c7-43bc">6+</characteristic>
             <characteristic name="OC" typeId="bef7-942a-1a23-59f8">10</characteristic>
             <characteristic name="InSv" typeId="55a7-5b54-c60d-11dc"></characteristic>
-            <characteristic name="Base" typeId="nr-base-size"></characteristic>
+            <characteristic name="Base" typeId="nr-base-size">Hull</characteristic>
           </characteristics>
         </profile>
         <profile name="Da Biggest Boom" id="474c-5050-8e3c-9e4d" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
@@ -12944,7 +12944,7 @@ Ranged weapons equipped by models in this unit gain [IGNORES COVER].</characteri
             <characteristic name="LD" typeId="58d2-b879-49c7-43bc">7+</characteristic>
             <characteristic name="OC" typeId="bef7-942a-1a23-59f8">5</characteristic>
             <characteristic name="InSv" typeId="55a7-5b54-c60d-11dc">6+</characteristic>
-            <characteristic name="Base" typeId="nr-base-size"></characteristic>
+            <characteristic name="Base" typeId="nr-base-size">Hull</characteristic>
           </characteristics>
         </profile>
         <profile name="Da Bigger Dey Are, Da Better Dey Drop" id="e690-0c96-ab6e-14f9" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
@@ -13527,7 +13527,7 @@ Ranged weapons equipped by models in this unit gain [IGNORES COVER].</characteri
             <characteristic name="LD" typeId="58d2-b879-49c7-43bc">7+</characteristic>
             <characteristic name="OC" typeId="bef7-942a-1a23-59f8">0</characteristic>
             <characteristic name="InSv" typeId="55a7-5b54-c60d-11dc"></characteristic>
-            <characteristic name="Base" typeId="nr-base-size"></characteristic>
+            <characteristic name="Base" typeId="nr-base-size">Hull</characteristic>
           </characteristics>
         </profile>
         <profile name="Deadly Demise" id="9886-f258-3054-00ab" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">

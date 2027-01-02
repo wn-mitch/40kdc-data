@@ -1,78 +1,47 @@
 <script lang="ts">
-  // Below the two-column breakpoint the projection sits under every input pane, so a
-  // change to a toggle has no visible result without scrolling. This bar pins the
-  // combined answer to the bottom of the viewport and links down to the full
-  // projection; it hides while the projection itself is on screen.
-  import { DAMAGE_DEALT, type AttributedStage } from "@alpaca-software/40kdc-data";
-  import { fmt, stageOf } from "./projection-model.js";
-  import { fmtChance, type KillOdds } from "./line-results.js";
+  // On a phone the calculator shows its inputs or its result, one at a time. While the inputs are
+  // on screen this bar pins the combined answer to the bottom and switches to the result.
+  import { salvo } from "./store.svelte.js";
+  import { fmt } from "./projection-model.js";
+  import { fmtChance } from "./line-results.js";
 
-  let { aggregate, modelCount, odds }: {
-    aggregate: AttributedStage[];
-    modelCount: number;
-    odds: KillOdds | { error: string } | null;
-  } = $props();
+  const result = $derived(salvo.result);
 
-  // The exact chance the volley destroys the whole unit; none when the allocation refused it.
-  const wipe = $derived(odds && !("error" in odds) ? odds.modelsDestroyed[modelCount] ?? 0 : undefined);
-
-  // The chance to destroy a CHARACTER leading the target, when one does.
-  const leader = $derived(odds && !("error" in odds) ? odds.leaderKilled : undefined);
-
-  const damage = $derived(stageOf(aggregate, DAMAGE_DEALT)?.expected);
-  const killed = $derived(stageOf(aggregate, "models-killed")?.expected);
-
-  let projectionVisible = $state(false);
-  $effect(() => {
-    const target = document.getElementById("projection");
-    if (!target || typeof IntersectionObserver === "undefined") return;
-    const observer = new IntersectionObserver(
-      ([entry]) => (projectionVisible = entry.isIntersecting),
-      { threshold: 0.15 },
-    );
-    observer.observe(target);
-    return () => observer.disconnect();
-  });
-
-  function jump(event: MouseEvent): void {
-    const target = document.getElementById("projection");
-    if (!target) return;
-    event.preventDefault();
-    const smooth = !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    target.scrollIntoView({ behavior: smooth ? "smooth" : "auto", block: "start" });
-    target.focus({ preventScroll: true });
+  function show(): void {
+    salvo.mobileView = "result";
+    window.scrollTo({ top: 0 });
   }
 </script>
 
-<a class="dock" class:hidden={projectionVisible} class:four={leader !== undefined} href="#projection" onclick={jump} aria-hidden={projectionVisible} tabindex={projectionVisible ? -1 : 0}>
-  <span class="metric">
-    <span class="label">Damage</span>
-    <span class="num">{damage === undefined ? "—" : fmt(damage)}</span>
-  </span>
-  <span class="metric">
-    <span class="label">Killed</span>
-    <span class="num">{killed === undefined ? "—" : fmt(killed)}</span>
-    <span class="of">of {modelCount}</span>
-  </span>
-  {#if wipe !== undefined}
-    <span class="metric" title="Exact chance to destroy the whole unit">
-      <span class="label">Wipe</span>
-      <span class="num">{fmtChance(wipe)}</span>
+{#if salvo.mobileView === "setup"}
+  <button class="dock" class:four={result?.leader !== undefined} onclick={show}>
+    <span class="metric">
+      <span class="label">Damage</span>
+      <span class="num">{result ? fmt(result.dealt) : "—"}</span>
     </span>
-  {/if}
-  {#if leader !== undefined}
-    <span class="metric" title="Exact chance to destroy the CHARACTER leading the target">
-      <span class="label">Leader</span>
-      <span class="num">{fmtChance(leader)}</span>
+    <span class="metric">
+      <span class="label">Killed</span>
+      <span class="num">{result ? fmt(result.killed) : "—"}</span>
+      <span class="of">of {salvo.manualTarget.modelCount}</span>
     </span>
-  {/if}
-  <span class="go"><span class="go-text">Full projection</span></span>
-</a>
+    {#if result?.wipe !== undefined}
+      <span class="metric" title="Exact chance to destroy the whole unit">
+        <span class="label">Wipe</span>
+        <span class="num">{fmtChance(result.wipe)}</span>
+      </span>
+    {/if}
+    {#if result?.leader !== undefined}
+      <span class="metric" title="Exact chance to destroy the CHARACTER leading the target">
+        <span class="label">Leader</span>
+        <span class="num">{fmtChance(result.leader)}</span>
+      </span>
+    {/if}
+    <span class="go"><span class="go-text">Result &amp; buffs</span></span>
+  </button>
+{/if}
 
 <style>
-  .dock {
-    display: none;
-  }
+  .dock { display: none; }
   @media (max-width: 959px) {
     .dock {
       position: fixed;
@@ -90,19 +59,7 @@
       border-radius: var(--radius-lg);
       box-shadow: var(--shadow-xl);
       color: var(--text);
-      text-decoration: none;
-      transition:
-        opacity 180ms cubic-bezier(0.22, 1, 0.36, 1),
-        transform 180ms cubic-bezier(0.22, 1, 0.36, 1);
-    }
-    .dock.hidden {
-      opacity: 0;
-      transform: translateY(12px);
-      pointer-events: none;
-    }
-    .dock:focus-visible {
-      outline: none;
-      box-shadow: var(--shadow-focus), var(--shadow-xl);
+      text-align: left;
     }
   }
   .metric {
@@ -137,7 +94,7 @@
     white-space: nowrap;
   }
   .go::after {
-    content: " ↓";
+    content: " →";
   }
   /* Three metrics leave a phone no room for the label; the arrow stays, the label stays readable to screen readers. */
   @media (max-width: 429px) {

@@ -149,6 +149,8 @@ func (s *RunnerState) Dispatch(req map[string]any) (resp map[string]any) {
 		return s.handleTranslateEffect(args)
 	case "match_applies_to":
 		return s.handleMatchAppliesTo(args)
+	case "describe_buffs":
+		return s.handleDescribeBuffs(args)
 	case "score_event":
 		return s.handleScoreEvent(args)
 	case "score_state":

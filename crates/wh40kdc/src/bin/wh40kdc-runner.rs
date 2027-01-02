@@ -1749,6 +1749,32 @@ fn handle_match_applies_to(args: &Value) -> Value {
     ok_value(json!({ "matchedIds": matched_ids }))
 }
 
+fn handle_describe_buffs(args: &Value) -> Value {
+    let Some(raw) = args.get("buffs").filter(|v| v.is_array()) else {
+        return err_value(
+            ErrorKind::InvalidInput,
+            Some(json!({ "detail": "describe_buffs.buffs must be an array" })),
+        );
+    };
+    let buffs: Vec<wh40kdc::cruncher::Buff> = match serde_json::from_value(raw.clone()) {
+        Ok(b) => b,
+        Err(e) => {
+            return err_value(
+                ErrorKind::InvalidInput,
+                Some(json!({ "detail": format!("describe_buffs.buffs: {e}") })),
+            )
+        }
+    };
+    let descriptions: Vec<String> = buffs
+        .iter()
+        .map(|b| wh40kdc::cruncher::describe_contribution(&b.contribution))
+        .collect();
+    ok_value(json!({
+        "descriptions": descriptions,
+        "summary": wh40kdc::cruncher::summarize_buffs(&buffs),
+    }))
+}
+
 // ---------------------------------------------------------------------------
 // Scoring engine ops. Awards are referenced by index into a card's `awards`
 // array (never serialized over the wire); both impls reconstruct the same
@@ -2100,6 +2126,7 @@ fn dispatch(state: &mut RunnerState, op: &str, args: &Value) -> Value {
         "translate_scoring" => handle_translate_scoring(state, args),
         "translate_effect" => handle_translate_effect(args),
         "match_applies_to" => handle_match_applies_to(args),
+        "describe_buffs" => handle_describe_buffs(args),
         "score_event" => handle_score_event(state, args),
         "score_state" => handle_score_state(state, args),
         "wtc_result" => handle_wtc_result(args),

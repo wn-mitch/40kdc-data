@@ -653,7 +653,20 @@
       "blessings-of-khorne-world-eaters"
     ],
     "transport_capacity": {
-      "capacity": 14
+      "capacity": 14,
+      "keyword_restrictions": [
+        "World Eaters",
+        "Infantry"
+      ],
+      "space_costs": [
+        {
+          "keywords": [
+            "Possessed",
+            "Terminator"
+          ],
+          "spaces": 2
+        }
+      ]
     },
     "game_version": {
       "edition": "11th",
@@ -1457,7 +1470,15 @@
       "blessings-of-khorne-world-eaters"
     ],
     "transport_capacity": {
-      "capacity": 12
+      "capacity": 12,
+      "keyword_restrictions": [
+        "World Eaters",
+        "Infantry"
+      ],
+      "exclusion_keywords": [
+        "Possessed",
+        "Terminator"
+      ]
     },
     "game_version": {
       "edition": "11th",

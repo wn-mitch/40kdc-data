@@ -578,6 +578,21 @@ func (s *RunnerState) handleMatchAppliesTo(args any) map[string]any {
 	return okResp(map[string]any{"matchedIds": matched})
 }
 
+func (s *RunnerState) handleDescribeBuffs(args any) map[string]any {
+	a, _ := asMap(args)
+	buffs, isList := a["buffs"].([]any)
+	if !isList {
+		return errResp("INVALID_INPUT", detail("describe_buffs.buffs must be an array"))
+	}
+	descriptions := make([]any, len(buffs))
+	for i, bAny := range buffs {
+		b, _ := asMap(bAny)
+		c, _ := getMap(b, "contribution")
+		descriptions[i] = DescribeContribution(c)
+	}
+	return okResp(map[string]any{"descriptions": descriptions, "summary": SummarizeBuffs(buffs)})
+}
+
 func idsOfAbilities(xs []*AbilityView) []any {
 	out := make([]any, len(xs))
 	for i, x := range xs {

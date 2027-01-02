@@ -1,19 +1,20 @@
 <script lang="ts">
-  import { salvo, ds, MANUAL_BUFF_TOGGLES } from "./store.svelte.js";
-  import { SvelteMap } from "svelte/reactivity";
-  import { untrack } from "svelte";
+  import { salvo, ds, MANUAL_BUFF_TOGGLES, PHASE_CHOICES } from "./store.svelte.js";
   import {
     crunch,
+    DAMAGE_DEALT,
     resolveBuffs,
     type AttributedStage,
     type Buff,
     type BuffSource,
     type EngineContext,
     type EngineInput,
+    type StackableBuff,
   } from "@alpaca-software/40kdc-data";
   import EmptyState from "./EmptyState.svelte";
   import WeaponCards from "./weapon-cards.svelte";
-  import ResultDock from "./result-dock.svelte";
+  import ShareBar from "./share-bar.svelte";
+  import type { ShareCard } from "./share-card.js";
   import KillOddsPanel from "./kill-odds.svelte";
   import StageSpreadPanel from "./stage-spread.svelte";
   import { stageSpread, type LineResult, type StageSpread } from "./line-results.js";
@@ -38,15 +39,13 @@
     ),
   );
 
-  // Each member's equipment counts once the player edits one, by member id; a member absent here
-  // carries the list's wargear when picked from a list, else its starting loadout. Read with a
-  // fallback rather than seeded by an $effect, so members appearing after a unit change fall
-  // through to their loadout without a write that would trip Svelte's update-depth guard.
-  const countOverrides = $state(new SvelteMap<string, Map<string, number>>());
+  // Each member's equipment counts once the player edits one (the store's `weaponCounts`, cleared
+  // with a new unit or size); a member absent there carries the list's wargear when picked from a
+  // list, else its starting loadout.
   const memberCountsGiven = $derived.by(() => {
     const given: Record<string, Map<string, number>> = {};
     for (const [memberId, counts] of Object.entries(salvo.memberListCounts)) given[memberId] = new Map(Object.entries(counts));
-    for (const [memberId, counts] of countOverrides) given[memberId] = counts;
+    for (const [memberId, counts] of Object.entries(salvo.weaponCounts)) given[memberId] = new Map(Object.entries(counts));
     return given;
   });
 
@@ -55,7 +54,7 @@
     {
       unitId: salvo.selectedUnitId,
       factionId: salvo.selectedFactionId,
-      detachmentId: salvo.selectedDetachmentId,
+      detachmentIds: salvo.selectedDetachmentIds,
       attachedUnitIds: salvo.attachedUnitIds,
       supportUnitIds: salvo.supportUnitIds,
       modelCounts: salvo.memberModelCounts,
@@ -110,26 +109,18 @@
   function setCarried(line: WeaponLine, n: number): void {
     const index = memberUnits.findIndex((member) => member.memberId === line.ownerMemberId);
     if (index < 0 || wargear[index].granted.some((weapon) => weapon.id === line.weaponId)) return;
-    countOverrides.set(line.ownerMemberId, editedCounts(memberUnits[index].loadout, counts[index], line.weaponId, n));
+    const edited = editedCounts(memberUnits[index].loadout, counts[index], line.weaponId, n);
+    salvo.weaponCounts = { ...salvo.weaponCounts, [line.ownerMemberId]: Object.fromEntries(edited) };
   }
 
-  // Manual include/exclude per line; without one, a line is in play exactly when the loadout
-  // scoring uses it and it reaches the target.
-  const inclusion = $state(new SvelteMap<string, boolean>());
-  // A new faction, unit or size starts from the loadout defaults again.
-  $effect(() => {
-    void salvo.attackerEpoch;
-    untrack(() => {
-      countOverrides.clear();
-      inclusion.clear();
-    });
-  });
+  // Manual include/exclude per line (the store's `lineInclusion`, cleared with a new unit or size);
+  // without one, a line is in play exactly when the loadout scoring uses it and it reaches the target.
   function included(id: string): boolean {
     const line = weaponLines.find((item) => item.id === id);
-    return inclusion.get(id) ?? (line ? usedLine(matchup, line) : false);
+    return salvo.lineInclusion[id] ?? (line ? usedLine(matchup, line) : false);
   }
   function toggleLine(id: string): void {
-    inclusion.set(id, !included(id));
+    salvo.lineInclusion = { ...salvo.lineInclusion, [id]: !included(id) };
   }
 
   /** Human label for a buff source, bound to this app's dataset. */
@@ -201,6 +192,67 @@
     const exactStage = s.name === "damage-dealt" || s.name === "models-killed";
     return stageSpread(ds, lines, s.name, exactStage ? undefined : s.expected, attachedLeader, bearers);
   }
+
+  const exact = $derived(odds && !("error" in odds) ? odds : null);
+
+  // The projection as a picture: who attacked whom, the combined result, each line in the total
+  // and the buffs that shaped it.
+  const shareCard = $derived.by<ShareCard>(() => {
+    const t = salvo.manualTarget;
+    const targetName = salvo.targetUnitId ? (ds.units.getAny(salvo.targetUnitId)?.name ?? salvo.targetUnitId) : "Manual target";
+    const isEnabled = (b: StackableBuff) => salvo.isBuffEnabled(b.id, b.enabled);
+    const buffs = [
+      ...stackable.filter((b) => b.source.kind !== "weapon-keyword" && isEnabled(b)).map((b) => b.label),
+      ...MANUAL_BUFF_TOGGLES.filter((m) => salvo.manualBuffsActive.has(m.id)).map((m) => m.label),
+      ...(salvo.contextFlags.attackerCharged ? ["Charged"] : []),
+      ...(salvo.contextFlags.attackerStationary ? ["Remained stationary"] : []),
+      ...(salvo.contextFlags.withinHalfRange ? ["Within half range"] : []),
+    ];
+    const stage = (stages: AttributedStage[], name: AttributedStage["name"]) => stageOf(stages, name)?.expected ?? 0;
+    return {
+      attacker: memberUnits.map((m) => (m.loadout.modelCount > 1 ? `${m.unit.name} ×${m.loadout.modelCount}` : m.unit.name)).join(" + ") || "No attacker",
+      attackerDetail: [
+        salvo.selectedDetachmentIds.map((id) => ds.detachments.getAny(id)?.name ?? id).join(" + "),
+        `${salvo.phase === "fight" ? "Fight" : "Shooting"} phase`,
+      ].filter(Boolean).join(" · "),
+      target: leader ? `${targetName} + ${leader.name}` : targetName,
+      targetDetail: [
+        `T${t.T}`,
+        `Sv${t.Sv}+`,
+        ...(t.invuln !== null ? [`${t.invuln}++`] : []),
+        `W${t.W}`,
+        ...(t.fnp !== null ? [`FNP ${t.fnp}+`] : []),
+        `${targetModels} ${targetModels === 1 ? "model" : "models"}`,
+      ].join(" · "),
+      dealt: stage(aggregate, DAMAGE_DEALT),
+      killed: stage(aggregate, "models-killed"),
+      targetModels,
+      lines: [
+        ...lineResults.filter((r) => included(r.id) && !r.error).map((r) => ({
+          label: r.label,
+          models: r.models,
+          dealt: stage(r.attributed, DAMAGE_DEALT),
+          killed: stage(r.attributed, "models-killed"),
+        })),
+        ...(mortalLine.damage > 0 ? [{ label: "Mortal wounds from abilities", models: 0, dealt: mortalLine.afterFnp, killed: 0 }] : []),
+      ],
+      buffs: [...new Set(buffs)],
+      site: location.host || "salvo.alpacasoft.dev",
+    };
+  });
+
+  // The headline the phone result dock shows while the inputs are on screen.
+  $effect(() => {
+    const dealt = stageOf(aggregate, DAMAGE_DEALT)?.expected;
+    salvo.result = selectionValid && weaponLines.length > 0 && dealt !== undefined
+      ? {
+        dealt,
+        killed: stageOf(aggregate, "models-killed")?.expected ?? 0,
+        ...(exact ? { wipe: exact.modelsDestroyed[targetModels] ?? 0 } : {}),
+        ...(exact?.leaderKilled !== undefined ? { leader: exact.leaderKilled } : {}),
+      }
+      : null;
+  });
 
   let showDebug = $state(false);
   let copied = $state(false);
@@ -284,11 +336,21 @@
   {/if}
 {/snippet}
 
+<div class="proj-head">
+  <h2 id="projection-title">Projection</h2>
+  <div class="tabs phase" role="group" aria-label="Phase">
+    {#each PHASE_CHOICES as p (p)}
+      <button class:active={salvo.phase === p} aria-pressed={salvo.phase === p} onclick={() => (salvo.phase = p)}>{p}</button>
+    {/each}
+  </div>
+  <ShareBar card={shareCard} />
+</div>
+
 {#if !selectionValid}
   <EmptyState>Selected abilities exceed an allowance or lack a required provider. Adjust the ability toggles to see a projection.</EmptyState>
 {:else if weaponLines.length === 0}
   {#if salvo.selectedUnitId}
-    <EmptyState>This unit has no {salvo.phase}-phase weapons. Switch the phase in the Attacker pane.</EmptyState>
+    <EmptyState>This unit has no {salvo.phase}-phase weapons. Switch the phase above.</EmptyState>
   {:else}
     <EmptyState>Pick an attacking unit and a target to see expected hits, wounds, damage and models killed.</EmptyState>
   {/if}
@@ -311,6 +373,19 @@
   {#each [...(selection.value?.violations ?? [])] as [memberId, messages] (memberId)}
     <p class="error" role="alert">Illegal wargear: {messages.join("; ")}</p>
   {/each}
+  <div class="hero" aria-live="polite">
+    <div class="hero-metric">
+      <span class="hero-label">Expected damage</span>
+      <span class="hero-num">{fmt(shareCard.dealt)}</span>
+    </div>
+    <div class="hero-metric">
+      <span class="hero-label">Models killed</span>
+      <span class="hero-num">{fmt(shareCard.killed)}</span>
+      <span class="hero-of">of {shareCard.targetModels}</span>
+    </div>
+    <div class="hero-vs dim">{shareCard.attacker} <span class="vs">vs</span> {shareCard.target} · {shareCard.targetDetail}</div>
+  </div>
+
   <!-- Below 640px the table becomes stacked weapon cards. -->
   <WeaponCards
     lines={lineResults}
@@ -403,18 +478,18 @@
 
   <KillOddsPanel {odds} modelCount={targetModels} leaderName={leader?.name ?? null} mortalsLeftOut={mortalLine.damage > 0} />
 
-  <div class="row debug-row">
-    <button aria-expanded={showDebug} onclick={() => (showDebug = !showDebug)}>
-      {showDebug ? "Hide" : "Show"} resolved modifiers
-    </button>
-    <button onclick={copySnapshot}>
-      {copied ? "Copied" : "Copy debug snapshot"}
-    </button>
-    <span class="visually-hidden" role="status">{copied ? "Debug snapshot copied" : ""}</span>
-    <span class="dim">{allBuffs.length} {allBuffs.length === 1 ? "modifier" : "modifiers"} in play</span>
-  </div>
-
-  <ResultDock {aggregate} modelCount={targetModels} {odds} />
+  <details class="debug-row">
+    <summary>Debug · {allBuffs.length} {allBuffs.length === 1 ? "modifier" : "modifiers"} in play</summary>
+    <div class="row">
+      <button aria-expanded={showDebug} onclick={() => (showDebug = !showDebug)}>
+        {showDebug ? "Hide" : "Show"} resolved modifiers
+      </button>
+      <button onclick={copySnapshot}>
+        {copied ? "Copied" : "Copy debug snapshot"}
+      </button>
+      <span class="visually-hidden" role="status">{copied ? "Debug snapshot copied" : ""}</span>
+    </div>
+  </details>
 
   {#if showDebug && resolved.error}
     <p class="error" role="alert">Resolving modifiers failed: {resolved.error}</p>
@@ -424,6 +499,46 @@
 {/if}
 
 <style>
+  .proj-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-2) var(--space-3);
+    margin-bottom: var(--space-3);
+  }
+  .proj-head h2 { margin: 0; }
+  .proj-head .phase { margin: 0; min-width: 180px; }
+  .proj-head :global(.share-bar) { margin-left: auto; }
+  .hero {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-2) var(--space-4);
+    padding: var(--space-3) var(--space-4);
+    margin-bottom: var(--space-3);
+    background: var(--panel-2);
+    border: 1px solid var(--accent-dim);
+    border-radius: var(--radius-md);
+  }
+  .hero-metric { display: flex; flex-direction: column; }
+  .hero-label {
+    font-family: var(--font-heading);
+    font-size: var(--text-2xs);
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: var(--tracking-wider);
+    color: var(--muted);
+  }
+  .hero-num {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+    font-size: 2.25rem;
+    line-height: 1.1;
+    font-weight: 600;
+    color: var(--accent);
+  }
+  .hero-of { font-size: var(--text-xs); color: var(--muted); }
+  .hero-vs { grid-column: 1 / -1; font-size: var(--text-xs); }
+  .hero-vs .vs { text-transform: uppercase; font-family: var(--font-heading); font-weight: 700; }
   .hint {
     margin: 0 0 var(--space-2);
     font-size: var(--text-xs);
@@ -527,6 +642,7 @@
     color: var(--dim);
   }
   .debug-row { margin-top: var(--space-3); }
+  .debug-row .row { margin-top: var(--space-2); }
   .debug-dump {
     background: var(--panel-2);
     padding: var(--space-2);

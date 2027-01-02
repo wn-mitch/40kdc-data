@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" name="Chaos - Emperor's Children Library" id="5533-e22a-b2e4-eec5" battleScribeVersion="2.03" gameSystemId="sys-352e-adc2-7639-d610" gameSystemRevision="10603" library="true" revision="10603">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" name="Chaos - Emperor's Children Library" id="5533-e22a-b2e4-eec5" battleScribeVersion="2.03" gameSystemId="sys-352e-adc2-7639-d610" gameSystemRevision="10604" library="true" revision="10604">
   <categoryEntries>
     <categoryEntry name="Chaos" id="f7f9-b439-45c8-e932" hidden="false"/>
     <categoryEntry name="Chaos Land Raider" id="9880-adb6-e322-a026" hidden="false"/>
@@ -5026,7 +5026,7 @@ You can re-roll the Advance roll.</characteristic>
             <characteristic name="W" typeId="750a-a2ec-90d3-21fe">18</characteristic>
             <characteristic name="LD" typeId="58d2-b879-49c7-43bc">6+</characteristic>
             <characteristic name="OC" typeId="bef7-942a-1a23-59f8">5</characteristic>
-            <characteristic name="InSv" typeId="55a7-5b54-c60d-11dc"></characteristic>
+            <characteristic name="InSv" typeId="55a7-5b54-c60d-11dc">5+</characteristic>
             <characteristic name="Base" typeId="nr-base-size">160mm</characteristic>
           </characteristics>
         </profile>

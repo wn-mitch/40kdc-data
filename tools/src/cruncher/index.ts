@@ -20,6 +20,7 @@ export {
 export { canonicalJson, conditionFactKey, conditionNeeds, type ConditionNeed } from "./condition-facts.js";
 export { mortalWoundSources, withinChoiceLimits, type MortalChoice, type MortalWoundSource, type MortalWoundTranslation } from "./mortal-sources.js";
 export { buffsFromKeyword } from "./from-keyword.js";
+export { describeContribution, summarizeBuffs } from "./from-dsl.js";
 export { getBuffs, type HasBuffs } from "./get-buffs.js";
 export {
   crunch,

@@ -4,9 +4,9 @@
     "id": "e0af-67df-9d63-8fb7",
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-352e-adc2-7639-d610",
-    "gameSystemRevision": 10603,
+    "gameSystemRevision": 10604,
     "library": false,
-    "revision": 10603,
+    "revision": 10604,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -27460,7 +27460,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "When this unit is selected to make an Advance move, during your Movement phase, until the end of the phase, this unit is eligible to declare a charge even if it Advanced this turn.",
+                "$text": "When this unit is selected to make an Advance move, during your Movement phase, until the end of the turn, this unit is eligible to declare a charge even if it Advanced this turn.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -48283,7 +48283,7 @@
               },
               {
                 "name": "InSv",
-                "$text": "5+",
+                "$text": "4+",
                 "typeId": "55a7-5b54-c60d-11dc"
               },
               {
@@ -102537,7 +102537,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "If this unit charged this turn:\n  - Melee Lightning Claws weapons equipped by models in this unit gain [SUSTAINED HITS 1].\n  - Against a unit that is not a MONSTER or VEHICLE against MONSTER or VEHICLE targets, melee Thunder Hammer weapons equipped by models in this unit gain [SUSTAINED HITS 1].",
+                "$text": "If this unit charged this turn:\n  - Against a unit that is not a MONSTER or VEHICLE, melee Lightning Claws weapons equipped by models in this unit gain [SUSTAINED HITS 1].\n  - Against MONSTER or VEHICLE targets, melee Thunder Hammer weapons equipped by models in this unit gain [SUSTAINED HITS 1].",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -179575,7 +179575,7 @@
               },
               {
                 "name": "InSv",
-                "$text": "",
+                "$text": "4+",
                 "typeId": "55a7-5b54-c60d-11dc"
               },
               {
@@ -184399,7 +184399,7 @@
               },
               {
                 "name": "Base",
-                "$text": "",
+                "$text": "Hull",
                 "typeId": "nr-base-size"
               }
             ]
@@ -186869,7 +186869,7 @@
               },
               {
                 "name": "Base",
-                "$text": "",
+                "$text": "Hull",
                 "typeId": "nr-base-size"
               }
             ]
@@ -187744,7 +187744,7 @@
               },
               {
                 "name": "Base",
-                "$text": "",
+                "$text": "Hull",
                 "typeId": "nr-base-size"
               }
             ]
@@ -188210,7 +188210,7 @@
               },
               {
                 "name": "Base",
-                "$text": "",
+                "$text": "Hull",
                 "typeId": "nr-base-size"
               }
             ]
@@ -190443,7 +190443,7 @@
               },
               {
                 "name": "Base",
-                "$text": "",
+                "$text": "Hull",
                 "typeId": "nr-base-size"
               }
             ]
@@ -191242,7 +191242,7 @@
               },
               {
                 "name": "Base",
-                "$text": "",
+                "$text": "Hull",
                 "typeId": "nr-base-size"
               }
             ]
@@ -192384,7 +192384,7 @@
               },
               {
                 "name": "Base",
-                "$text": "",
+                "$text": "Hull",
                 "typeId": "nr-base-size"
               }
             ]
@@ -193104,7 +193104,7 @@
               },
               {
                 "name": "Base",
-                "$text": "",
+                "$text": "Hull",
                 "typeId": "nr-base-size"
               }
             ]
@@ -193784,7 +193784,7 @@
               },
               {
                 "name": "Base",
-                "$text": "",
+                "$text": "Hull",
                 "typeId": "nr-base-size"
               }
             ]
@@ -194336,7 +194336,7 @@
               },
               {
                 "name": "Base",
-                "$text": "",
+                "$text": "Hull",
                 "typeId": "nr-base-size"
               }
             ]
@@ -194978,7 +194978,7 @@
               },
               {
                 "name": "Base",
-                "$text": "",
+                "$text": "Hull",
                 "typeId": "nr-base-size"
               }
             ]
@@ -195733,7 +195733,7 @@
               },
               {
                 "name": "Base",
-                "$text": "",
+                "$text": "Hull",
                 "typeId": "nr-base-size"
               }
             ]
@@ -197824,7 +197824,7 @@
               },
               {
                 "name": "Base",
-                "$text": "",
+                "$text": "Hull",
                 "typeId": "nr-base-size"
               }
             ]
@@ -201415,7 +201415,7 @@
               },
               {
                 "name": "Base",
-                "$text": "",
+                "$text": "Hull",
                 "typeId": "nr-base-size"
               }
             ]
@@ -201929,7 +201929,7 @@
                       },
                       {
                         "name": "Base",
-                        "$text": "",
+                        "$text": "Hull",
                         "typeId": "nr-base-size"
                       }
                     ]
@@ -202326,7 +202326,7 @@
               },
               {
                 "name": "Base",
-                "$text": "",
+                "$text": "Hull",
                 "typeId": "nr-base-size"
               }
             ]
@@ -202861,7 +202861,7 @@
               },
               {
                 "name": "Base",
-                "$text": "",
+                "$text": "Hull",
                 "typeId": "nr-base-size"
               }
             ]
@@ -205158,7 +205158,7 @@
               },
               {
                 "name": "Base",
-                "$text": "",
+                "$text": "Hull",
                 "typeId": "nr-base-size"
               }
             ]
@@ -205741,7 +205741,7 @@
               },
               {
                 "name": "Base",
-                "$text": "",
+                "$text": "Hull",
                 "typeId": "nr-base-size"
               }
             ]

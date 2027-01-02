@@ -2731,7 +2731,10 @@
           "type": "ability-part",
           "trigger": {
             "event": "model-destroyed",
-            "object": "model-in-this-unit"
+            "object": "model-in-this-unit",
+            "filter": {
+              "attack_type": "melee"
+            }
           },
           "effect": {
             "type": "act-on-death",
@@ -2764,7 +2767,7 @@
                       {
                         "type": "happened",
                         "parameters": {
-                          "subject": "event-subject",
+                          "subject": "event-object",
                           "event": "selected",
                           "filter": {
                             "to": "fight"
@@ -4151,7 +4154,7 @@
       ]
     },
     "scope": {
-      "duration": "phase"
+      "duration": "turn"
     },
     "unit_ids": [
       "wyches"
@@ -7762,7 +7765,7 @@
             {
               "type": "happened",
               "parameters": {
-                "subject": "event-subject",
+                "subject": "event-object",
                 "event": "selected",
                 "filter": {
                   "to": "fight"
@@ -8648,7 +8651,7 @@
                       {
                         "type": "happened",
                         "parameters": {
-                          "subject": "event-subject",
+                          "subject": "event-object",
                           "event": "selected",
                           "filter": {
                             "to": "fight"
@@ -8692,7 +8695,7 @@
                       {
                         "type": "happened",
                         "parameters": {
-                          "subject": "event-subject",
+                          "subject": "event-object",
                           "event": "selected",
                           "filter": {
                             "to": "fight"
@@ -11775,14 +11778,20 @@
       "xatrophos-nuul"
     ],
     "faction_id": "drukhari",
-    "detachment_id": null,
+    "detachment_id": "coven-of-agonies",
     "ability_type": "faction",
     "effect": {
       "type": "no-effect"
     },
     "scope": {
       "duration": "permanent"
-    }
+    },
+    "interactions": [
+      {
+        "ability_ref": "power-from-pain-drukhari",
+        "type": "replaces"
+      }
+    ]
   },
   {
     "ability_id": "strategic-commander-drukhari",

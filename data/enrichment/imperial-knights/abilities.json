@@ -5708,8 +5708,7 @@
     "scope": {
       "duration": "permanent"
     },
-    "behavior": "activated",
-    "optional": true,
+    "behavior": "passive",
     "source_digest": "d98099fb63ef1eccf928448bc36ea7a953f4ae9afce324f1a99e9b6cd511d3e5"
   },
   {
